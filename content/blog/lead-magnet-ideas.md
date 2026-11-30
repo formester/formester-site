@@ -20,7 +20,7 @@ publishedAt: "2025-10-06T02:38:18.748Z"
 
 **As a coach**, you already know how powerful trust is. But getting your ideal clients to trust you before they ever speak to you can be tough. That’s where a lead magnet comes in.
 
-A **lead magnet** is a free, valuable resource. You offer it in exchange for someone's contact information, usually their **email address**. It could be a short guide, checklist, **[quiz](/blog/lead-generation-quiz/)**, or training that helps your target audience solve a small but specific problem.
+A **lead magnet** is a free, valuable resource. You offer it in exchange for someone's contact information, usually their **email address**. It could be a short guide, checklist, **[quiz](/blog/how-to-use-entertainment-quizzes-for-website-engagement-lead-generation/)**, or training that helps your target audience solve a small but specific problem.
 
 For coaches, lead magnets are a great way to get leads. They help build an engaged email list and show your expertise before you start selling. A good lead magnet builds credibility, delivers value, and starts your sales funnel on a strong note.
 

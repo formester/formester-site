@@ -127,7 +127,6 @@ publishedAt: "2026-06-30T00:00:00.000Z"
 
 <p>The companies that do onboarding well send the new hire a pre-boarding packet 1 to 2 weeks before start. Direct deposit, W-4, state withholding, emergency contact, handbook acknowledgement, and benefits enrollment can all be done before day 1. Day 1 is just the I-9 Section 1 + 2 verification and any role-specific forms.</p>
 
-<p>If you do not already have a structured pre-boarding flow, see our companion guide on the <a href="/blog/employee-onboarding-process/">employee onboarding process</a> for the 7-stage framework.</p>
 
 <p>When HR registers a new employee, a <a href="/workflow-templates/new-hire-form-onboarding-checklists/">new hire onboarding workflow</a> sends IT a setup checklist and asks the manager for a first-week plan.</p>
 

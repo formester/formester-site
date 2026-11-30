@@ -42,7 +42,7 @@ These sentiments often reflect their frustrations, doubts, or reasons for not co
 
 ![Funny meme showing how it feels when a user abandons your web form!](https://formester-strapi.s3.ap-south-1.amazonaws.com/your_paragraph_text_d6ba734efe.gif "POV: A user abandoned your web form")
 
-Understanding these potential user sentiments can help website designers and developers address these issues and [optimize web forms to reduce abandonment rates](/blog/tips-tricks-to-get-the-most-out-of-your-leads-on-formester/) and improve the overall user experience).
+Understanding these potential user sentiments can help website designers and developers address these issues and [optimize web forms to reduce abandonment rates](/features/form-abandonment-recovery/) and improve the overall user experience).
 
 Here are some things a user might say or think before abandoning a web form:
 

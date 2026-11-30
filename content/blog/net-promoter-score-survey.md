@@ -30,7 +30,7 @@ We’ll also explore how customer feedback, survey questions, and the customer j
 
 >“On a scale of 0–10, how likely are you to recommend our product or service to a friend or colleague?”
 
-The genius of NPS lies in its simplicity. With just one survey question, you get a snapshot of how customers feel about your business. Unlike long, complicated surveys, NPS removes friction, increases the response rate, and **[helps you measure customer sentiment](/blog/analyse-sentiment-in-a-feedback-form/)** efficiently.
+The genius of NPS lies in its simplicity. With just one survey question, you get a snapshot of how customers feel about your business. Unlike long, complicated surveys, NPS removes friction, increases the response rate, and **helps you measure customer sentiment** efficiently.
 
 #### Here’s how responses are categorized:
 
