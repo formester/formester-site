@@ -11,7 +11,7 @@ let cachePromise = null
  * @property {string} name e.g. "Approvals"
  * @property {?string} icon a Lucide icon name, e.g. "user-check"
  * @property {number} templatesCount e.g. 11
- * @property {?string} kind "purpose" or "feature"; missing until the app sends it
+ * @property {string} kind "purpose" or "feature"
  */
 
 /**
@@ -107,9 +107,6 @@ async function fetchWorkflowTemplatePage(slug, appUrl) {
   return data
 }
 
-// The feature categories from before the app sent `kind`; drop this once every category has `kind`.
-const FEATURE_CATEGORY_SLUGS = ['ai', 'approvals', 'email', 'reminders', 'sms', 'code']
-
 /**
  * Workflow categories in the shape the template category sidebar groups by kind.
  * @param {Array<WorkflowTemplateCategory>} categories
@@ -125,14 +122,7 @@ export function toSidebarCategories(categories) {
 }
 
 function toSidebarCategory({ slug, name, icon, templatesCount, kind }) {
-  return { id: slug, slug, name, icon, templateCount: templatesCount, kind: kind || fallbackKind(slug) }
-}
-
-function fallbackKind(slug) {
-  if (FEATURE_CATEGORY_SLUGS.includes(slug)) {
-    return 'feature'
-  }
-  return 'purpose'
+  return { id: slug, slug, name, icon, templateCount: templatesCount, kind }
 }
 
 /**
