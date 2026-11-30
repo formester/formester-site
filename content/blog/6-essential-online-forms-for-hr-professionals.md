@@ -33,7 +33,7 @@ When integrated with an <a href="https://recruitcrm.io/blogs/what-is-applicant-t
   height="450"
   src="https://app.formester.com/f/48df2545-a443-4a89-bb90-c26f698c305b"
   frameborder="0"
-/>
+></iframe>
 
 ## **2) Leave Request Form**
 
@@ -46,7 +46,7 @@ Having [standardized leave forms helps HR professionals](/templates/time-off-req
   height="450"
   src="https://app.formester.com/f/de992258-5f79-426f-b03a-d43a1e0b98a7"
   frameborder="0"
-/>
+></iframe>
 
 ## **3) Employee Termination Forms**
 
@@ -59,7 +59,7 @@ It helps in conducting exit interviews and understanding the circumstances surro
   height="450"
   src="https://app.formester.com/f/3bbfca84-6076-464f-9cc3-0dfd361d9d90"
   frameborder="0"
-/>
+></iframe>
 
 ## **4) Employee Accident Report Forms**
 
@@ -72,7 +72,7 @@ Additionally, it should capture the individuals involved and any witnesses, a de
   height="450"
   src="https://app.formester.com/f/91db316c-eda9-4054-a4b4-ed7c78bd1444"
   frameborder="0"
-/>
+></iframe>
 
 ## **5) Self Evaluation Forms**
 
@@ -85,7 +85,7 @@ Common sections in self-evaluation forms include goals achieved, strengths, area
   height="450"
   src="https://app.formester.com/f/5c9d79ab-aa7e-43c7-adc7-eea0d8e29517"
   frameborder="0"
-/>
+></iframe>
 
 ## **6) Exit Interview Forms**
 
@@ -102,4 +102,4 @@ If you still rely on manual processes to complete routine tasks, take a step for
   height="450"
   src="https://app.formester.com/f/ec48aa28-6407-41be-8e0f-84911fbc147f"
   frameborder="0"
-/>
+></iframe>
