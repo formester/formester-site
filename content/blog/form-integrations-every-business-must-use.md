@@ -31,7 +31,7 @@ But it doesn’t have to be that way. These are the **10 form integrations** you
 Let’s see why connecting your forms to the rest of your workflow actually matters.
 
 ### 1. Improves Lead Management & Follow-Ups
-When someone fills out a form, the **value is in what happens after**. Form integrations improve **[lead management](/blog/lead-management/)** by moving every new lead into the right system instantly – your CRM, your email tool, your Slack channel, wherever your team actually works. 
+When someone fills out a form, the **value is in what happens after**. Form integrations improve **lead management** by moving every new lead into the right system instantly – your CRM, your email tool, your Slack channel, wherever your team actually works.
 
 If the lead is hot, they get attention fast. If they need nurturing, they enter the right sequence automatically. There is zero lag between interest and response, which is exactly when you win attention. 
 

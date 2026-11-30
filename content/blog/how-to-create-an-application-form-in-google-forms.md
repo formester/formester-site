@@ -238,7 +238,6 @@ publishedAt: "2026-09-08T00:00:00.000Z"
 <ul>
 <li><a href="/blog/how-to-create-an-online-application-form/">How to create an online application form</a>, if you have not settled on Google Forms yet.</li>
 <li><a href="/blog/how-to-create-smart-job-application-forms/">Smarter job application forms</a>, on the questions that predict a good hire.</li>
-<li><a href="/blog/how-to-automate-screening-with-ai-job-application-forms/">Automate screening with AI</a>, for when the volume outgrows manual reading.</li>
 <li><a href="/blog/how-create-form-sections-in-google-forms/">Add sections in Google Forms</a>, to split a long application across pages.</li>
 <li><a href="/blog/how-to-add-conditional-questions-in-google-forms/">Add conditional questions</a>, so the form adapts to the role.</li>
 <li><a href="/blog/how-to-save-google-forms-as-pdf/">Save a Google Form response as a PDF</a>, for the applications you need to file.</li>

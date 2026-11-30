@@ -336,7 +336,7 @@ CX surveys [evaluate the effectiveness of your communication strategies](/blog/c
 
 #### 9. Monitor Employee Performance 
 
-Some CX surveys gather feedback on the [performance of employees in customer-facing roles](/blog/how-to-automate-field-sales-management-and-track-real-time-employee-activity-using-formester-web-forms/). This information can be valuable for [employee training and development](/blog/employee-engagement-surveys-the-complete-guide-to-the-what-why-and-how/).
+Some CX surveys gather feedback on the performance of employees in customer-facing roles. This information can be valuable for [employee training and development](/blog/employee-engagement-surveys-the-complete-guide-to-the-what-why-and-how/).
 
 It can also help identify employees who go above and beyond, making it easier to recognize and reward their efforts through <a href="https://www.successories.com/employee-awards-recognition/1">employee recognition programs</a>.
 

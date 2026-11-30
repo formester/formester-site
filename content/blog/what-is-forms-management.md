@@ -116,7 +116,7 @@ publishedAt: "2026-06-22T05:06:22.803Z"
 <p>Any team that collects the same information more than once benefits. The clearest wins:</p>
 
 <ul>
-<li>HR: onboarding, job applications, leave requests, and reviews, all digital. See the <a href="https://formester.com/blog/6-essential-online-forms-for-hr-professionals/">essential online forms for HR</a>.</li>
+<li>HR: onboarding, job applications, leave requests, and reviews, all digital.</li>
 <li>Customer service: feedback surveys, support intake, and satisfaction tracking in one place.</li>
 <li>Sales and marketing: lead capture, event registrations, and quick surveys that feed straight into the CRM.</li>
 <li>Finance: expense reports and invoice intake, captured cleanly instead of chased over email.</li>

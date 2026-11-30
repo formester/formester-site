@@ -63,7 +63,7 @@ The future of video is immersive. Augmented reality (AR) overlays digital elemen
 
 ### 10. Measuring and Analyzing Video Performance
 
-[Data is your friend](/blog/10-essential-marketing-roi-metrics-you-cant-ignore/). Track key video analytics like watch time, click-through rates, engagement metrics, and audience demographics to understand how your videos are performing. Use these insights to optimize future content, identify what resonates with your audience, and ultimately refine your video marketing strategy for success.
+Data is your friend. Track key video analytics like watch time, click-through rates, engagement metrics, and audience demographics to understand how your videos are performing. Use these insights to optimize future content, identify what resonates with your audience, and ultimately refine your video marketing strategy for success.
 
 ### Conclusion
 

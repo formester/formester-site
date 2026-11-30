@@ -73,7 +73,7 @@ Education forms are of many types. From enrolment forms that welcome new student
 
 **B. Employment Forms**
 
-Job applications, HR paperwork, and employee feedback – employment forms are the silent architects of the professional world. They help in [optimising the hiring processes](/blog/how-online-forms-simplify-employee-onboarding-for-hr/), document essential details, and contribute to the overall efficiency of [human resources management](/blog/6-essential-online-forms-for-hr-professionals/).
+Job applications, HR paperwork, and employee feedback – employment forms are the silent architects of the professional world. They help in [optimising the hiring processes](/blog/how-online-forms-simplify-employee-onboarding-for-hr/), document essential details, and contribute to the overall efficiency of human resources management.
 
 **C. Evaluation Forms**
 

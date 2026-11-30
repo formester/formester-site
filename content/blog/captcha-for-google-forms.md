@@ -121,7 +121,6 @@ publishedAt: "2026-08-29T00:00:00.000Z"
 
 <ul>
 <li><a href="https://formester.com/blog/what-is-web-form-spam-and-how-to-prevent-it/"><strong>What web form spam is and how to prevent it</strong></a> - the attack patterns behind the junk entries.</li>
-<li><a href="https://formester.com/blog/how-to-build-spam-free-contact-forms-for-your-website/"><strong>Build a spam-free contact form</strong></a> - the same problem on your own site.</li>
 <li><a href="https://formester.com/blog/how-to-make-anonymous-google-form-or-survey/"><strong>Make an anonymous Google Form</strong></a> - the setting the sign-in workaround costs you.</li>
 <li><a href="https://formester.com/blog/google-forms-webhooks/"><strong>Google Forms webhooks</strong></a> - pushing responses out once you trust what is coming in.</li>
 </ul>

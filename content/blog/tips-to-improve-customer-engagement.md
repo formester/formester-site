@@ -60,7 +60,7 @@ Acting on those moments strengthens your customer relationships and drives bigge
 Pick one tactic that fits your next campaign, test it this week, and see how it moves you closer to building an effective customer engagement strategy that drives results.
 
 ### 1. Help Customers Self-Discover With Personalized Quiz Paths
-**[Quizzes](/blog/why-do-you-need-online-quizzes-for-your-website/)** help your customers self-discover what they truly need. Instead of guessing or clicking around, users answer a few questions and instantly get tailored results.
+**Quizzes** help your customers self-discover what they truly need. Instead of guessing or clicking around, users answer a few questions and instantly get tailored results.
 
 With this, you keep the customer engaged while **getting valuable customer insights you can use to personalize interactions going forward.** It is a simple way to meet customer expectations without making them do the work.
 
@@ -259,7 +259,7 @@ To build a robust customer engagement strategy, the first few steps should set t
 
 - **Create onboarding paths based on role**, industry, or use case.
 
-- **Use **[customer surveys](/blog/how-to-get-more-entries-on-online-surveys/)** at signup** to ask about goals, experience level, or preferred features.
+- **Use **customer surveys** at signup** to ask about goals, experience level, or preferred features.
 
 - **Show only what matters.** Skip the clutter and focus on features they will actually use.
 

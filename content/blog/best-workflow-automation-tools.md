@@ -85,7 +85,7 @@ publishedAt: "2024-06-27T07:03:54.492Z"
 <li>an email from your own domain; or</li>
 <li>a webhook to any API.</li>
 </ul>
-<p>Every answer from the form is ready to use in any step, so you don't have to map fields by hand. If a request needs sign-off, add an Approval step, or read the guide to <a href="/blog/how-to-create-employee-time-sheets-and-automate-approvals/">automating timesheet approvals</a>. If the workflow should end with a contract, invoice, or certificate, <a href="/features/document-generation/">document generation</a> turns each submission into a PDF, and the <a href="/blog/best-document-generation-software/">best document generation software</a> guide compares the other options.</p>
+<p>Every answer from the form is ready to use in any step, so you don't have to map fields by hand. If a request needs sign-off, add an Approval step. If the workflow should end with a contract, invoice, or certificate, <a href="/features/document-generation/">document generation</a> turns each submission into a PDF, and the <a href="/blog/best-document-generation-software/">best document generation software</a> guide compares the other options.</p>
 
 <p>You can test a workflow on one of your 10 latest submissions before it goes live. After that, every run shows up in the run history, and you can rerun only the steps that failed. For example, a form abandonment workflow can wait an hour after someone stops filling out your form, then email them a link to finish, if they already typed their email. That pairs well with <a href="/features/form-abandonment-recovery/">form abandonment recovery</a>.</p>
 

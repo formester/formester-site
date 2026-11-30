@@ -125,7 +125,7 @@ You then type the amount and pick the date. Our <a href="/blog/google-form-auto-
 <li><strong>Collect email addresses</strong> records who logged each expense. Turning it on adds an Email Address column to the Sheet, so check your Summary formulas afterwards. Leave it off for a household tracker where that does not matter.</li>
 <li><strong>Allow response editing</strong> lets people fix their own typo later through the link on their confirmation page.</li>
 </ul>
-<p>Share the linked Sheet with anyone who should see the totals. For a personal or household tracker, the linked Sheet is the shared view and the form is only the entry point. For a Google Form expense report at work, where each claim needs a manager's approval and a reimbursement record, see our post on <a href="/blog/automate-expense-reimbursement-with-forms/">automating expense reimbursement with forms</a>.</p>
+<p>Share the linked Sheet with anyone who should see the totals. For a personal or household tracker, the linked Sheet is the shared view and the form is only the entry point. For a Google Form expense report at work, where each claim needs a manager's approval and a reimbursement record, use a form with an approval step instead of a shared Sheet.</p>
 
 <h2 id="limits">What Google Forms cannot do as an expense tracker</h2>
 
@@ -156,7 +156,6 @@ You then type the amount and pick the date. Our <a href="/blog/google-form-auto-
 <li><a href="/blog/how-to-link-google-sheets-to-google-forms/">Link Google Sheets to Google Forms</a>, including linking to a sheet you already use.</li>
 <li><a href="/blog/google-form-auto-filler/">Google Form auto filler</a>, for the pre-filled links behind the one-tap shortcut.</li>
 <li><a href="/blog/how-to-make-pie-charts-in-google-forms/">Make a pie chart in Google Forms</a>, for the spending chart.</li>
-<li><a href="/blog/automate-expense-reimbursement-with-forms/">Automate expense reimbursement with forms</a>, for the team version with approvals.</li>
 </ul>
 
 <section class="faq">
