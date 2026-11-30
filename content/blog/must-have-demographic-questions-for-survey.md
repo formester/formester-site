@@ -880,13 +880,6 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <span class="fmstr-cmp-demo-rel__arrow">Read</span>
 </a>
 
-<a class="fmstr-cmp-demo-rel__card" href="https://formester.com/blog/how-to-make-a-user-research-survey/">
-<span class="fmstr-cmp-demo-rel__chip">Blog</span>
-<h3 class="fmstr-cmp-demo-rel__title">How to make a user research survey</h3>
-<p class="fmstr-cmp-demo-rel__body">Pair demographic questions with behavioural ones to segment real users, not just personas.</p>
-<span class="fmstr-cmp-demo-rel__arrow">Read</span>
-</a>
-
 <a class="fmstr-cmp-demo-rel__card" href="https://formester.com/blog/how-to-make-a-net-promoter-score-survey/">
 <span class="fmstr-cmp-demo-rel__chip">Blog</span>
 <h3 class="fmstr-cmp-demo-rel__title">Build a Net Promoter Score survey</h3>

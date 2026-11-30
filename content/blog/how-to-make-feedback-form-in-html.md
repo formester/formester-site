@@ -1249,12 +1249,6 @@ text-decoration: none !important; color: inherit !important; transition: all .15
 <span class="fmstr-cmp-ffh-rel__arrow" aria-hidden="true">&rarr;</span>
 </a>
 
-<a class="fmstr-cmp-ffh-rel__card" href="https://formester.com/blog/how-to-build-spam-free-contact-forms-for-your-website/">
-<div class="fmstr-cmp-ffh-rel__icon" aria-hidden="true">&#129302;</div>
-<div class="fmstr-cmp-ffh-rel__text"><h4>Build spam-free contact forms</h4><small>Stop bots before they hit your inbox</small></div>
-<span class="fmstr-cmp-ffh-rel__arrow" aria-hidden="true">&rarr;</span>
-</a>
-
 </div>
 </div>
 </section>

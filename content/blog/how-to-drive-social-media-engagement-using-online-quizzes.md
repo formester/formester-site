@@ -130,7 +130,7 @@ Now let's get you started with actualizing all these benefits, by discussing...
 
 * Develop quiz questions and content that are interesting, relevant, and related to your brand. Use a mix of fun, educational, and thought-provoking questions that eventually give you some insight into your customers' minds!
 * Ensure that your quiz aligns with your brand voice, tone, and values.
-* Consider incorporating multimedia elements such as images, videos, or audio to [make the quiz more engaging](/blog/tips-tricks-to-get-the-most-out-of-your-leads-on-formester/).
+* Consider incorporating multimedia elements such as images, videos, or audio to make the quiz more engaging.
 
 ### Step 5: Optimize for Multiple Devices
 

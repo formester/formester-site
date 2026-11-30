@@ -681,20 +681,6 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <span class="fmstr-cmp-tmpl-rel__arrow">Read</span>
 </a>
 
-<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/blog/how-visual-design-impacts-conversions/">
-<span class="fmstr-cmp-tmpl-rel__chip">Formester</span>
-<h3 class="fmstr-cmp-tmpl-rel__title">How Visual Design Impacts Conversions</h3>
-<p class="fmstr-cmp-tmpl-rel__body">Layout, color, and typography choices that move completion rates.</p>
-<span class="fmstr-cmp-tmpl-rel__arrow">Read</span>
-</a>
-
-<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/blog/increase-lead-conversions-with-lower-form-abadonment/">
-<span class="fmstr-cmp-tmpl-rel__chip">Formester</span>
-<h3 class="fmstr-cmp-tmpl-rel__title">Increase Lead Conversions With Lower Form Abandonment</h3>
-<p class="fmstr-cmp-tmpl-rel__body">The diagnostics behind dropped lead-capture flows, and the fixes.</p>
-<span class="fmstr-cmp-tmpl-rel__arrow">Read</span>
-</a>
-
 <a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/blog/what-is-conditional-logic-how-to-use-it/">
 <span class="fmstr-cmp-tmpl-rel__chip">Formester</span>
 <h3 class="fmstr-cmp-tmpl-rel__title">What is Conditional Logic and How to Use It</h3>

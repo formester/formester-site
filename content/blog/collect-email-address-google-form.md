@@ -173,7 +173,6 @@ publishedAt: "2026-08-26T05:25:30.352Z"
 <p>More on getting clean, usable data out of a form.</p>
 
 <ul>
-<li><a href="https://formester.com/blog/how-to-build-spam-free-contact-forms-for-your-website/"><strong>How to build spam-free contact forms</strong></a> - keeping bots and throwaway addresses out of a public form.</li>
 <li><a href="https://formester.com/blog/google-forms-tips-and-tricks/"><strong>Google Forms tips and tricks</strong></a> - settings worth knowing beyond the response section.</li>
 <li><a href="https://formester.com/templates/mailing-list-contact-form-6536/"><strong>Mailing list contact form template</strong></a> - a signup form with consent wording already in place.</li>
 <li><a href="https://formester.com/blog/why-formester-is-the-best-google-forms-alternative/"><strong>Why teams move off Google Forms</strong></a> - an honest look at where it stops being the right tool.</li>

@@ -911,13 +911,6 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <span class="fmstr-cmp-oaf-rel__arrow">Read</span>
 </a>
 
-<a class="fmstr-cmp-oaf-rel__card" href="https://formester.com/blog/how-to-automate-screening-with-ai-job-application-forms/">
-<span class="fmstr-cmp-oaf-rel__chip">Blog</span>
-<h3 class="fmstr-cmp-oaf-rel__title">Automate screening with AI job application forms</h3>
-<p class="fmstr-cmp-oaf-rel__body">Layer AI on top of the build to score and shortlist before human review.</p>
-<span class="fmstr-cmp-oaf-rel__arrow">Read</span>
-</a>
-
 <a class="fmstr-cmp-oaf-rel__card" href="https://formester.com/pricing/">
 <span class="fmstr-cmp-oaf-rel__chip">Pricing</span>
 <h3 class="fmstr-cmp-oaf-rel__title">Pricing</h3>

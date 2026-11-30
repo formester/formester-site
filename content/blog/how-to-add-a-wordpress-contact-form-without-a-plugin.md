@@ -52,7 +52,7 @@ Take a moment to add your logo. This builds trust and makes your form look profe
 
 ### Step 3: Add AI Powered Spam Protection
 
-No one likes spam. Bots can send fake entries and fill your inbox with junk. To avoid this, Formester gives you **[AI powered spam protection](/blog/how-to-build-spam-free-contact-forms-for-your-website/)**.
+No one likes spam. Bots can send fake entries and fill your inbox with junk. To avoid this, Formester gives you **AI powered spam protection**.
 
 Turn on spam protection in the settings. Formester will check every submission before it reaches you. The form will stay open for real people and stay locked for unwanted bots.
 

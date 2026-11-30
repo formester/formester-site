@@ -76,7 +76,7 @@ After setup, it’s essential to test if everything works:
 ### Examples of Webhooks in Action
 
 **1. Send Form Responses to Slack**
-Want instant updates when someone submits a form? **[Use Formester’s Slack integration](/blog/slack-integration-with-formester-get-real-time-form-submission-notifications/)** to get real-time notifications.
+Want instant updates when someone submits a form? **[Use Formester’s Slack integration](https://help.formester.com/en/article/slack-integration-aierxk/)** to get real-time notifications.
 
 **2. Sync Data with Google Sheets**
 Add every form submission directly to a Google Sheet using Zapier. This keeps your data organized and easy to access.

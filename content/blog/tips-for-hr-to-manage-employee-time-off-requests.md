@@ -47,7 +47,7 @@ By implementing these guidelines, you can create a structured time-off request p
 
 ### Handling Overlapping Requests
 
-During popular vacation times or special events, multiple employees may request time off for the same period. Overlapping time-off requests are a [common challenge for HR teams](/blog/6-essential-online-forms-for-hr-professionals/). These conflicts can create tension among employees and affect the overall workplace camaraderie. To address the issue, establish clear policies for managing overlapping requests. Here are some key points to consider:
+During popular vacation times or special events, multiple employees may request time off for the same period. Overlapping time-off requests are a common challenge for HR teams. These conflicts can create tension among employees and affect the overall workplace camaraderie. To address the issue, establish clear policies for managing overlapping requests. Here are some key points to consider:
 
 ### Policies for Managing Time Off Scheduling Conflicts
 
