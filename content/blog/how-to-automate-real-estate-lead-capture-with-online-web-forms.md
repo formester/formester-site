@@ -61,7 +61,7 @@ Once confirmed, you can start using the form for generating leads. Whenever some
 ### Conclusion
 With this setup, you no longer have to waste time and effort manually entering lead details. Your CRM will always have up-to-date, qualified leads, allowing you to focus on closing deals.
 
-This automation ensures that no lead is lost or overlooked. It also speeds up your response time, which is crucial in real estate. The faster you follow up, the higher your chances of converting a lead into a client.
+This automation ensures that no lead is lost or overlooked. It also speeds up your response time, which is crucial in real estate. The faster you follow up, the higher your chances of converting a lead into a client. For showings, [open house follow-up emails](/workflow-templates/open-house-sign-in-follow-up/) thank each visitor for you.
 
 If you want to improve your **lead capture** and **increase conversion rates**, start using form builders like Formester today. The time you save on manual data entry can be better spent growing your business and serving your clients. Try this method and watch your lead management process become effortless!
 

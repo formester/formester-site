@@ -298,7 +298,7 @@ color: var(--c-fg-2); margin: 0;
 <span class="fmstr-cmp-gfo-steps__num" aria-hidden="true">5</span>
 <div class="fmstr-cmp-gfo-steps__main">
 <h3 class="fmstr-cmp-gfo-steps__title">Send the order confirmation manually, or via Apps Script</h3>
-<p class="fmstr-cmp-gfo-steps__body">Google Forms can send a generic "your response has been recorded" email, but it cannot include the order details or a payment link by default. The real fix is a Google Apps Script trigger on form submit that reads the row, formats the order summary, attaches a Stripe or PayPal payment link, and emails the customer. Without this, you are sending confirmations by hand.</p>
+<p class="fmstr-cmp-gfo-steps__body">Google Forms can send a generic "your response has been recorded" email, but it cannot include the order details or a payment link by default. The real fix is a Google Apps Script trigger on form submit that reads the row, formats the order summary, attaches a Stripe or PayPal payment link, and emails the customer. Without this, you are sending confirmations by hand. In Formester, an <a href="/workflow-templates/order-confirmation-and-review-request/">automatic order confirmation email</a> includes the order table and a PDF.</p>
 </div>
 </li>
 

@@ -80,9 +80,9 @@ publishedAt: "2026-08-20T05:15:24.875Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_13bcec91de.png" alt="Formester homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>Formester is the only tool here that covers the open house problem properly. Offline capture stores sign-ins locally on a phone or tablet and syncs them when the connection returns.</p>
+<p>Formester is the only tool here that covers the open house problem properly. Offline capture stores sign-ins locally on a phone or tablet and syncs them when the connection returns. An <a href="/workflow-templates/open-house-sign-in-follow-up/">open house follow-up workflow</a> emails each visitor and sends the agent every lead.</p>
 
-<p>Payments are on the free plan through Stripe and PayPal, so a $50 application fee or a holding deposit works without upgrading, and e-signatures cover the disclosure paperwork.</p>
+<p>Payments are on the free plan through Stripe and PayPal, so a $50 application fee or a holding deposit works without upgrading, and e-signatures cover the disclosure paperwork. A <a href="/workflow-templates/rental-application-review/">rental application review workflow</a> then checks the ID and payslips with AI and asks once for missing documents.</p>
 
 <p>Nothing is metered on any plan, which matters when a listing goes viral and 400 people sign in at one weekend open house.</p>
 
