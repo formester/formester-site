@@ -52,7 +52,7 @@ publishedAt: "2026-06-30T00:00:00.000Z"
 
 <h3>Direct deposit authorization</h3>
 
-<p>Bank routing and account number for paycheck deposit. Includes a voided check or bank letter as verification. Not legally required (you can pay by physical check), but most US employees expect direct deposit.</p>
+<p>Bank routing and account number for paycheck deposit. Includes a voided check or bank letter as verification. Not legally required (you can pay by physical check), but most US employees expect direct deposit. For later bank changes, a <a href="/workflow-templates/direct-deposit-authorization-approval/">direct deposit approval workflow</a> asks the employee to confirm before payroll approves it.</p>
 
 <h3>Emergency contact form</h3>
 

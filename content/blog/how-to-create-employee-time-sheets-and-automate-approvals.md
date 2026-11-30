@@ -133,7 +133,7 @@ Open the results section after submission. All timesheets appear in a single das
 
 ### Sending timesheets for approval
 
-If something looks off, mark it for review. Send selected submissions to managers for approval. You can also **[invite HR or finance teams into Formester](/features/collaborative-forms/)** and give them review access.
+If something looks off, mark it for review. Send selected submissions to managers for approval. You can also **[invite HR or finance teams into Formester](/features/collaborative-forms/)** and give them review access. To skip the manual step, use a [timesheet approval workflow](/workflow-templates/timesheet-approval-with-change-requests/) where managers approve, reject or send a timesheet back for changes.
 
 ### Preparing for the next week
 

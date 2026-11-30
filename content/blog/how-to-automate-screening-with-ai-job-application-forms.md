@@ -96,7 +96,7 @@ You can also set filters such as match score greater than a certain number to sp
 
 **Hiring does not have to be slow or manual.** AI job application forms help you screen candidates in minutes instead of hours.
 
-By using job application forms with **[AI workflows](/features/workflows/) in Formester**, you save time, avoid complex ATS tools, and focus on choosing the right candidates.
+By using job application forms with **[AI workflows](/features/workflows/) in Formester**, you save time, avoid complex ATS tools, and focus on choosing the right candidates. After scoring, a [job application review workflow](/workflow-templates/job-application-review/) lets the recruiter shortlist or reject, then emails the candidate.
 
 If you want faster and smarter hiring, AI powered job application forms are a simple and powerful solution.
 
