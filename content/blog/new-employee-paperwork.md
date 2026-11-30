@@ -129,6 +129,8 @@ publishedAt: "2026-06-30T00:00:00.000Z"
 
 <p>If you do not already have a structured pre-boarding flow, see our companion guide on the <a href="/blog/employee-onboarding-process/">employee onboarding process</a> for the 7-stage framework.</p>
 
+<p>When HR registers a new employee, a <a href="/workflow-templates/new-hire-form-onboarding-checklists/">new hire onboarding workflow</a> sends IT a setup checklist and asks the manager for a first-week plan.</p>
+
 <h2>Going digital: e-signature and storage</h2>
 
 <p>Three principles for moving paperwork off paper:</p>
