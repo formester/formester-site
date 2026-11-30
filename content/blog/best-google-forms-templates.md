@@ -85,6 +85,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Quantity times price calculates on the form, so the total is never typed by hand</li>
 <li>Payment taken inline with Stripe, PayPal or Authorize.Net, on the free plan</li>
 <li>A Product Catalogue element with per-item stock, so you stop selling what has run out</li>
+<li>An <a href="/workflow-templates/order-confirmation-and-review-request/">order confirmation workflow</a> emails the buyer the order and asks for a review a week later</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/product-order-form-33229/">Try this template for free</a></p>
 </div>
@@ -100,6 +101,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>CV uploads sit outside your Drive quota, with a 100MB allowance on the free plan</li>
 <li>Conditional logic branches questions by role, so a developer is never asked about a driving licence (Personal plan)</li>
 <li>Partial submissions capture candidates who abandon halfway</li>
+<li>A <a href="/workflow-templates/job-application-review/">job application review workflow</a> sends each applicant to the recruiter to shortlist or reject</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/job-application-form-699/">Try this template for free</a></p>
 </div>
@@ -115,6 +117,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Email notifications send each request straight to the approver</li>
 <li>The requester gets an automatic confirmation, so nobody has to ask whether it arrived</li>
 <li>Submissions can be starred and filtered, so open requests stay visible</li>
+<li>A <a href="/workflow-templates/leave-request-approval/">leave approval workflow</a> sends each request to the manager and emails the decision back</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/time-off-request-form-2780/">Try this template for free</a></p>
 </div>
