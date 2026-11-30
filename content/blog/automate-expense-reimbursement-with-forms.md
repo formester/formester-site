@@ -118,7 +118,7 @@ Manager review is the first approval stage in the workflow. This is wow the auto
 
 - Go back to Make, add Gmail or Slack as a new app, and configure the notification to managers. Add recipients as needed.
 
-To allow managers to approve, invite them as **[team members in Formester](/features/collaborative-forms/)**: go to **Teams → Send Invite**. Managers can now access the organization and approve submissions. This will make sure that the manager approval process is fast, traceable, and fully automated. You can also start from an [expense approval workflow](/workflow-templates/expense-reimbursement-approval/) that sends claims to the manager, and larger ones to finance.
+To allow managers to approve, invite them as **[team members in Formester](/features/collaborative-forms/)**: go to **Teams → Send Invite**. Managers can now access the organization and approve submissions. This will make sure that the manager approval process is fast, traceable, and fully automated.
 
 ### Finance Team Approval
 

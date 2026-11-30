@@ -39,7 +39,7 @@ When integrated with an <a href="https://recruitcrm.io/blogs/what-is-applicant-t
 
 Leave request forms play a crucial role in managing employee absences effectively. These forms bring in a level of organization and structure, ensuring that leave requests are handled consistently across the organization. There are various types of leaves, including annual, sick, maternity, or paternity leave. Each type serves a specific purpose and requires different approval processes.
 
-Having [standardized leave forms helps HR professionals](/templates/time-off-request-form-2780/) categorize and process these requests efficiently. The approval process often involves the employee filling out the necessary details in the form and submitting it to their immediate supervisor or the HR department. Once received, the request is reviewed and approved based on company policies and the nature of the leave. This approach ensures that the correct approvals are obtained and the employee's absence is appropriately managed. A [leave request approval](/workflow-templates/leave-request-approval/) workflow sends each request to the manager and emails the decision.
+Having [standardized leave forms helps HR professionals](/templates/time-off-request-form-2780/) categorize and process these requests efficiently. The approval process often involves the employee filling out the necessary details in the form and submitting it to their immediate supervisor or the HR department. Once received, the request is reviewed and approved based on company policies and the nature of the leave. This approach ensures that the correct approvals are obtained and the employee's absence is appropriately managed.
 
 <iframe
   width="100%"
@@ -65,7 +65,7 @@ It helps in conducting exit interviews and understanding the circumstances surro
 
 Accidents can happen in any workplace, making accident report forms a critical tool in maintaining workplace safety and ensuring compliance with safety regulations. These forms [document the details of accidents, injuries, or near misses](/templates/incident-report-form-2783/) that occur within the workplace. The information to be included in an accident report form usually comprises details about the incident, including the date, time, and location.
 
-Additionally, it should capture the individuals involved and any witnesses, a description of the incident, injuries sustained, immediate actions taken, and recommendations to prevent future occurrences. By accurately documenting workplace incidents through accident report forms, organizations can analyze patterns, identify safety hazards, and implement preventive measures. This proactive approach is essential for maintaining a safe work environment and complying with legal requirements. You can also set up [incident report alerts](/workflow-templates/incident-report-alert/) that text a supervisor when a report is serious.
+Additionally, it should capture the individuals involved and any witnesses, a description of the incident, injuries sustained, immediate actions taken, and recommendations to prevent future occurrences. By accurately documenting workplace incidents through accident report forms, organizations can analyze patterns, identify safety hazards, and implement preventive measures. This proactive approach is essential for maintaining a safe work environment and complying with legal requirements.
 
 <iframe
   width="100%"
@@ -78,7 +78,7 @@ Additionally, it should capture the individuals involved and any witnesses, a de
 
 Self-evaluation forms benefit employees and the organization by promoting reflection, goal-setting, and open communication. Employees can showcase achievements, pinpoint strengths and areas for growth. This fosters self-awareness and [meaningful performance discussions](/templates/employee-self-evaluation-form-2779/). It aligns individual goals with larger objectives for organizations, enhancing productivity and satisfaction.
 
-Common sections in self-evaluation forms include goals achieved, strengths, areas for development, performance feedback, and future objectives. Criteria cover job-specific skills, teamwork, communication, adaptability, and contributions. A [performance review workflow](/workflow-templates/performance-review-self-review/) collects the self-review before the meeting and a signature after it.
+Common sections in self-evaluation forms include goals achieved, strengths, areas for development, performance feedback, and future objectives. Criteria cover job-specific skills, teamwork, communication, adaptability, and contributions.
 
 <iframe
   width="100%"

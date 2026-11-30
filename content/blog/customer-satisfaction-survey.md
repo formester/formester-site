@@ -115,7 +115,7 @@ Collecting feedback is only useful if you act on it. Review survey results to id
 
 - Communicate changes to your customers, showing that their opinions matter
 
-By regularly using surveys and acting on feedback, you create a cycle of improvement. This helps your business grow and builds customer loyalty. A [customer satisfaction survey follow-up](/workflow-templates/customer-satisfaction-survey-follow-up/) workflow alerts your team about low scores and asks happy customers for a review.
+By regularly using surveys and acting on feedback, you create a cycle of improvement. This helps your business grow and builds customer loyalty.
 
 
 ### Conclusion

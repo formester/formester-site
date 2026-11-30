@@ -52,7 +52,7 @@ publishedAt: "2026-06-30T02:24:10.000Z"
 
 <ul>
 <li>Send the welcome packet: company values, team introduction, what to expect in week 1.</li>
-<li>Complete the legal paperwork: I-9, W-4, direct deposit, benefits enrollment. <a href="/templates/categories/job-application-forms/">Use a structured new hire paperwork bundle</a> so the new hire signs everything in one session, not piecemeal. Payroll can also <a href="/workflow-templates/direct-deposit-authorization-approval/">confirm direct deposit details</a> with the employee before approving them.</li>
+<li>Complete the legal paperwork: I-9, W-4, direct deposit, benefits enrollment. <a href="/templates/categories/job-application-forms/">Use a structured new hire paperwork bundle</a> so the new hire signs everything in one session, not piecemeal.</li>
 <li>Ship the laptop, phone, badge, and physical access cards so they arrive 3 to 5 days before start.</li>
 <li>Provision accounts: email, Slack, project management, design tools, whatever they need on day 1.</li>
 <li>Send a personal welcome from the hiring manager 5 to 7 days before the start date. Includes the day 1 schedule, the first week's plan, and a name for "the person you can ask anything".</li>
