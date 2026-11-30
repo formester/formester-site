@@ -407,5 +407,5 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li><a href="https://formester.com/blog/how-to-link-google-sheets-to-google-forms/"><strong>Link a Google Form to a Google Sheet</strong></a> - send responses to a sheet and fix it when they stop arriving.</li>
 <li><a href="https://formester.com/blog/how-to-create-a-quiz-in-google-forms-the-only-guide-youll-need-in-2023/"><strong>Build a Google Forms quiz with scoring</strong></a> - answer keys, point values and releasing grades.</li>
 <li><a href="https://formester.com/ai-form-generator/"><strong>Generate a form from a prompt</strong></a> - describe the form you need instead of starting from a template.</li>
-<li><a href="https://formester.com/blog/why-formester-is-the-best-google-forms-alternative/"><strong>Why teams move off Google Forms</strong></a> - an honest look at where it stops being the right tool.</li>
+<li><a href="/google-forms-alternative/"><strong>Why teams move off Google Forms</strong></a> - an honest look at where it stops being the right tool.</li>
 </ul>

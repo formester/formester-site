@@ -859,7 +859,7 @@ text-decoration: none !important; color: inherit !important; transition: all .15
 <div class="fmstr-cmp-gfgs-rel__text"><h3>Enable access for Google Forms</h3><small>How-to blog</small></div>
 <span class="fmstr-cmp-gfgs-rel__arrow" aria-hidden="true">&rarr;</span>
 </a>
-<a class="fmstr-cmp-gfgs-rel__card" href="/blog/why-formester-is-the-best-google-forms-alternative/">
+<a class="fmstr-cmp-gfgs-rel__card" href="/google-forms-alternative/">
 <div class="fmstr-cmp-gfgs-rel__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l4-4 4 4M17 4v8M21 16l-4 4-4-4M7 20v-8"/></svg></div>
 <div class="fmstr-cmp-gfgs-rel__text"><h3>Google Forms alternative</h3><small>Formester vs Google Forms</small></div>
 <span class="fmstr-cmp-gfgs-rel__arrow" aria-hidden="true">&rarr;</span>
