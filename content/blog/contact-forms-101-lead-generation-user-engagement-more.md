@@ -249,7 +249,7 @@ Before we conclude, remember that creating a contact form is only half the battl
 
 From the basics of contact forms to their role as the friendly face of communication on websites, we've covered some ground. **These simple forms are like the "knock-knock" of the digital world, giving users an easy way to say hello.**
 
-But guess what? Contact forms are not just about saying hi; they're like [secret agents for generating leads](/blog/tips-tricks-to-get-the-most-out-of-your-leads-on-formester/). They help businesses catch those interested folks and turn them into loyal customers. Plus, the perks are not just one-sided – users get an easy way to ask questions and share their thoughts.
+But guess what? Contact forms are not just about saying hi; they're like [secret agents for generating leads](/blog/create-lead-capture-form-effectively/). They help businesses catch those interested folks and turn them into loyal customers. Plus, the perks are not just one-sided – users get an easy way to ask questions and share their thoughts.
 
 Moreover, we've also covered why they're the preferred communication method, and how to create them effortlessly using Formester. But there's more to the story.
 

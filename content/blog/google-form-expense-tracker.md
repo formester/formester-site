@@ -114,7 +114,7 @@ The icon opens the form directly.</li>
 <li>Click <strong>Get link</strong> and save it as a second home-screen icon.</li>
 </ol>
 You then type the amount and pick the date. Our <a href="/blog/google-form-auto-filler/">Google Form auto filler</a> post explains how pre-filled links work.</li>
-<li><strong>Stay signed in to Google on your phone.</strong> Google keeps a half-finished entry as a draft for 30 days when you are signed in, so an interrupted log is not lost. Our post on <a href="/blog/does-google-form-save-progress/">whether Google Forms saves progress</a> covers the conditions.</li>
+<li><strong>Stay signed in to Google on your phone.</strong> Google keeps a half-finished entry as a draft for 30 days when you are signed in, so an interrupted log is not lost.</li>
 </ul>
 <!-- IMAGE: phone screenshot of the form open, or the home screen showing the Expenses icon | ALT: The expense form open on a phone, with a home-screen icon for it visible -->
 

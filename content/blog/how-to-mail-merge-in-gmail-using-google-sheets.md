@@ -115,7 +115,7 @@ publishedAt: "2026-06-22T05:06:22.803Z"
 <li>Name it, for example Lead Follow-Up.</li>
 <li>Use AI to draft a subject line and body from the form responses, or write your own.</li>
 <li>Map the recipient email to the respondent's email field.</li>
-<li><a href="https://formester.com/blog/how-to-integrate-google-smtp-with-formester/">Connect your own SMTP</a>, including Gmail, so the email sends from your branded address.</li>
+<li><a href="https://help.formester.com/en/article/how-to-connect-gmail-outlook-or-smtp-to-send-form-emails-from-your-own-address-16op8zl/">Connect your own SMTP</a>, including Gmail, so the email sends from your branded address.</li>
 <li>Save and activate.</li>
 </ul>
 
