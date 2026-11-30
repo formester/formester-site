@@ -70,7 +70,7 @@ Every business wants loyal customers, but loyalty is hard to measure. Revenue nu
  NPS allows you to compare your performance against industry averages and your own historical NPS benchmarks. This helps you understand if you’re improving, staying the same, or falling behind.
 
 #### It drives action
- Beyond the score itself, NPS encourages follow-up. By asking customers why they gave a certain score, you gather useful information. This helps you improve your product, service, or customer support. Tracking customer feedback regularly helps ensure your product or service meets expectations.
+ Beyond the score itself, NPS encourages follow-up. By asking customers why they gave a certain score, you gather useful information. This helps you improve your product, service, or customer support. Tracking customer feedback regularly helps ensure your product or service meets expectations. An [NPS follow-up workflow](/workflow-templates/customer-satisfaction-survey-follow-up/) can contact detractors and promoters for you.
  
 In short, NPS is not just a vanity metric. It’s a tool that, when used consistently, can guide your entire customer experience strategy.
 
