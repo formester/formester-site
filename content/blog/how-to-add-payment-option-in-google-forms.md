@@ -165,6 +165,7 @@ publishedAt: "2026-06-05T02:14:37.000Z"
 
 <p>If the money matters more than staying on Google Forms, the cleaner answer is a form that takes payment natively. Formester adds a <a href="/features/online-payments/">payment element to any form</a>, connected to Stripe, PayPal or Authorize.net, so respondents pay as part of submitting rather than afterwards. The payment sits with the response, which removes the reconciliation step entirely.</p>
 <p>Checkout is PCI compliant and Formester adds no fees of its own on top of your gateway's standard processing rate. Payments work on the free plan. If you are building something closer to a shop, our guide to <a href="/blog/how-to-create-an-order-form-in-google-form/">order forms in Google Forms</a> covers the pricing side, and a ready-made template is a faster starting point than a blank builder.</p>
+<p>Once orders arrive, an <a href="/workflow-templates/order-confirmation-and-review-request/">order confirmation workflow</a> emails each buyer the order details as a PDF.</p>
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Take the payment on the form, not after it</p>
