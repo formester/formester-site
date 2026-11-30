@@ -76,6 +76,8 @@ publishedAt: "2026-08-20T05:15:01.954Z"
 
 <p>Formester covers the form half of intake without metering anything. Unlimited forms and unlimited responses come with the free plan, which suits a practice whose client flow is uneven.</p>
 
+<p>Once a client sends the form, a <a href="/workflow-templates/client-intake-form-onboarding/">client onboarding workflow</a> emails them a welcome and a questionnaire. If they don't answer in 3 days, it reminds them.</p>
+
 <p>E-signatures and payment collection are both included from free, so a single intake form can gather details, take a deposit and capture a signed agreement without another tool.</p>
 
 <p>Conditional logic arrives on Personal at $13 a month, and Business at $49 adds a custom domain with 25 seats for firms with several people handling intake.</p>
