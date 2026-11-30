@@ -3030,6 +3030,13 @@
                 </p>
                 <span class="fmstr-cmp-tvs-other-alts__link">Compare &rarr;</span>
               </a>
+              <a class="fmstr-cmp-tvs-other-alts__tile" href="https://formester.com/google-forms-alternative/">
+                <h3 class="fmstr-cmp-tvs-other-alts__name">Google Forms alternative</h3>
+                <p class="fmstr-cmp-tvs-other-alts__bestfor">
+                  Best for free internal Google Workspace use with Sheets as the destination.
+                </p>
+                <span class="fmstr-cmp-tvs-other-alts__link">Compare &rarr;</span>
+              </a>
               <a class="fmstr-cmp-tvs-other-alts__tile" href="https://formester.com/zoho-forms-alternative/">
                 <h3 class="fmstr-cmp-tvs-other-alts__name">Zoho Forms alternative</h3>
                 <p class="fmstr-cmp-tvs-other-alts__bestfor">
