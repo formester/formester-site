@@ -445,7 +445,7 @@ color: var(--c-fg-1);
 <div class="fmstr-cmp-tmpl-steps__head">
 <p class="fmstr-cmp-tmpl-steps__eyebrow">Method 1</p>
 <h2 class="fmstr-cmp-tmpl-steps__h2" id="fmstr-cmp-tmpl-steps-h2">Start from a free order form template (fastest)</h2>
-<p class="fmstr-cmp-tmpl-steps__intro">Templates are the fastest path for ~80% of order forms because the fields, payment connections, and confirmation emails are already wired. You're swapping product names and prices, not building. To ask for a review a week later too, add an <a href="/workflow-templates/order-confirmation-and-review-request/">order confirmation workflow</a>.</p>
+<p class="fmstr-cmp-tmpl-steps__intro">Templates are the fastest path for ~80% of order forms because the fields, payment connections, and confirmation emails are already wired. You're swapping product names and prices, not building. To ask for a review a week later too, start from the <a href="/workflow-templates/order-confirmation-and-review-request/">order confirmation workflow</a>. It comes with its own order form.</p>
 </div>
 <ol class="fmstr-cmp-tmpl-steps__list">
 
