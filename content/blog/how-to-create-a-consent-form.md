@@ -64,7 +64,7 @@ publishedAt: "2026-08-04T06:59:24.898Z"
 <li><strong>Medical or research (informed consent).</strong> Clinical trials, telehealth visits, IRB-supervised studies. Needs procedure description, risks, benefits, alternatives, voluntary-participation clause, withdrawal clause, contact for questions. Often co-signed by a witness.</li>
 <li><strong>Photo or video release.</strong> Event organisers, content teams, schools, marketing agencies. Needs scope (where the footage will appear), licence duration, exclusivity, compensation.</li>
 <li><strong>Marketing communications (GDPR).</strong> Needs separate, unticked opt-in checkboxes per channel (email, SMS, calls), a link to your privacy policy, and a stated lawful basis. One mega-checkbox covering everything is not valid consent under GDPR.</li>
-<li><strong>Minor consent (parental).</strong> School trips, youth sports, telehealth for minors, research with anyone under 18. Needs parent or guardian's signature, relationship to the minor, minor's name and date of birth, often a backup emergency contact.</li>
+<li><strong>Minor consent (parental).</strong> School trips, youth sports, telehealth for minors, research with anyone under 18. Needs parent or guardian's signature, relationship to the minor, minor's name and date of birth, often a backup emergency contact. For school trips, a <a href="/workflow-templates/permission-slip-reminders/">permission slip workflow</a> sends the slip and reminds the parent.</li>
 <li><strong>Employee handbook acknowledgement.</strong> New-hire onboarding and policy updates. Needs document version, signer's role, signature, date. HR teams typically retain these for the length of employment plus seven years.</li>
 </ul>
 

@@ -115,7 +115,7 @@ publishedAt: "2026-06-04T13:55:51.000Z"
 <li><strong>Cap a single slot:</strong> a full shift stays selectable until you edit the form by hand.</li>
 <li><strong>Run a waitlist:</strong> when the form closes, the next person gets the closed message and nothing else.</li>
 <li><strong>Show places left:</strong> the form never displays a count. Only you see it, in the Responses tab.</li>
-<li><strong>Send a reminder:</strong> the confirmation copy goes out once, if you switched it on. Reminders are a job for the spreadsheet and your email.</li>
+<li><strong>Send a reminder:</strong> the confirmation copy goes out once, if you switched it on. Reminders are a job for the spreadsheet and your email. Formester has a <a href="/workflow-templates/sign-up-sheet-shift-reminders/">sign up sheet with shift reminders</a> that texts volunteers on the day.</li>
 <li><strong>Let people change their slot:</strong> only if you turn on Allow response editing, and then only from the confirmation link they kept.</li>
 </ul>
 
