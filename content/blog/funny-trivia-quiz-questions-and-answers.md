@@ -529,7 +529,7 @@ font-size: 14.5px; color: var(--c-fg-3) !important; line-height: 1.6;
 <li><strong>What&rsquo;s the most-streamed Christmas song on Spotify every December?</strong> <em>&ldquo;All I Want for Christmas Is You&rdquo; by Mariah Carey.</em></li>
 <li><strong>In which country was eggnog&rsquo;s medieval ancestor &ldquo;posset&rdquo; first popularised?</strong> <em>England.</em></li>
 </ol>
-<div class="fmstr-cmp-ftq-var__cta-line">For a Christmas party, pair this with the <a href="https://formester.com/templates/christmas-party-signup-sheet-31851/">Christmas Party Signup Sheet</a> and the <a href="https://formester.com/templates/ultimate-christmas-quiz-46200/">Ultimate Christmas Quiz template</a>.</div>
+<div class="fmstr-cmp-ftq-var__cta-line">For a Christmas party, pair this with the <a href="https://formester.com/templates/christmas-party-signup-sheet-31851/">Christmas Party Signup Sheet</a> and the <a href="https://formester.com/templates/funny-trivia-quiz-14818/">Funny Trivia Quiz template</a>.</div>
 </article>
 
 </div>
