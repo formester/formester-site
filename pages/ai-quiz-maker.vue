@@ -844,7 +844,7 @@
 
                 <a
                   class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/ideal-career-quiz-how-do-i-find-my-right-career-2221/"
+                  href="https://formester.com/templates/career-suitability-assessment-46210/"
                 >
                   <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
                     <svg
@@ -861,7 +861,7 @@
                       <path d="M8 8h8M8 12h8M8 16h5"></path>
                     </svg>
                   </span>
-                  <span class="fmstr-cmp-start-from-template__title">Ideal Career Quiz</span>
+                  <span class="fmstr-cmp-start-from-template__title">Career Suitability Assessment</span>
                   <svg
                     class="fmstr-cmp-start-from-template__arrow"
                     width="16"
