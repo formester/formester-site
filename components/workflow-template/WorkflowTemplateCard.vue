@@ -10,7 +10,7 @@
       <WorkflowStepIcons :step-types="template.stepTypes" />
     </template>
     <template v-if="template.categories.length" #tags>
-      <WorkflowCategoryTags :categories="template.categories" />
+      <WorkflowCategoryTags :categories="template.categories" :max-tags="2" />
     </template>
   </TemplateCard>
 </template>

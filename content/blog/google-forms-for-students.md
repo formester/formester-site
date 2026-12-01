@@ -68,7 +68,7 @@ publishedAt: "2026-09-10T00:00:00.000Z"
 
 <p>Field trip permission, emergency contacts, photo consent and start-of-year information can all use the same basic setup: the student's name, a Checkboxes question for the consents, and a Short answer question for the parent's name as a signature line.</p>
 
-<p><strong>Setting:</strong> Turn on Allow response editing so a parent can correct a phone number later. Set Collect email addresses to Responder input so the confirmation has an address to go to. A typed name is not an e-signature, so check what your school accepts.</p>
+<p><strong>Setting:</strong> Turn on Allow response editing so a parent can correct a phone number later. Set Collect email addresses to Responder input so the confirmation has an address to go to. A typed name is not an e-signature, so check what your school accepts. If slips come back late, <a href="/workflow-templates/permission-slip-reminders/">permission slip reminders</a> can email parents for you.</p>
 
 <h3>6. Homework and project hand-in</h3>
 

@@ -153,6 +153,8 @@ The AI runs on Google Gemini (named in our [DPA](/dpa/)), so the question qualit
 
 Auto-grading is per-question with weighted points and an option for negative marking. The Thank You page can show each respondent their score via a `@score` variable, or hide it for admin-only review. 
 
+To grade free-text answers too, start from the [AI grading workflow template](/workflow-templates/ai-grading-of-tests-and-assessments/).
+
 Quiz timers run on the whole test, you can lock to one response per user by email or IP, and you can hide the form behind a password.
 
 Where Formester separates from the rest of this list: AI translation across [180+ languages](https://formester.com/ai-powered-multilingual-forms/), full branding via the [branding kit](/features/branding-kit/) (logo, colors, fonts, custom domain), CSV and per-respondent PDF export, and a [REST API + MCP server](https://docs.formester.com/formester-mcp-server.html) for piping submissions into your stack. Native integrations cover HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Zapier, and webhooks.

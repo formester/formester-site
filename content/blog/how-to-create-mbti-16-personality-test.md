@@ -233,7 +233,7 @@ color: var(--c-fg-2); margin: 0 !important;
 <span class="fmstr-cmp-tmpl-steps__num" aria-hidden="true">5</span>
 <div class="fmstr-cmp-tmpl-steps__main">
 <h3 class="fmstr-cmp-tmpl-steps__title">Add lead capture and publish</h3>
-<p class="fmstr-cmp-tmpl-steps__body">Add an email-gate before showing the result, or after. Visitors take the test, give their email to see their archetype. You build a segmented email list tagged with personality type.</p>
+<p class="fmstr-cmp-tmpl-steps__body">Add an email-gate before showing the result, or after. Visitors take the test, give their email to see their archetype. You build a segmented email list tagged with personality type. You can also email the result. The <a href="/workflow-templates/scored-quiz-ai-results/">scored quiz workflow</a> comes with a leadership style quiz, where AI counts the answers and emails each person their style, two strengths and one tip. It has four styles, not 16 types, so use it as a starting point.</p>
 </div>
 </li>
 

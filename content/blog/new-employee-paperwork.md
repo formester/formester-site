@@ -52,7 +52,7 @@ publishedAt: "2026-06-30T00:00:00.000Z"
 
 <h3>Direct deposit authorization</h3>
 
-<p>Bank routing and account number for paycheck deposit. Includes a voided check or bank letter as verification. Not legally required (you can pay by physical check), but most US employees expect direct deposit.</p>
+<p>Bank routing and account number for paycheck deposit. Includes a voided check or bank letter as verification. Not legally required (you can pay by physical check), but most US employees expect direct deposit. For later bank changes, a <a href="/workflow-templates/direct-deposit-authorization-approval/">direct deposit approval workflow</a> asks the employee to confirm before payroll approves it.</p>
 
 <h3>Emergency contact form</h3>
 
@@ -127,6 +127,8 @@ publishedAt: "2026-06-30T00:00:00.000Z"
 
 <p>The companies that do onboarding well send the new hire a pre-boarding packet 1 to 2 weeks before start. Direct deposit, W-4, state withholding, emergency contact, handbook acknowledgement, and benefits enrollment can all be done before day 1. Day 1 is just the I-9 Section 1 + 2 verification and any role-specific forms.</p>
 
+
+<p>When HR registers a new employee, a <a href="/workflow-templates/new-hire-form-onboarding-checklists/">new hire onboarding workflow</a> sends IT a setup checklist and asks the manager for a first-week plan.</p>
 
 <h2>Going digital: e-signature and storage</h2>
 

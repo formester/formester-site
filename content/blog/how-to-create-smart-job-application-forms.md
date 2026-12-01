@@ -98,7 +98,7 @@ Now that your form is built and scored, let’s test it out.
 ### Summary
 With **smart forms** and **conditional logic**, you can make your hiring process faster and easier. No more sifting through endless applications—rank applicants based on their experience, skills, and preferences with ease. 
 
-With Formester's powerful features, you can **[automate your hiring workflow](/integrations/)** and focus on top candidates right away, all without extra work.
+With Formester's powerful features, you can **[automate your hiring workflow](/workflow-templates/job-application-review/)** and focus on top candidates right away, all without extra work.
 
 Leverage the **[Drag-and-Drop interface](/features/drag-and-drop-form-builder/)** for quick form creation without coding. Simply drag fields where you need them, and build a fully customizable form in minutes. 
 

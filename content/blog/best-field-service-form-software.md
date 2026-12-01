@@ -319,6 +319,7 @@ min-width: 145px;
 <li>1GB per file on Personal, 50GB total on Business</li>
 <li>AI form generator + conditional logic</li>
 <li>GDPR / UK GDPR / CCPA compliant</li>
+<li>Workflow templates, such as a <a href="/workflow-templates/work-order-template-job-card/">work order with job card</a> and a <a href="/workflow-templates/pre-start-safety-check/">pre-start safety checklist</a> that texts the supervisor when a check fails</li>
 </ul>
 </div>
 </div>

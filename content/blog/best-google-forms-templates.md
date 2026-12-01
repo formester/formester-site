@@ -85,6 +85,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Quantity times price calculates on the form, so the total is never typed by hand</li>
 <li>Payment taken inline with Stripe, PayPal or Authorize.Net, on the free plan</li>
 <li>A Product Catalogue element with per-item stock, so you stop selling what has run out</li>
+<li>An <a href="/workflow-templates/order-confirmation-and-review-request/">order confirmation workflow</a>, with its own order form, emails the buyer the order and asks for a review a week later</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/product-order-form-33229/">Try this template for free</a></p>
 </div>
@@ -100,6 +101,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>CV uploads sit outside your Drive quota, with a 100MB allowance on the free plan</li>
 <li>Conditional logic branches questions by role, so a developer is never asked about a driving licence (Personal plan)</li>
 <li>Partial submissions capture candidates who abandon halfway</li>
+<li>A <a href="/workflow-templates/job-application-review/">job application review workflow</a>, with its own application form, sends each applicant to the recruiter to shortlist or reject</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/job-application-form-699/">Try this template for free</a></p>
 </div>
@@ -115,6 +117,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Email notifications send each request straight to the approver</li>
 <li>The requester gets an automatic confirmation, so nobody has to ask whether it arrived</li>
 <li>Submissions can be starred and filtered, so open requests stay visible</li>
+<li>A <a href="/workflow-templates/leave-request-approval/">leave approval workflow</a>, with its own request form, sends each request to the manager and emails the decision back</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/time-off-request-form-2780/">Try this template for free</a></p>
 </div>
@@ -130,6 +133,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Conditional logic routes urgent tickets down a different notification path (Personal plan)</li>
 <li>Native Slack and HubSpot integrations push new tickets where the team already works</li>
 <li>Webhooks fire on submission created, updated and deleted</li>
+<li>A <a href="/workflow-templates/change-order-approval-workflow/">change request approval workflow</a>, with its own change request form, asks the project manager and then the project owner to approve or reject each change</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/change-request-form-23801/">Try this template for free</a></p>
 </div>
@@ -145,6 +149,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Summary analytics for scale, star and ranking fields, with per-question breakdowns</li>
 <li>Completion rate and time spent, so you can tell whether the survey is too long</li>
 <li>Anonymous submissions stay anonymous and still get counted</li>
+<li>For hotels, restaurants and shops, a <a href="/workflow-templates/negative-feedback-alert/">negative feedback alert</a>, with its own guest survey, emails the manager when AI spots an unhappy guest</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/customer-feedback-form-31840/">Try this template for free</a></p>
 </div>
@@ -161,6 +166,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Email verification sends a one-time code, so only a working inbox gets through</li>
 <li>Native Google Sheets and HubSpot integrations write the contact straight into your list</li>
 <li>reCAPTCHA and spam marking keep junk out of the sheet</li>
+<li>An <a href="/workflow-templates/form-spam-filter-ai/">AI spam filter workflow</a>, with its own contact form, reads each message and keeps spam out of your team's inbox</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/contact-form-template-1660/">Try this template for free</a></p>
 </div>
@@ -176,6 +182,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>A slot picker with Calendly sync, so a taken slot stops being offered</li>
 <li>Conditional logic can hide the picker until someone qualifies (Personal plan)</li>
 <li>An optional deposit through Stripe or PayPal to cut no-shows</li>
+<li>An <a href="/workflow-templates/appointment-reminders-and-follow-up/">appointment reminder workflow</a>, with its own request form, confirms each booking, texts the client on the day and asks for feedback after</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/appointment-request-form-13454/">Try this template for free</a></p>
 </div>
@@ -191,6 +198,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Form Limiter caps total responses and shuts the form the moment the cap is hit</li>
 <li>Open and close dates, so the RSVP window manages itself</li>
 <li>Guests get an automatic confirmation back</li>
+<li>The day after a workshop, a <a href="/workflow-templates/survey-reminder-email-event-feedback/">survey reminder workflow</a> with its own registration form emails attendees a feedback form, then reminds anyone who hasn't answered</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/rsvp-form-21586/">Try this template for free</a></p>
 </div>
@@ -221,6 +229,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Per-size stock caps, so a sold-out size stops being orderable</li>
 <li>Size and colour variants on one product instead of three separate questions</li>
 <li>Payment taken on the form with Stripe, PayPal or Authorize.Net</li>
+<li>A <a href="/workflow-templates/t-shirt-order-proof-approval/">proof approval workflow</a>, with its own t-shirt order form, gets a proof from your designer and starts production only once the customer approves it</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/apparel-order-form-32860/">Try this template for free</a></p>
 </div>
@@ -236,6 +245,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Ticket payment collected inline with Stripe, PayPal or Authorize.Net</li>
 <li>Form Limiter closes registration once you reach your seat count</li>
 <li>Attendees get a confirmation copy emailed on submit</li>
+<li>An <a href="/workflow-templates/event-registration-with-reminders/">event reminder workflow</a>, with its own registration form, emails each attendee a confirmation and a reminder with directions the day before</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/event-registration-form-1827/">Try this template for free</a></p>
 </div>
@@ -295,6 +305,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Anonymous submissions that do not store identity</li>
 <li>Duplicate control by IP, so repeats are blocked without asking anyone to sign in</li>
 <li>Summary analytics across every rating question</li>
+<li>A <a href="/workflow-templates/summarize-survey-responses-weekly/">weekly AI summary workflow</a> emails you the main themes in the past week's answers</li>
 </ul>
 <p><a class="btn" href="https://formester.com/templates/course-evaluation-form-25364/">Try this template for free</a></p>
 </div>

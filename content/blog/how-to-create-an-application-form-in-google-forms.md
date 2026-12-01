@@ -211,7 +211,7 @@ publishedAt: "2026-09-08T00:00:00.000Z"
 
 <p>Three other things carry weight on an application form. Every submission can be sent back to the applicant as a PDF of their own answers, which is the confirmation candidates keep. A native <a href="/features/electronic-signature/">signature field</a> records the signer's name, email and a timestamp, which matters when the application doubles as a declaration. And <a href="/features/conditional-logic/">conditional logic</a> means the questions change with the role someone picks, instead of every candidate reading every question.</p>
 
-<p>What Formester does not do is run an approval chain for you. Applications arrive by email notification and land in your dashboard or a connected Google Sheet, and the shortlisting is still yours to run.</p>
+<p>Formester can also run the approval step. The <a href="/workflow-templates/membership-application-approval/">membership approval workflow</a> asks your committee to approve or decline each application. For hiring, the <a href="/workflow-templates/job-application-review/">job application review workflow</a> asks the recruiter to shortlist or reject each candidate. Both come with their own application form.</p>
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">An application form that does not ask candidates to sign in</p>
