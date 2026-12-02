@@ -769,7 +769,7 @@
 
                 <a
                   class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/color-personality-quiz-46197/"
+                  href="https://formester.com/templates/leadership-style-quiz/"
                 >
                   <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
                     <svg
@@ -788,7 +788,7 @@
                       <circle cx="13.5" cy="19" r="2.5"></circle>
                     </svg>
                   </span>
-                  <span class="fmstr-cmp-start-from-template__title">Color Personality Quiz</span>
+                  <span class="fmstr-cmp-start-from-template__title">Leadership Style Quiz</span>
                   <svg
                     class="fmstr-cmp-start-from-template__arrow"
                     width="16"
@@ -844,7 +844,7 @@
 
                 <a
                   class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/spelling-bee-practice-test-46207/"
+                  href="https://formester.com/templates/career-suitability-assessment-46210/"
                 >
                   <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
                     <svg
@@ -861,7 +861,7 @@
                       <path d="M8 8h8M8 12h8M8 16h5"></path>
                     </svg>
                   </span>
-                  <span class="fmstr-cmp-start-from-template__title">Spelling Bee Practice Test</span>
+                  <span class="fmstr-cmp-start-from-template__title">Career Suitability Assessment</span>
                   <svg
                     class="fmstr-cmp-start-from-template__arrow"
                     width="16"

@@ -279,14 +279,14 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/160b1ebf29336b6f_14-assessment.jpg" alt="Google Forms Assessment template showing Name and Email fields above a Quiz Questions section" loading="lazy" style="width:100%;max-width:652px;height:auto;border-radius:10px;border:1px solid #d8dce3;box-shadow:0 1px 3px rgba(16,24,40,0.08);margin:18px 0;" /></p>
 <p><strong>Where it stops.</strong> Answer keys only work on six question types, so anything free-form still needs marking by hand.</p>
 <div class="better">
-<h5>Why Formester's Spelling Bee Practice Test is the better choice</h5>
-<p>The test teaches instead of only scoring.</p>
+<h5>Why Formester's Computer Skills Assessment is the better choice</h5>
+<p>Build a test that teaches instead of only scoring.</p>
 <ul>
-<li>Answer validation with instant feedback and explanations on wrong answers</li>
-<li>Pass or fail thresholds with weighted points per question</li>
-<li>The score can show on the thank-you page using the @score variable</li>
+<li>Add answer validation with instant feedback and explanations on wrong answers</li>
+<li>Set pass or fail thresholds with weighted points per question</li>
+<li>Show the score on the thank-you page using the @score variable</li>
 </ul>
-<p><a class="btn" href="https://formester.com/templates/spelling-bee-practice-test-46207/">Try this template for free</a></p>
+<p><a class="btn" href="https://formester.com/templates/computer-skills-assessment-46235/">Try this template for free</a></p>
 </div>
 
 <h4 id="worksheet">Worksheet</h4>
