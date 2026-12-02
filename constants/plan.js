@@ -43,7 +43,7 @@ export const personalMonthly = {
     'Everything in Free',
     'Remove all branding',
     'Conditional logic and rules',
-    'Redirect on completion',
+    'Unlimited Google Sheets',
     'Backend only forms',
     'Connect to GTM & GA4',
     'Add Meta tags for SEO',
@@ -82,7 +82,7 @@ export const personalYearly = {
       'Everything in Free',
       'Remove all branding',
       'Conditional logic and rules',
-      'Redirect on completion',
+      'Unlimited Google Sheets',
       'Backend only forms',
       'Connect to GTM & GA4',
       'Add Meta tags for SEO',
@@ -446,7 +446,7 @@ export const comparisonTableFeatures =
       {
         "name": "Embed Scripts",
         "description": "Add tracking or custom scripts inside the form",
-        "free": "Yes",
+        "free": "-",
         "pro": "Yes",
         "business": "Yes",
         "link": null
@@ -623,9 +623,9 @@ export const comparisonTableFeatures =
       {
         "name": "Submissions Control",
         "description": "View, filter, and sort responses in a table format",
-        "free": null,
-        "pro": null,
-        "business": null,
+        "free": "Yes",
+        "pro": "Yes",
+        "business": "Yes",
         "link": null
       },
       {
@@ -748,7 +748,7 @@ export const comparisonTableFeatures =
       {
         "name": "HubSpot",
         "description": "Send leads and responses to your HubSpot CRM",
-        "free": "Yes",
+        "free": "-",
         "pro": "Yes",
         "business": "Yes",
         "link": null
@@ -796,8 +796,8 @@ export const comparisonTableFeatures =
       {
         "name": "Salesforce",
         "description": "Sync form data directly to Salesforce CRM",
-        "free": "Yes",
-        "pro": "Yes",
+        "free": "-",
+        "pro": "-",
         "business": "Yes",
         "link": null
       },
