@@ -475,12 +475,12 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">Entry-paid monthly response cap</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">1,000 (Personal)</td>
+                      <td class="fmstr-cmp-jot-paid__cell--formester">Unlimited (Personal)</td>
                       <td>1,000 (Bronze)</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">Mid-tier monthly response cap</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">15,000 (Business)</td>
+                      <td class="fmstr-cmp-jot-paid__cell--formester">Unlimited (Business)</td>
                       <td>2,500 (Silver) / 10,000 (Gold)</td>
                     </tr>
                     <tr>

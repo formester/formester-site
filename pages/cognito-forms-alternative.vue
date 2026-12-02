@@ -1619,7 +1619,7 @@
                 <div class="fmstr-cmp-cfa-faqs__a">
                   Yes to both, which is why this page does not claim an AI gap. Cognito ships prompt-to-form generation
                   that also produces a workflow diagram, and a Cognito Forms MCP Connector for Claude and ChatGPT from
-                  the Pro plan upward. Formester's MCP server is on the Business plan.
+                  the Pro plan upward. Formester's MCP server works on every plan, Free included.
                 </div>
               </details>
               <details class="fmstr-cmp-cfa-faqs__item">
@@ -2033,7 +2033,7 @@ useJsonld([
             name: 'Does Cognito Forms have AI and an MCP server?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Yes to both, which is why this page does not claim an AI gap. Cognito ships prompt-to-form generation that also produces a workflow diagram, and a Cognito Forms MCP Connector for Claude and ChatGPT from the Pro plan upward. Formester's MCP server is on the Business plan.",
+              text: "Yes to both, which is why this page does not claim an AI gap. Cognito ships prompt-to-form generation that also produces a workflow diagram, and a Cognito Forms MCP Connector for Claude and ChatGPT from the Pro plan upward. Formester's MCP server works on every plan, Free included.",
               '@type': 'Answer',
             },
           },

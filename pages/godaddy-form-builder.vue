@@ -1355,7 +1355,7 @@ useJsonld([
           '@type': 'Organization',
         },
         description:
-          'Free Formester forms with conditional logic, native Stripe and PayPal payments, and 100MB uploads, embeddable on GoDaddy sites in under 2 minutes via the HTML section.',
+          'Free Formester forms with unlimited responses, native Stripe and PayPal payments, and 100MB uploads, embeddable on GoDaddy sites in under 2 minutes via the HTML section.',
         aggregateRating: {
           '@type': 'AggregateRating',
           bestRating: '5',
