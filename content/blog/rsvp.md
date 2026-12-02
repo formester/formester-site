@@ -52,7 +52,7 @@ Formester’s **[RSVP forms](/templates/categories/rsvp-forms/)** help you colle
 For internal events, team outings, or training sessions, HR teams use RSVP forms. These forms help teams get quick confirmations, plan logistics, and ensure everyone stays informed ahead of time.
 
 ### Wedding planners
-Knowing guest numbers early helps wedding planners manage seating, meals, and venue setups. **[Wedding RSVP forms](/templates/wedding-rsvp-form-21587/)** also help collect preferences like meals or song choices.
+Knowing guest numbers early helps wedding planners manage seating, meals, and venue setups. **[RSVP forms](/templates/rsvp-form-21586/)** also help collect preferences like meals or song choices.
 
 ### Teachers or schools
 Schools and teachers use RSVP forms for field trips, parent-teacher meetings, and workshops. It helps them stay informed and send reminders to parents on time.
