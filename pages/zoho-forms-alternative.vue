@@ -376,7 +376,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-free__attr">MCP server for AI agents</td>
-                      <td class="fmstr-cmp-zoh-free__cell--formester">Yes (Business)</td>
+                      <td class="fmstr-cmp-zoh-free__cell--formester">Yes (every plan)</td>
                       <td>No</td>
                     </tr>
                   </tbody>
@@ -572,7 +572,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-paid__attr">MCP server (Claude / ChatGPT / agents)</td>
-                      <td class="fmstr-cmp-zoh-paid__cell--formester">Yes (Business)</td>
+                      <td class="fmstr-cmp-zoh-paid__cell--formester">Yes (every plan)</td>
                       <td>No</td>
                     </tr>
                     <tr>

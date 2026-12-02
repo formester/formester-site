@@ -211,7 +211,7 @@
                     <tr>
                       <td class="fmstr-cmp-jot-glance__attr">REST API + MCP server</td>
                       <td class="fmstr-cmp-jot-glance__cell fmstr-cmp-jot-glance__cell--formester">
-                        REST + MCP (Business)
+                        REST (Business) + MCP (every plan)
                       </td>
                       <td class="fmstr-cmp-jot-glance__cell">REST + Enterprise APIs</td>
                       <td class="fmstr-cmp-jot-glance__verdict fmstr-cmp-jot-glance__verdict--wins-tied">
@@ -365,7 +365,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-free__attr">MCP server for AI agents</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Yes (Business)</td>
+                      <td class="fmstr-cmp-jot-free__cell--formester">Yes (every plan)</td>
                       <td>Yes (remote MCP at mcp.jotform.com)</td>
                     </tr>
                   </tbody>
@@ -550,7 +550,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">MCP server (Claude / ChatGPT / agents)</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Yes (Business)</td>
+                      <td class="fmstr-cmp-jot-paid__cell--formester">Yes (every plan)</td>
                       <td>Yes (remote MCP)</td>
                     </tr>
                     <tr>
