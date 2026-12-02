@@ -29,7 +29,7 @@
                 :key="`${fb?.name || 'fb'}-${plan?.name}`"
                 :value="plan?.name"
               >
-                {{ plan?.name }} - ${{ plan?.amount }}/mo
+                {{ plan?.name }} - {{ planPriceLabel(plan) }}
               </option>
             </select>
           </div>
@@ -84,7 +84,7 @@
               :key="`${fb?.name || 'fb'}-${plan?.name}`"
               :value="plan?.name"
             >
-              {{ plan?.name }} - ${{ plan?.amount }}/mo
+              {{ plan?.name }} - {{ planPriceLabel(plan) }}
             </option>
           </select>
         </div>
@@ -222,6 +222,15 @@ const groupedFeatures = computed(() => {
 })
 
 // Uniform plan-change handler (don’t depend on child’s custom event payload)
+/**
+ * Price shown next to a plan in the plan picker.
+ * @param {{ amount: number|null }} plan e.g. { name: 'Pro', amount: 24 }
+ * @returns {string} e.g. "$24/mo", or "Custom pricing" when the vendor lists no price
+ */
+function planPriceLabel(plan) {
+  return plan?.amount == null ? 'Custom pricing' : `$${plan.amount}/mo`
+}
+
 function onPlanChange(e) {
   const el = e && e.target
   const formBuilderId = el && el.getAttribute && el.getAttribute('data-formbuilder-id')
