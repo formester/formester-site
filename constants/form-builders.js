@@ -8843,7 +8843,7 @@ export const formBuilders = [
           },
           {
             "id": 10817,
-            "value": "10",
+            "value": "Unlimited",
             "feature": {
               "id": 43,
               "title": "No. of Forms",
@@ -8852,7 +8852,7 @@ export const formBuilders = [
           },
           {
             "id": 10811,
-            "value": "100/mo",
+            "value": "Unlimited",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -8924,7 +8924,7 @@ export const formBuilders = [
           },
           {
             "id": 10822,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 55,
               "title": "Save & Resume",
@@ -8951,7 +8951,7 @@ export const formBuilders = [
           },
           {
             "id": 10823,
-            "value": "<10",
+            "value": "Unlimited",
             "feature": {
               "id": 101,
               "title": "E-Signatures/Form",
@@ -9032,7 +9032,7 @@ export const formBuilders = [
           },
           {
             "id": 10832,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 105,
               "title": "Form Booking/Scheduling",
@@ -9059,7 +9059,7 @@ export const formBuilders = [
           },
           {
             "id": 10838,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 179,
               "title": "Multi-language Forms",
@@ -9356,7 +9356,7 @@ export const formBuilders = [
           },
           {
             "id": 10871,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 192,
               "title": "HubSpot Integration",
@@ -9563,7 +9563,7 @@ export const formBuilders = [
           },
           {
             "id": 10893,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 68,
               "title": "Meta Pixel Integration",
@@ -9644,7 +9644,7 @@ export const formBuilders = [
           },
           {
             "id": 10903,
-            "value": "No",
+            "value": "2/day",
             "feature": {
               "id": 215,
               "title": "AI-Generated Forms",
@@ -9716,7 +9716,7 @@ export const formBuilders = [
           },
           {
             "id": 10910,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 226,
               "title": "Email Verification",
@@ -9725,7 +9725,7 @@ export const formBuilders = [
           },
           {
             "id": 10912,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 221,
               "title": "Single sign-on (SSO Login)",
@@ -9788,7 +9788,7 @@ export const formBuilders = [
           },
           {
             "id": 10917,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 112,
               "title": "Priority support",
@@ -9804,7 +9804,7 @@ export const formBuilders = [
         "features": [
           {
             "id": 10487,
-            "value": "Unlimited",
+            "value": "1",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -9822,7 +9822,7 @@ export const formBuilders = [
           },
           {
             "id": 10488,
-            "value": "1,000/mo",
+            "value": "Unlimited",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -9840,7 +9840,7 @@ export const formBuilders = [
           },
           {
             "id": 10489,
-            "value": "-",
+            "value": "Unlimited",
             "feature": {
               "id": 174,
               "title": "Fields per form",
@@ -9894,7 +9894,7 @@ export const formBuilders = [
           },
           {
             "id": 10505,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 55,
               "title": "Save & Resume",
@@ -10002,7 +10002,7 @@ export const formBuilders = [
           },
           {
             "id": 10515,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 105,
               "title": "Form Booking/Scheduling",
@@ -10029,7 +10029,7 @@ export const formBuilders = [
           },
           {
             "id": 10507,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 179,
               "title": "Multi-language Forms",
@@ -10047,7 +10047,7 @@ export const formBuilders = [
           },
           {
             "id": 10523,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 50,
               "title": "Multi-User Collaboration",
@@ -10065,7 +10065,7 @@ export const formBuilders = [
           },
           {
             "id": 10514,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 181,
               "title": "Quiz With Countdown Timer",
@@ -10515,7 +10515,7 @@ export const formBuilders = [
           },
           {
             "id": 10565,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 65,
               "title": "Google Tag Manager Integration",
@@ -10524,7 +10524,7 @@ export const formBuilders = [
           },
           {
             "id": 10564,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 67,
               "title": "Google Analytics Integration",
@@ -10614,7 +10614,7 @@ export const formBuilders = [
           },
           {
             "id": 10575,
-            "value": "No",
+            "value": "10/day",
             "feature": {
               "id": 215,
               "title": "AI-Generated Forms",
@@ -10686,7 +10686,7 @@ export const formBuilders = [
           },
           {
             "id": 10584,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 226,
               "title": "Email Verification",
@@ -10695,7 +10695,7 @@ export const formBuilders = [
           },
           {
             "id": 10589,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 221,
               "title": "Single sign-on (SSO Login)",
@@ -10774,7 +10774,7 @@ export const formBuilders = [
         "features": [
           {
             "id": 10592,
-            "value": "Unlimited",
+            "value": "25",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -10792,7 +10792,7 @@ export const formBuilders = [
           },
           {
             "id": 10594,
-            "value": "15,000/mo",
+            "value": "Unlimited",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -10999,7 +10999,7 @@ export const formBuilders = [
           },
           {
             "id": 10619,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 179,
               "title": "Multi-language Forms",
@@ -11116,7 +11116,7 @@ export const formBuilders = [
           },
           {
             "id": 10634,
-            "value": "No",
+            "value": "CSS",
             "feature": {
               "id": 103,
               "title": "Custom HTML & CSS",
@@ -11305,7 +11305,7 @@ export const formBuilders = [
           },
           {
             "id": 10655,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 193,
               "title": "Salesforce Integration",
@@ -11314,7 +11314,7 @@ export const formBuilders = [
           },
           {
             "id": 10657,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 194,
               "title": "Pipedrive Integration",
@@ -11584,7 +11584,7 @@ export const formBuilders = [
           },
           {
             "id": 10681,
-            "value": "No",
+            "value": "50/day",
             "feature": {
               "id": 215,
               "title": "AI-Generated Forms",
@@ -11656,7 +11656,7 @@ export const formBuilders = [
           },
           {
             "id": 10700,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 226,
               "title": "Email Verification",
@@ -11728,7 +11728,7 @@ export const formBuilders = [
           },
           {
             "id": 10696,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 112,
               "title": "Priority support",
@@ -11969,7 +11969,7 @@ export const formBuilders = [
           },
           {
             "id": 10727,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 179,
               "title": "Multi-language Forms",
@@ -12086,7 +12086,7 @@ export const formBuilders = [
           },
           {
             "id": 10736,
-            "value": "No",
+            "value": "CSS",
             "feature": {
               "id": 103,
               "title": "Custom HTML & CSS",
@@ -12275,7 +12275,7 @@ export const formBuilders = [
           },
           {
             "id": 10756,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 193,
               "title": "Salesforce Integration",
@@ -12284,7 +12284,7 @@ export const formBuilders = [
           },
           {
             "id": 10757,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 194,
               "title": "Pipedrive Integration",
@@ -12554,7 +12554,7 @@ export const formBuilders = [
           },
           {
             "id": 10792,
-            "value": "No",
+            "value": "Custom",
             "feature": {
               "id": 215,
               "title": "AI-Generated Forms",
@@ -12626,7 +12626,7 @@ export const formBuilders = [
           },
           {
             "id": 10798,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 226,
               "title": "Email Verification",
@@ -12635,7 +12635,7 @@ export const formBuilders = [
           },
           {
             "id": 10801,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 221,
               "title": "Single sign-on (SSO Login)",
@@ -12698,7 +12698,7 @@ export const formBuilders = [
           },
           {
             "id": 10804,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 112,
               "title": "Priority support",
