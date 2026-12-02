@@ -51,11 +51,19 @@
 <script setup>
 import IconX from '@/components/icons/X.vue'
 
-defineProps({
+const props = defineProps({
   isOpen:    { type: Boolean, required: true },
   surveyUrl: { type: String, default: '' },
   label:     { type: String, default: 'Form preview' },
   bannerText: { type: String, default: "This is a read-only preview — responses won't be saved" },
+})
+
+// Hides the Crisp chat bubble while the preview is open; it would otherwise sit over the form.
+// $chatWidget comes from a client-only plugin, so it is undefined during SSR.
+const { $chatWidget } = useNuxtApp()
+watch(() => props.isOpen, (open) => (open ? $chatWidget?.hide() : $chatWidget?.show()))
+onBeforeUnmount(() => {
+  if (props.isOpen) $chatWidget?.show()
 })
 
 defineEmits(['close'])
