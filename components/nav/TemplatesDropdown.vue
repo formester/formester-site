@@ -226,8 +226,8 @@ export default {
         },
         {
           id: 2,
-          title: 'Personality Quiz',
-          slug: '/templates/fun-personality-quiz/',
+          title: 'Leadership Style Quiz',
+          slug: '/templates/leadership-style-quiz/',
         },
         {
           id: 3,
@@ -236,8 +236,8 @@ export default {
         },
         {
           id: 4,
-          title: 'Magazine Quiz',
-          slug: '/templates/magazine-quiz-template/',
+          title: 'Skills Assessment',
+          slug: '/templates/computer-skills-assessment-46235/',
         },
         {
           id: 5,

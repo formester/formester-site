@@ -476,9 +476,9 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 </div>
 <div class="fmstr-cmp-tmpl-rel__grid">
 
-<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/templates/wedding-rsvp-form-21587/">
+<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/templates/rsvp-form-21586/">
 <span class="fmstr-cmp-tmpl-rel__chip">Formester</span>
-<h3 class="fmstr-cmp-tmpl-rel__title">Wedding RSVP form</h3>
+<h3 class="fmstr-cmp-tmpl-rel__title">RSVP form</h3>
 <p class="fmstr-cmp-tmpl-rel__body">Continue the workflow on Formester.</p>
 <span class="fmstr-cmp-tmpl-rel__arrow">Open</span>
 </a>

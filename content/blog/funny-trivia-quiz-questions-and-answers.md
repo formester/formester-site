@@ -529,7 +529,7 @@ font-size: 14.5px; color: var(--c-fg-3) !important; line-height: 1.6;
 <li><strong>What&rsquo;s the most-streamed Christmas song on Spotify every December?</strong> <em>&ldquo;All I Want for Christmas Is You&rdquo; by Mariah Carey.</em></li>
 <li><strong>In which country was eggnog&rsquo;s medieval ancestor &ldquo;posset&rdquo; first popularised?</strong> <em>England.</em></li>
 </ol>
-<div class="fmstr-cmp-ftq-var__cta-line">For a Christmas party, pair this with the <a href="https://formester.com/templates/christmas-party-signup-sheet-31851/">Christmas Party Signup Sheet</a> and the <a href="https://formester.com/templates/funny-trivia-quiz-14818/">Funny Trivia Quiz template</a>.</div>
+<div class="fmstr-cmp-ftq-var__cta-line">For a Christmas party, start from the <a href="https://formester.com/templates/funny-trivia-quiz-14818/">Funny Trivia Quiz template</a>.</div>
 </article>
 
 </div>
@@ -710,9 +710,9 @@ text-decoration: none; color: inherit; transition: all .15s ease;
 <div class="fmstr-cmp-ftq-rel__text"><h4>General Knowledge MCQ</h4><small>Quiz template</small></div>
 <span class="fmstr-cmp-ftq-rel__arrow" aria-hidden="true">&rarr;</span>
 </a>
-<a class="fmstr-cmp-ftq-rel__card" href="https://formester.com/templates/historical-trivia-questions-template-7222/">
+<a class="fmstr-cmp-ftq-rel__card" href="https://formester.com/templates/employee-training-quiz-assessing-key-skills-46228/">
 <div class="fmstr-cmp-ftq-rel__icon" aria-hidden="true">&#127963;</div>
-<div class="fmstr-cmp-ftq-rel__text"><h4>Historical Trivia</h4><small>Quiz template</small></div>
+<div class="fmstr-cmp-ftq-rel__text"><h4>Employee Training Quiz</h4><small>Quiz template</small></div>
 <span class="fmstr-cmp-ftq-rel__arrow" aria-hidden="true">&rarr;</span>
 </a>
 <a class="fmstr-cmp-ftq-rel__card" href="https://formester.com/templates/categories/quizzes/">

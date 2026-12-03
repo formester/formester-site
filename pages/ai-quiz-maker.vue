@@ -808,7 +808,7 @@
 
                 <a
                   class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/big-five-personality-test-46231/"
+                  href="https://formester.com/templates/computer-skills-assessment-46235/"
                 >
                   <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
                     <svg
@@ -824,7 +824,7 @@
                       <path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"></path>
                     </svg>
                   </span>
-                  <span class="fmstr-cmp-start-from-template__title">Big Five Personality Test</span>
+                  <span class="fmstr-cmp-start-from-template__title">Computer Skills Assessment</span>
                   <svg
                     class="fmstr-cmp-start-from-template__arrow"
                     width="16"

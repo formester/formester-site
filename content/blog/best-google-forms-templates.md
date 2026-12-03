@@ -208,14 +208,14 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/e346a593835424c4_09-party-invite.jpg" alt="Google Forms Party Invite template showing a name field, attendance choice and party size question" loading="lazy" style="width:100%;max-width:652px;height:auto;border-radius:10px;border:1px solid #d8dce3;box-shadow:0 1px 3px rgba(16,24,40,0.08);margin:18px 0;" /></p>
 <p><strong>Where it stops.</strong> Same capacity problem as RSVP, and the header image is the only thing you can really style.</p>
 <div class="better">
-<h5>Why Formester's Party RSVP Form is the better choice</h5>
+<h5>Why Formester's RSVP Form is the better choice</h5>
 <p>It looks like your invite, not like a Google Form.</p>
 <ul>
 <li>Branding kit for logo, colours and fonts, plus custom CSS (Personal plan)</li>
 <li>A closing date, so the invite stops accepting replies on its own</li>
 <li>A custom domain and URL slug on the link you send out (Personal plan)</li>
 </ul>
-<p><a class="btn" href="https://formester.com/templates/party-rsvp-form-21592/">Try this template for free</a></p>
+<p><a class="btn" href="https://formester.com/templates/rsvp-form-21586/">Try this template for free</a></p>
 </div>
 
 <h4 id="t-shirt-sign-up">T-Shirt Sign Up</h4>
