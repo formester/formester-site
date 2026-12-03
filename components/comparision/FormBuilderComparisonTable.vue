@@ -37,6 +37,7 @@
       </div>
 
       <FormBuilderFeatureAccordion
+        ref="desktopAccordion"
         :grouped-features="groupedFeatures"
         sticky-header-selector=".formbuilder__logo-container"
       >
@@ -92,7 +93,7 @@
           </select>
         </div>
 
-        <FormBuilderFeatureAccordion :grouped-features="groupedFeatures">
+        <FormBuilderFeatureAccordion ref="mobileAccordions" :grouped-features="groupedFeatures">
           <template #default="{ categoryFeatures }">
             <div class="d-flex overflow-auto w-100">
               <FormBuilderFeatureList :feature-list="categoryFeatures" />
@@ -130,7 +131,7 @@
 </template>
 
 <script setup>
-import { computed, reactive, watch } from 'vue'
+import { computed, reactive, useTemplateRef, watch } from 'vue'
 import FormBuilderFeatureList from '@/components/comparision/FormBuilderFeatureList.vue'
 import FormBuilderDetails from '@/components/comparision/FormBuilderDetails.vue'
 import FormBuilderFeatureAccordion from '@/components/comparision/FormBuilderFeatureAccordion.vue'
@@ -149,6 +150,23 @@ const props = defineProps({
 
 // reactive map: fb.id -> plan name
 const selectedPlans = reactive({})
+const desktopAccordion = useTemplateRef('desktopAccordion')
+const mobileAccordions = useTemplateRef('mobileAccordions')
+
+// Bootstrap's lg breakpoint, where the desktop table (d-lg-block) replaces the per-tool mobile blocks
+const DESKTOP_QUERY = '(min-width: 992px)'
+
+/**
+ * Opens the first category ("Usage limits") of the visible table and scrolls it into view.
+ * On phones and tablets it is the first picked tool's block.
+ */
+function showFirstCategory() {
+  const isDesktop = window.matchMedia(DESKTOP_QUERY).matches
+  const accordion = isDesktop ? desktopAccordion.value : mobileAccordions.value?.[0]
+  return accordion?.openAndScrollTo(0)
+}
+
+defineExpose({ showFirstCategory })
 
 // No createdAt on this collection — harmless to read unordered since
 // groupedFeatures below re-sorts every category's features by

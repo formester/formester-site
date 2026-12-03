@@ -10,6 +10,7 @@
         :id="`${slugify(category.name)}-header`"
       >
         <button
+          ref="headerButtons"
           class="accordion-button"
           :class="{ collapsed: openIndex !== index }"
           type="button"
@@ -60,8 +61,9 @@ const props = defineProps({
   }
 })
 
-import { nextTick, ref, watch } from 'vue'
+import { nextTick, ref, useTemplateRef, watch } from 'vue'
 const openIndex = ref(props.initialOpenIndex)
+const headerButtons = useTemplateRef('headerButtons')
 
 watch(
   () => props.initialOpenIndex,
@@ -78,6 +80,17 @@ async function toggle(i, event) {
   openIndex.value = isOpening ? i : -1
   if (isOpening) await scrollHeaderBelowNav(event.currentTarget)
 }
+
+/**
+ * Opens a category (keeps it open if it already is) and scrolls its header just under the sticky bars.
+ * @param {number} i e.g. 0 for "Usage limits"
+ */
+async function openAndScrollTo(i) {
+  openIndex.value = i
+  await scrollHeaderBelowNav(headerButtons.value[i])
+}
+
+defineExpose({ openAndScrollTo })
 
 const NAV_BAR_OFFSET_PX = 96
 const GAP_BELOW_STICKY_PX = 12

@@ -17,6 +17,7 @@
         </div>
       </div>
       <FormBuilderComparisonTable
+        ref="comparisonTable"
         :selected-form-builders-details="filteredSelectedFormBuildersDetails"
         :form-builders="formBuilders"
       />
@@ -278,9 +279,18 @@ const clearAll = () => {
   selectedFormBuildersOption.value.forEach((_, cardNumber) => handleOptionChange('', cardNumber))
 }
 
-const handleViewComparisonClick = (formBuilder1, formBuilder2) => {
+const comparisonTable = useTemplateRef('comparisonTable')
+
+/**
+ * Loads a popular pair into the first two cards and takes the user to the top of the table.
+ * @param {string} formBuilder1 e.g. "Formester"
+ * @param {string} formBuilder2 e.g. "Typeform"
+ */
+const handleViewComparisonClick = async (formBuilder1, formBuilder2) => {
   handleOptionChange(formBuilder1, 0)
   handleOptionChange(formBuilder2, 1)
+  await nextTick()
+  await comparisonTable.value?.showFirstCategory()
 }
 
 useHead({
