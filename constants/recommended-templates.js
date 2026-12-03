@@ -20,10 +20,6 @@ export const recommendedTemplates = [
         "text": "guest-list-form-1910"
       },
       {
-        "id": 2035,
-        "text": "wedding-rsvp-form-21587"
-      },
-      {
         "id": 2036,
         "text": "simple-rsvp-form-21589"
       },
@@ -342,10 +338,6 @@ export const recommendedTemplates = [
         "text": "simple-rsvp-form-21589"
       },
       {
-        "id": 2016,
-        "text": "wedding-rsvp-form-21587"
-      },
-      {
         "id": 2017,
         "text": "banquet-rsvp-form-21590"
       },
@@ -536,10 +528,6 @@ export const recommendedTemplates = [
         "text": "simple-rsvp-form-21589"
       },
       {
-        "id": 2008,
-        "text": "wedding-rsvp-form-21587"
-      },
-      {
         "id": 2010,
         "text": "banquet-rsvp-form-21590"
       },
@@ -579,10 +567,6 @@ export const recommendedTemplates = [
       {
         "id": 2029,
         "text": "banquet-rsvp-form-21590"
-      },
-      {
-        "id": 2030,
-        "text": "wedding-rsvp-form-21587"
       },
       {
         "id": 2031,
@@ -752,39 +736,6 @@ export const recommendedTemplates = [
       {
         "id": 1995,
         "text": "event-feedback-survey-698"
-      }
-    ]
-  },
-  {
-    "specificTemplate": "wedding-rsvp-form-21587",
-    "description": "",
-    "hideDefaultRecommended": false,
-    "title": [],
-    "content": [],
-    "recommendedTemplates": [
-      {
-        "id": 2020,
-        "text": "rsvp-form-21586"
-      },
-      {
-        "id": 2021,
-        "text": "party-rsvp-form"
-      },
-      {
-        "id": 2022,
-        "text": "event-signup-form-27614"
-      },
-      {
-        "id": 2023,
-        "text": "guest-list-form-1910"
-      },
-      {
-        "id": 2024,
-        "text": "banquet-rsvp-form-21590"
-      },
-      {
-        "id": 2025,
-        "text": "simple-rsvp-form-21589"
       }
     ]
   },

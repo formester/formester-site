@@ -199,9 +199,9 @@ const surveysTemplates = [
 
 const quizzesTemplates = [
   { id: 1, title: 'General Knowledge Quiz', slug: '/templates/general-knowledge-mcq-quiz-27608/' },
-  { id: 2, title: 'Personality Quiz',       slug: '/templates/fun-personality-quiz/' },
+  { id: 2, title: 'Leadership Style Quiz',  slug: '/templates/leadership-style-quiz/' },
   { id: 3, title: 'Trivia Quiz',            slug: '/templates/funny-trivia-quiz-14818/' },
-  { id: 4, title: 'Magazine Quiz',          slug: '/templates/magazine-quiz-template/' },
+  { id: 4, title: 'Skills Assessment',      slug: '/templates/computer-skills-assessment-46235/' },
   { id: 5, title: 'Vocabulary Quiz',        slug: '/templates/vocabulary-quiz-27609/' },
 ]
 

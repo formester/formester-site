@@ -9,6 +9,7 @@
         By using the Formester.com web site (the "Site"), you are agreeing to be bound by the following terms and
         conditions ("Terms of Service").
       </p>
+      <p>Formester is run by Acorn Globus. When you use Formester, your agreement is with us.</p>
       <p>
         Formester.com ("Formester") provides online form creation, storage and team notification features. The Site
         provides form templates, user friendly guides, website code, and back-end notification features, including
@@ -208,9 +209,10 @@
       </p>
       <p>
         The failure of Formester to exercise or enforce any right or provision of the Terms of Service shall not
-        constitute a waiver of such right or provision. The Terms of Service constitutes the entire agreement between
-        you and Formester and govern your use of the Service, superseding any prior agreements between you and Formester
-        (including, but not limited to, any prior versions of the Terms of Service).
+        constitute a waiver of such right or provision. The Terms of Service, together with any Business Associate
+        Agreement you sign with us, constitute the entire agreement between you and Formester and govern your use of the
+        Service, superseding any prior agreements between you and Formester (including, but not limited to, any prior
+        versions of the Terms of Service).
       </p>
 
       <h2>WARRANTY DISCLAIMER</h2>
@@ -247,6 +249,21 @@
         SERVICES SHALL NOT EXCEED THE TOTAL FEES PAID BY YOU TO FORMESTER FOR THE SERVICES IN THE TWELVE (12) MONTHS
         PRECEDING THE EVENT GIVING RISE TO THE CLAIM, OR USD $100 IF NO FEES HAVE BEEN PAID.
       </p>
+
+      <h2>Claims Caused by You</h2>
+      <p>
+        If someone brings a claim against us because of your forms, the data they collect, how you use Formester
+        (including AI features), or the integrations you connect, you'll cover our losses and reasonable legal costs.
+      </p>
+
+      <h2>Assignment</h2>
+      <p>
+        You can't assign your rights under these Terms to anyone else without our written OK. We can assign our rights
+        under these Terms.
+      </p>
+
+      <h2>Governing Law</h2>
+      <p>We're based in India, so Indian law applies to these Terms.</p>
 
       <h2>Contact</h2>
       <p>Questions about the Terms of Service should be sent to support@formester.com.</p>
