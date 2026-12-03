@@ -8861,7 +8861,7 @@ export const formBuilders = [
           },
           {
             "id": 10812,
-            "value": "-",
+            "value": "Unlimited",
             "feature": {
               "id": 45,
               "title": "Form Views",
@@ -8960,7 +8960,7 @@ export const formBuilders = [
           },
           {
             "id": 10824,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 93,
               "title": "Lookup Field",
@@ -8969,7 +8969,7 @@ export const formBuilders = [
           },
           {
             "id": 10826,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 98,
               "title": "Validation Rules",
@@ -9023,7 +9023,7 @@ export const formBuilders = [
           },
           {
             "id": 10831,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 177,
               "title": "Information Recall",
@@ -9068,7 +9068,7 @@ export const formBuilders = [
           },
           {
             "id": 10842,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 180,
               "title": "Multiplied field groups",
@@ -9095,7 +9095,7 @@ export const formBuilders = [
           },
           {
             "id": 10841,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 181,
               "title": "Quiz With Countdown Timer",
@@ -9383,7 +9383,7 @@ export const formBuilders = [
           },
           {
             "id": 10873,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 195,
               "title": "Airtable Integration",
@@ -9437,7 +9437,7 @@ export const formBuilders = [
           },
           {
             "id": 10881,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 201,
               "title": "Microsoft Teams Integration",
@@ -9473,7 +9473,7 @@ export const formBuilders = [
           },
           {
             "id": 10879,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 205,
               "title": "Inventory Management",
@@ -9707,7 +9707,7 @@ export const formBuilders = [
           },
           {
             "id": 10909,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 225,
               "title": "IP Blocking ",
@@ -9752,7 +9752,7 @@ export const formBuilders = [
           },
           {
             "id": 10914,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 222,
               "title": "Audit-log",
@@ -9831,7 +9831,7 @@ export const formBuilders = [
           },
           {
             "id": 10490,
-            "value": "-",
+            "value": "Unlimited",
             "feature": {
               "id": 45,
               "title": "Form Views",
@@ -9930,7 +9930,7 @@ export const formBuilders = [
           },
           {
             "id": 10495,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 93,
               "title": "Lookup Field",
@@ -9939,7 +9939,7 @@ export const formBuilders = [
           },
           {
             "id": 10502,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 98,
               "title": "Validation Rules",
@@ -9993,7 +9993,7 @@ export const formBuilders = [
           },
           {
             "id": 10501,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 177,
               "title": "Information Recall",
@@ -10038,7 +10038,7 @@ export const formBuilders = [
           },
           {
             "id": 10517,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 180,
               "title": "Multiplied field groups",
@@ -10353,7 +10353,7 @@ export const formBuilders = [
           },
           {
             "id": 10547,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 195,
               "title": "Airtable Integration",
@@ -10407,7 +10407,7 @@ export const formBuilders = [
           },
           {
             "id": 10555,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 201,
               "title": "Microsoft Teams Integration",
@@ -10443,7 +10443,7 @@ export const formBuilders = [
           },
           {
             "id": 10566,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 205,
               "title": "Inventory Management",
@@ -10677,7 +10677,7 @@ export const formBuilders = [
           },
           {
             "id": 10581,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 225,
               "title": "IP Blocking ",
@@ -10722,7 +10722,7 @@ export const formBuilders = [
           },
           {
             "id": 10583,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 222,
               "title": "Audit-log",
@@ -10801,7 +10801,7 @@ export const formBuilders = [
           },
           {
             "id": 10597,
-            "value": "-",
+            "value": "Unlimited",
             "feature": {
               "id": 45,
               "title": "Form Views",
@@ -10900,7 +10900,7 @@ export const formBuilders = [
           },
           {
             "id": 10607,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 93,
               "title": "Lookup Field",
@@ -10909,7 +10909,7 @@ export const formBuilders = [
           },
           {
             "id": 10610,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 98,
               "title": "Validation Rules",
@@ -10963,7 +10963,7 @@ export const formBuilders = [
           },
           {
             "id": 10616,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 177,
               "title": "Information Recall",
@@ -11008,7 +11008,7 @@ export const formBuilders = [
           },
           {
             "id": 10628,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 180,
               "title": "Multiplied field groups",
@@ -11323,7 +11323,7 @@ export const formBuilders = [
           },
           {
             "id": 10653,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 195,
               "title": "Airtable Integration",
@@ -11377,7 +11377,7 @@ export const formBuilders = [
           },
           {
             "id": 10663,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 201,
               "title": "Microsoft Teams Integration",
@@ -11413,7 +11413,7 @@ export const formBuilders = [
           },
           {
             "id": 10666,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 205,
               "title": "Inventory Management",
@@ -11647,7 +11647,7 @@ export const formBuilders = [
           },
           {
             "id": 10698,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 225,
               "title": "IP Blocking ",
@@ -11692,7 +11692,7 @@ export const formBuilders = [
           },
           {
             "id": 10703,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 222,
               "title": "Audit-log",
@@ -11771,7 +11771,7 @@ export const formBuilders = [
           },
           {
             "id": 10701,
-            "value": "-",
+            "value": "Unlimited",
             "feature": {
               "id": 45,
               "title": "Form Views",
@@ -11870,7 +11870,7 @@ export const formBuilders = [
           },
           {
             "id": 10716,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 93,
               "title": "Lookup Field",
@@ -11879,7 +11879,7 @@ export const formBuilders = [
           },
           {
             "id": 10719,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 98,
               "title": "Validation Rules",
@@ -11933,7 +11933,7 @@ export const formBuilders = [
           },
           {
             "id": 10720,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 177,
               "title": "Information Recall",
@@ -11978,7 +11978,7 @@ export const formBuilders = [
           },
           {
             "id": 10732,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 180,
               "title": "Multiplied field groups",
@@ -12293,7 +12293,7 @@ export const formBuilders = [
           },
           {
             "id": 10753,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 195,
               "title": "Airtable Integration",
@@ -12347,7 +12347,7 @@ export const formBuilders = [
           },
           {
             "id": 10770,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 201,
               "title": "Microsoft Teams Integration",
@@ -12383,7 +12383,7 @@ export const formBuilders = [
           },
           {
             "id": 10773,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 205,
               "title": "Inventory Management",
@@ -12617,7 +12617,7 @@ export const formBuilders = [
           },
           {
             "id": 10807,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 225,
               "title": "IP Blocking ",
@@ -12662,7 +12662,7 @@ export const formBuilders = [
           },
           {
             "id": 10808,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 222,
               "title": "Audit-log",
@@ -12709,7 +12709,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T00:24:26.000Z",
-    "updatedAt": "2024-08-09T10:51:50.007Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
     "publishedAt": "2024-07-17T00:53:21.932Z"
   },
   {
