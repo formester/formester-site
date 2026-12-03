@@ -15,7 +15,7 @@
           type="button"
           :aria-expanded="openIndex === index ? 'true' : 'false'"
           :aria-controls="`${slugify(category.name)}-panel`"
-          @click="toggle(index)"
+          @click="toggle(index, $event)"
         >
           {{ category.name }}
         </button>
@@ -55,7 +55,7 @@ const props = defineProps({
   }
 })
 
-import { ref, watch } from 'vue'
+import { nextTick, ref, watch } from 'vue'
 const openIndex = ref(props.initialOpenIndex)
 
 watch(
@@ -63,13 +63,26 @@ watch(
   (v) => { openIndex.value = v }
 )
 
-function toggle(i) {
-  if (props.exclusive) {
-    openIndex.value = openIndex.value === i ? -1 : i
-  } else {
-    // if you want multi-open, you can switch to a Set/array of indices
-    openIndex.value = openIndex.value === i ? -1 : i
-  }
+/**
+ * Opens or closes a category; an opened one is scrolled to just under the nav bar.
+ * @param {number} i e.g. 3
+ * @param {MouseEvent} event the click on the category's header button
+ */
+async function toggle(i, event) {
+  const isOpening = openIndex.value !== i
+  openIndex.value = isOpening ? i : -1
+  if (isOpening) await scrollHeaderBelowNav(event.currentTarget)
+}
+
+/**
+ * Scrolls the header to the top of the screen once the panel that was open has collapsed.
+ * Without this, a shorter page leaves the clicked header far above or below the screen.
+ * @param {HTMLElement} header the category's header button, e.g. the "Quiz Features" button
+ */
+async function scrollHeaderBelowNav(header) {
+  await nextTick()
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  header.scrollIntoView({ block: 'start', behavior: prefersReducedMotion ? 'auto' : 'smooth' })
 }
 
 function slugify(title = '') {
@@ -92,6 +105,8 @@ function slugify(title = '') {
 }
 
 .category__name .accordion-button {
+  /* room for the floating nav bar when a header is scrolled to the top */
+  scroll-margin-top: 96px;
   background-color: #f9fafb;
   font-weight: 500;
 }
