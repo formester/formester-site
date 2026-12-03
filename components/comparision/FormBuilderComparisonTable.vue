@@ -36,7 +36,10 @@
         </div>
       </div>
 
-      <FormBuilderFeatureAccordion :grouped-features="groupedFeatures">
+      <FormBuilderFeatureAccordion
+        :grouped-features="groupedFeatures"
+        sticky-header-selector=".formbuilder__logo-container"
+      >
         <template #default="{ categoryFeatures }">
           <FormBuilderFeatureList :feature-list="categoryFeatures" />
           <div class="d-flex overflow-auto w-100">

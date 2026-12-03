@@ -48,6 +48,11 @@ const props = defineProps({
     type: Boolean,
     default: true
   },
+  // CSS selector of a sticky bar the opened header must stay clear of, e.g. ".formbuilder__logo-container"
+  stickyHeaderSelector: {
+    type: String,
+    default: ''
+  },
   // which panel is open by default (0 = first, -1 = none)
   initialOpenIndex: {
     type: Number,
@@ -74,15 +79,30 @@ async function toggle(i, event) {
   if (isOpening) await scrollHeaderBelowNav(event.currentTarget)
 }
 
+const NAV_BAR_OFFSET_PX = 96
+const GAP_BELOW_STICKY_PX = 12
+
 /**
- * Scrolls the header to the top of the screen in the same frame the previous panel collapses.
+ * Pixels from the top of the screen that the opened header must stay below: the nav bar, or the sticky bar under it.
+ * @returns {number} e.g. 244 when a 146px sticky bar is pinned at 86px
+ */
+function headerTopOffset() {
+  const sticky = props.stickyHeaderSelector && document.querySelector(props.stickyHeaderSelector)
+  if (!sticky) return NAV_BAR_OFFSET_PX
+  const stickyBottom = parseFloat(getComputedStyle(sticky).top) + sticky.offsetHeight
+  return Math.max(NAV_BAR_OFFSET_PX, stickyBottom + GAP_BELOW_STICKY_PX)
+}
+
+/**
+ * Scrolls the header just below the sticky bars in the same frame the previous panel collapses.
  * It is instant on purpose: the site sets `scroll-behavior: smooth`, and a smooth scroll leaves the
  * header out of view for about a second while the shorter page settles.
  * @param {HTMLElement} header the category's header button, e.g. the "Quiz Features" button
  */
 async function scrollHeaderBelowNav(header) {
   await nextTick()
-  header.scrollIntoView({ block: 'start', behavior: 'instant' })
+  const top = header.getBoundingClientRect().top + window.scrollY - headerTopOffset()
+  window.scrollTo({ top, behavior: 'instant' })
 }
 
 function slugify(title = '') {
@@ -105,8 +125,6 @@ function slugify(title = '') {
 }
 
 .category__name .accordion-button {
-  /* room for the floating nav bar when a header is scrolled to the top */
-  scroll-margin-top: 96px;
   background-color: #f9fafb;
   font-weight: 500;
 }
