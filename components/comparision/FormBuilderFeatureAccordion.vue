@@ -75,14 +75,14 @@ async function toggle(i, event) {
 }
 
 /**
- * Scrolls the header to the top of the screen once the panel that was open has collapsed.
- * Without this, a shorter page leaves the clicked header far above or below the screen.
+ * Scrolls the header to the top of the screen in the same frame the previous panel collapses.
+ * It is instant on purpose: the site sets `scroll-behavior: smooth`, and a smooth scroll leaves the
+ * header out of view for about a second while the shorter page settles.
  * @param {HTMLElement} header the category's header button, e.g. the "Quiz Features" button
  */
 async function scrollHeaderBelowNav(header) {
   await nextTick()
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  header.scrollIntoView({ block: 'start', behavior: prefersReducedMotion ? 'auto' : 'smooth' })
+  header.scrollIntoView({ block: 'start', behavior: 'instant' })
 }
 
 function slugify(title = '') {
