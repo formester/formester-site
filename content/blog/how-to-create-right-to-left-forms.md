@@ -974,7 +974,7 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <span class="fmstr-cmp-rtl-rel__arrow">Read the guide</span>
 </a>
 
-<a class="fmstr-cmp-rtl-rel__card" href="/blog/why-formester-is-the-best-google-forms-alternative/">
+<a class="fmstr-cmp-rtl-rel__card" href="/google-forms-alternative/">
 <span class="fmstr-cmp-rtl-rel__chip">Switching guide</span>
 <h3 class="fmstr-cmp-rtl-rel__title">Google Forms alternatives</h3>
 <p class="fmstr-cmp-rtl-rel__body">Side-by-side comparison of the builders worth switching to when Google Forms falls short on RTL, branding, conditional logic, or payments.</p>

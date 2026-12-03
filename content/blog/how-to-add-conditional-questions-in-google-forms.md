@@ -92,7 +92,7 @@ publishedAt: "2026-05-15T04:13:56.863Z"
 <li><strong>No logic on the answer's content.</strong> Routing reads which option was chosen, so you cannot branch on a number being over a threshold, on a date, or on text someone typed.</li>
 <li><strong>No combining conditions.</strong> There is no way to express "if they chose Enterprise and picked more than 50 seats", because each option carries exactly one destination and nothing compares two answers.</li>
 </ul>
-<p>For a support triage form or a two-audience survey, none of this gets in the way. For a quote form where the questions depend on numbers people type, the section model stops fitting quite quickly.</p>
+<p>For a support triage form or a two-audience survey, none of this gets in the way. For a quote form where the questions depend on numbers people type, the section model stops fitting quite quickly. That is usually the point to look at a <a href="/google-forms-alternative/">Google Forms alternative with question-level logic</a>.</p>
 
 <h2 id="vs">Section branching or per-question logic: which do you need?</h2>
 

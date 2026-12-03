@@ -122,6 +122,11 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
+    // Thin pitch post merged into the Google Forms alternative landing page (Dec 2026).
+    // Static output only emits a meta-refresh; Amplify holds the real 301.
+    '/blog/why-formester-is-the-best-google-forms-alternative/': {
+      redirect: { to: '/google-forms-alternative/', statusCode: 301 },
+    },
     // Retired comparison guide: preserve its accumulated discovery signals by
     // sending file-output visitors to the working free PDF editor.
     '/blog/how-to-convert-pdf-to-fillable-form/': {

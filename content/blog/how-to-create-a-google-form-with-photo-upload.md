@@ -56,7 +56,7 @@ That’s it, users can now upload photos when they fill out your form.
 
 - You can't use file upload on public forms without login
 
-If you need to accept photo uploads **without forcing people to log in**, or you want more control over how files are stored and used, then Google Forms might not be enough.
+If you need to accept photo uploads **without forcing people to log in**, or you want more control over how files are stored and used, then Google Forms might not be enough. Here is how a [Google Forms alternative without the sign-in wall](/google-forms-alternative/) compares.
 
 ### A Better Way: Use Formester for Photo Uploads
 If you want to collect photos online without login limits and with more advanced options, **[Formester’s File Upload Forms](/features/file-upload-forms/)** are a better fit.

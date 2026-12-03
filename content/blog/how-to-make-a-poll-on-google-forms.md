@@ -350,7 +350,7 @@ Responses live in the "Responses" tab of the form. Three views:
 
 Export to Google Sheets via the green Sheets icon (top-right of Responses tab) for any further pivot/filter work. The Sheets link is live — new responses auto-append.
 
-Limits to know: Google Forms doesn't ship cross-tabulation, weighted analysis, or segment filtering. For those, export to Sheets and pivot, or use [Formester's response analytics](/) which ships filters and segment views inline.
+Limits to know: Google Forms doesn't ship cross-tabulation, weighted analysis, or segment filtering. For those, export to Sheets and pivot, or use [Formester's response analytics](/features/form-analytics/) which ships filters and segment views inline. When those limits start to matter, see how a [Google Forms alternative built for analysis](/google-forms-alternative/) handles the same poll.
 
 <style>
 /* host-link-override */

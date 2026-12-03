@@ -202,7 +202,7 @@ Two things worth setting before you share:
 
 ![Google Forms Respondent settings with Missed questions and Correct answers switched off while Point values stays on](https://formester-strapi.s3.ap-south-1.amazonaws.com/gforms_s9_respondent_toggles_off_6a38d03e40.jpg)
 
-What you cannot do is branch on a score. Forms can send someone to a different section based on a multiple-choice answer, but not based on how many points they have accumulated.
+What you cannot do is branch on a score. Forms can send someone to a different section based on a multiple-choice answer, but not based on how many points they have accumulated. Score-based routing is one of the gaps that pushes teachers and trainers to [switch from Google Forms](/google-forms-alternative/).
 
 ## How do you share a Google Forms quiz?
 

@@ -73,7 +73,7 @@ publishedAt: "2026-06-04T13:55:51.000Z"
 
 <p>The build above is the time slot sheet. Each option in the Dropdown question is one slot, so a Saturday with three shifts is three options. What people ask about is the part Google Forms does not do: taking a slot off the list once it is full.</p>
 
-<p>Google Forms has no per-option capacity. The response limit in Published options caps the whole form, so twenty places across four shifts can all land on the first shift. There are three ways around it.</p>
+<p>Google Forms has no per-option capacity. The response limit in Published options caps the whole form, so twenty places across four shifts can all land on the first shift. Per-slot caps are a common reason people move their sign up sheets to a <a href="/google-forms-alternative/">free Google Forms alternative</a>. There are three ways around it.</p>
 
 <ul>
 <li><strong>One form per slot:</strong> duplicate the form, leave one slot in each copy and set the response limit on each one. Clean, and the sign up page becomes a list of links.</li>

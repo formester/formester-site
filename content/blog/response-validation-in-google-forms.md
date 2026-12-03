@@ -171,7 +171,7 @@ In Formester, every field type carries its own validation. Phone, email, number,
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/702ad296070cc0e8_response-validation-in-google-forms-7.webp" alt="Formester form builder showing email verification settings on an email field"></p>
 
-If your forms collect contact details you plan to act on, verification catches the bad entries that format checks let through. For a full comparison, read [why Formester is the best Google Forms alternative](/blog/why-formester-is-the-best-google-forms-alternative/).
+If your forms collect contact details you plan to act on, verification catches the bad entries that format checks let through. For the full picture, see how [Formester compares with Google Forms](/google-forms-alternative/).
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Collect contact details that actually work</p>
