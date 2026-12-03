@@ -2,7 +2,10 @@
   <div>
     <ComparisonToolHero />
     <div class="container">
-      <div class="comparison_card-container mx-auto my-5">
+      <div class="comparison__clear-all">
+        <FButton v-if="hasSelection" variant="text" size="sm" type="button" @click="clearAll">Clear all</FButton>
+      </div>
+      <div class="comparison_card-container mx-auto mb-5 mt-2">
         <div v-for="(selectedFB, index) in selectedFormBuildersOption" :key="selectedFB + index">
           <ComparisonOptionCard
             :options="filteredOptions(index)"
@@ -179,6 +182,7 @@
 import ComparisonToolHero from '@/components/comparision/ComparisonToolHero.vue'
 import ComparisonOptionCard from '@/components/comparision/ComparisonOptionCard.vue'
 import ComparisonCard from '@/components/comparision/ComparisonCard.vue'
+import FButton from '@/components/UI/FButton.vue'
 import FormBuilderComparisonTable from '@/components/comparision/FormBuilderComparisonTable.vue'
 import Faq from '@/components/features/Faq.vue'
 import getSiteMeta from '@/utils/getSiteMeta'
@@ -263,15 +267,15 @@ const filteredOptions = (cardNumber) => {
   )
 }
 
+const hasSelection = computed(() => selectedFormBuildersOption.value.some(Boolean))
+
 const handleOptionChange = (selectedOption, cardNumber) => {
   selectedFormBuildersOption.value[cardNumber] = selectedOption
+  selectedFormBuildersDetails[cardNumber] = formBuilders.find((fb) => fb.name === selectedOption) || null
+}
 
-  if (selectedOption) {
-    const newFormBuilder = formBuilders.find((fb) => fb.name === selectedOption)
-    if (newFormBuilder) {
-      selectedFormBuildersDetails[cardNumber] = newFormBuilder
-    }
-  }
+const clearAll = () => {
+  selectedFormBuildersOption.value.forEach((_, cardNumber) => handleOptionChange('', cardNumber))
 }
 
 const handleViewComparisonClick = (formBuilder1, formBuilder2) => {
@@ -341,6 +345,14 @@ useJsonld([
 </script>
 
 <style scoped>
+/* Always takes its height so the cards don't jump when the first tool is picked */
+.comparison__clear-all {
+  display: flex;
+  justify-content: flex-end;
+  min-height: 32px;
+  margin-top: 24px;
+}
+
 .comparison_card-container {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
