@@ -21,7 +21,7 @@
         :form-builders="formBuilders"
       />
 
-      <div v-if="!selectedFormBuildersOption.filter(Boolean).length" class="how-section">
+      <div v-if="!hasSelection" class="how-section">
         <div class="how-section__header">
           <h2>How to Use the Tool?</h2>
           <p>
@@ -73,7 +73,7 @@
         </div>
       </div>
 
-      <div v-if="!selectedFormBuildersOption.filter(Boolean).length" class="why-section">
+      <div class="why-section">
         <div class="why-section__content">
           <h2>Why Is This Tool Awesome?</h2>
           <p>
@@ -105,7 +105,7 @@
         </div>
       </div>
 
-      <div v-if="!selectedFormBuildersOption.filter(Boolean).length" class="features-section">
+      <div class="features-section">
         <h2>Key Features of Our Tool</h2>
         <div class="features-section__body">
           <div class="feature">
@@ -147,7 +147,7 @@
         </div>
       </div>
 
-      <div v-if="!selectedFormBuildersOption.filter(Boolean).length" class="popular-comparisons">
+      <div class="popular-comparisons">
         <h2 class="popular-comparisons__heading">Popular Form Builder Comparisons</h2>
         <div class="popular-comparisons__grid">
           <ComparisonCard
@@ -171,7 +171,7 @@
         </div>
       </div>
 
-      <div v-if="!selectedFormBuildersOption.filter(Boolean).length" class="faq-section">
+      <div class="faq-section">
         <Faq :faqList="faqs" title="Frequently Asked Questions" />
       </div>
     </div>
