@@ -252,7 +252,7 @@ You can easily customize the questions and answers to make it your own and even 
 ### Round 1: Weird but true facts (10)
 
 1. **What's the only letter of the alphabet that doesn't appear in any US state name?** *Q.*
-2. **What flavor of jelly bean was the result of a factory mix-up that turned into a Jelly Belly flagship?** *Buttered popcorn.*
+2. **What was the world's first savory jelly bean flavor?** *Buttered Popcorn, launched by Jelly Belly in 1989.*
 3. **What was Coca-Cola's original color before food dye?** *Green.*
 4. **What's the collective noun for a group of flamingos?** *A flamboyance.*
 5. **What's the only food that never spoils?** *Honey.*
@@ -307,7 +307,7 @@ You can easily customize the questions and answers to make it your own and even 
 42. **What was the first music video ever played on MTV?** *"Video Killed the Radio Star" by The Buggles (August 1, 1981).*
 43. **Whose real name is Stefani Joanne Angelina Germanotta?** *Lady Gaga.*
 44. **Which band was originally called "The Quarrymen"?** *The Beatles.*
-45. **Which artist holds the record for most Grammy wins (as of 2025)?** *Beyoncé (35+).*
+45. **Which artist holds the record for most Grammy wins (as of 2026)?** *Beyoncé (35).*
 46. **What instrument does Lisa Simpson play?** *The baritone saxophone.*
 47. **What was the highest-grossing concert tour of all time?** *Taylor Swift's Eras Tour (over $2 billion).*
 48. **Which actor and rapper turned down the role of Neo in "The Matrix"?** *Will Smith.*
@@ -325,7 +325,7 @@ You can easily customize the questions and answers to make it your own and even 
 57. **What is the only sport ever played on the Moon?** *Golf. Alan Shepard hit two balls in 1971.*
 58. **What's a perfect score in ten-pin bowling?** *300.*
 59. **How long is a regulation NBA shot clock?** *24 seconds.*
-60. **What is the most-watched TV event in human history?** *The 2008 Beijing Olympics opening ceremony (estimated 4 billion viewers).*
+60. **In which sport would you perform a "Fosbury Flop"?** *The high jump.*
 
 ### Round 7: Food and drink (10)
 
@@ -338,7 +338,7 @@ You can easily customize the questions and answers to make it your own and even 
 67. **In Japan, Kit Kat is a popular exam-time gift because its name resembles which Japanese phrase?** *"Kitto Katsu" — "you will surely win."*
 68. **What is the world's most consumed beverage after water?** *Tea.*
 69. **What pepper variety topped the Scoville scale in 2023?** *Pepper X.*
-70. **Which fast-food chain has the most physical locations worldwide (as of 2025)?** *Subway.*
+70. **Which fast-food chain has the most locations worldwide?** *Mixue, a Chinese ice cream and tea chain, with over 50,000 stores, more than McDonald's.*
 
 ### Round 8: History (10)
 
@@ -351,7 +351,7 @@ You can easily customize the questions and answers to make it your own and even 
 77. **Who invented the World Wide Web (and gave it away)?** *Tim Berners-Lee (1989 at CERN).*
 78. **What was the name of the ship the Pilgrims sailed to America on?** *The Mayflower.*
 79. **Which two famous Americans died on the same day, July 4, 1826, exactly 50 years after the Declaration of Independence?** *Thomas Jefferson and John Adams.*
-80. **What's the official cause of the 2000 hanging-chad election ruling?** *Bush v. Gore (Supreme Court halted the Florida recount).*
+80. **Which Supreme Court case decided the 2000 US presidential election?** *Bush v. Gore (it halted the Florida recount).*
 
 ### Round 9: Words and language (10)
 
@@ -364,13 +364,13 @@ You can easily customize the questions and answers to make it your own and even 
 87. **What did the word "nice" originally mean in Middle English?** *Foolish or silly.*
 88. **What is the shortest complete sentence in English?** *"I am."*
 89. **In Shakespeare's works, how many words did he allegedly invent or first record?** *Around 1,700.*
-90. **Which English-language dictionary added "rizz," "deepfake," and "skibidi" between 2023 and 2024?** *Oxford English Dictionary and Merriam-Webster (both, in separate updates).*
+90. **Which slang word was Oxford's Word of the Year for 2023?** *Rizz.*
 
 ### Round 10: Science and space (10)
 
 91. **What's the hottest planet in our solar system?** *Venus.*
 92. **What element has the chemical symbol Au?** *Gold.*
-93. **Which planet has the most moons (as of 2024)?** *Saturn (146 confirmed, overtaking Jupiter).*
+93. **Which planet has the most moons?** *Saturn, with nearly 300 confirmed, far ahead of Jupiter.*
 94. **Why does the sky appear blue?** *Rayleigh scattering: shorter blue wavelengths scatter more in the atmosphere than longer red ones.*
 95. **How long is a day on Venus compared to a year on Venus?** *A day (243 Earth days) is longer than a year (225 Earth days).*
 96. **What's the only metal that is liquid at room temperature?** *Mercury.*
@@ -465,7 +465,7 @@ font-size: 14.5px; color: var(--c-fg-3) !important; line-height: 1.6;
 <li><strong>Which &ldquo;Friends&rdquo; character had an entire episode and a song dedicated to her &ldquo;Smelly Cat&rdquo;?</strong> <em>Phoebe Buffay.</em></li>
 <li><strong>What&rsquo;s the only nation whose flag features no red, no white, and no blue?</strong> <em>Jamaica.</em></li>
 <li><strong>Which country drinks the most coffee per capita?</strong> <em>Finland.</em></li>
-<li><strong>As of 2024, what was the highest-grossing R-rated film of all time?</strong> <em>Joker (2019), with Oppenheimer (2023) close behind.</em></li>
+<li><strong>What is the highest-grossing R-rated film of all time?</strong> <em>Deadpool &amp; Wolverine (2024), with over $1.3 billion.</em></li>
 </ol>
 <div class="fmstr-cmp-ftq-var__cta-line">If you&rsquo;re running an adult party night, <a href="https://formester.com/features/embed-forms/">embed the playable version</a> on a shared screen and run the answers as a &ldquo;reveal after 30 seconds&rdquo; round.</div>
 </article>
