@@ -33,7 +33,6 @@ And four themed variants for the situations people actually run trivia in: adult
 <style>
 /* host-link-override */
 .fmstr-cmp-ftq-shelf a { text-decoration: none !important; }
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 .fmstr-cmp-ftq-shelf {
 --fmstr-cmp-ftq-shelf-bg-section: #f4f4f7;
@@ -362,7 +361,6 @@ You can easily customize the questions and answers to make it your own and even 
 <style>
 /* host-link-override */
 .fmstr-cmp-ftq-var a { text-decoration: none !important; }
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 .fmstr-cmp-ftq-var {
 --c-bg-page: #ffffff;
@@ -536,7 +534,6 @@ Both routes give you a [scored quiz](/blog/how-to-create-a-scored-quiz/) with br
 <style>
 /* host-link-override */
 .fmstr-cmp-ftq-faq a { text-decoration: none !important; }
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 .fmstr-cmp-ftq-faq {
 --c-bg: #fafafb; --c-card: #ffffff;
 --c-fg-1: #101828; --c-fg-2: #475467;
@@ -625,7 +622,6 @@ transition: transform .15s ease, background-color .15s ease;
 <style>
 /* host-link-override */
 .fmstr-cmp-ftq-rel a { text-decoration: none !important; }
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 .fmstr-cmp-ftq-rel {
 --c-bg: #f4f4f7; --c-card: #ffffff;
 --c-fg-1: #101828; --c-fg-2: #475467; --c-fg-3: #697586;
