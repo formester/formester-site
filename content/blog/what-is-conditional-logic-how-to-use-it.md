@@ -265,8 +265,8 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 <tr class="is-pick">
 <th>Formester</th>
 <td data-h="Conditional logic supported?">Yes</td>
-<td data-h="Cheapest plan">Personal plan ($9/mo)</td>
-<td data-h="Notes">Free plan supports basic rules; Personal+ adds AND/OR operators, skip-page logic, conditional notifications</td>
+<td data-h="Cheapest plan">Personal plan ($12/mo billed yearly)</td>
+<td data-h="Notes">Show/hide, skip-page and AND/OR rules start on Personal; conditional emails work on every plan, Free included</td>
 </tr>
 <tr>
 <th><a href="https://www.jotform.com/form-features/conditional-logic/">Jotform</a></th>
@@ -315,7 +315,7 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 </div>
 </div>
 <p class="fmstr-cmp-wicl-cmp__close">Pricing and feature claims verified against each vendor's pricing page as of 2026. Plan tiers change frequently; check the live pricing page before publishing this anywhere downstream.</p>
-<p class="fmstr-cmp-wicl-cmp__close">For multi-branch trees, AND/OR operators, and conditional notifications on a free plan, the cleanest fit is Formester's conditional logic.</p>
+<p class="fmstr-cmp-wicl-cmp__close">For multi-branch trees and AND/OR operators at a low flat price, with conditional emails free on every plan, the cleanest fit is Formester's conditional logic.</p>
 </div>
 </section>
 
@@ -638,7 +638,7 @@ transition: transform .15s ease, background-color .15s ease;
 
 <details class="fmstr-cmp-tmpl-faq__item">
 <summary>Is conditional logic free in Formester?</summary>
-<div class="fmstr-cmp-tmpl-faq__answer">Yes for basic rules. Formester's Free plan supports show/hide and section-jump rules. The Personal plan ($9/mo) unlocks AND/OR operators, conditional notifications, conditional required fields, and unlimited rules per form.</div>
+<div class="fmstr-cmp-tmpl-faq__answer">Partly. Formester's Free plan sends conditional emails, so different answers can trigger different emails. Show/hide, section-jump and AND/OR rules on fields start on the Personal plan ($13/mo, or $12/mo billed yearly).</div>
 </details>
 
 <details class="fmstr-cmp-tmpl-faq__item">

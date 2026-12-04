@@ -134,7 +134,7 @@
                     <tr>
                       <td class="fmstr-cmp-fil-glance__attr">REST API + MCP server</td>
                       <td class="fmstr-cmp-fil-glance__cell fmstr-cmp-fil-glance__cell--formester">
-                        REST + MCP (Business)
+                        REST (Business) + MCP (every plan)
                       </td>
                       <td class="fmstr-cmp-fil-glance__cell">REST only</td>
                       <td class="fmstr-cmp-fil-glance__verdict fmstr-cmp-fil-glance__verdict--wins-formester">

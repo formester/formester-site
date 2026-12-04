@@ -547,7 +547,7 @@ min-width: 145px;
 <li><strong>Most Popular Plan:</strong> $49/month Business ($45/month annual)</li>
 <li><strong>Enterprise Plan:</strong> Custom pricing</li>
 <li><strong>Free Trial:</strong> No (free plan available instead)</li>
-<li><strong>Response Limits:</strong> 100 (free) / 5,000 (Personal) / 15,000 (Business)</li>
+<li><strong>Response Limits:</strong> Unlimited on every plan, Free included</li>
 <li><strong>Storage:</strong> 100MB free / 1GB Personal / 50GB Business</li>
 <li><strong>Team Collaboration:</strong> Business plan and above</li>
 </ul>

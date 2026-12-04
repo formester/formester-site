@@ -530,7 +530,7 @@ transition: transform .15s ease, background-color .15s ease;
 
 <details class="fmstr-cmp-tmct-faq__item">
 <summary>Which multiple choice test maker handles 1,000+ respondents?</summary>
-<div class="fmstr-cmp-tmct-faq__answer">Formester&rsquo;s Business plan (15,000 responses/mo, $45/mo annual), FlexiQuiz Enterprise, ProProfs Premium, and Typeform Plus all scale past the free tier. For very large volumes (10,000+ per test), enterprise plans on Formester or ProProfs are the realistic path. See <a href="https://formester.com/pricing/">Formester pricing</a> for cap details.</div>
+<div class="fmstr-cmp-tmct-faq__answer">Formester handles it on every plan, Free included, because responses are unlimited. FlexiQuiz Enterprise, ProProfs Premium and Typeform Plus also scale past their free tiers. For very large volumes (10,000+ per test), Formester or ProProfs enterprise plans are the realistic path. See <a href="https://formester.com/pricing/">Formester pricing</a> for plan details.</div>
 </details>
 
 </div>

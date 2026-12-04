@@ -1902,7 +1902,7 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, 180+ language translation, free payments.",
+        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, drop-off analytics, free payments.",
     },
     {
       hid: 'og:site_name',
@@ -1928,7 +1928,7 @@ useHead({
       hid: 'og:description',
       property: 'og:description',
       content:
-        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, 180+ language translation, free payments.",
+        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, drop-off analytics, free payments.",
     },
     {
       hid: 'og:image',
@@ -1958,7 +1958,7 @@ useHead({
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, 180+ language translation, free payments.",
+        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, drop-off analytics, free payments.",
     },
     {
       hid: 'twitter:image',
@@ -2016,7 +2016,7 @@ useJsonld([
         },
         inLanguage: 'en-US',
         description:
-          "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, 180+ language translation, free payments.",
+          "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, drop-off analytics, free payments.",
         dateModified: '2026-08-11',
       },
       {
@@ -2059,7 +2059,7 @@ useJsonld([
           '@type': 'Organization',
         },
         description:
-          "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, 180+ language translation, free payments.",
+          "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, drop-off analytics, free payments.",
         dateModified: '2026-08-11',
         articleSection: 'Alternatives',
         mainEntityOfPage: {

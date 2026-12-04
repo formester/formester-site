@@ -2,7 +2,10 @@
   <div>
     <ComparisonToolHero />
     <div class="container">
-      <div class="comparison_card-container mx-auto my-5">
+      <div class="comparison__clear-all">
+        <FButton v-if="hasSelection" variant="text" size="sm" type="button" @click="clearAll">Clear all</FButton>
+      </div>
+      <div class="comparison_card-container mx-auto mb-5 mt-2">
         <div v-for="(selectedFB, index) in selectedFormBuildersOption" :key="selectedFB + index">
           <ComparisonOptionCard
             :options="filteredOptions(index)"
@@ -14,11 +17,12 @@
         </div>
       </div>
       <FormBuilderComparisonTable
+        ref="comparisonTable"
         :selected-form-builders-details="filteredSelectedFormBuildersDetails"
         :form-builders="formBuilders"
       />
 
-      <div v-if="!selectedFormBuildersOption.filter(Boolean).length" class="how-section">
+      <div v-if="!hasSelection" class="how-section">
         <div class="how-section__header">
           <h2>How to Use the Tool?</h2>
           <p>
@@ -70,7 +74,7 @@
         </div>
       </div>
 
-      <div v-if="!selectedFormBuildersOption.filter(Boolean).length" class="why-section">
+      <div class="why-section">
         <div class="why-section__content">
           <h2>Why Is This Tool Awesome?</h2>
           <p>
@@ -102,7 +106,7 @@
         </div>
       </div>
 
-      <div v-if="!selectedFormBuildersOption.filter(Boolean).length" class="features-section">
+      <div class="features-section">
         <h2>Key Features of Our Tool</h2>
         <div class="features-section__body">
           <div class="feature">
@@ -144,7 +148,7 @@
         </div>
       </div>
 
-      <div v-if="!selectedFormBuildersOption.filter(Boolean).length" class="popular-comparisons">
+      <div class="popular-comparisons">
         <h2 class="popular-comparisons__heading">Popular Form Builder Comparisons</h2>
         <div class="popular-comparisons__grid">
           <ComparisonCard
@@ -168,7 +172,7 @@
         </div>
       </div>
 
-      <div v-if="!selectedFormBuildersOption.filter(Boolean).length" class="faq-section">
+      <div class="faq-section">
         <Faq :faqList="faqs" title="Frequently Asked Questions" />
       </div>
     </div>
@@ -179,6 +183,7 @@
 import ComparisonToolHero from '@/components/comparision/ComparisonToolHero.vue'
 import ComparisonOptionCard from '@/components/comparision/ComparisonOptionCard.vue'
 import ComparisonCard from '@/components/comparision/ComparisonCard.vue'
+import FButton from '@/components/UI/FButton.vue'
 import FormBuilderComparisonTable from '@/components/comparision/FormBuilderComparisonTable.vue'
 import Faq from '@/components/features/Faq.vue'
 import getSiteMeta from '@/utils/getSiteMeta'
@@ -263,20 +268,29 @@ const filteredOptions = (cardNumber) => {
   )
 }
 
+const hasSelection = computed(() => selectedFormBuildersOption.value.some(Boolean))
+
 const handleOptionChange = (selectedOption, cardNumber) => {
   selectedFormBuildersOption.value[cardNumber] = selectedOption
-
-  if (selectedOption) {
-    const newFormBuilder = formBuilders.find((fb) => fb.name === selectedOption)
-    if (newFormBuilder) {
-      selectedFormBuildersDetails[cardNumber] = newFormBuilder
-    }
-  }
+  selectedFormBuildersDetails[cardNumber] = formBuilders.find((fb) => fb.name === selectedOption) || null
 }
 
-const handleViewComparisonClick = (formBuilder1, formBuilder2) => {
+const clearAll = () => {
+  selectedFormBuildersOption.value.forEach((_, cardNumber) => handleOptionChange('', cardNumber))
+}
+
+const comparisonTable = useTemplateRef('comparisonTable')
+
+/**
+ * Loads a popular pair into the first two cards and takes the user to the top of the table.
+ * @param {string} formBuilder1 e.g. "Formester"
+ * @param {string} formBuilder2 e.g. "Typeform"
+ */
+const handleViewComparisonClick = async (formBuilder1, formBuilder2) => {
   handleOptionChange(formBuilder1, 0)
   handleOptionChange(formBuilder2, 1)
+  await nextTick()
+  await comparisonTable.value?.showFirstCategory()
 }
 
 useHead({
@@ -341,6 +355,14 @@ useJsonld([
 </script>
 
 <style scoped>
+/* Always takes its height so the cards don't jump when the first tool is picked */
+.comparison__clear-all {
+  display: flex;
+  justify-content: flex-end;
+  min-height: 32px;
+  margin-top: 24px;
+}
+
 .comparison_card-container {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

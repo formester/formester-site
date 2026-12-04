@@ -990,7 +990,7 @@ export const formBuilders = [
       {
         "id": 233,
         "name": "Gold",
-        "amount": 37,
+        "amount": 18.5,
         "features": [
           {
             "id": 8977,
@@ -1969,7 +1969,7 @@ export const formBuilders = [
       {
         "id": 234,
         "name": "Platinum",
-        "amount": 49,
+        "amount": 24.5,
         "features": [
           {
             "id": 8984,
@@ -2948,7 +2948,7 @@ export const formBuilders = [
       {
         "id": 236,
         "name": "Diamond",
-        "amount": 99,
+        "amount": 49.5,
         "features": [
           {
             "id": 8991,
@@ -4905,7 +4905,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-06-17T12:56:12.784Z",
-    "updatedAt": "2024-07-16T01:16:56.305Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-06-17T12:57:36.900Z"
   },
   {
@@ -5859,7 +5859,7 @@ export const formBuilders = [
           },
           {
             "id": 10464,
-            "value": "500 MB",
+            "value": "Unlimited",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -5889,7 +5889,7 @@ export const formBuilders = [
       {
         "id": 276,
         "name": "Starter",
-        "amount": 15,
+        "amount": 12,
         "features": [
           {
             "id": 10083,
@@ -6838,7 +6838,7 @@ export const formBuilders = [
           },
           {
             "id": 10455,
-            "value": "2 GB",
+            "value": "Unlimited",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -6868,7 +6868,7 @@ export const formBuilders = [
       {
         "id": 274,
         "name": "Expert",
-        "amount": 30,
+        "amount": 24,
         "features": [
           {
             "id": 10111,
@@ -7817,7 +7817,7 @@ export const formBuilders = [
           },
           {
             "id": 10473,
-            "value": "5 GB",
+            "value": "Unlimited",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -7847,7 +7847,7 @@ export const formBuilders = [
       {
         "id": 275,
         "name": "Ultimate",
-        "amount": 50,
+        "amount": 40,
         "features": [
           {
             "id": 10152,
@@ -8787,7 +8787,7 @@ export const formBuilders = [
           },
           {
             "id": 10483,
-            "value": "10 GB",
+            "value": "Unlimited",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -8816,7 +8816,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-16T01:22:09.729Z",
-    "updatedAt": "2024-07-16T22:28:03.399Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-16T01:24:24.692Z"
   },
   {
@@ -8843,7 +8843,7 @@ export const formBuilders = [
           },
           {
             "id": 10817,
-            "value": "10",
+            "value": "Unlimited",
             "feature": {
               "id": 43,
               "title": "No. of Forms",
@@ -8852,7 +8852,7 @@ export const formBuilders = [
           },
           {
             "id": 10811,
-            "value": "100/mo",
+            "value": "Unlimited",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -8861,7 +8861,7 @@ export const formBuilders = [
           },
           {
             "id": 10812,
-            "value": "-",
+            "value": "Unlimited",
             "feature": {
               "id": 45,
               "title": "Form Views",
@@ -8924,7 +8924,7 @@ export const formBuilders = [
           },
           {
             "id": 10822,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 55,
               "title": "Save & Resume",
@@ -8951,7 +8951,7 @@ export const formBuilders = [
           },
           {
             "id": 10823,
-            "value": "<10",
+            "value": "Unlimited",
             "feature": {
               "id": 101,
               "title": "E-Signatures/Form",
@@ -8960,7 +8960,7 @@ export const formBuilders = [
           },
           {
             "id": 10824,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 93,
               "title": "Lookup Field",
@@ -8969,7 +8969,7 @@ export const formBuilders = [
           },
           {
             "id": 10826,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 98,
               "title": "Validation Rules",
@@ -9023,7 +9023,7 @@ export const formBuilders = [
           },
           {
             "id": 10831,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 177,
               "title": "Information Recall",
@@ -9032,7 +9032,7 @@ export const formBuilders = [
           },
           {
             "id": 10832,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 105,
               "title": "Form Booking/Scheduling",
@@ -9059,7 +9059,7 @@ export const formBuilders = [
           },
           {
             "id": 10838,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 179,
               "title": "Multi-language Forms",
@@ -9068,7 +9068,7 @@ export const formBuilders = [
           },
           {
             "id": 10842,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 180,
               "title": "Multiplied field groups",
@@ -9095,7 +9095,7 @@ export const formBuilders = [
           },
           {
             "id": 10841,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 181,
               "title": "Quiz With Countdown Timer",
@@ -9356,7 +9356,7 @@ export const formBuilders = [
           },
           {
             "id": 10871,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 192,
               "title": "HubSpot Integration",
@@ -9383,7 +9383,7 @@ export const formBuilders = [
           },
           {
             "id": 10873,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 195,
               "title": "Airtable Integration",
@@ -9437,7 +9437,7 @@ export const formBuilders = [
           },
           {
             "id": 10881,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 201,
               "title": "Microsoft Teams Integration",
@@ -9473,7 +9473,7 @@ export const formBuilders = [
           },
           {
             "id": 10879,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 205,
               "title": "Inventory Management",
@@ -9563,7 +9563,7 @@ export const formBuilders = [
           },
           {
             "id": 10893,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 68,
               "title": "Meta Pixel Integration",
@@ -9644,7 +9644,7 @@ export const formBuilders = [
           },
           {
             "id": 10903,
-            "value": "No",
+            "value": "2/day",
             "feature": {
               "id": 215,
               "title": "AI-Generated Forms",
@@ -9707,7 +9707,7 @@ export const formBuilders = [
           },
           {
             "id": 10909,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 225,
               "title": "IP Blocking ",
@@ -9716,7 +9716,7 @@ export const formBuilders = [
           },
           {
             "id": 10910,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 226,
               "title": "Email Verification",
@@ -9725,7 +9725,7 @@ export const formBuilders = [
           },
           {
             "id": 10912,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 221,
               "title": "Single sign-on (SSO Login)",
@@ -9752,7 +9752,7 @@ export const formBuilders = [
           },
           {
             "id": 10914,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 222,
               "title": "Audit-log",
@@ -9788,7 +9788,7 @@ export const formBuilders = [
           },
           {
             "id": 10917,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 112,
               "title": "Priority support",
@@ -9804,7 +9804,7 @@ export const formBuilders = [
         "features": [
           {
             "id": 10487,
-            "value": "Unlimited",
+            "value": "1",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -9822,7 +9822,7 @@ export const formBuilders = [
           },
           {
             "id": 10488,
-            "value": "1,000/mo",
+            "value": "Unlimited",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -9831,7 +9831,7 @@ export const formBuilders = [
           },
           {
             "id": 10490,
-            "value": "-",
+            "value": "Unlimited",
             "feature": {
               "id": 45,
               "title": "Form Views",
@@ -9840,7 +9840,7 @@ export const formBuilders = [
           },
           {
             "id": 10489,
-            "value": "-",
+            "value": "Unlimited",
             "feature": {
               "id": 174,
               "title": "Fields per form",
@@ -9894,7 +9894,7 @@ export const formBuilders = [
           },
           {
             "id": 10505,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 55,
               "title": "Save & Resume",
@@ -9930,7 +9930,7 @@ export const formBuilders = [
           },
           {
             "id": 10495,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 93,
               "title": "Lookup Field",
@@ -9939,7 +9939,7 @@ export const formBuilders = [
           },
           {
             "id": 10502,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 98,
               "title": "Validation Rules",
@@ -9993,7 +9993,7 @@ export const formBuilders = [
           },
           {
             "id": 10501,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 177,
               "title": "Information Recall",
@@ -10002,7 +10002,7 @@ export const formBuilders = [
           },
           {
             "id": 10515,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 105,
               "title": "Form Booking/Scheduling",
@@ -10029,7 +10029,7 @@ export const formBuilders = [
           },
           {
             "id": 10507,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 179,
               "title": "Multi-language Forms",
@@ -10038,7 +10038,7 @@ export const formBuilders = [
           },
           {
             "id": 10517,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 180,
               "title": "Multiplied field groups",
@@ -10047,7 +10047,7 @@ export const formBuilders = [
           },
           {
             "id": 10523,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 50,
               "title": "Multi-User Collaboration",
@@ -10065,7 +10065,7 @@ export const formBuilders = [
           },
           {
             "id": 10514,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 181,
               "title": "Quiz With Countdown Timer",
@@ -10353,7 +10353,7 @@ export const formBuilders = [
           },
           {
             "id": 10547,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 195,
               "title": "Airtable Integration",
@@ -10407,7 +10407,7 @@ export const formBuilders = [
           },
           {
             "id": 10555,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 201,
               "title": "Microsoft Teams Integration",
@@ -10443,7 +10443,7 @@ export const formBuilders = [
           },
           {
             "id": 10566,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 205,
               "title": "Inventory Management",
@@ -10515,7 +10515,7 @@ export const formBuilders = [
           },
           {
             "id": 10565,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 65,
               "title": "Google Tag Manager Integration",
@@ -10524,7 +10524,7 @@ export const formBuilders = [
           },
           {
             "id": 10564,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 67,
               "title": "Google Analytics Integration",
@@ -10614,7 +10614,7 @@ export const formBuilders = [
           },
           {
             "id": 10575,
-            "value": "No",
+            "value": "10/day",
             "feature": {
               "id": 215,
               "title": "AI-Generated Forms",
@@ -10677,7 +10677,7 @@ export const formBuilders = [
           },
           {
             "id": 10581,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 225,
               "title": "IP Blocking ",
@@ -10686,7 +10686,7 @@ export const formBuilders = [
           },
           {
             "id": 10584,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 226,
               "title": "Email Verification",
@@ -10695,7 +10695,7 @@ export const formBuilders = [
           },
           {
             "id": 10589,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 221,
               "title": "Single sign-on (SSO Login)",
@@ -10722,7 +10722,7 @@ export const formBuilders = [
           },
           {
             "id": 10583,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 222,
               "title": "Audit-log",
@@ -10774,7 +10774,7 @@ export const formBuilders = [
         "features": [
           {
             "id": 10592,
-            "value": "Unlimited",
+            "value": "25",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -10792,7 +10792,7 @@ export const formBuilders = [
           },
           {
             "id": 10594,
-            "value": "15,000/mo",
+            "value": "Unlimited",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -10801,7 +10801,7 @@ export const formBuilders = [
           },
           {
             "id": 10597,
-            "value": "-",
+            "value": "Unlimited",
             "feature": {
               "id": 45,
               "title": "Form Views",
@@ -10900,7 +10900,7 @@ export const formBuilders = [
           },
           {
             "id": 10607,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 93,
               "title": "Lookup Field",
@@ -10909,7 +10909,7 @@ export const formBuilders = [
           },
           {
             "id": 10610,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 98,
               "title": "Validation Rules",
@@ -10963,7 +10963,7 @@ export const formBuilders = [
           },
           {
             "id": 10616,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 177,
               "title": "Information Recall",
@@ -10999,7 +10999,7 @@ export const formBuilders = [
           },
           {
             "id": 10619,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 179,
               "title": "Multi-language Forms",
@@ -11008,7 +11008,7 @@ export const formBuilders = [
           },
           {
             "id": 10628,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 180,
               "title": "Multiplied field groups",
@@ -11116,7 +11116,7 @@ export const formBuilders = [
           },
           {
             "id": 10634,
-            "value": "No",
+            "value": "CSS",
             "feature": {
               "id": 103,
               "title": "Custom HTML & CSS",
@@ -11305,7 +11305,7 @@ export const formBuilders = [
           },
           {
             "id": 10655,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 193,
               "title": "Salesforce Integration",
@@ -11314,7 +11314,7 @@ export const formBuilders = [
           },
           {
             "id": 10657,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 194,
               "title": "Pipedrive Integration",
@@ -11323,7 +11323,7 @@ export const formBuilders = [
           },
           {
             "id": 10653,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 195,
               "title": "Airtable Integration",
@@ -11377,7 +11377,7 @@ export const formBuilders = [
           },
           {
             "id": 10663,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 201,
               "title": "Microsoft Teams Integration",
@@ -11413,7 +11413,7 @@ export const formBuilders = [
           },
           {
             "id": 10666,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 205,
               "title": "Inventory Management",
@@ -11584,7 +11584,7 @@ export const formBuilders = [
           },
           {
             "id": 10681,
-            "value": "No",
+            "value": "50/day",
             "feature": {
               "id": 215,
               "title": "AI-Generated Forms",
@@ -11647,7 +11647,7 @@ export const formBuilders = [
           },
           {
             "id": 10698,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 225,
               "title": "IP Blocking ",
@@ -11656,7 +11656,7 @@ export const formBuilders = [
           },
           {
             "id": 10700,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 226,
               "title": "Email Verification",
@@ -11692,7 +11692,7 @@ export const formBuilders = [
           },
           {
             "id": 10703,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 222,
               "title": "Audit-log",
@@ -11728,7 +11728,7 @@ export const formBuilders = [
           },
           {
             "id": 10696,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 112,
               "title": "Priority support",
@@ -11771,7 +11771,7 @@ export const formBuilders = [
           },
           {
             "id": 10701,
-            "value": "-",
+            "value": "Unlimited",
             "feature": {
               "id": 45,
               "title": "Form Views",
@@ -11870,7 +11870,7 @@ export const formBuilders = [
           },
           {
             "id": 10716,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 93,
               "title": "Lookup Field",
@@ -11879,7 +11879,7 @@ export const formBuilders = [
           },
           {
             "id": 10719,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 98,
               "title": "Validation Rules",
@@ -11933,7 +11933,7 @@ export const formBuilders = [
           },
           {
             "id": 10720,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 177,
               "title": "Information Recall",
@@ -11969,7 +11969,7 @@ export const formBuilders = [
           },
           {
             "id": 10727,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 179,
               "title": "Multi-language Forms",
@@ -11978,7 +11978,7 @@ export const formBuilders = [
           },
           {
             "id": 10732,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 180,
               "title": "Multiplied field groups",
@@ -12086,7 +12086,7 @@ export const formBuilders = [
           },
           {
             "id": 10736,
-            "value": "No",
+            "value": "CSS",
             "feature": {
               "id": 103,
               "title": "Custom HTML & CSS",
@@ -12275,7 +12275,7 @@ export const formBuilders = [
           },
           {
             "id": 10756,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 193,
               "title": "Salesforce Integration",
@@ -12284,7 +12284,7 @@ export const formBuilders = [
           },
           {
             "id": 10757,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 194,
               "title": "Pipedrive Integration",
@@ -12293,7 +12293,7 @@ export const formBuilders = [
           },
           {
             "id": 10753,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 195,
               "title": "Airtable Integration",
@@ -12347,7 +12347,7 @@ export const formBuilders = [
           },
           {
             "id": 10770,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 201,
               "title": "Microsoft Teams Integration",
@@ -12383,7 +12383,7 @@ export const formBuilders = [
           },
           {
             "id": 10773,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 205,
               "title": "Inventory Management",
@@ -12554,7 +12554,7 @@ export const formBuilders = [
           },
           {
             "id": 10792,
-            "value": "No",
+            "value": "Custom",
             "feature": {
               "id": 215,
               "title": "AI-Generated Forms",
@@ -12617,7 +12617,7 @@ export const formBuilders = [
           },
           {
             "id": 10807,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 225,
               "title": "IP Blocking ",
@@ -12626,7 +12626,7 @@ export const formBuilders = [
           },
           {
             "id": 10798,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 226,
               "title": "Email Verification",
@@ -12635,7 +12635,7 @@ export const formBuilders = [
           },
           {
             "id": 10801,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 221,
               "title": "Single sign-on (SSO Login)",
@@ -12662,7 +12662,7 @@ export const formBuilders = [
           },
           {
             "id": 10808,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 222,
               "title": "Audit-log",
@@ -12698,7 +12698,7 @@ export const formBuilders = [
           },
           {
             "id": 10804,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 112,
               "title": "Priority support",
@@ -12709,7 +12709,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T00:24:26.000Z",
-    "updatedAt": "2024-08-09T10:51:50.007Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z",
     "publishedAt": "2024-07-17T00:53:21.932Z"
   },
   {
@@ -16616,7 +16616,7 @@ export const formBuilders = [
       {
         "id": 290,
         "name": "Forms",
-        "amount": 99,
+        "amount": 83,
         "features": [
           {
             "id": 11675,
@@ -16638,7 +16638,7 @@ export const formBuilders = [
           },
           {
             "id": 11678,
-            "value": "Unlimited",
+            "value": "1,000/form",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -17586,11 +17586,11 @@ export const formBuilders = [
       {
         "id": 289,
         "name": "Suite",
-        "amount": 299,
+        "amount": 250,
         "features": [
           {
             "id": 11461,
-            "value": "5",
+            "value": "3",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -17608,7 +17608,7 @@ export const formBuilders = [
           },
           {
             "id": 11460,
-            "value": "Unlimited",
+            "value": "5,000/form",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -18560,7 +18560,7 @@ export const formBuilders = [
         "features": [
           {
             "id": 11567,
-            "value": "Custom",
+            "value": "Unlimited",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -19525,7 +19525,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T01:24:27.287Z",
-    "updatedAt": "2024-07-17T01:40:27.720Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T01:40:27.713Z"
   },
   {
@@ -21491,12 +21491,12 @@ export const formBuilders = [
     "plan": [
       {
         "id": 293,
-        "name": "Free",
+        "name": "Starter (Free)",
         "amount": 0,
         "features": [
           {
             "id": 12000,
-            "value": "1/Team",
+            "value": "1",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -22462,11 +22462,11 @@ export const formBuilders = [
       {
         "id": 295,
         "name": "Bronze",
-        "amount": 39,
+        "amount": 34,
         "features": [
           {
             "id": 12218,
-            "value": "1/Team",
+            "value": "1",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -23432,11 +23432,11 @@ export const formBuilders = [
       {
         "id": 294,
         "name": "Silver",
-        "amount": 49,
+        "amount": 39,
         "features": [
           {
             "id": 12326,
-            "value": "1/Team",
+            "value": "1",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -24402,11 +24402,11 @@ export const formBuilders = [
       {
         "id": 296,
         "name": "Gold",
-        "amount": 129,
+        "amount": 99,
         "features": [
           {
             "id": 12100,
-            "value": "1/Team",
+            "value": "1",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -25371,7 +25371,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T02:06:44.429Z",
-    "updatedAt": "2024-07-17T02:26:52.567Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:06:47.171Z"
   },
   {
@@ -30246,983 +30246,13 @@ export const formBuilders = [
     },
     "plan": [
       {
-        "id": 304,
-        "name": "Essentials",
-        "amount": 29,
-        "features": [
-          {
-            "id": 12971,
-            "value": "1",
-            "feature": {
-              "id": 42,
-              "title": "No. of Users",
-              "description": "Number of people who can use the form builder."
-            }
-          },
-          {
-            "id": 12975,
-            "value": "Unlimited",
-            "feature": {
-              "id": 43,
-              "title": "No. of Forms",
-              "description": "Number of forms you can create."
-            }
-          },
-          {
-            "id": 12973,
-            "value": "100/mo",
-            "feature": {
-              "id": 44,
-              "title": "Form Responses",
-              "description": "Number of times people can submit the forms."
-            }
-          },
-          {
-            "id": 12977,
-            "value": "Unlimited",
-            "feature": {
-              "id": 45,
-              "title": "Form Views",
-              "description": "The number of times your form has been accessed or viewed by users."
-            }
-          },
-          {
-            "id": 12972,
-            "value": "26+",
-            "feature": {
-              "id": 174,
-              "title": "Fields per form",
-              "description": " The number of Form Elements/Questions you can add to a single Form."
-            }
-          },
-          {
-            "id": 12974,
-            "value": "Yes",
-            "feature": {
-              "id": 47,
-              "title": "File Uploads",
-              "description": "Users can upload & submit their documents or images in the form. "
-            }
-          },
-          {
-            "id": 12981,
-            "value": "10 MB",
-            "feature": {
-              "id": 175,
-              "title": "Upload Size Limit/File",
-              "description": "Maximum file size you could upload in a form."
-            }
-          },
-          {
-            "id": 12976,
-            "value": "1 GB",
-            "feature": {
-              "id": 48,
-              "title": "Total File Storage",
-              "description": "Total space available for storing uploaded files."
-            }
-          },
-          {
-            "id": 12980,
-            "value": "700+",
-            "feature": {
-              "id": 75,
-              "title": "No. of Free Templates",
-              "description": "Pre-made form designs you can use."
-            }
-          },
-          {
-            "id": 12978,
-            "value": "Yes",
-            "feature": {
-              "id": 89,
-              "title": "Embeddable Forms",
-              "description": "Forms that can be easily embedded into websites."
-            }
-          },
-          {
-            "id": 12979,
-            "value": "Yes",
-            "feature": {
-              "id": 55,
-              "title": "Save & Resume",
-              "description": "Allow users to save their progress and return to complete the form later."
-            }
-          },
-          {
-            "id": 12982,
-            "value": "Yes",
-            "feature": {
-              "id": 62,
-              "title": "Collect Payments",
-              "description": "Accept payments through the form."
-            }
-          },
-          {
-            "id": 12984,
-            "value": "Yes",
-            "feature": {
-              "id": 91,
-              "title": "Conditional Logic ",
-              "description": "Display or hide fields based on user responses."
-            }
-          },
-          {
-            "id": 12983,
-            "value": "Yes",
-            "feature": {
-              "id": 101,
-              "title": "E-Signatures/Form",
-              "description": "Number of E-signatures you can collect within a single form."
-            }
-          },
-          {
-            "id": 12989,
-            "value": "-",
-            "feature": {
-              "id": 93,
-              "title": "Lookup Field",
-              "description": "Fields that retrieve data from other sources."
-            }
-          },
-          {
-            "id": 12985,
-            "value": "-",
-            "feature": {
-              "id": 98,
-              "title": "Validation Rules",
-              "description": "Set rules to ensure users input data correctly."
-            }
-          },
-          {
-            "id": 12991,
-            "value": "Yes",
-            "feature": {
-              "id": 92,
-              "title": "Calculating Fields",
-              "description": "Fields that can perform calculations."
-            }
-          },
-          {
-            "id": 12987,
-            "value": "Yes",
-            "feature": {
-              "id": 102,
-              "title": "Rating Scales",
-              "description": "Users can rate on a scale of 1-5"
-            }
-          },
-          {
-            "id": 12990,
-            "value": "-",
-            "feature": {
-              "id": 96,
-              "title": "Repeater Fields",
-              "description": "Add repeating sections in a form."
-            }
-          },
-          {
-            "id": 12992,
-            "value": "Yes",
-            "feature": {
-              "id": 141,
-              "title": "Hidden Fields",
-              "description": "Allows you to store data without showing up to the user."
-            }
-          },
-          {
-            "id": 12988,
-            "value": "-",
-            "feature": {
-              "id": 176,
-              "title": "Address Auto-complete",
-              "description": "Auto fills Users address using Google Places API."
-            }
-          },
-          {
-            "id": 12986,
-            "value": "Yes",
-            "feature": {
-              "id": 177,
-              "title": "Information Recall",
-              "description": "Allows you to recall answers from previous questions to later ones."
-            }
-          },
-          {
-            "id": 13000,
-            "value": "Yes",
-            "feature": {
-              "id": 105,
-              "title": "Form Booking/Scheduling",
-              "description": "Users can schedule appointments through the form."
-            }
-          },
-          {
-            "id": 12995,
-            "value": "No",
-            "feature": {
-              "id": 178,
-              "title": "Offline Forms",
-              "description": "Users can fill in the form even when they are offline."
-            }
-          },
-          {
-            "id": 12994,
-            "value": "Yes",
-            "feature": {
-              "id": 97,
-              "title": "Multi-Page Forms",
-              "description": "Forms split into several pages."
-            }
-          },
-          {
-            "id": 12996,
-            "value": "Yes",
-            "feature": {
-              "id": 179,
-              "title": "Multi-language Forms",
-              "description": "Users can fill the form in multiple languages."
-            }
-          },
-          {
-            "id": 12993,
-            "value": "Yes",
-            "feature": {
-              "id": 180,
-              "title": "Multiplied field groups",
-              "description": "Allows you to group a set of fields that repeats as needed, allowing users to input multiple data."
-            }
-          },
-          {
-            "id": 12999,
-            "value": "No",
-            "feature": {
-              "id": 50,
-              "title": "Multi-User Collaboration",
-              "description": "Multiple Users can collaborate to build and respond to a form."
-            }
-          },
-          {
-            "id": 12997,
-            "value": "Yes",
-            "feature": {
-              "id": 94,
-              "title": "Quiz Scoring",
-              "description": "Allows you to automatically generate scores based on the user's answers."
-            }
-          },
-          {
-            "id": 13003,
-            "value": "-",
-            "feature": {
-              "id": 181,
-              "title": "Quiz With Countdown Timer",
-              "description": "Allows you to set-up timed quizzes."
-            }
-          },
-          {
-            "id": 12998,
-            "value": "Yes",
-            "feature": {
-              "id": 182,
-              "title": "Outcome Based Quizzes",
-              "description": "Shows different outcomes by linking answers to endings."
-            }
-          },
-          {
-            "id": 13001,
-            "value": "No",
-            "feature": {
-              "id": 81,
-              "title": "Remove Form Builder logo",
-              "description": "Remove the form builder's branding."
-            }
-          },
-          {
-            "id": 13002,
-            "value": "No",
-            "feature": {
-              "id": 183,
-              "title": "White Labeling ",
-              "description": "Gain full customization & ownership over your forms."
-            }
-          },
-          {
-            "id": 13004,
-            "value": "-",
-            "feature": {
-              "id": 184,
-              "title": "Custom Branding Kit",
-              "description": "Customize the forms to reflect your brand."
-            }
-          },
-          {
-            "id": 13005,
-            "value": "Yes",
-            "feature": {
-              "id": 77,
-              "title": "Add logo",
-              "description": "Put your logo on the form."
-            }
-          },
-          {
-            "id": 13026,
-            "value": "-",
-            "feature": {
-              "id": 78,
-              "title": "Custom Favicon",
-              "description": "Use your own favicon for the domain."
-            }
-          },
-          {
-            "id": 13008,
-            "value": "Yes",
-            "feature": {
-              "id": 79,
-              "title": "Custom fonts",
-              "description": "Customize fonts within the form."
-            }
-          },
-          {
-            "id": 13009,
-            "value": "Yes",
-            "feature": {
-              "id": 80,
-              "title": "Custom Themes",
-              "description": "Customize themes of your forms."
-            }
-          },
-          {
-            "id": 13007,
-            "value": "No",
-            "feature": {
-              "id": 103,
-              "title": "Custom HTML & CSS",
-              "description": "Design and style your forms with custom code."
-            }
-          },
-          {
-            "id": 13017,
-            "value": "Yes",
-            "feature": {
-              "id": 84,
-              "title": "Custom Thank You Pages",
-              "description": "Customize thank you pages after form submission."
-            }
-          },
-          {
-            "id": 13011,
-            "value": "No",
-            "feature": {
-              "id": 76,
-              "title": "Custom Domain",
-              "description": "Use your own website address for the form."
-            }
-          },
-          {
-            "id": 13006,
-            "value": "No",
-            "feature": {
-              "id": 185,
-              "title": "Custom Link For Forms",
-              "description": "Create unique URLs for your individual forms."
-            }
-          },
-          {
-            "id": 13010,
-            "value": "Yes",
-            "feature": {
-              "id": 186,
-              "title": "Edit Share Preview",
-              "description": "Edit the Title, Description & Thumbnail of your forms in Shared Preview."
-            }
-          },
-          {
-            "id": 13014,
-            "value": "Yes",
-            "feature": {
-              "id": 187,
-              "title": "Generate QR Codes",
-              "description": "Generate QR codes for your forms within the form builder."
-            }
-          },
-          {
-            "id": 13013,
-            "value": "Yes",
-            "feature": {
-              "id": 188,
-              "title": "Share on Social Platforms",
-              "description": "Share your forms on social media directly from the form builder "
-            }
-          },
-          {
-            "id": 13016,
-            "value": "2,000+",
-            "feature": {
-              "id": 56,
-              "title": "Third-Party Integration",
-              "description": "Connect the form with third-party apps and services."
-            }
-          },
-          {
-            "id": 13067,
-            "value": "No",
-            "feature": {
-              "id": 49,
-              "title": "API access",
-              "description": "Connect your forms with third-party APIs"
-            }
-          },
-          {
-            "id": 13012,
-            "value": "Yes",
-            "feature": {
-              "id": 58,
-              "title": "Webhooks Integration",
-              "description": "Connect your forms with apps or services that do not have specific native integrations."
-            }
-          },
-          {
-            "id": 13019,
-            "value": "Yes",
-            "feature": {
-              "id": 61,
-              "title": "Zapier integration ",
-              "description": "Integrate with thousands of apps using Zapier."
-            }
-          },
-          {
-            "id": 13018,
-            "value": "Yes",
-            "feature": {
-              "id": 189,
-              "title": "Make Integration",
-              "description": "Integrate your forms with thousands of apps using Make."
-            }
-          },
-          {
-            "id": 13020,
-            "value": "0%",
-            "feature": {
-              "id": 190,
-              "title": "Commission on Payments (%)",
-              "description": "A % of the payment goes to the form builder as commission."
-            }
-          },
-          {
-            "id": 13015,
-            "value": "No",
-            "feature": {
-              "id": 69,
-              "title": "PayPal Integration",
-              "description": "Accept PayPal payments through the form."
-            }
-          },
-          {
-            "id": 13022,
-            "value": "Yes",
-            "feature": {
-              "id": 70,
-              "title": "Stripe Integration",
-              "description": "Accept Stripe payments through the form."
-            }
-          },
-          {
-            "id": 13029,
-            "value": "Yes",
-            "feature": {
-              "id": 71,
-              "title": "Square Integration",
-              "description": "Accept Square payments through the form."
-            }
-          },
-          {
-            "id": 13025,
-            "value": "Yes",
-            "feature": {
-              "id": 72,
-              "title": "Braintree Integration",
-              "description": "Accept Braintree payments through the form."
-            }
-          },
-          {
-            "id": 13028,
-            "value": "Yes",
-            "feature": {
-              "id": 73,
-              "title": "Razorpay Integration",
-              "description": "Accept Razorpay payments through the form."
-            }
-          },
-          {
-            "id": 13051,
-            "value": "Yes",
-            "feature": {
-              "id": 74,
-              "title": "Google Pay Integration",
-              "description": "Accept Google Pay payments through the form."
-            }
-          },
-          {
-            "id": 13021,
-            "value": "Yes",
-            "feature": {
-              "id": 191,
-              "title": "Zoho CRM Integration",
-              "description": "Integrate your online forms with Zoho CRM. "
-            }
-          },
-          {
-            "id": 13024,
-            "value": "Yes",
-            "feature": {
-              "id": 192,
-              "title": "HubSpot Integration",
-              "description": "Integrate your online forms with HubSpot."
-            }
-          },
-          {
-            "id": 13030,
-            "value": "No",
-            "feature": {
-              "id": 193,
-              "title": "Salesforce Integration",
-              "description": "Integrate your online forms with Salesforce."
-            }
-          },
-          {
-            "id": 13023,
-            "value": "No",
-            "feature": {
-              "id": 194,
-              "title": "Pipedrive Integration",
-              "description": "Integrate your online forms with Pipedrive."
-            }
-          },
-          {
-            "id": 13034,
-            "value": "Yes",
-            "feature": {
-              "id": 195,
-              "title": "Airtable Integration",
-              "description": "Integrate your online forms with Airtable."
-            }
-          },
-          {
-            "id": 13035,
-            "value": "Yes",
-            "feature": {
-              "id": 196,
-              "title": "Mailchimp Integration",
-              "description": "Integrate your online forms with Mailchimp email marketing platform."
-            }
-          },
-          {
-            "id": 13036,
-            "value": "Yes",
-            "feature": {
-              "id": 197,
-              "title": "ActiveCampaign Integration",
-              "description": "Integrate your online forms with ActiveCampaign email marketing platform."
-            }
-          },
-          {
-            "id": 13027,
-            "value": "Yes",
-            "feature": {
-              "id": 198,
-              "title": "Google Sheets Integration",
-              "description": "Integrate your online forms with Google Sheets."
-            }
-          },
-          {
-            "id": 13031,
-            "value": "Yes",
-            "feature": {
-              "id": 199,
-              "title": "Slack Integration",
-              "description": "Integrate your online forms with Slack."
-            }
-          },
-          {
-            "id": 13037,
-            "value": "Yes",
-            "feature": {
-              "id": 200,
-              "title": "Discord Integration",
-              "description": "Integrate your online forms with Discord."
-            }
-          },
-          {
-            "id": 13039,
-            "value": "No",
-            "feature": {
-              "id": 201,
-              "title": "Microsoft Teams Integration",
-              "description": "Integrate your online forms with Microsoft Teams."
-            }
-          },
-          {
-            "id": 13032,
-            "value": "No",
-            "feature": {
-              "id": 202,
-              "title": "Shopify Integration",
-              "description": "Integrate your online forms with Shopify."
-            }
-          },
-          {
-            "id": 13033,
-            "value": "No",
-            "feature": {
-              "id": 203,
-              "title": "WooCommerce Integration",
-              "description": "Integrate your online forms with WooCommerce."
-            }
-          },
-          {
-            "id": 13041,
-            "value": "No",
-            "feature": {
-              "id": 204,
-              "title": "BigCommerce Integration",
-              "description": "Integrate your online forms with BigCommerce."
-            }
-          },
-          {
-            "id": 13042,
-            "value": "Yes",
-            "feature": {
-              "id": 205,
-              "title": "Inventory Management",
-              "description": "Create products & options that can be used in Order Cart & Dropdown fields on your forms."
-            }
-          },
-          {
-            "id": 13040,
-            "value": "Yes",
-            "feature": {
-              "id": 51,
-              "title": "Submission Reports",
-              "description": "Reports on the data submitted through forms."
-            }
-          },
-          {
-            "id": 13043,
-            "value": "Yes",
-            "feature": {
-              "id": 87,
-              "title": "Export Submissions",
-              "description": "Download your form responses in different formats."
-            }
-          },
-          {
-            "id": 13048,
-            "value": "No",
-            "feature": {
-              "id": 206,
-              "title": "View Partial Submissions",
-              "description": "View & analyse partial or incomplete forms."
-            }
-          },
-          {
-            "id": 13038,
-            "value": "No",
-            "feature": {
-              "id": 207,
-              "title": "Completion Rates",
-              "description": "The total number of people who completed form divided by the total number of people who visited the form."
-            }
-          },
-          {
-            "id": 13062,
-            "value": "No",
-            "feature": {
-              "id": 208,
-              "title": "Drop off rates",
-              "description": "Number of people abandoned their purchase/ number of people who initiated it."
-            }
-          },
-          {
-            "id": 13044,
-            "value": "Yes",
-            "feature": {
-              "id": 90,
-              "title": "Custom Reports",
-              "description": "Create detailed and tailored reports from your form data."
-            }
-          },
-          {
-            "id": 13050,
-            "value": "Yes",
-            "feature": {
-              "id": 88,
-              "title": "Custom PDFs",
-              "description": "Generate personalized PDFs of form submission data."
-            }
-          },
-          {
-            "id": 13045,
-            "value": "Yes",
-            "feature": {
-              "id": 65,
-              "title": "Google Tag Manager Integration",
-              "description": "Integrate your forms with Google Tag Manager."
-            }
-          },
-          {
-            "id": 13046,
-            "value": "Yes",
-            "feature": {
-              "id": 67,
-              "title": "Google Analytics Integration",
-              "description": "Integrate your forms with Google Analytics to track user behavior."
-            }
-          },
-          {
-            "id": 13049,
-            "value": "Yes",
-            "feature": {
-              "id": 68,
-              "title": "Meta Pixel Integration",
-              "description": "Use Meta (Facebook) Pixel with the form."
-            }
-          },
-          {
-            "id": 13052,
-            "value": "No",
-            "feature": {
-              "id": 210,
-              "title": "Set Response Limits",
-              "description": "Set limits on the number of submissions for your forms"
-            }
-          },
-          {
-            "id": 13047,
-            "value": "No",
-            "feature": {
-              "id": 211,
-              "title": "Set Submission Start Date",
-              "description": "Gain control over the start date of the form submissions."
-            }
-          },
-          {
-            "id": 13055,
-            "value": "No",
-            "feature": {
-              "id": 212,
-              "title": "Set Submission End Date",
-              "description": "Set a deadline over your form submissions."
-            }
-          },
-          {
-            "id": 13054,
-            "value": "Yes",
-            "feature": {
-              "id": 83,
-              "title": "Get Submission Notifications",
-              "description": "Receive alerts when someone fills your forms."
-            }
-          },
-          {
-            "id": 13053,
-            "value": "Yes",
-            "feature": {
-              "id": 142,
-              "title": "Email Autoresponder",
-              "description": "Automatically send emails to respondents upon form submission."
-            }
-          },
-          {
-            "id": 13068,
-            "value": "Yes",
-            "feature": {
-              "id": 213,
-              "title": "Conditional Autoresponder",
-              "description": "Send customized notification based on the user's input in the form."
-            }
-          },
-          {
-            "id": 13066,
-            "value": "Yes",
-            "feature": {
-              "id": 82,
-              "title": "Customize Email Notifications",
-              "description": "Personalized email alerts for form submissions."
-            }
-          },
-          {
-            "id": 13076,
-            "value": "Yes",
-            "feature": {
-              "id": 214,
-              "title": "SMTP (Simple Mail Transfer Protocol)",
-              "description": "Send emails through your own SMTP server."
-            }
-          },
-          {
-            "id": 13056,
-            "value": "-",
-            "feature": {
-              "id": 215,
-              "title": "AI-Generated Forms",
-              "description": "Create surveys, forms and quizzes with AI-powered question generation."
-            }
-          },
-          {
-            "id": 13060,
-            "value": "-",
-            "feature": {
-              "id": 216,
-              "title": "Smart Data Validation",
-              "description": "Automate the process of data validation using AI."
-            }
-          },
-          {
-            "id": 13059,
-            "value": "-",
-            "feature": {
-              "id": 217,
-              "title": "Automated Analytics",
-              "description": "Automate data analytics of your form submission data using AI."
-            }
-          },
-          {
-            "id": 13058,
-            "value": "-",
-            "feature": {
-              "id": 218,
-              "title": "AI-Spam Protection",
-              "description": "Automatically check and flag spams using AI trained model."
-            }
-          },
-          {
-            "id": 13065,
-            "value": "Yes",
-            "feature": {
-              "id": 219,
-              "title": "reCAPTCHA",
-              "description": "Integrate Google's reCAPTCHA into the forms to prevent spam."
-            }
-          },
-          {
-            "id": 13061,
-            "value": "-",
-            "feature": {
-              "id": 224,
-              "title": "hCaptcha",
-              "description": "Integrate image based spam protection into your forms."
-            }
-          },
-          {
-            "id": 13064,
-            "value": "-",
-            "feature": {
-              "id": 220,
-              "title": "Honeypot Integration",
-              "description": "Prevent spam using Honeypot fields which are only visible to bots."
-            }
-          },
-          {
-            "id": 13063,
-            "value": "-",
-            "feature": {
-              "id": 225,
-              "title": "IP Blocking ",
-              "description": "Block submissions form determined list of IPs."
-            }
-          },
-          {
-            "id": 13102,
-            "value": "Yes",
-            "feature": {
-              "id": 226,
-              "title": "Email Verification",
-              "description": "Prompt the user for email verification to complete the submission."
-            }
-          },
-          {
-            "id": 13097,
-            "value": "No",
-            "feature": {
-              "id": 221,
-              "title": "Single sign-on (SSO Login)",
-              "description": "Allow users to login using only one set of login credentials."
-            }
-          },
-          {
-            "id": 13070,
-            "value": "Yes",
-            "feature": {
-              "id": 143,
-              "title": "SSL Encryption",
-              "description": "Protect data with secure, encrypted connections."
-            }
-          },
-          {
-            "id": 13069,
-            "value": "Yes",
-            "feature": {
-              "id": 144,
-              "title": "2-Factor Authentication",
-              "description": "Increase security with two factor authentication."
-            }
-          },
-          {
-            "id": 13072,
-            "value": "Yes",
-            "feature": {
-              "id": 222,
-              "title": "Audit-log",
-              "description": "Secure your forms with Audit-logs which tracks the changes done to the forms."
-            }
-          },
-          {
-            "id": 13074,
-            "value": "Yes",
-            "feature": {
-              "id": 109,
-              "title": "GDPR Compliance",
-              "description": "Make sure your forms meet European data protection standards."
-            }
-          },
-          {
-            "id": 13075,
-            "value": "No",
-            "feature": {
-              "id": 110,
-              "title": "HIPAA Compliance",
-              "description": "Make sure your forms meet healthcare data protection standards."
-            }
-          },
-          {
-            "id": 13078,
-            "value": "Yes",
-            "feature": {
-              "id": 113,
-              "title": "General Support",
-              "description": "Standard email support."
-            }
-          },
-          {
-            "id": 13077,
-            "value": "No",
-            "feature": {
-              "id": 112,
-              "title": "Priority support",
-              "description": "Expedited customer support to resolve your issues faster."
-            }
-          }
-        ]
-      },
-      {
         "id": 305,
         "name": "Pro",
-        "amount": 59,
+        "amount": 49,
         "features": [
           {
             "id": 13189,
-            "value": "3",
+            "value": "Unlimited",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -31240,7 +30270,7 @@ export const formBuilders = [
           },
           {
             "id": 13185,
-            "value": "1,000/mo",
+            "value": "Unlimited",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -32188,11 +31218,11 @@ export const formBuilders = [
       {
         "id": 303,
         "name": "Business",
-        "amount": 129,
+        "amount": 124,
         "features": [
           {
             "id": 13296,
-            "value": "5",
+            "value": "Unlimited",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -32210,7 +31240,7 @@ export const formBuilders = [
           },
           {
             "id": 13301,
-            "value": "10,000/mo",
+            "value": "Unlimited",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -34127,7 +33157,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T02:31:02.355Z",
-    "updatedAt": "2024-07-17T04:03:41.738Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:31:25.758Z"
   },
   {
@@ -35111,11 +34141,11 @@ export const formBuilders = [
       {
         "id": 306,
         "name": "Pro",
-        "amount": 29,
+        "amount": 24,
         "features": [
           {
             "id": 13403,
-            "value": "1+",
+            "value": "Unlimited",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -36080,7 +35110,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T02:32:25.245Z",
-    "updatedAt": "2024-07-17T04:16:08.512Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:32:28.050Z"
   },
   {
@@ -37073,7 +36103,7 @@ export const formBuilders = [
       {
         "id": 311,
         "name": "Basic",
-        "amount": 25,
+        "amount": 28,
         "features": [
           {
             "id": 13620,
@@ -38052,7 +37082,7 @@ export const formBuilders = [
       {
         "id": 312,
         "name": "Plus",
-        "amount": 50,
+        "amount": 56,
         "features": [
           {
             "id": 13722,
@@ -39031,7 +38061,7 @@ export const formBuilders = [
       {
         "id": 309,
         "name": "Business",
-        "amount": 83,
+        "amount": 91,
         "features": [
           {
             "id": 13942,
@@ -40014,7 +39044,7 @@ export const formBuilders = [
         "features": [
           {
             "id": 14048,
-            "value": "Custom",
+            "value": "Custom (6+)",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -40988,7 +40018,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T02:34:22.524Z",
-    "updatedAt": "2024-07-17T04:55:21.371Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:34:28.018Z"
   },
   {
@@ -41981,11 +41011,11 @@ export const formBuilders = [
       {
         "id": 313,
         "name": "Starter",
-        "amount": 14.08,
+        "amount": 16.25,
         "features": [
           {
             "id": 14163,
-            "value": "1+",
+            "value": "1",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -41994,7 +41024,7 @@ export const formBuilders = [
           },
           {
             "id": 14159,
-            "value": "25",
+            "value": "10",
             "feature": {
               "id": 43,
               "title": "No. of Forms",
@@ -42003,7 +41033,7 @@ export const formBuilders = [
           },
           {
             "id": 14160,
-            "value": "5,000/mo",
+            "value": "1,000/mo",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -42039,7 +41069,7 @@ export const formBuilders = [
           },
           {
             "id": 14165,
-            "value": "150 MB",
+            "value": "25 MB",
             "feature": {
               "id": 175,
               "title": "Upload Size Limit/File",
@@ -42960,11 +41990,11 @@ export const formBuilders = [
       {
         "id": 316,
         "name": "Professional",
-        "amount": 29.08,
+        "amount": 33.25,
         "features": [
           {
             "id": 14486,
-            "value": "1+",
+            "value": "5",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -42973,7 +42003,7 @@ export const formBuilders = [
           },
           {
             "id": 14480,
-            "value": "100",
+            "value": "Unlimited",
             "feature": {
               "id": 43,
               "title": "No. of Forms",
@@ -42982,7 +42012,7 @@ export const formBuilders = [
           },
           {
             "id": 14488,
-            "value": "20,000/mo",
+            "value": "5,000/mo",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -43018,7 +42048,7 @@ export const formBuilders = [
           },
           {
             "id": 14485,
-            "value": "150 MB",
+            "value": "25 MB",
             "feature": {
               "id": 175,
               "title": "Upload Size Limit/File",
@@ -43027,7 +42057,7 @@ export const formBuilders = [
           },
           {
             "id": 14493,
-            "value": "10 GB",
+            "value": "5 GB",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -43939,11 +42969,11 @@ export const formBuilders = [
       {
         "id": 315,
         "name": "Advanced",
-        "amount": 74.08,
+        "amount": 83.25,
         "features": [
           {
             "id": 14375,
-            "value": "1+",
+            "value": "20",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -43952,7 +42982,7 @@ export const formBuilders = [
           },
           {
             "id": 14376,
-            "value": "200",
+            "value": "Unlimited",
             "feature": {
               "id": 43,
               "title": "No. of Forms",
@@ -43961,7 +42991,7 @@ export const formBuilders = [
           },
           {
             "id": 14377,
-            "value": "100,000/mo",
+            "value": "25,000/mo",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -43997,7 +43027,7 @@ export const formBuilders = [
           },
           {
             "id": 14384,
-            "value": "150 MB",
+            "value": "25 MB",
             "feature": {
               "id": 175,
               "title": "Upload Size Limit/File",
@@ -44006,7 +43036,7 @@ export const formBuilders = [
           },
           {
             "id": 14385,
-            "value": "100 GB",
+            "value": "10 GB",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -44918,11 +43948,11 @@ export const formBuilders = [
       {
         "id": 317,
         "name": "Ultimate",
-        "amount": 183.25,
+        "amount": 210.25,
         "features": [
           {
             "id": 14593,
-            "value": "1+",
+            "value": "60",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -44940,7 +43970,7 @@ export const formBuilders = [
           },
           {
             "id": 14591,
-            "value": "Unlimited",
+            "value": "200,000/mo",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -44976,7 +44006,7 @@ export const formBuilders = [
           },
           {
             "id": 14595,
-            "value": "150 MB",
+            "value": "25 MB",
             "feature": {
               "id": 175,
               "title": "Upload Size Limit/File",
@@ -44985,7 +44015,7 @@ export const formBuilders = [
           },
           {
             "id": 14602,
-            "value": "100 GB+",
+            "value": "20 GB",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -45896,7 +44926,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T02:36:32.805Z",
-    "updatedAt": "2024-07-17T02:36:37.023Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:36:36.999Z"
   },
   {
@@ -46889,7 +45919,7 @@ export const formBuilders = [
       {
         "id": 318,
         "name": "Basic",
-        "amount": 6.95,
+        "amount": 10,
         "features": [
           {
             "id": 14805,
@@ -47868,7 +46898,7 @@ export const formBuilders = [
       {
         "id": 319,
         "name": "Standard",
-        "amount": 17.3,
+        "amount": 25,
         "features": [
           {
             "id": 15021,
@@ -47935,7 +46965,7 @@ export const formBuilders = [
           },
           {
             "id": 15033,
-            "value": "2 GB ",
+            "value": "2 GB",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -48847,7 +47877,7 @@ export const formBuilders = [
       {
         "id": 321,
         "name": "Professional",
-        "amount": 35,
+        "amount": 50,
         "features": [
           {
             "id": 14932,
@@ -48914,7 +47944,7 @@ export const formBuilders = [
           },
           {
             "id": 14923,
-            "value": "5 GB ",
+            "value": "5 GB",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -49826,7 +48856,7 @@ export const formBuilders = [
       {
         "id": 322,
         "name": "Premium",
-        "amount": 69.5,
+        "amount": 90,
         "features": [
           {
             "id": 15130,
@@ -50804,7 +49834,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T02:38:36.906Z",
-    "updatedAt": "2024-07-17T06:20:20.553Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:38:42.951Z"
   },
   {
@@ -50840,7 +49870,7 @@ export const formBuilders = [
           },
           {
             "id": 15455,
-            "value": "500/mo",
+            "value": "100/mo",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -51788,11 +50818,11 @@ export const formBuilders = [
       {
         "id": 325,
         "name": "Pro",
-        "amount": 15,
+        "amount": 19,
         "features": [
           {
             "id": 15240,
-            "value": "$5/user/month",
+            "value": "2",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -52758,11 +51788,11 @@ export const formBuilders = [
       {
         "id": 323,
         "name": "Team",
-        "amount": 35,
+        "amount": 39,
         "features": [
           {
             "id": 15341,
-            "value": "$5/user/month",
+            "value": "5",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -53728,11 +52758,11 @@ export const formBuilders = [
       {
         "id": 326,
         "name": "Enterprise",
-        "amount": 99,
+        "amount": 129,
         "features": [
           {
             "id": 15564,
-            "value": "$5/user/month",
+            "value": "20",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -54706,7 +53736,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T02:40:41.778Z",
-    "updatedAt": "2024-07-17T08:37:59.014Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:40:44.860Z"
   },
   {
@@ -55690,7 +54720,7 @@ export const formBuilders = [
       {
         "id": 327,
         "name": "Starter",
-        "amount": 19,
+        "amount": 15,
         "features": [
           {
             "id": 16001,
@@ -56660,7 +55690,7 @@ export const formBuilders = [
       {
         "id": 329,
         "name": "Pro",
-        "amount": 49,
+        "amount": 40,
         "features": [
           {
             "id": 15671,
@@ -57630,7 +56660,7 @@ export const formBuilders = [
       {
         "id": 330,
         "name": "Business",
-        "amount": 89,
+        "amount": 75,
         "features": [
           {
             "id": 15883,
@@ -58599,7 +57629,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T02:42:24.617Z",
-    "updatedAt": "2024-07-17T09:00:45.491Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:42:27.411Z"
   },
   {
@@ -58635,7 +57665,7 @@ export const formBuilders = [
           },
           {
             "id": 16215,
-            "value": "100/mo",
+            "value": "Unlimited",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -58680,7 +57710,7 @@ export const formBuilders = [
           },
           {
             "id": 16216,
-            "value": "100 MB",
+            "value": "1 GB",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -59592,7 +58622,7 @@ export const formBuilders = [
       {
         "id": 334,
         "name": "Pro",
-        "amount": 19,
+        "amount": 29,
         "features": [
           {
             "id": 16536,
@@ -59614,7 +58644,7 @@ export const formBuilders = [
           },
           {
             "id": 16568,
-            "value": "5,000/mo",
+            "value": "Unlimited",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -59659,7 +58689,7 @@ export const formBuilders = [
           },
           {
             "id": 16538,
-            "value": "2 GB",
+            "value": "5 GB",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -60560,976 +59590,6 @@ export const formBuilders = [
         ]
       },
       {
-        "id": 332,
-        "name": "Team",
-        "amount": 48,
-        "features": [
-          {
-            "id": 16103,
-            "value": "3",
-            "feature": {
-              "id": 42,
-              "title": "No. of Users",
-              "description": "Number of people who can use the form builder."
-            }
-          },
-          {
-            "id": 16104,
-            "value": "Unlimited",
-            "feature": {
-              "id": 43,
-              "title": "No. of Forms",
-              "description": "Number of forms you can create."
-            }
-          },
-          {
-            "id": 16107,
-            "value": "20,000/mo",
-            "feature": {
-              "id": 44,
-              "title": "Form Responses",
-              "description": "Number of times people can submit the forms."
-            }
-          },
-          {
-            "id": 16105,
-            "value": "Unlimited",
-            "feature": {
-              "id": 45,
-              "title": "Form Views",
-              "description": "The number of times your form has been accessed or viewed by users."
-            }
-          },
-          {
-            "id": 16123,
-            "value": "Unlimited",
-            "feature": {
-              "id": 174,
-              "title": "Fields per form",
-              "description": " The number of Form Elements/Questions you can add to a single Form."
-            }
-          },
-          {
-            "id": 16108,
-            "value": "Yes",
-            "feature": {
-              "id": 47,
-              "title": "File Uploads",
-              "description": "Users can upload & submit their documents or images in the form. "
-            }
-          },
-          {
-            "id": 16106,
-            "value": "100 MB",
-            "feature": {
-              "id": 175,
-              "title": "Upload Size Limit/File",
-              "description": "Maximum file size you could upload in a form."
-            }
-          },
-          {
-            "id": 16109,
-            "value": "10 GB/seat",
-            "feature": {
-              "id": 48,
-              "title": "Total File Storage",
-              "description": "Total space available for storing uploaded files."
-            }
-          },
-          {
-            "id": 16116,
-            "value": "200+",
-            "feature": {
-              "id": 75,
-              "title": "No. of Free Templates",
-              "description": "Pre-made form designs you can use."
-            }
-          },
-          {
-            "id": 16115,
-            "value": "Yes",
-            "feature": {
-              "id": 89,
-              "title": "Embeddable Forms",
-              "description": "Forms that can be easily embedded into websites."
-            }
-          },
-          {
-            "id": 16118,
-            "value": "Yes",
-            "feature": {
-              "id": 55,
-              "title": "Save & Resume",
-              "description": "Allow users to save their progress and return to complete the form later."
-            }
-          },
-          {
-            "id": 16124,
-            "value": "Yes",
-            "feature": {
-              "id": 62,
-              "title": "Collect Payments",
-              "description": "Accept payments through the form."
-            }
-          },
-          {
-            "id": 16113,
-            "value": "Yes",
-            "feature": {
-              "id": 91,
-              "title": "Conditional Logic ",
-              "description": "Display or hide fields based on user responses."
-            }
-          },
-          {
-            "id": 16110,
-            "value": "Yes",
-            "feature": {
-              "id": 101,
-              "title": "E-Signatures/Form",
-              "description": "Number of E-signatures you can collect within a single form."
-            }
-          },
-          {
-            "id": 16111,
-            "value": "Yes",
-            "feature": {
-              "id": 93,
-              "title": "Lookup Field",
-              "description": "Fields that retrieve data from other sources."
-            }
-          },
-          {
-            "id": 16112,
-            "value": "Yes",
-            "feature": {
-              "id": 98,
-              "title": "Validation Rules",
-              "description": "Set rules to ensure users input data correctly."
-            }
-          },
-          {
-            "id": 16114,
-            "value": "Yes",
-            "feature": {
-              "id": 92,
-              "title": "Calculating Fields",
-              "description": "Fields that can perform calculations."
-            }
-          },
-          {
-            "id": 16121,
-            "value": "Yes",
-            "feature": {
-              "id": 102,
-              "title": "Rating Scales",
-              "description": "Users can rate on a scale of 1-5"
-            }
-          },
-          {
-            "id": 16117,
-            "value": "Yes",
-            "feature": {
-              "id": 96,
-              "title": "Repeater Fields",
-              "description": "Add repeating sections in a form."
-            }
-          },
-          {
-            "id": 16119,
-            "value": "Yes",
-            "feature": {
-              "id": 141,
-              "title": "Hidden Fields",
-              "description": "Allows you to store data without showing up to the user."
-            }
-          },
-          {
-            "id": 16120,
-            "value": "No",
-            "feature": {
-              "id": 176,
-              "title": "Address Auto-complete",
-              "description": "Auto fills Users address using Google Places API."
-            }
-          },
-          {
-            "id": 16122,
-            "value": "Yes",
-            "feature": {
-              "id": 177,
-              "title": "Information Recall",
-              "description": "Allows you to recall answers from previous questions to later ones."
-            }
-          },
-          {
-            "id": 16125,
-            "value": "Yes",
-            "feature": {
-              "id": 105,
-              "title": "Form Booking/Scheduling",
-              "description": "Users can schedule appointments through the form."
-            }
-          },
-          {
-            "id": 16127,
-            "value": "Yes",
-            "feature": {
-              "id": 178,
-              "title": "Offline Forms",
-              "description": "Users can fill in the form even when they are offline."
-            }
-          },
-          {
-            "id": 16126,
-            "value": "Yes",
-            "feature": {
-              "id": 97,
-              "title": "Multi-Page Forms",
-              "description": "Forms split into several pages."
-            }
-          },
-          {
-            "id": 16128,
-            "value": "Yes",
-            "feature": {
-              "id": 179,
-              "title": "Multi-language Forms",
-              "description": "Users can fill the form in multiple languages."
-            }
-          },
-          {
-            "id": 16130,
-            "value": "-",
-            "feature": {
-              "id": 180,
-              "title": "Multiplied field groups",
-              "description": "Allows you to group a set of fields that repeats as needed, allowing users to input multiple data."
-            }
-          },
-          {
-            "id": 16129,
-            "value": "Yes",
-            "feature": {
-              "id": 50,
-              "title": "Multi-User Collaboration",
-              "description": "Multiple Users can collaborate to build and respond to a form."
-            }
-          },
-          {
-            "id": 16132,
-            "value": "Yes",
-            "feature": {
-              "id": 94,
-              "title": "Quiz Scoring",
-              "description": "Allows you to automatically generate scores based on the user's answers."
-            }
-          },
-          {
-            "id": 16131,
-            "value": "Yes",
-            "feature": {
-              "id": 181,
-              "title": "Quiz With Countdown Timer",
-              "description": "Allows you to set-up timed quizzes."
-            }
-          },
-          {
-            "id": 16133,
-            "value": "Yes",
-            "feature": {
-              "id": 182,
-              "title": "Outcome Based Quizzes",
-              "description": "Shows different outcomes by linking answers to endings."
-            }
-          },
-          {
-            "id": 16142,
-            "value": "Yes",
-            "feature": {
-              "id": 81,
-              "title": "Remove Form Builder logo",
-              "description": "Remove the form builder's branding."
-            }
-          },
-          {
-            "id": 16146,
-            "value": "Yes",
-            "feature": {
-              "id": 183,
-              "title": "White Labeling ",
-              "description": "Gain full customization & ownership over your forms."
-            }
-          },
-          {
-            "id": 16136,
-            "value": "Yes",
-            "feature": {
-              "id": 184,
-              "title": "Custom Branding Kit",
-              "description": "Customize the forms to reflect your brand."
-            }
-          },
-          {
-            "id": 16134,
-            "value": "Yes",
-            "feature": {
-              "id": 77,
-              "title": "Add logo",
-              "description": "Put your logo on the form."
-            }
-          },
-          {
-            "id": 16135,
-            "value": "Yes",
-            "feature": {
-              "id": 78,
-              "title": "Custom Favicon",
-              "description": "Use your own favicon for the domain."
-            }
-          },
-          {
-            "id": 16141,
-            "value": "Yes",
-            "feature": {
-              "id": 79,
-              "title": "Custom fonts",
-              "description": "Customize fonts within the form."
-            }
-          },
-          {
-            "id": 16143,
-            "value": "Yes",
-            "feature": {
-              "id": 80,
-              "title": "Custom Themes",
-              "description": "Customize themes of your forms."
-            }
-          },
-          {
-            "id": 16138,
-            "value": "Yes",
-            "feature": {
-              "id": 103,
-              "title": "Custom HTML & CSS",
-              "description": "Design and style your forms with custom code."
-            }
-          },
-          {
-            "id": 16144,
-            "value": "Yes",
-            "feature": {
-              "id": 84,
-              "title": "Custom Thank You Pages",
-              "description": "Customize thank you pages after form submission."
-            }
-          },
-          {
-            "id": 16140,
-            "value": "Unlimited",
-            "feature": {
-              "id": 76,
-              "title": "Custom Domain",
-              "description": "Use your own website address for the form."
-            }
-          },
-          {
-            "id": 16137,
-            "value": "Yes",
-            "feature": {
-              "id": 185,
-              "title": "Custom Link For Forms",
-              "description": "Create unique URLs for your individual forms."
-            }
-          },
-          {
-            "id": 16152,
-            "value": "Yes",
-            "feature": {
-              "id": 186,
-              "title": "Edit Share Preview",
-              "description": "Edit the Title, Description & Thumbnail of your forms in Shared Preview."
-            }
-          },
-          {
-            "id": 16139,
-            "value": "No",
-            "feature": {
-              "id": 187,
-              "title": "Generate QR Codes",
-              "description": "Generate QR codes for your forms within the form builder."
-            }
-          },
-          {
-            "id": 16155,
-            "value": "No",
-            "feature": {
-              "id": 188,
-              "title": "Share on Social Platforms",
-              "description": "Share your forms on social media directly from the form builder "
-            }
-          },
-          {
-            "id": 16151,
-            "value": "3,000+",
-            "feature": {
-              "id": 56,
-              "title": "Third-Party Integration",
-              "description": "Connect the form with third-party apps and services."
-            }
-          },
-          {
-            "id": 16149,
-            "value": "100,000/mo",
-            "feature": {
-              "id": 49,
-              "title": "API access",
-              "description": "Connect your forms with third-party APIs"
-            }
-          },
-          {
-            "id": 16157,
-            "value": "Yes",
-            "feature": {
-              "id": 58,
-              "title": "Webhooks Integration",
-              "description": "Connect your forms with apps or services that do not have specific native integrations."
-            }
-          },
-          {
-            "id": 16145,
-            "value": "Yes",
-            "feature": {
-              "id": 61,
-              "title": "Zapier integration ",
-              "description": "Integrate with thousands of apps using Zapier."
-            }
-          },
-          {
-            "id": 16164,
-            "value": "Yes",
-            "feature": {
-              "id": 189,
-              "title": "Make Integration",
-              "description": "Integrate your forms with thousands of apps using Make."
-            }
-          },
-          {
-            "id": 16150,
-            "value": "-",
-            "feature": {
-              "id": 190,
-              "title": "Commission on Payments (%)",
-              "description": "A % of the payment goes to the form builder as commission."
-            }
-          },
-          {
-            "id": 16161,
-            "value": "Yes",
-            "feature": {
-              "id": 69,
-              "title": "PayPal Integration",
-              "description": "Accept PayPal payments through the form."
-            }
-          },
-          {
-            "id": 16147,
-            "value": "Yes",
-            "feature": {
-              "id": 70,
-              "title": "Stripe Integration",
-              "description": "Accept Stripe payments through the form."
-            }
-          },
-          {
-            "id": 16162,
-            "value": "Yes",
-            "feature": {
-              "id": 71,
-              "title": "Square Integration",
-              "description": "Accept Square payments through the form."
-            }
-          },
-          {
-            "id": 16148,
-            "value": "No",
-            "feature": {
-              "id": 72,
-              "title": "Braintree Integration",
-              "description": "Accept Braintree payments through the form."
-            }
-          },
-          {
-            "id": 16153,
-            "value": "Yes",
-            "feature": {
-              "id": 73,
-              "title": "Razorpay Integration",
-              "description": "Accept Razorpay payments through the form."
-            }
-          },
-          {
-            "id": 16154,
-            "value": "No",
-            "feature": {
-              "id": 74,
-              "title": "Google Pay Integration",
-              "description": "Accept Google Pay payments through the form."
-            }
-          },
-          {
-            "id": 16159,
-            "value": "No",
-            "feature": {
-              "id": 191,
-              "title": "Zoho CRM Integration",
-              "description": "Integrate your online forms with Zoho CRM. "
-            }
-          },
-          {
-            "id": 16158,
-            "value": "No",
-            "feature": {
-              "id": 192,
-              "title": "HubSpot Integration",
-              "description": "Integrate your online forms with HubSpot."
-            }
-          },
-          {
-            "id": 16193,
-            "value": "No",
-            "feature": {
-              "id": 193,
-              "title": "Salesforce Integration",
-              "description": "Integrate your online forms with Salesforce."
-            }
-          },
-          {
-            "id": 16156,
-            "value": "No",
-            "feature": {
-              "id": 194,
-              "title": "Pipedrive Integration",
-              "description": "Integrate your online forms with Pipedrive."
-            }
-          },
-          {
-            "id": 16170,
-            "value": "Yes",
-            "feature": {
-              "id": 195,
-              "title": "Airtable Integration",
-              "description": "Integrate your online forms with Airtable."
-            }
-          },
-          {
-            "id": 16177,
-            "value": "No",
-            "feature": {
-              "id": 196,
-              "title": "Mailchimp Integration",
-              "description": "Integrate your online forms with Mailchimp email marketing platform."
-            }
-          },
-          {
-            "id": 16175,
-            "value": "Yes",
-            "feature": {
-              "id": 197,
-              "title": "ActiveCampaign Integration",
-              "description": "Integrate your online forms with ActiveCampaign email marketing platform."
-            }
-          },
-          {
-            "id": 16160,
-            "value": "Yes",
-            "feature": {
-              "id": 198,
-              "title": "Google Sheets Integration",
-              "description": "Integrate your online forms with Google Sheets."
-            }
-          },
-          {
-            "id": 16163,
-            "value": "Yes",
-            "feature": {
-              "id": 199,
-              "title": "Slack Integration",
-              "description": "Integrate your online forms with Slack."
-            }
-          },
-          {
-            "id": 16167,
-            "value": "No",
-            "feature": {
-              "id": 200,
-              "title": "Discord Integration",
-              "description": "Integrate your online forms with Discord."
-            }
-          },
-          {
-            "id": 16166,
-            "value": "No",
-            "feature": {
-              "id": 201,
-              "title": "Microsoft Teams Integration",
-              "description": "Integrate your online forms with Microsoft Teams."
-            }
-          },
-          {
-            "id": 16165,
-            "value": "No",
-            "feature": {
-              "id": 202,
-              "title": "Shopify Integration",
-              "description": "Integrate your online forms with Shopify."
-            }
-          },
-          {
-            "id": 16169,
-            "value": "No",
-            "feature": {
-              "id": 203,
-              "title": "WooCommerce Integration",
-              "description": "Integrate your online forms with WooCommerce."
-            }
-          },
-          {
-            "id": 16168,
-            "value": "No",
-            "feature": {
-              "id": 204,
-              "title": "BigCommerce Integration",
-              "description": "Integrate your online forms with BigCommerce."
-            }
-          },
-          {
-            "id": 16194,
-            "value": "-",
-            "feature": {
-              "id": 205,
-              "title": "Inventory Management",
-              "description": "Create products & options that can be used in Order Cart & Dropdown fields on your forms."
-            }
-          },
-          {
-            "id": 16179,
-            "value": "Yes",
-            "feature": {
-              "id": 51,
-              "title": "Submission Reports",
-              "description": "Reports on the data submitted through forms."
-            }
-          },
-          {
-            "id": 16178,
-            "value": "Yes",
-            "feature": {
-              "id": 87,
-              "title": "Export Submissions",
-              "description": "Download your form responses in different formats."
-            }
-          },
-          {
-            "id": 16173,
-            "value": "Yes",
-            "feature": {
-              "id": 206,
-              "title": "View Partial Submissions",
-              "description": "View & analyse partial or incomplete forms."
-            }
-          },
-          {
-            "id": 16188,
-            "value": "-",
-            "feature": {
-              "id": 207,
-              "title": "Completion Rates",
-              "description": "The total number of people who completed form divided by the total number of people who visited the form."
-            }
-          },
-          {
-            "id": 16183,
-            "value": "-",
-            "feature": {
-              "id": 208,
-              "title": "Drop off rates",
-              "description": "Number of people abandoned their purchase/ number of people who initiated it."
-            }
-          },
-          {
-            "id": 16180,
-            "value": "-",
-            "feature": {
-              "id": 90,
-              "title": "Custom Reports",
-              "description": "Create detailed and tailored reports from your form data."
-            }
-          },
-          {
-            "id": 16172,
-            "value": "Yes",
-            "feature": {
-              "id": 88,
-              "title": "Custom PDFs",
-              "description": "Generate personalized PDFs of form submission data."
-            }
-          },
-          {
-            "id": 16174,
-            "value": "Yes",
-            "feature": {
-              "id": 65,
-              "title": "Google Tag Manager Integration",
-              "description": "Integrate your forms with Google Tag Manager."
-            }
-          },
-          {
-            "id": 16176,
-            "value": "Yes",
-            "feature": {
-              "id": 67,
-              "title": "Google Analytics Integration",
-              "description": "Integrate your forms with Google Analytics to track user behavior."
-            }
-          },
-          {
-            "id": 16190,
-            "value": "-",
-            "feature": {
-              "id": 68,
-              "title": "Meta Pixel Integration",
-              "description": "Use Meta (Facebook) Pixel with the form."
-            }
-          },
-          {
-            "id": 16182,
-            "value": "Yes",
-            "feature": {
-              "id": 210,
-              "title": "Set Response Limits",
-              "description": "Set limits on the number of submissions for your forms"
-            }
-          },
-          {
-            "id": 16186,
-            "value": "Yes",
-            "feature": {
-              "id": 211,
-              "title": "Set Submission Start Date",
-              "description": "Gain control over the start date of the form submissions."
-            }
-          },
-          {
-            "id": 16181,
-            "value": "Yes",
-            "feature": {
-              "id": 212,
-              "title": "Set Submission End Date",
-              "description": "Set a deadline over your form submissions."
-            }
-          },
-          {
-            "id": 16192,
-            "value": "Yes",
-            "feature": {
-              "id": 83,
-              "title": "Get Submission Notifications",
-              "description": "Receive alerts when someone fills your forms."
-            }
-          },
-          {
-            "id": 16184,
-            "value": "Yes",
-            "feature": {
-              "id": 142,
-              "title": "Email Autoresponder",
-              "description": "Automatically send emails to respondents upon form submission."
-            }
-          },
-          {
-            "id": 16187,
-            "value": "Yes",
-            "feature": {
-              "id": 213,
-              "title": "Conditional Autoresponder",
-              "description": "Send customized notification based on the user's input in the form."
-            }
-          },
-          {
-            "id": 16185,
-            "value": "Yes",
-            "feature": {
-              "id": 82,
-              "title": "Customize Email Notifications",
-              "description": "Personalized email alerts for form submissions."
-            }
-          },
-          {
-            "id": 16200,
-            "value": "Yes",
-            "feature": {
-              "id": 214,
-              "title": "SMTP (Simple Mail Transfer Protocol)",
-              "description": "Send emails through your own SMTP server."
-            }
-          },
-          {
-            "id": 16197,
-            "value": "Yes",
-            "feature": {
-              "id": 215,
-              "title": "AI-Generated Forms",
-              "description": "Create surveys, forms and quizzes with AI-powered question generation."
-            }
-          },
-          {
-            "id": 16198,
-            "value": "No",
-            "feature": {
-              "id": 216,
-              "title": "Smart Data Validation",
-              "description": "Automate the process of data validation using AI."
-            }
-          },
-          {
-            "id": 16195,
-            "value": "Yes",
-            "feature": {
-              "id": 217,
-              "title": "Automated Analytics",
-              "description": "Automate data analytics of your form submission data using AI."
-            }
-          },
-          {
-            "id": 16196,
-            "value": "-",
-            "feature": {
-              "id": 218,
-              "title": "AI-Spam Protection",
-              "description": "Automatically check and flag spams using AI trained model."
-            }
-          },
-          {
-            "id": 16199,
-            "value": "Yes",
-            "feature": {
-              "id": 219,
-              "title": "reCAPTCHA",
-              "description": "Integrate Google's reCAPTCHA into the forms to prevent spam."
-            }
-          },
-          {
-            "id": 16191,
-            "value": "No",
-            "feature": {
-              "id": 224,
-              "title": "hCaptcha",
-              "description": "Integrate image based spam protection into your forms."
-            }
-          },
-          {
-            "id": 16189,
-            "value": "No",
-            "feature": {
-              "id": 220,
-              "title": "Honeypot Integration",
-              "description": "Prevent spam using Honeypot fields which are only visible to bots."
-            }
-          },
-          {
-            "id": 16202,
-            "value": "No",
-            "feature": {
-              "id": 225,
-              "title": "IP Blocking ",
-              "description": "Block submissions form determined list of IPs."
-            }
-          },
-          {
-            "id": 16201,
-            "value": "Yes",
-            "feature": {
-              "id": 226,
-              "title": "Email Verification",
-              "description": "Prompt the user for email verification to complete the submission."
-            }
-          },
-          {
-            "id": 16203,
-            "value": "No",
-            "feature": {
-              "id": 221,
-              "title": "Single sign-on (SSO Login)",
-              "description": "Allow users to login using only one set of login credentials."
-            }
-          },
-          {
-            "id": 16207,
-            "value": "Yes",
-            "feature": {
-              "id": 143,
-              "title": "SSL Encryption",
-              "description": "Protect data with secure, encrypted connections."
-            }
-          },
-          {
-            "id": 16205,
-            "value": "No",
-            "feature": {
-              "id": 144,
-              "title": "2-Factor Authentication",
-              "description": "Increase security with two factor authentication."
-            }
-          },
-          {
-            "id": 16206,
-            "value": "No",
-            "feature": {
-              "id": 222,
-              "title": "Audit-log",
-              "description": "Secure your forms with Audit-logs which tracks the changes done to the forms."
-            }
-          },
-          {
-            "id": 16204,
-            "value": "Yes",
-            "feature": {
-              "id": 109,
-              "title": "GDPR Compliance",
-              "description": "Make sure your forms meet European data protection standards."
-            }
-          },
-          {
-            "id": 16211,
-            "value": "No",
-            "feature": {
-              "id": 110,
-              "title": "HIPAA Compliance",
-              "description": "Make sure your forms meet healthcare data protection standards."
-            }
-          },
-          {
-            "id": 16214,
-            "value": "Yes",
-            "feature": {
-              "id": 113,
-              "title": "General Support",
-              "description": "Standard email support."
-            }
-          },
-          {
-            "id": 16213,
-            "value": "Yes",
-            "feature": {
-              "id": 112,
-              "title": "Priority support",
-              "description": "Expedited customer support to resolve your issues faster."
-            }
-          }
-        ]
-      },
-      {
         "id": 335,
         "name": "Enterprise",
         "amount": null,
@@ -61554,7 +59614,7 @@ export const formBuilders = [
           },
           {
             "id": 16431,
-            "value": "Custom",
+            "value": "Unlimited",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -62510,7 +60570,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T02:43:03.775Z",
-    "updatedAt": "2024-07-17T09:26:19.614Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:44:17.442Z"
   },
   {
@@ -67387,7 +65447,7 @@ export const formBuilders = [
       {
         "id": 342,
         "name": "Standard",
-        "amount": 39,
+        "amount": 34,
         "features": [
           {
             "id": 17184,
@@ -68357,7 +66417,7 @@ export const formBuilders = [
       {
         "id": 341,
         "name": "Plus",
-        "amount": 59,
+        "amount": 54,
         "features": [
           {
             "id": 17291,
@@ -69327,7 +67387,7 @@ export const formBuilders = [
       {
         "id": 344,
         "name": "Business",
-        "amount": 129,
+        "amount": 114,
         "features": [
           {
             "id": 17397,
@@ -69385,7 +67445,7 @@ export const formBuilders = [
           },
           {
             "id": 17404,
-            "value": "150 MB",
+            "value": "100 MB",
             "feature": {
               "id": 175,
               "title": "Upload Size Limit/File",
@@ -69394,7 +67454,7 @@ export const formBuilders = [
           },
           {
             "id": 17403,
-            "value": "100 GB",
+            "value": "200 GB",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -71266,7 +69326,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T02:47:37.976Z",
-    "updatedAt": "2024-07-18T12:50:02.561Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:47:40.692Z"
   },
   {
@@ -74243,7 +72303,7 @@ export const formBuilders = [
           },
           {
             "id": 17948,
-            "value": "Unlimited",
+            "value": "3 active surveys",
             "feature": {
               "id": 43,
               "title": "No. of Forms",
@@ -74252,7 +72312,7 @@ export const formBuilders = [
           },
           {
             "id": 17942,
-            "value": "No",
+            "value": "75/quarter",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -75213,7 +73273,7 @@ export const formBuilders = [
         "features": [
           {
             "id": 18045,
-            "value": "1+",
+            "value": "1",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -75222,7 +73282,7 @@ export const formBuilders = [
           },
           {
             "id": 18046,
-            "value": "Unlimited",
+            "value": "100 active surveys",
             "feature": {
               "id": 43,
               "title": "No. of Forms",
@@ -75231,7 +73291,7 @@ export const formBuilders = [
           },
           {
             "id": 18049,
-            "value": "200/mo",
+            "value": "2,500/yr",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -76179,11 +74239,11 @@ export const formBuilders = [
       {
         "id": 349,
         "name": "Starter",
-        "amount": 39,
+        "amount": 26,
         "features": [
           {
             "id": 18154,
-            "value": "1+",
+            "value": "1",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -76192,7 +74252,7 @@ export const formBuilders = [
           },
           {
             "id": 18156,
-            "value": "Unlimited",
+            "value": "1,000 active surveys",
             "feature": {
               "id": 43,
               "title": "No. of Forms",
@@ -76201,7 +74261,7 @@ export const formBuilders = [
           },
           {
             "id": 18158,
-            "value": "1,250/mo",
+            "value": "15,000/yr",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -77149,7 +75209,7 @@ export const formBuilders = [
       {
         "id": 352,
         "name": "Business",
-        "amount": 79,
+        "amount": 52,
         "features": [
           {
             "id": 18370,
@@ -77162,7 +75222,7 @@ export const formBuilders = [
           },
           {
             "id": 18372,
-            "value": "Unlimited",
+            "value": "1,000 active surveys",
             "feature": {
               "id": 43,
               "title": "No. of Forms",
@@ -77171,7 +75231,7 @@ export const formBuilders = [
           },
           {
             "id": 18373,
-            "value": "4,000/mo",
+            "value": "36,000/yr",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -78115,980 +76175,10 @@ export const formBuilders = [
             }
           }
         ]
-      },
-      {
-        "id": 348,
-        "name": "Professional",
-        "amount": 249,
-        "features": [
-          {
-            "id": 18263,
-            "value": "5",
-            "feature": {
-              "id": 42,
-              "title": "No. of Users",
-              "description": "Number of people who can use the form builder."
-            }
-          },
-          {
-            "id": 18265,
-            "value": "Unlimited",
-            "feature": {
-              "id": 43,
-              "title": "No. of Forms",
-              "description": "Number of forms you can create."
-            }
-          },
-          {
-            "id": 18264,
-            "value": "8,000/mo",
-            "feature": {
-              "id": 44,
-              "title": "Form Responses",
-              "description": "Number of times people can submit the forms."
-            }
-          },
-          {
-            "id": 18267,
-            "value": "Unlimited",
-            "feature": {
-              "id": 45,
-              "title": "Form Views",
-              "description": "The number of times your form has been accessed or viewed by users."
-            }
-          },
-          {
-            "id": 18266,
-            "value": "Unlimited",
-            "feature": {
-              "id": 174,
-              "title": "Fields per form",
-              "description": " The number of Form Elements/Questions you can add to a single Form."
-            }
-          },
-          {
-            "id": 18268,
-            "value": "Yes",
-            "feature": {
-              "id": 47,
-              "title": "File Uploads",
-              "description": "Users can upload & submit their documents or images in the form. "
-            }
-          },
-          {
-            "id": 18269,
-            "value": "10 MB",
-            "feature": {
-              "id": 175,
-              "title": "Upload Size Limit/File",
-              "description": "Maximum file size you could upload in a form."
-            }
-          },
-          {
-            "id": 18270,
-            "value": "5 GB",
-            "feature": {
-              "id": 48,
-              "title": "Total File Storage",
-              "description": "Total space available for storing uploaded files."
-            }
-          },
-          {
-            "id": 18272,
-            "value": "1000+",
-            "feature": {
-              "id": 75,
-              "title": "No. of Free Templates",
-              "description": "Pre-made form designs you can use."
-            }
-          },
-          {
-            "id": 18273,
-            "value": "Yes",
-            "feature": {
-              "id": 89,
-              "title": "Embeddable Forms",
-              "description": "Forms that can be easily embedded into websites."
-            }
-          },
-          {
-            "id": 18271,
-            "value": "Yes",
-            "feature": {
-              "id": 55,
-              "title": "Save & Resume",
-              "description": "Allow users to save their progress and return to complete the form later."
-            }
-          },
-          {
-            "id": 18275,
-            "value": "Yes",
-            "feature": {
-              "id": 62,
-              "title": "Collect Payments",
-              "description": "Accept payments through the form."
-            }
-          },
-          {
-            "id": 18280,
-            "value": "Yes",
-            "feature": {
-              "id": 91,
-              "title": "Conditional Logic ",
-              "description": "Display or hide fields based on user responses."
-            }
-          },
-          {
-            "id": 18276,
-            "value": "Yes",
-            "feature": {
-              "id": 101,
-              "title": "E-Signatures/Form",
-              "description": "Number of E-signatures you can collect within a single form."
-            }
-          },
-          {
-            "id": 18282,
-            "value": "-",
-            "feature": {
-              "id": 93,
-              "title": "Lookup Field",
-              "description": "Fields that retrieve data from other sources."
-            }
-          },
-          {
-            "id": 18281,
-            "value": "Yes",
-            "feature": {
-              "id": 98,
-              "title": "Validation Rules",
-              "description": "Set rules to ensure users input data correctly."
-            }
-          },
-          {
-            "id": 18283,
-            "value": "Yes",
-            "feature": {
-              "id": 92,
-              "title": "Calculating Fields",
-              "description": "Fields that can perform calculations."
-            }
-          },
-          {
-            "id": 18279,
-            "value": "Yes",
-            "feature": {
-              "id": 102,
-              "title": "Rating Scales",
-              "description": "Users can rate on a scale of 1-5"
-            }
-          },
-          {
-            "id": 18274,
-            "value": "-",
-            "feature": {
-              "id": 96,
-              "title": "Repeater Fields",
-              "description": "Add repeating sections in a form."
-            }
-          },
-          {
-            "id": 18277,
-            "value": "Yes",
-            "feature": {
-              "id": 141,
-              "title": "Hidden Fields",
-              "description": "Allows you to store data without showing up to the user."
-            }
-          },
-          {
-            "id": 18278,
-            "value": "-",
-            "feature": {
-              "id": 176,
-              "title": "Address Auto-complete",
-              "description": "Auto fills Users address using Google Places API."
-            }
-          },
-          {
-            "id": 18286,
-            "value": "Yes",
-            "feature": {
-              "id": 177,
-              "title": "Information Recall",
-              "description": "Allows you to recall answers from previous questions to later ones."
-            }
-          },
-          {
-            "id": 18288,
-            "value": "Yes",
-            "feature": {
-              "id": 105,
-              "title": "Form Booking/Scheduling",
-              "description": "Users can schedule appointments through the form."
-            }
-          },
-          {
-            "id": 18285,
-            "value": "Yes",
-            "feature": {
-              "id": 178,
-              "title": "Offline Forms",
-              "description": "Users can fill in the form even when they are offline."
-            }
-          },
-          {
-            "id": 18284,
-            "value": "Yes",
-            "feature": {
-              "id": 97,
-              "title": "Multi-Page Forms",
-              "description": "Forms split into several pages."
-            }
-          },
-          {
-            "id": 18290,
-            "value": "Yes",
-            "feature": {
-              "id": 179,
-              "title": "Multi-language Forms",
-              "description": "Users can fill the form in multiple languages."
-            }
-          },
-          {
-            "id": 18291,
-            "value": "-",
-            "feature": {
-              "id": 180,
-              "title": "Multiplied field groups",
-              "description": "Allows you to group a set of fields that repeats as needed, allowing users to input multiple data."
-            }
-          },
-          {
-            "id": 18287,
-            "value": "Yes",
-            "feature": {
-              "id": 50,
-              "title": "Multi-User Collaboration",
-              "description": "Multiple Users can collaborate to build and respond to a form."
-            }
-          },
-          {
-            "id": 18289,
-            "value": "Yes",
-            "feature": {
-              "id": 94,
-              "title": "Quiz Scoring",
-              "description": "Allows you to automatically generate scores based on the user's answers."
-            }
-          },
-          {
-            "id": 18292,
-            "value": "No",
-            "feature": {
-              "id": 181,
-              "title": "Quiz With Countdown Timer",
-              "description": "Allows you to set-up timed quizzes."
-            }
-          },
-          {
-            "id": 18308,
-            "value": "Yes",
-            "feature": {
-              "id": 182,
-              "title": "Outcome Based Quizzes",
-              "description": "Shows different outcomes by linking answers to endings."
-            }
-          },
-          {
-            "id": 18294,
-            "value": "Yes",
-            "feature": {
-              "id": 81,
-              "title": "Remove Form Builder logo",
-              "description": "Remove the form builder's branding."
-            }
-          },
-          {
-            "id": 18293,
-            "value": "No",
-            "feature": {
-              "id": 183,
-              "title": "White Labeling ",
-              "description": "Gain full customization & ownership over your forms."
-            }
-          },
-          {
-            "id": 18298,
-            "value": "No",
-            "feature": {
-              "id": 184,
-              "title": "Custom Branding Kit",
-              "description": "Customize the forms to reflect your brand."
-            }
-          },
-          {
-            "id": 18303,
-            "value": "Yes",
-            "feature": {
-              "id": 77,
-              "title": "Add logo",
-              "description": "Put your logo on the form."
-            }
-          },
-          {
-            "id": 18302,
-            "value": "Yes",
-            "feature": {
-              "id": 78,
-              "title": "Custom Favicon",
-              "description": "Use your own favicon for the domain."
-            }
-          },
-          {
-            "id": 18297,
-            "value": "Yes",
-            "feature": {
-              "id": 79,
-              "title": "Custom fonts",
-              "description": "Customize fonts within the form."
-            }
-          },
-          {
-            "id": 18301,
-            "value": "Yes",
-            "feature": {
-              "id": 80,
-              "title": "Custom Themes",
-              "description": "Customize themes of your forms."
-            }
-          },
-          {
-            "id": 18295,
-            "value": "Yes",
-            "feature": {
-              "id": 103,
-              "title": "Custom HTML & CSS",
-              "description": "Design and style your forms with custom code."
-            }
-          },
-          {
-            "id": 18296,
-            "value": "Yes",
-            "feature": {
-              "id": 84,
-              "title": "Custom Thank You Pages",
-              "description": "Customize thank you pages after form submission."
-            }
-          },
-          {
-            "id": 18300,
-            "value": "Yes",
-            "feature": {
-              "id": 76,
-              "title": "Custom Domain",
-              "description": "Use your own website address for the form."
-            }
-          },
-          {
-            "id": 18299,
-            "value": "-",
-            "feature": {
-              "id": 185,
-              "title": "Custom Link For Forms",
-              "description": "Create unique URLs for your individual forms."
-            }
-          },
-          {
-            "id": 18304,
-            "value": "Yes",
-            "feature": {
-              "id": 186,
-              "title": "Edit Share Preview",
-              "description": "Edit the Title, Description & Thumbnail of your forms in Shared Preview."
-            }
-          },
-          {
-            "id": 18313,
-            "value": "Yes",
-            "feature": {
-              "id": 187,
-              "title": "Generate QR Codes",
-              "description": "Generate QR codes for your forms within the form builder."
-            }
-          },
-          {
-            "id": 18315,
-            "value": "Yes",
-            "feature": {
-              "id": 188,
-              "title": "Share on Social Platforms",
-              "description": "Share your forms on social media directly from the form builder "
-            }
-          },
-          {
-            "id": 18312,
-            "value": "20",
-            "feature": {
-              "id": 56,
-              "title": "Third-Party Integration",
-              "description": "Connect the form with third-party apps and services."
-            }
-          },
-          {
-            "id": 18310,
-            "value": "Yes",
-            "feature": {
-              "id": 49,
-              "title": "API access",
-              "description": "Connect your forms with third-party APIs"
-            }
-          },
-          {
-            "id": 18307,
-            "value": "Yes",
-            "feature": {
-              "id": 58,
-              "title": "Webhooks Integration",
-              "description": "Connect your forms with apps or services that do not have specific native integrations."
-            }
-          },
-          {
-            "id": 18306,
-            "value": "Yes",
-            "feature": {
-              "id": 61,
-              "title": "Zapier integration ",
-              "description": "Integrate with thousands of apps using Zapier."
-            }
-          },
-          {
-            "id": 18305,
-            "value": "No",
-            "feature": {
-              "id": 189,
-              "title": "Make Integration",
-              "description": "Integrate your forms with thousands of apps using Make."
-            }
-          },
-          {
-            "id": 18314,
-            "value": "-",
-            "feature": {
-              "id": 190,
-              "title": "Commission on Payments (%)",
-              "description": "A % of the payment goes to the form builder as commission."
-            }
-          },
-          {
-            "id": 18311,
-            "value": "No",
-            "feature": {
-              "id": 69,
-              "title": "PayPal Integration",
-              "description": "Accept PayPal payments through the form."
-            }
-          },
-          {
-            "id": 18309,
-            "value": "Yes",
-            "feature": {
-              "id": 70,
-              "title": "Stripe Integration",
-              "description": "Accept Stripe payments through the form."
-            }
-          },
-          {
-            "id": 18317,
-            "value": "No",
-            "feature": {
-              "id": 71,
-              "title": "Square Integration",
-              "description": "Accept Square payments through the form."
-            }
-          },
-          {
-            "id": 18316,
-            "value": "No",
-            "feature": {
-              "id": 72,
-              "title": "Braintree Integration",
-              "description": "Accept Braintree payments through the form."
-            }
-          },
-          {
-            "id": 18319,
-            "value": "No",
-            "feature": {
-              "id": 73,
-              "title": "Razorpay Integration",
-              "description": "Accept Razorpay payments through the form."
-            }
-          },
-          {
-            "id": 18324,
-            "value": "No",
-            "feature": {
-              "id": 74,
-              "title": "Google Pay Integration",
-              "description": "Accept Google Pay payments through the form."
-            }
-          },
-          {
-            "id": 18318,
-            "value": "No",
-            "feature": {
-              "id": 191,
-              "title": "Zoho CRM Integration",
-              "description": "Integrate your online forms with Zoho CRM. "
-            }
-          },
-          {
-            "id": 18322,
-            "value": "Yes",
-            "feature": {
-              "id": 192,
-              "title": "HubSpot Integration",
-              "description": "Integrate your online forms with HubSpot."
-            }
-          },
-          {
-            "id": 18326,
-            "value": "Yes",
-            "feature": {
-              "id": 193,
-              "title": "Salesforce Integration",
-              "description": "Integrate your online forms with Salesforce."
-            }
-          },
-          {
-            "id": 18320,
-            "value": "Yes",
-            "feature": {
-              "id": 194,
-              "title": "Pipedrive Integration",
-              "description": "Integrate your online forms with Pipedrive."
-            }
-          },
-          {
-            "id": 18325,
-            "value": "Yes",
-            "feature": {
-              "id": 195,
-              "title": "Airtable Integration",
-              "description": "Integrate your online forms with Airtable."
-            }
-          },
-          {
-            "id": 18321,
-            "value": "Yes",
-            "feature": {
-              "id": 196,
-              "title": "Mailchimp Integration",
-              "description": "Integrate your online forms with Mailchimp email marketing platform."
-            }
-          },
-          {
-            "id": 18323,
-            "value": "Yes",
-            "feature": {
-              "id": 197,
-              "title": "ActiveCampaign Integration",
-              "description": "Integrate your online forms with ActiveCampaign email marketing platform."
-            }
-          },
-          {
-            "id": 18327,
-            "value": "Yes",
-            "feature": {
-              "id": 198,
-              "title": "Google Sheets Integration",
-              "description": "Integrate your online forms with Google Sheets."
-            }
-          },
-          {
-            "id": 18330,
-            "value": "Yes",
-            "feature": {
-              "id": 199,
-              "title": "Slack Integration",
-              "description": "Integrate your online forms with Slack."
-            }
-          },
-          {
-            "id": 18329,
-            "value": "No",
-            "feature": {
-              "id": 200,
-              "title": "Discord Integration",
-              "description": "Integrate your online forms with Discord."
-            }
-          },
-          {
-            "id": 18328,
-            "value": "Yes",
-            "feature": {
-              "id": 201,
-              "title": "Microsoft Teams Integration",
-              "description": "Integrate your online forms with Microsoft Teams."
-            }
-          },
-          {
-            "id": 18339,
-            "value": "No",
-            "feature": {
-              "id": 202,
-              "title": "Shopify Integration",
-              "description": "Integrate your online forms with Shopify."
-            }
-          },
-          {
-            "id": 18333,
-            "value": "No",
-            "feature": {
-              "id": 203,
-              "title": "WooCommerce Integration",
-              "description": "Integrate your online forms with WooCommerce."
-            }
-          },
-          {
-            "id": 18345,
-            "value": "No",
-            "feature": {
-              "id": 204,
-              "title": "BigCommerce Integration",
-              "description": "Integrate your online forms with BigCommerce."
-            }
-          },
-          {
-            "id": 18331,
-            "value": "No",
-            "feature": {
-              "id": 205,
-              "title": "Inventory Management",
-              "description": "Create products & options that can be used in Order Cart & Dropdown fields on your forms."
-            }
-          },
-          {
-            "id": 18335,
-            "value": "Yes",
-            "feature": {
-              "id": 51,
-              "title": "Submission Reports",
-              "description": "Reports on the data submitted through forms."
-            }
-          },
-          {
-            "id": 18337,
-            "value": "Yes",
-            "feature": {
-              "id": 87,
-              "title": "Export Submissions",
-              "description": "Download your form responses in different formats."
-            }
-          },
-          {
-            "id": 18334,
-            "value": "Yes",
-            "feature": {
-              "id": 206,
-              "title": "View Partial Submissions",
-              "description": "View & analyse partial or incomplete forms."
-            }
-          },
-          {
-            "id": 18336,
-            "value": "Yes",
-            "feature": {
-              "id": 207,
-              "title": "Completion Rates",
-              "description": "The total number of people who completed form divided by the total number of people who visited the form."
-            }
-          },
-          {
-            "id": 18342,
-            "value": "-",
-            "feature": {
-              "id": 208,
-              "title": "Drop off rates",
-              "description": "Number of people abandoned their purchase/ number of people who initiated it."
-            }
-          },
-          {
-            "id": 18340,
-            "value": "Yes",
-            "feature": {
-              "id": 90,
-              "title": "Custom Reports",
-              "description": "Create detailed and tailored reports from your form data."
-            }
-          },
-          {
-            "id": 18332,
-            "value": "Yes",
-            "feature": {
-              "id": 88,
-              "title": "Custom PDFs",
-              "description": "Generate personalized PDFs of form submission data."
-            }
-          },
-          {
-            "id": 18338,
-            "value": "Yes",
-            "feature": {
-              "id": 65,
-              "title": "Google Tag Manager Integration",
-              "description": "Integrate your forms with Google Tag Manager."
-            }
-          },
-          {
-            "id": 18344,
-            "value": "Yes",
-            "feature": {
-              "id": 67,
-              "title": "Google Analytics Integration",
-              "description": "Integrate your forms with Google Analytics to track user behavior."
-            }
-          },
-          {
-            "id": 18341,
-            "value": "Yes",
-            "feature": {
-              "id": 68,
-              "title": "Meta Pixel Integration",
-              "description": "Use Meta (Facebook) Pixel with the form."
-            }
-          },
-          {
-            "id": 18352,
-            "value": "Yes",
-            "feature": {
-              "id": 210,
-              "title": "Set Response Limits",
-              "description": "Set limits on the number of submissions for your forms"
-            }
-          },
-          {
-            "id": 18347,
-            "value": "Yes",
-            "feature": {
-              "id": 211,
-              "title": "Set Submission Start Date",
-              "description": "Gain control over the start date of the form submissions."
-            }
-          },
-          {
-            "id": 18350,
-            "value": "Yes",
-            "feature": {
-              "id": 212,
-              "title": "Set Submission End Date",
-              "description": "Set a deadline over your form submissions."
-            }
-          },
-          {
-            "id": 18351,
-            "value": "Yes",
-            "feature": {
-              "id": 83,
-              "title": "Get Submission Notifications",
-              "description": "Receive alerts when someone fills your forms."
-            }
-          },
-          {
-            "id": 18353,
-            "value": "Yes",
-            "feature": {
-              "id": 142,
-              "title": "Email Autoresponder",
-              "description": "Automatically send emails to respondents upon form submission."
-            }
-          },
-          {
-            "id": 18354,
-            "value": "No",
-            "feature": {
-              "id": 213,
-              "title": "Conditional Autoresponder",
-              "description": "Send customized notification based on the user's input in the form."
-            }
-          },
-          {
-            "id": 18346,
-            "value": "Yes",
-            "feature": {
-              "id": 82,
-              "title": "Customize Email Notifications",
-              "description": "Personalized email alerts for form submissions."
-            }
-          },
-          {
-            "id": 18348,
-            "value": "Yes",
-            "feature": {
-              "id": 214,
-              "title": "SMTP (Simple Mail Transfer Protocol)",
-              "description": "Send emails through your own SMTP server."
-            }
-          },
-          {
-            "id": 18355,
-            "value": "Yes",
-            "feature": {
-              "id": 215,
-              "title": "AI-Generated Forms",
-              "description": "Create surveys, forms and quizzes with AI-powered question generation."
-            }
-          },
-          {
-            "id": 18349,
-            "value": "No",
-            "feature": {
-              "id": 216,
-              "title": "Smart Data Validation",
-              "description": "Automate the process of data validation using AI."
-            }
-          },
-          {
-            "id": 18356,
-            "value": "No",
-            "feature": {
-              "id": 217,
-              "title": "Automated Analytics",
-              "description": "Automate data analytics of your form submission data using AI."
-            }
-          },
-          {
-            "id": 18358,
-            "value": "-",
-            "feature": {
-              "id": 218,
-              "title": "AI-Spam Protection",
-              "description": "Automatically check and flag spams using AI trained model."
-            }
-          },
-          {
-            "id": 18357,
-            "value": "Yes",
-            "feature": {
-              "id": 219,
-              "title": "reCAPTCHA",
-              "description": "Integrate Google's reCAPTCHA into the forms to prevent spam."
-            }
-          },
-          {
-            "id": 18362,
-            "value": "-",
-            "feature": {
-              "id": 224,
-              "title": "hCaptcha",
-              "description": "Integrate image based spam protection into your forms."
-            }
-          },
-          {
-            "id": 18363,
-            "value": "No",
-            "feature": {
-              "id": 220,
-              "title": "Honeypot Integration",
-              "description": "Prevent spam using Honeypot fields which are only visible to bots."
-            }
-          },
-          {
-            "id": 18359,
-            "value": "Yes",
-            "feature": {
-              "id": 225,
-              "title": "IP Blocking ",
-              "description": "Block submissions form determined list of IPs."
-            }
-          },
-          {
-            "id": 18360,
-            "value": "-",
-            "feature": {
-              "id": 226,
-              "title": "Email Verification",
-              "description": "Prompt the user for email verification to complete the submission."
-            }
-          },
-          {
-            "id": 18365,
-            "value": "No",
-            "feature": {
-              "id": 221,
-              "title": "Single sign-on (SSO Login)",
-              "description": "Allow users to login using only one set of login credentials."
-            }
-          },
-          {
-            "id": 18361,
-            "value": "Yes",
-            "feature": {
-              "id": 143,
-              "title": "SSL Encryption",
-              "description": "Protect data with secure, encrypted connections."
-            }
-          },
-          {
-            "id": 18364,
-            "value": "Yes",
-            "feature": {
-              "id": 144,
-              "title": "2-Factor Authentication",
-              "description": "Increase security with two factor authentication."
-            }
-          },
-          {
-            "id": 18366,
-            "value": "Yes",
-            "feature": {
-              "id": 222,
-              "title": "Audit-log",
-              "description": "Secure your forms with Audit-logs which tracks the changes done to the forms."
-            }
-          },
-          {
-            "id": 18367,
-            "value": "Yes",
-            "feature": {
-              "id": 109,
-              "title": "GDPR Compliance",
-              "description": "Make sure your forms meet European data protection standards."
-            }
-          },
-          {
-            "id": 18371,
-            "value": "Yes",
-            "feature": {
-              "id": 110,
-              "title": "HIPAA Compliance",
-              "description": "Make sure your forms meet healthcare data protection standards."
-            }
-          },
-          {
-            "id": 18368,
-            "value": "Yes",
-            "feature": {
-              "id": 113,
-              "title": "General Support",
-              "description": "Standard email support."
-            }
-          },
-          {
-            "id": 18369,
-            "value": "Yes",
-            "feature": {
-              "id": 112,
-              "title": "Priority support",
-              "description": "Expedited customer support to resolve your issues faster."
-            }
-          }
-        ]
       }
     ],
     "createdAt": "2024-07-17T02:53:24.998Z",
-    "updatedAt": "2024-09-23T04:26:06.740Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:53:27.571Z"
   },
   {
@@ -85968,7 +83058,7 @@ export const formBuilders = [
       {
         "id": 372,
         "name": "Pro",
-        "amount": 16.5,
+        "amount": 16.58,
         "features": [
           {
             "id": 19364,
@@ -86947,7 +84037,7 @@ export const formBuilders = [
       {
         "id": 370,
         "name": "Elite",
-        "amount": 41.5,
+        "amount": 41.58,
         "features": [
           {
             "id": 19264,
@@ -87925,7 +85015,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-30T03:53:33.347Z",
-    "updatedAt": "2024-07-30T20:51:10.725Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-30T03:54:07.031Z"
   },
   {
@@ -98778,7 +95868,7 @@ export const formBuilders = [
           },
           {
             "id": 21324,
-            "value": "-",
+            "value": "10 MB",
             "feature": {
               "id": 175,
               "title": "Upload Size Limit/File",
@@ -98787,7 +95877,7 @@ export const formBuilders = [
           },
           {
             "id": 21318,
-            "value": "100 MB",
+            "value": "Unlimited (fair use)",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -99699,7 +96789,7 @@ export const formBuilders = [
       {
         "id": 392,
         "name": "Pro",
-        "amount": 20,
+        "amount": 15,
         "features": [
           {
             "id": 21530,
@@ -99712,7 +96802,7 @@ export const formBuilders = [
           },
           {
             "id": 21531,
-            "value": "Unlimited",
+            "value": "100",
             "feature": {
               "id": 43,
               "title": "No. of Forms",
@@ -99757,7 +96847,7 @@ export const formBuilders = [
           },
           {
             "id": 21532,
-            "value": "-",
+            "value": "50 MB",
             "feature": {
               "id": 175,
               "title": "Upload Size Limit/File",
@@ -100678,11 +97768,11 @@ export const formBuilders = [
       {
         "id": 390,
         "name": "Business",
-        "amount": 40,
+        "amount": 30,
         "features": [
           {
             "id": 21422,
-            "value": "1+",
+            "value": "Multi-user",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -100691,7 +97781,7 @@ export const formBuilders = [
           },
           {
             "id": 21423,
-            "value": "Unlimited",
+            "value": "500",
             "feature": {
               "id": 43,
               "title": "No. of Forms",
@@ -100736,7 +97826,7 @@ export const formBuilders = [
           },
           {
             "id": 21427,
-            "value": "-",
+            "value": "100 MB",
             "feature": {
               "id": 175,
               "title": "Upload Size Limit/File",
@@ -100745,7 +97835,7 @@ export const formBuilders = [
           },
           {
             "id": 21430,
-            "value": "5 GB",
+            "value": "5 GB per user",
             "feature": {
               "id": 48,
               "title": "Total File Storage",
@@ -101656,7 +98746,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-30T20:16:24.210Z",
-    "updatedAt": "2024-07-31T01:34:21.777Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-07-30T20:16:26.812Z"
   },
   {
@@ -104620,11 +101710,11 @@ export const formBuilders = [
       {
         "id": 430,
         "name": "Collaborator",
-        "amount": 55,
+        "amount": 26.25,
         "features": [
           {
             "id": 23060,
-            "value": "Unlimited",
+            "value": "1-3 licenses",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -104642,7 +101732,7 @@ export const formBuilders = [
           },
           {
             "id": 23061,
-            "value": "6,250/mo",
+            "value": "75k/yr",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -105599,11 +102689,11 @@ export const formBuilders = [
       {
         "id": 431,
         "name": "Professional",
-        "amount": 165,
+        "amount": 89.58,
         "features": [
           {
             "id": 23171,
-            "value": "Unlimited",
+            "value": "Max 3",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -105621,7 +102711,7 @@ export const formBuilders = [
           },
           {
             "id": 23165,
-            "value": "8,333/mo",
+            "value": "100k/yr",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -106578,11 +103668,11 @@ export const formBuilders = [
       {
         "id": 432,
         "name": "Full Access",
-        "amount": 275,
+        "amount": 157.92,
         "features": [
           {
             "id": 23279,
-            "value": "Unlimited",
+            "value": "Max 3",
             "feature": {
               "id": 42,
               "title": "No. of Users",
@@ -106600,7 +103690,7 @@ export const formBuilders = [
           },
           {
             "id": 23275,
-            "value": "10,416/mo",
+            "value": "125k/yr",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -107556,7 +104646,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-09-23T03:17:30.806Z",
-    "updatedAt": "2024-09-23T04:06:28.717Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-09-23T03:21:42.358Z"
   },
   {
@@ -108571,7 +105661,7 @@ export const formBuilders = [
           },
           {
             "id": 23386,
-            "value": "2,083/mo",
+            "value": "25,000/yr (~2,083/mo)",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -109550,7 +106640,7 @@ export const formBuilders = [
           },
           {
             "id": 23493,
-            "value": "8,333/mo",
+            "value": "100,000/yr (~8,333/mo)",
             "feature": {
               "id": 44,
               "title": "Form Responses",
@@ -110506,7 +107596,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-09-23T03:23:02.810Z",
-    "updatedAt": "2024-09-23T04:23:51.097Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
     "publishedAt": "2024-09-23T03:23:22.890Z"
   },
   {

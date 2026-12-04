@@ -376,7 +376,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-free__attr">MCP server for AI agents</td>
-                      <td class="fmstr-cmp-zoh-free__cell--formester">Yes (Business)</td>
+                      <td class="fmstr-cmp-zoh-free__cell--formester">Yes (every plan)</td>
                       <td>No</td>
                     </tr>
                   </tbody>
@@ -489,12 +489,12 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-paid__attr">Entry-paid monthly submission cap</td>
-                      <td class="fmstr-cmp-zoh-paid__cell--formester">1,000 (Personal)</td>
+                      <td class="fmstr-cmp-zoh-paid__cell--formester">Unlimited (Personal)</td>
                       <td>10,000 (Basic)</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-paid__attr">Mid-tier monthly submission cap</td>
-                      <td class="fmstr-cmp-zoh-paid__cell--formester">15,000 (Business)</td>
+                      <td class="fmstr-cmp-zoh-paid__cell--formester">Unlimited (Business)</td>
                       <td>25,000 (Standard)</td>
                     </tr>
                     <tr>
@@ -572,7 +572,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-paid__attr">MCP server (Claude / ChatGPT / agents)</td>
-                      <td class="fmstr-cmp-zoh-paid__cell--formester">Yes (Business)</td>
+                      <td class="fmstr-cmp-zoh-paid__cell--formester">Yes (every plan)</td>
                       <td>No</td>
                     </tr>
                     <tr>

@@ -2,6 +2,8 @@
   Crisp chat integration (client-only)
   - Injects Crisp on initial load unless route is a blog page
   - Toggles visibility based on route changes (hides on blog pages)
+  - Provides $chatWidget.hide() / .show() so overlays (e.g. the template preview modal)
+    can hide the bubble while they are open
 */
 
 export default defineNuxtPlugin(() => {
@@ -79,4 +81,14 @@ export default defineNuxtPlugin(() => {
   router.afterEach((to) => {
     handleRoute(to)
   })
+
+  return {
+    provide: {
+      chatWidget: {
+        hide: hideCrisp,
+        // Shows the bubble again unless the current page keeps it hidden (blog pages).
+        show: () => handleRoute(router.currentRoute.value),
+      },
+    },
+  }
 })
