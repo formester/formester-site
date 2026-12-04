@@ -209,9 +209,7 @@ text-decoration: none !important; transition: all .15s ease;
 
 ## Why trivia quizzes work better than most icebreakers?
 
-Because they get participation without forcing it. Nobody has to "share something vulnerable about themselves."
-
-People just answer the question, and the funny ones surface naturally when half the room confidently says "Antarctica is the largest desert" and the other half says "the Sahara." (One of them is wrong; we'll get to it.)
+Because they get participation without forcing it. Everyone plays, and nobody is put on the spot.
 
 The format also scales. A 10-person team and a 200-person all-hands can run the same quiz with different rules: small groups go round-robin, big groups send a [shareable Formester quiz link](/templates/funny-trivia-quiz-14818/) and compare scores at the end. 
 
