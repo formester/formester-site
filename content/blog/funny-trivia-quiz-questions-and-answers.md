@@ -222,26 +222,6 @@ People just answer the question, and the funny ones surface naturally when half 
 
 The format also scales. A 10-person team and a 200-person all-hands can run the same quiz with different rules: small groups go round-robin, big groups go live with a [shareable Formester quiz link](/templates/funny-trivia-quiz-14818/) and a leaderboard. 
 
-[Interactive quiz funnels convert 10 to 20 times higher than gated PDFs](https://getaiform.com/blog/agency-guide-replace-pdf-gating-quiz-funnels-interactive-lead-qualification-2026), which is also true at the icebreaker scale: people fill in a live link, they ignore a Word doc.
-
-**[Trivia quizzes](https://www.creativityteaching.eu/trivia-quiz/)** aren’t just about showing off what you know (or don’t know!). They’re a great way to bring people together, make people laugh, and keep everyone entertained. 
-
-* Trivia quizzes are perfect for connecting with others. Whether it's a family game night or a team-building activity at work, quizzes get everyone talking and having fun.
-
-**Example:** At your family reunion, a quick trivia quiz helps break the ice and gets everyone laughing.
-
-* **[Quizzes](/templates/categories/quizzes/)** turn learning into a game. You can pick up cool facts without the pressure of school tests.
-
-**Example:** You may not have known that octopuses have three hearts, but a trivia quiz teaches you that while you’re having fun.
-
-* Quizzes add a bit of friendly competition. It’s fun to show off your knowledge (or just guess and hope for the best).
-
-**Example:** At a work party, your team goes head-to-head in a trivia contest, and the winner gets bragging rights.
-
-* Trivia quizzes with funny questions help you unwind and laugh. They’re perfect after a long day.
-
-**Example:** After a stressful day at work, you and your friends enjoy a trivia quiz, and suddenly everyone’s in a better mood.
-
 ## 100 funny trivia questions and answers, grouped into 10 rounds
 Here’s a ready-to-go funny trivia quiz full of silly questions and answers, just waiting to be shared! 
 
@@ -487,7 +467,7 @@ font-size: 14.5px; color: var(--c-fg-3) !important; line-height: 1.6;
 <li><strong>Which fairytale character lost a glass slipper at the ball?</strong> <em>Cinderella.</em></li>
 <li><strong>What sound does a snake make?</strong> <em>Hiss.</em></li>
 <li><strong>How many legs does an octopus have?</strong> <em>Eight.</em></li>
-<li><strong>What&rsquo;s the only food that never goes bad?</strong> <em>Honey.</em></li>
+<li><strong>Which animal is known as the &ldquo;king of the jungle&rdquo;?</strong> <em>The lion.</em></li>
 </ol>
 <div class="fmstr-cmp-ftq-var__cta-line">For a class or scout group, the <a href="https://formester.com/templates/funny-trivia-quiz-14818/">Formester template</a> is reusable across grades. Swap the questions by age band and run the same quiz every year.</div>
 </article>
