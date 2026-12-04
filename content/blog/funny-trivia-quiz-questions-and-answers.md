@@ -249,7 +249,7 @@ You can easily customize the questions and answers to make it your own and even 
 
 <iframe src="https://zzpcecep.formester.com/f/ed142ce9-c4b9-4b1b-8078-3da4eb01cba2" width="100%" height="592.5"></iframe>
 
-### Round 1: Weird facts that aren't true facts (10)
+### Round 1: Weird but true facts (10)
 
 1. **What's the only letter of the alphabet that doesn't appear in any US state name?** *Q.*
 2. **What flavor of jelly bean was the result of a factory mix-up that turned into a Jelly Belly flagship?** *Buttered popcorn.*
@@ -310,9 +310,9 @@ You can easily customize the questions and answers to make it your own and even 
 45. **Which artist holds the record for most Grammy wins (as of 2025)?** *Beyoncé (35+).*
 46. **What instrument does Lisa Simpson play?** *The baritone saxophone.*
 47. **What was the highest-grossing concert tour of all time?** *Taylor Swift's Eras Tour (over $2 billion).*
-48. **Which singer rejected the role of Neo in "The Matrix"?** *Will Smith.* (Not a singer in that decade, but a household-name no.)
+48. **Which actor and rapper turned down the role of Neo in "The Matrix"?** *Will Smith.*
 49. **In what year did Spotify launch in the US?** *2011.*
-50. **Which musician was knighted while wearing a pirate costume in a sketch (in real life)?** *None — trick question. But Sir Paul McCartney has a knighthood and a pirate costume in his on-stage history.* Skip the gotcha — replace with: **What instrument has 47 strings on a standard concert version?** *The pedal harp.*
+50. **What instrument has 47 strings on a standard concert version?** *The pedal harp.*
 
 ### Round 6: Sports oddities (10)
 
@@ -608,7 +608,7 @@ transition: transform .15s ease, background-color .15s ease;
 <section class="fmstr-cmp-ftq-faq" aria-labelledby="fmstr-cmp-ftq-faq-h2">
 <div class="fmstr-cmp-ftq-faq__container">
 <h2 class="fmstr-cmp-ftq-faq__h2" id="fmstr-cmp-ftq-faq-h2">Funny trivia quiz FAQ</h2>
-<p class="fmstr-cmp-ftq-faq__intro">Answers that mirror the FAQPage JSON-LD on the live page.</p>
+<p class="fmstr-cmp-ftq-faq__intro">Quick answers about running a trivia quiz.</p>
 <div class="fmstr-cmp-ftq-faq__list">
 <details class="fmstr-cmp-ftq-faq__item">
 <summary>How many trivia questions should a quiz have?</summary>
