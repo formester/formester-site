@@ -16,13 +16,9 @@ createdAt: "2025-05-16T00:05:48.979Z"
 updatedAt: "2026-12-06T00:00:00.000Z"
 publishedAt: "2026-06-04T14:28:03.779Z"
 ---
-To make a poll on Google Forms, you create a new form, add a multiple-choice question, write your answer options, set response limits, theme it, and share the link. The whole flow takes about 3 minutes. The 6 steps below cover every poll type (yes/no, multiple choice, ranking, image, rating) with screenshots and a 60-second video walkthrough.
+To make a poll on Google Forms, create a blank form, add a multiple-choice question, write your answer options, limit responses, theme it, and share the link. It takes about 3 minutes. Each step below has a screenshot, and there's a 60-second video if you'd rather watch.
 
-This guide covers the 6-step Google Forms setup with screenshots, five poll types with example questions, how to share to Slack/Teams/LinkedIn, and the cases where [Formester's poll maker](/poll-maker/) saves you the workarounds (anonymous mode without sign-in, capacity limits, custom branding, payments inside a poll).
-
-Or skip the setup entirely: Formester's [AI form generator](/ai-form-generator/) builds a poll from a single sentence ("a 5-option lunch poll with one-click voting") in under 30 seconds. No drag-and-drop, no field configuration.
-
-Running a signup sheet instead of a one-off poll? Here's [how to create a sign up sheet in Google Forms](/blog/how-to-create-signup-sheets-in-google-forms/) in 8 steps, including per-slot capacity workarounds and recurring-signup limits.
+Need people to vote without signing in to Google? [Formester's poll maker](/poll-maker/) lets them, and we cover when that matters further down.
 
 <style>
     /* host-link-override */
@@ -655,6 +651,11 @@ Whether you choose **Google Forms, Formester**, or another tool, creating a poll
 <a class="fmstr-cmp-gfp-rel__card" href="https://formester.com/blog/how-to-make-a-questionnaire-in-google-forms/">
 <div class="fmstr-cmp-gfp-rel__icon" aria-hidden="true">&#128221;</div>
 <div class="fmstr-cmp-gfp-rel__text"><h4>Questionnaire in Google Forms</h4><small>Cluster blog</small></div>
+<span class="fmstr-cmp-gfp-rel__arrow" aria-hidden="true">&rarr;</span>
+</a>
+<a class="fmstr-cmp-gfp-rel__card" href="https://formester.com/blog/how-to-create-signup-sheets-in-google-forms/">
+<div class="fmstr-cmp-gfp-rel__icon" aria-hidden="true">&#128197;</div>
+<div class="fmstr-cmp-gfp-rel__text"><h4>Sign-up sheet in Google Forms</h4><small>Cluster blog</small></div>
 <span class="fmstr-cmp-gfp-rel__arrow" aria-hidden="true">&rarr;</span>
 </a>
 <a class="fmstr-cmp-gfp-rel__card" href="https://formester.com/blog/how-to-make-a-survey-in-google-forms-using-chat-gpt/">
