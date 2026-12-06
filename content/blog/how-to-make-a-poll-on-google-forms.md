@@ -13,7 +13,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/a_blog_po
 metaImage: []
 jsonld: []
 createdAt: "2025-05-16T00:05:48.979Z"
-updatedAt: "2026-06-04T14:28:03.784Z"
+updatedAt: "2026-12-06T00:00:00.000Z"
 publishedAt: "2026-06-04T14:28:03.779Z"
 ---
 To make a poll on Google Forms, you create a new form, add a multiple-choice question, write your answer options, set response limits, theme it, and share the link. The whole flow takes about 3 minutes. The 6 steps below cover every poll type (yes/no, multiple choice, ranking, image, rating) with screenshots and a 60-second video walkthrough.
@@ -277,7 +277,7 @@ Each step takes under a minute. The whole sequence runs about 3 minutes for a ba
 
 ## Step 1. Open Google Forms and start a blank form
 
-Go to [forms.google.com](https://forms.google.com) and click "Blank form" under "Start a new form". Sign in to a Google account if you aren't already.
+Go to [forms.google.com](https://forms.google.com) and click **Blank form** under **Start a new form**. Sign in to a Google account if you aren't already.
 
 ![Google Forms start page with the pointer on the Blank form tile](https://formester-strapi.s3.ap-south-1.amazonaws.com/dd005bf2d00c08ac_gforms-poll-step1-blank-form.webp)
 
@@ -285,11 +285,11 @@ The blank form opens with a default "Untitled form" header and one empty questio
 
 ## Step 2. Add a multiple-choice question for your poll
 
-Click the empty question, type your poll prompt in the question field, and confirm the dropdown on the right is set to "Multiple choice". It's the default for a new question.
+Click the empty question, type your poll prompt in the question field, and confirm the dropdown on the right is set to **Multiple choice**. It's the default for a new question.
 
 ![Google Forms question type dropdown open, with the pointer on Multiple choice](https://formester-strapi.s3.ap-south-1.amazonaws.com/83e2cf0de72b7c6a_gforms-poll-step2-multiple-choice.webp)
 
-Other types work for specific poll shapes: "Checkboxes" lets respondents pick more than one option, "Linear scale" is for 1-10 ratings, and "Multiple choice grid" handles matrix-style polls.
+Other types work for specific poll shapes: **Checkboxes** lets respondents pick more than one option, **Linear scale** is for 1-10 ratings, and **Multiple choice grid** handles matrix-style polls.
 
 ## Step 3. Write your poll question and answer options
 
@@ -305,11 +305,11 @@ To let people vote on pictures, hover over an option and click the image icon on
 
 ## Step 4. Limit responses to one per person (optional)
 
-Open the "Settings" tab at the top of the form, expand the "Responses" section, and turn on "Limit to 1 response." This forces every voter to sign in with their Google account, dedupes the vote, and prevents stuffing.
+Open the **Settings** tab at the top of the form, expand the **Responses** section, and turn on **Limit to 1 response**. This forces every voter to sign in with their Google account, dedupes the vote, and prevents stuffing.
 
 ![Google Forms Settings tab with Limit to 1 response turned on](https://formester-strapi.s3.ap-south-1.amazonaws.com/2efb815c331299ac_gforms-poll-step4-limit-one-response.webp)
 
-Trade-off: voters must sign in to Google, so people without a Google account can't vote. New forms also collect verified email addresses by default, so check the "Collect email addresses" setting if votes should stay anonymous to you. For voting without a Google sign-in, try a poll tool like Formester. You can keep votes anonymous, or block repeat votes by making a field such as email unique.
+Trade-off: voters must sign in to Google, so people without a Google account can't vote. New forms also collect verified email addresses by default, so check the **Collect email addresses** setting if votes should stay anonymous to you. For voting without a Google sign-in, try a poll tool like Formester. You can keep votes anonymous, or block repeat votes by making a field such as email unique.
 
 ## Step 5. Theme the poll and add a header image
 
@@ -321,13 +321,13 @@ Google's theming is basic. For full brand control (logo, custom colors, your dom
 
 ## Step 6. Publish the poll and share the link
 
-Click "Publish" top-right and confirm who can respond. Once the form is published, a "Copy responder link" box appears. Click "Copy" to get the link to your poll.
+Click **Publish** top-right and confirm who can respond. Once the form is published, a **Copy responder link** box appears. Click **Copy** to get the link to your poll.
 
 ![Google Forms Published button with the Copy responder link box open](https://formester-strapi.s3.ap-south-1.amazonaws.com/bccf7ae1e0bc68d7_gforms-poll-step6-publish-link.webp)
 
 For Slack, Teams, WhatsApp, LinkedIn, and X: paste the link in the channel or post.
 
-To close the poll automatically, click "Published", then "Set close date or response limit". You can stop responses on a date or after a set number of responses.
+To close the poll automatically, click **Published**, then **Set close date or response limit**. You can stop responses on a date or after a set number of responses.
 
 ![Google Forms Stop accepting responses dialog with On a date and After a number of responses options](https://formester-strapi.s3.ap-south-1.amazonaws.com/8df2a163cc79173e_gforms-poll-close-date.webp)
 
