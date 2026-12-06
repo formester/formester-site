@@ -97,6 +97,8 @@ sw.*
 .claude/*
 !.claude/skills/
 !.claude/content-ops/
+!.claude/settings.json
+!.claude/hooks/
 .claude-flow
 .mcp
 .storybook
