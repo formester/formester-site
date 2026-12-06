@@ -352,7 +352,7 @@ Formester is another tool that makes it easy to create polls, and it provides mo
 
 
 ## How to share a Google Forms poll on Slack, Teams, LinkedIn, and X
-Once you've created your poll, it's time to share it with your audience. You can easily share your poll on social media platforms like **Facebook**, Twitter, Instagram, and LinkedIn. Here's how:
+Once your poll is published, share its link where your audience already is: Slack, Microsoft Teams, LinkedIn, X, or your own website. Here's how:
 
 - **Slack.** Paste the link; Slack expands a preview card. Slack has no built-in poll, but a poll app such as Simple Poll or Polly lets people vote without leaving Slack. Use Google Forms when you need responses logged outside Slack or want to embed in a project doc.
 
