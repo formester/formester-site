@@ -179,7 +179,7 @@ You can use **[free poll templates](/templates/)** to save time or try an **[AI 
 
 - You need a one-off team vote (lunch venue, meeting day, project priority)
 - You want a public quick-poll embedded on a blog or social post
-- You're running classroom or workshop in-session voting (TAMU's [in-class polling guide](https://artsci.tamu.edu/) is a good model)
+- You're running classroom or workshop in-session voting
 - You need event RSVP with a single preference question
 - You want polls in education contexts where [quiz templates](/templates/categories/quizzes/) also fit
 
