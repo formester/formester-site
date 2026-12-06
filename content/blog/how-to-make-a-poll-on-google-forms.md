@@ -185,7 +185,7 @@ You can use **[free poll templates](/templates/)** to save time or try an **[AI 
 
 **Don't use Google Forms polls when:**
 
-- You need real-time results displayed to voters (use a Slack poll app, Mentimeter, or Slido)
+- You need live results on screen while people vote (use a Slack poll app, Mentimeter, or Slido)
 - You need true anonymity with deduplication (Google requires sign-in to limit one response per person)
 - You need capacity limits or paid-vote tickets
 - You need weighted-score ranked-choice
@@ -440,7 +440,7 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 <tbody>
 <tr><th>Setup time</th><td data-h="Google Forms">3 minutes</td><td data-h="Slack or Teams">30 seconds</td><td data-h="Formester">90 seconds</td></tr>
 <tr><th>Anonymous voting</th><td data-h="Google Forms">Trade-off (sign-in vs dedup)</td><td data-h="Slack or Teams">Depends on the app</td><td data-h="Formester">Native toggle, no sign-in needed</td></tr>
-<tr><th>Real-time results for voters</th><td data-h="Google Forms">No (owner only)</td><td data-h="Slack or Teams">Yes</td><td data-h="Formester">No (owner only)</td></tr>
+<tr><th>Results shown to voters</th><td data-h="Google Forms">Yes (after they submit)</td><td data-h="Slack or Teams">Yes</td><td data-h="Formester">Yes (after they vote)</td></tr>
 <tr><th>Options per poll</th><td data-h="Google Forms">Unlimited</td><td data-h="Slack or Teams">4 to 25 (varies)</td><td data-h="Formester">Unlimited</td></tr>
 <tr><th>Image-based polls</th><td data-h="Google Forms">Yes (image on each option)</td><td data-h="Slack or Teams">No</td><td data-h="Formester">Native</td></tr>
 <tr><th>Branding</th><td data-h="Google Forms">Header image + accent color</td><td data-h="Slack or Teams">Workspace default</td><td data-h="Formester">Full <a href="https://formester.com/features/branding-kit/">branding kit</a></td></tr>
