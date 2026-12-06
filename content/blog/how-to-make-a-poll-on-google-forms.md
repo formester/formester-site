@@ -309,7 +309,7 @@ Open the "Settings" tab at the top of the form, expand the "Responses" section, 
 
 ![Google Forms Settings tab with Limit to 1 response turned on](https://formester-strapi.s3.ap-south-1.amazonaws.com/2efb815c331299ac_gforms-poll-step4-limit-one-response.webp)
 
-Trade-off: requiring sign-in kills true anonymity. Google logs the voter's account against the response (even if you turn off "Collect email addresses"). For deduplicated voting that's also anonymous, use a dedicated poll tool like Formester.
+Trade-off: voters must sign in to Google, so people without a Google account can't vote. New forms also collect verified email addresses by default, so check the "Collect email addresses" setting if votes should stay anonymous to you. For deduplicated voting that's also anonymous, use a dedicated poll tool like Formester.
 
 ## Step 5. Theme the poll and add a header image
 
