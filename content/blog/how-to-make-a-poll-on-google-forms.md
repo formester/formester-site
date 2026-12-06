@@ -260,7 +260,7 @@ Polls can come in many forms, depending on the type of information you're lookin
 
 Each step takes under a minute. The whole sequence runs about 3 minutes for a basic poll, 5 if you theme it and add a header image.
 
-## Step 1. Open Google Forms and start a blank form
+### Step 1. Open Google Forms and start a blank form
 
 Go to [forms.google.com](https://forms.google.com) and click **Blank form** under **Start a new form**. Sign in to a Google account if you aren't already.
 
@@ -268,7 +268,7 @@ Go to [forms.google.com](https://forms.google.com) and click **Blank form** unde
 
 The blank form opens with a default "Untitled form" header and one empty question. From here you build everything else inside that single canvas.
 
-## Step 2. Add a multiple-choice question for your poll
+### Step 2. Add a multiple-choice question for your poll
 
 Click the empty question, type your poll prompt in the question field, and confirm the dropdown on the right is set to **Multiple choice**. It's the default for a new question.
 
@@ -276,7 +276,7 @@ Click the empty question, type your poll prompt in the question field, and confi
 
 Other types work for specific poll shapes: **Checkboxes** lets respondents pick more than one option, **Linear scale** is for 1-10 ratings, and **Multiple choice grid** handles matrix-style polls.
 
-## Step 3. Write your poll question and answer options
+### Step 3. Write your poll question and answer options
 
 In the question field, write a clear one-sentence question. Click each "Option 1", "Option 2" placeholder and replace with your real answer options. Add as many options as you need; "Other" is an optional final field that lets respondents type a free answer.
 
@@ -288,7 +288,7 @@ To let people vote on pictures, hover over an option and click the image icon on
 
 ![The image icon next to a Google Forms answer option, used to add a picture to that option](https://formester-strapi.s3.ap-south-1.amazonaws.com/ab84350bee48a009_gforms-poll-image-option.webp)
 
-## Step 4. Limit responses to one per person (optional)
+### Step 4. Limit responses to one per person (optional)
 
 Open the **Settings** tab at the top of the form, expand the **Responses** section, and turn on **Limit to 1 response**. This forces every voter to sign in with their Google account, dedupes the vote, and prevents stuffing.
 
@@ -296,7 +296,7 @@ Open the **Settings** tab at the top of the form, expand the **Responses** secti
 
 Trade-off: voters must sign in to Google, so people without a Google account can't vote. New forms also collect verified email addresses by default, so check the **Collect email addresses** setting if votes should stay anonymous to you. For voting without a Google sign-in, try a poll tool like Formester. You can keep votes anonymous, or block repeat votes by making a field such as email unique.
 
-## Step 5. Theme the poll and add a header image
+### Step 5. Theme the poll and add a header image
 
 Click the paint palette icon top-right. In the Theme panel, pick a header image (your brand banner, an event flyer, a relevant photo), choose an accent color, and select a font.
 
@@ -304,7 +304,7 @@ Click the paint palette icon top-right. In the Theme panel, pick a header image 
 
 Google's theming is basic: you can't add your logo or set exact brand colors.
 
-## Step 6. Publish the poll and share the link
+### Step 6. Publish the poll and share the link
 
 Click **Publish** top-right and confirm who can respond. Once the form is published, a **Copy responder link** box appears. Click **Copy** to get the link to your poll.
 
@@ -319,7 +319,7 @@ To close the poll automatically, click **Published**, then **Set close date or r
 Google Forms lets you pick one of the two, not both, and it can't open a poll at a set time. If you need a start date, an end date and a vote cap on the same poll, [Formester's form limiter](/features/form-limiter/) sets all three together.
 
 
-### How to Create a Poll with Formester
+## How to create a poll with Formester
 
 If you need voting without a Google sign-in or a vote limit per option, you can build the same poll in Formester:
 
