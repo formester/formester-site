@@ -442,7 +442,7 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 <tr><th>Anonymous voting</th><td data-h="Google Forms">Trade-off (sign-in vs dedup)</td><td data-h="Slack or Teams">Depends on the app</td><td data-h="Formester">Native toggle, no sign-in needed</td></tr>
 <tr><th>Real-time results for voters</th><td data-h="Google Forms">No (owner only)</td><td data-h="Slack or Teams">Yes</td><td data-h="Formester">No (owner only)</td></tr>
 <tr><th>Options per poll</th><td data-h="Google Forms">Unlimited</td><td data-h="Slack or Teams">4 to 25 (varies)</td><td data-h="Formester">Unlimited</td></tr>
-<tr><th>Image-based polls</th><td data-h="Google Forms">Workaround only</td><td data-h="Slack or Teams">No</td><td data-h="Formester">Native</td></tr>
+<tr><th>Image-based polls</th><td data-h="Google Forms">Yes (image on each option)</td><td data-h="Slack or Teams">No</td><td data-h="Formester">Native</td></tr>
 <tr><th>Branding</th><td data-h="Google Forms">Header image + accent color</td><td data-h="Slack or Teams">Workspace default</td><td data-h="Formester">Full <a href="https://formester.com/features/branding-kit/">branding kit</a></td></tr>
 <tr><th>Embed on blog or landing</th><td data-h="Google Forms">Yes (iframe)</td><td data-h="Slack or Teams">No (chat only)</td><td data-h="Formester">Yes, with <a href="https://formester.com/features/embed-forms/">embed forms</a></td></tr>
 <tr><th>Auto-close on date or cap</th><td data-h="Google Forms">Yes (date or response count)</td><td data-h="Slack or Teams">Depends on the app</td><td data-h="Formester">Auto via <a href="https://formester.com/features/form-limiter/">form limiter</a></td></tr>
