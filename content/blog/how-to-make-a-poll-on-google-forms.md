@@ -266,7 +266,7 @@ Polls can come in many forms, depending on the type of information you're lookin
 - **Leading questions.** "How impressed were you with our event?" biases toward positive. Neutral: "How would you rate the event?"
 
 - **Too many options.** Past 6 options, response quality drops. Group similar options or use a 2-step poll (broad first, narrow second).
-- **No closing date.** Google Forms doesn't auto-close on a date. Set a calendar reminder to close manually, or use [Formester's form scheduling](/features/form-limiter/).
+- **No closing date.** A poll left open keeps collecting late votes. Set a close date or response limit (Step 6 shows where).
 - **Required everything.** Marking every field required cuts response rates. Make optional anything that's nice-to-have.
 - **Custom theme that hurts readability.** Stick to high-contrast backgrounds. Google's default is fine; resist the urge to add a dark background image.
 
@@ -326,6 +326,10 @@ Click "Publish" top-right and confirm who can respond. Once the form is publishe
 ![Google Forms Published button with the Copy responder link box open](https://formester-strapi.s3.ap-south-1.amazonaws.com/bccf7ae1e0bc68d7_gforms-poll-step6-publish-link.webp)
 
 For Slack, Teams, WhatsApp, LinkedIn, and X: paste the link in the channel or post.
+
+To close the poll automatically, click "Published", then "Set close date or response limit". You can stop responses on a date or after a set number of responses.
+
+![Google Forms Stop accepting responses dialog with On a date and After a number of responses options](https://formester-strapi.s3.ap-south-1.amazonaws.com/8df2a163cc79173e_gforms-poll-close-date.webp)
 
 
 ### How to Create a Poll with Formester
@@ -439,7 +443,7 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 <tr><th>Image-based polls</th><td data-h="Google Forms">Workaround only</td><td data-h="Slack or Teams">No</td><td data-h="Formester">Native</td></tr>
 <tr><th>Branding</th><td data-h="Google Forms">Header image + accent color</td><td data-h="Slack or Teams">Workspace default</td><td data-h="Formester">Full <a href="https://formester.com/features/branding-kit/">branding kit</a></td></tr>
 <tr><th>Embed on blog or landing</th><td data-h="Google Forms">Yes (iframe)</td><td data-h="Slack or Teams">No (chat only)</td><td data-h="Formester">Yes, with <a href="https://formester.com/features/embed-forms/">embed forms</a></td></tr>
-<tr><th>Auto-close on date or cap</th><td data-h="Google Forms">Manual</td><td data-h="Slack or Teams">Auto (Slack)</td><td data-h="Formester">Auto via <a href="https://formester.com/features/form-limiter/">form limiter</a></td></tr>
+<tr><th>Auto-close on date or cap</th><td data-h="Google Forms">Yes (date or response count)</td><td data-h="Slack or Teams">Auto (Slack)</td><td data-h="Formester">Auto via <a href="https://formester.com/features/form-limiter/">form limiter</a></td></tr>
 <tr><th>Lives in chat tool</th><td data-h="Google Forms">No</td><td data-h="Slack or Teams">Yes</td><td data-h="Formester">No (web link / embed)</td></tr>
 </tbody>
 </table>
