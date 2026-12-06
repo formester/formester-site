@@ -155,7 +155,6 @@ Need people to vote without signing in to Google? [Formester's poll maker](/poll
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
-        <p class="fmstr-cmp-gfp-vid__caption">Want an anonymous, brand-controlled version of the same poll? The <a href="https://formester.com/poll-maker/">Formester poll maker</a> builds it without a voter sign-in, with per-option capacity limits and your own logo.</p>
     </div>
 </section>
 
@@ -176,7 +175,7 @@ Need people to vote without signing in to Google? [Formester's poll maker](/poll
 - You need capacity limits or paid-vote tickets
 - You need weighted-score ranked-choice
 
-For those cases, [Formester's poll maker](/poll-maker/) or a dedicated live-polling tool wins.
+For those cases, use a dedicated poll maker or a live-polling tool.
 
 
 ## Google Forms poll vs survey vs questionnaire: pick the right one
@@ -303,7 +302,7 @@ Click the paint palette icon top-right. In the Theme panel, pick a header image 
 
 ![Google Forms Theme panel, opened from the paint palette icon](https://formester-strapi.s3.ap-south-1.amazonaws.com/6fd498a7a8b4fb95_gforms-poll-step5-theme.webp)
 
-Google's theming is basic. For full brand control (logo, custom colors, your domain), use [Formester's branding kit](/features/branding-kit/) instead.
+Google's theming is basic: you can't add your logo or set exact brand colors.
 
 ## Step 6. Publish the poll and share the link
 
@@ -322,7 +321,7 @@ Google Forms lets you pick one of the two, not both, and it can't open a poll at
 
 ### How to Create a Poll with Formester
 
-Formester is another tool that makes it easy to create polls, and it provides more customization options than Google Forms. Here's how to create a poll with Formester:
+If you need voting without a Google sign-in or a vote limit per option, you can build the same poll in Formester:
 
 - Log in to your Formester account (or create one if you don't have it yet).
 
@@ -345,7 +344,7 @@ Once your poll is published, share its link where your audience already is: Slac
 - **Microsoft Teams.** Same as Slack — paste link, expanded preview. Teams' built-in Forms poll is the path of least resistance for internal polls.
 - **LinkedIn.** Paste link in a post; LinkedIn won't expand to interactive form. LinkedIn's native poll (up to 4 options, 1 day to 2 weeks) is more interactive. Use Google Forms when you need more than 4 options or longer-running polls.
 - **X (Twitter).** Same constraint — paste link; X's native poll (up to 4 options, 7 days max) is more visible. Google Forms wins when you need branching logic or longer-form questions.
-- **Embed on a blog or landing page.** Use the "Embed HTML" share option. The iframe is responsive but visually generic. For a poll that matches your brand, embed [a Formester poll](/poll-maker/) instead.
+- **Embed on a blog or landing page.** Copy the embed HTML from the form's share options and paste it into your page. The embedded form resizes for mobile but keeps Google's basic look.
 
 ## How to analyze Google Forms poll responses
 
@@ -358,7 +357,7 @@ Responses live in the "Responses" tab of the form. Three views:
 
 Export to Google Sheets via the green Sheets icon (top-right of Responses tab) for any further pivot/filter work. The Sheets link is live — new responses auto-append.
 
-Limits to know: Google Forms doesn't ship cross-tabulation, weighted analysis, or segment filtering. For those, export to Sheets and pivot, or use [Formester's summary analytics](/features/summary-analytics/), which charts the answers to each question for you.
+Limits to know: Google Forms doesn't ship cross-tabulation, weighted analysis, or segment filtering. For those, export to Sheets and use a pivot table.
 
 <style>
 /* host-link-override */
@@ -510,7 +509,7 @@ transition: transform .15s ease, background-color .15s ease;
 </details>
 <details class="fmstr-cmp-gfp-faq__item">
 <summary>Can you make a Google Forms poll anonymous?</summary>
-<div class="fmstr-cmp-gfp-faq__answer">Partially. Turn off &ldquo;Collect email addresses&rdquo; in settings. Google Forms still tracks Google account IDs if you require sign-in, and sign-in is the only way to limit one vote per person. For anonymous voting without sign-in, use <a href="https://formester.com/poll-maker/">Formester&rsquo;s poll maker</a>.</div>
+<div class="fmstr-cmp-gfp-faq__answer">Partially. Turn off &ldquo;Collect email addresses&rdquo; in settings. Google Forms still tracks Google account IDs if you require sign-in, and sign-in is the only way to limit one vote per person. For anonymous voting without sign-in, use a dedicated poll maker.</div>
 </details>
 <details class="fmstr-cmp-gfp-faq__item">
 <summary>How do you limit a Google Forms poll to one response per person?</summary>
@@ -522,7 +521,7 @@ transition: transform .15s ease, background-color .15s ease;
 </details>
 <details class="fmstr-cmp-gfp-faq__item">
 <summary>Can you embed a Google Forms poll on a website?</summary>
-<div class="fmstr-cmp-gfp-faq__answer">Yes. Hit Send, click the embed icon (third tab), copy the iframe HTML, paste into your CMS. The iframe is responsive but inherits Google&rsquo;s basic theme. For brand-matching embeds, use <a href="https://formester.com/features/embed-forms/">Formester&rsquo;s embed feature</a> with the <a href="https://formester.com/features/branding-kit/">branding kit</a>.</div>
+<div class="fmstr-cmp-gfp-faq__answer">Yes. Hit Send, click the embed icon (third tab), copy the iframe HTML, paste into your CMS. The iframe is responsive but inherits Google&rsquo;s basic theme.</div>
 </details>
 <details class="fmstr-cmp-gfp-faq__item">
 <summary>How do you see Google Forms poll results in real time?</summary>
@@ -649,6 +648,6 @@ text-decoration: none !important; color: inherit !important; transition: all .15
 </div>
 </section>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can you make a poll in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Open forms.google.com, click Blank, add a Multiple Choice question with your options, and share the link. The whole flow takes about 3 minutes for a basic poll."}}, {"@type": "Question", "name": "How long does it take to create a poll in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "About 3 minutes for a basic single-question poll. 5 minutes if you add theming, a header image, and response limits."}}, {"@type": "Question", "name": "What types of polls can you create in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Five types: yes/no (Multiple Choice with 2 options), multiple choice (one answer from many), ranking (Multiple Choice Grid), image-based voting (Multiple Choice with an image on each option), and 1-10 ratings (Linear Scale)."}}, {"@type": "Question", "name": "Can you make a Google Forms poll anonymous?", "acceptedAnswer": {"@type": "Answer", "text": "Partially. Turn off Collect email addresses in settings. Google still tracks account IDs if you require sign-in. For anonymous voting without sign-in, use a dedicated tool like Formester's poll maker."}}, {"@type": "Question", "name": "How do you limit a Google Forms poll to one response per person?", "acceptedAnswer": {"@type": "Answer", "text": "Open Settings, the Responses tab, and toggle on Limit to 1 response. This forces each voter to sign in with their Google account; the form rejects a second submission from the same account."}}, {"@type": "Question", "name": "Can you share a Google Forms poll on Slack?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Copy the poll link and paste it in any Slack channel; Slack expands a preview card. For in-app voting without leaving Slack, use a Slack poll app instead."}}, {"@type": "Question", "name": "Can you embed a Google Forms poll on a website?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Hit Send, click the embed icon, copy the iframe HTML, paste into your CMS. The iframe is responsive but inherits Google's basic theme."}}, {"@type": "Question", "name": "How do you see Google Forms poll results in real time?", "acceptedAnswer": {"@type": "Answer", "text": "Open the form, click the Responses tab. The Summary view shows live bar charts that auto-refresh. Only the form owner sees this; respondents don't see the tally unless you manually share the summary link."}}, {"@type": "Question", "name": "Is Google Forms free for polls?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Google Forms is free with any Google account. No response limit, no time limit, no feature gates on polls."}}, {"@type": "Question", "name": "Can you do a ranked-choice poll in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Partially. Use Multiple Choice Grid with rows as options and columns as ranks. Google won't auto-tabulate weighted ranked-choice; sort the CSV manually or use a dedicated tool for true RCV scoring."}}, {"@type": "Question", "name": "What's the difference between a Google Forms poll and a survey?", "acceptedAnswer": {"@type": "Answer", "text": "A poll is a single quick question for a vote. A survey is a structured multi-question instrument for research, feedback, or HR. Use polls for one decision; use surveys when you need to triangulate across questions."}}, {"@type": "Question", "name": "When should you use a dedicated poll maker instead of Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Use a dedicated poll maker like Formester when you need anonymous voting without sign-in, one vote per email without a Google account, capacity limits per option, payments inside a poll, or brand-matched embeds."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can you make a poll in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Open forms.google.com, click Blank, add a Multiple Choice question with your options, and share the link. The whole flow takes about 3 minutes for a basic poll."}}, {"@type": "Question", "name": "How long does it take to create a poll in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "About 3 minutes for a basic single-question poll. 5 minutes if you add theming, a header image, and response limits."}}, {"@type": "Question", "name": "What types of polls can you create in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Five types: yes/no (Multiple Choice with 2 options), multiple choice (one answer from many), ranking (Multiple Choice Grid), image-based voting (Multiple Choice with an image on each option), and 1-10 ratings (Linear Scale)."}}, {"@type": "Question", "name": "Can you make a Google Forms poll anonymous?", "acceptedAnswer": {"@type": "Answer", "text": "Partially. Turn off Collect email addresses in settings. Google still tracks account IDs if you require sign-in. For anonymous voting without sign-in, use a dedicated poll maker."}}, {"@type": "Question", "name": "How do you limit a Google Forms poll to one response per person?", "acceptedAnswer": {"@type": "Answer", "text": "Open Settings, the Responses tab, and toggle on Limit to 1 response. This forces each voter to sign in with their Google account; the form rejects a second submission from the same account."}}, {"@type": "Question", "name": "Can you share a Google Forms poll on Slack?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Copy the poll link and paste it in any Slack channel; Slack expands a preview card. For in-app voting without leaving Slack, use a Slack poll app instead."}}, {"@type": "Question", "name": "Can you embed a Google Forms poll on a website?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Hit Send, click the embed icon, copy the iframe HTML, paste into your CMS. The iframe is responsive but inherits Google's basic theme."}}, {"@type": "Question", "name": "How do you see Google Forms poll results in real time?", "acceptedAnswer": {"@type": "Answer", "text": "Open the form, click the Responses tab. The Summary view shows live bar charts that auto-refresh. Only the form owner sees this; respondents don't see the tally unless you manually share the summary link."}}, {"@type": "Question", "name": "Is Google Forms free for polls?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Google Forms is free with any Google account. No response limit, no time limit, no feature gates on polls."}}, {"@type": "Question", "name": "Can you do a ranked-choice poll in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Partially. Use Multiple Choice Grid with rows as options and columns as ranks. Google won't auto-tabulate weighted ranked-choice; sort the CSV manually or use a dedicated tool for true RCV scoring."}}, {"@type": "Question", "name": "What's the difference between a Google Forms poll and a survey?", "acceptedAnswer": {"@type": "Answer", "text": "A poll is a single quick question for a vote. A survey is a structured multi-question instrument for research, feedback, or HR. Use polls for one decision; use surveys when you need to triangulate across questions."}}, {"@type": "Question", "name": "When should you use a dedicated poll maker instead of Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Use a dedicated poll maker like Formester when you need anonymous voting without sign-in, one vote per email without a Google account, capacity limits per option, payments inside a poll, or brand-matched embeds."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "How to Make a Poll on Google Forms — 60 Second Walkthrough", "description": "Watch the full Google Forms poll setup in 60 seconds: open Google Forms, add a multiple-choice question, theme it, and share the link.", "thumbnailUrl": "https://i.ytimg.com/vi/yVuToVXGsfE/maxresdefault.jpg", "uploadDate": "2026-05-14", "duration": "PT1M0S", "contentUrl": "https://www.youtube.com/watch?v=yVuToVXGsfE", "embedUrl": "https://www.youtube.com/embed/yVuToVXGsfE", "publisher": {"@type": "Organization", "name": "Formester", "logo": {"@type": "ImageObject", "url": "https://formester.com/logo.svg"}}}</script>
 
