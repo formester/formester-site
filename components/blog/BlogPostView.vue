@@ -439,6 +439,8 @@ a.art-author__name:hover {
   align-self: start;
   max-height: calc(100vh - 130px);
   overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gray-300) transparent;
 }
 
 .art-toc__title {
