@@ -331,6 +331,8 @@ To close the poll automatically, click "Published", then "Set close date or resp
 
 ![Google Forms Stop accepting responses dialog with On a date and After a number of responses options](https://formester-strapi.s3.ap-south-1.amazonaws.com/8df2a163cc79173e_gforms-poll-close-date.webp)
 
+Google Forms lets you pick one of the two, not both, and it can't open a poll at a set time. If you need a start date, an end date and a vote cap on the same poll, [Formester's form limiter](/features/form-limiter/) sets all three together.
+
 
 ### How to Create a Poll with Formester
 
