@@ -357,7 +357,7 @@ Once your poll is published, share its link where your audience already is: Slac
 - **Slack.** Paste the link; Slack expands a preview card. Slack has no built-in poll, but a poll app such as Simple Poll or Polly lets people vote without leaving Slack. Use Google Forms when you need responses logged outside Slack or want to embed in a project doc.
 
 - **Microsoft Teams.** Same as Slack — paste link, expanded preview. Teams' built-in Forms poll is the path of least resistance for internal polls.
-- **LinkedIn.** Paste link in a post; LinkedIn won't expand to interactive form. LinkedIn's native poll (up to 4 options, 1-2 weeks) is more interactive. Use Google Forms when you need more than 4 options or longer-running polls.
+- **LinkedIn.** Paste link in a post; LinkedIn won't expand to interactive form. LinkedIn's native poll (up to 4 options, 1 day to 2 weeks) is more interactive. Use Google Forms when you need more than 4 options or longer-running polls.
 - **X (Twitter).** Same constraint — paste link; X's native poll (up to 4 options, 7 days max) is more visible. Google Forms wins when you need branching logic or longer-form questions.
 - **Embed on a blog or landing page.** Use the "Embed HTML" share option. The iframe is responsive but visually generic. For a poll that matches your brand, embed [a Formester poll](/poll-maker/) instead.
 
