@@ -191,6 +191,7 @@ The 6-step Google Forms walkthrough below builds a poll; the cluster pages cover
 ## 5 Google Forms poll types (with example questions)
 Polls can come in many forms, depending on the type of information you're looking to gather. Here are a few of the most common types:
 
+<div class="table-wrap">
 <table class="poll-table">
   <thead>
     <tr>
@@ -245,6 +246,7 @@ Polls can come in many forms, depending on the type of information you're lookin
     </tr>
   </tbody>
 </table>
+</div>
 
 ## How to make a poll on Google Forms in 6 steps
 
