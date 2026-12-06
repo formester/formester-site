@@ -220,43 +220,43 @@ Polls can come in many forms, depending on the type of information you're lookin
       <td data-label="Poll Type">Opinion Poll</td>
       <td data-label="Purpose">Gather general opinions on a topic</td>
       <td data-label="Best For">Public opinion, Market research</td>
-      <td data-label="Example Question">What's your opinion on [topic]?</td>
+      <td data-label="Example Question">Should our office stay open on Saturdays?</td>
     </tr>
     <tr>
       <td data-label="Poll Type">Benchmark Poll</td>
       <td data-label="Purpose">Establish baseline data before a campaign</td>
       <td data-label="Best For">Pre-campaign research, Surveys</td>
-      <td data-label="Example Question">How satisfied are you with [product/service]?</td>
+      <td data-label="Example Question">How satisfied are you with our support team?</td>
     </tr>
     <tr>
       <td data-label="Poll Type">Straw Poll</td>
       <td data-label="Purpose">Quick, informal poll to gauge initial interest</td>
       <td data-label="Best For">Informal feedback, Quick insights</td>
-      <td data-label="Example Question">Are you interested in [feature/product]?</td>
+      <td data-label="Example Question">Would you use a dark mode if we added one?</td>
     </tr>
     <tr>
       <td data-label="Poll Type">Tracking Poll</td>
       <td data-label="Purpose">Measure changes in opinions over time</td>
       <td data-label="Best For">Campaign monitoring, Market research</td>
-      <td data-label="Example Question">Has your opinion on [topic] changed?</td>
+      <td data-label="Example Question">Compared with last month, how easy is our app to use?</td>
     </tr>
     <tr>
       <td data-label="Poll Type">Brushfire Poll</td>
       <td data-label="Purpose">Measure reaction to a hot or urgent issue</td>
       <td data-label="Best For">Crisis management, Immediate feedback</td>
-      <td data-label="Example Question">What do you think of [recent change]?</td>
+      <td data-label="Example Question">What do you think of our new pricing?</td>
     </tr>
     <tr>
       <td data-label="Poll Type">Entrance Poll</td>
       <td data-label="Purpose">Collect data from individuals as they enter an event</td>
       <td data-label="Best For">Event planning, Pre-engagement</td>
-      <td data-label="Example Question">Why are you attending this event?</td>
+      <td data-label="Example Question">What brought you to today's workshop?</td>
     </tr>
     <tr>
       <td data-label="Poll Type">Exit Poll</td>
       <td data-label="Purpose">Collect feedback as individuals leave an event</td>
       <td data-label="Best For">Post-event surveys, Feedback</td>
-      <td data-label="Example Question">How satisfied were you with this event?</td>
+      <td data-label="Example Question">Would you attend this workshop again?</td>
     </tr>
   </tbody>
 </table>
