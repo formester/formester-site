@@ -333,7 +333,7 @@ If you need voting without a Google sign-in or a vote limit per option, you can 
 
 - Customize your form by changing colors, fonts, and adding any extra fields if needed.
 
-- Click the "**Publish**" button to get a link or **[embed code](/features/embed-forms/)** for your poll.
+- Click **Publish** to get a link or **[embed code](/features/embed-forms/)** for your poll.
 
 
 ## How to share a Google Forms poll on Slack, Teams, LinkedIn, and X
@@ -341,21 +341,21 @@ Once your poll is published, share its link where your audience already is: Slac
 
 - **Slack.** Paste the link; Slack expands a preview card. Slack has no built-in poll, but a poll app such as Simple Poll or Polly lets people vote without leaving Slack. Use Google Forms when you need responses logged outside Slack or want to embed in a project doc.
 
-- **Microsoft Teams.** Same as Slack — paste link, expanded preview. Teams' built-in Forms poll is the path of least resistance for internal polls.
+- **Microsoft Teams.** Paste the link and Teams shows a preview card. For internal polls, Teams' built-in Forms poll is the simpler option.
 - **LinkedIn.** Paste link in a post; LinkedIn won't expand to interactive form. LinkedIn's native poll (up to 4 options, 1 day to 2 weeks) is more interactive. Use Google Forms when you need more than 4 options or longer-running polls.
-- **X (Twitter).** Same constraint — paste link; X's native poll (up to 4 options, 7 days max) is more visible. Google Forms wins when you need branching logic or longer-form questions.
+- **X (Twitter).** Paste the link in a post. X's native poll (up to 4 options, 7 days max) is more visible. Google Forms wins when you need branching logic or longer-form questions.
 - **Embed on a blog or landing page.** Copy the embed HTML from the form's share options and paste it into your page. The embedded form resizes for mobile but keeps Google's basic look.
 
 ## How to analyze Google Forms poll responses
 
-Responses live in the "Responses" tab of the form. Three views:
+Responses are stored in the form's **Responses** tab, which has these views:
 
-1. **Summary** — Bar charts for closed-ended questions, paragraph lists for open. Best for a quick read.
+1. **Summary**: bar charts for closed-ended questions, paragraph lists for open. Best for a quick read.
 
-2. **Question** — One question at a time, all answers. Useful for spot-checking outliers.
-3. **Individual** — One respondent at a time. Useful for matching responses back to people if you collected emails.
+2. **Question**: one question at a time, all answers. Useful for spot-checking outliers.
+3. **Individual**: one respondent at a time. Useful for matching responses back to people if you collected emails.
 
-Export to Google Sheets via the green Sheets icon (top-right of Responses tab) for any further pivot/filter work. The Sheets link is live — new responses auto-append.
+Export to Google Sheets via the green Sheets icon (top-right of Responses tab) for any further pivot/filter work. The sheet stays linked, so new responses are added as they come in.
 
 Limits to know: Google Forms doesn't ship cross-tabulation, weighted analysis, or segment filtering. For those, export to Sheets and use a pivot table.
 
