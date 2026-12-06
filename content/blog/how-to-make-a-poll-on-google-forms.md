@@ -246,16 +246,6 @@ Polls can come in many forms, depending on the type of information you're lookin
   </tbody>
 </table>
 
-## Common Google Forms poll mistakes to avoid
-
-- **Leading questions.** "How impressed were you with our event?" biases toward positive. Neutral: "How would you rate the event?"
-
-- **Too many options.** Past 6 options, response quality drops. Group similar options or use a 2-step poll (broad first, narrow second).
-- **No closing date.** A poll left open keeps collecting late votes. Set a close date or response limit (Step 6 shows where).
-- **Required everything.** Marking every field required cuts response rates. Make optional anything that's nice-to-have.
-- **Custom theme that hurts readability.** Stick to high-contrast backgrounds. Google's default is fine; resist the urge to add a dark background image.
-
-
 ## How to make a poll on Google Forms in 6 steps
 
 Each step takes under a minute. The whole sequence runs about 3 minutes for a basic poll, 5 if you theme it and add a header image.
@@ -317,6 +307,16 @@ To close the poll automatically, click **Published**, then **Set close date or r
 ![Google Forms Stop accepting responses dialog with On a date and After a number of responses options](https://formester-strapi.s3.ap-south-1.amazonaws.com/8df2a163cc79173e_gforms-poll-close-date.webp)
 
 Google Forms lets you pick one of the two, not both, and it can't open a poll at a set time. If you need a start date, an end date and a vote cap on the same poll, [Formester's form limiter](/features/form-limiter/) sets all three together.
+
+
+## Common Google Forms poll mistakes to avoid
+
+- **Leading questions.** "How impressed were you with our event?" biases toward positive. Neutral: "How would you rate the event?"
+
+- **Too many options.** Past 6 options, response quality drops. Group similar options or use a 2-step poll (broad first, narrow second).
+- **No closing date.** A poll left open keeps collecting late votes. Set a close date or response limit (see step 6).
+- **Required everything.** Marking every field required cuts response rates. Make optional anything that's nice-to-have.
+- **Custom theme that hurts readability.** Stick to high-contrast backgrounds. Google's default is fine; resist the urge to add a dark background image.
 
 
 ## How to create a poll with Formester
