@@ -635,21 +635,20 @@
                     <th scope="row" class="fmstr-cmp-tvt-glance__attr">HIPAA available</th>
                     <td data-label="Formester" class="fmstr-cmp-tvt-glance__cell fmstr-cmp-tvt-glance__cell--formester">
                       <svg
-                        class="fmstr-cmp-tvt-glance__cross"
+                        class="fmstr-cmp-tvt-glance__check"
                         width="18"
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvt-glance__note-inline">(not certified)</span>
+                      <span class="fmstr-cmp-tvt-glance__note-inline">(Enterprise plan, with a BAA)</span>
                     </td>
                     <td data-label="Tally" class="fmstr-cmp-tvt-glance__cell">
                       <svg
@@ -1897,7 +1896,7 @@
                         <line x1="18" y1="6" x2="6" y2="18"></line>
                         <line x1="6" y1="6" x2="18" y2="18"></line>
                       </svg>
-                      <span class="fmstr-cmp-tvt-paid__note-inline">(not certified)</span>
+                      <span class="fmstr-cmp-tvt-paid__note-inline">(Enterprise only)</span>
                     </td>
                     <td data-label="Tally" class="fmstr-cmp-tvt-paid__cell">
                       <svg
@@ -2764,8 +2763,8 @@
                 <h3 class="fmstr-cmp-tvt-why-pick__title">Privacy-first: no AI training on your data</h3>
                 <p class="fmstr-cmp-tvt-why-pick__body">
                   GDPR, UK GDPR, and CCPA compliant. Customer Data is not used to train AI models, run advertising, or
-                  feed analytics. DPA section 4.4. We are honest about what we do not certify yet (SOC 2, ISO 27001,
-                  HIPAA).
+                  feed analytics. DPA section 4.4. We are honest about what we do not certify yet (SOC 2, ISO 27001).
+                  HIPAA is available with a signed BAA on Enterprise.
                 </p>
               </article>
             </div>
@@ -2878,8 +2877,8 @@
                     rate depends on how the form feels, Typeform is the benchmark.
                   </li>
                   <li>
-                    You need <strong>HIPAA today</strong>. Typeform ships HIPAA on Enterprise. Formester is not
-                    HIPAA-certified, and Tally does not offer HIPAA on any tier.
+                    You need <strong>HIPAA today</strong>. Typeform ships HIPAA on Enterprise (so does Formester, with a
+                    BAA), and Tally does not offer HIPAA on any tier.
                   </li>
                   <li>
                     You are hiring at scale and want <strong>a dedicated HR plan</strong>. Typeform Talent starts around
@@ -2981,9 +2980,11 @@
                   </p>
                   <p>
                     Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
-                    AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO 27001,
-                    or HIPAA certified yet, and we say so on the security page rather than implying otherwise. If your
-                    buying review requires those today, we'll tell you up front.
+                    AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO
+                    27001 certified yet, and we say so on the security page rather than implying otherwise. If your
+                    buying review requires those today, we'll tell you up front. For HIPAA workloads, we sign a BAA on
+                    the
+                    <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                   </p>
                 </div>
               </div>
@@ -3229,8 +3230,9 @@
                 <summary class="fmstr-cmp-tvt-faqs__q">Does Tally have HIPAA compliance?</summary>
                 <div class="fmstr-cmp-tvt-faqs__a">
                   No. Tally does not offer HIPAA on any tier. Typeform ships HIPAA on Enterprise. Formester is GDPR, UK
-                  GDPR, and CCPA compliant but is not HIPAA-certified either. For patient data today, Typeform
-                  Enterprise is the only fit of the three.
+                  GDPR, and CCPA compliant, and signs a BAA for HIPAA on its
+                  <a href="https://formester.com/enterprise/">Enterprise plan</a>. For patient data today, pick Typeform
+                  Enterprise or Formester Enterprise.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
@@ -3278,7 +3280,8 @@
                 <div class="fmstr-cmp-tvt-faqs__a">
                   Formester is the middle option: modern editor without Typeform's price jumps, AI form generator Tally
                   does not have, offline forms Tally does not ship, unlimited responses on free, and native Stripe plus
-                  PayPal payments. Not the pick if you need HIPAA today or Typeform-grade conversational polish.
+                  PayPal payments. Not the pick if you need Typeform-grade conversational polish. For HIPAA, Formester
+                  signs a BAA on the Enterprise plan.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
@@ -3559,7 +3562,7 @@ useJsonld([
             name: 'Does Tally have HIPAA compliance?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'No. As of 2026-07-26 Tally does not offer HIPAA compliance on any tier, including Business at $74/mo. Teams collecting patient data need to look at Typeform Enterprise (custom contract) or another HIPAA-eligible form builder. Formester is also not HIPAA-certified today.',
+              text: 'No. As of 2026-07-26 Tally does not offer HIPAA compliance on any tier, including Business at $74/mo. Teams collecting patient data need to look at Typeform Enterprise (custom contract) or another HIPAA-eligible form builder. Formester supports HIPAA with a signed BAA on its Enterprise plan.',
               '@type': 'Answer',
             },
           },
@@ -3607,7 +3610,7 @@ useJsonld([
             name: 'Where does Formester fit in this comparison?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Formester sits between Tally and Typeform on price and above both on AI. The free plan matches Tally's generosity (unlimited forms, unlimited responses, payments) and adds an AI generator that accepts a prompt, a question list, or a PDF as input. The Personal tier is $12/mo yearly, and Business is $45/mo yearly with offline forms and native Stripe plus PayPal. Formester is not HIPAA-certified.",
+              text: "Formester sits between Tally and Typeform on price and above both on AI. The free plan matches Tally's generosity (unlimited forms, unlimited responses, payments) and adds an AI generator that accepts a prompt, a question list, or a PDF as input. The Personal tier is $12/mo yearly, and Business is $45/mo yearly with offline forms and native Stripe plus PayPal. For HIPAA, Formester signs a BAA on the Enterprise plan.",
               '@type': 'Answer',
             },
           },

@@ -122,6 +122,11 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
+    // Our HIPAA Trust Center is hosted by Accountable. Static output only emits a meta-refresh;
+    // the real redirect must be an Amplify custom rule.
+    '/trust/': {
+      redirect: { to: 'https://app.accountablehq.com/trust/formester', statusCode: 302 },
+    },
     // Retired comparison guide: preserve its accumulated discovery signals by
     // sending file-output visitors to the working free PDF editor.
     '/blog/how-to-convert-pdf-to-fillable-form/': {

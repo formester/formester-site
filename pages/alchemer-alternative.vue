@@ -481,7 +481,9 @@
                         <line x1="18" y1="6" x2="6" y2="18"></line>
                         <line x1="6" y1="6" x2="18" y2="18"></line>
                       </svg>
-                      <span class="fmstr-cmp-alch-glance__note-inline">(GDPR, UK GDPR, CCPA; not certified)</span>
+                      <span class="fmstr-cmp-alch-glance__note-inline"
+                        >(HIPAA with a BAA on Enterprise; no SOC 2 or ISO 27001 yet)</span
+                      >
                     </td>
                     <td data-label="Alchemer" class="fmstr-cmp-alch-glance__cell">
                       <svg
@@ -1439,10 +1441,11 @@
                   </p>
                   <p>
                     Responses travel over TLS, sit encrypted at rest, and payment data carries an extra AES-256 layer
-                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO 27001, or
-                    HIPAA certified, and the security page says exactly that instead of hinting otherwise. Compensating
-                    controls are in place: encryption in transit and at rest, annual third-party penetration testing,
-                    enforced 2FA, and encrypted backups.
+                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO 27001
+                    certified, and the security page says exactly that instead of hinting otherwise. For HIPAA
+                    workloads, we sign a BAA on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                    Compensating controls are in place: encryption in transit and at rest, annual third-party
+                    penetration testing, enforced 2FA, and encrypted backups.
                   </p>
                 </div>
               </div>

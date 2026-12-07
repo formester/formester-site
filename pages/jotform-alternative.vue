@@ -573,7 +573,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">HIPAA</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Not certified yet</td>
+                      <td class="fmstr-cmp-jot-paid__cell--formester">Enterprise plan, with a BAA</td>
                       <td>Yes on Gold ($99/mo annual) and Enterprise; BAA available</td>
                     </tr>
                     <tr>
@@ -1225,7 +1225,8 @@
                     <li>
                       Jotform offers <strong>SOC 2 Type II compliance on Enterprise</strong> and
                       <strong>HIPAA-eligible plans on Gold ($99/mo annual) and Enterprise, with BAAs</strong>. Formester
-                      is GDPR / UK GDPR / CCPA compliant, but not SOC 2 / HIPAA / ISO 27001 yet.
+                      is GDPR / UK GDPR / CCPA compliant and signs a BAA for HIPAA on Enterprise only, but is not SOC 2
+                      / ISO 27001 yet.
                     </li>
                     <li>
                       <strong>Jotform Sign</strong> is a mature e-signature workflow that includes audit trails,
@@ -1539,9 +1540,10 @@
                     </p>
                     <p>
                       Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
-                      AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO
-                      27001, or HIPAA certified yet, and we say so on the security page rather than implying otherwise.
-                      If your buying review requires those today, we'll tell you up front.
+                      AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO
+                      27001 certified yet, and we say so on the security page rather than implying otherwise. If your
+                      buying review requires those today, we'll tell you up front. For HIPAA workloads, we sign a BAA
+                      on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
@@ -1952,7 +1954,7 @@ const c20_faqList = [
   {
     id: 3423,
     header: 'How secure is Formester compared to Jotform? ',
-    body: 'Formester encrypts data in transit (TLS) and at rest, applies AES-256 to payment data via Stripe, and runs annual third-party penetration tests. The DPA is GDPR, UK GDPR, and CCPA compliant. Customer data is never used for advertising, analytics, or AI training. Jotform additionally holds SOC 2 Type II at the Enterprise tier and HIPAA on Gold and Enterprise; Formester does not currently hold these certifications.',
+    body: 'Formester encrypts data in transit (TLS) and at rest, applies AES-256 to payment data via Stripe, and runs annual third-party penetration tests. The DPA is GDPR, UK GDPR, and CCPA compliant. Customer data is never used for advertising, analytics, or AI training. Jotform additionally holds SOC 2 Type II at the Enterprise tier and HIPAA on Gold and Enterprise; Formester does not currently hold SOC 2, but it signs a BAA for HIPAA workloads on the Enterprise plan.',
     body_markdown: null,
     list: [],
   },
@@ -2206,7 +2208,7 @@ useJsonld([
             name: 'How secure is Formester compared to Jotform?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Formester encrypts data in transit (TLS) and at rest, applies AES-256 to payment data via Stripe, and runs annual third-party penetration tests. The DPA is GDPR, UK GDPR, and CCPA compliant. Customer data is never used for advertising, analytics, or AI training. Jotform additionally holds SOC 2 Type II at the Enterprise tier and HIPAA on Gold and Enterprise; Formester does not currently hold these certifications.',
+              text: 'Formester encrypts data in transit (TLS) and at rest, applies AES-256 to payment data via Stripe, and runs annual third-party penetration tests. The DPA is GDPR, UK GDPR, and CCPA compliant. Customer data is never used for advertising, analytics, or AI training. Jotform additionally holds SOC 2 Type II at the Enterprise tier and HIPAA on Gold and Enterprise; Formester does not currently hold SOC 2, but it signs a BAA for HIPAA workloads on the Enterprise plan.',
               '@type': 'Answer',
             },
           },

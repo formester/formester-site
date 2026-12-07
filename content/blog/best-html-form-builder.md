@@ -94,7 +94,7 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 <tbody>
 <tr><td>Unlimited forms and responses on the free plan</td><td>Not a pure endpoint; you embed rather than POST</td></tr>
 <tr><td>One-line embed works on any HTML site</td><td>14 G2 reviews, a small sample to judge by</td></tr>
-<tr><td>REST API for writing custom markup around the form</td><td>No HIPAA on any tier</td></tr>
+<tr><td>REST API for writing custom markup around the form</td><td>HIPAA only on Enterprise, with a signed BAA</td></tr>
 <tr><td>Honeypot with rate limiting on the free plan</td><td></td></tr>
 <tr><td>Payment collection on the free plan</td><td></td></tr>
 <tr><td>Modern editor with live preview</td><td></td></tr>

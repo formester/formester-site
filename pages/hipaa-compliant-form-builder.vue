@@ -6,7 +6,7 @@
       :title="heroTitle"
       :description="heroDescription"
       :buttons="heroButtons"
-      trustText="Free to join. We email you when HIPAA support and BAAs are ready."
+      trustText="Available on the Enterprise plan. Our HIPAA program is verified by Accountable."
       :mockupHtml="heroMockupHtml"
       blobColorA="#f5eeff"
       blobColorB="#ecfdf3"
@@ -16,35 +16,35 @@
 
     <TrustSeals label="Trusted by 56,000+ teams worldwide" showTrustBadges class="page-component-item" />
 
-    <section id="waitlist" class="wl page-component-item">
+    <section id="request-access" class="wl page-component-item">
       <div class="wl__inner">
         <div class="wl__intro">
-          <span class="wl__eyebrow">HIPAA waitlist</span>
+          <span class="wl__eyebrow">HIPAA on Enterprise</span>
           <h2 class="wl__title">Tell us what you need to collect</h2>
           <p class="wl__lead">
-            Join the waitlist and we will email you when HIPAA support and signed BAAs are ready. Your answers help us
-            decide which forms and features to ship first.
+            Tell us about your team and the forms you need. We will set you up on the Enterprise plan with a signed
+            Business Associate Agreement.
           </p>
           <ul class="wl__perks">
-            <li>First to hear when it launches</li>
-            <li>Launch pricing before it is public</li>
-            <li>A chance to try it before everyone else</li>
+            <li>A signed BAA with Formester</li>
+            <li>HIPAA protections switched on for your whole account</li>
+            <li>One plan for your clinical and non-clinical forms</li>
           </ul>
         </div>
 
         <div class="wl__card">
           <div v-if="status === 'success'" class="wl__done" role="status">
-            <h3>You are on the list</h3>
-            <p>Thanks, {{ firstName || 'there' }}. We will email {{ form.email }} as soon as HIPAA support is ready.</p>
+            <h3>Thanks, we got it</h3>
+            <p>Thanks, {{ firstName || 'there' }}. We will email {{ form.email }} to set up your HIPAA plan.</p>
           </div>
 
           <form
             v-else
-            :action="WAITLIST_URL"
+            :action="REQUEST_ACCESS_URL"
             method="POST"
             accept-charset="UTF-8"
             class="wl__form"
-            @submit.prevent="submitWaitlist"
+            @submit.prevent="submitRequest"
           >
             <div class="wl__grid">
               <label class="wl__field">
@@ -106,7 +106,7 @@
             </p>
 
             <FButton type="submit" variant="primary" size="lg" class="wl__submit" :disabled="status === 'submitting'">
-              {{ status === 'submitting' ? 'Joining...' : 'Join the HIPAA waitlist' }}
+              {{ status === 'submitting' ? 'Sending...' : 'Request HIPAA access' }}
             </FButton>
             <p class="wl__fine">Do not enter any patient or health information here.</p>
           </form>
@@ -124,9 +124,9 @@
     />
 
     <ComparisonTable
-      eyebrow="Where we stand"
-      colUs="Today"
-      colThem="With HIPAA (planned)"
+      eyebrow="What HIPAA adds"
+      colUs="Other plans"
+      colThem="Enterprise with HIPAA"
       :title="statusTitle"
       :rows="statusRows"
       class="page-component-item"
@@ -145,10 +145,10 @@
     <FaqSection centered :title="faqTitle" :faqList="faqList" class="page-component-item" />
 
     <CtaDark
-      badge="Coming December 2026"
-      heading="Get HIPAA compliant forms from Formester first"
-      description="Join the waitlist and tell us what you need to collect. Early sign-ups shape what we build first and hear about launch pricing before anyone else."
-      trustText="No spam. One email when it is ready, plus the odd question about your use case."
+      badge="Available on Enterprise"
+      heading="Get HIPAA compliant forms on Formester"
+      description="Tell us what you need to collect and we will set you up on the Enterprise plan with a signed BAA."
+      trustText="Our HIPAA compliance program is verified by Accountable."
       :buttons="ctaButtons"
       class="page-component-item"
     />
@@ -165,9 +165,9 @@ import TrustSeals from '@/components/v2/TrustSeals.vue'
 import FButton from '@/components/UI/FButton.vue'
 import ChevronDown from '@/components/icons/ChevronDown.vue'
 
-// Formester HTML form backend endpoint for the HIPAA waitlist.
-const WAITLIST_URL = 'https://app.formester.com/forms/ljbqxsDs1/submissions.json'
-const WAITLIST_ANCHOR = '#waitlist'
+// Formester HTML form backend endpoint for HIPAA access requests.
+const REQUEST_ACCESS_URL = 'https://app.formester.com/forms/ljbqxsDs1/submissions.json'
+const REQUEST_ACCESS_ANCHOR = '#request-access'
 
 const orgTypes = [
   'Medical clinic or practice',
@@ -202,7 +202,7 @@ const form = reactive({
 const status = ref('idle')
 const firstName = computed(() => form.name.trim().split(' ')[0])
 
-const submitWaitlist = async () => {
+const submitRequest = async () => {
   status.value = 'submitting'
   const body = new FormData()
   Object.entries(form).forEach(([key, value]) => {
@@ -212,16 +212,16 @@ const submitWaitlist = async () => {
   body.append('source', 'hipaa-compliant-form-builder')
   try {
     // Needs CORS + a JSON response on the Formester submissions endpoint.
-    const res = await fetch(WAITLIST_URL, { method: 'POST', body, headers: { Accept: 'application/json' } })
+    const res = await fetch(REQUEST_ACCESS_URL, { method: 'POST', body, headers: { Accept: 'application/json' } })
     status.value = res.ok ? 'success' : 'error'
   } catch (e) {
     status.value = 'error'
   }
 }
 const PAGE_URL = 'https://formester.com/hipaa-compliant-form-builder/'
-const META_TITLE = 'HIPAA Compliant Form Builder (Coming Dec 2026) | Formester'
+const META_TITLE = 'HIPAA Compliant Form Builder with a Signed BAA | Formester'
 const META_DESCRIPTION =
-  'Formester launches a HIPAA compliant form builder in December 2026, with a signed BAA, encrypted PHI, and audit logs. Join the waitlist for early access.'
+  'Build HIPAA compliant forms on Formester. The Enterprise plan includes a signed BAA, encryption in transit and at rest, and a log of who accessed each submission.'
 
 // Shared mock styles. Mockups are inline HTML so they render without image assets.
 const CARD = `background:#fff;border:1px solid #eaecf0;border-radius:14px;box-shadow:0 8px 24px rgba(15,14,26,.06);line-height:1.35;`
@@ -237,26 +237,26 @@ const row = (label, status) =>
 const field = (label, value) =>
   `<div style='display:flex;flex-direction:column;gap:3px;'><span style='font-size:10px;font-weight:600;color:#697586;text-transform:uppercase;letter-spacing:.04em;'>${label}</span><span style='font-size:12px;color:#101828;border:1px solid #eaecf0;border-radius:8px;padding:6px 9px;'>${value}</span></div>`
 
-// Hero: a patient intake form with PHI fields tagged, next to the planned HIPAA checklist.
+// Hero: a patient intake form with PHI fields tagged, next to the HIPAA checklist.
 const intakeMock = `<div style='flex:1 1 230px;min-width:0;max-width:250px;${CARD}padding:14px;display:flex;flex-direction:column;gap:8px;'><div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'><span style='font-size:12px;font-weight:700;color:#101828;'>New patient intake</span>${pill('PHI', ...VIOLET)}</div>${field('Full name', 'Maria Lopez')}${field('Date of birth', '04/12/1986')}${field('Reason for visit', 'Follow-up, lower back pain')}${row('Insurance card', pill('Uploaded', ...GREEN))}</div>`
-const checklistMock = `<div style='flex:1 1 230px;min-width:0;max-width:250px;${CARD}padding:14px;display:flex;flex-direction:column;gap:8px;'><div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'><span style='font-size:12px;font-weight:700;color:#101828;'>HIPAA plan</span>${pill('Dec 2026', ...AMBER)}</div>${row('Signed BAA', pill('Planned', ...AMBER))}${row('PHI encrypted', pill('Planned', ...AMBER))}${row('Audit log', pill('Planned', ...AMBER))}${row('TLS encryption', pill('Live', ...GREEN))}${row('Team 2FA', pill('Live', ...GREEN))}</div>`
+const checklistMock = `<div style='flex:1 1 230px;min-width:0;max-width:250px;${CARD}padding:14px;display:flex;flex-direction:column;gap:8px;'><div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'><span style='font-size:12px;font-weight:700;color:#101828;'>HIPAA plan</span>${pill('Enterprise', ...VIOLET)}</div>${row('Signed BAA', pill('Live', ...GREEN))}${row('Encrypted at rest', pill('Live', ...GREEN))}${row('Audit log', pill('Live', ...GREEN))}${row('TLS encryption', pill('Live', ...GREEN))}${row('Team 2FA', pill('Live', ...GREEN))}</div>`
 const heroMockupHtml = `<div style='display:flex;align-items:flex-start;justify-content:center;gap:14px;flex-wrap:wrap;max-width:560px;margin:0 auto;'>${intakeMock}${checklistMock}</div>`
 
-const heroBadge = { text: 'HIPAA compliant form builder', tag: 'Dec 2026', link: null }
+const heroBadge = { text: 'HIPAA compliant form builder', tag: 'Enterprise', link: null }
 const heroTitle = [
-  { text: 'A HIPAA compliant form builder ', highlight: false, color: '#475467', bold: false },
-  { text: 'is coming to Formester', highlight: true, color: '#475467', bold: false },
+  { text: 'A HIPAA compliant form builder, ', highlight: false, color: '#475467', bold: false },
+  { text: 'with a signed BAA', highlight: true, color: '#475467', bold: false },
 ]
 const heroDescription =
-  'You want patient intake, consent, and medical history forms that are as easy to build as any other Formester form, with a signed Business Associate Agreement (BAA) behind them. It is coming in December 2026. Formester does not sign BAAs yet, so join the waitlist and we will tell you the day it is ready.'
-const heroButtons = [{ link: WAITLIST_ANCHOR, text: 'Join the HIPAA waitlist', type: 'Primary', showArrow: true }]
+  'Build patient intake, consent, and medical history forms as easily as any other Formester form, with a signed Business Associate Agreement (BAA) behind them. HIPAA is available on the Enterprise plan.'
+const heroButtons = [{ link: REQUEST_ACCESS_ANCHOR, text: 'Request HIPAA access', type: 'Primary', showArrow: true }]
 
 const requirementsTitle = [
   { text: 'What makes a form builder ', highlight: false, color: '#475467', bold: false },
   { text: 'HIPAA compliant', highlight: true, color: '#475467', bold: false },
 ]
 const requirementsDescription =
-  'There is no official HIPAA certification for software. A form builder is safe for protected health information only when the vendor signs a BAA with you and the product protects PHI the way the HIPAA Security Rule expects. This is what we are building toward.'
+  'There is no official HIPAA certification for software. A form builder is safe for protected health information only when the vendor signs a BAA with you and the product protects PHI the way the HIPAA Security Rule expects. Here is what to look for.'
 const requirementCards = [
   {
     tag: 'Contract',
@@ -297,16 +297,16 @@ const requirementCards = [
 ]
 
 const statusTitle = [
-  { text: 'What Formester does today, ', highlight: false, color: '#475467', bold: false },
+  { text: 'What every plan gets, ', highlight: false, color: '#475467', bold: false },
   { text: 'and what HIPAA adds', highlight: true, color: '#475467', bold: false },
 ]
 const statusRows = [
-  { feature: 'Signed BAA', us: 'No', them: 'Yes, on the HIPAA plan' },
+  { feature: 'Signed BAA', us: 'No', them: 'Yes' },
   { feature: 'Encryption in transit', us: 'TLS on every form', them: 'TLS on every form' },
-  { feature: 'Field-level encryption for PHI', us: 'No', them: 'Planned' },
-  { feature: 'Submission audit log', us: 'No', them: 'Planned' },
-  { feature: 'PHI hidden from email alerts', us: 'No', them: 'Planned' },
-  { feature: 'Hosting', us: 'AWS, through Heroku', them: 'HIPAA eligible infrastructure' },
+  { feature: 'Encryption at rest', us: 'Yes, on AWS', them: 'Yes, on AWS' },
+  { feature: 'Log of who viewed, edited, exported, or deleted submissions', us: 'On plans with the activity log', them: 'Yes' },
+  { feature: 'AI features that read form answers', us: 'Available', them: 'Turned off, so answers never reach an AI provider' },
+  { feature: 'Hosting', us: 'AWS', them: 'AWS, covered by our BAA with AWS' },
   { feature: 'Safe for PHI', us: 'No', them: 'Yes, once your BAA is signed' },
 ]
 
@@ -357,13 +357,13 @@ const faqTitle = [{ text: 'Common questions', highlight: false, color: '#475467'
 const faqList = [
   {
     id: 1,
-    header: 'Is Formester HIPAA compliant today?',
-    body: 'No. Formester does not sign Business Associate Agreements today, so you should not collect protected health information on it yet. HIPAA support is coming in December 2026. Join the waitlist and we will email you when it launches.',
+    header: 'Is Formester HIPAA compliant?',
+    body: 'Yes, on the Enterprise plan. We sign a Business Associate Agreement with you and switch on HIPAA protections for your account. Our HIPAA compliance program is verified by Accountable, and you can see its status on our Trust Center at app.accountablehq.com/trust/formester.',
   },
   {
     id: 2,
-    header: 'When will HIPAA support launch?',
-    body: 'We are planning to launch HIPAA support in December 2026. Waitlist members hear first, and we may invite some of them to try it before the public launch.',
+    header: 'How do I get HIPAA on Formester?',
+    body: 'Request HIPAA access on this page or contact us about the Enterprise plan. We sign the BAA with you, then turn on HIPAA for your account. Do not collect PHI until both are done.',
   },
   {
     id: 3,
@@ -377,23 +377,23 @@ const faqList = [
   },
   {
     id: 5,
-    header: 'How much will the HIPAA plan cost?',
-    body: 'Pricing is not final. HIPAA plans across the industry cost more than standard plans because of the extra infrastructure. Waitlist members will see launch pricing before it is public.',
+    header: 'How much does HIPAA cost?',
+    body: 'HIPAA is part of the Enterprise plan, which is priced for your team. Contact us for a quote.',
   },
   {
     id: 6,
-    header: 'Can I use Formester for healthcare forms right now?',
-    body: 'Yes, for forms that do not collect PHI. Event registrations, staff surveys, general contact forms, and patient feedback without health details are fine today. Anything that ties a person to their health information should wait for HIPAA support or go through a tool that signs a BAA now.',
+    header: 'Can I use other Formester plans for healthcare forms?',
+    body: 'Yes, for forms that do not collect PHI. Event registrations, staff surveys, general contact forms, and patient feedback without health details are fine on any plan. Anything that ties a person to their health information needs the Enterprise plan with a signed BAA.',
   },
   {
     id: 7,
-    header: 'Which form builders are HIPAA compliant right now?',
-    body: 'Jotform, Formstack, Cognito Forms, Zoho Forms, and Google Forms on a Workspace plan all offer a BAA on specific paid tiers. Our comparison of the best HIPAA form builders lists the plan and price each one needs.',
+    header: 'Which form builders are HIPAA compliant?',
+    body: 'Formester on the Enterprise plan, and Jotform, Formstack, Cognito Forms, Zoho Forms, and Google Forms on a Workspace plan all offer a BAA on specific paid tiers. Our comparison of the best HIPAA form builders lists the plan and price each one needs.',
   },
 ]
 
 const ctaButtons = [
-  { link: WAITLIST_ANCHOR, text: 'Join the HIPAA waitlist', type: 'Primary', showArrow: true },
+  { link: REQUEST_ACCESS_ANCHOR, text: 'Request HIPAA access', type: 'Primary', showArrow: true },
   { link: '/security/', text: 'See our security practices', type: 'White', showArrow: false },
 ]
 

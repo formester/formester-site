@@ -1256,9 +1256,9 @@ const c12_faqList = [
   {
     id: 3736,
     header: 'Is Formester SOC 2, ISO 27001, or HIPAA certified?',
-    body: "No. Formester is GDPR, UK GDPR, and CCPA compliant. If SOC 2 Type II, ISO 27001, or HIPAA is a procurement requirement, use Formstack Enterprise or Jotform Enterprise. Formester's certifications roadmap is not public today.",
+    body: "Not SOC 2 or ISO 27001 yet. Formester is GDPR, UK GDPR, and CCPA compliant, and supports HIPAA with a signed Business Associate Agreement (BAA) on the Enterprise plan. If SOC 2 Type II or ISO 27001 is a procurement requirement, use Formstack Enterprise or Jotform Enterprise. Formester's certifications roadmap is not public today.",
     body_markdown:
-      "No. Formester is GDPR, UK GDPR, and CCPA compliant. If SOC 2 Type II, ISO 27001, or HIPAA is a procurement requirement, use Formstack Enterprise or Jotform Enterprise. Formester's certifications roadmap is not public today.",
+      "Not SOC 2 or ISO 27001 yet. Formester is GDPR, UK GDPR, and CCPA compliant, and supports HIPAA with a signed Business Associate Agreement (BAA) on the Enterprise plan. If SOC 2 Type II or ISO 27001 is a procurement requirement, use Formstack Enterprise or Jotform Enterprise. Formester's certifications roadmap is not public today.",
     list: [],
   },
   {
@@ -1499,7 +1499,7 @@ useJsonld([
             name: 'Is Formester SOC 2, ISO 27001, or HIPAA certified?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "No. Formester is GDPR, UK GDPR, and CCPA compliant. If SOC 2 Type II, ISO 27001, or HIPAA is a procurement requirement, use Formstack Enterprise or Jotform Enterprise. Formester's certifications roadmap is not public today.",
+              text: "Not SOC 2 or ISO 27001 yet. Formester is GDPR, UK GDPR, and CCPA compliant, and supports HIPAA with a signed Business Associate Agreement (BAA) on the Enterprise plan. If SOC 2 Type II or ISO 27001 is a procurement requirement, use Formstack Enterprise or Jotform Enterprise. Formester's certifications roadmap is not public today.",
               '@type': 'Answer',
             },
           },

@@ -679,21 +679,20 @@
                     <th scope="row" class="fmstr-cmp-tvg-glance__attr">HIPAA available</th>
                     <td data-label="Formester" class="fmstr-cmp-tvg-glance__cell fmstr-cmp-tvg-glance__cell--formester">
                       <svg
-                        class="fmstr-cmp-tvg-glance__cross"
+                        class="fmstr-cmp-tvg-glance__check"
                         width="18"
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvg-glance__note-inline">(not certified)</span>
+                      <span class="fmstr-cmp-tvg-glance__note-inline">(Enterprise plan, with a BAA)</span>
                     </td>
                     <td data-label="Typeform" class="fmstr-cmp-tvg-glance__cell">
                       <svg
@@ -2311,21 +2310,20 @@
                     <th scope="row" class="fmstr-cmp-tvg-paid__attr">HIPAA compliance</th>
                     <td data-label="Formester" class="fmstr-cmp-tvg-paid__cell fmstr-cmp-tvg-paid__cell--formester">
                       <svg
-                        class="fmstr-cmp-tvg-paid__cross"
+                        class="fmstr-cmp-tvg-paid__check"
                         width="18"
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvg-paid__note-inline">(not certified)</span>
+                      <span class="fmstr-cmp-tvg-paid__note-inline">(Enterprise plan, with a BAA)</span>
                     </td>
                     <td data-label="Typeform" class="fmstr-cmp-tvg-paid__cell">
                       <svg
@@ -3080,9 +3078,11 @@
                   </p>
                   <p>
                     Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
-                    AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO 27001,
-                    or HIPAA certified yet, and we say so on the security page rather than implying otherwise. If your
-                    buying review requires those today, we'll tell you up front.
+                    AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO
+                    27001 certified yet, and we say so on the security page rather than implying otherwise. If your
+                    buying review requires those today, we'll tell you up front. For HIPAA workloads, we sign a BAA on
+                    the
+                    <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                   </p>
                 </div>
               </div>
@@ -3328,8 +3328,9 @@
                 <summary class="fmstr-cmp-tvg-faqs__q">Can I use Typeform for HIPAA-compliant forms?</summary>
                 <div class="fmstr-cmp-tvg-faqs__a">
                   Yes, on Typeform's Enterprise plan, which includes HIPAA. Google Forms is HIPAA eligible through
-                  Google Workspace Business and Enterprise with a signed BAA. Formester is not HIPAA-certified today, so
-                  for patient data use Typeform Enterprise or Google Workspace Business/Enterprise with a BAA.
+                  Google Workspace Business and Enterprise with a signed BAA. Formester signs a BAA for HIPAA on its
+                  <a href="https://formester.com/enterprise/">Enterprise plan</a>. For patient data, use Typeform
+                  Enterprise, Google Workspace Business/Enterprise with a BAA, or Formester Enterprise with a BAA.
                 </div>
               </details>
               <details class="fmstr-cmp-tvg-faqs__item">

@@ -460,16 +460,17 @@
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-fb-glance__note-inline">(GDPR, UK GDPR, CCPA; not certified)</span>
+                      <span class="fmstr-cmp-fb-glance__note-inline"
+                        >HIPAA with a BAA on Enterprise; no SOC 2 or ISO 27001 yet</span
+                      >
                     </td>
                     <td data-label="123FormBuilder" class="fmstr-cmp-fb-glance__cell">
                       <svg
@@ -1358,7 +1359,7 @@
                     yearly)
                   </li>
                   <li>ISO 27001 and ISO 9001 certified, with AWS data residency in the US and Europe</li>
-                  <li>Formester is not HIPAA certified, and we say so plainly</li>
+                  <li>Formester signs a BAA for HIPAA only on its Enterprise plan</li>
                   <li>
                     Compensating controls in place: encryption in transit and at rest, annual third-party penetration
                     testing, enforced 2FA, and encrypted backups
@@ -1483,8 +1484,9 @@
                   </p>
                   <p>
                     Responses travel over TLS, sit encrypted at rest, and payment data gets an extra AES-256 layer
-                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO 27001, or
-                    HIPAA certified, and the security page says exactly that instead of hinting otherwise.
+                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO 27001
+                    certified, and the security page says exactly that instead of hinting otherwise. For HIPAA
+                    workloads, we sign a BAA on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                   </p>
                 </div>
               </div>
@@ -1688,9 +1690,12 @@
               <details class="fmstr-cmp-fb-faqs__item">
                 <summary class="fmstr-cmp-fb-faqs__q">Can I use Formester for HIPAA workloads?</summary>
                 <div class="fmstr-cmp-fb-faqs__a">
-                  No. Formester is GDPR, UK GDPR, and CCPA compliant, and does not hold HIPAA, SOC 2, or ISO 27001
-                  certification. If you collect protected health information, 123FormBuilder's Enterprise Compliance
-                  plan with a BAA or Jotform's Gold and Enterprise plans are the safer homes for that workload.
+                  Yes, on the Enterprise plan. Formester signs a Business Associate Agreement (BAA) for HIPAA workloads,
+                  and our HIPAA compliance program is verified by Accountable (see our
+                  <a href="https://app.accountablehq.com/trust/formester">Trust Center</a>). Formester is also GDPR, UK
+                  GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA,
+                  <a href="https://formester.com/enterprise/">contact us about Enterprise</a>. 123FormBuilder's Enterprise
+                  Compliance plan and Jotform's Gold and Enterprise plans also offer a BAA.
                 </div>
               </details>
               <details class="fmstr-cmp-fb-faqs__item">
@@ -2103,7 +2108,7 @@ useJsonld([
             name: 'Can I use Formester for HIPAA workloads?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "No. Formester is GDPR, UK GDPR, and CCPA compliant, and does not hold HIPAA, SOC 2, or ISO 27001 certification. If you collect protected health information, 123FormBuilder's Enterprise Compliance plan with a BAA or Jotform's Gold and Enterprise plans are the safer homes for that workload.",
+              text: 'Yes, on the Enterprise plan. Formester signs a Business Associate Agreement (BAA) for HIPAA workloads, and our HIPAA compliance program is verified by Accountable (see our Trust Center). Formester is also GDPR, UK GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA, contact us about Enterprise. 123FormBuilder\'s Enterprise Compliance plan and Jotform\'s Gold and Enterprise plans also offer a BAA.',
               '@type': 'Answer',
             },
           },

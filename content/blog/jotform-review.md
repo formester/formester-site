@@ -223,7 +223,7 @@ publishedAt: "2026-07-23T09:24:18.828Z"
 
 <h2>When Jotform is the better pick</h2>
 
-<p><strong>HIPAA is required, and Formester will not do.</strong> Formester is GDPR, UK GDPR, and CCPA compliant, but not HIPAA certified. If your workflow needs a BAA, Jotform Gold at $99/month with the signed BAA add-on is the direct path. Enterprise adds multi-user access on top.</p>
+<p><strong>HIPAA is required on a self-serve plan.</strong> Formester is GDPR, UK GDPR, and CCPA compliant, and supports HIPAA with a signed BAA only on its <a href="https://formester.com/enterprise/">Enterprise plan</a>. If you want a BAA without going through sales, Jotform Gold at $99/month with the signed BAA add-on is the direct path. Enterprise adds multi-user access on top.</p>
 
 <p><strong>You need the widest possible payment gateway support.</strong> 40+ native payment gateways vs Formester's 2. If you're in a region where Stripe / PayPal don't cover it, Jotform likely has native support.</p>
 

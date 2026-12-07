@@ -249,7 +249,8 @@
                 </ul>
                 <p class="fmstr-cmp-gvm-answer__pk-caveat">
                   Stay in the suite when the responses must sit inside your tenant or under a BAA you already hold.
-                  Formester is GDPR, UK GDPR, and CCPA compliant, and is not HIPAA certified.
+                  Formester is GDPR, UK GDPR, and CCPA compliant, and signs its own BAA for HIPAA on the
+                  <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                 </p>
               </div>
             </div>
@@ -1453,10 +1454,11 @@
                   </p>
                   <p>
                     Responses travel over TLS, sit encrypted at rest, and payment data carries an extra AES-256 layer
-                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO 27001, or
-                    HIPAA certified, and the security page says exactly that instead of hinting otherwise. Compensating
-                    controls are in place: encryption in transit and at rest, annual third-party penetration testing,
-                    enforced 2FA, and encrypted backups.
+                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO 27001
+                    certified, and the security page says exactly that instead of hinting otherwise. For HIPAA
+                    workloads, we sign a BAA on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                    Compensating controls are in place: encryption in transit and at rest, annual third-party
+                    penetration testing, enforced 2FA, and encrypted backups.
                   </p>
                 </div>
               </div>
@@ -1682,8 +1684,9 @@
                 <div class="fmstr-cmp-gvm-faqs__a">
                   As the option when the suite's form tool runs out. Formester branches on any field in any direction,
                   takes Stripe and PayPal payments on the free plan, generates forms with AI without a licence add-on,
-                  and ships an MCP server on Business. It is not SOC 2 or HIPAA certified, so regulated work belongs in
-                  the suite you already have a BAA with.
+                  and ships an MCP server on Business. It is not SOC 2 certified, but it signs a BAA for HIPAA on the
+                  Enterprise plan, so regulated work can go to Formester Enterprise or stay in the suite you already
+                  have a BAA with.
                 </div>
               </details>
             </div>
@@ -2102,7 +2105,7 @@ useJsonld([
             name: 'Where does Formester fit?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "As the option when the suite's form tool runs out. Formester branches on any field in any direction, takes Stripe and PayPal payments on the free plan, generates forms with AI without a licence add-on, and ships an MCP server on Business. It is not SOC 2 or HIPAA certified, so regulated work belongs in the suite you already have a BAA with.",
+              text: "As the option when the suite's form tool runs out. Formester branches on any field in any direction, takes Stripe and PayPal payments on the free plan, generates forms with AI without a licence add-on, and ships an MCP server on Business. It is not SOC 2 certified, but it signs a BAA for HIPAA on the Enterprise plan, so regulated work can go to Formester Enterprise or stay in the suite you already have a BAA with.",
               '@type': 'Answer',
             },
           },

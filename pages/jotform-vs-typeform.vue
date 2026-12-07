@@ -252,8 +252,9 @@
                   </li>
                 </ul>
                 <p class="fmstr-cmp-jvt-answer__pk-caveat">
-                  Skip it if a certificate is the requirement. Formester holds GDPR, UK GDPR, and CCPA, and is not SOC
-                  2, ISO 27001, or HIPAA certified, so regulated work belongs on Jotform Gold or Typeform Enterprise.
+                  Skip it if a certificate is the requirement. Formester holds GDPR, UK GDPR, and CCPA, and signs a BAA
+                  for HIPAA on the <a href="https://formester.com/enterprise/">Enterprise plan</a>, but is not SOC 2 or
+                  ISO 27001 certified, so certificate-driven work belongs on Jotform Gold or Typeform Enterprise.
                 </p>
               </div>
             </div>
@@ -1457,10 +1458,11 @@
                   </p>
                   <p>
                     Responses travel over TLS, sit encrypted at rest, and payment data carries an extra AES-256 layer
-                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO 27001, or
-                    HIPAA certified, and the security page says exactly that instead of hinting otherwise. Compensating
-                    controls are in place: encryption in transit and at rest, annual third-party penetration testing,
-                    enforced 2FA, and encrypted backups.
+                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO 27001
+                    certified, and the security page says exactly that instead of hinting otherwise. For HIPAA
+                    workloads, we sign a BAA on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                    Compensating controls are in place: encryption in transit and at rest, annual third-party
+                    penetration testing, enforced 2FA, and encrypted backups.
                   </p>
                 </div>
               </div>
@@ -1682,7 +1684,8 @@
                 <div class="fmstr-cmp-jvt-faqs__a">
                   As the option when the thing you need is capped on both. Formester has no response allowance on any
                   plan, includes 25 team members on Business at $49 a month, and puts payments on the free plan. It is
-                  not SOC 2 or HIPAA certified, so regulated work belongs with Jotform Gold or Typeform Enterprise.
+                  not SOC 2 certified, but it signs a BAA for HIPAA on the Enterprise plan. Jotform Gold and Typeform
+                  Enterprise are other options for regulated work.
                 </div>
               </details>
             </div>
@@ -2102,7 +2105,7 @@ useJsonld([
             name: 'Where does Formester fit?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'As the option when the thing you need is capped on both. Formester has no response allowance on any plan, includes 25 team members on Business at $49 a month, and puts payments on the free plan. It is not SOC 2 or HIPAA certified, so regulated work belongs with Jotform Gold or Typeform Enterprise.',
+              text: 'As the option when the thing you need is capped on both. Formester has no response allowance on any plan, includes 25 team members on Business at $49 a month, and puts payments on the free plan. It is not SOC 2 certified, but it signs a BAA for HIPAA on the Enterprise plan. Jotform Gold and Typeform Enterprise are other options for regulated work.',
               '@type': 'Answer',
             },
           },
