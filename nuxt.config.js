@@ -31,6 +31,7 @@ export default defineNuxtConfig({
       ],
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+        { rel: 'icon', type: 'image/png', sizes: '192x192', href: '/favicon-192x192.png' },
         // Default per-route canonical lives in app.vue (a static href here
         // would canonicalize every page without its own tag to the homepage).
       ],
