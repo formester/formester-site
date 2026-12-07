@@ -33,9 +33,8 @@
 
       <h2>Infrastructure</h2>
       <p>
-        Our servers are hosted by Heroku. Heroku uses Amazon Web Services (AWS) for their infrastructure, meaning all of
-        our servers and datastores are hosted on AWS infrastructure, managed by Heroku. We also utilize Cloudflare for
-        content delivery and security.
+        Our servers and datastores are hosted on Amazon Web Services (AWS), under a Business Associate Agreement with
+        AWS. We also use Cloudflare for DNS and security.
       </p>
 
       <h2>Authentication</h2>
@@ -47,9 +46,9 @@
 
       <h2>Encryption</h2>
       <p>
-        All communication between the Formester service and our backend service is encrypted with TLS. We use Automated
-        Certificate Management provided by Let's Encrypt and Cloudflare. User data is stored in Heroku PostgreSQL and
-        details of their implementation can be found on the Security page at Heroku.
+        All communication between the Formester service and our backend service is encrypted with TLS 1.2 or higher. We
+        use Automated Certificate Management provided by Let's Encrypt and Cloudflare. User data is stored in Amazon RDS
+        for PostgreSQL, encrypted at rest.
       </p>
 
       <h2>Payments</h2>
@@ -61,9 +60,8 @@
 
       <h2>Backups and recovery</h2>
       <p>
-        Heroku Postgres provides continuous protection by persisting snapshots, base backups, and WAL files to AWS S3.
-        This secure storage allows for complete database recovery in case of hardware failures, data corruption, or
-        significant service interruptions.
+        Amazon RDS takes automated, encrypted backups of our database, kept for 14 days, so we can restore it to any
+        point in that window after hardware failures, data corruption, or significant service interruptions.
       </p>
 
       <h2>FAQs</h2>
@@ -91,11 +89,19 @@
         this page and we can add it. For customers on an Enterprise tier, we do make an exception.
       </p>
 
-      <h3>Do you maintain any security certifications such as SOC 2, ISO 27001, HIPAA or BAA?</h3>
+      <h3>Do you support HIPAA and sign a BAA?</h3>
       <p>
-        While we'd eventually love to achieve these certifications, we don't hold them at this time. Please
-        <a href="mailto:support@formester.com">email us</a> if you'd like discuss working with us to get these
-        certifications.
+        Yes. HIPAA is available on the Enterprise plan, and we sign a Business Associate Agreement with you. Our HIPAA
+        compliance program is verified by Accountable, and you can see its current status on our
+        <a href="https://app.accountablehq.com/trust/formester" target="_blank" rel="noopener noreferrer"
+          >Trust Center</a
+        >. See our <NuxtLink to="/hipaa-compliant-form-builder/">HIPAA page</NuxtLink> for details.
+      </p>
+
+      <h3>Do you hold SOC 2 or ISO 27001 certifications?</h3>
+      <p>
+        Not at this time. Please
+        <a href="mailto:support@formester.com">email us</a> if you'd like to discuss your security requirements.
       </p>
 
       <h3>Is your system HA?</h3>

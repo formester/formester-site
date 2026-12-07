@@ -442,7 +442,7 @@ font-family: inherit; color: var(--c-fg-1);
 </ul>
 <div class="fmstr-cmp-bnc-body__proscons">
 <div class="fmstr-cmp-bnc-body__pros"><strong>Pros</strong>One of the rare tools that combines AI generation, offline, payments, and real-time collaboration without each being a separate add-on. Free tier is genuinely usable.</div>
-<div class="fmstr-cmp-bnc-body__cons"><strong>Cons</strong>Smaller template library than Jotform. Not HIPAA-certified (GDPR / UK GDPR / CCPA only).</div>
+<div class="fmstr-cmp-bnc-body__cons"><strong>Cons</strong>Smaller template library than Jotform. HIPAA compliance only on Enterprise.</div>
 </div>
 <a class="fmstr-cmp-bnc-body__cta" href="https://app.formester.com/users/sign_up">Try Formester free →</a>
 </article>

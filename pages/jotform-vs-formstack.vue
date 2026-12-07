@@ -679,21 +679,20 @@
                     <th scope="row" class="fmstr-cmp-jvf-glance__attr">HIPAA available</th>
                     <td data-label="Formester" class="fmstr-cmp-jvf-glance__cell fmstr-cmp-jvf-glance__cell--formester">
                       <svg
-                        class="fmstr-cmp-jvf-glance__cross"
+                        class="fmstr-cmp-jvf-glance__check"
                         width="18"
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-jvf-glance__note-inline">(not certified)</span>
+                      <span class="fmstr-cmp-jvf-glance__note-inline">(Enterprise plan)</span>
                     </td>
                     <td data-label="Jotform" class="fmstr-cmp-jvf-glance__cell">
                       <svg
@@ -2325,21 +2324,20 @@
                     <th scope="row" class="fmstr-cmp-jvf-paid__attr">HIPAA compliance</th>
                     <td data-label="Formester" class="fmstr-cmp-jvf-paid__cell fmstr-cmp-jvf-paid__cell--formester">
                       <svg
-                        class="fmstr-cmp-jvf-paid__cross"
+                        class="fmstr-cmp-jvf-paid__check"
                         width="18"
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-jvf-paid__note-inline">(not certified)</span>
+                      <span class="fmstr-cmp-jvf-paid__note-inline">(Enterprise plan)</span>
                     </td>
                     <td data-label="Jotform" class="fmstr-cmp-jvf-paid__cell">
                       <svg
@@ -2997,11 +2995,11 @@
                     <strong>PCI/HIPAA-compliant solutions on the Salesforce Solutions tier</strong>; Enterprise buyers
                     can scope HIPAA into the contract.
                   </li>
-                  <li>Formester is GDPR, UK GDPR, and CCPA compliant. We do not offer HIPAA or a BAA.</li>
+                  <li>Formester is GDPR, UK GDPR, and CCPA compliant. We sign a BAA for HIPAA only on the Enterprise plan.</li>
                   <li>If PHI is in scope for the forms you plan to build, Formstack is the right pick.</li>
                   <li>
-                    Honest tradeoff: HIPAA and BAA support is a real gap for Formester today. When compliance is
-                    non-negotiable, choose Formstack.
+                    Honest tradeoff: Formester's BAA is only on the Enterprise plan. When compliance is non-negotiable
+                    on a lower tier, choose Formstack.
                   </li>
                 </ul>
               </article>
@@ -3091,9 +3089,9 @@
                   </p>
                   <p>
                     Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
-                    AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We do not offer HIPAA or a
-                    BAA, and we are not SOC 2 or ISO 27001 certified. We say so on the security page rather than
-                    implying otherwise. If your buying review requires those today, we'll tell you up front.
+                    AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We sign a BAA for HIPAA on
+                    the <a href="https://formester.com/enterprise/">Enterprise plan</a>, but we are not SOC 2 or ISO
+                    27001 certified. We say so on the security page rather than implying otherwise. If your buying review requires those today, we'll tell you up front.
                   </p>
                 </div>
               </div>
@@ -3338,8 +3336,9 @@
                 <div class="fmstr-cmp-jvf-faqs__a">
                   Yes, on the Gold plan ($99/mo yearly) and above with a signed BAA. Silver, Bronze, and Starter tiers
                   do not support HIPAA. Formstack offers HIPAA as an add-on on the Forms and Suite plans, and includes
-                  PCI/HIPAA-compliant solutions on Salesforce Solutions. Formester does not offer HIPAA or a BAA, so for
-                  patient data use Jotform Gold or Enterprise, or a Formstack plan with HIPAA enabled.
+                  PCI/HIPAA-compliant solutions on Salesforce Solutions. Formester signs a BAA for HIPAA on its Enterprise
+                  plan. For patient data, use Jotform Gold or Enterprise, a Formstack plan with HIPAA enabled, or
+                  Formester Enterprise.
                 </div>
               </details>
               <details class="fmstr-cmp-jvf-faqs__item">
@@ -3364,8 +3363,9 @@
                 <div class="fmstr-cmp-jvf-faqs__a">
                   For most teams, yes. Formester ships a real free plan (Formstack has none), pricing scales more
                   predictably than Jotform's, and the AI form creator accepts prompt, question list, or PDF (more input
-                  types than either). Not the right pick if you specifically need HIPAA, Salesforce-native forms,
-                  Formstack's bundled document generation and e-sign, or Jotform's 20,000+ template library.
+                  types than either). Not the right pick if you specifically need HIPAA below an Enterprise plan,
+                  Salesforce-native forms, Formstack's bundled document generation and e-sign, or Jotform's 20,000+
+                  template library.
                 </div>
               </details>
               <details class="fmstr-cmp-jvf-faqs__item">

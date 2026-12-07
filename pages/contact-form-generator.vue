@@ -944,7 +944,8 @@
               <summary class="fmstr-cmp-cfg-faq__q">Is my data secure?</summary>
               <div class="fmstr-cmp-cfg-faq__a">
                 Every submission is encrypted in transit (TLS 1.3) and at rest (AES-256). Formester is GDPR, UK GDPR,
-                and CCPA compliant. HIPAA compliance is on the roadmap but not shipped in 2026.
+                and CCPA compliant. For HIPAA workloads, we sign a BAA on the
+                <a href="https://formester.com/enterprise/">Enterprise plan</a>.
               </div>
             </details>
           </div>

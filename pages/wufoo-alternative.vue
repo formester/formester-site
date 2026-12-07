@@ -414,16 +414,15 @@
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-wuf-glance__note-inline">(GDPR, UK GDPR, CCPA; not certified)</span>
+                      <span class="fmstr-cmp-wuf-glance__note-inline">(Enterprise plan)</span>
                     </td>
                     <td data-label="Wufoo" class="fmstr-cmp-wuf-glance__cell">
                       <svg
@@ -1381,10 +1380,11 @@
                   </p>
                   <p>
                     Responses travel over TLS, sit encrypted at rest, and payment data carries an extra AES-256 layer
-                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO 27001, or
-                    HIPAA certified, and the security page says exactly that instead of hinting otherwise. Compensating
-                    controls are in place: encryption in transit and at rest, annual third-party penetration testing,
-                    enforced 2FA, and encrypted backups.
+                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO 27001
+                    certified, and the security page says exactly that instead of hinting otherwise. For HIPAA
+                    workloads, we sign a BAA on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                    Compensating controls are in place: encryption in transit and at rest, annual third-party
+                    penetration testing, enforced 2FA, and encrypted backups.
                   </p>
                 </div>
               </div>
@@ -1583,8 +1583,9 @@
                 <summary class="fmstr-cmp-wuf-faqs__q">Is Wufoo HIPAA compliant?</summary>
                 <div class="fmstr-cmp-wuf-faqs__a">
                   No. HIPAA is not offered on any Wufoo tier, and Wufoo's own comparison page lists HIPAA under
-                  SurveyMonkey's surveys rather than under Wufoo. Formester is not HIPAA certified either; for protected
-                  health information, Jotform's Gold and Enterprise plans are a safer home.
+                  SurveyMonkey's surveys rather than under Wufoo. Formester signs a BAA for HIPAA on its
+                  <a href="https://formester.com/enterprise/">Enterprise plan</a>, and Jotform's Gold and Enterprise
+                  plans are another option for protected health information.
                 </div>
               </details>
               <details class="fmstr-cmp-wuf-faqs__item">
@@ -1999,7 +2000,7 @@ useJsonld([
             name: 'Is Wufoo HIPAA compliant?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "No. HIPAA is not offered on any Wufoo tier, and Wufoo's own comparison page lists HIPAA under SurveyMonkey's surveys rather than under Wufoo. Formester is not HIPAA certified either; for protected health information, Jotform's Gold and Enterprise plans are a safer home.",
+              text: "No. HIPAA is not offered on any Wufoo tier, and Wufoo's own comparison page lists HIPAA under SurveyMonkey's surveys rather than under Wufoo. Formester signs a BAA for HIPAA on its Enterprise plan, and Jotform's Gold and Enterprise plans are another option for protected health information.",
               '@type': 'Answer',
             },
           },

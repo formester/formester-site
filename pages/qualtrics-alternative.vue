@@ -470,7 +470,9 @@
                         <line x1="18" y1="6" x2="6" y2="18"></line>
                         <line x1="6" y1="6" x2="18" y2="18"></line>
                       </svg>
-                      <span class="fmstr-cmp-qua-glance__note-inline">(not certified)</span>
+                      <span class="fmstr-cmp-qua-glance__note-inline"
+                        >(HIPAA on Enterprise; no SOC 2 or ISO 27001 yet)</span
+                      >
                     </td>
                     <td data-label="Qualtrics" class="fmstr-cmp-qua-glance__cell">
                       <svg
@@ -1409,9 +1411,11 @@
                   </p>
                   <p>
                     Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
-                    AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO 27001,
-                    or HIPAA certified yet, and we say so on the security page rather than implying otherwise. If your
-                    buying review requires those today, we'll tell you up front.
+                    AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO
+                    27001 certified yet, and we say so on the security page rather than implying otherwise. If your
+                    buying review requires those today, we'll tell you up front. For HIPAA workloads, we sign a BAA on
+                    the
+                    <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                   </p>
                 </div>
               </div>
@@ -1576,9 +1580,8 @@
                 <div class="fmstr-cmp-qua-faqs__a">
                   For most survey and form use cases, yes. Formester ships an AI form generator, quiz auto-scoring,
                   drop-off analytics, custom email notifications, and native payment collection on the free plan. The
-                  genuine gaps: SOC 2 / ISO 27001 / HIPAA / FedRAMP certifications (which Qualtrics has), and
-                  specialized research tooling like IRB workflows and panel management (which Qualtrics's ResearchXM
-                  does).
+                  genuine gaps: SOC 2 / ISO 27001 / FedRAMP certifications (which Qualtrics has), and specialized
+                  research tooling like IRB workflows and panel management (which Qualtrics's ResearchXM does).
                 </div>
               </details>
               <details class="fmstr-cmp-qua-faqs__item">
@@ -2032,7 +2035,7 @@ useJsonld([
             name: 'Is Formester really a Qualtrics replacement?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "For most survey and form use cases, yes. Formester ships an AI form generator, quiz auto-scoring, drop-off analytics, custom email notifications, and native payment collection on the free plan. The genuine gaps: SOC 2 / ISO 27001 / HIPAA / FedRAMP certifications (which Qualtrics has), and specialized research tooling like IRB workflows and panel management (which Qualtrics's ResearchXM does).",
+              text: "For most survey and form use cases, yes. Formester ships an AI form generator, quiz auto-scoring, drop-off analytics, custom email notifications, and native payment collection on the free plan. The genuine gaps: SOC 2 / ISO 27001 / FedRAMP certifications (which Qualtrics has), and specialized research tooling like IRB workflows and panel management (which Qualtrics's ResearchXM does).",
               '@type': 'Answer',
             },
           },

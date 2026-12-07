@@ -777,7 +777,7 @@ publishedAt: "2026-08-20T05:15:34.278Z"
 
 <details><summary>Which Wufoo alternative is cheapest?</summary><div>Zoho Forms is the cheapest paid alternative at $10 a month billed annually, against Wufoo's $22 monthly. For free plans, Formester, Tally and Google Forms all remove the cap at no cost.</div></details>
 
-<details><summary>Does any Wufoo alternative offer HIPAA compliance?</summary><div>Yes, three of them. Jotform includes HIPAA on Gold at $129 a month, Zoho Forms on Premium at $90 billed annually, and Formstack offers a BAA from $99 a month. Wufoo does not offer HIPAA at any tier.</div></details>
+<details><summary>Does any Wufoo alternative offer HIPAA compliance?</summary><div>Yes. Jotform includes HIPAA on Gold at $129 a month, Zoho Forms on Premium at $90 billed annually, Formstack offers a BAA from $99 a month, and Formester signs a BAA on its Enterprise plan. Wufoo does not offer HIPAA at any tier.</div></details>
 
 <details><summary>Can I move my Wufoo forms to another tool?</summary><div>Most tools here require rebuilding rather than importing, since form structures do not transfer between vendors. Your existing entries can be exported from Wufoo as CSV, so the response data moves even when the forms have to be recreated.</div></details>
 

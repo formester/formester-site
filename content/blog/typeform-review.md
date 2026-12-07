@@ -26,7 +26,7 @@ publishedAt: "2026-07-28T14:25:40.481Z"
 
 <p><strong>What is annoying:</strong> Response caps hit fast. The Basic plan is 100 responses per month. Removing Typeform branding requires the Plus plan at $56 per month yearly. HIPAA is Enterprise-only, not Business, not Growth Flow. The Growth Flow plan at $266 per month yearly is a big jump if you need Ask AI or Smart Insights.</p>
 
-<p><strong>Bottom line:</strong> If your workflow depends on high completion rates for surveys, quizzes, or lead capture and you can afford $56 to $91 per month yearly, Typeform earns its price. If you need unlimited responses on a free plan, self-serve HIPAA, or payment collection at scale, <a href="https://formester.com/">Formester</a> or Fillout fits better.</p>
+<p><strong>Bottom line:</strong> If your workflow depends on high completion rates for surveys, quizzes, or lead capture and you can afford $56 to $91 per month yearly, Typeform earns its price. If you need unlimited responses on a free plan or payment collection at scale, <a href="https://formester.com/">Formester</a> or Fillout fits better.</p>
 
 <p><strong>G2 rating:</strong> <a href="https://www.g2.com/products/typeform/reviews">4.5/5 (1,016 reviews)</a></p>
 

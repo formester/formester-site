@@ -680,21 +680,20 @@
                     <th scope="row" class="fmstr-cmp-tvs-glance__attr">HIPAA available</th>
                     <td data-label="Formester" class="fmstr-cmp-tvs-glance__cell fmstr-cmp-tvs-glance__cell--formester">
                       <svg
-                        class="fmstr-cmp-tvs-glance__cross"
+                        class="fmstr-cmp-tvs-glance__check"
                         width="18"
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvs-glance__note-inline">(not certified)</span>
+                      <span class="fmstr-cmp-tvs-glance__note-inline">(Enterprise plan)</span>
                     </td>
                     <td data-label="SurveyMonkey" class="fmstr-cmp-tvs-glance__cell">
                       <svg
@@ -2308,21 +2307,20 @@
                     <th scope="row" class="fmstr-cmp-tvs-paid__attr">HIPAA compliance</th>
                     <td data-label="Formester" class="fmstr-cmp-tvs-paid__cell fmstr-cmp-tvs-paid__cell--formester">
                       <svg
-                        class="fmstr-cmp-tvs-paid__cross"
+                        class="fmstr-cmp-tvs-paid__check"
                         width="18"
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvs-paid__note-inline">(not certified)</span>
+                      <span class="fmstr-cmp-tvs-paid__note-inline">(Enterprise plan)</span>
                     </td>
                     <td data-label="SurveyMonkey" class="fmstr-cmp-tvs-paid__cell">
                       <svg
@@ -2992,7 +2990,8 @@
                 <ul class="fmstr-cmp-tvs-when-wins__list">
                   <li>
                     Typeform holds <strong>SOC 2 Type II</strong> and offers <strong>HIPAA</strong> on Enterprise.
-                    Formester is GDPR, UK GDPR, and CCPA compliant but does not carry SOC 2, ISO 27001, or HIPAA today.
+                    Formester is GDPR, UK GDPR, and CCPA compliant and signs a BAA for HIPAA on Enterprise, but does not
+                    carry SOC 2 or ISO 27001 today.
                   </li>
                   <li>Enterprises with strict vendor security reviews often mandate SOC 2 or HIPAA before signing.</li>
                   <li>
@@ -3062,9 +3061,11 @@
                   </p>
                   <p>
                     Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
-                    AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO 27001,
-                    or HIPAA certified yet, and we say so on the security page rather than implying otherwise. If your
-                    buying review requires those today, we'll tell you up front.
+                    AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO
+                    27001 certified yet, and we say so on the security page rather than implying otherwise. If your
+                    buying review requires those today, we'll tell you up front. For HIPAA workloads, we sign a BAA on
+                    the
+                    <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                   </p>
                 </div>
               </div>
@@ -3310,8 +3311,9 @@
                 <summary class="fmstr-cmp-tvs-faqs__q">Can I use SurveyMonkey for HIPAA-compliant forms?</summary>
                 <div class="fmstr-cmp-tvs-faqs__a">
                   Yes, on SurveyMonkey Enterprise with the HIPAA BAA enabled. Typeform offers HIPAA only on Enterprise.
-                  Formester is not HIPAA-certified today, so for patient data use SurveyMonkey Enterprise or Typeform
-                  Enterprise.
+                  Formester signs a BAA for HIPAA on its
+                  <a href="https://formester.com/enterprise/">Enterprise plan</a>. For patient data, use SurveyMonkey
+                  Enterprise, Typeform Enterprise, or Formester Enterprise with a BAA.
                 </div>
               </details>
               <details class="fmstr-cmp-tvs-faqs__item">
@@ -3584,7 +3586,7 @@ useJsonld([
             name: 'Is SurveyMonkey HIPAA-compliant?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, on Team plans and above with a signed BAA. Typeform is not HIPAA-certified. Formester is not HIPAA-certified as of 2026-07.',
+              text: 'Yes, on Team plans and above with a signed BAA. Typeform is not HIPAA-certified. Formester supports HIPAA with a signed BAA on its Enterprise plan.',
               '@type': 'Answer',
             },
           },

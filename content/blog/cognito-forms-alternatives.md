@@ -58,7 +58,7 @@ publishedAt: "2026-08-20T05:15:37.097Z"
 <tr><td>Conditional logic</td><td>Personal, $13/mo</td><td>On the free plan</td></tr>
 <tr><td>Calculations</td><td>Basic</td><td>Strongest in this category</td></tr>
 <tr><td>Offline forms</td><td>Included</td><td>Not offered</td></tr>
-<tr><td>HIPAA</td><td>Not offered</td><td>Enterprise, $174/mo</td></tr>
+<tr><td>HIPAA</td><td>Enterprise plan</td><td>Enterprise, $174/mo</td></tr>
 <tr><td>G2 rating</td><td>4.7/5 (14 reviews)</td><td>4.6/5 (133 reviews)</td></tr>
 </tbody>
 </table>
@@ -86,7 +86,7 @@ publishedAt: "2026-08-20T05:15:37.097Z"
 <tbody>
 <tr><td>No entry, form or field cap on any plan</td><td>Calculations are basic next to Cognito Forms</td></tr>
 <tr><td>AI generation from a prompt or a PDF</td><td>Conditional logic starts on the paid plan</td></tr>
-<tr><td>Payments and e-signature on the free plan</td><td>No HIPAA option at any tier</td></tr>
+<tr><td>Payments and e-signature on the free plan</td><td>HIPAA compliance only on Enterprise</td></tr>
 <tr><td>Offline capture for field work</td><td>14 G2 reviews, a small sample</td></tr>
 <tr><td>Drop-off analytics on every tier</td><td></td></tr>
 </tbody>

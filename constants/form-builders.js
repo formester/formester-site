@@ -9770,7 +9770,7 @@ export const formBuilders = [
           },
           {
             "id": 10916,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 110,
               "title": "HIPAA Compliance",
@@ -10740,7 +10740,7 @@ export const formBuilders = [
           },
           {
             "id": 10601,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 110,
               "title": "HIPAA Compliance",
@@ -11710,7 +11710,7 @@ export const formBuilders = [
           },
           {
             "id": 10706,
-            "value": "-",
+            "value": "No",
             "feature": {
               "id": 110,
               "title": "HIPAA Compliance",
@@ -12680,7 +12680,7 @@ export const formBuilders = [
           },
           {
             "id": 10809,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 110,
               "title": "HIPAA Compliance",
