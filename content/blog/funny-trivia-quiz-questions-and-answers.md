@@ -2,7 +2,7 @@
 slug: "funny-trivia-quiz-questions-and-answers"
 title: "100+ Funny Trivia Questions and Answers You Can Send Your Team in 90 Seconds"
 description: "100+ funny trivia questions and answers across 10 categories, a playable quiz you can send to your team in 90 seconds, plus themed sets for adults, kids, work, and Christmas. Free."
-metaTitle: "100+ Funny Trivia Questions and Answers [Free Templates]"
+metaTitle: "100+ Funny Trivia Questions and Answers [Free Template]"
 metaDescription: "100+ funny trivia questions and answers across 10 categories, a playable quiz you can send to your team in 90 seconds, plus themed sets for adults, kids, work, and Christmas. Free."
 keywords: "funny trivia quiz, funny trivia quiz questions, hilarious trivia questions, unique trivia facts, trivia for parties,"
 author: "Harish Kumar"
@@ -11,29 +11,22 @@ coverImgAlt: "an illustration of fun trivia questions and answers"
 featured: false
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/trivia_788c203a95.png","width":1214,"height":630}
 metaImage: []
-jsonld: [{"@graph":[{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#webpage","url":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/","name":"100+ Funny Trivia Questions and Answers [Free Templates]","@type":"WebPage","headline":"100+ Funny Trivia Questions and Answers You Can Send Your Team in 90 Seconds","isPartOf":{"@id":"https://formester.com/#organization"},"breadcrumb":{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#breadcrumb"},"description":"100+ funny trivia questions and answers across 10 categories, a playable quiz you can send to your team in 90 seconds, plus themed sets for adults, kids, work, and Christmas. Free., Fill out this form to get started, Fill out this form to get started","dateModified":"2026-05-14","datePublished":"2024-12-11"},{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"item":"https://formester.com/","name":"Home","@type":"ListItem","position":1},{"item":"https://formester.com/blog/","name":"Blog","@type":"ListItem","position":2},{"item":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/","name":"Funny Trivia Quiz Questions and Answers","@type":"ListItem","position":3}]},{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#article","@type":"BlogPosting","author":{"@id":"https://formester.com/#organization"},"headline":"100+ Funny Trivia Questions and Answers You Can Send Your Team in 90 Seconds","publisher":{"@id":"https://formester.com/#organization"},"description":"100+ funny trivia questions and answers across 10 categories, a playable quiz you can send to your team in 90 seconds, plus themed sets for adults, kids, work, and Christmas. Free., Fill out this form to get started, Fill out this form to get started","dateModified":"2026-05-14","datePublished":"2024-12-11","mainEntityOfPage":{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#webpage"}},{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#faq","@type":"FAQPage","mainEntity":[{"name":"How many trivia questions should a quiz have?","@type":"Question","acceptedAnswer":{"text":"10 to 20 for a meeting round, 30 to 50 for a party, 100 if you’re running a full pub-quiz night. The 100 questions above are organised in rounds of 10 so you can copy whichever rounds fit your time.","@type":"Answer"}},{"name":"What’s the difference between trivia and a quiz?","@type":"Question","acceptedAnswer":{"text":"Trivia is usually general-knowledge questions with no scoring stakes; a quiz is a scored format. The Formester template runs as a scored quiz so you get a leaderboard automatically; disable scoring if you just want laughs.","@type":"Answer"}},{"name":"Where can I find a free printable trivia quiz PDF?","@type":"Question","acceptedAnswer":{"text":"A printable PDF of the master 100-question list is in the works. In the meantime, the <a href=\"https://formester.com/templates/funny-trivia-quiz-14818/\">Formester template</a> is the fastest free option that also gives you scoring and a live leaderboard.","@type":"Answer"}},{"name":"How do I make my own funny trivia quiz with AI?","@type":"Question","acceptedAnswer":{"text":"Open the <a href=\"https://formester.com/ai-quiz-maker/\">AI Quiz Maker</a>, paste a topic or upload a PDF, and the model drafts the questions. Review, edit, share. The <a href=\"https://formester.com/blog/best-ai-quiz-generators/\">best AI quiz generators</a> blog compares it to other tools.","@type":"Answer"}},{"name":"Can I run a trivia quiz across time zones?","@type":"Question","acceptedAnswer":{"text":"Yes, with a hosted playable quiz. A static list doesn’t work async because people fill it in private and the scores never come back to one place. A Formester link does: send it Monday morning, collect responses by Friday, share the leaderboard on the next all-hands.","@type":"Answer"}},{"name":"What’s the best length for a trivia round?","@type":"Question","acceptedAnswer":{"text":"10 questions for a 5-minute round. 20 for a 10-minute round. Past 30 questions in one round, the laughs drop off.","@type":"Answer"}},{"name":"Can I embed a Formester trivia quiz inside Notion or Slack canvas?","@type":"Question","acceptedAnswer":{"text":"Yes. The <a href=\"https://formester.com/features/embed-forms/\">embed feature</a> ships an iframe or oEmbed snippet that Notion and most intranets render inline.","@type":"Answer"}}]},{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#itemlist","@type":"ItemList","itemListElement":[{"name":"Play the quiz now, or build your own in 30 seconds","@type":"ListItem","position":1},{"name":"Why trivia quizzes work better than most icebreakers?","@type":"ListItem","position":2},{"name":"100 funny trivia questions and answers, grouped into 10 rounds","@type":"ListItem","position":3},{"name":"Funny trivia questions for adults (party-grade)","@type":"ListItem","position":4},{"name":"Funny trivia questions for kids (ages 8–12)","@type":"ListItem","position":5},{"name":"Funny trivia questions for work meetings","@type":"ListItem","position":6},{"name":"Funny Christmas trivia questions","@type":"ListItem","position":7},{"name":"How to send a playable trivia quiz to your team in 90 seconds","@type":"ListItem","position":8},{"name":"Funny trivia quiz FAQ","@type":"ListItem","position":9},{"name":"More from Formester for quizzes and trivia","@type":"ListItem","position":10},{"name":"Related Blogs","@type":"ListItem","position":11},{"name":"Ready to build your perfect form?","@type":"ListItem","position":12}]}],"@context":"https://schema.org"}]
+jsonld: [{"@graph":[{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#webpage","url":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/","name":"100+ Funny Trivia Questions and Answers [Free Template]","@type":"WebPage","headline":"100+ Funny Trivia Questions and Answers You Can Send Your Team in 90 Seconds","isPartOf":{"@id":"https://formester.com/#organization"},"breadcrumb":{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#breadcrumb"},"description":"100+ funny trivia questions and answers across 10 categories, a playable quiz you can send to your team in 90 seconds, plus themed sets for adults, kids, work, and Christmas. Free.","dateModified":"2026-05-14","datePublished":"2024-12-11"},{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"item":"https://formester.com/","name":"Home","@type":"ListItem","position":1},{"item":"https://formester.com/blog/","name":"Blog","@type":"ListItem","position":2},{"item":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/","name":"Funny Trivia Quiz Questions and Answers","@type":"ListItem","position":3}]},{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#article","@type":"BlogPosting","author":{"@id":"https://formester.com/#organization"},"headline":"100+ Funny Trivia Questions and Answers You Can Send Your Team in 90 Seconds","publisher":{"@id":"https://formester.com/#organization"},"description":"100+ funny trivia questions and answers across 10 categories, a playable quiz you can send to your team in 90 seconds, plus themed sets for adults, kids, work, and Christmas. Free.","dateModified":"2026-05-14","datePublished":"2024-12-11","mainEntityOfPage":{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#webpage"}},{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#faq","@type":"FAQPage","mainEntity":[{"name":"How many trivia questions should a quiz have?","@type":"Question","acceptedAnswer":{"text":"10 to 20 for a meeting round, 30 to 50 for a party, 100 if you’re running a full pub-quiz night. The 100 questions above are organised in rounds of 10 so you can copy whichever rounds fit your time.","@type":"Answer"}},{"name":"What’s the difference between trivia and a quiz?","@type":"Question","acceptedAnswer":{"text":"Trivia is usually general-knowledge questions with no scoring stakes; a quiz is a scored format. The Formester template runs as a scored quiz, so you see each person’s score in your responses. Remove the scores if you just want laughs.","@type":"Answer"}},{"name":"Where can I find a free printable trivia quiz PDF?","@type":"Question","acceptedAnswer":{"text":"We don’t have a printable PDF. Print this page and keep the rounds you need, or send the free <a href=\"https://formester.com/templates/funny-trivia-quiz-14818/\">Formester template</a> so the scoring happens for you.","@type":"Answer"}},{"name":"How do I make my own funny trivia quiz with AI?","@type":"Question","acceptedAnswer":{"text":"Open the <a href=\"https://formester.com/ai-quiz-maker/\">AI Quiz Maker</a>, type a topic or upload a PDF, and the AI drafts the questions. Review, edit, share. The <a href=\"https://formester.com/blog/best-ai-quiz-generators/\">best AI quiz generators</a> blog compares it to other tools.","@type":"Answer"}},{"name":"Can I run a trivia quiz across time zones?","@type":"Question","acceptedAnswer":{"text":"Yes, with a hosted playable quiz. A static list doesn’t work async because people fill it in private and the scores never come back to one place. A Formester link does: send it Monday morning, collect responses by Friday, then sort them by score and name the winner at the next all-hands.","@type":"Answer"}},{"name":"What’s the best length for a trivia round?","@type":"Question","acceptedAnswer":{"text":"10 questions for a 5-minute round. 20 for a 10-minute round. Past 30 questions in one round, the laughs drop off.","@type":"Answer"}},{"name":"Can I embed a Formester trivia quiz inside Notion?","@type":"Question","acceptedAnswer":{"text":"Yes. Paste the quiz link into a Notion /embed block and it shows inline. The <a href=\"https://formester.com/features/embed-forms/\">embed feature</a> also gives you iframe and script snippets for websites and intranets.","@type":"Answer"}}]},{"@id":"https://formester.com/blog/funny-trivia-quiz-questions-and-answers/#itemlist","@type":"ItemList","itemListElement":[{"name":"Play the quiz now, or build your own with AI","@type":"ListItem","position":1},{"name":"Why trivia quizzes work better than most icebreakers?","@type":"ListItem","position":2},{"name":"100 funny trivia questions and answers, grouped into 10 rounds","@type":"ListItem","position":3},{"name":"Funny trivia questions for adults (party-grade)","@type":"ListItem","position":4},{"name":"Funny trivia questions for kids (ages 8–12)","@type":"ListItem","position":5},{"name":"Funny trivia questions for work meetings","@type":"ListItem","position":6},{"name":"Funny Christmas trivia questions","@type":"ListItem","position":7},{"name":"How to send a playable trivia quiz to your team in 90 seconds","@type":"ListItem","position":8},{"name":"Funny trivia quiz FAQ","@type":"ListItem","position":9},{"name":"More from Formester for quizzes and trivia","@type":"ListItem","position":10},{"name":"Related Blogs","@type":"ListItem","position":11},{"name":"Ready to build your perfect form?","@type":"ListItem","position":12}]}],"@context":"https://schema.org"}]
 createdAt: "2024-11-26T12:14:35.960Z"
 updatedAt: "2026-06-04T13:13:52.825Z"
 publishedAt: "2026-06-04T13:13:52.819Z"
 ---
 ![an illustration of fun trivia questions and answers](https://formester-strapi.s3.ap-south-1.amazonaws.com/trivia_788c203a95.png)
 
-A funny trivia quiz is the cheapest icebreaker that consistently works. [TeamOut's 2025 workplace games review](https://www.teamout.com/blog-post/trivia-questions-for-work) and [Event Gamification's 2025 report](https://eventgamification.com/team-trivia/) both put trivia in the top five team-building activities for remote and hybrid teams. 
+A funny trivia quiz is the cheapest icebreaker that works almost every time. Nobody has to share anything personal. People just answer, argue a little, and laugh when half the room is certain the Sahara is the biggest desert on Earth.
 
-The friction is finding 100 questions that are actually funny, not just "name the capital of Bolivia" recycled across ten blog posts. That's what this page is for.
+Below you'll find 100 funny trivia questions in ten rounds of ten, plus short themed sets for adult parties, kids, work meetings and Christmas. Copy the rounds that suit your crowd and skip the rest.
 
-You'll find 100 questions across ten categories below, organised so you can copy the ones that fit your crowd. 
-
-There's also a playable Formester quiz you can send via Slack, Teams, WhatsApp, or email in 90 seconds.
-
-Want to spin up your own trivia quiz from scratch? Formester's [AI form generator](/ai-form-generator/) turns a single sentence ("a 10-question movie trivia quiz with multiple-choice answers and a scored result") into a live, shareable quiz in under 30 seconds. 
-
-And four themed variants for the situations people actually run trivia in: adult parties, kids, work meetings, and Christmas.
+If you'd rather not read questions out loud, send the playable Formester version as a link in Slack, Teams, WhatsApp or email, and everyone answers on their own phone. Or describe the quiz you want in one sentence, such as "a 10-question movie trivia quiz with multiple-choice answers and a score", and the [AI form generator](/ai-form-generator/) builds it for you.
 
 <style>
 /* host-link-override */
 .fmstr-cmp-ftq-shelf a { text-decoration: none !important; }
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 .fmstr-cmp-ftq-shelf {
 --fmstr-cmp-ftq-shelf-bg-section: #f4f4f7;
@@ -178,21 +171,21 @@ text-decoration: none !important; transition: all .15s ease;
 <section class="fmstr-cmp-ftq-shelf" aria-labelledby="fmstr-cmp-ftq-shelf-h2">
 <div class="fmstr-cmp-ftq-shelf__container">
 <span class="fmstr-cmp-ftq-shelf__eyebrow">Skip the copy-paste</span>
-<h2 class="fmstr-cmp-ftq-shelf__h2" id="fmstr-cmp-ftq-shelf-h2">Play the quiz now, or build your own in 30 seconds</h2>
-<p class="fmstr-cmp-ftq-shelf__intro">One playable Formester template you can send to your team via link, embed, or QR. One AI generator that turns a topic, PDF, or URL into a custom scored quiz. Both free.</p>
+<h2 class="fmstr-cmp-ftq-shelf__h2" id="fmstr-cmp-ftq-shelf-h2">Play the quiz now, or build your own with AI</h2>
+<p class="fmstr-cmp-ftq-shelf__intro">One playable Formester template you can send to your team via link, embed, or QR. One AI generator that turns a topic or a PDF into a custom scored quiz. Both free.</p>
 
 <div class="fmstr-cmp-ftq-shelf__grid">
 <article class="fmstr-cmp-ftq-shelf__card fmstr-cmp-ftq-shelf__card--play">
 <div class="fmstr-cmp-ftq-shelf__preview fmstr-cmp-ftq-shelf__preview--play">
-<div class="fmstr-cmp-ftq-shelf__preview-title">Funny Trivia Quiz &middot; Round 1</div>
-<div class="fmstr-cmp-ftq-shelf__qrow"><span class="fmstr-cmp-ftq-shelf__qrow-num">Q1.</span>What&rsquo;s the only letter that doesn&rsquo;t appear in any US state name?</div>
-<div class="fmstr-cmp-ftq-shelf__qrow"><span class="fmstr-cmp-ftq-shelf__qrow-num">Q2.</span>A group of owls is called a what?</div>
-<div class="fmstr-cmp-ftq-shelf__qrow"><span class="fmstr-cmp-ftq-shelf__qrow-num">Q3.</span>What was Coca-Cola&rsquo;s original color?</div>
+<div class="fmstr-cmp-ftq-shelf__preview-title">Funny Trivia Quiz</div>
+<div class="fmstr-cmp-ftq-shelf__qrow"><span class="fmstr-cmp-ftq-shelf__qrow-num">Q1.</span>What unusual job does a &ldquo;knocker-upper&rdquo; do?</div>
+<div class="fmstr-cmp-ftq-shelf__qrow"><span class="fmstr-cmp-ftq-shelf__qrow-num">Q2.</span>Why do wombat droppings have a cube shape?</div>
+<div class="fmstr-cmp-ftq-shelf__qrow"><span class="fmstr-cmp-ftq-shelf__qrow-num">Q3.</span>What&rsquo;s the name for the dot over the letter &ldquo;i&rdquo;?</div>
 <div class="fmstr-cmp-ftq-shelf__start-btn">&#9654; Start the quiz</div>
 </div>
 <h3 class="fmstr-cmp-ftq-shelf__card-h3">Funny Trivia Quiz (ready to play)</h3>
-<div class="fmstr-cmp-ftq-shelf__meta"><span>Scored quiz</span><span>Embed-ready</span><span>Anonymous mode</span></div>
-<p class="fmstr-cmp-ftq-shelf__body">20 hand-picked questions from the 100 below, set up as a scored Formester quiz with answer reveals and a leaderboard. Use as-is, or edit any question in two clicks. Share as a link or embed in Slack, Notion, or your intranet.</p>
+<div class="fmstr-cmp-ftq-shelf__meta"><span>Scored quiz</span><span>20 questions</span><span>Embed-ready</span></div>
+<p class="fmstr-cmp-ftq-shelf__body">20 extra multiple-choice questions, separate from the 100 below, set up as a scored Formester quiz that confirms each right answer. Use it as-is, or edit any question. Share it as a link or embed it in Notion or your intranet.</p>
 <a class="fmstr-cmp-ftq-shelf__cta fmstr-cmp-ftq-shelf__cta--play" href="https://formester.com/templates/funny-trivia-quiz-14818/">&rarr; Use this template (free)</a>
 </article>
 
@@ -204,8 +197,8 @@ text-decoration: none !important; transition: all .15s ease;
 <div class="fmstr-cmp-ftq-shelf__ai-output"><strong>Q2.</strong> What pet was Tamagotchi marketed as in 1996?<br>A. A virtual chicken (later, generic egg-creature)</div>
 </div>
 <h3 class="fmstr-cmp-ftq-shelf__card-h3">Generate a custom trivia quiz with AI</h3>
-<div class="fmstr-cmp-ftq-shelf__meta"><span>30-second generation</span><span>From PDF, topic, or URL</span><span>Custom outcomes</span></div>
-<p class="fmstr-cmp-ftq-shelf__body">Paste any topic, PDF, or URL into the AI Quiz Maker. The model writes 10 to 50 questions with answers in 30 seconds. Edit, score, share. Same dashboard as the template above.</p>
+<div class="fmstr-cmp-ftq-shelf__meta"><span>From a topic or PDF</span><span>Scored questions</span><span>Custom outcomes</span></div>
+<p class="fmstr-cmp-ftq-shelf__body">Type a topic or upload a PDF in the AI Quiz Maker. The AI drafts the questions and answers for you. Edit, score, share. Same dashboard as the template above.</p>
 <a class="fmstr-cmp-ftq-shelf__cta fmstr-cmp-ftq-shelf__cta--ai" href="https://formester.com/ai-quiz-maker/">&rarr; Try the AI Quiz Maker (free)</a>
 </article>
 </div>
@@ -216,31 +209,9 @@ text-decoration: none !important; transition: all .15s ease;
 
 ## Why trivia quizzes work better than most icebreakers?
 
-Because they get participation without forcing it. Nobody has to "share something vulnerable about themselves."
+Because they get participation without forcing it. Everyone plays, and nobody is put on the spot.
 
-People just answer the question, and the funny ones surface naturally when half the room confidently says "Antarctica is the largest desert" and the other half says "the Sahara." (One of them is wrong; we'll get to it.)
-
-The format also scales. A 10-person team and a 200-person all-hands can run the same quiz with different rules: small groups go round-robin, big groups go live with a [shareable Formester quiz link](/templates/funny-trivia-quiz-14818/) and a leaderboard. 
-
-[Interactive quiz funnels convert 10 to 20 times higher than gated PDFs](https://getaiform.com/blog/agency-guide-replace-pdf-gating-quiz-funnels-interactive-lead-qualification-2026), which is also true at the icebreaker scale: people fill in a live link, they ignore a Word doc.
-
-**[Trivia quizzes](https://www.creativityteaching.eu/trivia-quiz/)** aren’t just about showing off what you know (or don’t know!). They’re a great way to bring people together, make people laugh, and keep everyone entertained. 
-
-* Trivia quizzes are perfect for connecting with others. Whether it's a family game night or a team-building activity at work, quizzes get everyone talking and having fun.
-
-**Example:** At your family reunion, a quick trivia quiz helps break the ice and gets everyone laughing.
-
-* **[Quizzes](/templates/categories/quizzes/)** turn learning into a game. You can pick up cool facts without the pressure of school tests.
-
-**Example:** You may not have known that octopuses have three hearts, but a trivia quiz teaches you that while you’re having fun.
-
-* Quizzes add a bit of friendly competition. It’s fun to show off your knowledge (or just guess and hope for the best).
-
-**Example:** At a work party, your team goes head-to-head in a trivia contest, and the winner gets bragging rights.
-
-* Trivia quizzes with funny questions help you unwind and laugh. They’re perfect after a long day.
-
-**Example:** After a stressful day at work, you and your friends enjoy a trivia quiz, and suddenly everyone’s in a better mood.
+The format also scales. A 10-person team and a 200-person all-hands can run the same quiz with different rules: small groups go round-robin, big groups send a [shareable Formester quiz link](/templates/funny-trivia-quiz-14818/) and compare scores at the end. 
 
 ## 100 funny trivia questions and answers, grouped into 10 rounds
 Here’s a ready-to-go funny trivia quiz full of silly questions and answers, just waiting to be shared! 
@@ -249,10 +220,10 @@ You can easily customize the questions and answers to make it your own and even 
 
 <iframe src="https://zzpcecep.formester.com/f/ed142ce9-c4b9-4b1b-8078-3da4eb01cba2" width="100%" height="592.5"></iframe>
 
-### Round 1: Weird facts that aren't true facts (10)
+### Round 1: Weird but true facts (10)
 
 1. **What's the only letter of the alphabet that doesn't appear in any US state name?** *Q.*
-2. **What flavor of jelly bean was the result of a factory mix-up that turned into a Jelly Belly flagship?** *Buttered popcorn.*
+2. **What was the world's first savory jelly bean flavor?** *Buttered Popcorn, launched by Jelly Belly in 1989.*
 3. **What was Coca-Cola's original color before food dye?** *Green.*
 4. **What's the collective noun for a group of flamingos?** *A flamboyance.*
 5. **What's the only food that never spoils?** *Honey.*
@@ -307,12 +278,12 @@ You can easily customize the questions and answers to make it your own and even 
 42. **What was the first music video ever played on MTV?** *"Video Killed the Radio Star" by The Buggles (August 1, 1981).*
 43. **Whose real name is Stefani Joanne Angelina Germanotta?** *Lady Gaga.*
 44. **Which band was originally called "The Quarrymen"?** *The Beatles.*
-45. **Which artist holds the record for most Grammy wins (as of 2025)?** *Beyoncé (35+).*
+45. **Which artist holds the record for most Grammy wins (as of 2026)?** *Beyoncé (35).*
 46. **What instrument does Lisa Simpson play?** *The baritone saxophone.*
 47. **What was the highest-grossing concert tour of all time?** *Taylor Swift's Eras Tour (over $2 billion).*
-48. **Which singer rejected the role of Neo in "The Matrix"?** *Will Smith.* (Not a singer in that decade, but a household-name no.)
+48. **Which actor and rapper turned down the role of Neo in "The Matrix"?** *Will Smith.*
 49. **In what year did Spotify launch in the US?** *2011.*
-50. **Which musician was knighted while wearing a pirate costume in a sketch (in real life)?** *None — trick question. But Sir Paul McCartney has a knighthood and a pirate costume in his on-stage history.* Skip the gotcha — replace with: **What instrument has 47 strings on a standard concert version?** *The pedal harp.*
+50. **What instrument has 47 strings on a standard concert version?** *The pedal harp.*
 
 ### Round 6: Sports oddities (10)
 
@@ -325,7 +296,7 @@ You can easily customize the questions and answers to make it your own and even 
 57. **What is the only sport ever played on the Moon?** *Golf. Alan Shepard hit two balls in 1971.*
 58. **What's a perfect score in ten-pin bowling?** *300.*
 59. **How long is a regulation NBA shot clock?** *24 seconds.*
-60. **What is the most-watched TV event in human history?** *The 2008 Beijing Olympics opening ceremony (estimated 4 billion viewers).*
+60. **In which sport would you perform a "Fosbury Flop"?** *The high jump.*
 
 ### Round 7: Food and drink (10)
 
@@ -338,7 +309,7 @@ You can easily customize the questions and answers to make it your own and even 
 67. **In Japan, Kit Kat is a popular exam-time gift because its name resembles which Japanese phrase?** *"Kitto Katsu" — "you will surely win."*
 68. **What is the world's most consumed beverage after water?** *Tea.*
 69. **What pepper variety topped the Scoville scale in 2023?** *Pepper X.*
-70. **Which fast-food chain has the most physical locations worldwide (as of 2025)?** *Subway.*
+70. **Which fast-food chain has the most locations worldwide?** *Mixue, a Chinese ice cream and tea chain, with over 50,000 stores, more than McDonald's.*
 
 ### Round 8: History (10)
 
@@ -351,7 +322,7 @@ You can easily customize the questions and answers to make it your own and even 
 77. **Who invented the World Wide Web (and gave it away)?** *Tim Berners-Lee (1989 at CERN).*
 78. **What was the name of the ship the Pilgrims sailed to America on?** *The Mayflower.*
 79. **Which two famous Americans died on the same day, July 4, 1826, exactly 50 years after the Declaration of Independence?** *Thomas Jefferson and John Adams.*
-80. **What's the official cause of the 2000 hanging-chad election ruling?** *Bush v. Gore (Supreme Court halted the Florida recount).*
+80. **Which Supreme Court case decided the 2000 US presidential election?** *Bush v. Gore (it halted the Florida recount).*
 
 ### Round 9: Words and language (10)
 
@@ -364,13 +335,13 @@ You can easily customize the questions and answers to make it your own and even 
 87. **What did the word "nice" originally mean in Middle English?** *Foolish or silly.*
 88. **What is the shortest complete sentence in English?** *"I am."*
 89. **In Shakespeare's works, how many words did he allegedly invent or first record?** *Around 1,700.*
-90. **Which English-language dictionary added "rizz," "deepfake," and "skibidi" between 2023 and 2024?** *Oxford English Dictionary and Merriam-Webster (both, in separate updates).*
+90. **Which slang word was Oxford's Word of the Year for 2023?** *Rizz.*
 
 ### Round 10: Science and space (10)
 
 91. **What's the hottest planet in our solar system?** *Venus.*
 92. **What element has the chemical symbol Au?** *Gold.*
-93. **Which planet has the most moons (as of 2024)?** *Saturn (146 confirmed, overtaking Jupiter).*
+93. **Which planet has the most moons?** *Saturn, with nearly 300 confirmed, far ahead of Jupiter.*
 94. **Why does the sky appear blue?** *Rayleigh scattering: shorter blue wavelengths scatter more in the atmosphere than longer red ones.*
 95. **How long is a day on Venus compared to a year on Venus?** *A day (243 Earth days) is longer than a year (225 Earth days).*
 96. **What's the only metal that is liquid at room temperature?** *Mercury.*
@@ -382,7 +353,6 @@ You can easily customize the questions and answers to make it your own and even 
 <style>
 /* host-link-override */
 .fmstr-cmp-ftq-var a { text-decoration: none !important; }
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 .fmstr-cmp-ftq-var {
 --c-bg-page: #ffffff;
@@ -465,7 +435,7 @@ font-size: 14.5px; color: var(--c-fg-3) !important; line-height: 1.6;
 <li><strong>Which &ldquo;Friends&rdquo; character had an entire episode and a song dedicated to her &ldquo;Smelly Cat&rdquo;?</strong> <em>Phoebe Buffay.</em></li>
 <li><strong>What&rsquo;s the only nation whose flag features no red, no white, and no blue?</strong> <em>Jamaica.</em></li>
 <li><strong>Which country drinks the most coffee per capita?</strong> <em>Finland.</em></li>
-<li><strong>As of 2024, what was the highest-grossing R-rated film of all time?</strong> <em>Joker (2019), with Oppenheimer (2023) close behind.</em></li>
+<li><strong>What is the highest-grossing R-rated film of all time?</strong> <em>Deadpool &amp; Wolverine (2024), with over $1.3 billion.</em></li>
 </ol>
 <div class="fmstr-cmp-ftq-var__cta-line">If you&rsquo;re running an adult party night, <a href="https://formester.com/features/embed-forms/">embed the playable version</a> on a shared screen and run the answers as a &ldquo;reveal after 30 seconds&rdquo; round.</div>
 </article>
@@ -487,7 +457,7 @@ font-size: 14.5px; color: var(--c-fg-3) !important; line-height: 1.6;
 <li><strong>Which fairytale character lost a glass slipper at the ball?</strong> <em>Cinderella.</em></li>
 <li><strong>What sound does a snake make?</strong> <em>Hiss.</em></li>
 <li><strong>How many legs does an octopus have?</strong> <em>Eight.</em></li>
-<li><strong>What&rsquo;s the only food that never goes bad?</strong> <em>Honey.</em></li>
+<li><strong>Which animal is known as the &ldquo;king of the jungle&rdquo;?</strong> <em>The lion.</em></li>
 </ol>
 <div class="fmstr-cmp-ftq-var__cta-line">For a class or scout group, the <a href="https://formester.com/templates/funny-trivia-quiz-14818/">Formester template</a> is reusable across grades. Swap the questions by age band and run the same quiz every year.</div>
 </article>
@@ -541,22 +511,21 @@ font-size: 14.5px; color: var(--c-fg-3) !important; line-height: 1.6;
 
 1. Open the [Funny Trivia Quiz template](/templates/funny-trivia-quiz-14818/) and click "Use Template."
 2. Pick the 10 to 20 questions from the 100 above that match your crowd. Paste them in, or just leave the defaults.
-3. Hit "Share." You get a public link plus an [embed snippet](/features/embed-forms/) for Slack canvas, Notion, Confluence, or your intranet.
-4. Watch the responses roll in. Sort by score, name a winner, send the trophy GIF.
+3. Hit "Share." You get a public link plus an [embed snippet](/features/embed-forms/) for Notion, Confluence, or your intranet.
+4. Watch the responses roll in. Sort them by score, name a winner, send the trophy GIF.
 
 ### Option B: generate a custom quiz with AI
 
-1. Open the [Formester AI Quiz Maker](/ai-quiz-maker/). Paste a topic, a PDF, or a URL.
-2. The model writes a draft of 10 to 50 questions with answers. Edit anything that's off.
+1. Open the [Formester AI Quiz Maker](/ai-quiz-maker/). Type a topic or upload a PDF.
+2. The AI drafts the questions and answers. Edit anything that's off.
 3. Share via link or embed. Same dashboard as Option A.
 
-Both routes give you a [scored quiz](/blog/how-to-create-a-scored-quiz/) with branching and live leaderboards. The hard part of trivia (writing the questions) is the only part that takes longer than a coffee break.
+Both routes give you a [scored quiz](/blog/how-to-create-a-scored-quiz/), and you can add branching if you need it. The hard part of trivia (writing the questions) is the only part that takes longer than a coffee break.
 
 
 <style>
 /* host-link-override */
 .fmstr-cmp-ftq-faq a { text-decoration: none !important; }
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 .fmstr-cmp-ftq-faq {
 --c-bg: #fafafb; --c-card: #ffffff;
 --c-fg-1: #101828; --c-fg-2: #475467;
@@ -608,7 +577,7 @@ transition: transform .15s ease, background-color .15s ease;
 <section class="fmstr-cmp-ftq-faq" aria-labelledby="fmstr-cmp-ftq-faq-h2">
 <div class="fmstr-cmp-ftq-faq__container">
 <h2 class="fmstr-cmp-ftq-faq__h2" id="fmstr-cmp-ftq-faq-h2">Funny trivia quiz FAQ</h2>
-<p class="fmstr-cmp-ftq-faq__intro">Answers that mirror the FAQPage JSON-LD on the live page.</p>
+<p class="fmstr-cmp-ftq-faq__intro">Quick answers about running a trivia quiz.</p>
 <div class="fmstr-cmp-ftq-faq__list">
 <details class="fmstr-cmp-ftq-faq__item">
 <summary>How many trivia questions should a quiz have?</summary>
@@ -616,27 +585,27 @@ transition: transform .15s ease, background-color .15s ease;
 </details>
 <details class="fmstr-cmp-ftq-faq__item">
 <summary>What&rsquo;s the difference between trivia and a quiz?</summary>
-<div class="fmstr-cmp-ftq-faq__answer">Trivia is usually general-knowledge questions with no scoring stakes; a quiz is a scored format. The Formester template runs as a scored quiz so you get a leaderboard automatically; disable scoring if you just want laughs.</div>
+<div class="fmstr-cmp-ftq-faq__answer">Trivia is usually general-knowledge questions with no scoring stakes; a quiz is a scored format. The Formester template runs as a scored quiz, so you see each person&rsquo;s score in your responses. Remove the scores if you just want laughs.</div>
 </details>
 <details class="fmstr-cmp-ftq-faq__item">
 <summary>Where can I find a free printable trivia quiz PDF?</summary>
-<div class="fmstr-cmp-ftq-faq__answer">A printable PDF of the master 100-question list is in the works. In the meantime, the <a href="https://formester.com/templates/funny-trivia-quiz-14818/">Formester template</a> is the fastest free option that also gives you scoring and a live leaderboard.</div>
+<div class="fmstr-cmp-ftq-faq__answer">We don&rsquo;t have a printable PDF. Print this page and keep the rounds you need, or send the free <a href="https://formester.com/templates/funny-trivia-quiz-14818/">Formester template</a> so the scoring happens for you.</div>
 </details>
 <details class="fmstr-cmp-ftq-faq__item">
 <summary>How do I make my own funny trivia quiz with AI?</summary>
-<div class="fmstr-cmp-ftq-faq__answer">Open the <a href="https://formester.com/ai-quiz-maker/">AI Quiz Maker</a>, paste a topic or upload a PDF, and the model drafts the questions. Review, edit, share. The <a href="https://formester.com/blog/best-ai-quiz-generators/">best AI quiz generators</a> blog compares it to other tools.</div>
+<div class="fmstr-cmp-ftq-faq__answer">Open the <a href="https://formester.com/ai-quiz-maker/">AI Quiz Maker</a>, type a topic or upload a PDF, and the AI drafts the questions. Review, edit, share. The <a href="https://formester.com/blog/best-ai-quiz-generators/">best AI quiz generators</a> blog compares it to other tools.</div>
 </details>
 <details class="fmstr-cmp-ftq-faq__item">
 <summary>Can I run a trivia quiz across time zones?</summary>
-<div class="fmstr-cmp-ftq-faq__answer">Yes, with a hosted playable quiz. A static list doesn&rsquo;t work async because people fill it in private and the scores never come back to one place. A Formester link does: send it Monday morning, collect responses by Friday, share the leaderboard on the next all-hands.</div>
+<div class="fmstr-cmp-ftq-faq__answer">Yes, with a hosted playable quiz. A static list doesn&rsquo;t work async because people fill it in private and the scores never come back to one place. A Formester link does: send it Monday morning, collect responses by Friday, then sort them by score and name the winner at the next all-hands.</div>
 </details>
 <details class="fmstr-cmp-ftq-faq__item">
 <summary>What&rsquo;s the best length for a trivia round?</summary>
 <div class="fmstr-cmp-ftq-faq__answer">10 questions for a 5-minute round. 20 for a 10-minute round. Past 30 questions in one round, the laughs drop off.</div>
 </details>
 <details class="fmstr-cmp-ftq-faq__item">
-<summary>Can I embed a Formester trivia quiz inside Notion or Slack canvas?</summary>
-<div class="fmstr-cmp-ftq-faq__answer">Yes. The <a href="https://formester.com/features/embed-forms/">embed feature</a> ships an iframe or oEmbed snippet that Notion and most intranets render inline.</div>
+<summary>Can I embed a Formester trivia quiz inside Notion?</summary>
+<div class="fmstr-cmp-ftq-faq__answer">Yes. Paste the quiz link into a Notion /embed block and it shows inline. The <a href="https://formester.com/features/embed-forms/">embed feature</a> also gives you iframe and script snippets for websites and intranets.</div>
 </details>
 </div>
 </div>
@@ -645,7 +614,6 @@ transition: transform .15s ease, background-color .15s ease;
 <style>
 /* host-link-override */
 .fmstr-cmp-ftq-rel a { text-decoration: none !important; }
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 .fmstr-cmp-ftq-rel {
 --c-bg: #f4f4f7; --c-card: #ffffff;
 --c-fg-1: #101828; --c-fg-2: #475467; --c-fg-3: #697586;
@@ -697,12 +665,12 @@ text-decoration: none; color: inherit; transition: all .15s ease;
 </a>
 <a class="fmstr-cmp-ftq-rel__card" href="https://formester.com/ai-quiz-maker/">
 <div class="fmstr-cmp-ftq-rel__icon" aria-hidden="true">&#10024;</div>
-<div class="fmstr-cmp-ftq-rel__text"><h4>AI Quiz Maker</h4><small>Topic to quiz in 30s</small></div>
+<div class="fmstr-cmp-ftq-rel__text"><h4>AI Quiz Maker</h4><small>Topic or PDF to quiz</small></div>
 <span class="fmstr-cmp-ftq-rel__arrow" aria-hidden="true">&rarr;</span>
 </a>
 <a class="fmstr-cmp-ftq-rel__card" href="https://formester.com/features/quiz-maker-features/">
 <div class="fmstr-cmp-ftq-rel__icon" aria-hidden="true">&#9881;</div>
-<div class="fmstr-cmp-ftq-rel__text"><h4>Quiz Maker Features</h4><small>Scoring, branching, leaderboard</small></div>
+<div class="fmstr-cmp-ftq-rel__text"><h4>Quiz Maker Features</h4><small>Scoring, feedback, branching</small></div>
 <span class="fmstr-cmp-ftq-rel__arrow" aria-hidden="true">&rarr;</span>
 </a>
 <a class="fmstr-cmp-ftq-rel__card" href="https://formester.com/templates/general-knowledge-mcq-quiz-27608/">
