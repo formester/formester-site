@@ -85,7 +85,7 @@ publishedAt: "2026-08-20T05:13:46.933Z"
 <tbody>
 <tr><td>No cap on forms, responses or fields</td><td>720 templates against Jotform's 20,000</td></tr>
 <tr><td>AI generation from a prompt, a PDF or a question list</td><td>Conditional logic starts on Personal at $13/mo</td></tr>
-<tr><td>Payments and e-signature on the free plan</td><td>HIPAA only on Enterprise, with a signed BAA</td></tr>
+<tr><td>Payments and e-signature on the free plan</td><td>HIPAA compliance only on Enterprise</td></tr>
 <tr><td>Offline capture on every plan</td><td>14 G2 reviews, a small sample</td></tr>
 <tr><td>Live preview tracks every edit</td><td></td></tr>
 </tbody>

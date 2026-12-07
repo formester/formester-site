@@ -91,7 +91,7 @@ publishedAt: "2026-08-20T05:15:08.585Z"
 <tr><td>25 team members on Business at a flat $49/mo</td><td>No SSO, which many enterprises require</td></tr>
 <tr><td>No response cap on any plan</td><td>No granular role-based permissions</td></tr>
 <tr><td>Custom domain on Business</td><td>14 G2 reviews, a small sample</td></tr>
-<tr><td>Predictable cost as headcount grows</td><td>HIPAA only on Enterprise, with a signed BAA</td></tr>
+<tr><td>Predictable cost as headcount grows</td><td>HIPAA compliance only on Enterprise</td></tr>
 <tr><td>E-signature and payments included</td><td></td></tr>
 </tbody>
 </table>

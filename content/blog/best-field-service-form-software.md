@@ -336,7 +336,7 @@ min-width: 145px;
 </ul>
 <div class="fmstr-cmp-bfs-body__proscons">
 <div class="fmstr-cmp-bfs-body__pros"><strong>Pros</strong>No per-user pricing. Single tool for online + offline + payments. AI form generator. Honest free tier.</div>
-<div class="fmstr-cmp-bfs-body__cons"><strong>Cons</strong>Web-based, not a native mobile app. No native dispatch (use Zapier). HIPAA only on Enterprise, with a signed BAA.</div>
+<div class="fmstr-cmp-bfs-body__cons"><strong>Cons</strong>Web-based, not a native mobile app. No native dispatch (use Zapier). HIPAA compliance only on Enterprise.</div>
 </div>
 <a class="fmstr-cmp-bfs-body__cta" href="https://app.formester.com/users/sign_up">Try Formester free →</a>
 </article>

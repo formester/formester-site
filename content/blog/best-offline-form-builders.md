@@ -559,7 +559,7 @@ Web-first, no per-device limits. Single tool for online + offline. AI + offline 
 </div>
 <div class="fmstr-cmp-bof-body__cons">
 <strong>Cons</strong>
-Not a native mobile app (browser-cached). HIPAA only on Enterprise, with a signed BAA.
+Not a native mobile app (browser-cached). HIPAA compliance only on Enterprise.
 </div>
 </div>
 

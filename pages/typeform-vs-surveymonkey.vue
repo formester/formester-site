@@ -693,7 +693,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvs-glance__note-inline">(Enterprise plan, with a BAA)</span>
+                      <span class="fmstr-cmp-tvs-glance__note-inline">(Enterprise plan)</span>
                     </td>
                     <td data-label="SurveyMonkey" class="fmstr-cmp-tvs-glance__cell">
                       <svg
@@ -2320,7 +2320,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvs-paid__note-inline">(Enterprise plan, with a BAA)</span>
+                      <span class="fmstr-cmp-tvs-paid__note-inline">(Enterprise plan)</span>
                     </td>
                     <td data-label="SurveyMonkey" class="fmstr-cmp-tvs-paid__cell">
                       <svg

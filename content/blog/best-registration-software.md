@@ -50,7 +50,7 @@ publishedAt: "2026-08-20T05:15:31.132Z"
 <table>
 <thead><tr><th>Tool</th><th>Free plan</th><th>First paid plan (monthly)</th><th>Payments on free?</th><th>HIPAA</th><th>G2 rating</th></tr></thead>
 <tbody>
-<tr><td>Formester</td><td>Unlimited forms and responses</td><td>$13/mo</td><td>Yes</td><td>Enterprise, with a BAA</td><td>4.7/5 (14)</td></tr>
+<tr><td>Formester</td><td>Unlimited forms and responses</td><td>$13/mo</td><td>Yes</td><td>Enterprise plan</td><td>4.7/5 (14)</td></tr>
 <tr><td>Jotform</td><td>5 forms, 100 submissions/mo</td><td>$39/mo</td><td>Yes</td><td>Gold, $129/mo</td><td>4.7/5 (5,426)</td></tr>
 <tr><td>Cognito Forms</td><td>100 entries/mo</td><td>$24/mo</td><td>Yes</td><td>Enterprise, $174/mo</td><td>4.6/5 (133)</td></tr>
 <tr><td>Fillout</td><td>1,000 responses/mo</td><td>$19/mo</td><td>No</td><td>No</td><td>4.6/5 (30)</td></tr>
@@ -90,7 +90,7 @@ publishedAt: "2026-08-20T05:15:31.132Z"
 <table>
 <thead><tr><th>Strengths</th><th>Weaknesses</th></tr></thead>
 <tbody>
-<tr><td>No cap on registrations at any tier</td><td>HIPAA only on Enterprise, with a signed BAA</td></tr>
+<tr><td>No cap on registrations at any tier</td><td>HIPAA compliance only on Enterprise</td></tr>
 <tr><td>Payments on the free plan through Stripe and PayPal</td><td>Conditional logic starts on Personal at $13/mo</td></tr>
 <tr><td>Offline capture for on-site registration</td><td>No native capacity or waitlist control</td></tr>
 <tr><td>AI generation from a prompt or a PDF</td><td>14 G2 reviews, a small sample</td></tr>

@@ -422,7 +422,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-wuf-glance__note-inline">(Enterprise plan, with a BAA)</span>
+                      <span class="fmstr-cmp-wuf-glance__note-inline">(Enterprise plan)</span>
                     </td>
                     <td data-label="Wufoo" class="fmstr-cmp-wuf-glance__cell">
                       <svg

@@ -85,7 +85,7 @@ publishedAt: "2026-08-20T05:15:18.080Z"
 <table>
 <thead><tr><th>Strengths</th><th>Weaknesses</th></tr></thead>
 <tbody>
-<tr><td>Unlimited forms and responses on the free plan</td><td>HIPAA and a BAA only on Enterprise</td></tr>
+<tr><td>Unlimited forms and responses on the free plan</td><td>HIPAA compliance only on Enterprise</td></tr>
 <tr><td>E-signature and payments included free</td><td>No matter management or conflict checking</td></tr>
 <tr><td>25 people on Business for a flat $49/mo</td><td>No legal-specific templates</td></tr>
 <tr><td>Custom domain on Business</td><td>14 G2 reviews, a small sample</td></tr>

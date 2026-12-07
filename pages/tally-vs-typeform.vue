@@ -648,7 +648,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvt-glance__note-inline">(Enterprise plan, with a BAA)</span>
+                      <span class="fmstr-cmp-tvt-glance__note-inline">(Enterprise plan)</span>
                     </td>
                     <td data-label="Tally" class="fmstr-cmp-tvt-glance__cell">
                       <svg

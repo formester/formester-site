@@ -89,7 +89,7 @@ publishedAt: "2026-08-20T05:15:21.723Z"
 <tbody>
 <tr><td>No response cap on any plan</td><td>Not built for CX programmes or NPS tracking</td></tr>
 <tr><td>AI generation from a prompt or a PDF</td><td>Conditional logic starts on Personal at $13/mo</td></tr>
-<tr><td>Payments and e-signature on the free plan</td><td>No SOC 2 or ISO 27001 certification yet. HIPAA only on Enterprise, with a signed BAA</td></tr>
+<tr><td>Payments and e-signature on the free plan</td><td>No SOC 2 or ISO 27001 certification yet. HIPAA compliance only on Enterprise</td></tr>
 <tr><td>Offline capture for field research</td><td>14 G2 reviews, a small sample</td></tr>
 <tr><td>Business covers 25 seats at $49/mo</td><td></td></tr>
 </tbody>

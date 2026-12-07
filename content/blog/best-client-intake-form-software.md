@@ -89,7 +89,7 @@ publishedAt: "2026-08-20T05:15:01.954Z"
 <tr><td>Unlimited forms and responses on the free plan</td><td>No built-in CRM or project management</td></tr>
 <tr><td>E-signature and payments on the free plan</td><td>No invoicing or contract workflow</td></tr>
 <tr><td>Conditional logic from $13 a month</td><td>14 G2 reviews, a small sample</td></tr>
-<tr><td>Offline capture for in-person intake</td><td>HIPAA only on Enterprise, with a signed BAA</td></tr>
+<tr><td>Offline capture for in-person intake</td><td>HIPAA compliance only on Enterprise</td></tr>
 <tr><td>AI generates an intake form from a PDF</td><td></td></tr>
 </tbody>
 </table>

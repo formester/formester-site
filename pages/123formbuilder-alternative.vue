@@ -469,7 +469,7 @@
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
                       <span class="fmstr-cmp-fb-glance__note-inline"
-                        >HIPAA with a BAA on Enterprise; no SOC 2 or ISO 27001 yet</span
+                        >HIPAA on Enterprise; no SOC 2 or ISO 27001 yet</span
                       >
                     </td>
                     <td data-label="123FormBuilder" class="fmstr-cmp-fb-glance__cell">

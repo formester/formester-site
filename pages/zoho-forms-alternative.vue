@@ -203,7 +203,7 @@
                     <tr>
                       <td class="fmstr-cmp-zoh-glance__attr">HIPAA / SOC 2 / ISO 27001</td>
                       <td class="fmstr-cmp-zoh-glance__cell fmstr-cmp-zoh-glance__cell--formester">
-                        HIPAA with a BAA on Enterprise; SOC 2 and ISO 27001 not yet
+                        HIPAA on Enterprise; SOC 2 and ISO 27001 not yet
                       </td>
                       <td class="fmstr-cmp-zoh-glance__cell">
                         HIPAA on Premium only ($90/mo yearly); SOC 2 Type II and ISO 27001 across Zoho cloud
@@ -347,7 +347,7 @@
                     <tr>
                       <td class="fmstr-cmp-zoh-free__attr">HIPAA / SOC 2 / ISO 27001</td>
                       <td class="fmstr-cmp-zoh-free__cell--formester">
-                        None on Free (HIPAA with a BAA is Enterprise only); SOC 2 and ISO 27001 not yet
+                        None on Free (HIPAA is Enterprise only); SOC 2 and ISO 27001 not yet
                       </td>
                       <td>None on Free (HIPAA is Premium only, $90/mo yearly); Zoho cloud holds SOC 2 and ISO 27001</td>
                     </tr>
@@ -602,7 +602,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-paid__attr">HIPAA</td>
-                      <td class="fmstr-cmp-zoh-paid__cell--formester">Enterprise plan, with a BAA</td>
+                      <td class="fmstr-cmp-zoh-paid__cell--formester">Enterprise plan</td>
                       <td>Premium only ($90/mo yearly); not on Free, Basic, Standard, or Professional</td>
                     </tr>
                     <tr>

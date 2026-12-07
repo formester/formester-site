@@ -471,7 +471,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-cfa-glance__note-inline">Enterprise plan, BAA available</span>
+                      <span class="fmstr-cmp-cfa-glance__note-inline">Enterprise plan</span>
                     </td>
                     <td data-label="Cognito Forms" class="fmstr-cmp-cfa-glance__cell">
                       <svg
@@ -487,7 +487,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-cfa-glance__note-inline">Enterprise plan, BAA available</span>
+                      <span class="fmstr-cmp-cfa-glance__note-inline">Enterprise plan</span>
                     </td>
                   </tr>
                 </tbody>

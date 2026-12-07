@@ -573,7 +573,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">HIPAA</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Enterprise plan, with a BAA</td>
+                      <td class="fmstr-cmp-jot-paid__cell--formester">Enterprise plan</td>
                       <td>Yes on Gold ($99/mo annual) and Enterprise; BAA available</td>
                     </tr>
                     <tr>

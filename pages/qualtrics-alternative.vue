@@ -471,7 +471,7 @@
                         <line x1="6" y1="6" x2="18" y2="18"></line>
                       </svg>
                       <span class="fmstr-cmp-qua-glance__note-inline"
-                        >(HIPAA with a BAA on Enterprise; no SOC 2 or ISO 27001 yet)</span
+                        >(HIPAA on Enterprise; no SOC 2 or ISO 27001 yet)</span
                       >
                     </td>
                     <td data-label="Qualtrics" class="fmstr-cmp-qua-glance__cell">

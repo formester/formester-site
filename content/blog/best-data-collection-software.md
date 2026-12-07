@@ -86,7 +86,7 @@ publishedAt: "2026-08-20T05:12:41.524Z"
 <tbody>
 <tr><td>Unlimited forms and responses on the free plan</td><td>720 templates against Jotform's 20,000</td></tr>
 <tr><td>Offline capture that syncs when you reconnect</td><td>14 G2 reviews, a small sample to judge by</td></tr>
-<tr><td>AI generation from a prompt, a PDF, or a question list</td><td>HIPAA only on Enterprise, with a signed BAA</td></tr>
+<tr><td>AI generation from a prompt, a PDF, or a question list</td><td>HIPAA compliance only on Enterprise</td></tr>
 <tr><td>Payments on the free plan</td><td></td></tr>
 <tr><td>E-signature included</td><td></td></tr>
 </tbody>
