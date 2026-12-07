@@ -451,7 +451,7 @@ color: var(--c-fg-1);
 
 <li class="fmstr-cmp-tmpl-steps__item">
 <h3 class="fmstr-cmp-tmpl-steps__title"><span class="fmstr-cmp-tmpl-steps__num" aria-hidden="true">1</span>Pick a template that matches your business</h3>
-<p class="fmstr-cmp-tmpl-steps__body">Open the order forms category. Browse the <a href="https://formester.com/templates/cake-order-form-2904/">cake order form</a>, <a href="https://formester.com/templates/tshirt-order-form-2901/">t-shirt order form</a>, <a href="https://formester.com/templates/bakery-order-form-33214/">bakery order form</a>, <a href="https://formester.com/templates/product-order-form-33229/">product order form</a>, <a href="https://formester.com/templates/purchase-order-form-template-2773/">purchase order form</a>, <a href="https://formester.com/templates/catering-order-form-12964/">catering order form</a>, or <a href="https://formester.com/templates/work-order-form-32856/">work order form</a>.</p>
+<p class="fmstr-cmp-tmpl-steps__body">Open the order forms category. Browse the <a href="https://formester.com/templates/cake-order-form-2904/">cake order form</a>, <a href="https://formester.com/templates/t-shirt-order-form/">t-shirt order form</a>, <a href="https://formester.com/templates/bakery-order-form-33214/">bakery order form</a>, <a href="https://formester.com/templates/product-order-form-33229/">product order form</a>, <a href="https://formester.com/templates/purchase-order-form/">purchase order form</a>, <a href="https://formester.com/templates/catering-order-form-12964/">catering order form</a>, or <a href="https://formester.com/templates/work-order-form/">work order form</a>.</p>
 </li>
 
 <li class="fmstr-cmp-tmpl-steps__item">

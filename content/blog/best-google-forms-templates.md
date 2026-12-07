@@ -103,7 +103,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Partial submissions capture candidates who abandon halfway</li>
 <li>A <a href="/workflow-templates/job-application-review/">job application review workflow</a>, with its own application form, sends each applicant to the recruiter to shortlist or reject</li>
 </ul>
-<p><a class="btn" href="https://formester.com/templates/job-application-form-699/">Try this template for free</a></p>
+<p><a class="btn" href="https://formester.com/templates/job-application-form/">Try this template for free</a></p>
 </div>
 
 <h4 id="time-off-request">Time Off Request</h4>
@@ -119,7 +119,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>Submissions can be starred and filtered, so open requests stay visible</li>
 <li>A <a href="/workflow-templates/leave-request-approval/">leave approval workflow</a>, with its own request form, sends each request to the manager and emails the decision back</li>
 </ul>
-<p><a class="btn" href="https://formester.com/templates/time-off-request-form-2780/">Try this template for free</a></p>
+<p><a class="btn" href="https://formester.com/templates/time-off-request-form/">Try this template for free</a></p>
 </div>
 
 <h4 id="work-request">Work Request</h4>

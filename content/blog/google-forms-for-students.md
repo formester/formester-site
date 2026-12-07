@@ -220,7 +220,7 @@ publishedAt: "2026-09-10T00:00:00.000Z"
 <li>Photo and trip consent (Checkboxes)</li>
 </ul>
 
-<p>Formester's <a href="/templates/student-enrollment-form-21918/">student enrollment form template</a> has these fields ready to edit.</p>
+<p>Formester's <a href="/templates/school-enrollment-form/">student enrollment form template</a> has these fields ready to edit.</p>
 
 <h3>Student check-in form</h3>
 

@@ -462,8 +462,8 @@ border-radius: 6px;
 <p class="fmstr-cmp-oaf-steps__sub">Route A: Start from a template</p>
 <p class="fmstr-cmp-oaf-steps__body">Fastest path. Open a category-specific template, tweak the fields, ship it. Best when you're recreating a standard form and don't want to rebuild from zero.</p>
 <ul class="fmstr-cmp-oaf-steps__list-bul">
-<li><a href="https://formester.com/templates/job-application-form-699/">Job Application Form</a></li>
-<li><a href="https://formester.com/templates/scholarship-application-form-2581/">Scholarship Application Form</a></li>
+<li><a href="https://formester.com/templates/job-application-form/">Job Application Form</a></li>
+<li><a href="https://formester.com/templates/scholarship-application-form/">Scholarship Application Form</a></li>
 <li><a href="https://formester.com/templates/college-application-form-25153/">College Application Form</a></li>
 <li><a href="https://formester.com/templates/admission-form-template-7239/">Admission Form Template</a></li>
 <li><a href="https://formester.com/templates/volunteer-application-form-12969/">Volunteer Application Form</a></li>
@@ -583,14 +583,14 @@ display: inline-flex; align-items: center; gap: 6px;
 </div>
 <div class="fmstr-cmp-oaf-tmpl__grid">
 
-<a class="fmstr-cmp-oaf-tmpl__card" href="https://formester.com/templates/job-application-form-699/">
+<a class="fmstr-cmp-oaf-tmpl__card" href="https://formester.com/templates/job-application-form/">
 <span class="fmstr-cmp-oaf-tmpl__chip">Hiring</span>
 <h3 class="fmstr-cmp-oaf-tmpl__title">Job Application Form</h3>
 <p class="fmstr-cmp-oaf-tmpl__body">General roles. Identity, eligibility, resume upload, short-answer fit questions.</p>
 <span class="fmstr-cmp-oaf-tmpl__arrow">Use template</span>
 </a>
 
-<a class="fmstr-cmp-oaf-tmpl__card" href="https://formester.com/templates/scholarship-application-form-2581/">
+<a class="fmstr-cmp-oaf-tmpl__card" href="https://formester.com/templates/scholarship-application-form/">
 <span class="fmstr-cmp-oaf-tmpl__chip">Education</span>
 <h3 class="fmstr-cmp-oaf-tmpl__title">Scholarship Application Form</h3>
 <p class="fmstr-cmp-oaf-tmpl__body">Academic awards. Transcripts, proof of enrollment, essay prompts.</p>

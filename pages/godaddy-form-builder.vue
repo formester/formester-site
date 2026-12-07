@@ -471,7 +471,7 @@
                 <p class="fmstr-cmp-gfb-tpl__copy">Star ratings, NPS, open comments.</p>
                 <span class="fmstr-cmp-gfb-tpl__cta">Use this template →</span></a
               >
-              <a href="https://formester.com/templates/service-request-form-23805/" class="fmstr-cmp-gfb-tpl__card"
+              <a href="https://formester.com/templates/service-request-form/" class="fmstr-cmp-gfb-tpl__card"
                 ><span class="fmstr-cmp-gfb-tpl__emoji">🔧</span>
                 <h3 class="fmstr-cmp-gfb-tpl__title">Service Request</h3>
                 <p class="fmstr-cmp-gfb-tpl__copy">Quote intake with file upload and conditional fields.</p>

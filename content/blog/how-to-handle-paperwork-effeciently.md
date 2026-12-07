@@ -141,4 +141,4 @@ Having clear processes for how you manage your documents, where you store them, 
 
 Don’t wait until you’ve grown and need the systems, though. Implement them early so that by the time you really need them, they’re more like second nature than a foreign concept to the whole team. 
 
-Need help with some of that paperwork? Take a look at our **[client onboarding forms](/use-case/client-onboarding/)** and **[new hire paperwork forms](/templates/new-hire-paperwork-2778/)** to help you start off on the right foot.
+Need help with some of that paperwork? Take a look at our **[client onboarding forms](/use-case/client-onboarding/)** and **[new hire paperwork forms](/templates/new-hire-paperwork/)** to help you start off on the right foot.

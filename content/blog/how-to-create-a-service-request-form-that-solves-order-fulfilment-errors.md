@@ -32,7 +32,7 @@ In this guide, you will learn what a service request form is, what to include in
 
 ## What Is a Service Request Form
 
-A **[service request form](/templates/service-request-form-23805/)** is a structured online form that customers or internal teams use to request help, changes, or actions related to an order. Instead of free text emails or chat messages, the form asks specific questions and captures all required information upfront.
+A **[service request form](/templates/service-request-form/)** is a structured online form that customers or internal teams use to request help, changes, or actions related to an order. Instead of free text emails or chat messages, the form asks specific questions and captures all required information upfront.
 
 In an e commerce business, service request forms are commonly used for order modifications, delivery changes, refund or replacement requests, customization instructions, bulk orders, and internal fulfillment tasks.
 
@@ -78,7 +78,7 @@ When all requests follow the same format, your fulfillment process becomes predi
 
 ### How to Build a Service Request Form Using Formester
 
-- Create a new form in Formester. Start with the **[AI form generator](/ai-form-generator/)** or choose a **[service request template](/templates/service-request-form-23805/)** so you do not build everything from scratch.
+- Create a new form in Formester. Start with the **[AI form generator](/ai-form-generator/)** or choose a **[service request template](/templates/service-request-form/)** so you do not build everything from scratch.
 
 - Add basic requester fields like name, email, and phone number. Mark these as required so you always know who raised the request.
 

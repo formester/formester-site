@@ -22,7 +22,7 @@ publishedAt: "2026-01-05T03:09:08.575Z"
 
 **There is a much better way!**
 
-You can overcome this issue with **[smart online liability waiver forms](/templates/liability-waiver-form-25284/)**. Online forms can replace this entire process and save you hours every week. With **[Formester](/)**, you can collect legally binding digital waivers without printing or scanning anything.
+You can overcome this issue with **[smart online liability waiver forms](/templates/liability-waiver-form/)**. Online forms can replace this entire process and save you hours every week. With **[Formester](/)**, you can collect legally binding digital waivers without printing or scanning anything.
 
 In this guide, you will learn how to collect liability waivers online using simple steps. You will also see how features like **[e- signatures](/features/electronic-signature/)**, instant follow ups, and easy sharing make your work faster and cleaner.
 
