@@ -29,20 +29,47 @@
     </div>
 
     <div class="category-list" :class="{ 'd-none': !showCategories && isMobile }">
-      <div v-for="group in groupedCategories" :key="group.kind" class="category-group">
-        <h2 class="by-category-label">{{ group.label }}</h2>
+      <div v-if="showMainList" class="category-group">
+        <h2 class="by-category-label">Popular categories</h2>
         <NuxtLink
-          v-for="category in group.items"
+          v-for="category in mainCategories"
           :key="category.id"
           :to="`${basePath}/categories/${category.slug}/`"
         >
-          <!-- The count sits outside the h3 so the heading text is the name alone, not "Approvals7". -->
           <div class="category" :class="{ active: activeCategory?.slug === category.slug }">
             <LucideIcon :name="category.icon" :size="17" class="category__icon" />
             <h3 class="category__name">{{ category.name }}</h3>
             <span v-if="category.templateCount" class="category__count">{{ category.templateCount }}</span>
           </div>
         </NuxtLink>
+        <button
+          type="button"
+          class="category-toggle"
+          :aria-expanded="showAll"
+          aria-controls="all-categories"
+          @click="showAll = !showAll"
+        >
+          {{ showAll ? 'Show fewer categories' : 'Show all categories' }}
+        </button>
+      </div>
+
+      <!-- v-show, not v-if: the collapsed links stay in the HTML so every category page keeps its internal links. -->
+      <div id="all-categories" v-show="!showMainList || showAll">
+        <div v-for="group in groupedCategories" :key="group.kind" class="category-group">
+          <h2 class="by-category-label">{{ group.label }}</h2>
+          <NuxtLink
+            v-for="category in group.items"
+            :key="category.id"
+            :to="`${basePath}/categories/${category.slug}/`"
+          >
+            <!-- The count sits outside the h3 so the heading text is the name alone, not "Approvals7". -->
+            <div class="category" :class="{ active: activeCategory?.slug === category.slug }">
+              <LucideIcon :name="category.icon" :size="17" class="category__icon" />
+              <h3 class="category__name">{{ category.name }}</h3>
+              <span v-if="category.templateCount" class="category__count">{{ category.templateCount }}</span>
+            </div>
+          </NuxtLink>
+        </div>
       </div>
       <p v-if="!groupedCategories.length" class="category-empty">No categories found</p>
     </div>
@@ -68,11 +95,35 @@ const props = defineProps({
   // The listing's root path without a trailing slash; category pages live under <basePath>/categories/.
   basePath: { type: String, default: '/templates' },
   allLabel: { type: String, default: 'All Templates' },
+  // Slugs listed first, with the rest behind "Show all categories"; empty shows every group open.
+  mainSlugs: { type: Array, default: () => [] },
 })
 
 const showCategories = ref(true)
 const isMobile = ref(false)
 const search = ref('')
+const showAll = ref(false)
+
+const byName = (a, b) => (a.name || '').localeCompare(b.name || '')
+
+const mainCategories = computed(() =>
+  Object.values(props.templateCategories || {})
+    .flat()
+    .filter((c) => props.mainSlugs.includes(c.slug))
+    .sort(byName),
+)
+
+// A search looks through every category, so the short list steps aside while one is typed.
+const showMainList = computed(() => mainCategories.value.length > 0 && !search.value.trim())
+
+// On a category outside the short list, open the full list so the current category stays visible.
+watch(
+  () => props.activeCategory?.slug,
+  (slug) => {
+    if (slug && !props.mainSlugs.includes(slug)) showAll.value = true
+  },
+  { immediate: true },
+)
 
 // Grouped by kind (purpose → feature → department → industry → pdf), each an
 // alphabetically-sorted list, filtered by the search box; empty kinds dropped.
@@ -82,7 +133,7 @@ const groupedCategories = computed(() => {
   return KIND_ORDER.map((kind) => {
     let items = src[kind] || []
     if (term) items = items.filter((c) => c.name?.toLowerCase().includes(term))
-    items = [...items].sort((a, b) => (a.name || '').localeCompare(b.name || ''))
+    items = [...items].sort(byName)
     return { kind, label: KIND_LABELS[kind], items }
   }).filter((g) => g.items.length)
 })
@@ -185,6 +236,20 @@ onBeforeUnmount(() => {
   color: #667085;
 }
 .category.active .category__icon {
+  color: #53389e;
+}
+.category-toggle {
+  display: block;
+  margin-top: 4px;
+  padding: 8px 10px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--clr-primary, #7f56d9);
+}
+.category-toggle:hover {
   color: #53389e;
 }
 .category-empty {

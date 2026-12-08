@@ -231,7 +231,11 @@
         </section>
       </div>
       <div class="left-sidebar">
-        <TemplateCategories :activeCategory="activeCategory" :templateCategories="templateCategories" />
+        <TemplateCategories
+          :activeCategory="activeCategory"
+          :templateCategories="templateCategories"
+          :mainSlugs="mainCategorySlugs"
+        />
       </div>
     </div>
     <TemplatePreviewModal :is-open="!!previewUrl" :survey-url="previewUrl || ''" @close="closePreview" />
@@ -244,6 +248,7 @@ import TemplateGrid from '@/components/template/TemplateGrid.vue'
 import TemplateSearch from '@/components/template/TemplateSearch.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import TemplatePreviewModal from '@/components/v2/template/TemplatePreviewModal.vue'
+import { MAIN_TEMPLATE_CATEGORY_SLUGS } from '@/constants/main-template-categories.js'
 
 export default {
   components: { TemplateCategories, TemplateGrid, TemplateSearch, FaqSection, TemplatePreviewModal },
@@ -268,6 +273,7 @@ export default {
       isClient: false,
       activeFilter: null,
       previewUrl: null,
+      mainCategorySlugs: MAIN_TEMPLATE_CATEGORY_SLUGS,
     }
   },
   mounted() {
