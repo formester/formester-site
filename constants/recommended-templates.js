@@ -1,31 +1,6 @@
 // Consolidated from 25 files previously under constants/recommended-templates/ via scripts/consolidate-json-dir-to-js.mjs. Edit items directly in this array.
 export const recommendedTemplates = [
   {
-    "specificTemplate": "banquet-rsvp-form-21590",
-    "description": "",
-    "hideDefaultRecommended": false,
-    "title": [],
-    "content": [],
-    "recommendedTemplates": [
-      {
-        "id": 2032,
-        "text": "party-rsvp-form"
-      },
-      {
-        "id": 2033,
-        "text": "event-signup-form-27614"
-      },
-      {
-        "id": 2034,
-        "text": "guest-list-form-1910"
-      },
-      {
-        "id": 2036,
-        "text": "rsvp-form-21586"
-      }
-    ]
-  },
-  {
     "specificTemplate": "benefits-enrollment-form-2781",
     "description": "",
     "hideDefaultRecommended": false,
@@ -331,7 +306,7 @@ export const recommendedTemplates = [
       },
       {
         "id": 2017,
-        "text": "banquet-rsvp-form-21590"
+        "text": "event-rsvp-form-21588"
       },
       {
         "id": 2018,
@@ -517,7 +492,7 @@ export const recommendedTemplates = [
     "recommendedTemplates": [
       {
         "id": 2010,
-        "text": "banquet-rsvp-form-21590"
+        "text": "event-rsvp-form-21588"
       },
       {
         "id": 2011,
