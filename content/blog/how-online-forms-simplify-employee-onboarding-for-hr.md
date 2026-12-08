@@ -41,7 +41,7 @@ With online forms, you can actively control the onboarding process, from collect
 
 There are various types of onboarding forms that address specific onboarding needs. Some of them are:
 
-* **Employee Onboarding Forms**: Tailored for the [induction of new hires](/templates/new-hire-paperwork-2778/), these forms collect essential employee information, such as personal details, tax forms, and emergency contacts.
+* **Employee Onboarding Forms**: Tailored for the [induction of new hires](/templates/new-hire-paperwork/), these forms collect essential employee information, such as personal details, tax forms, and emergency contacts.
 * **Client Onboarding Forms**: Imperative for businesses working with clients, [these forms gather client-specific information](/blog/create-impressive-intake-form/), project details, and contractual agreements to initiate the onboarding process.
 * **IT Onboarding Forms**: Designed to ease the integration of new employees into an organization's tech environment, IT onboarding forms help in setting up accounts, access permissions, and equipment provisioning.
 * **Vendor Onboarding Forms**: These forms simplify the process of engaging new vendors or suppliers and gathering necessary data for procurement, contracts, and compliance.

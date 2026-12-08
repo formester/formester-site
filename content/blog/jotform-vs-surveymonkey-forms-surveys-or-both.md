@@ -373,7 +373,7 @@ Jotform is effective for creating contact forms and [lead generation forms](/tem
 
 #### 4. Job Application Forms
 
-Jotform provides a user-friendly solution for creating [job application forms](/templates/job-application-form-699/), simplifying the hiring process and collecting applicant information efficiently.
+Jotform provides a user-friendly solution for creating [job application forms](/templates/job-application-form/), simplifying the hiring process and collecting applicant information efficiently.
 
 #### 5. Order and Payment Forms
 

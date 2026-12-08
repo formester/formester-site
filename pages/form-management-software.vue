@@ -1074,7 +1074,7 @@
                 <p class="fmstr-cmp-fmg-more-tools__desc">Type a prompt, get a form in 30 seconds.</p></a
               ><a
                 class="fmstr-cmp-fmg-more-tools__card"
-                href="https://formester.com/templates/job-application-form-2450/"
+                href="https://formester.com/templates/job-application-form/"
                 ><span class="fmstr-cmp-fmg-more-tools__icon" aria-hidden="true"
                   ><svg
                     width="20"
