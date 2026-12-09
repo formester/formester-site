@@ -361,7 +361,7 @@ const useCaseCards = [
     tagColor: 'amber',
     title: 'Events, gyms and studios',
     body: 'Have every participant sign the waiver online before they arrive, so check-in stays short.',
-    link: '/templates/categories/liability-release/',
+    link: '/templates/categories/releases-waivers/',
     linkText: 'Liability release templates',
   },
   {
