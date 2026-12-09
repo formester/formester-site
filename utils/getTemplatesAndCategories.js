@@ -6,6 +6,37 @@ import { adaptTemplateToV2 } from './adaptTemplateToV2.js'
 let cachePromise = null
 let categorieRoutesPromise = null
 
+const FALLBACK_RELATED_COUNT = 3
+
+/** Stable pseudo-random order, so ties don't always pick the alphabetically first templates. */
+const tieBreak = (text) => [...text].reduce((hash, char) => (hash * 31 + char.charCodeAt(0)) >>> 0, 7)
+
+/** Gives templates with no hand-picked related templates a few from their main category, most shared categories first. */
+export function withFallbackRelated(templates) {
+  return templates.map((template) => {
+    if (template.relatedTemplates?.length || !template.category?.slug) return template
+
+    const ownCategories = new Set((template.categories || []).map((c) => c.slug))
+    const relatedTemplates = templates
+      .filter((other) => other.slug !== template.slug && other.categories?.some((c) => c.slug === template.category.slug))
+      .map((other) => ({ other, shared: other.categories.filter((c) => ownCategories.has(c.slug)).length }))
+      .sort(
+        (a, b) => b.shared - a.shared || tieBreak(template.slug + a.other.slug) - tieBreak(template.slug + b.other.slug)
+      )
+      .slice(0, FALLBACK_RELATED_COUNT)
+      .map(({ other: { id, slug, name, description, previewImageUrl, categories } }) => ({
+        id,
+        slug,
+        name,
+        description,
+        previewImageUrl,
+        categories,
+      }))
+
+    return { ...template, relatedTemplates }
+  })
+}
+
 async function _fetchTemplatesAndCategories(options = {}) {
   console.log('[getTemplatesAndCategories] Fetching all templates and categories...')
   const cacheBust = options.no_cache ? { no_cache: true } : {}
@@ -24,7 +55,7 @@ async function _fetchTemplatesAndCategories(options = {}) {
   const dummyDescription =
     'Check out this pre-designed template and start customising with just a single click. Personalise with your branding, incorporate electronic signatures for security and add multiple collaborators to make changes simultaneously. Use this template and start getting data driven actionable insights with robust analytics.'
 
-  templates = templates.map((template) =>
+  templates = withFallbackRelated(templates).map((template) =>
     adaptTemplateToV2({
       ...template,
       description: template.description || dummyDescription,
