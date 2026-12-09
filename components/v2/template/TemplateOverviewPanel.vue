@@ -11,7 +11,7 @@
         </ol>
       </template>
       <template v-if="aboutTemplate">
-        <h2 class="tmpl-detail__content-h2">About this template</h2>
+        <h2 class="tmpl-detail__content-h2">{{ heading }}</h2>
         <div class="tmpl-detail__about-html" v-html="aboutTemplate" />
       </template>
     </div>
@@ -53,6 +53,7 @@ import FTag from '@/components/UI/FTag.vue'
 
 const props = defineProps({
   aboutTemplate: { type: String, default: '' },
+  heading: { type: String, default: 'About this template' },
   updatedAt:     { type: String, default: null },
   categories:    { type: Array, default: () => [] },
   // Root of the category pages the chips link to, without a trailing slash.

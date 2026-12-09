@@ -71,7 +71,10 @@ function overviewHasContent(aboutTemplate) {
  * Builds a single tab entry for a given tab definition.
  * Returns null if the tab has no renderable content.
  */
-function buildTabEntry(tabDef, { aboutTemplate, faqs, rawHtmlBlocks, updatedAt, categories, relatedTemplates }) {
+function buildTabEntry(
+  tabDef,
+  { templateName, aboutTemplate, faqs, rawHtmlBlocks, updatedAt, categories, relatedTemplates },
+) {
   const { id, name } = tabDef
 
   // Closes over id, name, rawHtmlBlocks; only the varying parts are passed in.
@@ -87,8 +90,15 @@ function buildTabEntry(tabDef, { aboutTemplate, faqs, rawHtmlBlocks, updatedAt, 
       aboutTemplate,
       updatedAt,
       categories,
+      heading: templateName ? `${templateName} overview` : undefined,
     })
-  if (id === 'faq') return reserved(faqs?.length, 'macro-components.faqs', { faqList: faqs, badge: '', compact: true })
+  if (id === 'faq')
+    return reserved(faqs?.length, 'macro-components.faqs', {
+      faqList: faqs,
+      badge: '',
+      compact: true,
+      title: templateName ? `${templateName} FAQs` : undefined,
+    })
   if (id === 'related')
     return reserved(relatedTemplates?.length, 'macro-components.related-templates', { relatedTemplates })
 
@@ -98,13 +108,30 @@ function buildTabEntry(tabDef, { aboutTemplate, faqs, rawHtmlBlocks, updatedAt, 
 }
 
 function buildTabs(template) {
-  const { aboutTemplate, faqs, rawHtmlBlocks, tabs: rawTabs, updatedAt, categories, relatedTemplates } = template
+  const {
+    name: templateName,
+    aboutTemplate,
+    faqs,
+    rawHtmlBlocks,
+    tabs: rawTabs,
+    updatedAt,
+    categories,
+    relatedTemplates,
+  } = template
 
   if (!rawTabs?.length) return []
 
   return rawTabs
     .map((tabDef) =>
-      buildTabEntry(tabDef, { aboutTemplate, faqs, rawHtmlBlocks, updatedAt, categories, relatedTemplates }),
+      buildTabEntry(tabDef, {
+        templateName: templateName?.trim(),
+        aboutTemplate,
+        faqs,
+        rawHtmlBlocks,
+        updatedAt,
+        categories,
+        relatedTemplates,
+      }),
     )
     .filter(Boolean)
 }
