@@ -190,7 +190,7 @@ const formsTemplates = [
 
 const surveysTemplates = [
   { id: 1, title: 'Surveys',                    slug: '/templates/categories/survey-forms/' },
-  { id: 2, title: 'Questionnaire',              slug: '/templates/categories/questionnaire/' },
+  { id: 2, title: 'Questionnaire',              slug: '/templates/categories/survey-forms/' },
   { id: 3, title: 'New Product Survey',         slug: '/templates/new-product-survey-form-1919/' },
   { id: 4, title: 'Marketing Research Survey',  slug: '/templates/market-research-survey-701/' },
   { id: 5, title: 'Employee Engagement Survey', slug: '/templates/employee-engagement-survey-template-17645/' },

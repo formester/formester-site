@@ -413,7 +413,7 @@
                     <tr>
                       <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Start here</th>
                       <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
-                        <a href="https://formester.com/templates/categories/questionnaire/">Questionnaire templates</a>
+                        <a href="https://formester.com/templates/categories/survey-forms/">Questionnaire templates</a>
                       </td>
                       <td><a href="https://formester.com/ai-survey-generator/">AI Survey Generator</a></td>
                       <td><a href="/ai-form-generator/#ai-form-builder">AI Form Generator</a></td>
@@ -2274,7 +2274,7 @@ const c17_ctaValue = {
     },
     {
       id: 1223,
-      link: 'https://formester.com/templates/categories/questionnaire/',
+      link: 'https://formester.com/templates/categories/survey-forms/',
       text: 'See all questionnaire templates → ',
       type: 'Secondary',
       showArrow: null,

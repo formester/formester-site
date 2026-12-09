@@ -66,6 +66,6 @@ Online forms help new users adapt gradually to both technology and the onboardin
 
 Online forms are a powerful tool to simplify employee onboarding. They bring automation to the equation, reducing manual, time-consuming processes and freeing up valuable resources. By automating data collection and management, online forms allow HR teams to save up time and focus on more important tasks. 
 
-The availability of [ready-to-use templates](/templates/categories/human-resource/) and user-friendly form builders makes the process even more straightforward. These resources enable quick and easy form creation with pre-designed templates that help you get up to speed in no time. 
+The availability of [ready-to-use templates](/templates/categories/human-resources-hr/) and user-friendly form builders makes the process even more straightforward. These resources enable quick and easy form creation with pre-designed templates that help you get up to speed in no time. 
 
 Are you ready to streamline your onboarding process with online forms? [Sign up with Formester](https://app.formester.com/users/sign_up) and start creating forms with our [free plan today](/pricing/)!
