@@ -397,7 +397,7 @@ const c5_faqList = [
   {
     id: 2871,
     header: 'Does Formester meet our security and compliance standards? ',
-    body: 'Yes! Formester is GDPR compliant and uses secure storage methods to protect your data. We also provide Single Sign-On (SSO). This adds extra security and makes sure only authorized users can access your information.',
+    body: 'Yes! Formester is GDPR compliant and uses secure storage methods to protect your data. For HIPAA workloads, we sign a Business Associate Agreement (BAA) on the Enterprise plan. We also provide Single Sign-On (SSO). This adds extra security and makes sure only authorized users can access your information.',
     body_markdown: null,
     list: [],
   },

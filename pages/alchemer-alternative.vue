@@ -1329,7 +1329,10 @@
                 <ul class="fmstr-cmp-alch-when-wins__list">
                   <li>SOC 2 Type 2, ISO 27001, GDPR, CCPA, and FERPA</li>
                   <li>HIPAA support, arranged as a business associate agreement through a customer success manager</li>
-                  <li>Formester holds GDPR, UK GDPR, and CCPA, and is not SOC 2 or ISO 27001 certified</li>
+                  <li>
+                    Formester holds GDPR, UK GDPR, and CCPA and signs a BAA for HIPAA on Enterprise, but is not SOC 2 or
+                    ISO 27001 certified
+                  </li>
                 </ul>
                 <p class="fmstr-cmp-alch-when-wins__tradeoff">
                   Choose Alchemer when a compliance review gates the purchase

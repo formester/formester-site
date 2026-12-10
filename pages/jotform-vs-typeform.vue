@@ -1427,7 +1427,10 @@
                 <ul class="fmstr-cmp-jvt-when-wins__list">
                   <li>Typeform publishes SOC 2 Type II, ISO 27001, PCI DSS, and HIPAA in a live trust centre</li>
                   <li>Jotform reaches HIPAA far cheaper, on Gold at $99 a month billed annually</li>
-                  <li>Formester holds GDPR, UK GDPR, and CCPA, and is not SOC 2 or ISO 27001 certified</li>
+                  <li>
+                    Formester holds GDPR, UK GDPR, and CCPA and signs a BAA for HIPAA on Enterprise, but is not SOC 2 or
+                    ISO 27001 certified
+                  </li>
                 </ul>
                 <p class="fmstr-cmp-jvt-when-wins__tradeoff">
                   Choose Typeform for certificate breadth, Jotform for affordable HIPAA
