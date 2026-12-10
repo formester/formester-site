@@ -1347,7 +1347,10 @@
                 <ul class="fmstr-cmp-qua-when-wins__list">
                   <li>SOC 2, ISO 27001, HIPAA capability, and FedRAMP authorization</li>
                   <li>Panel management, advanced sampling, and StatsIQ analysis</li>
-                  <li>Formester holds GDPR, UK GDPR, and CCPA, and is not SOC 2 or ISO 27001 certified</li>
+                  <li>
+                    Formester holds GDPR, UK GDPR, and CCPA and signs a BAA for HIPAA on Enterprise, but is not SOC 2 or
+                    ISO 27001 certified
+                  </li>
                   <li>
                     Compensating controls in place: encryption in transit and at rest, annual third-party penetration
                     testing, enforced 2FA, and encrypted backups

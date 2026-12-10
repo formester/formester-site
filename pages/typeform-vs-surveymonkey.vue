@@ -2995,8 +2995,8 @@
                   </li>
                   <li>Enterprises with strict vendor security reviews often mandate SOC 2 or HIPAA before signing.</li>
                   <li>
-                    Honest tradeoff: if your buying process requires SOC 2 or HIPAA today, Typeform clears the bar.
-                    Formester is a fit when GDPR plus CCPA plus DPA-4.4 (no AI training) is enough.
+                    Honest tradeoff: if your buying process requires SOC 2 today, Typeform clears the bar. Formester
+                    signs a BAA for HIPAA on Enterprise and is GDPR and CCPA compliant, with DPA-4.4 (no AI training).
                   </li>
                 </ul>
               </article>
