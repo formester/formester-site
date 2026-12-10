@@ -319,9 +319,9 @@ const templateCards = [
   {
     tag: 'HR',
     tagColor: 'violet',
-    title: 'Background screening consent',
+    title: 'Background check authorization',
     body: 'Candidates give permission for a background check before you order one.',
-    link: '/templates/background-screening-consent-form-47460/',
+    link: '/templates/background-check-authorization-form-22780/',
     linkText: 'Use this template',
   },
   {
