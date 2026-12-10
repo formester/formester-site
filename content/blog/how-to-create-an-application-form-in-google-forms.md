@@ -79,7 +79,7 @@ publishedAt: "2026-09-08T00:00:00.000Z"
 
 <p>You do not have to build from scratch. The template gallery on the Google Forms home screen includes a <strong>Job Application</strong> template. Open it, then edit the questions, the description and the settings like any other form. It is free with a Google account, and the steps above still apply once you open it. We also keep a rundown of <a href="/blog/best-google-forms-templates/">the Google Forms templates worth using</a>.</p>
 
-<p>If you want a template where applicants can attach a CV without signing in to Google, copy the <a href="/templates/job-application-form-699/">Formester job application form template</a> and change the fields to fit your role.</p>
+<p>If you want a template where applicants can attach a CV without signing in to Google, copy the <a href="/templates/job-application-form/">Formester job application form template</a> and change the fields to fit your role.</p>
 
 <h3 id="docs-vs-forms">Google Docs vs Google Forms for an application form</h3>
 
@@ -241,7 +241,7 @@ publishedAt: "2026-09-08T00:00:00.000Z"
 <li><a href="/blog/how-create-form-sections-in-google-forms/">Add sections in Google Forms</a>, to split a long application across pages.</li>
 <li><a href="/blog/how-to-add-conditional-questions-in-google-forms/">Add conditional questions</a>, so the form adapts to the role.</li>
 <li><a href="/blog/how-to-save-google-forms-as-pdf/">Save a Google Form response as a PDF</a>, for the applications you need to file.</li>
-<li><a href="/templates/job-application-form-699/">Job application form template</a>, if you would rather start from something finished.</li>
+<li><a href="/templates/job-application-form/">Job application form template</a>, if you would rather start from something finished.</li>
 <li><a href="/blog/how-to-use-google-forms/">How to use Google Forms</a>, for the parts of the builder this page assumes.</li>
 </ul>
 

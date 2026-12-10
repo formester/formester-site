@@ -1,35 +1,6 @@
 // Consolidated from 25 files previously under constants/recommended-templates/ via scripts/consolidate-json-dir-to-js.mjs. Edit items directly in this array.
 export const recommendedTemplates = [
   {
-    "specificTemplate": "banquet-rsvp-form-21590",
-    "description": "",
-    "hideDefaultRecommended": false,
-    "title": [],
-    "content": [],
-    "recommendedTemplates": [
-      {
-        "id": 2032,
-        "text": "party-rsvp-form"
-      },
-      {
-        "id": 2033,
-        "text": "event-signup-form-27614"
-      },
-      {
-        "id": 2034,
-        "text": "guest-list-form-1910"
-      },
-      {
-        "id": 2036,
-        "text": "simple-rsvp-form-21589"
-      },
-      {
-        "id": 2037,
-        "text": "rsvp-form-21586"
-      }
-    ]
-  },
-  {
     "specificTemplate": "benefits-enrollment-form-2781",
     "description": "",
     "hideDefaultRecommended": false,
@@ -104,7 +75,7 @@ export const recommendedTemplates = [
     "recommendedTemplates": [
       {
         "id": 1909,
-        "text": "employee-writeup-form-43926"
+        "text": "employee-write-up-form-template"
       },
       {
         "id": 1910,
@@ -124,7 +95,7 @@ export const recommendedTemplates = [
       },
       {
         "id": 1914,
-        "text": "incident-report-form-2783"
+        "text": "incident-report-form"
       }
     ]
   },
@@ -137,7 +108,7 @@ export const recommendedTemplates = [
     "recommendedTemplates": [
       {
         "id": 1945,
-        "text": "job-application-form-699"
+        "text": "job-application-form"
       },
       {
         "id": 1946,
@@ -174,7 +145,7 @@ export const recommendedTemplates = [
       },
       {
         "id": 1899,
-        "text": "expense-reimbursement-form-25341"
+        "text": "expense-reimbursement-form"
       },
       {
         "id": 1900,
@@ -191,7 +162,7 @@ export const recommendedTemplates = [
     ]
   },
   {
-    "specificTemplate": "employee-engagement-survey-template-1661",
+    "specificTemplate": "employee-engagement-survey-template-17645",
     "description": "",
     "hideDefaultRecommended": false,
     "title": [],
@@ -232,7 +203,7 @@ export const recommendedTemplates = [
     "recommendedTemplates": [
       {
         "id": 1951,
-        "text": "employee-engagement-survey-template-1661"
+        "text": "employee-engagement-survey-template-17645"
       },
       {
         "id": 1952,
@@ -334,12 +305,8 @@ export const recommendedTemplates = [
         "text": "rsvp-form-21586"
       },
       {
-        "id": 2015,
-        "text": "simple-rsvp-form-21589"
-      },
-      {
         "id": 2017,
-        "text": "banquet-rsvp-form-21590"
+        "text": "event-rsvp-form-21588"
       },
       {
         "id": 2018,
@@ -376,7 +343,7 @@ export const recommendedTemplates = [
       },
       {
         "id": 1961,
-        "text": "expense-reimbursement-form-25341"
+        "text": "expense-reimbursement-form"
       },
       {
         "id": 1962,
@@ -385,7 +352,7 @@ export const recommendedTemplates = [
     ]
   },
   {
-    "specificTemplate": "incident-report-form-2783",
+    "specificTemplate": "incident-report-form",
     "description": "",
     "hideDefaultRecommended": false,
     "title": [],
@@ -405,7 +372,7 @@ export const recommendedTemplates = [
       },
       {
         "id": 1966,
-        "text": "employee-writeup-form-43926"
+        "text": "employee-write-up-form-template"
       },
       {
         "id": 1967,
@@ -418,7 +385,7 @@ export const recommendedTemplates = [
     ]
   },
   {
-    "specificTemplate": "job-application-form-699",
+    "specificTemplate": "job-application-form",
     "description": "",
     "hideDefaultRecommended": false,
     "title": [],
@@ -459,7 +426,7 @@ export const recommendedTemplates = [
     "recommendedTemplates": [
       {
         "id": 1927,
-        "text": "job-application-form-699"
+        "text": "job-application-form"
       },
       {
         "id": 1928,
@@ -496,7 +463,7 @@ export const recommendedTemplates = [
       },
       {
         "id": 1979,
-        "text": "simple-rsvp-form-21589"
+        "text": "rsvp-form-21586"
       },
       {
         "id": 1980,
@@ -524,12 +491,8 @@ export const recommendedTemplates = [
     "content": [],
     "recommendedTemplates": [
       {
-        "id": 2009,
-        "text": "simple-rsvp-form-21589"
-      },
-      {
         "id": 2010,
-        "text": "banquet-rsvp-form-21590"
+        "text": "event-rsvp-form-21588"
       },
       {
         "id": 2011,
@@ -542,35 +505,6 @@ export const recommendedTemplates = [
       {
         "id": 2013,
         "text": "party-rsvp-form"
-      }
-    ]
-  },
-  {
-    "specificTemplate": "simple-rsvp-form-21589",
-    "description": "",
-    "hideDefaultRecommended": false,
-    "title": [],
-    "content": [],
-    "recommendedTemplates": [
-      {
-        "id": 2026,
-        "text": "party-rsvp-form"
-      },
-      {
-        "id": 2027,
-        "text": "event-signup-form-27614"
-      },
-      {
-        "id": 2028,
-        "text": "guest-list-form-1910"
-      },
-      {
-        "id": 2029,
-        "text": "banquet-rsvp-form-21590"
-      },
-      {
-        "id": 2031,
-        "text": "rsvp-form-21586"
       }
     ]
   },
@@ -624,10 +558,6 @@ export const recommendedTemplates = [
       },
       {
         "id": 1999,
-        "text": "simple-rsvp-form-21589"
-      },
-      {
-        "id": 1998,
         "text": "rsvp-form-21586"
       },
       {
@@ -748,7 +678,7 @@ export const recommendedTemplates = [
     "recommendedTemplates": [
       {
         "id": 1934,
-        "text": "employee-engagement-survey-template-1661"
+        "text": "employee-engagement-survey-template-17645"
       },
       {
         "id": 1933,

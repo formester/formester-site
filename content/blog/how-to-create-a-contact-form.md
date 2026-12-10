@@ -209,7 +209,7 @@ publishedAt: "2026-07-13T05:32:06.000Z"
 <li><a href="https://formester.com/templates/client-consultation-form-1866/">Freelancer project brief</a></li>
 <li><a href="https://formester.com/templates/real-estate-buyer-intake-form-12262/">Real estate inquiry</a></li>
 <li><a href="https://formester.com/templates/event-rsvp-form-21588/">Event RSVP</a></li>
-<li><a href="https://formester.com/templates/complaint-form-1895/">Bug report form</a></li>
+<li><a href="https://formester.com/templates/complaint-form/">Bug report form</a></li>
 </ul>
 
 <p>Every template ships on the free plan. Edit the fields, connect your email, and publish.</p>

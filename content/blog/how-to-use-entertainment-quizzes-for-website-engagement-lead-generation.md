@@ -99,7 +99,7 @@ Book Quizzes let you delve into the world of literature with quizzes on famous b
 
 ### 5. Personality Quizzes
 
-Personality Quizzes are one of the most popular types of entertainment quizzes as they provide direct insights into users' personalities, allowing them to explore their traits, preferences, and characteristics. For eg. - [What would be my ideal career?](/templates/ideal-career-quiz-how-do-i-find-my-right-career-2221/)
+Personality Quizzes are one of the most popular types of entertainment quizzes as they provide direct insights into users' personalities, allowing them to explore their traits, preferences, and characteristics. For eg. - [What would be my ideal career?](/templates/job-recommendation-quiz-46211/)
 
 ### 6. Gaming Quizzes
 

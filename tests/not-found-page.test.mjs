@@ -14,10 +14,16 @@ test('404 fallback prerender swaps the SPA shell for the SSR-rendered error page
     route: NOT_FOUND_PRERENDER_ROUTE,
     fileName: `${NOT_FOUND_PRERENDER_ROUTE}/index.html`,
     error: Object.assign(new Error('[404] Page not found'), { statusCode: 404 }),
+    contents: '<script type="application/json" id="__NUXT_DATA__" data-ssr="true">[{"error":1,"serverRendered":14,"path":3,"prerenderedAt":-1},["null","error",2,"url",3],"\\u002F__formester-404"]</script>',
   }
   applyNotFoundFallback(rendered)
   assert.equal(rendered.error, undefined, 'a 404 render of the fallback route must be written, not failed')
   assert.equal(rendered.fileName, '404.html')
+  assert.equal(
+    rendered.contents,
+    '<script type="application/json" id="__NUXT_DATA__" data-ssr="true">[{"error":1,"serverRendered":14,"prerenderedAt":-1},["null","error",2,"url",3],"\\u002F__formester-404"]</script>',
+    'only the payload path goes, so Nuxt keeps the address the visitor opened'
+  )
 
   const spaShell = { route: '/404.html', fileName: '404.html' }
   applyNotFoundFallback(spaShell)
@@ -45,7 +51,10 @@ test('prerender fails when the 404 artifact is missing or not noindexed', async 
     await assert.rejects(verifyNotFoundFallback(result, dir), /ENOENT/)
     await writeFile(join(dir, '404.html'), '<title>Page not found | Formester</title><h1>Page not found</h1>')
     await assert.rejects(verifyNotFoundFallback(result, dir), /lacks the 404 title, noindex/)
-    await writeFile(join(dir, '404.html'), '<title>Page not found | Formester</title><meta name="robots" content="noindex, follow"><h1>Page not found</h1>')
+    const page = '<title>Page not found | Formester</title><meta name="robots" content="noindex, follow"><h1>Page not found</h1>'
+    await writeFile(join(dir, '404.html'), `${page}<script id="__NUXT_DATA__">[{"error":1,"path":3}]</script>`)
+    await assert.rejects(verifyNotFoundFallback(result, dir), /still has a path/)
+    await writeFile(join(dir, '404.html'), `${page}<script id="__NUXT_DATA__">[{"error":1}]</script>`)
     await verifyNotFoundFallback(result, dir)
   } finally {
     await rm(dir, { recursive: true, force: true })

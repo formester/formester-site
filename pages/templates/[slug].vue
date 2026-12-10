@@ -183,9 +183,9 @@ const faqsSchema = computed(() => {
 })
 
 useHead(() => {
-  const { name, keywords } = template.value || {}
+  const { name, keywords, metaTitle } = template.value || {}
   return {
-    title: name ? `${name} | Formester` : 'Formester',
+    title: metaTitle || (name ? `${name} | Formester` : 'Formester'),
     meta: [
       ...meta.value,
       {

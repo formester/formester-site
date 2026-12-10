@@ -249,7 +249,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <tr><td>Event Registration</td><td><a href="https://formester.com/templates/event-registration-form-1827/">Event Registration Form</a></td><td>Ticket payment and a seat limit</td></tr>
 <tr><td>Event RSVP</td><td><a href="https://formester.com/templates/rsvp-form-21586/">RSVP Form</a></td><td>A Form Limiter that closes the form at your headcount</td></tr>
 <tr><td>T-Shirt Sign Up</td><td><a href="https://formester.com/templates/apparel-order-form-32860/">Apparel Order Form</a></td><td>Sizes and payment in one form</td></tr>
-<tr><td>Job Application</td><td><a href="https://formester.com/templates/general-job-application-form-17390/">General Job Application Form</a></td><td>Different follow-up questions per role (Personal plan)</td></tr>
+<tr><td>Job Application</td><td><a href="https://formester.com/templates/job-application-form/">Job Application Form</a></td><td>Different follow-up questions per role (Personal plan)</td></tr>
 <tr><td>Contact Information</td><td><a href="https://formester.com/templates/contact-form-template-1660/">Contact Form Template</a></td><td>Email verification before submit (Personal plan)</td></tr>
 <tr><td>Blank Quiz</td><td><a href="https://formester.com/templates/general-knowledge-mcq-quiz-27608/">General Knowledge MCQ Quiz</a></td><td>A timer and automatic scoring</td></tr>
 </tbody>

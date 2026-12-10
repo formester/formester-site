@@ -1,0 +1,23 @@
+/** Categories listed before "Show all categories" on /templates, picked by GA4 visits from the category list and Google clicks on their templates. */
+export const MAIN_TEMPLATE_CATEGORY_SLUGS = [
+  'academic-educational-forms',
+  'analysis-and-assessment',
+  'application-and-registration',
+  'booking-forms',
+  'branding-and-marketing',
+  'consent-forms',
+  'contact-forms',
+  'employee-management',
+  'event-management',
+  'human-resources-hr',
+  'job-application-forms',
+  'medical-history-forms',
+  'order-forms',
+  'quizzes',
+  'registration-forms',
+  'request-forms',
+  'safety-forms',
+  'security-and-compliance',
+  'sign-up-forms',
+  'survey-forms',
+]

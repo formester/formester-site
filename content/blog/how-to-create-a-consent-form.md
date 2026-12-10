@@ -153,7 +153,7 @@ publishedAt: "2026-08-04T06:59:24.898Z"
 <tr>
 <td><strong>Employee policy acknowledgement</strong></td>
 <td>Policy name, version, effective date, role, drawn signature with a confirmation checkbox, retention note for HR.</td>
-<td>Handbook rollouts, code of conduct, IT acceptable use. <a href="https://formester.com/templates/categories/human-resource/">Browse HR templates</a></td>
+<td>Handbook rollouts, code of conduct, IT acceptable use. <a href="https://formester.com/templates/categories/human-resources-hr/">Browse HR templates</a></td>
 </tr>
 <tr>
 <td><strong>Telehealth consent</strong></td>
@@ -177,7 +177,7 @@ publishedAt: "2026-08-04T06:59:24.898Z"
 <ul>
 <li><a href="https://formester.com/features/file-upload-forms/"><strong>File upload field</strong></a> - collect ID documents, signed paper consents, or supporting files alongside the form record.</li>
 <li><a href="https://formester.com/dpa/"><strong>Data Processing Agreement</strong></a> - sub-processors, retention defaults, GDPR roles, and the DPA you sign before processing personal data.</li>
-<li><a href="https://formester.com/templates/categories/human-resource/"><strong>HR form templates</strong></a> - policy acknowledgement, onboarding, and offboarding forms with signature blocks built in.</li>
+<li><a href="https://formester.com/templates/categories/human-resources-hr/"><strong>HR form templates</strong></a> - policy acknowledgement, onboarding, and offboarding forms with signature blocks built in.</li>
 </ul>
 
 <section class="faq">

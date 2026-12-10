@@ -195,7 +195,7 @@ export default {
         {
           id: 2,
           title: 'Questionnaire',
-          slug: '/templates/categories/questionnaire/',
+          slug: '/templates/categories/survey-forms/',
         },
         {
           id: 3,
