@@ -495,10 +495,10 @@
                 <p class="fmstr-cmp-ifb-tpl__copy">Near-miss and hazard log.</p>
                 <span class="fmstr-cmp-ifb-tpl__cta">Use template →</span></a
               >
-              <a href="https://formester.com/templates/pretrip-inspection-form-25344/" class="fmstr-cmp-ifb-tpl__card"
+              <a href="https://formester.com/templates/vehicle-inspection-checklist/" class="fmstr-cmp-ifb-tpl__card"
                 ><span class="fmstr-cmp-ifb-tpl__emoji">🚚</span>
-                <h3 class="fmstr-cmp-ifb-tpl__title">Pretrip Inspection</h3>
-                <p class="fmstr-cmp-ifb-tpl__copy">Driver vehicle check before dispatch.</p>
+                <h3 class="fmstr-cmp-ifb-tpl__title">Vehicle Inspection Checklist</h3>
+                <p class="fmstr-cmp-ifb-tpl__copy">Driver vehicle check before a trip.</p>
                 <span class="fmstr-cmp-ifb-tpl__cta">Use template →</span></a
               >
               <a href="https://formester.com/templates/car-inspection-form-25343/" class="fmstr-cmp-ifb-tpl__card"

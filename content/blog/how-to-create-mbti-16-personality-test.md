@@ -550,9 +550,9 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <span class="fmstr-cmp-tmpl-rel__arrow">Open</span>
 </a>
 
-<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/templates/personal-attributes-questionnaire-25370/">
+<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/templates/leadership-style-quiz/">
 <span class="fmstr-cmp-tmpl-rel__chip">Formester</span>
-<h3 class="fmstr-cmp-tmpl-rel__title">Personality questionnaire template</h3>
+<h3 class="fmstr-cmp-tmpl-rel__title">Leadership style quiz template</h3>
 <p class="fmstr-cmp-tmpl-rel__body">Continue the workflow on Formester.</p>
 <span class="fmstr-cmp-tmpl-rel__arrow">Open</span>
 </a>

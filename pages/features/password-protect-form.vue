@@ -2046,7 +2046,7 @@ const c7_specificTemplate = [
   },
   {
     id: 1861,
-    text: 'compliance-agreement-form-35172',
+    text: 'policy-compliance-acknowledgment-form-35170',
   },
 ]
 

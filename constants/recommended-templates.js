@@ -8,10 +8,6 @@ export const recommendedTemplates = [
     "content": [],
     "recommendedTemplates": [
       {
-        "id": 1903,
-        "text": "employee-compensation-form-16676"
-      },
-      {
         "id": 1904,
         "text": "health-insurance-claim-form-3010"
       },
@@ -78,10 +74,6 @@ export const recommendedTemplates = [
         "text": "employee-write-up-form-template"
       },
       {
-        "id": 1910,
-        "text": "employee-discipline-form-43943"
-      },
-      {
         "id": 1911,
         "text": "employee-complaint-form-43971"
       },
@@ -96,68 +88,6 @@ export const recommendedTemplates = [
       {
         "id": 1914,
         "text": "incident-report-form"
-      }
-    ]
-  },
-  {
-    "specificTemplate": "employee-background-check-authorization-form-2924",
-    "description": "",
-    "hideDefaultRecommended": false,
-    "title": [],
-    "content": [],
-    "recommendedTemplates": [
-      {
-        "id": 1945,
-        "text": "job-application-form"
-      },
-      {
-        "id": 1946,
-        "text": "employee-verification-form-43933"
-      },
-      {
-        "id": 1947,
-        "text": "interview-consent-form-13882"
-      },
-      {
-        "id": 1948,
-        "text": "online-job-interview-preliminary-screening-form-2107"
-      },
-      {
-        "id": 1949,
-        "text": "employee-application-form-43931"
-      },
-      {
-        "id": 1950,
-        "text": "employee-onboarding-form-1831"
-      }
-    ]
-  },
-  {
-    "specificTemplate": "employee-compensation-form-16676",
-    "description": "",
-    "hideDefaultRecommended": false,
-    "title": [],
-    "content": [],
-    "recommendedTemplates": [
-      {
-        "id": 1898,
-        "text": "benefits-enrollment-form-2781"
-      },
-      {
-        "id": 1899,
-        "text": "expense-reimbursement-form"
-      },
-      {
-        "id": 1900,
-        "text": "employee-timesheet-form-2116"
-      },
-      {
-        "id": 1901,
-        "text": "employee-laptop-agreement-form-2806"
-      },
-      {
-        "id": 1902,
-        "text": "crew-daily-job-payroll-sheet-7502"
       }
     ]
   },
@@ -334,10 +264,6 @@ export const recommendedTemplates = [
         "text": "employee-emergency-contact-form-43964"
       },
       {
-        "id": 1959,
-        "text": "employee-compensation-form-16676"
-      },
-      {
         "id": 1960,
         "text": "reimbursement-form-7913"
       },
@@ -368,7 +294,7 @@ export const recommendedTemplates = [
       },
       {
         "id": 1965,
-        "text": "employee-discipline-form-43943"
+        "text": "disciplinary-action-form-2782"
       },
       {
         "id": 1966,
@@ -393,11 +319,11 @@ export const recommendedTemplates = [
     "recommendedTemplates": [
       {
         "id": 1922,
-        "text": "product-manager-job-application-form-4402"
+        "text": "general-job-application-form-17390"
       },
       {
         "id": 1921,
-        "text": "software-engineer-job-application-form-3980"
+        "text": "generic-employment-application"
       },
       {
         "id": 1923,
@@ -413,40 +339,7 @@ export const recommendedTemplates = [
       },
       {
         "id": 1926,
-        "text": "employee-background-check-authorization-form-2924"
-      }
-    ]
-  },
-  {
-    "specificTemplate": "product-manager-job-application-form-4402",
-    "description": "",
-    "hideDefaultRecommended": false,
-    "title": [],
-    "content": [],
-    "recommendedTemplates": [
-      {
-        "id": 1927,
-        "text": "job-application-form"
-      },
-      {
-        "id": 1928,
-        "text": "software-engineer-job-application-form-3980"
-      },
-      {
-        "id": 1929,
-        "text": "online-job-interview-preliminary-screening-form-2107"
-      },
-      {
-        "id": 1930,
-        "text": "interview-consent-form-13882"
-      },
-      {
-        "id": 1931,
-        "text": "employee-application-form-43931"
-      },
-      {
-        "id": 1932,
-        "text": "work-from-home-template-4444"
+        "text": "background-check-authorization-form-22780"
       }
     ]
   },

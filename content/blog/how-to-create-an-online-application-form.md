@@ -464,7 +464,6 @@ border-radius: 6px;
 <ul class="fmstr-cmp-oaf-steps__list-bul">
 <li><a href="https://formester.com/templates/job-application-form/">Job Application Form</a></li>
 <li><a href="https://formester.com/templates/scholarship-application-form/">Scholarship Application Form</a></li>
-<li><a href="https://formester.com/templates/college-application-form-25153/">College Application Form</a></li>
 <li><a href="https://formester.com/templates/admission-form-template-7239/">Admission Form Template</a></li>
 <li><a href="https://formester.com/templates/volunteer-application-form-12969/">Volunteer Application Form</a></li>
 </ul>
@@ -594,13 +593,6 @@ display: inline-flex; align-items: center; gap: 6px;
 <span class="fmstr-cmp-oaf-tmpl__chip">Education</span>
 <h3 class="fmstr-cmp-oaf-tmpl__title">Scholarship Application Form</h3>
 <p class="fmstr-cmp-oaf-tmpl__body">Academic awards. Transcripts, proof of enrollment, essay prompts.</p>
-<span class="fmstr-cmp-oaf-tmpl__arrow">Use template</span>
-</a>
-
-<a class="fmstr-cmp-oaf-tmpl__card" href="https://formester.com/templates/college-application-form-25153/">
-<span class="fmstr-cmp-oaf-tmpl__chip">Education</span>
-<h3 class="fmstr-cmp-oaf-tmpl__title">College Application Form</h3>
-<p class="fmstr-cmp-oaf-tmpl__body">Undergrad admissions. Personal details, academic record, supplemental essays.</p>
 <span class="fmstr-cmp-oaf-tmpl__arrow">Use template</span>
 </a>
 
