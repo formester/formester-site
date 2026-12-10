@@ -1,179 +1,147 @@
 ---
 slug: "how-to-make-canva-pdf-fillable"
 title: "How to Make a Canva PDF Fillable for Free (2026)"
-description: "Export your Canva design, add real text fields, checkboxes, radio buttons, and dropdowns, then download a fillable PDF free. No signup or watermark."
-metaTitle: "How to Make a Canva PDF Fillable for Free"
-metaDescription: "Export your Canva design, add real text fields, checkboxes, radio buttons, and dropdowns, then download a fillable PDF free. No signup or watermark."
-keywords: "canva fillable pdf, how to make a canva pdf fillable, create fillable pdf in canva, fillable pdf canva"
+description: "Canva can't add fillable fields to a PDF. Download your design as PDF Standard, add text boxes, checkboxes and dropdowns for free, then test it."
+metaTitle: "How to Make a Canva PDF Fillable for Free (2026)"
+metaDescription: "Canva can't add fillable fields to a PDF. Download your design as PDF Standard, add text boxes, checkboxes and dropdowns for free, then test it."
+keywords: "canva fillable pdf, how to make a canva pdf fillable, can you make a fillable pdf in canva, how to make a fillable pdf in canva, canva fillable form, editable pdf in canva, canva interactive pdf"
 author: "Ankit Singhaniya"
 authorProfile: "https://linkedin.com/in/ankitsinghaniyaz"
-coverImgAlt: "how to make a Canva PDF fillable for free"
+coverImgAlt: "How to make your Canva PDF fillable, Formester blog cover"
 featured: false
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_11_04d7341a26.png","width":1214,"height":630}
 metaImage: []
-jsonld: [{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you create a fillable PDF directly in Canva?","acceptedAnswer":{"@type":"Answer","text":"Canva can design a form and edit the visual content of a PDF, but downloading the design does not add native form fields for other people to complete. Export the design as a PDF, then add the interactive fields in a PDF form editor."}},{"@type":"Question","name":"Can I make a Canva PDF fillable for free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Formester's browser editor lets you upload a Canva PDF, add supported fields, and download the fillable file without signing up or adding a watermark."}},{"@type":"Question","name":"Which fields can I add to a Canva PDF?","acceptedAnswer":{"@type":"Answer","text":"You can add single-line text, multiline text, checkboxes, radio buttons, dropdowns, required fields, and default values. You can also print static text onto the PDF."}},{"@type":"Question","name":"Will the Canva design stay the same?","acceptedAnswer":{"@type":"Answer","text":"Yes. The original page remains in place, and the editor puts interactive fields over the spaces you prepared. It does not rewrite the existing text or graphics in the PDF."}},{"@type":"Question","name":"Does Formester upload or store my Canva PDF?","acceptedAnswer":{"@type":"Answer","text":"No. Ordinary editing, preview, and download happen in your browser. The file is only uploaded if you later choose a separate account-based save or automation workflow."}},{"@type":"Question","name":"What if I want people to complete the form through a link?","acceptedAnswer":{"@type":"Answer","text":"Turn the PDF into an online form instead. A hosted form gives you a shareable link, mobile-friendly questions, validation, and responses in one dashboard. Use a fillable PDF when the completed document itself is the required output."}}]}]
+jsonld: [{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://formester.com/blog/how-to-make-canva-pdf-fillable/"},"headline":"How to Make a Canva PDF Fillable for Free (2026)","description":"Canva can't add fillable fields to a PDF. Download your design as PDF Standard, add text boxes, checkboxes and dropdowns for free, then test it.","image":["https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_11_04d7341a26.png"],"author":{"@type":"Person","name":"Ankit Singhaniya","url":"https://linkedin.com/in/ankitsinghaniyaz"},"publisher":{"@type":"Organization","name":"Formester","logo":{"@type":"ImageObject","url":"https://formester.com/logo.png"}},"datePublished":"2026-09-18T00:00:00.000Z","dateModified":"2026-11-30T00:00:00.000Z"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you make a fillable PDF in Canva?","acceptedAnswer":{"@type":"Answer","text":"No. Canva has no option to add fillable form fields, so a PDF downloaded from Canva is flat. Design the form in Canva, download it as PDF Standard, then add text fields, checkboxes and dropdowns in a PDF form editor such as Formester's free fillable PDF creator."}},{"@type":"Question","name":"Does Canva have fillable forms?","acceptedAnswer":{"@type":"Answer","text":"Canva has form, poll and quiz elements, but they only collect answers while the design is shared by a Canva link or published as a Canva website. Canva's Help Center says they don't collect responses once the design is downloaded as a PDF, so they can't make a fillable PDF."}},{"@type":"Question","name":"Can I make a Canva PDF fillable for free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Formester's fillable PDF creator is free, needs no account and adds no watermark. It runs in your browser and takes PDFs up to 10 MB and 50 pages."}},{"@type":"Question","name":"How do I make an editable PDF in Canva?","acceptedAnswer":{"@type":"Answer","text":"Upload the PDF to Canva from the homepage or the editor, or use Canva's PDF editor page. Canva turns the PDF into elements you can change, then you download it again. That makes the PDF editable for you, not fillable for your readers."}},{"@type":"Question","name":"How do I make an interactive PDF in Canva?","acceptedAnswer":{"@type":"Answer","text":"Links you add in Canva stay clickable in a PDF download, so readers can open web pages. For readers to type answers, you need form fields, which you add after downloading."}},{"@type":"Question","name":"Can people sign a fillable Canva PDF?","acceptedAnswer":{"@type":"Answer","text":"You can add a signature field. Adobe Acrobat and Acrobat Reader offer to sign it, and most other viewers show the box. If you'd rather collect signatures online, add a signature field to a Formester form and share it as a link."}}]}]
 createdAt: "2025-04-24T17:30:56.515Z"
-updatedAt: "2026-09-18T00:00:00.000Z"
+updatedAt: "2026-11-30T00:00:00.000Z"
 publishedAt: "2026-09-18T00:00:00.000Z"
 ---
-You designed a workbook, application, checklist, or client document in Canva. Now you want people to type into it without changing the layout.
-
-A Canva fillable PDF needs one extra step. Design the document in Canva, download it as a PDF, then add real form fields in a PDF editor. Formester's free browser tool lets you do this without Adobe Acrobat, an account, or a watermark.
+<p>You designed a workbook, intake form or checklist in Canva, and now you want people to type into the PDF. Can you make a fillable PDF in Canva? No. Canva has no option for fillable form fields, so every PDF you download from Canva is flat, even when the boxes look ready to fill.</p>
+<p>After you download the design, add real form fields to it in a PDF form editor. You can do it free in your browser with Formester's <a href="/tools/fillable-pdf-creator/">fillable PDF creator</a>, with no account and no watermark, and your Canva layout stays exactly as you designed it.</p>
 
 <div class="tldr">
 <p>Quick answer</p>
 <ul>
-<li>Finish the layout in Canva and download it as <strong>PDF Standard</strong>.</li>
-<li>Open Formester's <a href="/tools/fillable-pdf-creator/">free fillable PDF editor</a> and upload the file.</li>
-<li>Add text fields, checkboxes, radio buttons, or dropdowns over the spaces in your design.</li>
-<li>Test the fields, then download a real interactive PDF that other people can fill in.</li>
+<li>Canva can't make a fillable PDF on its own. Its form elements only work in a design shared by a Canva link or published as a Canva website.</li>
+<li>Design the form in Canva with blank boxes where answers go.</li>
+<li>Go to <strong>Share</strong>, then <strong>Download</strong>, pick <strong>PDF Standard</strong> and leave <strong>Flatten PDF</strong> unticked.</li>
+<li>Open the PDF in a form editor, place text fields, checkboxes or dropdowns over the boxes, test them, and download the fillable PDF.</li>
 </ul>
 </div>
 
-## Can you make a fillable PDF in Canva?
-
-Canva can create the design, but its text boxes are not PDF form fields. A text box that you add while designing can only be changed by someone who edits the Canva project. It does not become a space that a recipient can type into after downloading the PDF.
-
-A fillable PDF contains interactive fields. The recipient opens the file in a PDF viewer, clicks a field, types an answer, checks a box, or picks an option. They can then save the completed document and send it back.
-
-Use Canva for the page layout, labels, colors, and branding. Use a PDF form editor after export to add the interactive layer.
-
-<div class="note"><p>A designer in <a href="https://www.reddit.com/r/graphic_design/comments/1dl6432/adding_fillable_forms_to_canva_pdf/">a Reddit r/graphic_design thread about fillable Canva workbooks</a> wanted to keep the Canva fonts and images while adding fields for notes. After LibreOffice changed the design and Adobe failed to open the PDF, they used a free browser PDF editor.</p></div>
-
-## Choose the output before you start
-
-Do you need the completed document back, or do you need the answers in a dashboard? The right workflow depends on that final output.
-
+<h2>Can you make a fillable PDF in Canva?</h2>
+<p>Not on its own. Canva has a few form features, but none of them puts a field you can type into in a downloaded PDF:</p>
 <div class="table-wrap">
 <table>
-<thead><tr><th>Your goal</th><th>Use this output</th><th>What the recipient does</th></tr></thead>
+<thead><tr><th>Canva feature</th><th>What it does</th><th>Fillable in the downloaded PDF?</th></tr></thead>
 <tbody>
-<tr><td>Keep the exact Canva layout and receive a completed file</td><td>Fillable PDF</td><td>Opens the PDF, completes the fields, saves it, and sends it back</td></tr>
-<tr><td>Share a link and collect responses in one place</td><td>Online form</td><td>Opens a web page and submits the answers</td></tr>
+<tr><td>Text boxes, lines and shapes</td><td>Show labels and blank boxes. Only someone editing the Canva design can change them.</td><td>No. They print as part of the page.</td></tr>
+<tr><td>Forms, polls and quizzes (<strong>Elements</strong>, then <strong>Forms</strong>)</td><td>Collect up to 10 questions per form in a design shared by a Canva link or a Canva website. Answers show in the <strong>Responses</strong> panel and export as a CSV.</td><td>No. Canva's Help Center says forms stop collecting once you download the design as a PDF.</td></tr>
+<tr><td>PDF editor (import a PDF)</td><td>Turns an existing PDF into Canva elements so you can change its text, images and layout.</td><td>No. It edits the design but doesn't add form fields.</td></tr>
+<tr><td>Hyperlinks</td><td>Make text or images open a web page.</td><td>Links stay clickable, but a link isn't a field. Nobody can type into it.</td></tr>
 </tbody>
 </table>
 </div>
+<p>So a Canva fillable PDF takes two tools: Canva for the look of the document, and a PDF form editor for the fields. Do you want the answers sent to you online instead of a completed file? Jump to <a href="#need-answers-not-a-file">getting answers through a link</a>, because that is a different setup.</p>
 
-This guide covers the first option. The result stays a PDF and keeps the Canva design. If you want a shareable link, validation, conditional logic, and a response dashboard, follow the separate guide to [create an online form from a PDF](/blog/create-online-form-from-pdf/). That is a different final product, not another way to make the same PDF file fillable.
-
-## Prepare your Canva design for fillable fields
-
-A few layout choices make the finished form easier to complete.
-
-- **Leave enough blank space.** A name may fit on one line, but an address or written answer needs a larger area.
-- **Put labels outside the blank areas.** The PDF editor adds fields on top of the page. Keep labels such as Name, Email, and Comments above or beside those spaces.
-- **Use visible boxes or lines.** They show you where each interactive field should go after export.
-- **Keep choices easy to scan.** Give each checkbox or radio option its own line when possible.
-- **Use a standard page size.** Letter or A4 works well in common PDF viewers and on office printers.
-- **Check the font size.** The document may look good on your large Canva canvas but feel cramped at its real printed size.
-
-You do not need to create fake input text in Canva. Add only the labels and empty spaces. The recipient's answer will come from the interactive field you place later.
-
-## How to make a Canva fillable PDF
-
+<h2>How to make a Canva PDF fillable</h2>
 <ol class="steps">
 <li>
-<h3>Download the design from Canva</h3>
-<p>Open the finished design and click <strong>Share</strong>, then <strong>Download</strong>. Choose <strong>PDF Standard</strong> for a form that people will mostly complete on screen. Use <strong>PDF Print</strong> only when print quality matters more than file size.</p>
-<p>Download the file and open it once. Check that every page, label, line, and graphic appears in the right place before you add fields.</p>
-</li>
-<li>
-<h3>Open the free PDF editor</h3>
-<p>Go to Formester's <a href="/tools/fillable-pdf-creator/">Create a Fillable PDF tool</a>. You do not need to create an account. Your document stays in your browser during ordinary editing, preview, and download.</p>
-</li>
-<li>
-<h3>Upload the Canva PDF</h3>
-<p>Choose the PDF you downloaded from Canva. The editor accepts files up to 25 MB and 100 pages. It adds new fields to the document, so start with a normal PDF that does not already contain form fields.</p>
-</li>
-<li>
-<h3>Add fields over the blank spaces</h3>
-<p>Pick a field type, then place it over the matching area in your design. Drag or resize the field until it fits.</p>
+<h3>Design the form in Canva</h3>
+<p>The fields go on top of your design later, so the design has to leave room for them. Start from a Letter or A4 document, or a Canva form or worksheet template, and set it up like this:</p>
 <ul>
-<li><strong>Text</strong> works for a name, email address, phone number, or short answer.</li>
-<li><strong>Multiline text</strong> works for comments, notes, and workbook answers.</li>
-<li><strong>Checkbox</strong> works when someone may select one or more separate items.</li>
-<li><strong>Radio buttons</strong> work when someone must choose one option from a group.</li>
-<li><strong>Dropdown</strong> works for a longer list that would take too much room on the page.</li>
+<li>Draw a light box or a line wherever an answer should go. Make boxes for written answers tall enough for a few lines.</li>
+<li>Put labels such as Name, Email or Goals for this week above or beside the box, never inside it.</li>
+<li>Use a small square for each checkbox, on its own line, so the field is easy to click.</li>
+<li>Keep dark text on a light background, and keep the answer boxes light so typed answers stay easy to read.</li>
 </ul>
-<p>Give each field a clear internal name, such as full_name or project_notes. The name helps you tell fields apart while editing. It does not appear as a visible label on the page, so keep the reader-facing label in the Canva design.</p>
+<p>Leave the boxes empty. Any sample answer you type in Canva becomes part of the page, and the person filling it in can't erase it.</p>
 </li>
 <li>
-<h3>Set required fields and default values</h3>
-<p>Mark a field as required when the document should not be considered complete without it. You can also add a default value when the same answer should appear before the recipient starts.</p>
-<p>Required-field behavior depends on the PDF viewer. Some viewers warn the recipient or block an incomplete submission, while others do not enforce the flag. Do not rely on it as your only check for missing answers.</p>
+<h3>Download it as PDF Standard</h3>
+<p>The export settings decide whether a form editor can read the file cleanly. In Canva, go to <strong>Share</strong>, then <strong>Download</strong>, and choose <strong>PDF Standard</strong> as the file type. Leave <strong>Flatten PDF</strong> unticked, because flattening turns each page into a single image and can make the file bigger.</p>
+<p>If you pick <strong>PDF Print</strong> instead, leave <strong>Crop marks and bleed</strong> unticked. Otherwise the page carries trim marks around the edge, which look odd on a form people fill on screen. Open the downloaded PDF once and check that every page and box is where you expect.</p>
 </li>
 <li>
-<h3>Fill and test the PDF</h3>
-<p>Use <strong>Fill & test</strong> to enter sample answers. Try the longest answer you expect, select every choice, and move through the form with the Tab key.</p>
-<p>Open <strong>Preview PDF</strong> to check the actual generated file. Sample answers become saved default values, so clear every test value that you do not want recipients to see. Preview the clean version again before the final download.</p>
+<h3>Open the PDF in a form editor</h3>
+<p>You need a tool that writes real PDF form fields, not one that draws text on the page. Go to Formester's <a href="/tools/fillable-pdf-creator/">free fillable PDF creator</a> and select <strong>Choose a PDF</strong>. Files can be up to 10 MB and 50 pages.</p>
+<p>The tool opens and edits the PDF in your browser, and nothing is uploaded to Formester. Your work is saved in that browser, so you can close the tab and pick it up later with <strong>Resume editing</strong>.</p>
 </li>
 <li>
-<h3>Download the interactive PDF</h3>
-<p>Download the interactive version when you want recipients to type into the fields. Keep your Canva source and an untouched exported PDF as backup copies because the browser editor does not save an editable project after you leave or refresh the page.</p>
+<h3>Add fields over the blank boxes</h3>
+<p>Each box in your Canva design needs a matching field, or the reader can't type there. Drag a field type from the left panel onto the page, then resize it to fit the box. Add the fields in the order people will fill them, top to bottom, because the Tab key moves through them in that order.</p>
+<ul>
+<li><strong>Text</strong> for a name, email, phone number or amount.</li>
+<li><strong>Paragraph</strong> for notes and workbook answers. The text wraps inside the box.</li>
+<li><strong>Checkbox</strong> for yes or no items and checklists.</li>
+<li><strong>Radio</strong> when someone must pick one option. Radios with the same field name become one group.</li>
+<li><strong>Dropdown</strong> for a long list of choices, one option per line.</li>
+<li><strong>Date</strong> for a date, with one small box per character.</li>
+<li><strong>Signature</strong> for a box where the reader signs. Acrobat shows a <strong>Sign here</strong> prompt on it.</li>
+</ul>
+<p>Click a field to set its <strong>Field name</strong>, <strong>Font size</strong>, <strong>Default value</strong> and the <strong>Required</strong> toggle. Give each field a clear name, such as full_name or week1_goals, because the name is what other PDF tools and exports show.</p>
+<figure><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/bc55544f11c79c16_how-to-add-fillable-fields-in-pdf-2.webp" alt="Formester fillable PDF creator with text, date, dropdown, checkbox and signature fields placed on a one-page form" width="1440" height="900" loading="lazy"></figure>
+</li>
+<li>
+<h3>Test the form</h3>
+<p>A field that looks right in the editor can still be too small for a real answer. Switch to <strong>Test fill</strong> and type into every field: the longest answer you expect, every checkbox and each dropdown choice. Press Tab to move through the fields and check that the order makes sense. Nothing you type in this mode goes into the download.</p>
+<figure><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/3793f7f438a7f9bf_how-to-add-fillable-fields-in-pdf-3-full.webp" alt="Test fill mode in the Formester fillable PDF creator with sample answers and the Fillable PDF and Flattened copy download buttons" width="1440" height="900" loading="lazy"></figure>
+</li>
+<li>
+<h3>Download the fillable PDF</h3>
+<p>Select <strong>Download</strong>, then <strong>Fillable PDF</strong>. Pick <strong>Flattened copy</strong> only when you want a final version for printing, because it turns the fields into fixed text.</p>
+<p>The fillable PDF opens in Adobe Acrobat Reader, macOS Preview, Chrome, Firefox and Edge, and on iPhone and Android. Before you send it, open the file in the viewer your readers use most, fill it in, save it, close it and reopen it to check the answers stay. Try it on a phone too if people will fill it there.</p>
 </li>
 </ol>
+<p>Want more detail on field settings? The guide on <a href="/blog/how-to-add-fillable-fields-in-pdf/">how to add fillable fields in a PDF</a> covers each one.</p>
 
-## Check the file before you send it
+<h2>Common Canva PDF problems and how to fix them</h2>
+<h3>Acrobat's Prepare Form misses fields or adds them in odd places</h3>
+<p>Acrobat's automatic field detection looks for lines and boxes laid out like a classic paper form. Canva designs often confuse it. In a thread on the Adobe Community forum, a user converting a Canva booklet got fields only on the table of contents and none in the actual answer spaces. Placing fields by hand over your own boxes avoids the guesswork.</p>
+<h3>My form tool won't open the Canva PDF</h3>
+<p>Some PDF tools can't read every Canva export. Try downloading the design again with <strong>Flatten PDF</strong> ticked and opening the new file. The page text stops being selectable, but fields still work on top.</p>
+<h3>Typed answers don't use my Canva font</h3>
+<p>Form fields use a standard PDF font, not the fonts in your Canva design. Your labels and headings keep the Canva fonts because they are part of the page. Set the <strong>Font size</strong> on each field so the answers sit neatly in the boxes.</p>
+<h3>I changed the design in Canva after adding fields</h3>
+<p>The fields live in the PDF you downloaded, not in your Canva design. When you edit the design and download it again, you get a new PDF without fields and need to add them again. Finish the design before you add fields.</p>
 
-Download a separate test copy and open it in the viewer your recipients are likely to use. PDF field support can vary between a browser tab, Adobe Reader, macOS Preview, and a phone viewer. Keep the editor open while you test.
+<h2>How to make a PDF editable in Canva</h2>
+<p>Editable and fillable mean different things. Editable means you change the text and images yourself, which helps when you want to rework an old PDF form in Canva before adding fields.</p>
+<ol>
+<li>Drag the PDF onto the Canva homepage or into the editor, or open Canva's PDF editor page and upload it there.</li>
+<li>Change the text, images and layout. Canva turns each page into elements you can edit.</li>
+<li>Download it again from <strong>Share</strong>, then <strong>Download</strong>.</li>
+</ol>
+<p>Some PDFs won't import cleanly. Canva can't import a PDF that needs a password to open, and text that was flattened into an image can't be edited. Canva also limits imports to 300 MB and 500 pages, and it may swap fonts it doesn't have. To let your readers type into the result, follow the fillable steps above.</p>
 
-Run through this short check:
-
-- Type a short and a long answer into every text field.
-- Confirm that multiline answers stay inside their boxes.
-- Check that only one radio option can be selected in each group.
-- Make sure every dropdown contains the right choices.
-- Use the Tab key and confirm that moving between fields feels sensible.
-- Save the completed PDF, close it, and reopen it to confirm the answers remain.
-- Try the file on a phone if mobile completion matters.
-
-After testing, return to the open editor and clear every sample answer that is not an intentional default. Preview it once more, then download the clean recipient copy. If one viewer does not display or save the fields correctly, tell recipients which viewer to use.
-
-## What the free editor does and does not do
-
-The editor is designed for one clear job: add new native fields to an existing PDF and download the result.
-
-The [supported fillable fields](/tools/fillable-pdf-creator/) include:
-
-- Single-line and multiline text fields
-- Checkboxes, radio buttons, and dropdowns
-- Required fields and default values
-- Static text printed onto the PDF
-- Interactive or flattened downloads
-- Up to 25 MB, 100 pages, and 300 added fields
-
-It does not edit the words or graphics already printed in the Canva PDF. It also does not run OCR, save a cloud project, or add a cryptographic digital signature. If you refresh the page before downloading, your field layout is lost.
-
-A flattened download prints the entered values onto the document and removes the new interactive fields. Use that only when you want a final, non-editable copy. Use the interactive download when another person still needs to complete the form.
-
-<div class="article-product-cta">
-<div class="article-product-cta__copy">
-<p class="article-product-cta__eyebrow">Free Canva PDF workflow</p>
-<p class="article-product-cta__title">Make your Canva PDF fillable</p>
-<p class="article-product-cta__body">Upload your exported Canva PDF, add real interactive fields, test the result, and download it free. Your document stays in your browser.</p>
-<div class="article-product-cta__actions">
-<a href="/tools/fillable-pdf-creator/">Open the free PDF editor <span aria-hidden="true">→</span></a>
-<span>No signup · No watermark · Browser-local editing</span>
+<h2 id="need-answers-not-a-file">Need the answers instead of a filled-in file?</h2>
+<p>A fillable PDF works when the completed document is what you need, like a signed client agreement or a workbook someone keeps. If you mainly want the answers, chasing PDFs by email gets slow. Pick the output first:</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>You want</th><th>Use</th><th>How people fill it</th></tr></thead>
+<tbody>
+<tr><td>The Canva design as a document people complete and send back</td><td>Fillable PDF</td><td>Open the file, type, save and email it back</td></tr>
+<tr><td>Every answer in one place, from any device</td><td>Online form</td><td>Open a link and submit</td></tr>
+<tr><td>A form on your Canva website</td><td>Online form embedded in Canva</td><td>Fill it on your site</td></tr>
+</tbody>
+</table>
 </div>
-</div>
-<div class="article-product-cta__preview" aria-hidden="true">
-<div class="article-product-cta__sheet">
-<span class="article-product-cta__line article-product-cta__line--title"></span>
-<span class="article-product-cta__line"></span>
-<span class="article-product-cta__field"></span>
-<span class="article-product-cta__line article-product-cta__line--short"></span>
-<span class="article-product-cta__choice"><i></i><b></b></span>
-<span class="article-product-cta__choice"><i></i><b></b></span>
-</div>
-</div>
+<p>For a link, upload the same Canva PDF to Formester and choose <strong>PDF to Formester Form</strong>. Formester reads the PDF and builds an online form from it, which you can share as a link or QR code, and every response is stored in one dashboard. The guide to <a href="/blog/create-online-form-from-pdf/">creating an online form from a PDF</a> walks through it, and the <a href="/features/convert-pdf-to-fillable-form/">PDF to fillable form</a> page shows what you can add, such as file uploads and conditional logic.</p>
+<p>Need a filled-in PDF of every response too? On the Business plan, the PDF Editor places your answers into your own PDF layout for each submission. See <a href="/features/form-to-pdf/">form responses as PDFs</a> for how it works. If you built a website in Canva, the Formester app in Canva Apps <a href="/plugins/canva-form-builder/">embeds a Formester form in your Canva site</a>.</p>
+
+<div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
+<p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Make your Canva PDF fillable now</p>
+<p style="margin:0 0 20px 0;font-size:14px;line-height:1.55;color:#f4ebff;font-family:inherit;">Open your Canva PDF in Formester's free fillable PDF creator, place text boxes, checkboxes and dropdowns over your design, test them and download. Your file stays in your browser.</p>
+<a href="/tools/fillable-pdf-creator/" style="display:inline-block;padding:12px 24px;background:#ffffff;color:#6941c6;text-decoration:none;font-weight:700;border-radius:9999px;font-family:inherit;">Open the free PDF creator</a>
+<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">No signup · No watermark · Nothing uploaded</p>
 </div>
 
 <section class="faq">
 <h2>Frequently asked questions</h2>
-<details><summary>Can you create a fillable PDF directly in Canva?</summary><div>Canva can design a form and edit the visual content of a PDF, but downloading the design does not add native form fields for other people to complete. Export the design as a PDF, then add the interactive fields in a PDF form editor.</div></details>
-<details><summary>Can I make a Canva PDF fillable for free?</summary><div>Yes. Formester's browser editor lets you upload a Canva PDF, add supported fields, and download the fillable file without signing up or adding a watermark.</div></details>
-<details><summary>Which fields can I add to a Canva PDF?</summary><div>You can add single-line text, multiline text, checkboxes, radio buttons, dropdowns, required fields, and default values. You can also print static text onto the PDF.</div></details>
-<details><summary>Will the Canva design stay the same?</summary><div>Yes. The original page remains in place, and the editor puts interactive fields over the spaces you prepared. It does not rewrite the existing text or graphics in the PDF.</div></details>
-<details><summary>Does Formester upload or store my Canva PDF?</summary><div>No. Ordinary editing, preview, and download happen in your browser. The file is only uploaded if you later choose a separate account-based save or automation workflow.</div></details>
-<details><summary>What if I want people to complete the form through a link?</summary><div>Turn the PDF into an online form instead. A hosted form gives you a shareable link, mobile-friendly questions, validation, and responses in one dashboard. Use a fillable PDF when the completed document itself is the required output.</div></details>
+<details><summary>Can you make a fillable PDF in Canva?</summary><div>No. Canva has no option to add fillable form fields, so a PDF downloaded from Canva is flat. Design the form in Canva, download it as PDF Standard, then add text fields, checkboxes and dropdowns in a PDF form editor such as Formester's free fillable PDF creator.</div></details>
+<details><summary>Does Canva have fillable forms?</summary><div>Canva has form, poll and quiz elements, but they only collect answers while the design is shared by a Canva link or published as a Canva website. Canva's Help Center says they don't collect responses once the design is downloaded as a PDF, so they can't make a fillable PDF.</div></details>
+<details><summary>Can I make a Canva PDF fillable for free?</summary><div>Yes. Formester's fillable PDF creator is free, needs no account and adds no watermark. It runs in your browser and takes PDFs up to 10 MB and 50 pages.</div></details>
+<details><summary>How do I make an editable PDF in Canva?</summary><div>Upload the PDF to Canva from the homepage or the editor, or use Canva's PDF editor page. Canva turns the PDF into elements you can change, then you download it again. That makes the PDF editable for you, not fillable for your readers.</div></details>
+<details><summary>How do I make an interactive PDF in Canva?</summary><div>Links you add in Canva stay clickable in a PDF download, so readers can open web pages. For readers to type answers, you need form fields, which you add after downloading.</div></details>
+<details><summary>Can people sign a fillable Canva PDF?</summary><div>You can add a signature field. Adobe Acrobat and Acrobat Reader offer to sign it, and most other viewers show the box. If you'd rather collect signatures online, add a signature field to a Formester form and share it as a link.</div></details>
 </section>
