@@ -136,7 +136,7 @@ publishedAt: "2026-06-05T01:50:06.000Z"
 
 <h2 id="formester">Where Formester fits</h2>
 
-<p>If the charts are the reason you open the form every week, a form builder with its own analytics saves the trip through Sheets. Formester's <a href="/features/summary-analytics/">summary analytics</a> draw a chart for every choice and rating question, and <a href="/features/form-analytics/">form analytics</a> add views and submissions, plus drop-off, for any date range you pick. Responses export to CSV or Google Sheets when you still want your own chart.</p>
+<p>If the charts are the reason you open the form every week, a form builder with its own analytics saves the trip through Sheets. Formester's <a href="/features/summary-analytics/">summary analytics</a> draw a chart for every choice and rating question, and <a href="/features/form-analytics/">form analytics</a> add views and submissions, plus drop-off, for any date range you pick. Responses export to CSV or Google Sheets when you still want your own chart. For fields, plans and storage, see <a href="/google-forms-alternative/">how Formester and Google Forms compare</a>.</p>
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Charts that come with the form</p>

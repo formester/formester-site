@@ -118,7 +118,7 @@ publishedAt: "2026-06-22T05:06:22.803Z"
 
 <p>Google Forms is not as limited for math as it first looks. For everyday use, Equatio is worth the install. For the occasional equation, CodeCogs or Office will do. Match the method to how often you teach math and you will not overthink it.</p>
 
-<p>If you want the math, the calculation, and the grading handled in one place without add-ons, <a href="https://app.formester.com/users/sign_up/">build your math assessment in Formester</a> and let the form do the arithmetic for you.</p>
+<p>If you want the math, the calculation, and the grading handled in one place without add-ons, <a href="https://app.formester.com/users/sign_up/">build your math assessment in Formester</a> and let the form do the arithmetic for you. If the quiz already exists in Google Forms, you can <a href="/google-forms-alternative/">import your Google Form into Formester</a> and add the calculation field there.</p>
 
 <section class="faq">
 <h2>Math in Google Forms FAQ</h2>

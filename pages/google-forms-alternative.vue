@@ -1,12 +1,12 @@
 <template>
   <div>
-    <HeroTabShowcase
-      :description="heroDescription"
-      hideIcons
+    <HeroV2
+      layout="split"
       :title="heroTitle"
-      :button="heroButton"
-      :clickTriggers="[]"
-      :tabCardContent="heroTabs"
+      :description="heroDescription"
+      :buttons="heroButtons"
+      trustText="Unlimited forms and responses on the Free plan"
+      :mockupHtml="heroMockupHtml"
       class="page-component-item"
     />
 
@@ -14,11 +14,13 @@
 
     <Trustbadges :title="badgesTitle" class="page-component-item" />
 
-    <FaqSection
-      badge="Google Forms limits"
+    <CardGrid
+      id="why-switch"
+      eyebrow="Google Forms limits"
+      columns="3"
       :title="whyTitle"
       :description="whyDescription"
-      :faqList="whyList"
+      :cards="whyCards"
       class="page-component-item"
     />
 
@@ -45,29 +47,38 @@
       </div>
     </section>
 
-    <section v-for="tbl in compareTables" :id="tbl.id" :key="tbl.id" class="gfa-compare page-component-item">
+    <section id="compare" class="gfa-compare page-component-item">
       <div class="gfa-inner gfa-inner--narrow">
-        <SectionHeader :eyebrow="tbl.eyebrow" :title="tbl.title" :description="tbl.description" />
+        <SectionHeader
+          eyebrow="Side by side"
+          :title="compareTitle"
+          description="Checked in December 2026. Formester prices are per month, billed yearly."
+        />
         <table class="gfa-table">
           <thead>
             <tr>
               <th scope="col"><span class="gfa-sr">Feature</span></th>
-              <th v-for="col in tbl.cols" :key="col.label" scope="col" :class="{ 'gfa-us': col.us }">
-                {{ col.label }}
-              </th>
+              <th scope="col" class="gfa-us">Formester</th>
+              <th scope="col">Google Forms</th>
             </tr>
           </thead>
-          <tbody>
-            <tr v-for="row in tbl.rows" :key="row.label">
+          <tbody v-for="group in compareGroups" :key="group.title">
+            <tr class="gfa-table__group">
+              <th colspan="3" scope="rowgroup">{{ group.title }}</th>
+            </tr>
+            <tr v-for="row in group.rows" :key="row.label">
               <th scope="row">{{ row.label }}</th>
-              <td v-for="(col, i) in tbl.cols" :key="col.label" :data-label="col.label" :class="{ 'gfa-us': col.us }">
-                {{ row.values[i] }}
-              </td>
+              <td data-label="Formester" class="gfa-us">{{ row.us }}</td>
+              <td data-label="Google Forms">{{ row.google }}</td>
             </tr>
           </tbody>
         </table>
-        <p v-if="tbl.footnote" class="gfa-footnote">
-          Comparing more tools? See the
+        <p class="gfa-footnote">
+          Google Forms details come from Google’s help pages on
+          <a href="https://support.google.com/docs/answer/7322334" target="_blank" rel="noopener">question types</a>,
+          <a href="https://support.google.com/docs/answer/141062" target="_blank" rel="noopener">sections</a> and
+          <a href="https://support.google.com/docs/answer/2839588" target="_blank" rel="noopener">sharing</a>. Comparing
+          more tools? See the
           <NuxtLink to="/blog/top-google-forms-alternatives/">best Google Forms alternatives, compared</NuxtLink>.
         </p>
       </div>
@@ -78,60 +89,34 @@
         <SectionHeader
           eyebrow="Switching"
           :title="switchTitle"
-          description="You don't have to rebuild your forms by hand. The importer reads them from your Google account, so they don't need to be public, and it's available on every plan."
+          description="You don’t have to rebuild your forms by hand. The importer reads them from your Google account, so they don’t need to be public, and it’s available on every plan."
         />
         <ol class="gfa-steps">
           <li class="gfa-step">
             <h3 class="gfa-step__title">Open the importer</h3>
             <p>
               In your Formester dashboard, click <strong>Create new</strong>, then <strong>Import Form</strong>, and
-              choose <strong>Google Forms</strong>.
+              choose <strong>Google Forms</strong>. Already have an account?
+              <a :href="importUrl">Go straight to the importer</a>.
             </p>
-            <img
-              v-if="SHOTS.importOptions.url"
-              :src="SHOTS.importOptions.url"
-              :width="SHOTS.importOptions.width"
-              :height="SHOTS.importOptions.height"
-              :alt="SHOTS.importOptions.alt"
-              class="gfa-shot"
-              loading="lazy"
-            />
           </li>
           <li class="gfa-step">
             <h3 class="gfa-step__title">Pick your forms</h3>
             <p>
-              Click <strong>Connect Your Google Account</strong>, sign in, and select one or more forms in Google's file
+              Click <strong>Connect Your Google Account</strong>, sign in, and select one or more forms in Google’s file
               picker. Formester can read only the forms you pick, and it imports all of them in one go.
             </p>
-            <img
-              v-if="SHOTS.importPick.url"
-              :src="SHOTS.importPick.url"
-              :width="SHOTS.importPick.width"
-              :height="SHOTS.importPick.height"
-              :alt="SHOTS.importPick.alt"
-              class="gfa-shot"
-              loading="lazy"
-            />
           </li>
           <li class="gfa-step">
             <h3 class="gfa-step__title">Check the imported form</h3>
             <p>
-              Each form opens in the Formester builder with its questions, required answers, sections, answer-based
-              section jumps, images, YouTube videos and quiz scoring for choice questions. Read through it once before
-              you share it.
+              Each form opens in the Formester builder with its questions, required answers, sections, jumps between
+              sections, images, YouTube videos and quiz scoring for choice questions. The jumps need the Personal plan
+              to run. Read through the form once before you share it.
             </p>
-            <img
-              v-if="SHOTS.importedBuilder.url"
-              :src="SHOTS.importedBuilder.url"
-              :width="SHOTS.importedBuilder.width"
-              :height="SHOTS.importedBuilder.height"
-              :alt="SHOTS.importedBuilder.alt"
-              class="gfa-shot gfa-shot--tall"
-              loading="lazy"
-            />
           </li>
           <li class="gfa-step">
-            <h3 class="gfa-step__title">Add what Google Forms couldn't do</h3>
+            <h3 class="gfa-step__title">Add what Google Forms couldn’t do</h3>
             <p>
               Add a <NuxtLink to="/features/online-payments/">payment field</NuxtLink> (Free), or turn on email
               verification and conditional logic (both Personal). Then share the new link or embed the form on your
@@ -142,7 +127,7 @@
           </li>
         </ol>
         <div class="gfa-switch__cta">
-          <FButton variant="primary" size="lg" :href="signUpUrl">Import your Google Forms free</FButton>
+          <FButton variant="primary" size="lg" :href="importSignUpUrl">Import your Google Forms free</FButton>
         </div>
       </div>
     </section>
@@ -171,25 +156,38 @@
             <li>Send responses to Google Sheets, Slack, Notion or Zapier, or to your own system with a webhook.</li>
           </ul>
         </div>
-        <div class="gfa-after__media">
-          <img
-            v-if="SHOTS.workflowApproval.url"
-            :src="SHOTS.workflowApproval.url"
-            :width="SHOTS.workflowApproval.width"
-            :height="SHOTS.workflowApproval.height"
-            :alt="SHOTS.workflowApproval.alt"
-            class="gfa-shot"
-            loading="lazy"
-          />
+        <div
+          class="gfa-mail"
+          role="img"
+          aria-label="Example approval email: Maya Torres registered for a workshop, and the approver can click Approve or Reject."
+        >
+          <p class="gfa-mail__subject">Approve Maya’s workshop registration?</p>
+          <p class="gfa-mail__to">To: workshops@example.com</p>
+          <dl class="gfa-mail__answers">
+            <div>
+              <dt>Full name</dt>
+              <dd>Maya Torres</dd>
+            </div>
+            <div>
+              <dt>Session</dt>
+              <dd>Saturday morning</dd>
+            </div>
+            <div>
+              <dt>Workshop fee</dt>
+              <dd>$40.00</dd>
+            </div>
+          </dl>
+          <span class="gfa-mail__btn">Approve</span>
+          <span class="gfa-mail__btn gfa-mail__btn--reject">Reject</span>
         </div>
       </div>
     </section>
 
     <CardGrid
-      eyebrow="Features"
-      :title="featuresTitle"
-      description="The features people switch from Google Forms for, with the plan that includes each one."
-      :cards="featureCards"
+      eyebrow="Advanced fields"
+      :title="fieldsTitle"
+      description="Google Forms has 12 question types. Formester covers the everyday ones too, and adds fields like these."
+      :cards="fieldCards"
       class="page-component-item"
     />
 
@@ -211,40 +209,11 @@ import CallToActionSection from '@/components/CallToActionSection.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import FButton from '@/components/UI/FButton.vue'
-import HeroTabShowcase from '@/components/home/HeroTabShowcase/HeroTabShowcase.vue'
+import HeroV2 from '@/components/v2/HeroV2.vue'
 import SectionHeader from '@/components/v2/SectionHeader.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
 import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
-
-// Real app screenshots (see Drive formester-marketing/google-forms-alternative/screenshots.md).
-// CMS upload is pending; fill in each url once uploaded. Images render only when a url is set.
-const SHOTS = {
-  importOptions: {
-    url: '',
-    width: 1440,
-    height: 440,
-    alt: 'Formester Import Form screen with options to import from Typeform, Google Forms, JotForm and Formstack',
-  },
-  importPick: {
-    url: '',
-    width: 1440,
-    height: 680,
-    alt: 'Import from Google Forms step asking to connect a Google account and pick the forms to migrate',
-  },
-  importedBuilder: {
-    url: '',
-    width: 1440,
-    height: 1700,
-    alt: 'A Google Forms event registration form opened in the Formester builder after import, with every question and choice intact',
-  },
-  workflowApproval: {
-    url: '',
-    width: 1440,
-    height: 1116,
-    alt: 'Formester workflow builder: a new registration goes to an approval step, then branches to a confirmation or waitlist email',
-  },
-}
 
 const PAGE_URL = 'https://formester.com/google-forms-alternative/'
 const META_TITLE = 'Free Google Forms Alternative for Business | Formester'
@@ -252,108 +221,105 @@ const META_DESCRIPTION =
   'Switch from Google Forms to Formester. Take payments, collect files without a Google sign-in, and import your forms. Free plan, unlimited responses.'
 const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
 const signUpUrl = 'https://app.formester.com/users/sign_up'
+const IMPORT_PATH = '/forms/create/import/google-forms'
+const importUrl = `https://app.formester.com${IMPORT_PATH}`
+// New visitors sign up first; `next` then opens the importer. The plain import URL sends them to sign-in instead.
+const importSignUpUrl = `${signUpUrl}?next=${IMPORT_PATH}`
 
 const heroTitle = [
-  { id: 1, text: 'Formester, the free Google Forms alternative ', highlight: false },
-  { id: 2, text: 'for forms that do more', highlight: true },
+  { id: 1, text: 'The free Google Forms alternative with ', highlight: false },
+  { id: 2, text: 'payments, signatures and approvals', highlight: true },
 ]
 const heroDescription =
-  'Take payments, collect files without a Google sign-in, and keep work moving after someone submits. Bring your Google Forms with you using the built-in importer.'
-const heroButton = [{ id: 1, link: signUpUrl, text: 'Get started, it’s free', type: 'Primary' }]
-
-const checkIcon = {
-  imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/check_icon_79357fa908.png',
-  imageAlt: '',
-  width: 50,
-  height: 50,
-}
-const tabImage = (file, alt) => ({
-  imageUrl: `https://formester-strapi.s3.ap-south-1.amazonaws.com/${file}`,
-  imageAlt: alt,
-  width: 644,
-  height: 430,
-})
-const tabFeatures = (texts) => texts.map((text, i) => ({ id: i + 1, featureTitle: text, icon: checkIcon }))
-const heroTabs = [
-  {
-    id: 1,
-    navTitle: 'AI form builder',
-    title: 'Describe a form and AI drafts it',
-    image: tabImage('1_59b374ccda.svg', 'Formester form builder with a business loan application form'),
-    feature: tabFeatures([
-      'Describe the form you need and AI builds the first draft.',
-      'Edit every question, page and setting in the drag-and-drop builder.',
-      'Free plan includes 2 AI-built forms a day.',
-    ]),
-  },
-  {
-    id: 2,
-    navTitle: 'Customize',
-    title: 'Make every form look like your brand',
-    image: tabImage('2_9858e4a848.svg', 'Formester theme settings changing the colors of a training evaluation form'),
-    feature: tabFeatures([
-      'Pick a theme and add your logo on the Free plan.',
-      'Save your fonts and colors in a brand kit on Personal.',
-      'Remove Formester branding from $12/mo, billed yearly.',
-    ]),
-  },
-  {
-    id: 3,
-    navTitle: 'PDF documents',
-    title: 'Turn each response into a PDF',
-    image: tabImage('Custom_PD_Fs_540a7f8924.svg', 'A payment form response turned into a PDF invoice by Formester'),
-    feature: tabFeatures([
-      'Design the PDF layout once and fill it from every submission.',
-      'Email the PDF to the respondent or your team automatically.',
-      'Included in the Business plan, $45/mo billed yearly.',
-    ]),
-  },
-  {
-    id: 4,
-    navTitle: 'Team collaboration',
-    title: 'Build forms together',
-    image: tabImage(
-      'Collaboration_c73d6f0d4c.svg',
-      'Two team members editing a flower order form together in Formester',
-    ),
-    feature: tabFeatures([
-      'Invite team members and edit forms together in real time.',
-      'Control who can edit or only view each form.',
-      'Included in the Business plan, $45/mo billed yearly.',
-    ]),
-  },
+  'Take payments and collect signatures in the form, then send each response to someone for approval. You can import the Google Forms you already have.'
+const heroButtons = [
+  { id: 1, link: signUpUrl, text: 'Start free', type: 'Primary', showArrow: true },
+  { id: 2, link: importSignUpUrl, text: 'Import your Google Forms', type: 'Secondary' },
 ]
+// Drawn to match how each product renders a published form, so the colors, radii and fonts below are theirs.
+const heroMockupHtml = `
+<div class='gfa-hero' role='img' aria-label='The same workshop registration form in Google Forms and in Formester. The Formester version also collects a signature and a $40 payment.'>
+  <div class='gfa-hero__col gfa-hero__col--google'>
+    <span class='gfa-hero__tag'>Google Forms</span>
+    <div class='gfa-g'>
+      <div class='gfa-g__card gfa-g__card--head'>
+        <p class='gfa-g__title'>Workshop registration</p>
+        <p class='gfa-g__note'>* Indicates required question</p>
+      </div>
+      <div class='gfa-g__card'>
+        <p class='gfa-g__q'>Full name <i>*</i></p>
+        <p class='gfa-g__line'>Your answer</p>
+      </div>
+      <div class='gfa-g__card'>
+        <p class='gfa-g__q'>Which session? <i>*</i></p>
+        <p class='gfa-g__radio'>Saturday morning</p>
+        <p class='gfa-g__radio'>Sunday morning</p>
+      </div>
+      <div class='gfa-g__foot'><span class='gfa-g__submit'>Submit</span><span class='gfa-g__clear'>Clear form</span></div>
+    </div>
+  </div>
+  <div class='gfa-hero__col gfa-hero__col--formester'>
+    <span class='gfa-hero__tag gfa-hero__tag--us'>Formester</span>
+    <div class='gfa-f'>
+      <p class='gfa-f__title'>Workshop registration</p>
+      <p class='gfa-f__label'>Full name <i>*</i></p>
+      <p class='gfa-f__input'>Maya Torres</p>
+      <p class='gfa-f__label'>Which session? <i>*</i></p>
+      <p class='gfa-f__radio gfa-f__radio--on'>Saturday morning</p>
+      <p class='gfa-f__radio'>Sunday morning</p>
+      <p class='gfa-f__label'>Signature <i>*</i></p>
+      <p class='gfa-f__sign'></p>
+      <p class='gfa-f__label'>Workshop fee</p>
+      <div class='gfa-f__pay'><p class='gfa-f__input'>USD</p><p class='gfa-f__input'>40</p></div>
+      <span class='gfa-f__submit'>Pay and register</span>
+    </div>
+  </div>
+</div>`
 
 const badgesTitle = [{ id: 1, text: 'Rated by Formester users', highlight: false }]
 
-const whyTitle = 'Why look for a Google Forms alternative?'
+const whyTitle = [
+  { text: 'Why look for a ', highlight: false },
+  { text: 'Google Forms alternative?', highlight: true },
+]
 const whyDescription =
-  'Google Forms works well for simple, internal forms. These limits are what send people looking for an alternative to Google Forms once a form goes out to customers, applicants or parents.'
-const whyList = [
+  'Google Forms works well for simple, internal forms. These limits show up when customers, applicants or parents fill out your form.'
+const whyCards = [
   {
-    id: 1,
-    header: 'Respondents have to sign in to Google',
-    body: 'File upload questions, Limit to 1 response and verified email collection only work after the respondent signs in to a Google account. People without one get stuck. Formester’s public forms don’t ask respondents to sign in, even to upload a file.',
+    title: 'One upload question locks the whole form',
+    body: 'Add a file upload to a Google Form and people must sign in to Google before they can see any question. Anyone can open a public Formester form and attach files without an account.',
+    link: '/features/file-upload-forms/',
+    linkText: 'File upload forms',
   },
   {
-    id: 2,
-    header: 'Logic works only at the section level',
-    body: 'Google Forms sends people to a section based on a multiple choice or dropdown answer. You can’t hide a single question or add up a total. Formester has a calculation field on the Free plan and question-level conditional logic on Personal, $12/mo billed yearly.',
+    title: 'It can’t take a payment',
+    body: 'You need an add-on or a separate payment link for orders and paid events. Formester has Stripe, PayPal and Authorize.net fields on the Free plan.',
+    link: '/features/online-payments/',
+    linkText: 'Online payments',
   },
   {
-    id: 3,
-    header: 'There’s no built-in payment question',
-    body: 'Google Forms has no payment question, so order and registration forms need a third-party add-on or a separate payment link. Formester has Stripe and PayPal fields on the Free plan.',
+    title: 'There’s no signature question',
+    body: 'People can only type their name or upload a signed file. Formester has a signature field on the Free plan, so they sign with a mouse or a finger.',
+    link: '/features/electronic-signature/',
+    linkText: 'E-signatures',
   },
   {
-    id: 4,
-    header: 'Forms still look and link like Google',
-    body: 'You can change the theme color, header image and fonts, but forms are shared from Google’s own links. Formester adds your logo and themes on Free, removes its own branding on Personal, and lets you use your own domain and custom CSS on Business.',
+    title: 'Its logic only jumps between sections',
+    body: 'Google Forms can send people to a different section based on one answer. Formester has advanced conditional logic: combine several answers to show questions, make them required, skip pages or change a total. It starts on the Personal plan.',
+    link: '/features/conditional-logic/',
+    linkText: 'Conditional logic',
   },
   {
-    id: 5,
-    header: 'Responses don’t start the next step',
-    body: 'Google Forms can email you about new responses and send respondents a copy of their answers. Formester also sends custom emails to respondents, routes responses through approvals, and turns each submission into a PDF on the Business plan.',
+    title: 'There’s no approval step',
+    body: 'Google Forms can email you about a new response, and the rest is up to you. Formester can email it to an approver and send a different follow-up for each decision.',
+    link: '/features/workflows/',
+    linkText: 'Workflows',
+  },
+  {
+    title: 'You can’t design much',
+    body: 'Google Forms lets you change the colors, fonts and header image. Formester also gives you ready-made themes, your logo, page layouts and control over spacing, borders and buttons. Business adds custom CSS and your own domain.',
+    link: '/features/branding-kit/',
+    linkText: 'Branding kit',
   },
 ]
 
@@ -377,7 +343,7 @@ const pickCards = [
       'People outside your organization fill out your forms, upload files or pay.',
       'Questions should change based on earlier answers.',
       'Each response should send an email, start an approval or create a PDF.',
-      'The form should carry your brand, not Google’s.',
+      'You want more control over the design than colors, fonts and a header image.',
     ],
   },
 ]
@@ -386,73 +352,65 @@ const pickCards = [
 // Google Forms facts: Google's Docs Editors Help pages (December 2026); cells saying Google Forms has no
 // built-in signature question, approval step or custom domain come from the product's question types and links.
 // See Drive formester-marketing/google-forms-alternative/capability-audit.md.
-const compareTables = [
+const compareTitle = [
+  { text: 'Formester vs ', highlight: false },
+  { text: 'Google Forms', highlight: true },
+]
+const compareGroups = [
   {
-    id: 'free-plan',
-    eyebrow: 'Free plans',
-    title: [
-      { text: 'Free plan ', highlight: false },
-      { text: 'comparison', highlight: true },
-    ],
-    description: 'What you get for $0 on each, as of December 2026. Paid prices are per month, billed yearly.',
-    cols: [{ label: 'Formester Free', us: true }, { label: 'Google Forms' }],
+    title: 'Where Formester does more',
     rows: [
-      { label: 'Price', values: ['$0', '$0 for personal use'] },
-      {
-        label: 'Google sign-in for respondents',
-        values: ['Not needed on public forms', 'Needed for file uploads, Limit to 1 response and verified emails'],
-      },
+      { label: 'Payments', us: 'Stripe, PayPal and Authorize.net fields, Free', google: 'Third-party add-ons only' },
+      { label: 'Signatures', us: 'Signature field, Free', google: 'No signature question' },
+      { label: 'Approvals', us: 'Every plan. Free includes 100 workflow runs a month', google: 'No approval step' },
       {
         label: 'File uploads',
-        values: ['Included, 100 MB of storage in total', 'Included, saved to your Google Drive'],
+        us: 'No sign-in on public forms',
+        google: 'The whole form asks for a Google sign-in',
       },
       {
-        label: 'Branching',
-        values: [
-          'Question-level conditional logic on Personal, $12/mo',
-          'Go to a section based on a multiple choice or dropdown answer',
-        ],
+        label: 'Conditional logic',
+        us: 'Show or hide questions, make them required, skip pages and change totals. Personal, $12/mo',
+        google: 'Go to a section based on one answer',
       },
-      { label: 'Calculation field', values: ['Included', 'Not available'] },
-      { label: 'Payments', values: ['Stripe and PayPal', 'Third-party add-ons only'] },
-      { label: 'Quizzes', values: ['Auto-scoring and instant feedback', 'Answer keys, points and feedback'] },
-      { label: 'Close at a date or response count', values: ['Included', 'Included'] },
+      { label: 'Calculations', us: 'Calculation field, Free', google: 'Not available' },
       {
-        label: 'Emails to respondents',
-        values: ['Custom confirmation emails', 'A copy of their answers, when you collect emails'],
+        label: 'Form design',
+        us: 'Themes, logo, page layouts, fonts, colors, spacing and borders',
+        google: 'Colors, fonts and a header image',
       },
-      { label: 'Drop-off analysis by page', values: ['Included', 'Summary charts per question'] },
-      { label: 'Google Sheets', values: ['1 connected sheet, unlimited on Personal', 'Built in'] },
+      {
+        label: 'Verify a respondent’s email',
+        us: 'A code sent to any inbox. Personal, $12/mo',
+        google: 'Needs a Google sign-in',
+      },
+      { label: 'PDF of each response', us: 'Automatic, in your layout. Business, $45/mo', google: 'Print it yourself' },
+      { label: 'Custom domain', us: 'Business, $45/mo', google: 'Google links only' },
     ],
   },
   {
-    id: 'beyond-google-forms',
-    eyebrow: 'Beyond the basics',
-    title: [
-      { text: 'What Google Forms ', highlight: false },
-      { text: 'doesn’t include', highlight: true },
-    ],
-    description: 'Formester plan prices in USD per month, billed yearly, as of December 2026.',
-    footnote: true,
-    cols: [{ label: 'Formester', us: true }, { label: 'Google Forms' }],
+    title: 'About the same',
     rows: [
-      { label: 'Payment fields (Stripe, PayPal)', values: ['Free', 'Not built in'] },
-      { label: 'Signature field', values: ['Free', 'No signature question'] },
-      { label: 'Approval workflows', values: ['Every plan, from Free', 'No approval step'] },
+      { label: 'Price to start', us: '$0', google: '$0 for personal use' },
+      { label: 'Quizzes', us: 'Auto-scoring and instant feedback, Free', google: 'Answer keys, points and feedback' },
+      { label: 'Close at a date or response count', us: 'Included', google: 'Included' },
+    ],
+  },
+  {
+    title: 'Where Google Forms gives you more for free',
+    rows: [
       {
-        label: 'Email verification without a Google account',
-        values: ['Personal, $12/mo', 'Verified emails need a Google sign-in'],
+        label: 'Upload storage',
+        us: '100 MB in total on Free',
+        google: '1 GB per form by default, in your Google Drive',
       },
-      { label: 'Show or hide single questions', values: ['Personal, $12/mo', 'Section-level branching only'] },
-      { label: 'Custom domain and custom CSS', values: ['Business, $45/mo', 'Shared from Google’s own links'] },
-      {
-        label: 'PDF of each submission',
-        values: ['Business, $45/mo', 'No automatic PDF per response (Print all responses only)'],
-      },
+      { label: 'Saving a half-finished answer', us: 'Business, $45/mo', google: 'Saved for 30 days when signed in' },
+      { label: 'Emailing people a copy of their answers', us: 'Personal, $12/mo', google: 'Included' },
+      { label: 'Editing a form with teammates', us: 'Business, $45/mo', google: 'Included' },
+      { label: 'Google Sheets', us: '1 connected sheet on Free, unlimited on Personal', google: 'Built in' },
     ],
   },
 ]
-
 const switchTitle = [
   { text: 'How to switch from ', highlight: false },
   { text: 'Google Forms', highlight: true },
@@ -462,89 +420,99 @@ const afterTitle = [
   { text: 'after someone submits', highlight: true },
 ]
 
-const featuresTitle = [
-  { text: 'Why choose ', highlight: false },
-  { text: 'Formester?', highlight: true },
+const fieldsTitle = [
+  { text: 'Fields you won’t find ', highlight: false },
+  { text: 'in Google Forms', highlight: true },
 ]
-const featureCards = [
+// Field list and limits: formester-app app/javascript/components/builder/form-initials.json.
+const fieldCards = [
   {
-    tag: 'Personal plan',
-    title: 'Conditional logic',
-    body: 'Show or hide questions and skip pages based on earlier answers, so people only see what applies to them.',
-    link: '/features/conditional-logic/',
-    linkText: 'See conditional logic',
+    tag: 'Free plan',
+    title: 'Repeater',
+    body: 'People add another row for each child, guest or past job, so you don’t have to guess how many to allow.',
   },
   {
     tag: 'Free plan',
-    title: 'Payments in the form',
-    body: 'Charge for orders, registrations and bookings with Stripe or PayPal fields, right inside the form.',
-    link: '/features/online-payments/',
-    linkText: 'See online payments',
+    title: 'Matrix with mixed columns',
+    body: 'Google Forms grids take one or more ticks per row. Here each column can also be text, a number or a dropdown.',
   },
   {
     tag: 'Free plan',
-    title: 'File uploads with no sign-in',
-    body: 'Anyone with the link can attach files. Storage is 100 MB on Free, 1 GB on Personal and 50 GB on Business.',
-    link: '/features/file-upload-forms/',
-    linkText: 'See file upload forms',
-  },
-  {
-    tag: 'Personal plan',
-    title: 'Email verification',
-    body: 'Send respondents a code to confirm their email address before they submit, with no Google account needed.',
-    link: '/features/email-verification/',
-    linkText: 'See email verification',
+    title: 'Auto unique ID',
+    body: 'Give every response its own number, with a prefix you choose, for invoices, tickets or applications.',
+    link: '/features/auto-unique-id/',
+    linkText: 'See auto unique ID',
   },
   {
     tag: 'Free plan',
-    title: 'Drop-off analysis',
-    body: 'See which page people leave your form on, so you know what to shorten or reword.',
-    link: '/features/form-analytics/',
-    linkText: 'See form analytics',
+    title: 'Calculation',
+    body: 'Add up prices, scores or quantities while people fill out the form.',
+    link: '/features/calculating-fields/',
+    linkText: 'See calculations',
   },
   {
     tag: 'Free plan',
-    title: 'Signature field',
-    body: 'Let people sign consent, waiver and agreement forms with a mouse or a finger.',
-    link: '/features/electronic-signature/',
-    linkText: 'See e-signatures',
+    title: 'Product catalogue',
+    body: 'Show products with prices, options and quantities, and take the order in one form.',
+    link: '/features/product-order-form/',
+    linkText: 'See order forms',
+  },
+  {
+    tag: 'Business plan',
+    title: 'Appointment scheduler',
+    body: 'Let people pick an open time slot and book it in the form.',
+    link: '/features/appointment-scheduler/',
+    linkText: 'See the scheduler',
+  },
+  {
+    tag: 'Free plan',
+    title: 'Ranking',
+    body: 'People drag options into order, so you learn what matters most to them.',
+  },
+  {
+    tag: 'Free plan',
+    title: 'Location',
+    body: 'Record where someone is from their phone’s GPS, for site visits, inspections and deliveries.',
+  },
+  {
+    tag: 'Free plan',
+    title: 'Answer review',
+    body: 'Show people all their answers before they submit, so they can fix mistakes first.',
   },
 ]
 
 const testimonialsHeading = [
-  { text: 'What teams say ', highlight: false },
-  { text: 'on G2', highlight: true },
+  { text: 'What our users say ', highlight: false },
+  { text: 'about Formester', highlight: true },
 ]
-// Verbatim excerpts from public G2 reviews (g2.com/products/formester/reviews), retrieved 13 Oct 2026,
-// as already used on pages/consent-form-generator.vue and pages/formstack-alternative.vue.
+// Verbatim excerpts. Trustpilot (trustpilot.com/review/formester.com) read 11 Dec 2026, G2 (g2.com/products/formester/reviews) read 13 Oct 2026.
 const testimonials = [
   {
     id: 1,
+    name: 'Ye Qi Lai',
+    position: 'Singapore (Trustpilot review)',
+    comment:
+      'Formester has everything I want in a form creator. … Formester is certainly a viable alternative to Google Forms.',
+  },
+  {
+    id: 2,
+    name: 'Heléne Jordaan',
+    position: 'Trustpilot review',
+    comment: 'The free plan is the best out of all the options I’ve compared. The AI is also very helpful.',
+  },
+  {
+    id: 3,
     name: 'Les W.',
     position: 'Chief Data Officer, mid-market company (G2 review)',
     comment:
       'The submission results page is nicely laid out as a table of entries … PDF and emailing options are solid and easy to use.',
   },
   {
-    id: 2,
-    name: 'Mark J.',
-    position: 'Webmaster, small business (G2 review)',
-    comment:
-      'Formester is a single, drop-in, full-service form-to-email solution that provides all the functions my website requires.',
-  },
-  {
-    id: 3,
+    id: 4,
     name: 'Karthik B.',
     position: 'Social Media Manager, mid-market company (G2 review)',
     comment:
       'Their support is top notch. They reply quickly for any query and also help in technical queries and troubleshooting.',
-  },
-  {
-    id: 4,
-    name: 'Verified user in Hospital & Health Care',
-    position: 'Small business (G2 review)',
-    comment:
-      'Having one place to create different types of forms and collect responses makes this part of my work easier.',
   },
 ]
 
@@ -554,52 +522,32 @@ const faqList = [
   {
     id: 1,
     header: 'Is there a better option than Google Forms?',
-    body: 'It depends on the job. For quick internal forms and Google Classroom quizzes, Google Forms works well and costs nothing. If you need payments, file uploads without a Google sign-in, question-level logic, or an approval or PDF after each response, Formester is a better fit, and its Free plan already covers payments and uploads.',
+    body: 'It depends on the job. For quick internal forms and Google Classroom quizzes, Google Forms works well and costs nothing. If you need payments, file uploads without a Google sign-in, advanced conditional logic, or an approval or PDF after each response, Formester is a better fit, and its Free plan already covers payments and uploads.',
   },
   {
     id: 2,
     header: 'Is there a free Google Forms alternative with unlimited responses?',
-    body: 'Yes. Formester’s Free plan includes unlimited forms and unlimited responses, plus Stripe and PayPal payments, file uploads, quiz auto-scoring and drop-off analysis. Free forms show a small Made with Formester badge, which you can remove on the Personal plan for $12/mo billed yearly ($13 monthly).',
+    body: 'Yes. Formester’s Free plan includes unlimited forms and unlimited responses, plus Stripe, PayPal and Authorize.net payments, file uploads, quiz auto-scoring and drop-off analysis. Free forms show a small Made with Formester badge, which you can remove on the Personal plan for $12/mo billed yearly ($13 monthly).',
   },
   {
     id: 3,
     header: 'Can I import my Google Forms into Formester?',
-    body: 'Yes, on every plan. Click Create new, then Import Form, choose Google Forms, connect your Google account and pick the forms in Google’s file picker. Formester rebuilds the questions, sections, answer-based section jumps, images, YouTube videos and quiz scoring for choice questions. Your existing responses stay in Google Forms and Google Sheets.',
+    body: 'Yes, on every plan. Click Create new, then Import Form, choose Google Forms, connect your Google account and pick the forms in Google’s file picker. Formester rebuilds the questions, sections, jumps between sections, images, YouTube videos and quiz scoring for choice questions. Section jumps are conditional logic, so they start working once you’re on the Personal plan. Your existing responses stay in Google Forms and Google Sheets.',
   },
   {
     id: 4,
-    header: 'Can a Formester form take payments?',
-    body: 'Yes. Add a Stripe or PayPal field to any form, including on the Free plan. Google Forms has no payment question, so people usually add a third-party add-on or send a separate payment link.',
-  },
-  {
-    id: 5,
     header: 'Do respondents need a Google account to fill out a Formester form?',
     body: 'No. Anyone with the link to a public form can answer every question, including file uploads, without signing in. In Google Forms, file upload questions, Limit to 1 response and verified email collection all ask respondents to sign in to Google. If you need to confirm who is answering, Formester’s email verification sends a code to the respondent’s inbox on the Personal plan.',
   },
   {
-    id: 6,
-    header: 'Does Formester have conditional logic like Google Forms sections?',
-    body: 'Yes, and it works on single questions too. Google Forms sends people to a section based on a multiple choice or dropdown answer. Formester can also show or hide one question and skip pages based on earlier answers. Conditional logic is part of the Personal plan, $12/mo billed yearly.',
-  },
-  {
-    id: 7,
+    id: 5,
     header: 'Can I keep sending responses to Google Sheets?',
     body: 'Yes. Connect a Google Sheet and new responses are added to it as they come in. The Free plan includes one connected sheet, and Personal and Business remove that limit.',
   },
   {
-    id: 8,
-    header: 'Can Formester grade quizzes like Google Forms?',
-    body: 'Yes. Quiz auto-scoring and instant answer feedback are on the Free plan, and you can add a quiz timer on Personal. When you import a Google Forms quiz, the points and feedback for multiple choice, checkbox and dropdown questions carry over.',
-  },
-  {
-    id: 9,
+    id: 6,
     header: 'Is Formester secure, and where is my data stored?',
-    body: 'Formester is hosted on AWS through Heroku, encrypts data in transit with TLS, and stores data in the US. It follows GDPR. Every plan includes spam protection with reCAPTCHA and Cloudflare Turnstile, and paid plans add AI spam filtering.',
-  },
-  {
-    id: 10,
-    header: 'When should I stay on Google Forms?',
-    body: 'Stay if your forms are internal, everyone already signs in with Google Workspace, and you want answers in a Sheet with no setup. It is also the natural choice for quizzes in Google Classroom. Switch when you need to take payments, collect files from people outside your organization, or do something with each response after it arrives.',
+    body: 'Formester is hosted on AWS, encrypts data in transit with TLS, and stores data in the US. It follows GDPR. Every plan includes spam protection with reCAPTCHA and Cloudflare Turnstile, and paid plans add AI spam filtering.',
   },
 ]
 
@@ -657,7 +605,7 @@ useJsonld([
         inLanguage: 'en-US',
         isPartOf: { '@id': 'https://formester.com/#website' },
         breadcrumb: { '@id': `${PAGE_URL}#breadcrumb` },
-        dateModified: '2026-12-01',
+        dateModified: '2026-12-11',
       },
       {
         '@id': `${PAGE_URL}#breadcrumb`,
@@ -778,6 +726,63 @@ useJsonld([
   background: #f0ebfa;
   color: #6434d0;
 }
+.gfa-table .gfa-table__group th {
+  padding: 20px 16px 10px;
+  font-weight: 600;
+  background: var(--gray-50, #f9fafb);
+}
+.gfa-mail {
+  padding: 28px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--gray-900, #101828);
+  border: 1px solid var(--gray-200, #eaecf0);
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(15, 14, 26, 0.1);
+}
+.gfa-mail p {
+  margin: 0;
+}
+.gfa-mail__subject {
+  font-size: 18px;
+  font-weight: 600;
+}
+.gfa-mail .gfa-mail__to {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--gray-500);
+}
+.gfa-mail__answers {
+  margin: 20px 0;
+  border-top: 1px solid var(--gray-200, #eaecf0);
+}
+.gfa-mail__answers div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--gray-200, #eaecf0);
+}
+.gfa-mail__answers dt {
+  font-weight: 400;
+  color: var(--gray-500);
+}
+.gfa-mail__answers dd {
+  margin: 0;
+}
+.gfa-mail__btn {
+  display: inline-block;
+  min-width: 96px;
+  margin-right: 8px;
+  padding: 11px 24px;
+  font-weight: 600;
+  text-align: center;
+  color: #fff;
+  background: #067647;
+  border-radius: 8px;
+}
+.gfa-mail__btn--reject {
+  background: #dc2626;
+}
 .gfa-footnote {
   margin-top: var(--space-6);
   text-align: center;
@@ -836,18 +841,6 @@ useJsonld([
 .gfa-step p {
   margin: 0;
 }
-.gfa-shot {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin-top: var(--space-4);
-  border: 1px solid var(--gray-200, #eaecf0);
-  border-radius: 12px;
-  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.06);
-}
-.gfa-shot--tall {
-  max-width: 560px;
-}
 .gfa-switch__cta {
   display: flex;
   justify-content: center;
@@ -864,15 +857,9 @@ useJsonld([
   gap: var(--space-8);
   align-items: center;
 }
-.gfa-after__media:has(img) {
-  display: block;
-}
 @media (min-width: 992px) {
-  .gfa-after__grid:has(.gfa-after__media img) {
+  .gfa-after__grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  }
-  .gfa-after__grid:not(:has(.gfa-after__media img)) {
-    max-width: 760px;
   }
 }
 .gfa-after__list {
@@ -946,6 +933,204 @@ useJsonld([
   }
   .gfa-table tbody tr td:last-child {
     border-bottom: 0;
+  }
+}
+</style>
+
+<!-- HeroV2 renders the mockup with v-html, so scoped styles can't reach it. -->
+<style>
+.hero-v2__media:has(.gfa-hero) {
+  min-width: 0;
+}
+.gfa-hero {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  text-align: left;
+}
+.gfa-hero p {
+  margin: 0;
+}
+.gfa-hero i {
+  font-style: normal;
+  color: #d93025;
+}
+.gfa-hero__col {
+  grid-row: 1;
+  min-width: 0;
+}
+.gfa-hero__col--google {
+  grid-column: 1 / 8;
+}
+.gfa-hero__col--formester {
+  grid-column: 6 / 13;
+  margin-top: 64px;
+  z-index: 1;
+}
+.gfa-hero__tag {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-500);
+}
+.gfa-hero__tag--us {
+  display: block;
+  margin-bottom: 0;
+  padding: 10px 20px;
+  color: #fff;
+  background: var(--violet-500);
+  border-radius: 14px 14px 0 0;
+}
+
+.gfa-g {
+  padding: 12px;
+  font-family: Roboto, Arial, sans-serif;
+  color: #202124;
+  background: #ededfb;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(15, 14, 26, 0.1);
+}
+.gfa-g__card {
+  margin-bottom: 10px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+}
+.gfa-g__card--head {
+  border-top: 8px solid #5747e0;
+}
+.gfa-g__title {
+  font-size: 20px;
+  line-height: 1.3;
+}
+.gfa-hero .gfa-g__note {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #d93025;
+}
+.gfa-g__q {
+  font-size: 14px;
+}
+.gfa-hero .gfa-g__line {
+  width: 60%;
+  margin-top: 16px;
+  padding-bottom: 5px;
+  font-size: 13px;
+  color: #70757a;
+  border-bottom: 1px solid #dadce0;
+}
+.gfa-hero .gfa-g__radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  font-size: 13px;
+}
+.gfa-g__radio::before {
+  content: '';
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #5f6368;
+  border-radius: 50%;
+}
+.gfa-g__foot {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 4px 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+.gfa-g__submit {
+  padding: 8px 20px;
+  color: #fff;
+  background: #5747e0;
+  border-radius: 4px;
+}
+.gfa-g__clear {
+  color: #5747e0;
+}
+
+.gfa-f {
+  padding: 20px;
+  color: #101828;
+  background: #fff;
+  border-radius: 0 0 14px 14px;
+  box-shadow:
+    0 24px 80px rgba(15, 14, 26, 0.18),
+    0 8px 24px rgba(15, 14, 26, 0.08);
+}
+.gfa-f__title {
+  font-size: 20px;
+  font-weight: 700;
+}
+.gfa-hero .gfa-f__label {
+  margin: 14px 0 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.gfa-f__input,
+.gfa-f__radio,
+.gfa-f__sign {
+  font-size: 14px;
+  border: 1px solid #d0d5dd;
+  border-radius: 4px;
+}
+.gfa-f__input {
+  padding: 8px 12px;
+}
+.gfa-f__radio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  color: #344054;
+}
+.gfa-hero .gfa-f__radio + .gfa-f__radio {
+  margin-top: 6px;
+}
+.gfa-f__radio::before {
+  content: '';
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #d0d5dd;
+  border-radius: 50%;
+}
+.gfa-f__radio--on::before {
+  border: 5px solid var(--violet-500);
+}
+.gfa-f__sign {
+  height: 72px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 190 60' fill='none' stroke='%23101828' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 46C18 30 23 16 28 13c4-2 2 14 3 25 5-12 11-24 16-25 4 0-1 19 0 29 1 4 5 1 8-4 3-6 9-9 12-6-5-2-12 4-11 9 2 4 9-2 11-8-1 5 0 9 3 8 4-1 7-7 9-10-1 5 0 9 4 8 4-2 8-8 9-11-1 8-5 22-11 22-5-1 4-12 13-16 5-2 8-6 11-6-4-1-10 4-9 9 2 4 9-2 11-8-1 5 0 9 4 8 7-2 12-12 16-27m-10 9c8-2 18-3 27-3'/%3E%3Cpath d='M20 54c45-5 95-7 150-5' stroke-width='1.4'/%3E%3C/svg%3E")
+    12px center / auto 54px no-repeat;
+}
+.gfa-f__pay {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 8px;
+}
+.gfa-f__submit {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 9px 17px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--violet-500);
+  border-radius: 3px;
+}
+
+@media (max-width: 480px) {
+  .gfa-hero__col--google {
+    grid-column: 1 / 11;
+  }
+  .gfa-hero__col--formester {
+    grid-row: 2;
+    grid-column: 2 / 13;
+    margin-top: -150px;
   }
 }
 </style>
