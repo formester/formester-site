@@ -123,6 +123,11 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
+    // Thin pitch post merged into the Google Forms alternative landing page (Dec 2026).
+    // Static output only emits a meta-refresh; Amplify holds the real 301.
+    '/blog/why-formester-is-the-best-google-forms-alternative/': {
+      redirect: { to: '/google-forms-alternative/', statusCode: 301 },
+    },
     // Our HIPAA Trust Center is hosted by Accountable. Static output only emits a meta-refresh;
     // the real redirect must be an Amplify custom rule.
     '/trust/': {
