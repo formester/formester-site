@@ -167,6 +167,8 @@ publishedAt: "2026-06-04T14:27:46.055Z"
 <li><strong>Look like yours:</strong> a header image, a theme color and Google's fonts, with the Google Forms footer on every page.</li>
 </ul>
 
+<p>If two or three of these limits apply to the same questionnaire, a <a href="/google-forms-alternative/">Google Forms alternative</a> will save you more time than another workaround.</p>
+
 <h2 id="formester">Where Formester fits</h2>
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/97c25bb247896fd8_formester-ai-survey-rating-one-click.gif" alt="Formester AI generating an event feedback survey with a five-star rating question and a ranking question" loading="lazy"></p>

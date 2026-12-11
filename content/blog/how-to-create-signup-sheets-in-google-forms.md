@@ -207,7 +207,7 @@ function updateSlots() {
 
 <h2 id="formester">Where Formester fits</h2>
 
-<p>If you run sign ups every week, the script and add-on routes mean extra setup each time. Formester has per-slot limits built into the form builder. On a Single Choice, Multiple Choice, Picture Choice or Drop Down question, turn on <strong>Limit Responses Per Option</strong> and type how many people each slot can take. When a slot fills, it shows as Full and can't be picked, or you can hide it. If two people try for the last place at once, the second one is asked to choose another slot, so a slot never goes over its cap. Option limits are part of the Business plan.</p>
+<p>If you run sign ups every week, the script and add-on routes mean extra setup each time. <a href="/google-forms-alternative/">Formester, a Google Forms alternative,</a> has per-slot limits built into the form builder. On a Single Choice, Multiple Choice, Picture Choice or Drop Down question, turn on <strong>Limit Responses Per Option</strong> and type how many people each slot can take. When a slot fills, it shows as Full and can't be picked, or you can hide it. If two people try for the last place at once, the second one is asked to choose another slot, so a slot never goes over its cap. Option limits are part of the Business plan.</p>
 
 <p>For a cap on the whole form, <a href="/features/form-limiter/">Form Limiter</a> sets a maximum number of responses plus open and close dates, and shows your message once the form closes. If your sign up is really a booking with set times, <a href="/features/appointment-scheduler/">the appointment scheduler</a> lets each slot take one person or several, and it is also on the Business plan.</p>
 

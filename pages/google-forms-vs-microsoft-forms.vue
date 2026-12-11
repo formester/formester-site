@@ -1568,6 +1568,24 @@
             </header>
 
             <div class="fmstr-cmp-gvm-other-alts__grid">
+              <a class="fmstr-cmp-gvm-other-alts__tile" href="https://formester.com/google-forms-alternative/">
+                <h3 class="fmstr-cmp-gvm-other-alts__name">
+                  <span style="display: inline-flex; align-items: center; gap: 8px"
+                    ><img
+                      src="https://ssl.gstatic.com/docs/forms/device_home/android_192.png"
+                      alt="Google Forms alternative logo"
+                      width="20"
+                      height="20"
+                      loading="lazy"
+                      style="width: 20px; height: 20px; border-radius: 4px; display: block; flex-shrink: 0"
+                    />Google Forms alternative</span
+                  >
+                </h3>
+                <p class="fmstr-cmp-gvm-other-alts__bestfor">
+                  A closer look at Google Forms on its own, including where section-level branching runs out.
+                </p>
+                <span class="fmstr-cmp-gvm-other-alts__link">Compare &rarr;</span>
+              </a>
               <a class="fmstr-cmp-gvm-other-alts__tile" href="https://formester.com/jotform-alternative/">
                 <h3 class="fmstr-cmp-gvm-other-alts__name">
                   <span style="display: inline-flex; align-items: center; gap: 8px"

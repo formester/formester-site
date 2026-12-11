@@ -84,7 +84,7 @@ publishedAt: "2026-06-05T02:14:37.000Z"
 
 <h2 id="formester">Where Formester fits</h2>
 
-<p>Google Forms makes you choose between blocking duplicate responses and keeping the form anonymous. Formester does not. It can limit each person to one response by IP address, so nobody has to sign in.</p>
+<p>Google Forms makes you choose between blocking duplicate responses and keeping the form anonymous. Formester does not. It can limit each person to one response by IP address, so nobody has to sign in. File uploads work without a sign-in too, which is another reason people look for a <a href="/google-forms-alternative/">Google Forms alternative</a>.</p>
 <p><a href="https://formester.com/features/spam-protection/">Spam protection</a> is separate from identity. Invisible reCAPTCHA and AI spam scoring both work without a respondent account. You can also restrict the form to the domains you list, or start from a <a href="https://formester.com/templates/">survey template</a> instead of stripping identifying fields out of a blank form.</p>
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">

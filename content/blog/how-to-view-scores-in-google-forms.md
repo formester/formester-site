@@ -239,6 +239,8 @@ publishedAt: "2026-08-26T05:25:48.941Z"
 </table>
 </div>
 
+<p>If more than one row in that table matters to you, compare what an <a href="/google-forms-alternative/">alternative to Google Forms</a> does with scored quizzes.</p>
+
 <p>The timer gap is the one people hit first, and it's solvable inside Google Forms if that's where you want to stay. We wrote up <a href="https://formester.com/blog/how-to-add-a-timer-to-your-google-quiz-includes-latest-alternative-works-without-add-ons-2023/">how to add a timer to a Google Forms quiz</a> separately.</p>
 
 <h2>Scoring the same quiz in Formester</h2>

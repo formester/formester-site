@@ -270,7 +270,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <li>A <a href="/workflow-templates/summarize-survey-responses-weekly/">weekly AI summary workflow</a> emails you the main themes in the past week's answers</li>
 </ul>
 
-<p>Every template opens in Formester's <a href="https://formester.com/">online form builder</a>, where you can change the fields, logic and branding, or <a href="https://formester.com/templates/">browse the full template library</a>.</p>
+<p>Every template opens in Formester's <a href="https://formester.com/">online form builder</a>, where you can change the fields, logic and branding, or <a href="https://formester.com/templates/">browse the full template library</a>. If you're deciding between the two tools, see <a href="/google-forms-alternative/">how Formester compares with Google Forms</a>.</p>
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Need payments or a response limit on your form?</p>

@@ -181,7 +181,7 @@ publishedAt: "2026-09-09T00:00:00.000Z"
 
 <p>That matters in places where the network is unreliable, such as a field inspection, a venue with poor reception, or a clinic in a basement. In those situations, offline collection can be the difference between getting the responses you need and losing the work.</p>
 
-<p>Formester does not put a native Formester app in the App Store. If a store-installed native app is the requirement, rather than simply having a form that works well on a phone, <a href="/blog/best-mobile-form-builders/">a mobile form builder comparison</a> is the better place to look.</p>
+<p>Formester does not put a native Formester app in the App Store. If a store-installed native app is the requirement, rather than simply having a form that works well on a phone, <a href="/blog/best-mobile-form-builders/">a mobile form builder comparison</a> is the better place to look. If you mostly want more than Google Forms offers, start with <a href="/google-forms-alternative/">Formester as a Google Forms alternative</a>.</p>
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Forms that work on a phone without an app</p>

@@ -139,7 +139,7 @@ publishedAt: "2025-10-26T17:24:02.503Z"
 
 <p>Formester creates a PDF from every submission with no template or add-on. <a href="/features/form-to-pdf/">Form to PDF</a> lays out each response for you, and you choose where it goes: attached to your notification email, sent to the respondent with the <a href="/features/autoresponder-email/">autoresponder</a>, saved to <a href="/integrations/google-drive/">Google Drive</a>, or offered as a download button after they submit. For a branded certificate or contract, design the layout once with <a href="/features/document-generation/">document generation</a>.</p>
 
-<p>You don't need to rebuild your form. In Formester, start a new form, choose <strong>Import Form</strong>, then <strong>Import from Google Forms</strong>, and pick the form from your Google account. Questions, sections and section logic come across, and every submission after the import gets its own PDF. Importing is free, and PDFs are part of the Business plan.</p>
+<p>You don't need to rebuild your form. In Formester, start a new form, choose <strong>Import Form</strong>, then <strong>Import from Google Forms</strong>, and pick the form from your Google account. Questions, sections and section logic come across, and every submission after the import gets its own PDF. Importing is free, and PDFs are part of the Business plan. See <a href="/google-forms-alternative/">how to switch from Google Forms</a> for each import step.</p>
 
 <img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/7cc9e69148364975_pdf-document-layout.webp" alt="A Formester PDF of a client intake submission, listing each question and its answer" width="800" height="641" loading="lazy" />
 

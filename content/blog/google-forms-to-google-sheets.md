@@ -148,7 +148,7 @@ publishedAt: "2026-06-15T05:01:18.289Z"
 <li>If the spreadsheet or its tab is deleted, the file is full, or the Google account loses access, Formester pauses the integration and emails the form owner. When you turn it back on, Formester adds the rows it missed.</li>
 </ul>
 
-<p>The free plan includes one Google Sheets integration, and paid plans include unlimited ones. If a website contact form is your source instead, see how to <a href="/blog/how-to-send-contact-form-data-to-google-sheets-free/">send contact form data to Google Sheets for free</a>. Formester also connects to other tools you might use next to Sheets, which you can browse on the <a href="/integrations/">integrations page</a>.</p>
+<p>The free plan includes one Google Sheets integration, and paid plans include unlimited ones. If a website contact form is your source instead, see how to <a href="/blog/how-to-send-contact-form-data-to-google-sheets-free/">send contact form data to Google Sheets for free</a>. Formester also connects to other tools you might use next to Sheets, which you can browse on the <a href="/integrations/">integrations page</a>. To move the form itself, see how Formester works as a <a href="/google-forms-alternative/">Google Forms alternative</a>.</p>
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Keep your Google Sheet in step with every submission</p>

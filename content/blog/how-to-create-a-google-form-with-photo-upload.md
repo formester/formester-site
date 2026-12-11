@@ -123,7 +123,7 @@ publishedAt: "2025-05-16T01:01:10.880Z"
 
 <p>Anyone without a Google account, such as a customer sending a photo of a damaged order or a job applicant who doesn't use Google, has to create one before a Google Form takes their photo.</p>
 
-<p>The fix is a form builder whose upload field works without an account. In Formester, the <a href="/features/file-upload-forms/">file upload field</a> is available on every plan, and respondents add a photo with no sign-in needed. You also get these photo settings:</p>
+<p>The fix is a <a href="/google-forms-alternative/">Google Forms alternative</a> whose upload field works without an account. In Formester, the <a href="/features/file-upload-forms/">file upload field</a> is available on every plan, and respondents add a photo with no sign-in needed. You also get these photo settings:</p>
 
 <ul>
 <li><strong>Require camera capture:</strong> on a phone, the field opens the front or back camera directly, so people send a photo taken on the spot instead of an old one from their gallery.</li>

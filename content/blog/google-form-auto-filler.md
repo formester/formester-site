@@ -113,7 +113,7 @@ publishedAt: "2026-09-01T00:00:00.000Z"
 
 <h2>Where Formester fits</h2>
 
-<p>Formester covers these gaps. Its <a href="/features/pre-fill-fields/">pre-fill fields</a> use the field label in the link instead of an entry ID. For example, a link that fills the name field can use <code>?name=Priya</code>. You can write the link without generating it first.</p>
+<p>Formester covers these gaps. Its <a href="/features/pre-fill-fields/">pre-fill fields</a> use the field label in the link instead of an entry ID. For example, a link that fills the name field can use <code>?name=Priya</code>. You can write the link without generating it first. Pre-fill is one difference, and our <a href="/google-forms-alternative/">Google Forms alternative page</a> lists the rest.</p>
 <p>The values stay editable, just like Google's. The respondent only fills in what is missing. The full walkthrough is in <a href="/blog/how-to-pre-fill-form-fields-by-url-parameters/">pre-fill form fields by URL parameters</a>.</p>
 <p>If you need to look up information when the form opens, you can <a href="/features/auto-fill-forms-with-external-data/">pull it from Airtable, Google Sheets, or Notion</a>. Once the respondent enters a trigger value, the matching details are added to the other fields. Each time the form opens, the data is fetched again, so the form can show current information instead of an old value saved in the link.</p>
 

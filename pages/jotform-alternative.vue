@@ -1262,6 +1262,13 @@
               </header>
 
               <div class="fmstr-cmp-jot-other-alts__grid">
+                <a class="fmstr-cmp-jot-other-alts__tile" href="https://formester.com/google-forms-alternative/">
+                  <h3 class="fmstr-cmp-jot-other-alts__name">Google Forms alternative</h3>
+                  <p class="fmstr-cmp-jot-other-alts__bestfor">
+                    Best for free internal Google Workspace use with Sheets as the destination.
+                  </p>
+                  <span class="fmstr-cmp-jot-other-alts__link">Compare →</span>
+                </a>
                 <a class="fmstr-cmp-jot-other-alts__tile" href="https://formester.com/zoho-forms-alternative/">
                   <h3 class="fmstr-cmp-jot-other-alts__name">Zoho Forms alternative</h3>
                   <p class="fmstr-cmp-jot-other-alts__bestfor">

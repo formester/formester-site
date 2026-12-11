@@ -125,7 +125,7 @@ publishedAt: "2024-05-13T07:37:13.844Z"
 <ul>
 <li><a href="/blog/how-to-collect-liability-waivers-without-manual-paperwork/">Collect liability waivers without paperwork</a>, for the contract and waiver cases.</li>
 <li><a href="/blog/how-to-auto-fill-and-sign-pdfs-with-a-form/">Auto-fill and sign PDFs with a form</a>, when the signature has to land on a document.</li>
-<li><a href="/blog/why-formester-is-the-best-google-forms-alternative/">Formester as a Google Forms alternative</a>, if the signature is one of several things you keep working around.</li>
+<li><a href="/google-forms-alternative/">Formester as a Google Forms alternative</a>, if the signature is one of several things you keep working around.</li>
 </ul>
 
 <section class="faq">

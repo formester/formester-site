@@ -1618,6 +1618,24 @@
                 </p>
                 <span class="fmstr-cmp-fb-other-alts__link">Compare &rarr;</span>
               </a>
+              <a class="fmstr-cmp-fb-other-alts__tile" href="https://formester.com/google-forms-alternative/">
+                <h3 class="fmstr-cmp-fb-other-alts__name">
+                  <span style="display: inline-flex; align-items: center; gap: 8px"
+                    ><img
+                      src="https://ssl.gstatic.com/docs/forms/device_home/android_192.png"
+                      alt=""
+                      width="20"
+                      height="20"
+                      loading="lazy"
+                      style="width: 20px; height: 20px; border-radius: 4px; display: block; flex-shrink: 0"
+                    />Google Forms alternative</span
+                  >
+                </h3>
+                <p class="fmstr-cmp-fb-other-alts__bestfor">
+                  Best for free internal use inside Google Workspace with Sheets as the destination.
+                </p>
+                <span class="fmstr-cmp-fb-other-alts__link">Compare &rarr;</span>
+              </a>
               <a class="fmstr-cmp-fb-other-alts__tile" href="https://formester.com/zoho-forms-alternative/">
                 <h3 class="fmstr-cmp-fb-other-alts__name">
                   <span style="display: inline-flex; align-items: center; gap: 8px"

@@ -111,7 +111,7 @@ publishedAt: "2026-06-05T03:35:16.000Z"
 
 <h2 id="formester">Where Formester fits</h2>
 
-<p>Section routing covers most branching forms. It stops being enough when one question should appear or disappear based on an earlier answer, because Google Forms only routes whole pages.</p>
+<p>Section routing covers most branching forms. It stops being enough when one question should appear or disappear based on an earlier answer, because Google Forms only routes whole pages. Our <a href="/google-forms-alternative/">Formester vs Google Forms comparison</a> covers the other places that page-only routing shows up.</p>
 <p>Formester's <a href="/features/conditional-logic/">conditional logic</a> works on single questions as well as pages. It is available on the Personal plan and up. A follow-up question can appear only when someone picks a certain option, without a separate section for it. Long forms can still be split into pages the way you would in Google Forms.</p>
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">

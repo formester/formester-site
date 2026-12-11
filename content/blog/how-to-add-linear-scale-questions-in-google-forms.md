@@ -148,7 +148,7 @@ publishedAt: "2026-06-05T02:14:37.000Z"
 
 <p>Responses come with summary charts for every rating field, so the average that Google Forms sends you to a spreadsheet for is on screen, and the form itself carries your logo and colours rather than a theme. The form also needs no Google account from anyone answering, which matters for a feedback link on a receipt or a slide.</p>
 
-<p>What Formester does not do is stretch a scale to 100 points either; if you need that, it is a number field with a minimum and a maximum, same as it is anywhere else.</p>
+<p>What Formester does not do is stretch a scale to 100 points either; if you need that, it is a number field with a minimum and a maximum, same as it is anywhere else. Our <a href="/google-forms-alternative/">Formester and Google Forms comparison</a> shows where each tool gives you more.</p>
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">A feedback survey the AI writes for you</p>

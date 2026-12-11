@@ -1290,6 +1290,13 @@
                   </p>
                   <span class="fmstr-cmp-zoh-other-alts__link">Compare →</span>
                 </a>
+                <a class="fmstr-cmp-zoh-other-alts__tile" href="https://formester.com/google-forms-alternative/">
+                  <h3 class="fmstr-cmp-zoh-other-alts__name">Google Forms alternative</h3>
+                  <p class="fmstr-cmp-zoh-other-alts__bestfor">
+                    Best for Google Workspace teams running internal surveys.
+                  </p>
+                  <span class="fmstr-cmp-zoh-other-alts__link">Compare →</span>
+                </a>
                 <a class="fmstr-cmp-zoh-other-alts__tile" href="https://formester.com/fillout-alternative/">
                   <h3 class="fmstr-cmp-zoh-other-alts__name">Fillout alternative</h3>
                   <p class="fmstr-cmp-zoh-other-alts__bestfor">Best for Airtable / Notion-first workflows.</p>
