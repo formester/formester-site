@@ -1,4 +1,10 @@
 import getTemplatesAndCategories from '@/utils/getTemplatesAndCategories'
+import { TOP_TEMPLATE_SLUGS } from '@/constants/top-templates'
+
+const topRank = ({ slug }) => {
+  const index = TOP_TEMPLATE_SLUGS.indexOf(slug)
+  return index === -1 ? TOP_TEMPLATE_SLUGS.length : index
+}
 
 export const useTemplateData = async () => {
   const itemsPerPage = 12
@@ -6,7 +12,8 @@ export const useTemplateData = async () => {
   // Fetch all template data once and cache it
   const { data: templateData, error: fetchError } = await useAsyncData('templates-global', async () => {
     try {
-      const { templates, categories } = await getTemplatesAndCategories()
+      const { templates: allTemplates, categories } = await getTemplatesAndCategories()
+      const templates = [...allTemplates].sort((a, b) => topRank(a) - topRank(b))
 
       const totalTemplates = templates.length
       const totalPages = Math.ceil(totalTemplates / itemsPerPage)

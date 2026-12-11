@@ -47,7 +47,9 @@ const currentCategory = computed(() => activeCategory.value || {})
 
 const currentCategoryName = computed(() => currentCategory.value.name || '')
 
-const metaTitle = computed(() => currentCategory.value.metaTitle || currentCategoryName.value)
+const metaTitle = computed(
+  () => currentCategory.value.metaTitle || `${currentCategoryName.value} Templates | Formester`
+)
 
 const metaDescription = computed(() => {
   const description = `Find the perfect template for ${currentCategoryName.value} with Formester's comprehensive library. Choose from a variety of customizable designs and create a professional look in no time.`
@@ -80,7 +82,7 @@ const listItems = computed(() => {
 })
 
 useHead(() => ({
-  title: `${currentCategoryName.value} Templates | Formester`,
+  title: metaTitle.value,
   meta: meta.value,
   link: [
     {
