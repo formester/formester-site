@@ -105,6 +105,7 @@ publishedAt: "2026-06-05T02:14:37.000Z"
 </ul>
 
 <p>Whichever you pick, keep it the same for every scale question in the form. A survey that runs 1 to 5, then 0 to 10, then 1 to 7 gets answers that cannot be compared and respondents who stop reading the labels.</p>
+<p>If you run NPS in Formester, the <a href="/workflow-templates/customer-satisfaction-survey-follow-up/">NPS follow-up workflow</a> alerts your team to scores of 6 or lower. It asks people who score 9 or 10 for a review.</p>
 
 <h2 id="likert">How do you make a Likert scale in Google Forms?</h2>
 

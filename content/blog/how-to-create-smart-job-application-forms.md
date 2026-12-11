@@ -20,7 +20,7 @@ publishedAt: "2024-09-20T02:50:15.687Z"
 
 Hiring can be hard, especially when you have to look through many job applications to find the best candidate. What if there was a way to rank candidates right away, just by using the form? 
 
-Well, with **[smart job application forms](/templates/job-application-form-2450/)** and **[conditional logic](/features/conditional-logic/)**, you can do exactly that! You’ll be able to rank applicants based on their answers and get their applications sent directly to your email.
+Well, with **[smart job application forms](/templates/job-application-form/)** and **[conditional logic](/features/conditional-logic/)**, you can do exactly that! You’ll be able to rank applicants based on their answers and get their applications sent directly to your email.
 
 In this post, I'll show you how to use **[Formester - The Best No-Code Form Builder](/)** to create a job application form, assign scores, and rank applicants easily.
 
@@ -98,7 +98,7 @@ Now that your form is built and scored, let’s test it out.
 ### Summary
 With **smart forms** and **conditional logic**, you can make your hiring process faster and easier. No more sifting through endless applications—rank applicants based on their experience, skills, and preferences with ease. 
 
-With Formester's powerful features, you can **[automate your hiring workflow](/integrations/)** and focus on top candidates right away, all without extra work.
+With Formester's powerful features, you can **[automate your hiring workflow](/workflow-templates/job-application-review/)** and focus on top candidates right away, all without extra work.
 
 Leverage the **[Drag-and-Drop interface](/features/drag-and-drop-form-builder/)** for quick form creation without coding. Simply drag fields where you need them, and build a fully customizable form in minutes. 
 

@@ -74,7 +74,7 @@
                 <p class="fmstr-cmp-fb-answer__answer">
                   Yes, if the free plan is what ran out on you. 123FormBuilder's free tier now allows one form with ten
                   fields, and payments do not unlock until the $49 Platinum plan; Formester keeps forms, fields, and
-                  Stripe or PayPal collection free. Where 123FormBuilder still wins is certified HIPAA, native
+                  Stripe or PayPal collection free. Where 123FormBuilder still wins is ISO 27001 certification, native
                   Salesforce forms, and its template library.
                 </p>
               </div>
@@ -150,7 +150,7 @@
                         d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
                       />
                       <path d="m9 12 2 2 4-4" /></svg></span
-                  ><span class="fmstr-cmp-fb-answer__need">Certified HIPAA with a BAA</span
+                  ><span class="fmstr-cmp-fb-answer__need">HIPAA plus ISO 27001 certification</span
                   ><span class="fmstr-cmp-fb-answer__pick fmstr-cmp-fb-answer__pick--c">123FormBuilder</span>
                 </li>
                 <li class="fmstr-cmp-fb-answer__row">
@@ -460,16 +460,17 @@
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-fb-glance__note-inline">(GDPR, UK GDPR, CCPA; not certified)</span>
+                      <span class="fmstr-cmp-fb-glance__note-inline"
+                        >HIPAA on Enterprise; no SOC 2 or ISO 27001 yet</span
+                      >
                     </td>
                     <td data-label="123FormBuilder" class="fmstr-cmp-fb-glance__cell">
                       <svg
@@ -515,8 +516,8 @@
               </span>
               <p class="fmstr-cmp-fb-glance__callout-text">
                 <strong>Worth knowing:</strong> the differences cluster in two places. What the free plan still allows,
-                and how early payments and file uploads sit behind a paid tier. On HIPAA and Salesforce, 123FormBuilder
-                is genuinely ahead.
+                and how early payments and file uploads sit behind a paid tier. On security certifications and
+                Salesforce, 123FormBuilder is genuinely ahead.
               </p>
             </div>
           </div>
@@ -967,7 +968,7 @@
                     </div>
                     <p class="fmstr-cmp-fb-pricing__tier-body">
                       Per user per month, billed yearly. Unlimited usage, SSO add-on, dedicated account manager. The
-                      Compliance tier at $255 adds certified HIPAA with a BAA.
+                      Compliance tier at $255 adds HIPAA with a BAA.
                     </p>
                   </div>
                 </div>
@@ -1348,17 +1349,16 @@
                     />
                     <path d="m9 12 2 2 4-4" /></svg
                 ></span>
-                <h3 class="fmstr-cmp-fb-when-wins__title">You handle patient data under HIPAA</h3>
+                <h3 class="fmstr-cmp-fb-when-wins__title">You need ISO-certified vendors for patient data</h3>
                 <p class="fmstr-cmp-fb-when-wins__desc">
                   123FormBuilder holds the certifications regulated healthcare buyers ask for.
                 </p>
                 <ul class="fmstr-cmp-fb-when-wins__list">
                   <li>
-                    Certified HIPAA compliance with a BAA on the Enterprise Compliance plan ($255 per user/mo, billed
-                    yearly)
+                    HIPAA compliance with a BAA on the Enterprise Compliance plan ($255 per user/mo, billed yearly)
                   </li>
                   <li>ISO 27001 and ISO 9001 certified, with AWS data residency in the US and Europe</li>
-                  <li>Formester is not HIPAA certified, and we say so plainly</li>
+                  <li>Formester also signs a BAA on Enterprise, but has no SOC 2 or ISO 27001 yet</li>
                   <li>
                     Compensating controls in place: encryption in transit and at rest, annual third-party penetration
                     testing, enforced 2FA, and encrypted backups
@@ -1483,8 +1483,9 @@
                   </p>
                   <p>
                     Responses travel over TLS, sit encrypted at rest, and payment data gets an extra AES-256 layer
-                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO 27001, or
-                    HIPAA certified, and the security page says exactly that instead of hinting otherwise.
+                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO 27001
+                    certified, and the security page says exactly that instead of hinting otherwise. For HIPAA
+                    workloads, we sign a BAA on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                   </p>
                 </div>
               </div>
@@ -1706,9 +1707,12 @@
               <details class="fmstr-cmp-fb-faqs__item">
                 <summary class="fmstr-cmp-fb-faqs__q">Can I use Formester for HIPAA workloads?</summary>
                 <div class="fmstr-cmp-fb-faqs__a">
-                  No. Formester is GDPR, UK GDPR, and CCPA compliant, and does not hold HIPAA, SOC 2, or ISO 27001
-                  certification. If you collect protected health information, 123FormBuilder's Enterprise Compliance
-                  plan with a BAA or Jotform's Gold and Enterprise plans are the safer homes for that workload.
+                  Yes, on the Enterprise plan. Formester signs a Business Associate Agreement (BAA) for HIPAA workloads,
+                  and our HIPAA compliance program is verified by Accountable (see our
+                  <a href="https://app.accountablehq.com/trust/formester">Trust Center</a>). Formester is also GDPR, UK
+                  GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA,
+                  <a href="https://formester.com/enterprise/">contact us about Enterprise</a>. 123FormBuilder's Enterprise
+                  Compliance plan and Jotform's Gold and Enterprise plans also offer a BAA.
                 </div>
               </details>
               <details class="fmstr-cmp-fb-faqs__item">
@@ -2121,7 +2125,7 @@ useJsonld([
             name: 'Can I use Formester for HIPAA workloads?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "No. Formester is GDPR, UK GDPR, and CCPA compliant, and does not hold HIPAA, SOC 2, or ISO 27001 certification. If you collect protected health information, 123FormBuilder's Enterprise Compliance plan with a BAA or Jotform's Gold and Enterprise plans are the safer homes for that workload.",
+              text: 'Yes, on the Enterprise plan. Formester signs a Business Associate Agreement (BAA) for HIPAA workloads, and our HIPAA compliance program is verified by Accountable (see our Trust Center). Formester is also GDPR, UK GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA, contact us about Enterprise. 123FormBuilder\'s Enterprise Compliance plan and Jotform\'s Gold and Enterprise plans also offer a BAA.',
               '@type': 'Answer',
             },
           },

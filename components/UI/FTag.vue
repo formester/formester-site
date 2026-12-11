@@ -13,6 +13,10 @@ defineProps({
 <style scoped>
 .ftag {
   display: inline-block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   padding: 0 var(--space-3);
   border: 1px solid var(--border-dark);
   border-radius: var(--r-full);

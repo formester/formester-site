@@ -22,7 +22,7 @@ publishedAt: "2026-01-05T03:09:08.575Z"
 
 **There is a much better way!**
 
-You can overcome this issue with **[smart online liability waiver forms](/templates/liability-waiver-form-25284/)**. Online forms can replace this entire process and save you hours every week. With **[Formester](/)**, you can collect legally binding digital waivers without printing or scanning anything.
+You can overcome this issue with **[smart online liability waiver forms](/templates/liability-waiver-form/)**. Online forms can replace this entire process and save you hours every week. With **[Formester](/)**, you can collect legally binding digital waivers without printing or scanning anything.
 
 In this guide, you will learn how to collect liability waivers online using simple steps. You will also see how features like **[e- signatures](/features/electronic-signature/)**, instant follow ups, and easy sharing make your work faster and cleaner.
 
@@ -82,7 +82,7 @@ If you want to move waiver data to your CRM, Formester makes it easy. **[HubSpot
 
 #### Set up instant follow up emails 
 
-You can also send instant confirmation emails after submission. Go to Automate. Then choose autoresponder. Create a new autoresponder. You can use AI to write the email subject and body. The email can pull form data automatically. As soon as someone submits the waiver, they receive a personalized email in their inbox. This builds trust and gives them a record of their submission.
+You can also send instant confirmation emails after submission. Go to Automate. Then choose autoresponder. Create a new autoresponder. You can use AI to write the email subject and body. The email can pull form data automatically. As soon as someone submits the waiver, they receive a personalized email in their inbox. This builds trust and gives them a record of their submission. For participants under 18, a [liability waiver workflow with parent signature](/workflow-templates/liability-waiver-parent-signature/) sends a parent or guardian a form to sign.
 
 #### Reduce spam and fake submissions
 

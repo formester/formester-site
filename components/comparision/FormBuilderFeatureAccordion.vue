@@ -10,12 +10,13 @@
         :id="`${slugify(category.name)}-header`"
       >
         <button
+          ref="headerButtons"
           class="accordion-button"
           :class="{ collapsed: openIndex !== index }"
           type="button"
           :aria-expanded="openIndex === index ? 'true' : 'false'"
           :aria-controls="`${slugify(category.name)}-panel`"
-          @click="toggle(index)"
+          @click="toggle(index, $event)"
         >
           {{ category.name }}
         </button>
@@ -48,6 +49,11 @@ const props = defineProps({
     type: Boolean,
     default: true
   },
+  // CSS selector of a sticky bar the opened header must stay clear of, e.g. ".formbuilder__logo-container"
+  stickyHeaderSelector: {
+    type: String,
+    default: ''
+  },
   // which panel is open by default (0 = first, -1 = none)
   initialOpenIndex: {
     type: Number,
@@ -55,21 +61,61 @@ const props = defineProps({
   }
 })
 
-import { ref, watch } from 'vue'
+import { nextTick, ref, useTemplateRef, watch } from 'vue'
 const openIndex = ref(props.initialOpenIndex)
+const headerButtons = useTemplateRef('headerButtons')
 
 watch(
   () => props.initialOpenIndex,
   (v) => { openIndex.value = v }
 )
 
-function toggle(i) {
-  if (props.exclusive) {
-    openIndex.value = openIndex.value === i ? -1 : i
-  } else {
-    // if you want multi-open, you can switch to a Set/array of indices
-    openIndex.value = openIndex.value === i ? -1 : i
-  }
+/**
+ * Opens or closes a category; an opened one is scrolled to just under the nav bar.
+ * @param {number} i e.g. 3
+ * @param {MouseEvent} event the click on the category's header button
+ */
+async function toggle(i, event) {
+  const isOpening = openIndex.value !== i
+  openIndex.value = isOpening ? i : -1
+  if (isOpening) await scrollHeaderBelowNav(event.currentTarget)
+}
+
+/**
+ * Opens a category (keeps it open if it already is) and scrolls its header just under the sticky bars.
+ * @param {number} i e.g. 0 for "Usage limits"
+ */
+async function openAndScrollTo(i) {
+  openIndex.value = i
+  await scrollHeaderBelowNav(headerButtons.value[i])
+}
+
+defineExpose({ openAndScrollTo })
+
+const NAV_BAR_OFFSET_PX = 96
+const GAP_BELOW_STICKY_PX = 12
+
+/**
+ * Pixels from the top of the screen that the opened header must stay below: the nav bar, or the sticky bar under it.
+ * @returns {number} e.g. 244 when a 146px sticky bar is pinned at 86px
+ */
+function headerTopOffset() {
+  const sticky = props.stickyHeaderSelector && document.querySelector(props.stickyHeaderSelector)
+  if (!sticky) return NAV_BAR_OFFSET_PX
+  const stickyBottom = parseFloat(getComputedStyle(sticky).top) + sticky.offsetHeight
+  return Math.max(NAV_BAR_OFFSET_PX, stickyBottom + GAP_BELOW_STICKY_PX)
+}
+
+/**
+ * Scrolls the header just below the sticky bars in the same frame the previous panel collapses.
+ * It is instant on purpose: the site sets `scroll-behavior: smooth`, and a smooth scroll leaves the
+ * header out of view for about a second while the shorter page settles.
+ * @param {HTMLElement} header the category's header button, e.g. the "Quiz Features" button
+ */
+async function scrollHeaderBelowNav(header) {
+  await nextTick()
+  const top = header.getBoundingClientRect().top + window.scrollY - headerTopOffset()
+  window.scrollTo({ top, behavior: 'instant' })
 }
 
 function slugify(title = '') {

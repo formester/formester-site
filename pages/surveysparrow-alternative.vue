@@ -480,7 +480,7 @@
                         <line x1="18" y1="6" x2="6" y2="18"></line>
                         <line x1="6" y1="6" x2="18" y2="18"></line>
                       </svg>
-                      <span class="fmstr-cmp-svs-glance__note-inline">(GDPR, UK GDPR, CCPA; not certified)</span>
+                      <span class="fmstr-cmp-svs-glance__note-inline">(HIPAA on Enterprise)</span>
                     </td>
                     <td data-label="SurveySparrow" class="fmstr-cmp-svs-glance__cell">
                       <svg
@@ -1450,7 +1450,7 @@
                 <ul class="fmstr-cmp-svs-when-wins__list">
                   <li>HIPAA compliance available on the Enterprise plan</li>
                   <li>Dedicated CSM and custom limits under the same contract</li>
-                  <li>Formester is not HIPAA certified, and we say so plainly</li>
+                  <li>Formester also signs a BAA for HIPAA, on its Enterprise plan</li>
                   <li>
                     Compensating controls in place: encryption in transit and at rest, annual third-party penetration
                     testing, enforced 2FA, and encrypted backups
@@ -1485,8 +1485,9 @@
                   </p>
                   <p>
                     Responses travel over TLS, sit encrypted at rest, and payment data gets an extra AES-256 layer
-                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO 27001, or
-                    HIPAA certified, and the security page says exactly that instead of hinting otherwise.
+                    through Stripe. Formester is GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO 27001
+                    certified, and the security page says exactly that instead of hinting otherwise. For HIPAA
+                    workloads, we sign a BAA on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                   </p>
                 </div>
               </div>
@@ -1708,9 +1709,12 @@
               <details class="fmstr-cmp-svs-faqs__item">
                 <summary class="fmstr-cmp-svs-faqs__q">Can I use Formester for HIPAA workloads?</summary>
                 <div class="fmstr-cmp-svs-faqs__a">
-                  No. Formester is GDPR, UK GDPR, and CCPA compliant, and does not hold HIPAA, SOC 2, or ISO 27001
-                  certification. If you collect protected health information, SurveySparrow's Enterprise plan with its
-                  HIPAA option or Jotform's Gold and Enterprise plans are the safer homes for that workload.
+                  Yes, on the Enterprise plan. Formester signs a Business Associate Agreement (BAA) for HIPAA workloads,
+                  and our HIPAA compliance program is verified by Accountable (see our
+                  <a href="https://app.accountablehq.com/trust/formester">Trust Center</a>). Formester is also GDPR, UK
+                  GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA,
+                  <a href="https://formester.com/enterprise/">contact us about Enterprise</a>. SurveySparrow's Enterprise plan with its HIPAA option and
+                  Jotform's Gold and Enterprise plans are other options.
                 </div>
               </details>
               <details class="fmstr-cmp-svs-faqs__item">
@@ -1920,7 +1924,7 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, 180+ language translation, free payments.",
+        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, drop-off analytics, free payments.",
     },
     {
       hid: 'og:site_name',
@@ -1946,7 +1950,7 @@ useHead({
       hid: 'og:description',
       property: 'og:description',
       content:
-        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, 180+ language translation, free payments.",
+        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, drop-off analytics, free payments.",
     },
     {
       hid: 'og:image',
@@ -1976,7 +1980,7 @@ useHead({
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, 180+ language translation, free payments.",
+        "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, drop-off analytics, free payments.",
     },
     {
       hid: 'twitter:image',
@@ -2034,7 +2038,7 @@ useJsonld([
         },
         inLanguage: 'en-US',
         description:
-          "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, 180+ language translation, free payments.",
+          "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, drop-off analytics, free payments.",
         dateModified: '2026-08-11',
       },
       {
@@ -2077,7 +2081,7 @@ useJsonld([
           '@type': 'Organization',
         },
         description:
-          "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, 180+ language translation, free payments.",
+          "SurveySparrow caps responses yearly, even at $79/mo. Formester's free plan is unlimited: AI form generator, drop-off analytics, free payments.",
         dateModified: '2026-08-11',
         articleSection: 'Alternatives',
         mainEntityOfPage: {
@@ -2124,7 +2128,7 @@ useJsonld([
             name: 'Can I use Formester for HIPAA workloads?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "No. Formester is GDPR, UK GDPR, and CCPA compliant, and does not hold HIPAA, SOC 2, or ISO 27001 certification. If you collect protected health information, SurveySparrow's Enterprise plan with its HIPAA option or Jotform's Gold and Enterprise plans are the safer homes for that workload.",
+              text: 'Yes, on the Enterprise plan. Formester signs a Business Associate Agreement (BAA) for HIPAA workloads, and our HIPAA compliance program is verified by Accountable (see our Trust Center). Formester is also GDPR, UK GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA, contact us about Enterprise. SurveySparrow\'s Enterprise plan with its HIPAA option and Jotform\'s Gold and Enterprise plans are other options.',
               '@type': 'Answer',
             },
           },

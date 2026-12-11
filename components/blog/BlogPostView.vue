@@ -439,6 +439,8 @@ a.art-author__name:hover {
   align-self: start;
   max-height: calc(100vh - 130px);
   overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gray-300) transparent;
 }
 
 .art-toc__title {
@@ -644,14 +646,12 @@ a.art-author__name:hover {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 80%;
-  object-fit: cover;
-}
-
-@media only screen and (max-width: 768px) {
-  .popup__img img {
-    width: 90%;
-  }
+  /* Fit inside the window at natural size or smaller, so tall screenshots aren't cut off or blurred */
+  width: auto;
+  height: auto;
+  max-width: 90vw;
+  max-height: 90vh;
+  object-fit: contain;
 }
 </style>
 

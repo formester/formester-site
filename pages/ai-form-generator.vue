@@ -951,7 +951,8 @@
                     </p>
                     <p>
                       Your form content is encrypted in transit and at rest, with encrypted backups and deletion on request.
-                      Formester supports GDPR, UK GDPR, and CCPA compliance.
+                      Formester supports GDPR, UK GDPR, and CCPA compliance, and HIPAA with a signed BAA on the
+                      Enterprise plan.
                     </p>
                   </div>
                 </div>

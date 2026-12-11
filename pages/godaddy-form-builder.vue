@@ -471,7 +471,7 @@
                 <p class="fmstr-cmp-gfb-tpl__copy">Star ratings, NPS, open comments.</p>
                 <span class="fmstr-cmp-gfb-tpl__cta">Use this template →</span></a
               >
-              <a href="https://formester.com/templates/service-request-form-23805/" class="fmstr-cmp-gfb-tpl__card"
+              <a href="https://formester.com/templates/service-request-form/" class="fmstr-cmp-gfb-tpl__card"
                 ><span class="fmstr-cmp-gfb-tpl__emoji">🔧</span>
                 <h3 class="fmstr-cmp-gfb-tpl__title">Service Request</h3>
                 <p class="fmstr-cmp-gfb-tpl__copy">Quote intake with file upload and conditional fields.</p>
@@ -1355,7 +1355,7 @@ useJsonld([
           '@type': 'Organization',
         },
         description:
-          'Free Formester forms with conditional logic, native Stripe and PayPal payments, and 100MB uploads, embeddable on GoDaddy sites in under 2 minutes via the HTML section.',
+          'Free Formester forms with unlimited responses, native Stripe and PayPal payments, and 100MB uploads, embeddable on GoDaddy sites in under 2 minutes via the HTML section.',
         aggregateRating: {
           '@type': 'AggregateRating',
           bestRating: '5',

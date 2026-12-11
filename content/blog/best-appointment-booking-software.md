@@ -224,3 +224,5 @@ Choosing the right appointment scheduling software depends on your business need
 
 Use Formester’s to create your first Appointment form today and start scaling your business. Formester can easily integrate with Calendly where you can collect and manage your appointments effortlessly.
 
+To cut no-shows, the [appointment reminder text workflow](/workflow-templates/appointment-reminder-text-sms/) texts each client a confirmation, then a reminder on the morning of the appointment.
+

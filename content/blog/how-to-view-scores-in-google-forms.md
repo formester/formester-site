@@ -248,6 +248,7 @@ publishedAt: "2026-08-26T05:25:48.941Z"
 <p>If your quiz needs negative marking, the scoring model has to be built in rather than bolted on. In Formester you set points on each answer, and a wrong answer can take points away.</p>
 
 <p>You can add scoring to a form you already have from the <strong>Advanced</strong> tab of the form builder, under <strong>Score Quiz</strong>. For a new quiz, starting with AI is quicker, because it writes the questions and assigns the points for you.</p>
+<p>For tests with written answers, an <a href="/workflow-templates/ai-grading-of-tests-and-assessments/">AI grading workflow</a> marks each answer against your answer key and emails the learner their score and feedback.</p>
 
 <h3>Step 1. Pick the scored-quiz type</h3>
 

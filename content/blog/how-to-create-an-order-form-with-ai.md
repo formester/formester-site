@@ -445,13 +445,13 @@ color: var(--c-fg-1);
 <div class="fmstr-cmp-tmpl-steps__head">
 <p class="fmstr-cmp-tmpl-steps__eyebrow">Method 1</p>
 <h2 class="fmstr-cmp-tmpl-steps__h2" id="fmstr-cmp-tmpl-steps-h2">Start from a free order form template (fastest)</h2>
-<p class="fmstr-cmp-tmpl-steps__intro">Templates are the fastest path for ~80% of order forms because the fields, payment connections, and confirmation emails are already wired. You're swapping product names and prices, not building.</p>
+<p class="fmstr-cmp-tmpl-steps__intro">Templates are the fastest path for ~80% of order forms because the fields, payment connections, and confirmation emails are already wired. You're swapping product names and prices, not building. To ask for a review a week later too, start from the <a href="/workflow-templates/order-confirmation-and-review-request/">order confirmation workflow</a>. It comes with its own order form.</p>
 </div>
 <ol class="fmstr-cmp-tmpl-steps__list">
 
 <li class="fmstr-cmp-tmpl-steps__item">
 <h3 class="fmstr-cmp-tmpl-steps__title"><span class="fmstr-cmp-tmpl-steps__num" aria-hidden="true">1</span>Pick a template that matches your business</h3>
-<p class="fmstr-cmp-tmpl-steps__body">Open the order forms category. Browse the <a href="https://formester.com/templates/cake-order-form-2904/">cake order form</a>, <a href="https://formester.com/templates/tshirt-order-form-2901/">t-shirt order form</a>, <a href="https://formester.com/templates/bakery-order-form-33214/">bakery order form</a>, <a href="https://formester.com/templates/product-order-form-33229/">product order form</a>, <a href="https://formester.com/templates/purchase-order-form-template-2773/">purchase order form</a>, <a href="https://formester.com/templates/catering-order-form-12964/">catering order form</a>, or <a href="https://formester.com/templates/work-order-form-32856/">work order form</a>.</p>
+<p class="fmstr-cmp-tmpl-steps__body">Open the order forms category. Browse the <a href="https://formester.com/templates/cake-order-form-2904/">cake order form</a>, <a href="https://formester.com/templates/t-shirt-order-form/">t-shirt order form</a>, <a href="https://formester.com/templates/bakery-order-form-33214/">bakery order form</a>, <a href="https://formester.com/templates/product-order-form-33229/">product order form</a>, <a href="https://formester.com/templates/purchase-order-form/">purchase order form</a>, <a href="https://formester.com/templates/catering-order-form-12964/">catering order form</a>, or <a href="https://formester.com/templates/work-order-form/">work order form</a>.</p>
 </li>
 
 <li class="fmstr-cmp-tmpl-steps__item">

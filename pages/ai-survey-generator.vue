@@ -798,7 +798,7 @@
                   </p>
                   <a
                     class="fmstr-cmp-persona-grid__link"
-                    href="https://formester.com/templates/employee-engagement-survey-template-1661/"
+                    href="https://formester.com/templates/employee-engagement-survey-template-17645/"
                     >Employee engagement template →</a
                   >
                 </article>
@@ -1007,7 +1007,7 @@
                   <span class="fmstr-cmp-templates-grid__arrow" aria-hidden="true">→</span>
                 </a>
                 <a
-                  href="https://formester.com/templates/employee-engagement-survey-template-1661/"
+                  href="https://formester.com/templates/employee-engagement-survey-template-17645/"
                   class="fmstr-cmp-templates-grid__card"
                 >
                   <span class="fmstr-cmp-templates-grid__icon" aria-hidden="true"
@@ -1122,8 +1122,9 @@
                     <p>
                       Your account is encrypted at rest, your responses move over TLS, and payment data carries an
                       additional AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC
-                      2, ISO 27001, or HIPAA certified yet, and we say so on the security page rather than implying
-                      otherwise.
+                      2 or ISO 27001 certified yet, and we say so on the security page rather than implying otherwise.
+                      For HIPAA workloads, we sign a BAA on the
+                      <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>

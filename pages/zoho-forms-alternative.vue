@@ -203,7 +203,7 @@
                     <tr>
                       <td class="fmstr-cmp-zoh-glance__attr">HIPAA / SOC 2 / ISO 27001</td>
                       <td class="fmstr-cmp-zoh-glance__cell fmstr-cmp-zoh-glance__cell--formester">
-                        Not certified yet
+                        HIPAA on Enterprise; SOC 2 and ISO 27001 not yet
                       </td>
                       <td class="fmstr-cmp-zoh-glance__cell">
                         HIPAA on Premium only ($90/mo yearly); SOC 2 Type II and ISO 27001 across Zoho cloud
@@ -346,7 +346,9 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-free__attr">HIPAA / SOC 2 / ISO 27001</td>
-                      <td class="fmstr-cmp-zoh-free__cell--formester">Not certified yet</td>
+                      <td class="fmstr-cmp-zoh-free__cell--formester">
+                        None on Free (HIPAA is Enterprise only); SOC 2 and ISO 27001 not yet
+                      </td>
                       <td>None on Free (HIPAA is Premium only, $90/mo yearly); Zoho cloud holds SOC 2 and ISO 27001</td>
                     </tr>
                     <tr>
@@ -376,7 +378,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-free__attr">MCP server for AI agents</td>
-                      <td class="fmstr-cmp-zoh-free__cell--formester">Yes (Business)</td>
+                      <td class="fmstr-cmp-zoh-free__cell--formester">Yes (every plan)</td>
                       <td>No</td>
                     </tr>
                   </tbody>
@@ -489,12 +491,12 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-paid__attr">Entry-paid monthly submission cap</td>
-                      <td class="fmstr-cmp-zoh-paid__cell--formester">1,000 (Personal)</td>
+                      <td class="fmstr-cmp-zoh-paid__cell--formester">Unlimited (Personal)</td>
                       <td>10,000 (Basic)</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-paid__attr">Mid-tier monthly submission cap</td>
-                      <td class="fmstr-cmp-zoh-paid__cell--formester">15,000 (Business)</td>
+                      <td class="fmstr-cmp-zoh-paid__cell--formester">Unlimited (Business)</td>
                       <td>25,000 (Standard)</td>
                     </tr>
                     <tr>
@@ -572,7 +574,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-paid__attr">MCP server (Claude / ChatGPT / agents)</td>
-                      <td class="fmstr-cmp-zoh-paid__cell--formester">Yes (Business)</td>
+                      <td class="fmstr-cmp-zoh-paid__cell--formester">Yes (every plan)</td>
                       <td>No</td>
                     </tr>
                     <tr>
@@ -600,7 +602,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-paid__attr">HIPAA</td>
-                      <td class="fmstr-cmp-zoh-paid__cell--formester">Not certified yet</td>
+                      <td class="fmstr-cmp-zoh-paid__cell--formester">Enterprise plan</td>
                       <td>Premium only ($90/mo yearly); not on Free, Basic, Standard, or Professional</td>
                     </tr>
                     <tr>
@@ -1249,7 +1251,8 @@
                     </li>
                     <li>Strong mobile offline capability through dedicated iOS and Android apps.</li>
                     <li>
-                      Formester is GDPR / UK GDPR / CCPA compliant, but does not hold SOC 2, ISO 27001, or HIPAA yet.
+                      Formester is GDPR / UK GDPR / CCPA compliant and signs a BAA for HIPAA on Enterprise, but does not
+                      hold SOC 2 or ISO 27001 yet.
                     </li>
                     <li>
                       If your buying committee requires all three certifications today, Zoho Forms is the right call.
@@ -1568,9 +1571,10 @@
                     </p>
                     <p>
                       Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
-                      AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO
-                      27001, or HIPAA certified yet, and we say so on the security page rather than implying otherwise.
-                      If your buying review requires those today, we'll tell you up front.
+                      AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO
+                      27001 certified yet, and we say so on the security page rather than implying otherwise. If your
+                      buying review requires those today, we'll tell you up front. For HIPAA workloads, we sign a BAA on
+                      the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
@@ -1960,9 +1964,9 @@ const c19_faqList = [
   {
     id: 3439,
     header: 'When is Formester a better fit than Zoho Forms?',
-    body: 'If you want an AI form generator on the free plan, offline forms on every plan (not only on a separate mobile app), no Zoho ecosystem lock-in, and a self-service REST API plus MCP server, Formester is the cleaner pick. If you need formal HIPAA, SOC 2 Type II, or ISO 27001 attestations today, or your work already lives inside Zoho CRM and Zoho Sign, Zoho Forms is still the better choice. The rest of this page covers each comparison side by side.\n',
+    body: 'If you want an AI form generator on the free plan, offline forms on every plan (not only on a separate mobile app), no Zoho ecosystem lock-in, and a self-service REST API plus MCP server, Formester is the cleaner pick. If you need formal SOC 2 Type II or ISO 27001 attestations today, or your work already lives inside Zoho CRM and Zoho Sign, Zoho Forms is still the better choice. The rest of this page covers each comparison side by side.\n',
     body_markdown:
-      'If you want an AI form generator on the free plan, offline forms on every plan (not only on a separate mobile app), no Zoho ecosystem lock-in, and a self-service REST API plus MCP server, Formester is the cleaner pick. If you need formal HIPAA, SOC 2 Type II, or ISO 27001 attestations today, or your work already lives inside Zoho CRM and Zoho Sign, Zoho Forms is still the better choice. The rest of this page covers each comparison side by side.\n',
+      'If you want an AI form generator on the free plan, offline forms on every plan (not only on a separate mobile app), no Zoho ecosystem lock-in, and a self-service REST API plus MCP server, Formester is the cleaner pick. If you need formal SOC 2 Type II or ISO 27001 attestations today, or your work already lives inside Zoho CRM and Zoho Sign, Zoho Forms is still the better choice. The rest of this page covers each comparison side by side.\n',
     list: [],
   },
   {
@@ -1984,9 +1988,9 @@ const c19_faqList = [
   {
     id: 3437,
     header: 'Is Zoho Forms HIPAA-compliant, and is Formester?',
-    body: "Zoho Forms includes HIPAA compliance on the Premium plan ($90/mo yearly) only. The Free, Basic, Standard, and Professional plans do not offer HIPAA. Zoho's cloud infrastructure holds SOC 2 Type II and ISO 27001 attestations across the suite. Formester is GDPR, UK GDPR, and CCPA compliant with TLS in transit, encryption at rest, and a public DPA. Formester does not currently hold SOC 2, ISO 27001, or HIPAA certification. If your buyer requires a signed BAA today, Zoho Forms Premium is the right pick. If GDPR plus CCPA is enough for your use case, Formester is fully covered.\n",
+    body: "Zoho Forms includes HIPAA compliance on the Premium plan ($90/mo yearly) only. The Free, Basic, Standard, and Professional plans do not offer HIPAA. Zoho's cloud infrastructure holds SOC 2 Type II and ISO 27001 attestations across the suite. Formester is GDPR, UK GDPR, and CCPA compliant with TLS in transit, encryption at rest, and a public DPA. Formester does not currently hold SOC 2 or ISO 27001 certification, but it signs a BAA for HIPAA workloads on the Enterprise plan. If your buyer requires a signed BAA today, Zoho Forms Premium and Formester Enterprise both cover it; if it also needs SOC 2 or ISO 27001, Zoho Forms is the right pick. If GDPR plus CCPA is enough for your use case, Formester is fully covered.\n",
     body_markdown:
-      "Zoho Forms includes HIPAA compliance on the Premium plan ($90/mo yearly) only. The Free, Basic, Standard, and Professional plans do not offer HIPAA. Zoho's cloud infrastructure holds SOC 2 Type II and ISO 27001 attestations across the suite. Formester is GDPR, UK GDPR, and CCPA compliant with TLS in transit, encryption at rest, and a public DPA. Formester does not currently hold SOC 2, ISO 27001, or HIPAA certification. If your buyer requires a signed BAA today, Zoho Forms Premium is the right pick. If GDPR plus CCPA is enough for your use case, Formester is fully covered.\n",
+      "Zoho Forms includes HIPAA compliance on the Premium plan ($90/mo yearly) only. The Free, Basic, Standard, and Professional plans do not offer HIPAA. Zoho's cloud infrastructure holds SOC 2 Type II and ISO 27001 attestations across the suite. Formester is GDPR, UK GDPR, and CCPA compliant with TLS in transit, encryption at rest, and a public DPA. Formester does not currently hold SOC 2 or ISO 27001 certification, but it signs a BAA for HIPAA workloads on the Enterprise plan. If your buyer requires a signed BAA today, Zoho Forms Premium and Formester Enterprise both cover it; if it also needs SOC 2 or ISO 27001, Zoho Forms is the right pick. If GDPR plus CCPA is enough for your use case, Formester is fully covered.\n",
     list: [],
   },
   {
@@ -2228,7 +2232,7 @@ useJsonld([
             name: 'Is Zoho Forms HIPAA-compliant, and is Formester?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Zoho Forms offers HIPAA-eligible plans through Zoho's cloud, alongside SOC 2 Type II and ISO 27001 attestations. Formester is GDPR, UK GDPR, and CCPA compliant with TLS in transit, encryption at rest, and a public DPA. Formester does not currently hold SOC 2, ISO 27001, or HIPAA certification. If your buyer requires a signed BAA or formal SOC 2 today, Zoho Forms is the right pick. If GDPR plus CCPA is enough for your use case, Formester is fully covered.",
+              text: "Zoho Forms offers HIPAA-eligible plans through Zoho's cloud, alongside SOC 2 Type II and ISO 27001 attestations. Formester is GDPR, UK GDPR, and CCPA compliant with TLS in transit, encryption at rest, and a public DPA. Formester does not currently hold SOC 2 or ISO 27001 certification, but it signs a BAA for HIPAA workloads on the Enterprise plan. If your buyer requires a signed BAA today, Zoho Forms Premium and Formester Enterprise both cover it; if it also needs SOC 2 or ISO 27001, Zoho Forms is the right pick. If GDPR plus CCPA is enough for your use case, Formester is fully covered.",
               '@type': 'Answer',
             },
           },

@@ -134,7 +134,7 @@
                     <tr>
                       <td class="fmstr-cmp-fil-glance__attr">REST API + MCP server</td>
                       <td class="fmstr-cmp-fil-glance__cell fmstr-cmp-fil-glance__cell--formester">
-                        REST + MCP (Business)
+                        REST (Business) + MCP (every plan)
                       </td>
                       <td class="fmstr-cmp-fil-glance__cell">REST only</td>
                       <td class="fmstr-cmp-fil-glance__verdict fmstr-cmp-fil-glance__verdict--wins-formester">
@@ -1186,9 +1186,10 @@
                     </p>
                     <p>
                       Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
-                      AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO
-                      27001, or HIPAA certified yet, and we say so on the security page rather than implying otherwise.
-                      If your buying review requires those today, we'll tell you up front.
+                      AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO
+                      27001 certified yet, and we say so on the security page rather than implying otherwise. If your
+                      buying review requires those today, we'll tell you up front. For HIPAA workloads, we sign a BAA on
+                      the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
@@ -1392,7 +1393,7 @@ const c16_faqList = [
   {
     id: 3880,
     header: 'Are Fillout forms secure?',
-    body: 'Fillout encrypts data at rest and in transit and is SOC 2 compliant per their public pricing page. EU data residency is gated to Team and higher plans. Formester is GDPR, UK GDPR, and CCPA compliant with TLS in transit and encryption at rest, but does not currently hold SOC 2 or HIPAA certifications, so plan accordingly if you need formal attestations.',
+    body: 'Fillout encrypts data at rest and in transit and is SOC 2 compliant per their public pricing page. EU data residency is gated to Team and higher plans. Formester is GDPR, UK GDPR, and CCPA compliant with TLS in transit and encryption at rest, but does not currently hold SOC 2 certification, so plan accordingly if you need formal attestations. For HIPAA workloads, Formester signs a BAA on the Enterprise plan.',
     body_markdown:
       'Yes. Explore our free tier and see how easy it is to create smarter forms, making Formester the perfect alternative to Fillout.',
     list: [],

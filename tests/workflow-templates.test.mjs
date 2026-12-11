@@ -37,21 +37,6 @@ test('categories are reshaped for the template category sidebar and grouped by t
   })
 })
 
-test('a category without a kind is a purpose, unless it is one of the original feature categories', () => {
-  const sidebar = toSidebarCategories([
-    { slug: 'hr', name: 'HR', templatesCount: 4 },
-    { slug: 'approvals', name: 'Approvals', templatesCount: 3 },
-    { slug: 'code', name: 'Code', templatesCount: 2 },
-  ])
-  assert.deepEqual(sidebar.purpose.map((category) => category.slug), ['hr'])
-  assert.deepEqual(sidebar.feature.map((category) => category.slug), ['approvals', 'code'])
-})
-
-test('the kind the app sends wins over the original feature slugs', () => {
-  const sidebar = toSidebarCategories([{ slug: 'email', name: 'Email', templatesCount: 2, kind: 'purpose' }])
-  assert.deepEqual(sidebar.purpose.map((category) => category.slug), ['email'])
-})
-
 test('template and use links', () => {
   assert.equal(workflowTemplateUrl('expense-claim-approval'), '/workflow-templates/expense-claim-approval/')
   assert.equal(
@@ -92,8 +77,8 @@ test('the disk page walker skips workflow-templates, which has its own route bui
 
 test('the sidebar leaves out categories with no templates, whose pages do not exist', () => {
   const sidebar = toSidebarCategories([
-    { slug: 'approvals', name: 'Approvals', templatesCount: 3 },
-    { slug: 'sms', name: 'SMS', templatesCount: 0 },
+    { slug: 'approvals', name: 'Approvals', templatesCount: 3, kind: 'feature' },
+    { slug: 'sms', name: 'SMS', templatesCount: 0, kind: 'feature' },
   ])
   assert.deepEqual(sidebar.feature.map((category) => category.slug), ['approvals'])
 })

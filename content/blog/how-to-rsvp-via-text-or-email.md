@@ -264,7 +264,7 @@ If you're wondering how many people can RSVP to your Evite event, that depends o
 - Publish the form and get a shareable link to send out.
 
 Here is a sample RSVP form template to help you get started:
-<iframe src="https://bevdkbdf.formester.com/f/75e8d891-ca14-4651-b7a7-d9cd11cdc721" width="100%" height="592.5"></iframe>
+<iframe src="https://bevdkbdf.formester.com/f/3acf3e23-17a5-40e9-91c7-b910ed4f1329" width="100%" height="592.5"></iframe>
 
 ### How to RSVP via Text Using Formester
 If you’re unsure how to RSVP via text, it's easy with Formester.
@@ -476,9 +476,9 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 </div>
 <div class="fmstr-cmp-tmpl-rel__grid">
 
-<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/templates/wedding-rsvp-form-21587/">
+<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/templates/rsvp-form-21586/">
 <span class="fmstr-cmp-tmpl-rel__chip">Formester</span>
-<h3 class="fmstr-cmp-tmpl-rel__title">Wedding RSVP form</h3>
+<h3 class="fmstr-cmp-tmpl-rel__title">RSVP form</h3>
 <p class="fmstr-cmp-tmpl-rel__body">Continue the workflow on Formester.</p>
 <span class="fmstr-cmp-tmpl-rel__arrow">Open</span>
 </a>

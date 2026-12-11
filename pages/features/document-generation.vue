@@ -86,8 +86,8 @@
     />
     <p class="dg-template-links">
       Start from a template:
-      <NuxtLink to="/templates/freelance-invoice-form-21573/">freelance invoice form</NuxtLink>,
-      <NuxtLink to="/templates/categories/record-certificate/">certificate templates</NuxtLink>, or
+      <NuxtLink to="/templates/freelance-contract-51961/">freelance contract</NuxtLink>,
+      <NuxtLink to="/templates/categories/legal/">certificate templates</NuxtLink>, or
       <NuxtLink to="/templates/categories/quotes/">quote templates</NuxtLink>.
     </p>
 

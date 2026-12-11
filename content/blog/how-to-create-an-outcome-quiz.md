@@ -512,7 +512,7 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <div class="fmstr-cmp-tmpl-rel__container">
 <div class="fmstr-cmp-tmpl-rel__head">
 <h2 class="fmstr-cmp-tmpl-rel__h2" id="fmstr-cmp-tmpl-rel-h2">Related on Formester</h2>
-<p class="fmstr-cmp-tmpl-rel__intro">See the lightsaber color quiz for a real outcome-quiz example, plus the AI Quiz Maker.</p>
+<p class="fmstr-cmp-tmpl-rel__intro">See the leadership style quiz for a real outcome-quiz example, plus the AI Quiz Maker.</p>
 </div>
 <div class="fmstr-cmp-tmpl-rel__grid">
 
@@ -530,9 +530,9 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <span class="fmstr-cmp-tmpl-rel__arrow">Open</span>
 </a>
 
-<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/templates/lightsaber-color-quiz-7478/">
+<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/templates/leadership-style-quiz/">
 <span class="fmstr-cmp-tmpl-rel__chip">Formester</span>
-<h3 class="fmstr-cmp-tmpl-rel__title">Outcome quiz example (Lightsaber color)</h3>
+<h3 class="fmstr-cmp-tmpl-rel__title">Outcome quiz example (Leadership style)</h3>
 <p class="fmstr-cmp-tmpl-rel__body">Continue the workflow on Formester.</p>
 <span class="fmstr-cmp-tmpl-rel__arrow">Open</span>
 </a>

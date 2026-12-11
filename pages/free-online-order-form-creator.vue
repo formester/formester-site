@@ -898,7 +898,7 @@
               >
 
               <a
-                href="https://formester.com/templates/school-picture-day-order-form-32854/"
+                href="https://formester.com/templates/photo-order-form-33236/"
                 class="fmstr-cmp-foof-tpl__card"
                 ><div class="fmstr-cmp-foof-tpl__visual fmstr-cmp-foof-tpl__visual--school">
                   <span class="fmstr-cmp-foof-tpl__emoji">📸</span>
@@ -908,8 +908,8 @@
                   </div>
                 </div>
                 <div class="fmstr-cmp-foof-tpl__body">
-                  <h3 class="fmstr-cmp-foof-tpl__title">School Picture Day Order Form</h3>
-                  <p class="fmstr-cmp-foof-tpl__copy">Package variants, sibling discount, parent contact fields.</p>
+                  <h3 class="fmstr-cmp-foof-tpl__title">Photo Order Form</h3>
+                  <p class="fmstr-cmp-foof-tpl__copy">Package variants, add-ons and delivery options.</p>
                   <span class="fmstr-cmp-foof-tpl__cta">Use this template →</span>
                 </div></a
               >

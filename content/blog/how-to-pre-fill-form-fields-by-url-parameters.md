@@ -351,6 +351,8 @@ Here's how businesses are using URL-based pre-filled forms:
 
 To improve performance, use <strong><a href="/features/partial-submissions/">Partial Submissions</a></strong>. This way, you can capture data even if users don’t finish the form.
 
+Some people will still leave a sign-up form half done. A [form abandonment follow-up](/workflow-templates/form-abandonment-follow-up/) emails them a link to continue.
+
 ### Try It Today With Formester
 Formester helps you make form creation easier. One way it does this is by pre-filling fields. This improves the user experience.
 

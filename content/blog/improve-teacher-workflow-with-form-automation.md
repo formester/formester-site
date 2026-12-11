@@ -58,6 +58,8 @@ Try the following to start leveraging instant grading and feedback:
 
 * Automate assignment submissions and provide instant feedback using forms.
 
+* [Grade tests with an AI workflow](/workflow-templates/ai-grading-of-tests-and-assessments/) that scores answers against your answer key and emails the feedback.
+
 ![form automation software market data from verified market research](https://formester-strapi.s3.ap-south-1.amazonaws.com/form_automation_software_market_data_from_verified_market_research_b8cd18d47d.png)
 >Image sourced from [Verified Market Research](https://www.verifiedmarketresearch.com/product/form-automaton-software-market/)
 

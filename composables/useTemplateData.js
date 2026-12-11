@@ -1,4 +1,14 @@
-import getTemplatesAndCategories from '@/utils/getTemplatesAndCategories'
+import getTemplatesAndCategories, { getCategorieRoutes } from '@/utils/getTemplatesAndCategories'
+
+const POPULAR_CATEGORY_ROUTE = '/templates/categories/popular'
+
+/** Templates of the Popular category first, in the order saved in the app; the rest keep their alphabetical order. */
+const popularFirst = (templates, categoryRoutes) => {
+  const popular = categoryRoutes.find(({ route }) => route === POPULAR_CATEGORY_ROUTE)?.payload.templates || []
+  const rank = new Map(popular.map(({ id }, index) => [id, index]))
+  const rankOf = ({ id }) => rank.get(id) ?? popular.length
+  return [...templates].sort((a, b) => rankOf(a) - rankOf(b))
+}
 
 export const useTemplateData = async () => {
   const itemsPerPage = 12
@@ -6,7 +16,8 @@ export const useTemplateData = async () => {
   // Fetch all template data once and cache it
   const { data: templateData, error: fetchError } = await useAsyncData('templates-global', async () => {
     try {
-      const { templates, categories } = await getTemplatesAndCategories()
+      const { templates: allTemplates, categories } = await getTemplatesAndCategories()
+      const templates = popularFirst(allTemplates, await getCategorieRoutes().catch(() => []))
 
       const totalTemplates = templates.length
       const totalPages = Math.ceil(totalTemplates / itemsPerPage)

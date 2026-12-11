@@ -53,6 +53,7 @@ publishedAt: "2026-08-27T00:00:00.000Z"
 <p>One form per review cycle, one response per manager. Fix the criteria before it goes out. Put them in a single grid so every manager rates against the same labels, and keep the whole thing to one screen so it gets finished in the meeting rather than after it.</p>
 <p>The problem shows up when you read the results. Every criterion carries equal weight, so a missed deadline scores the same as an untidy desk. And if your review framework already says that accuracy matters three times as much as tidiness, you will find there is nowhere inside the form for that ratio to live, which leaves you accepting a flat average you do not believe in or rebuilding the arithmetic in a spreadsheet. Almost everyone rebuilds it.</p>
 <p>Which is why most teams end up doing the arithmetic in the Sheet and pasting the number back into their HR system by hand.</p>
+<p>Formester's <a href="/workflow-templates/performance-review-self-review/">performance review workflow</a> keeps the cycle in one place: the employee rates themselves before the meeting and signs the review after it.</p>
 
 <h2 id="course">How do you run a course or instructor evaluation in Google Forms?</h2>
 

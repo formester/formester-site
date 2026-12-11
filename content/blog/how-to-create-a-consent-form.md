@@ -64,7 +64,7 @@ publishedAt: "2026-08-04T06:59:24.898Z"
 <li><strong>Medical or research (informed consent).</strong> Clinical trials, telehealth visits, IRB-supervised studies. Needs procedure description, risks, benefits, alternatives, voluntary-participation clause, withdrawal clause, contact for questions. Often co-signed by a witness.</li>
 <li><strong>Photo or video release.</strong> Event organisers, content teams, schools, marketing agencies. Needs scope (where the footage will appear), licence duration, exclusivity, compensation.</li>
 <li><strong>Marketing communications (GDPR).</strong> Needs separate, unticked opt-in checkboxes per channel (email, SMS, calls), a link to your privacy policy, and a stated lawful basis. One mega-checkbox covering everything is not valid consent under GDPR.</li>
-<li><strong>Minor consent (parental).</strong> School trips, youth sports, telehealth for minors, research with anyone under 18. Needs parent or guardian's signature, relationship to the minor, minor's name and date of birth, often a backup emergency contact.</li>
+<li><strong>Minor consent (parental).</strong> School trips, youth sports, telehealth for minors, research with anyone under 18. Needs parent or guardian's signature, relationship to the minor, minor's name and date of birth, often a backup emergency contact. For school trips, a <a href="/workflow-templates/permission-slip-reminders/">permission slip workflow</a> sends the slip and reminds the parent.</li>
 <li><strong>Employee handbook acknowledgement.</strong> New-hire onboarding and policy updates. Needs document version, signer's role, signature, date. HR teams typically retain these for the length of employment plus seven years.</li>
 </ul>
 
@@ -153,7 +153,7 @@ publishedAt: "2026-08-04T06:59:24.898Z"
 <tr>
 <td><strong>Employee policy acknowledgement</strong></td>
 <td>Policy name, version, effective date, role, drawn signature with a confirmation checkbox, retention note for HR.</td>
-<td>Handbook rollouts, code of conduct, IT acceptable use. <a href="https://formester.com/templates/categories/human-resource/">Browse HR templates</a></td>
+<td>Handbook rollouts, code of conduct, IT acceptable use. <a href="https://formester.com/templates/categories/human-resources-hr/">Browse HR templates</a></td>
 </tr>
 <tr>
 <td><strong>Telehealth consent</strong></td>
@@ -177,7 +177,7 @@ publishedAt: "2026-08-04T06:59:24.898Z"
 <ul>
 <li><a href="https://formester.com/features/file-upload-forms/"><strong>File upload field</strong></a> - collect ID documents, signed paper consents, or supporting files alongside the form record.</li>
 <li><a href="https://formester.com/dpa/"><strong>Data Processing Agreement</strong></a> - sub-processors, retention defaults, GDPR roles, and the DPA you sign before processing personal data.</li>
-<li><a href="https://formester.com/templates/categories/human-resource/"><strong>HR form templates</strong></a> - policy acknowledgement, onboarding, and offboarding forms with signature blocks built in.</li>
+<li><a href="https://formester.com/templates/categories/human-resources-hr/"><strong>HR form templates</strong></a> - policy acknowledgement, onboarding, and offboarding forms with signature blocks built in.</li>
 </ul>
 
 <section class="faq">

@@ -732,7 +732,7 @@
 
                 <a
                   class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/financial-literacy-knowledge-quiz-46229/"
+                  href="https://formester.com/templates/financial-wellness-quiz-46204/"
                 >
                   <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
                     <svg
@@ -749,7 +749,7 @@
                       <path d="M17 5H9a3 3 0 0 0 0 6h6a3 3 0 0 1 0 6H7"></path>
                     </svg>
                   </span>
-                  <span class="fmstr-cmp-start-from-template__title">Financial Literacy Knowledge Quiz</span>
+                  <span class="fmstr-cmp-start-from-template__title">Financial Wellness Quiz</span>
                   <svg
                     class="fmstr-cmp-start-from-template__arrow"
                     width="16"
@@ -769,7 +769,7 @@
 
                 <a
                   class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/color-personality-quiz-46197/"
+                  href="https://formester.com/templates/leadership-style-quiz/"
                 >
                   <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
                     <svg
@@ -788,7 +788,7 @@
                       <circle cx="13.5" cy="19" r="2.5"></circle>
                     </svg>
                   </span>
-                  <span class="fmstr-cmp-start-from-template__title">Color Personality Quiz</span>
+                  <span class="fmstr-cmp-start-from-template__title">Leadership Style Quiz</span>
                   <svg
                     class="fmstr-cmp-start-from-template__arrow"
                     width="16"
@@ -808,7 +808,7 @@
 
                 <a
                   class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/big-five-personality-test-46231/"
+                  href="https://formester.com/templates/vocabulary-quiz-27609/"
                 >
                   <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
                     <svg
@@ -824,7 +824,7 @@
                       <path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"></path>
                     </svg>
                   </span>
-                  <span class="fmstr-cmp-start-from-template__title">Big Five Personality Test</span>
+                  <span class="fmstr-cmp-start-from-template__title">Vocabulary Quiz</span>
                   <svg
                     class="fmstr-cmp-start-from-template__arrow"
                     width="16"
@@ -844,7 +844,7 @@
 
                 <a
                   class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/spelling-bee-practice-test-46207/"
+                  href="https://formester.com/templates/job-recommendation-quiz-46211/"
                 >
                   <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
                     <svg
@@ -861,7 +861,7 @@
                       <path d="M8 8h8M8 12h8M8 16h5"></path>
                     </svg>
                   </span>
-                  <span class="fmstr-cmp-start-from-template__title">Spelling Bee Practice Test</span>
+                  <span class="fmstr-cmp-start-from-template__title">Job Recommendation Quiz</span>
                   <svg
                     class="fmstr-cmp-start-from-template__arrow"
                     width="16"

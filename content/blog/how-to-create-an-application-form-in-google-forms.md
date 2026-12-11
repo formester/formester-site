@@ -79,7 +79,7 @@ publishedAt: "2026-09-08T00:00:00.000Z"
 
 <p>You do not have to build from scratch. The template gallery on the Google Forms home screen includes a <strong>Job Application</strong> template. Open it, then edit the questions, the description and the settings like any other form. It is free with a Google account, and the steps above still apply once you open it. We also keep a rundown of <a href="/blog/best-google-forms-templates/">the Google Forms templates worth using</a>.</p>
 
-<p>If you want a template where applicants can attach a CV without signing in to Google, copy the <a href="/templates/job-application-form-699/">Formester job application form template</a> and change the fields to fit your role.</p>
+<p>If you want a template where applicants can attach a CV without signing in to Google, copy the <a href="/templates/job-application-form/">Formester job application form template</a> and change the fields to fit your role.</p>
 
 <h3 id="docs-vs-forms">Google Docs vs Google Forms for an application form</h3>
 
@@ -211,7 +211,7 @@ publishedAt: "2026-09-08T00:00:00.000Z"
 
 <p>Three other things carry weight on an application form. Every submission can be sent back to the applicant as a PDF of their own answers, which is the confirmation candidates keep. A native <a href="/features/electronic-signature/">signature field</a> records the signer's name, email and a timestamp, which matters when the application doubles as a declaration. And <a href="/features/conditional-logic/">conditional logic</a> means the questions change with the role someone picks, instead of every candidate reading every question.</p>
 
-<p>What Formester does not do is run an approval chain for you. Applications arrive by email notification and land in your dashboard or a connected Google Sheet, and the shortlisting is still yours to run.</p>
+<p>Formester can also run the approval step. The <a href="/workflow-templates/membership-application-approval/">membership approval workflow</a> asks your committee to approve or decline each application. For hiring, the <a href="/workflow-templates/job-application-review/">job application review workflow</a> asks the recruiter to shortlist or reject each candidate. Both come with their own application form.</p>
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">An application form that does not ask candidates to sign in</p>
@@ -241,7 +241,7 @@ publishedAt: "2026-09-08T00:00:00.000Z"
 <li><a href="/blog/how-create-form-sections-in-google-forms/">Add sections in Google Forms</a>, to split a long application across pages.</li>
 <li><a href="/blog/how-to-add-conditional-questions-in-google-forms/">Add conditional questions</a>, so the form adapts to the role.</li>
 <li><a href="/blog/how-to-save-google-forms-as-pdf/">Save a Google Form response as a PDF</a>, for the applications you need to file.</li>
-<li><a href="/templates/job-application-form-699/">Job application form template</a>, if you would rather start from something finished.</li>
+<li><a href="/templates/job-application-form/">Job application form template</a>, if you would rather start from something finished.</li>
 <li><a href="/blog/how-to-use-google-forms/">How to use Google Forms</a>, for the parts of the builder this page assumes.</li>
 </ul>
 

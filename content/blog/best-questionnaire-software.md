@@ -85,7 +85,7 @@ publishedAt: "2026-08-20T05:14:54.996Z"
 <tr><td>Unlimited responses on every plan including free</td><td>Conditional logic starts on the paid Personal plan</td></tr>
 <tr><td>Quiz auto-scoring included</td><td>720 templates against Jotform's 20,000</td></tr>
 <tr><td>Drop-off analytics show where people abandon</td><td>14 G2 reviews, a small sample</td></tr>
-<tr><td>Offline capture for field questionnaires</td><td>No HIPAA on any tier</td></tr>
+<tr><td>Offline capture for field questionnaires</td><td>HIPAA compliance only on Enterprise</td></tr>
 <tr><td>AI generation from a prompt or a PDF</td><td></td></tr>
 </tbody>
 </table>
@@ -421,7 +421,7 @@ publishedAt: "2026-08-20T05:14:54.996Z"
 
 <details><summary>Do these tools work offline?</summary><div>Three tools here collect questionnaire responses offline: Formester, whose forms install as an app and sync when connectivity returns, Jotform through its mobile app, and Zoho Forms through its iOS and Android apps.</div></details>
 
-<details><summary>Which questionnaire software is HIPAA compliant?</summary><div>Among these tools, Jotform offers HIPAA features from the Gold plan and Zoho Forms from Premium, while Microsoft Forms supports it through a configured Microsoft 365 tenant. Formester does not offer HIPAA on any tier.</div></details>
+<details><summary>Which questionnaire software is HIPAA compliant?</summary><div>Among these tools, Jotform offers HIPAA features from the Gold plan and Zoho Forms from Premium, while Microsoft Forms supports it through a configured Microsoft 365 tenant. Formester supports HIPAA with a signed BAA on its Enterprise plan.</div></details>
 
 <style>
 

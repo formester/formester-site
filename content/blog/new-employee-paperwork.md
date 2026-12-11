@@ -52,7 +52,7 @@ publishedAt: "2026-06-30T00:00:00.000Z"
 
 <h3>Direct deposit authorization</h3>
 
-<p>Bank routing and account number for paycheck deposit. Includes a voided check or bank letter as verification. Not legally required (you can pay by physical check), but most US employees expect direct deposit.</p>
+<p>Bank routing and account number for paycheck deposit. Includes a voided check or bank letter as verification. Not legally required (you can pay by physical check), but most US employees expect direct deposit. For later bank changes, a <a href="/workflow-templates/direct-deposit-authorization-approval/">direct deposit approval workflow</a> asks the employee to confirm before payroll approves it.</p>
 
 <h3>Emergency contact form</h3>
 
@@ -111,7 +111,7 @@ publishedAt: "2026-06-30T00:00:00.000Z"
 <div style="display: inline-block; background: #FFFFFF; border: 1px solid #E9D5FF; border-radius: 9999px; padding: 6px 16px; font-size: 12px; font-weight: 700; color: #6941C6; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 22px;">New Hire Paperwork</div>
 <h3 style="color: #0F172A !important; font-size: clamp(24px, 3.4vw, 36px); line-height: 1.2; font-weight: 700; margin: 0 auto 14px; max-width: 720px; font-family: inherit;">Send the day-1 paperwork before day 1</h3>
 <p style="color: #475467; font-size: clamp(15px, 1.5vw, 17px); line-height: 1.55; margin: 0 auto 28px; max-width: 600px; font-family: inherit;">Our New Hire Paperwork form bundles the pre-boarding fields most teams collect manually: direct deposit, emergency contact, and policy acknowledgements.</p>
-<p style="margin: 0;"><a href="https://formester.com/templates/new-hire-paperwork-2778/" style="display: inline-block; background: #7f56d9 !important; color: #ffffff !important; text-decoration: none !important; padding: 14px 28px; border-radius: 9999px; font-weight: 600; font-size: 16px; font-family: inherit;">Use the New Hire Paperwork Form <span aria-hidden="true" style="margin-left: 4px;">&rarr;</span></a></p>
+<p style="margin: 0;"><a href="https://formester.com/templates/new-hire-paperwork/" style="display: inline-block; background: #7f56d9 !important; color: #ffffff !important; text-decoration: none !important; padding: 14px 28px; border-radius: 9999px; font-weight: 600; font-size: 16px; font-family: inherit;">Use the New Hire Paperwork Form <span aria-hidden="true" style="margin-left: 4px;">&rarr;</span></a></p>
 <p style="margin: 22px 0 0; font-size: 13px; color: #697586; font-family: inherit;">Free forever plan <span style="color: #C4B5FD;">&bull;</span> No credit card <span style="color: #C4B5FD;">&bull;</span> Setup in 2 minutes</p>
 </div>
 
@@ -127,6 +127,8 @@ publishedAt: "2026-06-30T00:00:00.000Z"
 
 <p>The companies that do onboarding well send the new hire a pre-boarding packet 1 to 2 weeks before start. Direct deposit, W-4, state withholding, emergency contact, handbook acknowledgement, and benefits enrollment can all be done before day 1. Day 1 is just the I-9 Section 1 + 2 verification and any role-specific forms.</p>
 
+
+<p>When HR registers a new employee, a <a href="/workflow-templates/new-hire-form-onboarding-checklists/">new hire onboarding workflow</a> sends IT a setup checklist and asks the manager for a first-week plan.</p>
 
 <h2>Going digital: e-signature and storage</h2>
 

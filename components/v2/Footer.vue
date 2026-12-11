@@ -40,6 +40,11 @@
         <a href="https://www.trustpilot.com/review/formester.com" target="_blank" class="site-footer__trustpilot">
           <img src="/trustpilot-footer-light.svg" alt="Trustpilot" width="260" height="36" loading="lazy" />
         </a>
+        <a href="https://app.accountablehq.com/trust/formester" target="_blank" rel="noopener noreferrer"
+          title="View our HIPAA compliance status" class="site-footer__hipaa">
+          <img src="/hipaa-badge.webp" alt="HIPAA Compliant - Verified by Accountable" width="79" height="80"
+            loading="lazy" />
+        </a>
       </div>
 
       <!-- Product -->
@@ -212,6 +217,12 @@ const SOCIAL_ICON_SIZE = 30;
 
 .site-footer__trustpilot {
   display: inline-block;
+}
+
+.site-footer__hipaa {
+  display: block;
+  width: fit-content;
+  margin-top: var(--space-4);
 }
 
 .site-footer__social-icon {

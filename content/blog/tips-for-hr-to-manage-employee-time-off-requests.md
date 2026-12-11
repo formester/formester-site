@@ -63,7 +63,7 @@ A well-defined policy helps in making impartial decisions, reducing the risk of 
 
 ### Creating a Standardised Request Form
 
-Having a [standardised request forms is a reliable method](/templates/time-off-request-form-2780/) to manage employee time-off requests. It has several advantages for both Businesses and Employees. Let's look at the significance of such a form and its elements.
+Having a [standardised request forms is a reliable method](/templates/time-off-request-form/) to manage employee time-off requests. It has several advantages for both Businesses and Employees. Let's look at the significance of such a form and its elements.
 
 ### Benefits of Standardisation
 
@@ -77,7 +77,7 @@ Having a [standardised request forms is a reliable method](/templates/time-off-r
 1. **Employee Details:** The form should capture personal information, including the employee's name, ID, and department.
 2. **Request Date:** Employees should specify the dates they request time off, along with the duration (e.g., full day, half-day).
 3. **Reason for Request:** Employees should provide a brief explanation of why they need time off. This helps HR assess the validity and urgency of the request.
-4. **Approval Process:** Outline the steps involved in the approval process, including who needs to review and approve the request.
+4. **Approval Process:** Outline the steps involved in the approval process, including who needs to review and approve the request. A [leave approval workflow](/workflow-templates/leave-request-approval/) can send it to the manager for you.
 
 Standardised forms eliminate ambiguity and make it easier for Human Resource to review and approve requests promptly. They provide a structured framework for employees to communicate their time-off needs. By using a consistent format, employers can easily compare and prioritise multiple requests during peak vacation times. Implementing a standardised time-off request form can significantly improve the velocity and transparency of the time-off request management process.
 

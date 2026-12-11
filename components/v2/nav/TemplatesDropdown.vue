@@ -190,7 +190,7 @@ const formsTemplates = [
 
 const surveysTemplates = [
   { id: 1, title: 'Surveys',                    slug: '/templates/categories/survey-forms/' },
-  { id: 2, title: 'Questionnaire',              slug: '/templates/categories/questionnaire/' },
+  { id: 2, title: 'Questionnaire',              slug: '/templates/categories/survey-forms/' },
   { id: 3, title: 'New Product Survey',         slug: '/templates/new-product-survey-form-1919/' },
   { id: 4, title: 'Marketing Research Survey',  slug: '/templates/market-research-survey-701/' },
   { id: 5, title: 'Employee Engagement Survey', slug: '/templates/employee-engagement-survey-template-17645/' },
@@ -199,18 +199,18 @@ const surveysTemplates = [
 
 const quizzesTemplates = [
   { id: 1, title: 'General Knowledge Quiz', slug: '/templates/general-knowledge-mcq-quiz-27608/' },
-  { id: 2, title: 'Personality Quiz',       slug: '/templates/fun-personality-quiz/' },
+  { id: 2, title: 'Leadership Style Quiz',  slug: '/templates/leadership-style-quiz/' },
   { id: 3, title: 'Trivia Quiz',            slug: '/templates/funny-trivia-quiz-14818/' },
-  { id: 4, title: 'Magazine Quiz',          slug: '/templates/magazine-quiz-template/' },
+  { id: 4, title: 'Employee Skills Quiz',   slug: '/templates/employee-training-quiz-assessing-key-skills-46228/' },
   { id: 5, title: 'Vocabulary Quiz',        slug: '/templates/vocabulary-quiz-27609/' },
 ]
 
 const pdfTemplates = [
   { id: 1, title: 'Employee Agreement PDF Form',         slug: '/templates/employee-agreement-pdf-form-49926/' },
-  { id: 2, title: 'Lease Agreement PDF Form',            slug: '/templates/lease-agreement-pdf-form-template-49894/' },
+  { id: 2, title: 'Car Sale Agreement PDF Form',         slug: '/templates/private-car-sale-agreement-pdf-form-49928/' },
   { id: 3, title: 'NDA Agreement PDF Form',              slug: '/templates/nda-agreement-pdf-form-template-49898/' },
   { id: 4, title: 'Photography Services Contract',       slug: '/templates/photography-services-contract-template-51951/' },
-  { id: 5, title: 'Business Contract Agreement PDF Form',slug: '/templates/business-contract-agreement-pdf-form-49913/' },
+  { id: 5, title: 'Service Quote Agreement',             slug: '/templates/service-quote-agreement-57745/' },
 ]
 
 // Featured workflow templates, one or two per category, then the full list.

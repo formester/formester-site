@@ -195,7 +195,7 @@ export default {
         {
           id: 2,
           title: 'Questionnaire',
-          slug: '/templates/categories/questionnaire/',
+          slug: '/templates/categories/survey-forms/',
         },
         {
           id: 3,
@@ -226,8 +226,8 @@ export default {
         },
         {
           id: 2,
-          title: 'Personality Quiz',
-          slug: '/templates/fun-personality-quiz/',
+          title: 'Leadership Style Quiz',
+          slug: '/templates/leadership-style-quiz/',
         },
         {
           id: 3,
@@ -236,8 +236,8 @@ export default {
         },
         {
           id: 4,
-          title: 'Magazine Quiz',
-          slug: '/templates/magazine-quiz-template/',
+          title: 'Employee Skills Quiz',
+          slug: '/templates/employee-training-quiz-assessing-key-skills-46228/',
         },
         {
           id: 5,
@@ -253,8 +253,8 @@ export default {
         },
         {
           id: 2,
-          title: 'Lease Agreement PDF Form',
-          slug: '/templates/lease-agreement-pdf-form-template-49894/',
+          title: 'Car Sale Agreement PDF Form',
+          slug: '/templates/private-car-sale-agreement-pdf-form-49928/',
         },
         {
           id: 3,
@@ -268,8 +268,8 @@ export default {
         },
         {
           id: 5,
-          title: 'Business Contract Agreement PDF Form',
-          slug: '/templates/business-contract-agreement-pdf-form-49913/',
+          title: 'Service Quote Agreement',
+          slug: '/templates/service-quote-agreement-57745/',
         },
       ],
     }

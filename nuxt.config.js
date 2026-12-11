@@ -31,6 +31,7 @@ export default defineNuxtConfig({
       ],
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+        { rel: 'icon', type: 'image/png', sizes: '192x192', href: '/favicon-192x192.png' },
         // Default per-route canonical lives in app.vue (a static href here
         // would canonicalize every page without its own tag to the homepage).
       ],
@@ -126,6 +127,11 @@ export default defineNuxtConfig({
     // Static output only emits a meta-refresh; Amplify holds the real 301.
     '/blog/why-formester-is-the-best-google-forms-alternative/': {
       redirect: { to: '/google-forms-alternative/', statusCode: 301 },
+    },
+    // Our HIPAA Trust Center is hosted by Accountable. Static output only emits a meta-refresh;
+    // the real redirect must be an Amplify custom rule.
+    '/trust/': {
+      redirect: { to: 'https://app.accountablehq.com/trust/formester', statusCode: 302 },
     },
     // Retired comparison guide: preserve its accumulated discovery signals by
     // sending file-output visitors to the working free PDF editor.

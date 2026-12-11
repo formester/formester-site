@@ -413,7 +413,7 @@
                     <tr>
                       <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Start here</th>
                       <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
-                        <a href="https://formester.com/templates/categories/questionnaire/">Questionnaire templates</a>
+                        <a href="https://formester.com/templates/categories/survey-forms/">Questionnaire templates</a>
                       </td>
                       <td><a href="https://formester.com/ai-survey-generator/">AI Survey Generator</a></td>
                       <td><a href="/ai-form-generator/#ai-form-builder">AI Form Generator</a></td>
@@ -1127,8 +1127,9 @@
                     </p>
                     <p>
                       Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
-                      AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2, ISO
-                      27001, or HIPAA certified yet, and we say so on the security page rather than implying otherwise.
+                      AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO
+                      27001 certified yet, and we say so on the security page rather than implying otherwise. For HIPAA
+                      workloads, we sign a BAA on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
@@ -2273,7 +2274,7 @@ const c17_ctaValue = {
     },
     {
       id: 1223,
-      link: 'https://formester.com/templates/categories/questionnaire/',
+      link: 'https://formester.com/templates/categories/survey-forms/',
       text: 'See all questionnaire templates → ',
       type: 'Secondary',
       showArrow: null,
