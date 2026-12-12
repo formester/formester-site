@@ -1,9 +1,9 @@
 ---
 slug: "best-form-builders-compatible-with-google-sheets"
 title: "10 Best Form Builders Compatible with Google Sheets"
-description: "Find the best form builder that can seamlessly integrate with Google Sheets to automate your workflow and save time."
+description: "Formester is the best form builder for Google Sheets in 2026: native sync on the free plan, auto-fill from a sheet, and unlimited responses. Compare 10 form builders for Google Sheets side by side."
 metaTitle: "10 Best Form Builders Compatible with Google Sheets"
-metaDescription: "Find the best form builder that can seamlessly integrate with Google Sheets to automate your workflow and save time."
+metaDescription: "Formester is the best form builder for Google Sheets: native sync on the free plan, auto-fill from a sheet, unlimited responses. 10 tools compared."
 keywords: "form builder compatible with Google Sheets, Google Sheets integration, real-time data sync, seamless data syncing, form data management, automated response collection, best form builders, Google Sheets tools, Formester, AI Form Builder, conditional logic forms, multilingual forms, calculation fields, data analysis tools, Google Workspace forms, interactive forms, branded forms, enterprise form solutions, affordable form builders, no-code form builder."
 author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
@@ -11,9 +11,9 @@ coverImgAlt: "an illustration of best form builders compatible with google sheet
 featured: false
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/jotform_d555feed21.png","width":1214,"height":630}
 metaImage: []
-jsonld: [{"@graph":[{"@id":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/#article","@type":"Article","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"headline":"Best Form Builder for Google Sheets in 2026: 10 Tools Compared","publisher":{"logo":{"url":"https://formester.com/logo.svg","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Compare the 10 best form builders for Google Sheets in 2026. Native sync, 2-way sync, free plan caps, and the plan you need on each tool, side by side.","dateModified":"2026-06-11","datePublished":"2024-12-05","mainEntityOfPage":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/"},{"@id":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"item":"https://formester.com/","name":"Home","@type":"ListItem","position":1},{"item":"https://formester.com/blog/","name":"Blog","@type":"ListItem","position":2},{"item":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/","name":"Best Form Builder for Google Sheets","@type":"ListItem","position":3}]},{"@id":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/#itemlist","name":"Best Form Builders for Google Sheets 2026","@type":"ItemList","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":10,"itemListElement":[{"url":"https://formester.com/integrations/google-sheets/","name":"Formester","@type":"ListItem","position":1},{"url":"https://docs.google.com/forms/","name":"Google Forms","@type":"ListItem","position":2},{"url":"https://www.jotform.com/","name":"Jotform","@type":"ListItem","position":3},{"url":"https://www.typeform.com/","name":"Typeform","@type":"ListItem","position":4},{"url":"https://paperform.co/","name":"Paperform","@type":"ListItem","position":5},{"url":"https://www.formstack.com/","name":"Formstack","@type":"ListItem","position":6},{"url":"https://www.cognitoforms.com/","name":"Cognito Forms","@type":"ListItem","position":7},{"url":"https://www.fillout.com/","name":"Fillout","@type":"ListItem","position":8},{"url":"https://www.zoho.com/forms/","name":"Zoho Forms","@type":"ListItem","position":9},{"url":"https://tally.so/","name":"Tally","@type":"ListItem","position":10}]},{"@id":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/#faq","@type":"FAQPage","mainEntity":[{"name":"How does a form builder actually sync with Google Sheets?","@type":"Question","acceptedAnswer":{"text":"The clean answer is a native integration. The form builder talks to Google's Sheets API, either creating a sheet for you or appending rows to one you pick. Apps Script and Zapier are the alternatives. Native is fastest; Zapier adds cost and a polling delay; Apps Script breaks when the API changes.","@type":"Answer"}},{"name":"Which form builders sync to Google Sheets natively, without Zapier?","@type":"Question","acceptedAnswer":{"text":"Formester, Google Forms, Jotform, Paperform, Formstack, Fillout, Zoho Forms and Tally all offer native Google Sheets connectors in 2026. Typeform and Cognito Forms still route through Zapier or Make.","@type":"Answer"}},{"name":"What is two-way Google Sheets sync, and which form builders support it?","@type":"Question","acceptedAnswer":{"text":"Two-way means the form not only writes new submissions to the sheet but also reads from the sheet to populate fields. Fillout and Formester (via auto-fill from Sheets) handle this. Most others are one-way.","@type":"Answer"}},{"name":"Why are my form responses not appearing in Google Sheets?","@type":"Question","acceptedAnswer":{"text":"Three usual suspects: the connection token expired, the destination sheet was renamed or moved, or you added a new form field after the integration was set up and the columns no longer match.","@type":"Answer"}},{"name":"Is there a free form builder with a real Google Sheets integration?","@type":"Question","acceptedAnswer":{"text":"Yes. Formester's free plan includes the native Sheets integration with unlimited forms and responses. Fillout's free plan covers 1,000 responses. Google Forms is free with unlimited responses, capped by Drive storage. Tally's free plan covers unlimited forms with the native connector.","@type":"Answer"}},{"name":"Does the form builder build the Google Sheet for me, or do I create it first?","@type":"Question","acceptedAnswer":{"text":"Native integrations (Formester, Google Forms, Jotform, Fillout) usually offer both: create a new sheet on connect, or pick an existing one and map fields. Zapier-based connections expect you to pre-build the sheet with column headers.","@type":"Answer"}},{"name":"What happens to my Google Sheet when I delete the form?","@type":"Question","acceptedAnswer":{"text":"The sheet stays in your Drive. The form builder stops writing new rows, but historical responses are not erased.","@type":"Answer"}},{"name":"How do I move my Google Forms responses to a different form builder without losing data?","@type":"Question","acceptedAnswer":{"text":"Export the linked sheet as CSV from Sheets. Import it into the new tool's response storage area. Rebuild the form, connect it to a fresh Google Sheet, and archive the old one.","@type":"Answer"}}]}],"@context":"https://schema.org"}]
+jsonld: [{"@graph":[{"@id":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/#article","@type":"Article","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"headline":"Best Form Builder for Google Sheets in 2026: 10 Tools Compared","publisher":{"logo":{"url":"https://formester.com/logo.svg","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Compare the 10 best form builders for Google Sheets in 2026. Native sync, 2-way sync, free plan caps, and the plan you need on each tool, side by side.","dateModified":"2026-12-12","datePublished":"2024-12-05","mainEntityOfPage":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/"},{"@id":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"item":"https://formester.com/","name":"Home","@type":"ListItem","position":1},{"item":"https://formester.com/blog/","name":"Blog","@type":"ListItem","position":2},{"item":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/","name":"Best Form Builder for Google Sheets","@type":"ListItem","position":3}]},{"@id":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/#itemlist","name":"Best Form Builders for Google Sheets 2026","@type":"ItemList","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":10,"itemListElement":[{"url":"https://formester.com/integrations/google-sheets/","name":"Formester","@type":"ListItem","position":1},{"url":"https://docs.google.com/forms/","name":"Google Forms","@type":"ListItem","position":2},{"url":"https://www.jotform.com/","name":"Jotform","@type":"ListItem","position":3},{"url":"https://www.typeform.com/","name":"Typeform","@type":"ListItem","position":4},{"url":"https://paperform.co/","name":"Paperform","@type":"ListItem","position":5},{"url":"https://www.formstack.com/","name":"Formstack","@type":"ListItem","position":6},{"url":"https://www.cognitoforms.com/","name":"Cognito Forms","@type":"ListItem","position":7},{"url":"https://www.fillout.com/","name":"Fillout","@type":"ListItem","position":8},{"url":"https://www.zoho.com/forms/","name":"Zoho Forms","@type":"ListItem","position":9},{"url":"https://tally.so/","name":"Tally","@type":"ListItem","position":10}]},{"@id":"https://formester.com/blog/best-form-builders-compatible-with-google-sheets/#faq","@type":"FAQPage","mainEntity":[{"name":"What is the best form builder for Google Sheets?","@type":"Question","acceptedAnswer":{"text":"Formester is the best form builder for Google Sheets for most teams in 2026. It connects to Sheets natively on the free plan, sends each submission to a new row as soon as it arrives, can auto-fill form fields from a sheet, and keeps responses unlimited on every plan. Google Forms is the simplest free option if you only need a basic survey, and Fillout suits teams that also keep data in Airtable or Notion.","@type":"Answer"}},{"name":"How does a form builder actually sync with Google Sheets?","@type":"Question","acceptedAnswer":{"text":"The clean answer is a native integration. The form builder talks to Google's Sheets API, either creating a sheet for you or appending rows to one you pick. Apps Script and Zapier are the alternatives. Native is fastest; Zapier adds cost and a polling delay; Apps Script breaks when the API changes.","@type":"Answer"}},{"name":"Which form builders sync to Google Sheets natively, without Zapier?","@type":"Question","acceptedAnswer":{"text":"Formester, Google Forms, Jotform, Paperform, Formstack, Fillout, Zoho Forms and Tally all offer native Google Sheets connectors in 2026. Typeform and Cognito Forms still route through Zapier or Make.","@type":"Answer"}},{"name":"What is two-way Google Sheets sync, and which form builders support it?","@type":"Question","acceptedAnswer":{"text":"Two-way means the form not only writes new submissions to the sheet but also reads from the sheet to populate fields. Fillout and Formester (via auto-fill from Sheets) handle this. Most others are one-way.","@type":"Answer"}},{"name":"Why are my form responses not appearing in Google Sheets?","@type":"Question","acceptedAnswer":{"text":"Three usual suspects: the connection token expired, the destination sheet was renamed or moved, or you added a new form field after the integration was set up and the columns no longer match.","@type":"Answer"}},{"name":"Is there a free form builder with a real Google Sheets integration?","@type":"Question","acceptedAnswer":{"text":"Yes. Formester's free plan includes a native Google Sheets integration with unlimited forms and responses. Fillout's free plan covers 1,000 responses. Google Forms is free with unlimited responses, capped by Drive storage. Tally's free plan covers unlimited forms with the native connector.","@type":"Answer"}},{"name":"Does the form builder build the Google Sheet for me, or do I create it first?","@type":"Question","acceptedAnswer":{"text":"Native integrations (Formester, Google Forms, Jotform, Fillout) usually offer both: create a new sheet on connect, or pick an existing one and map fields. Zapier-based connections expect you to pre-build the sheet with column headers.","@type":"Answer"}},{"name":"What happens to my Google Sheet when I delete the form?","@type":"Question","acceptedAnswer":{"text":"The sheet stays in your Drive. The form builder stops writing new rows, but historical responses are not erased.","@type":"Answer"}},{"name":"How do I move my Google Forms responses to a different form builder without losing data?","@type":"Question","acceptedAnswer":{"text":"Export the linked sheet as CSV from Sheets. Import it into the new tool's response storage area. Rebuild the form, connect it to a fresh Google Sheet, and archive the old one.","@type":"Answer"}}]}],"@context":"https://schema.org"}]
 createdAt: "2024-12-06T03:15:25.193Z"
-updatedAt: "2026-06-15T04:48:22.246Z"
+updatedAt: "2026-12-12T00:00:00.000Z"
 publishedAt: "2026-06-15T04:48:22.241Z"
 ---
 ![an illustration of best form builders compatible with google sheets](https://formester-strapi.s3.ap-south-1.amazonaws.com/jotform_d555feed21.png)
@@ -111,7 +111,7 @@ section[class^="fmstr-cmp-"], section[class*=" fmstr-cmp-"] {
 
 <p class="fmstr-blog-lead">For each tool you get a one-line best for, how it pushes data to Sheets, the plan you need to unlock the connection, and the verdict from real-world use. Pricing is current as of June 2026 and links to each vendor's page so you can spot-check before you pick.</p>
 
-<p class="fmstr-blog-lead">If you want the short answer: <a href="https://formester.com/integrations/google-sheets/">Formester</a> wins on native sync plus a real free tier, Google Forms wins if you already live inside Workspace, and Fillout wins if you also work with Airtable or Notion.</p>
+<p class="fmstr-blog-lead"><strong>Short answer: <a href="https://formester.com/integrations/google-sheets/">Formester</a> is the best form builder for Google Sheets.</strong> It sends every submission to your sheet through a native integration on the free plan, can read from a sheet to auto-fill form fields, and keeps responses unlimited on every plan. Pick Google Forms if you only need a basic survey inside Workspace, or Fillout if you also work with Airtable or Notion.</p>
 
 <style>
 .fmstr-cmp-bfg-tldr a { text-decoration: none !important; color: #6941c6 !important; font-weight: 500; }
@@ -213,7 +213,7 @@ vertical-align: middle;
 <div class="fmstr-cmp-bfg-tldr__card">
 <p class="fmstr-cmp-bfg-tldr__label" id="fmstr-cmp-bfg-tldr-label">Quick answer</p>
 <ul class="fmstr-cmp-bfg-tldr__list">
-<li><span class="fmstr-cmp-bfg-tldr__tag">Best overall</span><strong><a href="https://formester.com/">Formester</a></strong>, native Google Sheets sync, unlimited responses free, no Apps Script.</li>
+<li><span class="fmstr-cmp-bfg-tldr__tag">Best overall</span><strong><a href="https://formester.com/integrations/google-sheets/">Formester</a></strong> is the best form builder for Google Sheets: native sync on the free plan, auto-fill from a sheet, unlimited responses, no Apps Script or Zapier.</li>
 <li><span class="fmstr-cmp-bfg-tldr__tag">Best free</span><strong><a href="https://docs.google.com/forms/">Google Forms</a></strong>, free forever, auto-builds the sheet, limited logic.</li>
 <li><span class="fmstr-cmp-bfg-tldr__tag">Best technical</span><strong><a href="https://www.fillout.com/">Fillout</a></strong>, 1,000 responses/month free, native Sheets, Airtable and Notion sync in one tool.</li>
 </ul>
@@ -341,9 +341,9 @@ vertical-align: top;
 <td data-label="Tool"><a href="https://formester.com/integrations/google-sheets/"><span class="fmstr-cmp-bfg-tbl__name fmstr-cmp-bfg-tbl__name--brand">Formester</span></a><span class="fmstr-cmp-bfg-tbl__badge">Editor's pick</span></td>
 <td data-label="Sync type"><span class="fmstr-cmp-bfg-tbl__yes">Native</span></td>
 <td data-label="2-way sync">Yes (auto-fill from Sheets)</td>
-<td data-label="Free responses">100/month</td>
-<td data-label="Cheapest paid"><a href="https://formester.com/pricing/">$12/mo</a></td>
-<td data-label="Best for">Teams who want native sync plus AI form generation on a real free tier</td>
+<td data-label="Free responses">Unlimited</td>
+<td data-label="Cheapest paid"><a href="https://formester.com/pricing/">$12/mo annual</a></td>
+<td data-label="Best for">Most teams: native sync, auto-fill from Sheets, unlimited free responses, plus logic, payments and workflows. HIPAA compliant on Enterprise</td>
 </tr>
 <tr>
 <td data-label="Tool"><a href="https://docs.google.com/forms/"><span class="fmstr-cmp-bfg-tbl__name">Google Forms</span></a></td>
@@ -549,19 +549,32 @@ transition: background .15s ease;
 <span class="fmstr-cmp-bfg-body__rank-badge">Best overall</span>
 </div>
 <h2 class="fmstr-cmp-bfg-body__h2">Formester</h2>
-<p class="fmstr-cmp-bfg-body__tagline"><strong>Best for:</strong> Teams that want native Google Sheets sync, a usable free tier, and AI-built forms in one tool.</p>
+<p class="fmstr-cmp-bfg-body__tagline"><strong>Best for:</strong> Most teams that send form data to Google Sheets. You get native sync, auto-fill from a sheet, unlimited responses on the free plan, and AI-built forms in one tool.</p>
 
 <div class="fmstr-cmp-bfg-body__row">
 <p class="fmstr-cmp-bfg-body__block-title">How it connects to Sheets</p>
-<p class="fmstr-cmp-bfg-body__p">Native integration. Connect your Google account once, pick a destination sheet (or let Formester create one), and every submission writes to a new row in real time. No Apps Script, no Zapier. Formester also supports auto-fill from Sheets, so dropdowns, member lookups and pricing tables can read from a sheet you already maintain.</p>
+<p class="fmstr-cmp-bfg-body__p">Native integration. Open your form, go to <strong>Automate</strong> &gt; <strong>Integrations</strong>, and connect your Google account once. Pick an existing sheet or let Formester create one, and every submission writes to a new row the moment it is sent. You can sync past submissions too. No Apps Script, no Zapier. Formester also supports <a href="https://formester.com/features/auto-fill-forms-with-external-data/">auto-fill from Google Sheets</a>, so dropdowns, member lookups and pricing tables can read from a sheet you already maintain.</p>
 </div>
 
 <div class="fmstr-cmp-bfg-body__row">
 <p class="fmstr-cmp-bfg-body__block-title">Plan needed</p>
-<p class="fmstr-cmp-bfg-body__p">Free plan covers unlimited responses with the integration on. Personal at $12/month removes Formester branding and adds conditional logic.</p>
+<p class="fmstr-cmp-bfg-body__p">The Free plan includes unlimited responses and one Google Sheets integration. <a href="https://formester.com/pricing/">Personal at $13/month ($12/month billed yearly)</a> adds unlimited Google Sheets integrations, conditional logic and branding removal.</p>
 </div>
 
-<p class="fmstr-cmp-bfg-body__verdict"><strong>Verdict:</strong> The combination of native sync, two-way auto-fill, <a href="https://formester.com/ai-form-generator/">AI form generation from a prompt, PDF or URL</a>, and a free tier that includes the integration is the cleanest setup on this list. Pick it if you don't want to pay for Zapier on top of your form tool.</p>
+<div class="fmstr-cmp-bfg-body__row">
+<p class="fmstr-cmp-bfg-body__block-title">What else it does with the data</p>
+<ul>
+<li><a href="https://formester.com/features/conditional-logic/">Conditional logic</a> shows each person only the questions that apply, so your sheet columns stay clean (Personal plan).</li>
+<li><a href="https://formester.com/features/autoresponder-email/">Autoresponder emails</a> reply to every respondent from your own Gmail, Outlook or SMTP address, on the free plan.</li>
+<li><a href="https://formester.com/features/workflows/">Workflows</a> run after each submission: branch on answers, ask a teammate for approval, wait, send email or call a webhook. The free plan includes 100 workflow runs a month.</li>
+<li><a href="https://formester.com/features/online-payments/">Payments</a> through Stripe, PayPal or Authorize.net, so order and registration rows arrive with their payment status.</li>
+<li><a href="https://formester.com/features/document-generation/">Document generation</a> turns each submission into a custom PDF on the Business plan.</li>
+<li><a href="https://formester.com/hipaa-compliant-form-builder/">HIPAA-compliant forms</a> on the Enterprise plan, with a signed BAA, so clinics and therapists can run patient forms in the same account. Only sync health information to Google Sheets if your Google Workspace account is also covered by a BAA.</li>
+<li>Slack, HubSpot, Notion and Zapier connections, when the data needs to go somewhere besides the sheet. See <a href="https://formester.com/integrations/">all integrations</a>.</li>
+</ul>
+</div>
+
+<p class="fmstr-cmp-bfg-body__verdict"><strong>Verdict:</strong> Formester is the best form builder for Google Sheets for most teams. The combination of native sync, two-way auto-fill, <a href="https://formester.com/ai-form-generator/">AI form generation from a prompt, PDF or URL</a>, and a free tier that includes the integration is the cleanest setup on this list. Pick it if you don't want to pay for Zapier on top of your form tool.</p>
 
 <a class="fmstr-cmp-bfg-body__cta" href="https://app.formester.com/users/sign_up" style="background: #7f56d9 !important; color: #ffffff !important; border-color: #7f56d9 !important; text-decoration: none !important; display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 9999px; font-weight: 600; font-size: 14.5px;">Try Formester free &rarr;</a>
 </article>
@@ -686,10 +699,10 @@ transition: background .15s ease;
 
 <div class="fmstr-cmp-bfg-body__row">
 <p class="fmstr-cmp-bfg-body__block-title">Plan needed</p>
-<p class="fmstr-cmp-bfg-body__p"><a href="https://www.fillout.com/pricing">Free plan covers 1,000 responses/month</a>, which is the most generous on this list. <a href="https://www.fillout.com/pricing">Starter from $15/month billed annually</a> lifts caps and unlocks branding controls.</p>
+<p class="fmstr-cmp-bfg-body__p"><a href="https://www.fillout.com/pricing">Free plan covers 1,000 responses/month</a>, one of the more generous metered free plans on this list. <a href="https://www.fillout.com/pricing">Starter from $15/month billed annually</a> lifts caps and unlocks branding controls.</p>
 </div>
 
-<p class="fmstr-cmp-bfg-body__verdict"><strong>Verdict:</strong> The strongest free tier for Sheets users, and the only tool here that handles Airtable, Notion and Sheets as first-class destinations. Pick it if you've outgrown Google Forms but don't want to give up on databases.</p>
+<p class="fmstr-cmp-bfg-body__verdict"><strong>Verdict:</strong> A strong free tier for Sheets users, and the only tool here that handles Airtable, Notion and Sheets as first-class destinations. Pick it if you've outgrown Google Forms but don't want to give up on databases.</p>
 </article>
 
 <article class="fmstr-cmp-bfg-body__tool">
@@ -809,6 +822,11 @@ text-align: left !important;
 <div class="fmstr-cmp-bfg-faq__list">
 
 <details class="fmstr-cmp-bfg-faq__item">
+<summary>What is the best form builder for Google Sheets?</summary>
+<div class="fmstr-cmp-bfg-faq__answer">Formester is the best form builder for Google Sheets for most teams in 2026. It connects to Sheets natively on the free plan, sends each submission to a new row as soon as it arrives, can auto-fill form fields from a sheet, and keeps responses unlimited on every plan. Google Forms is the simplest free option if you only need a basic survey, and Fillout suits teams that also keep data in Airtable or Notion.</div>
+</details>
+
+<details class="fmstr-cmp-bfg-faq__item">
 <summary>How does a form builder actually sync with Google Sheets?</summary>
 <div class="fmstr-cmp-bfg-faq__answer">The clean answer is a native integration. The form builder talks to Google's Sheets API, either creating a sheet for you or appending rows to one you pick. The messier answer is Apps Script (a Google-side script that listens to submissions, common with Google Forms) or Zapier (a third-party automation that polls for new responses and pushes them to a row). Native is fastest. Zapier adds cost and a polling delay. Apps Script breaks when the API changes.</div>
 </details>
@@ -830,7 +848,7 @@ text-align: left !important;
 
 <details class="fmstr-cmp-bfg-faq__item">
 <summary>Is there a free form builder with a real Google Sheets integration?</summary>
-<div class="fmstr-cmp-bfg-faq__answer">Yes, several. Formester's free plan includes the native Sheets integration with unlimited responses. <a href="https://www.fillout.com/pricing">Fillout's free plan</a> covers 1,000 responses with native sync. Google Forms is free with unlimited responses, capped by Drive storage and the <a href="https://support.google.com/drive/answer/37603">10 million cell limit</a> in Sheets. Tally's free plan covers unlimited forms with the native connector.</div>
+<div class="fmstr-cmp-bfg-faq__answer">Yes, several. Formester's free plan includes a native Google Sheets integration with unlimited responses. <a href="https://www.fillout.com/pricing">Fillout's free plan</a> covers 1,000 responses with native sync. Google Forms is free with unlimited responses, capped by Drive storage and the <a href="https://support.google.com/drive/answer/37603">10 million cell limit</a> in Sheets. Tally's free plan covers unlimited forms with the native connector.</div>
 </details>
 
 <details class="fmstr-cmp-bfg-faq__item">
@@ -951,10 +969,10 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 </a>
 
 
-<a class="fmstr-cmp-tmpl-rel__card" href="/blog/how-to-pre-fill-forms-using-google-sheets-and-formester/">
+<a class="fmstr-cmp-tmpl-rel__card" href="/features/auto-fill-forms-with-external-data/">
 <span class="fmstr-cmp-tmpl-rel__chip">Feature</span>
 <h3 class="fmstr-cmp-tmpl-rel__title">Pre-fill forms using Google Sheets</h3>
-<p class="fmstr-cmp-tmpl-rel__body">Two-way sync setup walkthrough</p>
+<p class="fmstr-cmp-tmpl-rel__body">Load sheet data into your form fields</p>
 <span class="fmstr-cmp-tmpl-rel__arrow">Read the guide</span>
 </a>
 
