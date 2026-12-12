@@ -3231,8 +3231,8 @@
                 <div class="fmstr-cmp-tvt-faqs__a">
                   No. Tally does not offer HIPAA on any tier. Typeform ships HIPAA on Enterprise. Formester is GDPR, UK
                   GDPR, and CCPA compliant, and signs a BAA for HIPAA on its
-                  <a href="https://formester.com/enterprise/">Enterprise plan</a>. For patient data today, pick Typeform
-                  Enterprise or Formester Enterprise.
+                  <a href="https://formester.com/enterprise/">Enterprise plan</a>. For patient data today, pick Formester
+                  Enterprise or Typeform Enterprise.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
@@ -3562,7 +3562,7 @@ useJsonld([
             name: 'Does Tally have HIPAA compliance?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'No. As of 2026-07-26 Tally does not offer HIPAA compliance on any tier, including Business at $74/mo. Teams collecting patient data need to look at Typeform Enterprise (custom contract) or another HIPAA-eligible form builder. Formester supports HIPAA with a signed BAA on its Enterprise plan.',
+              text: 'No. As of 2026-07-26 Tally does not offer HIPAA compliance on any tier, including Business at $74/mo. Teams collecting patient data can use Formester, which supports HIPAA with a signed BAA on its Enterprise plan, or Typeform Enterprise (custom contract).',
               '@type': 'Answer',
             },
           },
@@ -3626,7 +3626,7 @@ useJsonld([
             name: 'What are the best alternatives to Tally and Typeform in 2026?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'The short list most teams shortlist alongside Tally and Typeform: Formester (AI-first, unlimited free plan, offline forms), Jotform (largest template library, HIPAA on Silver+), Google Forms (free, Google Workspace-native, limited features), and Microsoft Forms (Microsoft 365-native). Pick based on where your source of truth already lives and which features are non-negotiable.',
+              text: 'The short list most teams shortlist alongside Tally and Typeform: Formester (AI-first, unlimited free plan, offline forms), Jotform (largest template library, HIPAA on Gold), Google Forms (free, Google Workspace-native, limited features), and Microsoft Forms (Microsoft 365-native). Pick based on where your source of truth already lives and which features are non-negotiable.',
               '@type': 'Answer',
             },
           },

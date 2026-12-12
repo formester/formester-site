@@ -1225,7 +1225,7 @@
                     <li>
                       Jotform offers <strong>SOC 2 Type II compliance on Enterprise</strong> and
                       <strong>HIPAA-eligible plans on Gold ($99/mo annual) and Enterprise, with BAAs</strong>. Formester
-                      is GDPR / UK GDPR / CCPA compliant and signs a BAA for HIPAA on Enterprise only, but is not SOC 2
+                      is GDPR / UK GDPR / CCPA compliant and <a href="https://formester.com/hipaa-compliant-form-builder/">signs a BAA for HIPAA</a> on Enterprise only, but is not SOC 2
                       / ISO 27001 yet.
                     </li>
                     <li>
@@ -1408,7 +1408,7 @@
                 >
                   <span class="fmstr-cmp-jot-templates__badge">22 fields</span>
                   <h3 class="fmstr-cmp-jot-templates__name">Patient registration</h3>
-                  <p class="fmstr-cmp-jot-templates__desc">Intake without HIPAA lock-in on the Gold plan.</p>
+                  <p class="fmstr-cmp-jot-templates__desc">HIPAA compliant on Enterprise, with a signed BAA.</p>
                   <span class="fmstr-cmp-jot-templates__cta"
                     >Use template
                     <svg
@@ -1975,7 +1975,7 @@ const c20_faqList = [
   {
     id: 3418,
     header: ' Is there something better than Jotform?',
-    body: 'It depends on what you build. Formester wins on price, AI form generation, custom domains, and offline-capable PWA forms. Fillout wins for teams that want unlimited seats across every paid plan. Tally wins for unlimited free use with a Notion-style editor. Jotform itself is hard to beat if you need HIPAA-grade healthcare workflows on Gold or Enterprise, or 20,000+ templates as a starting point.',
+    body: 'It depends on what you build. Formester wins on price, AI form generation, custom domains, and offline-capable PWA forms. Fillout wins for teams that want unlimited seats across every paid plan. Tally wins for unlimited free use with a Notion-style editor. For healthcare, Formester is HIPAA compliant with a signed BAA on Enterprise, and Jotform offers HIPAA on Gold and Enterprise. Jotform itself is hard to beat if you need 20,000+ templates as a starting point.',
     body_markdown: null,
     list: [],
   },
@@ -2231,7 +2231,7 @@ useJsonld([
             name: 'Is there something better than Jotform?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'It depends on what you build. Formester wins on price, AI form generation, custom domains, and offline-capable PWA forms. Fillout wins if your stack is built on Airtable, Notion, or Google Sheets. Tally wins for unlimited free use with a Notion-style editor. Jotform itself is hard to beat if you need HIPAA-grade healthcare workflows or 20,000+ templates as a starting point.',
+              text: 'It depends on what you build. Formester wins on price, AI form generation, custom domains, and offline-capable PWA forms. Fillout wins for teams that want unlimited seats across every paid plan. Tally wins for unlimited free use with a Notion-style editor. For healthcare, Formester is HIPAA compliant with a signed BAA on Enterprise, and Jotform offers HIPAA on Gold and Enterprise. Jotform itself is hard to beat if you need 20,000+ templates as a starting point.',
               '@type': 'Answer',
             },
           },

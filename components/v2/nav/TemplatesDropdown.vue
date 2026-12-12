@@ -217,7 +217,7 @@ const pdfTemplates = [
 const workflowTemplates = [
   { id: 1, title: 'Expense Approval',          slug: workflowTemplateUrl('expense-reimbursement-approval') },
   { id: 2, title: 'Leave Request Approval',    slug: workflowTemplateUrl('leave-request-approval') },
-  { id: 3, title: 'Unfinished Form Follow-up', slug: workflowTemplateUrl('unfinished-form-follow-up') },
+  { id: 3, title: 'Form Abandonment Follow-up', slug: workflowTemplateUrl('form-abandonment-follow-up') },
   { id: 4, title: 'AI Lead Qualification',     slug: workflowTemplateUrl('ai-lead-qualification') },
   { id: 5, title: 'Incident Report Alert',     slug: workflowTemplateUrl('incident-report-alert') },
   { id: 6, title: 'All workflow templates',    slug: `${WORKFLOW_TEMPLATES_PATH}/` },

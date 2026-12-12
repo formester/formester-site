@@ -1157,9 +1157,9 @@ const c13_faqList = [
   {
     id: 3730,
     header: 'Is Formester HIPAA compliant?',
-    body: 'Yes, with a signed Business Associate Agreement (BAA) on the Enterprise plan. For legal intake that touches protected health information (medical malpractice, personal injury with medical records), contact us about Enterprise to sign a BAA before you collect PHI, or use Jotform Gold with the HIPAA add-on or Cognito Forms Enterprise. On any plan, Formester is fine for legal intake that does not touch PHI (contracts, corporate law, family law without medical records, immigration).',
+    body: 'Yes. Formester is HIPAA compliant on the Enterprise plan and signs a Business Associate Agreement (BAA) with you. For legal intake that touches protected health information (medical malpractice, personal injury with medical records), sign the BAA on Enterprise before you collect PHI. Jotform Gold and Cognito Forms Enterprise also offer HIPAA. Intake that does not touch PHI (contracts, corporate law, family law without medical records, immigration) works on any Formester plan.',
     body_markdown:
-      'Yes, with a signed Business Associate Agreement (BAA) on the Enterprise plan. For legal intake that touches protected health information (medical malpractice, personal injury with medical records), contact us about Enterprise to sign a BAA before you collect PHI, or use Jotform Gold with the HIPAA add-on or Cognito Forms Enterprise. On any plan, Formester is fine for legal intake that does not touch PHI (contracts, corporate law, family law without medical records, immigration).',
+      'Yes. Formester is HIPAA compliant on the Enterprise plan and signs a Business Associate Agreement (BAA) with you. For legal intake that touches protected health information (medical malpractice, personal injury with medical records), sign the BAA on Enterprise before you collect PHI. Jotform Gold and Cognito Forms Enterprise also offer HIPAA. Intake that does not touch PHI (contracts, corporate law, family law without medical records, immigration) works on any Formester plan.',
     list: [],
   },
   {
@@ -1400,7 +1400,7 @@ useJsonld([
             name: 'Is Formester HIPAA compliant?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, with a signed Business Associate Agreement (BAA) on the Enterprise plan. For legal intake that touches protected health information (medical malpractice, personal injury with medical records), contact us about Enterprise to sign a BAA before you collect PHI, or use Jotform Gold with the HIPAA add-on or Cognito Forms Enterprise. On any plan, Formester is fine for legal intake that does not touch PHI (contracts, corporate law, family law without medical records, immigration).',
+              text: 'Yes. Formester is HIPAA compliant on the Enterprise plan and signs a Business Associate Agreement (BAA) with you. For legal intake that touches protected health information (medical malpractice, personal injury with medical records), sign the BAA on Enterprise before you collect PHI. Jotform Gold and Cognito Forms Enterprise also offer HIPAA. Intake that does not touch PHI (contracts, corporate law, family law without medical records, immigration) works on any Formester plan.',
               '@type': 'Answer',
             },
           },

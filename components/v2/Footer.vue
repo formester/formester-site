@@ -60,6 +60,9 @@
           <li>
             <NuxtLink to="/pricing/" class="site-footer__link">Pricing</NuxtLink>
           </li>
+          <li>
+            <NuxtLink to="/hipaa-compliant-form-builder/" class="site-footer__link">HIPAA Compliant Forms</NuxtLink>
+          </li>
         </ul>
       </div>
 

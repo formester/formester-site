@@ -22,14 +22,18 @@
           <span class="wl__eyebrow">HIPAA on Enterprise</span>
           <h2 class="wl__title">Tell us what you need to collect</h2>
           <p class="wl__lead">
-            Tell us about your team and the forms you need. We will set you up on the Enterprise plan with a signed
-            Business Associate Agreement.
+            Formester is HIPAA compliant and ready for your patient forms. Tell us about your team and the forms you
+            need, and we will set you up on the Enterprise plan with a signed Business Associate Agreement.
           </p>
           <ul class="wl__perks">
             <li>A signed BAA with Formester</li>
             <li>HIPAA protections switched on for your whole account</li>
             <li>One plan for your clinical and non-clinical forms</li>
           </ul>
+          <p class="wl__proof">
+            Our HIPAA compliance program is verified by Accountable.
+            <a :href="TRUST_CENTER_URL" target="_blank" rel="noopener noreferrer">See its status on our Trust Center</a>.
+          </p>
         </div>
 
         <div class="wl__card">
@@ -142,12 +146,21 @@
       class="page-component-item"
     />
 
-    <FaqSection centered :title="faqTitle" :faqList="faqList" class="page-component-item" />
+    <FaqSection centered :title="faqTitle" :faqList="faqList" :ctaButton="faqCta" class="page-component-item" />
+
+    <CardGrid
+      eyebrow="Still comparing?"
+      description="Already on another form tool, or weighing a few? These guides cover what HIPAA needs on each one."
+      columns="3"
+      :title="compareTitle"
+      :cards="compareCards"
+      class="page-component-item"
+    />
 
     <CtaDark
       badge="Available on Enterprise"
       heading="Get HIPAA compliant forms on Formester"
-      description="Tell us what you need to collect and we will set you up on the Enterprise plan with a signed BAA."
+      description="Tell us what you need to collect and we will set up HIPAA compliant online forms for your team on the Enterprise plan, with a signed BAA."
       trustText="Our HIPAA compliance program is verified by Accountable."
       :buttons="ctaButtons"
       class="page-component-item"
@@ -219,9 +232,10 @@ const submitRequest = async () => {
   }
 }
 const PAGE_URL = 'https://formester.com/hipaa-compliant-form-builder/'
-const META_TITLE = 'HIPAA Compliant Form Builder with a Signed BAA | Formester'
+const TRUST_CENTER_URL = 'https://app.accountablehq.com/trust/formester'
+const META_TITLE = 'HIPAA Compliant Forms & Form Builder with a BAA | Formester'
 const META_DESCRIPTION =
-  'Build HIPAA compliant forms on Formester. The Enterprise plan includes a signed BAA, encryption in transit and at rest, and a log of who accessed each submission.'
+  'Formester is HIPAA compliant. Build HIPAA compliant online forms and web forms with a signed BAA, encryption, and audit logs. Verified by Accountable.'
 
 // Shared mock styles. Mockups are inline HTML so they render without image assets.
 const CARD = `background:#fff;border:1px solid #eaecf0;border-radius:14px;box-shadow:0 8px 24px rgba(15,14,26,.06);line-height:1.35;`
@@ -242,21 +256,21 @@ const intakeMock = `<div style='flex:1 1 230px;min-width:0;max-width:250px;${CAR
 const checklistMock = `<div style='flex:1 1 230px;min-width:0;max-width:250px;${CARD}padding:14px;display:flex;flex-direction:column;gap:8px;'><div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'><span style='font-size:12px;font-weight:700;color:#101828;'>HIPAA plan</span>${pill('Enterprise', ...VIOLET)}</div>${row('Signed BAA', pill('Live', ...GREEN))}${row('Encrypted at rest', pill('Live', ...GREEN))}${row('Audit log', pill('Live', ...GREEN))}${row('TLS encryption', pill('Live', ...GREEN))}${row('Team 2FA', pill('Live', ...GREEN))}</div>`
 const heroMockupHtml = `<div style='display:flex;align-items:flex-start;justify-content:center;gap:14px;flex-wrap:wrap;max-width:560px;margin:0 auto;'>${intakeMock}${checklistMock}</div>`
 
-const heroBadge = { text: 'HIPAA compliant form builder', tag: 'Enterprise', link: null }
+const heroBadge = { text: 'HIPAA compliant form builder', tag: 'Enterprise', link: REQUEST_ACCESS_ANCHOR }
 const heroTitle = [
-  { text: 'A HIPAA compliant form builder, ', highlight: false, color: '#475467', bold: false },
+  { text: 'HIPAA compliant forms, ', highlight: false, color: '#475467', bold: false },
   { text: 'with a signed BAA', highlight: true, color: '#475467', bold: false },
 ]
 const heroDescription =
-  'Build patient intake, consent, and medical history forms as easily as any other Formester form, with a signed Business Associate Agreement (BAA) behind them. HIPAA is available on the Enterprise plan.'
+  'Formester is HIPAA compliant. Build patient intake, consent, and medical history forms, then share them as online forms or embed them as web forms on your site. A signed Business Associate Agreement (BAA) covers every one. HIPAA is on the Enterprise plan.'
 const heroButtons = [{ link: REQUEST_ACCESS_ANCHOR, text: 'Request HIPAA access', type: 'Primary', showArrow: true }]
 
 const requirementsTitle = [
-  { text: 'What makes a form builder ', highlight: false, color: '#475467', bold: false },
+  { text: 'What makes online forms ', highlight: false, color: '#475467', bold: false },
   { text: 'HIPAA compliant', highlight: true, color: '#475467', bold: false },
 ]
 const requirementsDescription =
-  'There is no official HIPAA certification for software. A form builder is safe for protected health information only when the vendor signs a BAA with you and the product protects PHI the way the HIPAA Security Rule expects. Here is what to look for.'
+  'There is no official HIPAA certification for software. Online and web forms are safe for protected health information only when the form builder vendor signs a BAA with you and the product protects PHI the way the HIPAA Security Rule expects. Here is what to look for.'
 const requirementCards = [
   {
     tag: 'Contract',
@@ -387,8 +401,46 @@ const faqList = [
   },
   {
     id: 7,
+    header: 'Can I embed HIPAA compliant web forms on my website?',
+    body: 'Yes. On a HIPAA account you can share a form as a link or embed it on your website as a web form. Answers go to your Formester account over TLS and are stored encrypted, the same as any other HIPAA form.',
+  },
+  {
+    id: 8,
     header: 'Which form builders are HIPAA compliant?',
-    body: 'Formester on the Enterprise plan, and Jotform, Formstack, Cognito Forms, Zoho Forms, and Google Forms on a Workspace plan all offer a BAA on specific paid tiers. Our comparison of the best HIPAA form builders lists the plan and price each one needs.',
+    body: 'Formester on the Enterprise plan, and Jotform, Formstack, Cognito Forms, Zoho Forms, and Google Forms on a Workspace plan all offer a BAA on specific paid tiers. Our comparison of the best HIPAA form builders, linked below, lists the plan and price each one needs.',
+  },
+]
+
+const faqCta = { link: '/blog/best-hipaa-form-builders/', text: 'Compare HIPAA form builders' }
+
+const compareTitle = [
+  { text: 'Comparing ', highlight: false, color: '#475467', bold: false },
+  { text: 'HIPAA form options', highlight: true, color: '#475467', bold: false },
+]
+const compareCards = [
+  {
+    tag: 'Comparison',
+    tagColor: 'violet',
+    title: 'Best HIPAA compliant form builders',
+    body: 'The plan, price, and BAA terms each HIPAA form builder needs, side by side.',
+    link: '/blog/best-hipaa-form-builders/',
+    linkText: 'See the comparison',
+  },
+  {
+    tag: 'Google Forms',
+    tagColor: 'blue',
+    title: 'Is Google Forms HIPAA compliant?',
+    body: 'What Google\'s BAA covers for Forms, which accounts qualify, and why add-ons fall outside it.',
+    link: '/blog/is-google-form-hipaa-compliant/',
+    linkText: 'Read the Google Forms guide',
+  },
+  {
+    tag: 'Jotform',
+    tagColor: 'green',
+    title: 'Is Jotform HIPAA compliant?',
+    body: 'Which Jotform plans include HIPAA features and a BAA, and what to check before you collect PHI.',
+    link: '/blog/is-jotform-hipaa-compliant/',
+    linkText: 'Read the Jotform guide',
   },
 ]
 
@@ -490,6 +542,18 @@ useJsonld([
   height: 8px;
   border-radius: var(--r-full);
   background: var(--violet-500);
+}
+.wl__proof {
+  margin: var(--space-6) 0 0;
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  color: var(--fg-2);
+}
+.wl__proof a {
+  color: var(--violet-500);
+  font-weight: var(--fw-medium);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 .wl__card {
   background: #fff;

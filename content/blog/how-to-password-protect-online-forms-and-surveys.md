@@ -13,7 +13,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Ma
 metaImage: []
 jsonld: []
 createdAt: "2025-10-06T05:04:06.330Z"
-updatedAt: "2025-12-01T12:16:39.376Z"
+updatedAt: "2026-12-12T00:00:00.000Z"
 publishedAt: "2025-10-06T05:07:52.243Z"
 ---
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/c_PC0lGdwPI?si=KwMRZ14_LY1ChHRw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -31,7 +31,7 @@ Password protection adds a secure login page before your form or survey. This me
 
 - Exclusive content or premium offers for members or clients
 
-- Sensitive data collection, including medical, legal, or financial records
+- Sensitive data collection, including medical, legal, or financial records (a password alone does not make a form safe for patient data, so use [HIPAA compliant web forms](https://formester.com/hipaa-compliant-form-builder/) with a signed BAA for that)
 
 - Client onboarding forms containing confidential information
 

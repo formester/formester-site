@@ -3593,7 +3593,7 @@ useJsonld([
             name: 'Is SurveyMonkey HIPAA-compliant?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, on Team plans and above with a signed BAA. Typeform is not HIPAA-certified. Formester supports HIPAA with a signed BAA on its Enterprise plan.',
+              text: 'Yes, on SurveyMonkey Enterprise with the HIPAA BAA enabled. Typeform offers HIPAA only on Enterprise. Formester supports HIPAA with a signed BAA on its Enterprise plan.',
               '@type': 'Answer',
             },
           },

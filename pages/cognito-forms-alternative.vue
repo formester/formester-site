@@ -1390,7 +1390,7 @@
                 <ul class="fmstr-cmp-cfa-when-wins__list">
                   <li>HIPAA support with a business associate agreement on Enterprise</li>
                   <li>Encryption at rest from the Team plan upward</li>
-                  <li>Formester also signs a BAA for HIPAA, on its Enterprise plan</li>
+                  <li>Formester also <a href="https://formester.com/hipaa-compliant-form-builder/">signs a BAA for HIPAA</a>, on its Enterprise plan</li>
                 </ul>
                 <p class="fmstr-cmp-cfa-when-wins__tradeoff">Choose Cognito Forms when PHI is part of the workflow</p>
               </article>

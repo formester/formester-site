@@ -1216,9 +1216,9 @@ const c12_faqList = [
   {
     id: 3733,
     header: 'How does Formester compare to Formstack for form management?',
-    body: "Formstack starts at $50/user/month and adds up quickly at 5+ seats. Formester's Business plan is $49/month TOTAL for 25 team seats, unlimited forms, unlimited responses, workflow rules, and API access. Formstack ships HIPAA compliance and PCI Level 1 as its main differentiator. If HIPAA or PCI Level 1 is a hard requirement, Formstack. Everything else, Formester at 5-10% of the cost.",
+    body: "Formstack starts at $50/user/month and adds up quickly at 5+ seats. Formester's Business plan is $49/month TOTAL for 25 team seats, unlimited forms, unlimited responses, workflow rules, and API access. Formstack's main differentiator is PCI Level 1. Formester is HIPAA compliant too, with a signed BAA on the Enterprise plan. If PCI Level 1 is a hard requirement, Formstack. Everything else, Formester at 5-10% of the cost.",
     body_markdown:
-      "Formstack starts at $50/user/month and adds up quickly at 5+ seats. Formester's Business plan is $49/month TOTAL for 25 team seats, unlimited forms, unlimited responses, workflow rules, and API access. Formstack ships HIPAA compliance and PCI Level 1 as its main differentiator. If HIPAA or PCI Level 1 is a hard requirement, Formstack. Everything else, Formester at 5-10% of the cost.",
+      "Formstack starts at $50/user/month and adds up quickly at 5+ seats. Formester's Business plan is $49/month TOTAL for 25 team seats, unlimited forms, unlimited responses, workflow rules, and API access. Formstack's main differentiator is PCI Level 1. Formester is HIPAA compliant too, with a signed BAA on the Enterprise plan. If PCI Level 1 is a hard requirement, Formstack. Everything else, Formester at 5-10% of the cost.",
     list: [],
   },
   {
@@ -1459,7 +1459,7 @@ useJsonld([
             name: 'How does Formester compare to Formstack for form management?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Formstack starts at $50/user/month and adds up quickly at 5+ seats. Formester's Business plan is $49/month TOTAL for 25 team seats, unlimited forms, unlimited responses, workflow rules, and API access. Formstack ships HIPAA compliance and PCI Level 1 as its main differentiator. If HIPAA or PCI Level 1 is a hard requirement, Formstack. Everything else, Formester at 5-10% of the cost.",
+              text: "Formstack starts at $50/user/month and adds up quickly at 5+ seats. Formester's Business plan is $49/month TOTAL for 25 team seats, unlimited forms, unlimited responses, workflow rules, and API access. Formstack's main differentiator is PCI Level 1. Formester is HIPAA compliant too, with a signed BAA on the Enterprise plan. If PCI Level 1 is a hard requirement, Formstack. Everything else, Formester at 5-10% of the cost.",
               '@type': 'Answer',
             },
           },
