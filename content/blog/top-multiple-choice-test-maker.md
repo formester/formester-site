@@ -60,11 +60,7 @@ publishedAt: "2026-05-15T05:11:39.402Z"
 <li><strong>Prevent duplicate submissions</strong> on the email field stops retakes. A close date or a submission limit ends the test window.</li>
 <li>The countdown timer starts on the page you pick and submits the test when time runs out.</li>
 </ul>
-<<<<<<< Updated upstream
 <p>You can build it with <a href="/test-creator/">Formester's test creator</a>, follow the guide to <a href="/blog/how-to-create-a-scored-quiz/">creating a scored quiz</a>, or see every <a href="/features/quiz-maker-features/">quiz feature</a> in one place. To grade free-text answers too, start from the <a href="/workflow-templates/ai-grading-of-tests-and-assessments/">AI grading workflow template</a>.</p>
-=======
-<p>You can build it with <a href="/test-creator/">Formester's test creator</a>, follow the guide to <a href="/blog/how-to-create-a-scored-quiz/">creating a scored quiz</a>, or see every <a href="/features/quiz-maker-features/">quiz feature</a> in one place.</p>
->>>>>>> Stashed changes
 <ul>
 <li><strong>Free plan:</strong> unlimited forms and responses, quiz auto-scoring, instant right or wrong feedback, outcome quizzes, and monthly AI credits.</li>
 <li><strong>Paid:</strong> Personal is $12 a month billed yearly ($13 monthly) and adds the timer and removes Formester branding. Business is $45 a month billed yearly ($49 monthly). See <a href="/pricing/">Formester pricing</a>.</li>

@@ -1,27 +1,18 @@
 ---
 slug: "how-to-make-a-poll-on-google-forms"
-<<<<<<< Updated upstream
 title: "How to Make a Poll on Google Forms (6 Steps, 2026)"
 description: "Step-by-step guide to creating a poll using Google Forms. Set questions, customize options, and start collecting responses in minutes."
 metaTitle: "How to Make a Google Forms Poll in 6 Steps (2026 Guide)"
 metaDescription: "Make a poll in Google Forms in 6 steps. Screenshots, a 5-minute video, and the 5 poll types (yes/no, multiple choice, ranking, image, rating). Plus when to switch to a poll maker."
 keywords: "how to make a poll on google forms,\nhow to create a poll with google forms,\npoll maker,\nonline polls,\ngoogle forms,\nform builder,"
-=======
-title: "How to Make a Poll on Google Forms: One Vote, Anonymous, Results"
-description: "Make a poll in Google Forms with the current Publish flow, then set the voting rules: one vote per person, anonymous votes, a results page for voters, and a close date or vote limit."
-metaTitle: "How to Make a Poll on Google Forms (2026 Guide)"
-metaDescription: "Make a poll in Google Forms, then set one vote per person, keep votes anonymous, show results to voters, and close it on a date or vote count."
-keywords: "how to make a poll on google forms, google forms poll, google poll, how to create a poll in google forms, google forms voting poll, anonymous poll google forms, google forms results summary"
->>>>>>> Stashed changes
 author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
-coverImgAlt: "Cover reading How to Create a Poll on Google Forms, next to a Google Forms rating question"
+coverImgAlt: "a blog post cover about how to make a poll on google forms"
 featured: false
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/a_blog_post_cover_about_how_to_make_a_poll_on_google_forms_68c6fc4aba.png","width":1214,"height":630}
 metaImage: []
-jsonld: [{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://formester.com/#organization","url":"https://formester.com/","name":"Formester","logo":{"@type":"ImageObject","url":"https://formester.com/logo.png"}},{"@type":"WebSite","@id":"https://formester.com/#website","url":"https://formester.com/","name":"Formester","publisher":{"@id":"https://formester.com/#organization"}},{"@type":"WebPage","@id":"https://formester.com/blog/how-to-make-a-poll-on-google-forms/#webpage","url":"https://formester.com/blog/how-to-make-a-poll-on-google-forms/","name":"How to Make a Poll on Google Forms: One Vote, Anonymous, Results","isPartOf":{"@id":"https://formester.com/#website"},"breadcrumb":{"@id":"https://formester.com/blog/how-to-make-a-poll-on-google-forms/#breadcrumb"},"inLanguage":"en-US","description":"Make a poll in Google Forms, then set one vote per person, keep votes anonymous, show results to voters, and close it on a date or vote count.","datePublished":"2026-06-04","dateModified":"2026-11-30"},{"@type":"BreadcrumbList","@id":"https://formester.com/blog/how-to-make-a-poll-on-google-forms/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://formester.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://formester.com/blog/"},{"@type":"ListItem","position":3,"name":"How to Make a Poll on Google Forms: One Vote, Anonymous, Results","item":"https://formester.com/blog/how-to-make-a-poll-on-google-forms/"}]},{"@type":"BlogPosting","@id":"https://formester.com/blog/how-to-make-a-poll-on-google-forms/#article","headline":"How to Make a Poll on Google Forms: One Vote, Anonymous, Results","description":"Make a poll in Google Forms with the current Publish flow, then set the voting rules: one vote per person, anonymous votes, a results page for voters, and a close date or vote limit.","image":"https://formester-strapi.s3.ap-south-1.amazonaws.com/a_blog_post_cover_about_how_to_make_a_poll_on_google_forms_68c6fc4aba.png","author":{"@type":"Person","name":"Harish Kumar","url":"https://www.linkedin.com/in/harish-kumar2424/"},"publisher":{"@id":"https://formester.com/#organization"},"inLanguage":"en-US","datePublished":"2026-06-04","dateModified":"2026-11-30","mainEntityOfPage":{"@id":"https://formester.com/blog/how-to-make-a-poll-on-google-forms/#webpage"},"video":{"@id":"https://formester.com/blog/how-to-make-a-poll-on-google-forms/#video"},"about":[{"@type":"SoftwareApplication","name":"Google Forms","applicationCategory":"BusinessApplication","url":"https://docs.google.com/forms/","operatingSystem":"Web"}],"citation":[{"@type":"WebPage","name":"Publish & share your form with responders","url":"https://support.google.com/docs/answer/2839588","publisher":{"@type":"Organization","name":"Google"}},{"@type":"WebPage","name":"View & manage form responses","url":"https://support.google.com/docs/answer/139706","publisher":{"@type":"Organization","name":"Google"}}]},{"@type":"VideoObject","@id":"https://formester.com/blog/how-to-make-a-poll-on-google-forms/#video","name":"How to Make a Poll in Google Forms (2026 Tutorial)","description":"Make a poll in Google Forms: start a blank form, add a multiple-choice question, adjust the settings, and share the link.","thumbnailUrl":"https://i.ytimg.com/vi/yVuToVXGsfE/hqdefault.jpg","uploadDate":"2026-05-14","contentUrl":"https://www.youtube.com/watch?v=yVuToVXGsfE","embedUrl":"https://www.youtube.com/embed/yVuToVXGsfE","publisher":{"@id":"https://formester.com/#organization"}},{"@type":"FAQPage","@id":"https://formester.com/blog/how-to-make-a-poll-on-google-forms/#faq","mainEntity":[{"@type":"Question","name":"Does Google have a poll tool?","acceptedAnswer":{"@type":"Answer","text":"Google Forms is Google's tool for standalone polls you share by link or email. Google Meet also has a Polls tool for live votes during a call (Meeting tools, then Polls) on eligible Google Workspace plans. Google Surveys, Google's paid survey product, shut down in 2022."}},{"@type":"Question","name":"How do I create a Google Form with yes or no questions?","acceptedAnswer":{"@type":"Answer","text":"Add a Multiple choice question, type Yes as the first option and No as the second, and turn on Required. Use Multiple choice rather than Checkboxes so each person can pick only one answer."}},{"@type":"Question","name":"Can you do a ranking poll on Google Forms?","acceptedAnswer":{"@type":"Answer","text":"Yes, with a Multiple choice grid. Put the options in the rows and the ranks (1st, 2nd, 3rd) in the columns, then turn on \"Limit to one response per column\" from the three-dot menu so no two options get the same rank. Google Forms shows the votes for each rank but doesn't calculate a ranked-choice winner, so tally that in Google Sheets."}},{"@type":"Question","name":"Can voters see the results of a Google Forms poll?","acceptedAnswer":{"@type":"Answer","text":"Yes, if you turn on \"View results summary\" under Settings, then Presentation. Voters get a link to the summary after they submit. The summary shows charts plus the full text of typed answers to everyone who can respond, so leave private open-text questions out."}},{"@type":"Question","name":"Can a Google Forms poll be anonymous and allow only one vote per person?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set \"Collect email addresses\" to \"Do not collect\" and turn on \"Limit to 1 response\". Voters must sign in to a Google account, but Google doesn't record their username unless you collect email addresses. People without a Google account can't vote with this setup."}},{"@type":"Question","name":"How do I close a poll in Google Forms?","acceptedAnswer":{"@type":"Answer","text":"Click \"Published\" at the top right and turn off \"Accepting responses\". To close it automatically, click \"Set close date or response limit\" and pick a date and time or a maximum number of votes. You can also edit the message people see once the poll is closed."}},{"@type":"Question","name":"How do I send a poll in Gmail?","acceptedAnswer":{"@type":"Answer","text":"Gmail has no poll button, so build the poll in Google Forms and send it from the form: click Share, add the recipients as responders, and keep \"Notify people\" ticked. The email includes the form so people can vote without leaving Gmail, unless the form has a file upload question, a rating question, or images in questions or options."}},{"@type":"Question","name":"Do I need a Gmail account to vote in a Google Forms poll?","acceptedAnswer":{"@type":"Answer","text":"No, unless the poll asks voters to sign in. Limit to 1 response, verified email collection, response editing, a file upload question, or access limited to your organization all require a Google account. You do need a Google account to create the poll."}},{"@type":"Question","name":"Is Google Forms free for polls?","acceptedAnswer":{"@type":"Answer","text":"Yes. Anyone with a free Google account can create polls and collect votes. From September 2026, Google caps each form at 500,000 responses and 1 GB of storage, which is far more than most polls need."}}]}]}]
+jsonld: []
 createdAt: "2025-05-16T00:05:48.979Z"
-<<<<<<< Updated upstream
 updatedAt: "2026-12-06T00:00:00.000Z"
 publishedAt: "2026-06-04T14:28:03.779Z"
 ---
@@ -278,43 +269,9 @@ Click the empty question, type your poll prompt in the question field, and confi
 Other types work for specific poll shapes: **Checkboxes** lets respondents pick more than one option, **Linear scale** is for 1-10 ratings, and **Multiple choice grid** handles matrix-style polls.
 
 ### Step 3. Write your poll question and answer options
-=======
-updatedAt: "2026-11-30T00:00:00.000Z"
-publishedAt: "2026-06-04T14:28:03.779Z"
----
-<p>To make a poll on Google Forms, open a blank form, add your question as a <strong>Multiple choice</strong> question with one option per choice, then click <strong>Publish</strong> and share the responder link. Before you share it, decide the voting rules: whether each person gets one vote, whether votes are anonymous, whether voters see the results, and when the poll closes.</p>
 
-<div class="tldr">
-<p>Quick answer</p>
-<ul>
-<li><strong>Build it:</strong> Blank form, a Multiple choice question with Required on, then Publish and copy the responder link.</li>
-<li><strong>One vote per person:</strong> Settings, Responses, turn on Limit to 1 response. Voters must sign in to a Google account.</li>
-<li><strong>Anonymous votes:</strong> Settings, Responses, set Collect email addresses to Do not collect.</li>
-<li><strong>Results for voters:</strong> Settings, Presentation, turn on View results summary.</li>
-<li><strong>Close it:</strong> Published, turn off Accepting responses, or set a close date or response limit.</li>
-</ul>
-</div>
+In the question field, write a clear one-sentence question. Click each "Option 1", "Option 2" placeholder and replace with your real answer options. Add as many options as you need; "Other" is an optional final field that lets respondents type a free answer.
 
-<div style="position:relative;padding-top:56.25%;margin:22px 0;border-radius:12px;overflow:hidden;border:1px solid #e4e7ec;"><iframe src="https://www.youtube.com/embed/yVuToVXGsfE" title="How to make a poll in Google Forms" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe></div>
-
-<h2 id="steps">How to make a poll on Google Forms</h2>
-
-<p>There's no separate Google poll maker app, and Google Forms has no poll template or poll mode. A poll is a normal form with one or a few closed questions, so you build it from a blank form. You need a Google account to create it; your voters don't, unless you turn on a setting that asks them to sign in.</p>
-
-<ol class="steps">
-<li><h3>Start a blank form</h3><p>Go to forms.google.com and click <strong>Blank form</strong>. Click <strong>Untitled form</strong> and give the poll a title people will recognize in a chat or inbox, such as the event name and the decision you need. Use the description line to say who is voting and when the poll closes.</p><p>If your account has Gemini in Google Forms (it needs an eligible Workspace or Google AI plan), you can type a prompt into <strong>Help me create a form</strong> and edit the draft it builds.</p></li>
-<li><h3>Write the poll question</h3><p>Click the first question and type what people are voting on. Keep the wording neutral so it doesn't push a choice: ask people to rate the event, not to say how great it was. One decision per question keeps the results easy to read.</p></li>
-<li><h3>Pick the answer type</h3><p>Open the dropdown to the right of the question. <strong>Multiple choice</strong> lets each voter pick one option, which is what most polls need. Type each option and click <strong>Add option</strong> for more. Add <strong>Other</strong> only if you want write-in answers, because write-ins don't group into a clean chart. The <a href="#question-types">question type table</a> below covers yes/no, ranking and rating polls.</p></li>
-<li><h3>Make the question required</h3><p>Turn on <strong>Required</strong> at the bottom of the question. Without it, someone can submit a blank vote and it still counts as a response. Add more questions with the <strong>+</strong> button on the toolbar to the right, but keep a poll short. If you need ten or more questions, you're building a survey; see <a href="/blog/how-to-make-a-questionnaire-in-google-forms/">how to make a questionnaire in Google Forms</a>.</p></li>
-<li><h3>Set the voting rules</h3><p>Click <strong>Settings</strong> at the top of the editor. The <strong>Responses</strong> section controls one vote per person and email collection. The <strong>Presentation</strong> section controls whether voters see the results. Set these before anyone votes; each one has its own section below.</p></li>
-<li><h3>Publish the poll</h3><p>New forms start as drafts, and nobody can vote on a draft. Click <strong>Publish</strong> at the top right. To choose who can vote, click <strong>Manage</strong> and set <strong>General access</strong> to <strong>Anyone with the link</strong> for a public poll, or keep it to your organization for an internal vote. Click <strong>Publish</strong>, and the button changes to <strong>Published</strong>.</p></li>
-<li><h3>Share the link</h3><p>Click <strong>Published</strong>, then <strong>Copy responder link</strong>. Tick <strong>Shorten URL</strong> for a shorter link to paste into chat or social posts. To email the poll, click <strong>Share</strong>, add people as responders and leave <strong>Notify people</strong> ticked. You can also <a href="/blog/how-to-embed-a-google-form/">embed the poll on a website</a> from the <strong>More</strong> menu or print a <a href="/blog/how-to-make-a-qr-code-for-a-google-form/">QR code for the poll</a> for a room or event.</p><p>Before you send it, open the link in a private browser window. That's what a voter sees, including any sign-in prompt.</p></li>
-</ol>
->>>>>>> Stashed changes
-
-<h2 id="one-vote">How to allow only one vote per person</h2>
-
-<<<<<<< Updated upstream
 ![A Google Forms poll question with four answer options, with the pointer on Add option](https://formester-strapi.s3.ap-south-1.amazonaws.com/d10541f86dd619fc_gforms-poll-step3-question-options.webp)
 
 Keep the question phrasing neutral. Avoid double-negatives. Keep answer options short (under 8 words each) so they scan cleanly on mobile.
@@ -367,75 +324,20 @@ Google Forms lets you pick one of the two, not both, and it can't open a poll at
 ## How to create a poll with Formester
 
 If you need voting without a Google sign-in or a vote limit per option, you can build the same poll in Formester:
-=======
-<p>Without a limit, anyone can open the link again and vote twice, and Google Forms counts both votes. The only built-in guard works through Google accounts:</p>
 
-<ol>
-<li>Click <strong>Settings</strong>.</li>
-<li>Next to <strong>Responses</strong>, click the down arrow.</li>
-<li>Turn on <strong>Limit to 1 response</strong>.</li>
-</ol>
+- Log in to your Formester account (or create one if you don't have it yet).
 
-<p>Voters now have to sign in to a Google account before they can open the poll, and each account can vote once. Google's help says their usernames aren't recorded unless you also collect email addresses. The trade-off is that people without a Google account can't vote at all, and someone with two accounts can still vote twice.</p>
-
-<p>If voters should be able to change their vote, also turn on <strong>Allow response editing</strong>. After submitting, they get a link to edit their answer instead of casting a second vote. This setting also makes voters sign in.</p>
-
-<h2 id="anonymous">How to make a Google Forms poll anonymous</h2>
-
-<p>On sensitive topics, like a team decision or feedback on a manager, people are more likely to vote when their name isn't attached. A poll is anonymous when nothing in it identifies the voter, so check these:</p>
-
-<ul>
-<li>In <strong>Settings</strong>, under <strong>Responses</strong>, set <strong>Collect email addresses</strong> to <strong>Do not collect</strong>. The other options, <strong>Verified</strong> and <strong>Responder input</strong>, both save an email with each vote.</li>
-<li>Don't ask for a name, email or ID in any question.</li>
-<li>Don't add a <strong>File upload</strong> question, since it makes every voter sign in.</li>
-</ul>
-
-<p>You can turn on <strong>Limit to 1 response</strong> in an anonymous poll. Say so in the poll description, so voters who see the sign-in screen know their name isn't stored with the vote. For the full list of settings, see our guide to <a href="/blog/how-to-make-anonymous-google-form-or-survey/">anonymous Google Forms</a>.</p>
-
-<h2 id="show-results">How to show poll results to voters</h2>
-
-<p>Seeing the tally is part of why people take a poll, and it saves you from posting the result by hand. Google Forms can show each voter a results page after they submit:</p>
-
-<ol>
-<li>Click <strong>Settings</strong>.</li>
-<li>Next to <strong>Presentation</strong>, click the down arrow.</li>
-<li>Turn on <strong>View results summary</strong>.</li>
-</ol>
-
-<p>After voting (not before), each person gets a link to the summary, with a chart for each choice question and the votes received so far. The summary also shows the full text of every typed answer, including <strong>Other</strong> write-ins, to anyone who can respond, so remove open-text questions if those answers are private.</p>
-
-<h2 id="see-results">How to see the poll results yourself</h2>
->>>>>>> Stashed changes
-
-<p>Click <strong>Responses</strong> at the top of the form. The <strong>Summary</strong> tab appears after the first vote and shows a chart for each question with the count for each option. <strong>Question</strong> lists every answer to one question, and <strong>Individual</strong> shows one submission at a time, where you can also delete a test or duplicate vote.</p>
-
-<<<<<<< Updated upstream
 - Click **Create New Form**.
-=======
-<p>To work with the numbers, click <strong>Link to Sheets</strong>. The spreadsheet keeps adding rows as votes come in. To show the result in a meeting, click the copy icon on any chart and paste it into Google Slides; you can update the pasted chart from the deck as more votes arrive. Our guide to <a href="/blog/5-ways-to-view-responses-in-google-forms/">viewing Google Forms responses</a> covers each view in more detail.</p>
->>>>>>> Stashed changes
 
-<h2 id="close-poll">How to close a Google Forms poll</h2>
+- Add your poll title and question.
 
-<p>A poll needs an end date, or late votes keep changing the result after you've announced it. You can close it by hand, on a date, or after a set number of votes:</p>
+- Select the type of responses you want (multiple choice, rating, etc.).
 
-<ol>
-<li>Click <strong>Published</strong> at the top right.</li>
-<li>To close the poll now, turn off <strong>Accepting responses</strong>.</li>
-<li>To close it automatically, click <strong>Set close date or response limit</strong> under <strong>Accepting responses</strong>. Choose <strong>On a date</strong> and pick the date and time, or choose <strong>After a number of responses</strong> and enter the maximum.</li>
-<li>Edit the message people see once the poll is closed, for example to say when you'll share the result.</li>
-<li>Click <strong>Save</strong>.</li>
-</ol>
+- Customize your form by changing colors, fonts, and adding any extra fields if needed.
 
-<<<<<<< Updated upstream
 - Click **Publish** to get a link or **[embed code](/features/embed-forms/)** for your poll.
-=======
-<p>The vote limit must be higher than the number of votes you already have, and Google notes that votes sent at the exact same moment can push the count past it. Closing doesn't delete anything: the votes stay in <strong>Responses</strong> and the linked sheet.</p>
->>>>>>> Stashed changes
 
-<h2 id="question-types">Which question type to use for each kind of poll</h2>
 
-<<<<<<< Updated upstream
 ## How to share a Google Forms poll on Slack, Teams, LinkedIn, and X
 Once your poll is published, share its link where your audience already is: Slack, Microsoft Teams, LinkedIn, X, or your own website. Here's how:
 
@@ -445,29 +347,9 @@ Once your poll is published, share its link where your audience already is: Slac
 - **LinkedIn.** Paste link in a post; LinkedIn won't expand to interactive form. LinkedIn's native poll (up to 4 options, 1 day to 2 weeks) is more interactive. Use Google Forms when you need more than 4 options or longer-running polls.
 - **X (Twitter).** Paste the link in a post. X's native poll (up to 4 options, 7 days max) is more visible. Google Forms wins when you need branching logic or longer-form questions.
 - **Embed on a blog or landing page.** Copy the embed HTML from the form's share options and paste it into your page. The embedded form resizes for mobile but keeps Google's basic look.
-=======
-<p>The question type decides how people vote and how the chart looks, so match it to the decision:</p>
 
-<div class="table-wrap">
-<table>
-<thead><tr><th>Poll</th><th>Question type</th><th>Setup tip</th></tr></thead>
-<tbody>
-<tr><td>Yes or no vote</td><td>Multiple choice</td><td>Two options, Yes and No, with Required on.</td></tr>
-<tr><td>Pick one from a list</td><td>Multiple choice, or Dropdown for a long list</td><td>Turn on <strong>Shuffle option order</strong> in the three-dot menu so the first option doesn't collect extra votes from people who pick the top of the list.</td></tr>
-<tr><td>Pick several</td><td>Checkboxes</td><td>Add response validation with <strong>Select at most</strong> to cap how many each person picks.</td></tr>
-<tr><td>Rate something</td><td>Linear scale or Rating</td><td>Rating shows stars, hearts or thumbs; Linear scale shows numbers with labels at each end.</td></tr>
-<tr><td>Rank the options</td><td>Multiple choice grid</td><td>Options as rows, ranks as columns, and <strong>Limit to one response per column</strong> turned on.</td></tr>
-<tr><td>Pick a date or time</td><td>Checkboxes</td><td>List each slot so people can tick every time that works for them.</td></tr>
-</tbody>
-</table>
-</div>
+## How to analyze Google Forms poll responses
 
-<p>Google Forms counts votes per option but doesn't calculate a ranked-choice winner. If you need one, follow our guide to <a href="/blog/how-to-make-a-google-form-for-rank-choice-voting/">ranked-choice voting in Google Forms</a>, which tallies the rounds in Sheets.</p>
->>>>>>> Stashed changes
-
-<h2 id="troubleshooting">Troubleshooting Google Forms polls</h2>
-
-<<<<<<< Updated upstream
 Responses are stored in the form's **Responses** tab, which has these views:
 
 1. **Summary**: bar charts for closed-ended questions, paragraph lists for open. Best for a quick read.
@@ -478,32 +360,43 @@ Responses are stored in the form's **Responses** tab, which has these views:
 Export to Google Sheets via the green Sheets icon (top-right of Responses tab) for any further pivot/filter work. The sheet stays linked, so new responses are added as they come in.
 
 Limits to know: Google Forms doesn't ship cross-tabulation, weighted analysis, or segment filtering. For those, export to Sheets and use a pivot table.
-=======
-<h3>Voters are asked to sign in</h3>
-<p>Any of these settings makes Google Forms ask voters to sign in: <strong>Limit to 1 response</strong>, <strong>Collect email addresses</strong> set to <strong>Verified</strong>, <strong>Allow response editing</strong>, a <strong>File upload</strong> question, or access limited to your organization. Turn off the ones you don't need, then test the link in a private window again.</p>
 
-<h3>Voters get a permission error</h3>
-<p>If voters see <strong>You need permission</strong>, the poll is still a draft, or access is limited to your organization or to named people. Click <strong>Publish</strong> (or <strong>Published</strong>) and check who can respond under <strong>Manage</strong>.</p>
+<style>
+/* host-link-override */
+.fmstr-cmp-gfp-cmp a { text-decoration: none !important; }
+.fmstr-cmp-gfp-cmp {
+--c-bg-section: #f4f4f7; --c-bg-card: #ffffff;
+--c-bg-tint: #f7f3ff; --c-bg-edge: #e4d7ff; --c-bg-row: #fafafb;
+--c-fg-1: #101828; --c-fg-2: #475467; --c-fg-3: #697586;
+--c-violet-600: #6941c6;
+--c-border: #eaecf0;
+--c-shadow: 0 4px 20px rgba(16,24,40,.06), 0 2px 6px rgba(16,24,40,.04);
 
-<h3>Someone voted twice</h3>
-<p>Without <strong>Limit to 1 response</strong>, Google Forms doesn't block a second vote. Delete the extra vote in <strong>Responses</strong>, under <strong>Individual</strong>, and turn the limit on if the poll is still open.</p>
+background: transparent; padding: 56px 24px;
+font-family: inherit;
+color: var(--c-fg-1);
+}
+.fmstr-cmp-gfp-cmp *, .fmstr-cmp-gfp-cmp *::before, .fmstr-cmp-gfp-cmp *::after { box-sizing: border-box; }
+.fmstr-cmp-gfp-cmp__container { max-width: 1180px; margin: 0 auto; text-align: center; }
+.fmstr-cmp-gfp-cmp__eyebrow {
+display: inline-block; padding: 5px 12px; border-radius: 9999px;
+background: var(--c-bg-tint); color: var(--c-violet-600);
+font-size: 12px; font-weight: 600; letter-spacing: .04em;
+text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
+}
+.fmstr-cmp-gfp-cmp__h2 { font-size: clamp(26px, 3vw, 36px); font-weight: 700; line-height: 1.15; letter-spacing: -.02em; margin: 0; color: var(--c-fg-1); }
+.fmstr-cmp-gfp-cmp__intro { color: var(--c-fg-3); font-size: 17px; line-height: 1.6; max-width: 820px; margin: 14px auto 28px; }
+.fmstr-cmp-gfp-cmp__card { background: var(--c-bg-card); border: 1px solid var(--c-border); border-radius: 20px; overflow: hidden; box-shadow: var(--c-shadow); text-align: left; }
+.fmstr-cmp-gfp-cmp__table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.fmstr-cmp-gfp-cmp__table th, .fmstr-cmp-gfp-cmp__table td { padding: 14px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--c-border); }
+.fmstr-cmp-gfp-cmp__table thead th { background: var(--c-bg-tint); color: var(--c-violet-600); font-weight: 700; font-size: 13.5px; text-transform: uppercase; letter-spacing: .04em; }
+.fmstr-cmp-gfp-cmp__table tbody th { font-weight: 600; color: var(--c-fg-1); background: var(--c-bg-row); width: 22%; }
+.fmstr-cmp-gfp-cmp__table tbody td { color: var(--c-fg-2); }
+.fmstr-cmp-gfp-cmp__table tbody tr:last-child th, .fmstr-cmp-gfp-cmp__table tbody tr:last-child td { border-bottom: 0; }
+.fmstr-cmp-gfp-cmp__table a { color: var(--c-violet-600) !important; text-decoration: none !important; }
+.fmstr-cmp-gfp-cmp__table a:hover { text-decoration: underline !important; }
+.fmstr-cmp-gfp-cmp__close { margin: 20px auto 0; font-size: 15px; color: var(--c-fg-3); line-height: 1.6; max-width: 880px; text-align: left; }
 
-<h3>The Summary tab is missing</h3>
-<p>The <strong>Summary</strong> tab only appears once the form has at least one response. Google's help also notes that very large forms, above 50,000 responses, may not show it.</p>
-
-<h2 id="formester">Run a poll without the Google sign-in</h2>
->>>>>>> Stashed changes
-
-<p>The sign-in rule is the main limit of a Google Forms poll. Customers, parents and event guests often don't have a Google account or won't sign in just to vote, and then you either lose their vote or drop the one-vote limit. With <a href="/poll-maker/">Formester's poll maker</a>, voters don't need any account, and these settings cover the voting rules:</p>
-
-<ul>
-<li><strong>Prevent duplicate submissions:</strong> pick the IP address or an email question, and a second vote from the same IP or email is blocked with a message.</li>
-<li><strong>Anonymous submission:</strong> Formester doesn't store the voter's IP address or browser details with the vote. For an anonymous poll, turn this on and leave the IP duplicate check off.</li>
-<li><strong>Form close date</strong> and <strong>Submission limit:</strong> close the poll on a date or after a set number of votes, and show your own closed page. More on <a href="/features/form-limiter/">form limits and scheduling</a>.</li>
-<li>Ranking questions let voters drag the options into order instead of filling in a grid.</li>
-</ul>
-
-<<<<<<< Updated upstream
 @media (max-width: 760px) {
 .fmstr-cmp-gfp-cmp { padding: 40px 16px; }
 .fmstr-cmp-gfp-cmp__intro { font-size: 15.5px; }
@@ -653,18 +546,9 @@ transition: transform .15s ease, background-color .15s ease;
 <div class="fmstr-cmp-gfp-faq__answer">Use a dedicated poll maker like <a href="https://formester.com/poll-maker/">Formester</a> when you need anonymous voting without sign-in, one vote per email without a Google account, capacity limits per option, payments inside a poll, or brand-matched embeds. Google Forms covers everything else.</div>
 </details>
 </div>
-=======
-<p>An IP check treats everyone on one network, such as office or school Wi-Fi, as a single voter. For a poll inside a shared building, check duplicates by an email question instead.</p>
-
-<div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
-<p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Run a poll without the Google sign-in</p>
-<p style="margin:0 0 20px 0;font-size:14px;line-height:1.55;color:#f4ebff;font-family:inherit;">Block repeat votes by IP address or email, or collect votes anonymously, and close the poll on a date or after a set number of votes.</p>
-<a href="https://app.formester.com/users/sign_up" style="display:inline-block;padding:12px 24px;background:#ffffff;color:#6941c6;text-decoration:none;font-weight:700;border-radius:9999px;font-family:inherit;">Try Formester free</a>
-<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever · No credit card · 56,000+ teams</p>
->>>>>>> Stashed changes
 </div>
+</section>
 
-<<<<<<< Updated upstream
 <style>
 /* host-link-override */
 .fmstr-cmp-gfp-rel a { text-decoration: none !important; }
@@ -769,17 +653,3 @@ text-decoration: none !important; color: inherit !important; transition: all .15
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can you make a poll in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Open forms.google.com, click Blank, add a Multiple Choice question with your options, and share the link. The whole flow takes about 3 minutes for a basic poll."}}, {"@type": "Question", "name": "How long does it take to create a poll in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "About 3 minutes for a basic single-question poll. 5 minutes if you add theming, a header image, and response limits. Add 2-3 minutes per extra question if you're building a multi-question poll."}}, {"@type": "Question", "name": "What types of polls can you create in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Five types: yes/no (Multiple Choice with 2 options), multiple choice (one answer from many), ranking (Multiple Choice Grid with priority labels), image-based voting (Multiple Choice with an image on each option), and 1-10 ratings (Linear Scale for NPS or satisfaction tracking)."}}, {"@type": "Question", "name": "Can you make a Google Forms poll anonymous?", "acceptedAnswer": {"@type": "Answer", "text": "Partially. Turn off “Collect email addresses” in settings. Google Forms still tracks Google account IDs if you require sign-in, and sign-in is the only way to limit one vote per person. For anonymous voting without sign-in, use a dedicated poll maker."}}, {"@type": "Question", "name": "How do you limit a Google Forms poll to one response per person?", "acceptedAnswer": {"@type": "Answer", "text": "Open the Settings tab, expand Responses, and turn on “Limit to 1 response.” This forces each voter to sign in with their Google account; the form will reject a second submission from the same account."}}, {"@type": "Question", "name": "Can you share a Google Forms poll on Slack?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Copy the poll link and paste it in any Slack channel; Slack expands a preview card. For instant in-app voting without leaving Slack, use a Slack poll app instead. Google Forms wins when you need responses logged outside the chat."}}, {"@type": "Question", "name": "Can you embed a Google Forms poll on a website?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Copy the embed HTML from the form’s share options and paste it into your page. The iframe is responsive but inherits Google’s basic theme."}}, {"@type": "Question", "name": "How do you see Google Forms poll results in real time?", "acceptedAnswer": {"@type": "Answer", "text": "Open the form, click the Responses tab. The Summary view shows live bar charts and counts that auto-refresh as votes come in. Voters see the tally after they submit only if you turn on View results summary in Settings."}}, {"@type": "Question", "name": "Is Google Forms free for polls?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Google Forms is free with any Google account, including personal Gmail. No response limit, no time limit, no feature gates on polls. Google Workspace plans add admin controls and the Workspace branding but the polling feature itself is the same."}}, {"@type": "Question", "name": "Can you do a ranked-choice poll in Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Partially. Use the Multiple Choice Grid question type with rows as your options and columns as priority ranks (1st, 2nd, 3rd). Google won’t auto-tabulate weighted ranked-choice results, so you’ll need to sort the response CSV yourself or use a dedicated tool for true RCV scoring."}}, {"@type": "Question", "name": "What's the difference between a Google Forms poll and a survey?", "acceptedAnswer": {"@type": "Answer", "text": "A poll is a single quick question for a quick vote. A survey is a structured multi-question instrument for research, customer feedback, or HR. Polls take seconds to answer; surveys take minutes. Use polls for one decision; use surveys when you need to triangulate across multiple questions."}}, {"@type": "Question", "name": "When should you use a dedicated poll maker instead of Google Forms?", "acceptedAnswer": {"@type": "Answer", "text": "Use a dedicated poll maker like Formester when you need anonymous voting without sign-in, one vote per email without a Google account, capacity limits per option, payments inside a poll, or brand-matched embeds. Google Forms covers everything else."}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "How to Make a Poll on Google Forms", "description": "Watch the full Google Forms poll setup: open Google Forms, add a multiple-choice question, theme it, and share the link.", "thumbnailUrl": "https://i.ytimg.com/vi/yVuToVXGsfE/maxresdefault.jpg", "uploadDate": "2025-05-16", "duration": "PT4M43S", "contentUrl": "https://www.youtube.com/watch?v=yVuToVXGsfE", "embedUrl": "https://www.youtube.com/embed/yVuToVXGsfE", "publisher": {"@type": "Organization", "name": "Formester", "logo": {"@type": "ImageObject", "url": "https://formester.com/logo.svg"}}}</script>
 
-=======
-<section class="faq">
-<h2>Frequently asked questions</h2>
-<details><summary>Does Google have a poll tool?</summary><div>Google Forms is Google's tool for standalone polls you share by link or email. Google Meet also has a Polls tool for live votes during a call (Meeting tools, then Polls) on eligible Google Workspace plans. Google Surveys, Google's paid survey product, shut down in 2022.</div></details>
-<details><summary>How do I create a Google Form with yes or no questions?</summary><div>Add a Multiple choice question, type Yes as the first option and No as the second, and turn on Required. Use Multiple choice rather than Checkboxes so each person can pick only one answer.</div></details>
-<details><summary>Can you do a ranking poll on Google Forms?</summary><div>Yes, with a Multiple choice grid. Put the options in the rows and the ranks (1st, 2nd, 3rd) in the columns, then turn on "Limit to one response per column" from the three-dot menu so no two options get the same rank. Google Forms shows the votes for each rank but doesn't calculate a ranked-choice winner, so tally that in Google Sheets.</div></details>
-<details><summary>Can voters see the results of a Google Forms poll?</summary><div>Yes, if you turn on "View results summary" under Settings, then Presentation. Voters get a link to the summary after they submit. The summary shows charts plus the full text of typed answers to everyone who can respond, so leave private open-text questions out.</div></details>
-<details><summary>Can a Google Forms poll be anonymous and allow only one vote per person?</summary><div>Yes. Set "Collect email addresses" to "Do not collect" and turn on "Limit to 1 response". Voters must sign in to a Google account, but Google doesn't record their username unless you collect email addresses. People without a Google account can't vote with this setup.</div></details>
-<details><summary>How do I close a poll in Google Forms?</summary><div>Click "Published" at the top right and turn off "Accepting responses". To close it automatically, click "Set close date or response limit" and pick a date and time or a maximum number of votes. You can also edit the message people see once the poll is closed.</div></details>
-<details><summary>How do I send a poll in Gmail?</summary><div>Gmail has no poll button, so build the poll in Google Forms and send it from the form: click Share, add the recipients as responders, and keep "Notify people" ticked. The email includes the form so people can vote without leaving Gmail, unless the form has a file upload question, a rating question, or images in questions or options.</div></details>
-<details><summary>Do I need a Gmail account to vote in a Google Forms poll?</summary><div>No, unless the poll asks voters to sign in. Limit to 1 response, verified email collection, response editing, a file upload question, or access limited to your organization all require a Google account. You do need a Google account to create the poll.</div></details>
-<details><summary>Is Google Forms free for polls?</summary><div>Yes. Anyone with a free Google account can create polls and collect votes. From September 2026, Google caps each form at 500,000 responses and 1 GB of storage, which is far more than most polls need.</div></details>
-</section>
->>>>>>> Stashed changes

@@ -207,19 +207,11 @@ function updateSlots() {
 
 <h2 id="formester">Where Formester fits</h2>
 
-<<<<<<< Updated upstream
 <p>If you run sign ups every week, the script and add-on routes mean extra setup each time. <a href="/google-forms-alternative/">Formester, a Google Forms alternative,</a> has per-slot limits built into the form builder. On a Single Choice, Multiple Choice, Picture Choice or Drop Down question, turn on <strong>Limit Responses Per Option</strong> and type how many people each slot can take. When a slot fills, it shows as Full and can't be picked, or you can hide it. If two people try for the last place at once, the second one is asked to choose another slot, so a slot never goes over its cap. Option limits are part of the Business plan.</p>
 
 <p>For a cap on the whole form, <a href="/features/form-limiter/">Form Limiter</a> sets a maximum number of responses plus open and close dates, and shows your message once the form closes. If your sign up is really a booking with set times, <a href="/features/appointment-scheduler/">the appointment scheduler</a> lets each slot take one person or several, and it is also on the Business plan.</p>
 
 <p>To start quickly, describe the sheet to <a href="/ai-form-generator/">the AI form generator</a>, for example a volunteer sign up for three Saturday shifts with name, email and phone, and it writes the form with the options filled in. Or start from one of the <a href="/templates/categories/sign-up-sheets/">sign up sheet templates</a>, such as the <a href="/templates/committee-signup-sheet-31854/">committee sign up sheet</a>. People sign up without an account, and you can send each one a confirmation email. For volunteer shifts, the <a href="/workflow-templates/sign-up-sheet-shift-reminders/">sign up sheet with shift reminders</a> also texts each volunteer on the day.</p>
-=======
-<p>If you run sign ups every week, the script and add-on routes mean extra setup each time. Formester has per-slot limits built into the form builder. On a Single Choice, Multiple Choice, Picture Choice or Drop Down question, turn on <strong>Limit Responses Per Option</strong> and type how many people each slot can take. When a slot fills, it shows as Full and can't be picked, or you can hide it. If two people try for the last place at once, the second one is asked to choose another slot, so a slot never goes over its cap. Option limits are part of the Business plan.</p>
-
-<p>For a cap on the whole form, <a href="/features/form-limiter/">Form Limiter</a> sets a maximum number of responses plus open and close dates, and shows your message once the form closes. If your sign up is really a booking with set times, <a href="/features/appointment-scheduler/">the appointment scheduler</a> lets each slot take one person or several, and it is also on the Business plan.</p>
-
-<p>To start quickly, describe the sheet to <a href="/ai-form-generator/">the AI form generator</a>, for example a volunteer sign up for three Saturday shifts with name, email and phone, and it writes the form with the options filled in. Or start from one of the <a href="/templates/categories/sign-up-sheets/">sign up sheet templates</a>, such as the <a href="/templates/committee-signup-sheet-31854/">committee sign up sheet</a>. People sign up without an account, and you can send each one a confirmation email.</p>
->>>>>>> Stashed changes
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">A sign up sheet that closes full slots for you</p>
