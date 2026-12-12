@@ -46,7 +46,10 @@ const formatDate = (date) => {
   box-shadow: var(--shadow-xs);
   overflow: hidden;
   text-decoration: none;
-  transition: box-shadow 140ms ease, transform 140ms ease, border-color 140ms ease;
+  transition:
+    box-shadow 140ms ease,
+    transform 140ms ease,
+    border-color 140ms ease;
 }
 
 .bfeat:hover {

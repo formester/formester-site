@@ -123,6 +123,7 @@ publishedAt: "2026-06-04T14:27:46.055Z"
 
 <h3>Use Gemini to draft it</h3>
 <p>On an eligible Google Workspace or Google AI plan, look for <strong>Help me create a form</strong> when you open a new form. Describe who you are asking and what you want to learn, click <strong>Create</strong>, then edit the draft. It works on desktop and builds a single-section form, so add sections yourself afterwards. If you don't see the option, your plan doesn't include it. <a href="/blog/how-to-create-google-form-using-chatgpt/">Using ChatGPT to write a Google Form</a> covers the free route: ChatGPT writes the questions and you paste them in.</p>
+<<<<<<< Updated upstream
 
 <h3>Import questions from another form</h3>
 <p>In a new form, click <strong>Import questions</strong> in the side toolbar, pick an earlier Google Form and tick the questions you want. This is the quickest way to reuse a standard block, such as the same demographic questions on every survey.</p>
@@ -132,6 +133,17 @@ publishedAt: "2026-06-04T14:27:46.055Z"
 
 <h2 id="phone">Can you make a questionnaire on your phone?</h2>
 
+=======
+
+<h3>Import questions from another form</h3>
+<p>In a new form, click <strong>Import questions</strong> in the side toolbar, pick an earlier Google Form and tick the questions you want. This is the quickest way to reuse a standard block, such as the same demographic questions on every survey.</p>
+
+<h3>Turn a Word or PDF questionnaire into a Google Form</h3>
+<p>Google Forms can't import a Word document or a PDF. Copy each question into its own question card and set its type. For the answer options, paste the whole list into the first option box: Google Forms turns each line into a separate option, so a ten-option list takes one paste instead of ten.</p>
+
+<h2 id="phone">Can you make a questionnaire on your phone?</h2>
+
+>>>>>>> Stashed changes
 <p>Yes, in the phone's browser. There is no official Google Forms app for Android or iPhone, so go to forms.google.com in Chrome or Safari and sign in. You can add questions, change types and publish from there, though the question type menu and Settings are easier to work through on a computer. <a href="/blog/google-forms-app/">The Google Forms app guide</a> shows how to add Forms to your home screen.</p>
 
 <h2 id="read">How do you read the answers?</h2>
@@ -147,6 +159,7 @@ publishedAt: "2026-06-04T14:27:46.055Z"
 <p>For anything beyond a glance, click <strong>Link to Sheets</strong> and every response becomes a row in a spreadsheet you can filter, average and chart.</p>
 
 <p>Google Forms doesn't average a scale, cross one question against another or export a report. <a href="/blog/how-to-make-pie-charts-in-google-forms/">The pie chart guide</a> covers what the Responses tab draws, and the spreadsheet covers everything else.</p>
+<<<<<<< Updated upstream
 
 <h2 id="copy-print">How do you copy or print a Google Forms questionnaire?</h2>
 
@@ -160,6 +173,21 @@ publishedAt: "2026-06-04T14:27:46.055Z"
 <p>Google Forms covers most questionnaires, but it can't do these:</p>
 
 <ul>
+=======
+
+<h2 id="copy-print">How do you copy or print a Google Forms questionnaire?</h2>
+
+<ul>
+<li><strong>Copy it:</strong> open the form, click the three-dot <strong>More</strong> menu at the top right and choose <strong>Make a copy</strong>. The copy keeps questions, sections and settings and starts with no responses. Use it to run the same questionnaire for a new group or a new term.</li>
+<li><strong>Print it:</strong> from the same menu, choose <strong>Print</strong>. The browser print window shows every question with its options, ready for people who answer on paper. <a href="/blog/how-to-save-google-forms-as-pdf/">Saving a Google Form as a PDF</a> covers printing responses too.</li>
+</ul>
+
+<h2 id="limits">What are the limits of Google Forms for a questionnaire?</h2>
+
+<p>Google Forms covers most questionnaires, but it can't do these:</p>
+
+<ul>
+>>>>>>> Stashed changes
 <li><strong>Branch on a scale:</strong> Go to section based on answer works on Multiple choice and Dropdown questions only. <a href="/blog/how-to-add-conditional-questions-in-google-forms/">Conditional questions in Google Forms</a> shows the setup and <a href="/blog/how-create-form-sections-in-google-forms/">sections in Google Forms</a> covers the pages it jumps between.</li>
 <li><strong>Reuse an answer later:</strong> there is no way to show someone's earlier answer inside a later question.</li>
 <li><strong>Score without a quiz:</strong> points only exist in quiz mode, and only for questions with a right answer.</li>
