@@ -11,6 +11,7 @@ export const REDIRECTED_LINKS = {
   '/features/export-form-submission-pdf': '/features/form-to-pdf/',
   '/features/create-fillable-pdf-forms': '/features/document-generation/',
   '/blog/why-formester-is-the-best-google-forms-alternative': '/google-forms-alternative/',
+  '/blog/top-10-jotform-alternatives-or-sme-and-budget-friendly': '/blog/best-jotform-alternatives/',
 }
 
 const escapeRegex = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')

@@ -90,7 +90,7 @@ Jotform provides many templates and advanced integrations. This makes it a great
 
 **Cons:** Advanced features come at a higher price
 
->Read more about the **[best Jotform alternatives](/blog/top-10-jotform-alternatives-or-sme-and-budget-friendly/)**
+>Read more about the **[best Jotform alternatives](/blog/best-jotform-alternatives/)**
 
 ### 3. WPForms
 **WordPress Friendly**

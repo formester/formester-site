@@ -160,6 +160,11 @@ export default defineNuxtConfig({
     '/blog/10-best-workflow-automation-tools-in-2024/': {
       redirect: { to: '/blog/best-workflow-automation-tools/', statusCode: 301 },
     },
+    // Rewritten under the SERP slug (Dec 2026). Static output only emits a meta-refresh;
+    // Amplify holds the real 301.
+    '/blog/top-10-jotform-alternatives-or-sme-and-budget-friendly/': {
+      redirect: { to: '/blog/best-jotform-alternatives/', statusCode: 301 },
+    },
     // Duplicate slug of /integrations/hubspot/ (identical page, different URL).
     // The page itself canonicalized there but the URL stayed in the sitemap and
     // served a second copy. Amplify holds the real 301.
