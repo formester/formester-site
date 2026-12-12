@@ -343,7 +343,7 @@ vertical-align: top;
 <td data-label="2-way sync">Yes (auto-fill from Sheets)</td>
 <td data-label="Free responses">Unlimited</td>
 <td data-label="Cheapest paid"><a href="https://formester.com/pricing/">$12/mo annual</a></td>
-<td data-label="Best for">Most teams: native sync, auto-fill from Sheets, unlimited free responses, plus logic, payments and workflows</td>
+<td data-label="Best for">Most teams: native sync, auto-fill from Sheets, unlimited free responses, plus logic, payments and workflows. HIPAA compliant on Enterprise</td>
 </tr>
 <tr>
 <td data-label="Tool"><a href="https://docs.google.com/forms/"><span class="fmstr-cmp-bfg-tbl__name">Google Forms</span></a></td>
@@ -569,6 +569,7 @@ transition: background .15s ease;
 <li><a href="https://formester.com/features/workflows/">Workflows</a> run after each submission: branch on answers, ask a teammate for approval, wait, send email or call a webhook. The free plan includes 100 workflow runs a month.</li>
 <li><a href="https://formester.com/features/online-payments/">Payments</a> through Stripe, PayPal or Authorize.net, so order and registration rows arrive with their payment status.</li>
 <li><a href="https://formester.com/features/document-generation/">Document generation</a> turns each submission into a custom PDF on the Business plan.</li>
+<li><a href="https://formester.com/hipaa-compliant-form-builder/">HIPAA-compliant forms</a> on the Enterprise plan, with a signed BAA, so clinics and therapists can run patient forms in the same account. Only sync health information to Google Sheets if your Google Workspace account is also covered by a BAA.</li>
 <li>Slack, HubSpot, Notion and Zapier connections, when the data needs to go somewhere besides the sheet. See <a href="https://formester.com/integrations/">all integrations</a>.</li>
 </ul>
 </div>
