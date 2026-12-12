@@ -78,7 +78,7 @@ publishedAt: "2026-12-12T00:00:00.000Z"
 <p>Formester is a form builder with <a href="/features/workflows/">Formester workflows</a> built in, so the request form and everything that happens after it live in one place. Emails go out from your own connected Gmail, Outlook or SMTP account, so requesters see your address and replies come back to your inbox. Connecting a mailbox is free on every plan.</p>
 <h4>How follow-ups work after a request comes in</h4>
 <ul>
-<li><strong>Confirmation:</strong> the <a href="/features/autoresponder-email/">autoresponder</a> emails the requester with their answers. You can add more than one, each with its own delay, so a second email can go out three days later. AI can write each email from that person's answers. Rule-based confirmations (only send when an answer matches) need the Personal plan.</li>
+<li><strong>Confirmation:</strong> the <a href="/features/autoresponder-email/">autoresponder</a> emails the requester with their answers. You can add more than one, each with its own delay, so a second email can go out three days later. AI can write each email from that person's answers. Rule-based confirmations (only send when an answer matches) work on every plan too.</li>
 <li><strong>Routing:</strong> a Condition step checks the department or request type and emails only that team. You can also <a href="/features/email-notification-for-form-submission/">notify the team on each submission</a> with conditions, on the free plan.</li>
 <li><strong>Escalation:</strong> a Wait until step watches the Status question. If nobody changes it within the time you set (2 days in the template), the workflow emails the manager.</li>
 <li><strong>Status updates:</strong> when staff change Status, a workflow can <a href="/workflow-templates/service-request-status-updates/">email the requester each time Status changes</a>, quoting a staff note.</li>
@@ -94,13 +94,13 @@ publishedAt: "2026-12-12T00:00:00.000Z"
 <h4>Pricing</h4>
 <ul>
 <li><strong>Free:</strong> $0. Unlimited forms and responses, autoresponders, conditional team notifications and 100 workflow runs a month.</li>
-<li><strong>Personal:</strong> $13/month ($12/month billed yearly). 1,000 workflow runs a month and rule-based confirmation emails.</li>
+<li><strong>Personal:</strong> $13/month ($12/month billed yearly). 1,000 workflow runs a month.</li>
 <li><strong>Business:</strong> $49/month ($45/month billed yearly). 10,000 workflow runs a month and 25 team members.</li>
 </ul>
 <p>See <a href="/pricing/">Formester pricing</a> for the full plan list.</p>
 <div class="proscons">
 <div class="pros"><strong>Pros</strong><ul><li>Routing, escalation and status emails all work on the free plan.</li><li>Emails come from your own address, not a no-reply domain.</li><li>Staff update a request from an email link, with no seat to buy.</li><li>HIPAA compliant, with a signed BAA on Enterprise, so HR and health requests are covered too.</li></ul></div>
-<div class="cons"><strong>Cons</strong><ul><li>The free plan includes 100 workflow runs a month, so busy teams will need Personal.</li><li>You connect a mailbox before workflow emails can send.</li></ul></div>
+<div class="cons"><strong>Cons</strong><ul><li>The free plan includes 100 workflow runs a month, so busy teams will need Personal.</li><li>You connect a Gmail, Outlook or SMTP mailbox (free on every plan) before workflow emails can send.</li></ul></div>
 </div>
 </div>
 
