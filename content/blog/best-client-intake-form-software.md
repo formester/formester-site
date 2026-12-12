@@ -444,6 +444,8 @@ publishedAt: "2026-08-20T05:15:01.954Z"
 
 <p>Staying with a form builder, the tie-breakers are simple. Unpredictable intake volume points to Formester, complex conditional intake to Cognito Forms, a WordPress site to Gravity Forms, and a client-facing first impression to Typeform or Paperform.</p>
 
+<p>Handling requests from your own team rather than clients? See our roundup of <a href="/blog/best-internal-request-intake-tools/">internal request intake form tools that send follow-up emails automatically</a>.</p>
+
 <h2>Common questions about client intake software</h2>
 
 <details><summary>What is client intake software?</summary><div>Client intake software collects the information you need from a new client before work starts, usually through a form covering contact details and project scope, plus any documents or signatures required. Some tools stop there; others continue into proposals, contracts and invoicing.</div></details>
