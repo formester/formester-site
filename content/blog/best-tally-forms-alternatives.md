@@ -114,7 +114,7 @@ Jotform makes form creation easy with its huge variety of templates. From order 
 **Worth noting:**  
 Many key features sit behind pro plan pricing.
 
->Read more about the **[best Jotform alternatives](/blog/top-10-jotform-alternatives-or-sme-and-budget-friendly/)**
+>Read more about the **[best Jotform alternatives](/blog/best-jotform-alternatives/)**
 
 ### 4. Fillout  
 **Simple and Clean Alternative to Tally**

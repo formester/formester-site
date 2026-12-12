@@ -92,7 +92,7 @@ Jotform is another strong alternative to Canva for creating interactive, data-dr
 **Pricing:**
  **Free plan** available, but paid plans start at **$34 per month**.
 
->Read more about the **[best Jotform alternatives](/blog/top-10-jotform-alternatives-or-sme-and-budget-friendly/)**
+>Read more about the **[best Jotform alternatives](/blog/best-jotform-alternatives/)**
 
 ### 3. Typeform – Best for Conversational Forms
 ![a mockup of typeform](https://formester-strapi.s3.ap-south-1.amazonaws.com/typeform_911b500df0.png)
