@@ -13,7 +13,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Ma
 metaImage: []
 jsonld: []
 createdAt: "2025-03-06T18:05:43.321Z"
-updatedAt: "2025-07-10T20:50:59.052Z"
+updatedAt: "2026-12-12T00:00:00.000Z"
 publishedAt: "2025-03-06T18:12:20.453Z"
 ---
 ![cover of a blog post covering everything about intake forms](https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_b8bcfedc8f.png)
@@ -86,7 +86,7 @@ Most businesses now prefer online intake forms for convenience and efficiency.
 To create a professional and effective intake form, follow these best practices:
 - Keep it short and relevant. Don’t overwhelm users with too many questions.
 
-- Ensure data security. If you collect sensitive data, follow privacy laws like HIPAA (for medical forms) or GDPR (for businesses in Europe).
+- Ensure data security. If you collect sensitive data, follow privacy laws like HIPAA (for medical forms, use [HIPAA compliant intake forms](https://formester.com/hipaa-compliant-form-builder/) backed by a signed BAA) or GDPR (for businesses in Europe).
 
 - **[Use automation](/blog/best-workflow-automation-tools/)**. Set up instant responses and integrations with your CRM or email software.
 

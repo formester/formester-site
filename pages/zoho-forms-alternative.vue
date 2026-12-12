@@ -1251,7 +1251,7 @@
                     </li>
                     <li>Strong mobile offline capability through dedicated iOS and Android apps.</li>
                     <li>
-                      Formester is GDPR / UK GDPR / CCPA compliant and signs a BAA for HIPAA on Enterprise, but does not
+                      Formester is GDPR / UK GDPR / CCPA compliant and offers <a href="https://formester.com/hipaa-compliant-form-builder/">HIPAA compliant forms with a BAA</a> on Enterprise, but does not
                       hold SOC 2 or ISO 27001 yet.
                     </li>
                     <li>

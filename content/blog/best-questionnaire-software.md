@@ -13,7 +13,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_ques
 metaImage: []
 jsonld: []
 createdAt: "2026-07-09T14:52:44.671Z"
-updatedAt: "2026-08-20T05:14:55.000Z"
+updatedAt: "2026-12-12T00:00:00.000Z"
 publishedAt: "2026-08-20T05:14:54.996Z"
 ---
 ![8 best questionnaire software compared for 2026](https://formester-strapi.s3.ap-south-1.amazonaws.com/best_questionnaire_software_d54438ac13.png)
@@ -421,7 +421,7 @@ publishedAt: "2026-08-20T05:14:54.996Z"
 
 <details><summary>Do these tools work offline?</summary><div>Three tools here collect questionnaire responses offline: Formester, whose forms install as an app and sync when connectivity returns, Jotform through its mobile app, and Zoho Forms through its iOS and Android apps.</div></details>
 
-<details><summary>Which questionnaire software is HIPAA compliant?</summary><div>Among these tools, Jotform offers HIPAA features from the Gold plan and Zoho Forms from Premium, while Microsoft Forms supports it through a configured Microsoft 365 tenant. Formester supports HIPAA with a signed BAA on its Enterprise plan.</div></details>
+<details><summary>Which questionnaire software is HIPAA compliant?</summary><div>Formester is HIPAA compliant and signs a BAA on its Enterprise plan, so you can run <a href="https://formester.com/hipaa-compliant-form-builder/">HIPAA compliant questionnaires</a> for patients. Among the other tools, Jotform offers HIPAA features from the Gold plan and Zoho Forms from Premium, while Microsoft Forms supports it through a configured Microsoft 365 tenant.</div></details>
 
 <style>
 

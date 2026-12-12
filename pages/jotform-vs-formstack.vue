@@ -3602,7 +3602,7 @@ useJsonld([
             name: 'Which has HIPAA compliance?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Both. Jotform Silver plan + BAA add-on ($39/mo). Formstack Teams plan + BAA ($99/user/mo, 3-user min).',
+              text: 'Both, and so does Formester, which is HIPAA compliant with a signed BAA on its Enterprise plan. Jotform offers HIPAA on Gold ($99/mo yearly) and above with a signed BAA. Formstack offers HIPAA as an add-on on the Forms and Suite plans, and includes PCI/HIPAA-compliant solutions on Salesforce Solutions.',
               '@type': 'Answer',
             },
           },

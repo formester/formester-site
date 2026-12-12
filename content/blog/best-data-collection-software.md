@@ -13,7 +13,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_data
 metaImage: []
 jsonld: []
 createdAt: "2026-07-09T14:51:38.098Z"
-updatedAt: "2026-08-20T05:14:24.917Z"
+updatedAt: "2026-12-12T00:00:00.000Z"
 publishedAt: "2026-08-20T05:12:41.524Z"
 ---
 ![9 best data collection software compared for 2026](https://formester-strapi.s3.ap-south-1.amazonaws.com/best_data_collection_software_126ba7a0b1.png)
@@ -467,7 +467,7 @@ publishedAt: "2026-08-20T05:12:41.524Z"
 
 <details><summary>Do these tools support conditional logic?</summary><div>Yes, most support conditional logic, though the tier varies. Formester includes it from the Personal plan at $13 a month, Jotform and Fillout include it on paid tiers, and Google Forms and Microsoft Forms offer only basic skip-to-section behaviour.</div></details>
 
-<details><summary>Which data collection software is HIPAA compliant?</summary><div>Among these tools, Jotform offers HIPAA features from the Gold plan and Zoho Forms from Premium, while Microsoft Forms supports it through a configured Microsoft 365 tenant. Formester supports HIPAA with a signed BAA on its Enterprise plan.</div></details>
+<details><summary>Which data collection software is HIPAA compliant?</summary><div>Formester is HIPAA compliant. Its <a href="https://formester.com/hipaa-compliant-form-builder/">HIPAA compliant forms</a> come with a signed BAA on the Enterprise plan. Among the other tools, Jotform offers HIPAA features from the Gold plan and Zoho Forms from Premium, while Microsoft Forms supports it through a configured Microsoft 365 tenant.</div></details>
 
 <style>
 
