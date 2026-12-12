@@ -18,10 +18,6 @@ publishedAt: "2026-08-20T05:15:11.734Z"
 ---
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/cover_5d12eedf42.png" alt="17 Best Free Form Builders 2026 cover" style="width:100%;max-width:1200px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="eager" /></p>
 
-<div style="background:#F9FAFB;border-left:4px solid #7f56d9;padding:14px 18px;margin:0 0 24px 0;border-radius:6px;font-family:inherit;">
-<p style="margin:0;font-size:14px;color:#475467;font-family:inherit;"><strong>How we verified this:</strong> every figure on this page comes from the vendor's own pricing page or its public G2 profile. <a href="https://docs.google.com/document/d/12YQUzksMHPBUcwBWM8ewoQnxCrsi3TkgB9FkXdP2Ehk/edit?usp=sharing" target="_blank" rel="noopener">You can check every source here</a>.</p>
-</div>
-
 <h2>Which free form builder should you choose?</h2>
 
 <p>Free form builders fall into three groups, and the word free means something different in each. Some place no meaningful cap at all. Some allow a usable monthly allowance. Some offer a trial dressed as a plan.</p>
@@ -70,12 +66,6 @@ publishedAt: "2026-08-20T05:15:11.734Z"
 </tbody>
 </table>
 </div>
-
-<h2>How we picked and ranked these 17 tools</h2>
-
-<p>Everything here comes from the vendors' own pricing pages and plan limits, read in full. The ranking question was what the free plan actually allows before it stops being useful.</p>
-
-<p>Tools with no meaningful cap rank highest, followed by those with a usable monthly allowance, then those whose free tier works as a demo. Several vendors advertise annual rates, so the monthly figures here run higher than the ones on their pricing pages.</p>
 
 <h2>1. Formester, best genuinely unlimited free plan</h2>
 
