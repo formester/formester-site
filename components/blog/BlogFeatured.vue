@@ -1,6 +1,6 @@
 <template>
   <NuxtLink v-if="article" :to="{ path: `/blog/${article.slug}/` }" class="bfeat">
-    <div v-if="article.coverImg" class="bfeat__media">
+    <div v-if="article.coverImg" class="bfeat__media" :style="{ '--bfeat-bg': `url(${article.coverImg})` }">
       <img
         :src="article.coverImg"
         :alt="article.coverImgAlt"
@@ -55,15 +55,29 @@ const formatDate = (date) => {
 }
 
 .bfeat__media {
-  aspect-ratio: 1200 / 630;
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 100%;
   overflow: hidden;
   background: var(--gray-50);
 }
 
+/* When the text column is taller than the cover, fill the extra height with the cover's own corner colour
+   (the cover blown up so only its top-left pixels show), so the cover is never cropped or followed by a blank strip. */
+.bfeat__media::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--bfeat-bg) 0 0 / 40000% 40000% no-repeat;
+}
+
 .bfeat__media img {
+  position: relative;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  aspect-ratio: 1200 / 630;
+  object-fit: contain;
   display: block;
 }
 
@@ -135,6 +149,10 @@ const formatDate = (date) => {
 @media (max-width: 900px) {
   .bfeat {
     grid-template-columns: 1fr;
+  }
+
+  .bfeat__media::before {
+    display: none;
   }
 
   .bfeat__body {
