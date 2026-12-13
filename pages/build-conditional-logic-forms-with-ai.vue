@@ -1,8 +1,8 @@
 <template>
   <div>
     <HeroV2
-      description="Tell Formester the rule in one sentence. It writes the show, hide, skip, calculate, and route logic into your form. You preview, edit, publish."
-      trustText="Six logic types, one prompt · Preview and edit before publish · Trusted by 56k+ users"
+      description="Describe the rule in one sentence. Formester's AI drafts the show, hide, skip and calculation rules for your form, and you accept or reject each one before it goes live."
+      trustText="Accept or reject every rule · Preview before publish · Trusted by 56k+ users"
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
       blobColorC="#f4efff"
@@ -34,7 +34,8 @@
                 </h2>
                 <p class="fmstr-cmp-cl-rule-types__intro">
                   Conditional logic isn't one feature. It's a set of decisions a form makes on the fly. Here are the six
-                  you'll build most often, with the exact rule on the right.
+                  you'll build most often, with the exact rule on the right. You can see
+                  <a href="/features/conditional-logic/">every rule type in the form builder</a> on the feature page.
                 </p>
               </div>
 
@@ -244,7 +245,7 @@
                       </td>
                       <td>
                         <code class="fmstr-cmp-cl-rule-types__rule"
-                          >If "Department" = Sales, email sales@yourco and redirect to the booking link</code
+                          >If "Department" = Sales, email sales@yourco and show the Sales thank-you page</code
                         >
                       </td>
                     </tr>
@@ -254,7 +255,8 @@
 
               <p class="fmstr-cmp-cl-rule-types__footer">
                 Describe any of these to Formester's AI in one sentence.
-                <strong>It writes the rule into your form.</strong> You preview it, tweak the wording, and publish.
+                <strong>It proposes the rule, and you accept or reject it.</strong> Accepted rules sit in the normal
+                rule list, where you can edit them before you publish.
               </p>
             </div>
           </section>
@@ -441,14 +443,14 @@
           <section class="fmstr-cmp-cl-comparison" aria-labelledby="fmstr-cmp-cl-comparison-heading">
             <div class="fmstr-cmp-cl-comparison__container">
               <div class="fmstr-cmp-cl-comparison__header">
-                <span class="fmstr-cmp-cl-comparison__eyebrow">The honest comparison</span>
+                <span class="fmstr-cmp-cl-comparison__eyebrow">Comparison</span>
                 <h2 id="fmstr-cmp-cl-comparison-heading" class="fmstr-cmp-cl-comparison__heading">
                   AI rule-writer vs. clickable rule-builder.
                   <span class="fmstr-cmp-cl-comparison__heading-accent">Where each one wins.</span>
                 </h2>
                 <p class="fmstr-cmp-cl-comparison__intro">
                   Most form builders ship a clickable rule editor. It works. It also rewards a specific shape of
-                  patience. Here's the honest comparison.
+                  patience.
                 </p>
               </div>
 
@@ -508,22 +510,17 @@
                   </thead>
                   <tbody>
                     <tr>
-                      <td class="fmstr-cmp-cl-comparison__row-label">Time to write a 6-rule form</td>
-                      <td class="fmstr-cmp-cl-comparison__col-them">15-25 minutes the first time</td>
-                      <td class="fmstr-cmp-cl-comparison__col-us"><strong>Under a minute</strong></td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-cl-comparison__row-label">Renaming a field with rules attached</td>
-                      <td class="fmstr-cmp-cl-comparison__col-them">Hunt every rule, fix each one</td>
+                      <td class="fmstr-cmp-cl-comparison__row-label">Renaming a question with rules attached</td>
+                      <td class="fmstr-cmp-cl-comparison__col-them">Rules keep working</td>
                       <td class="fmstr-cmp-cl-comparison__col-us">
-                        <strong>Re-prompt; the AI rewrites against the new name</strong>
+                        <strong>Rules keep working. They follow the field, not its label</strong>
                       </td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-cl-comparison__row-label">Adding a rule to a form built last quarter</td>
                       <td class="fmstr-cmp-cl-comparison__col-them">Re-learn the editor</td>
                       <td class="fmstr-cmp-cl-comparison__col-us">
-                        <strong>Read the rule out loud, paste, done</strong>
+                        <strong>Describe it in one sentence, then accept it</strong>
                       </td>
                     </tr>
                     <tr>
@@ -554,7 +551,9 @@
                     <tr>
                       <td class="fmstr-cmp-cl-comparison__row-label">Auditability of complex logic trees</td>
                       <td class="fmstr-cmp-cl-comparison__col-them">Visual flow chart in some tools</td>
-                      <td class="fmstr-cmp-cl-comparison__col-us"><strong>Plain-English source of truth</strong></td>
+                      <td class="fmstr-cmp-cl-comparison__col-us">
+                        <strong>Readable rule list with conflict warnings</strong>
+                      </td>
                     </tr>
                   </tbody>
                 </table>
@@ -562,8 +561,8 @@
 
               <div class="fmstr-cmp-cl-comparison__summary">
                 <strong>The short version.</strong> A clickable rule editor is fine when you're writing one rule on one
-                form once. The minute the form gets longer, the team gets bigger, or the field names start changing, the
-                AI rule-writer pays itself back on every change.
+                form. Once a form has many rules, describing them in a sentence and accepting the proposals is faster
+                than building each one by hand.
               </div>
             </div>
           </section>
@@ -587,8 +586,7 @@
                       The prompt you type to describe your conditional logic, the form responses you collect, and the
                       rules the AI generates from them are all Customer Data. Per Section 4.4 of our Data Processing
                       Addendum, Formester does not use Customer Data to train AI models, run advertising, run analytics,
-                      or feed marketing. The Google Gemini integration that powers the rule generation inherits the same
-                      boundary.
+                      or feed marketing. The AI models that generate your rules work inside the same boundary.
                     </p>
                     <p>
                       Your account is encrypted at rest, your form responses move over TLS, and payment data carries an
@@ -954,14 +952,14 @@ const c0_mockupHtml =
 const c0_title = [
   {
     id: 4970,
-    text: 'Build conditional logic forms with AI. ',
+    text: 'Write conditional logic with AI. ',
     highlight: false,
     color: '#475467',
     bold: false,
   },
   {
     id: 4971,
-    text: 'Skip the rule-builder.',
+    text: 'Just describe the rule.',
     highlight: true,
     color: '#475467',
     bold: false,
@@ -1042,7 +1040,7 @@ const c4_itemList = [
     id: 2522,
     title: "Edit the AI's logic before it ships",
     description:
-      'AI gets fast wrong sometimes. Every rule the AI writes lands in the standard rule editor first. Read it, change a condition, change the action, save. Nothing publishes until you say so.',
+      'AI can get a rule wrong, so nothing applies on its own. Each rule arrives as a proposal you accept or reject, and Formester warns you when a proposal conflicts with a rule you already have. Accepted rules sit in the normal rule editor, where you can change any condition or action.',
     description_markdown: null,
     icon: {
       id: 4143,
@@ -1076,7 +1074,7 @@ const c4_itemList = [
     id: 2524,
     title: 'Add rules to a form you already built',
     description:
-      'Paste any existing form into Formester (or import from Google Forms, Typeform, Microsoft Forms). The AI reads the fields and lets you describe rules against them, no rebuild.',
+      'Import from Google Forms, Typeform, Jotform or Formstack, upload a PDF, or paste a list of questions. Then describe the rules against the fields you already have, no rebuild.',
     description_markdown: null,
     icon: null,
     cardImage: {
@@ -1357,9 +1355,9 @@ const c5_itemList = [
     id: 2525,
     title: 'Generate Conditional Rules with AI',
     description:
-      "Type the rule the way you'd say it to a colleague.\n\nPrompt: \"If 'Account type' is Business, show the VAT number field and skip the Personal address page. If it's Personal, do the opposite.\"",
+      "Open Advanced, then Conditional logic and rules, and click Create with AI. Describe how the form should behave, the way you'd say it to a colleague. The AI sends back each rule as a proposal you accept or reject.",
     description_markdown:
-      'Use a simple prompt to let AI generate your conditional rules. Just tell it how you want your conditional fields to behave.\n\n**Example:** If the T-shirt type equals "Men" or if it’s empty, then Hide the fields "women size" and "kid’s size".\n',
+      "Open **Advanced** → **Conditional logic and rules** and click **Create with AI**. Describe how the form should behave, the way you'd say it to a colleague.\n\n**Example:** If the T-shirt type is Men or is empty, hide the women's size and kids' size fields.\n\nEach rule comes back as a proposal. Accept the ones you want, reject the rest, and Formester warns you if a new rule conflicts with an existing one.\n",
     icon: null,
     cardImage: {
       id: 4148,
@@ -1959,8 +1957,8 @@ const c13_faqList = [
   },
   {
     id: 2546,
-    header: 'How do I create conditional logic forms?',
-    body: 'Create your form, choose fields, and set rules based on user responses. With Formester, you can use AI to automatically generate conditional logic and build smart forms quickly.',
+    header: 'How do I add conditional logic with AI?',
+    body: 'Build or import your form, open Advanced, then Conditional logic and rules, and click Create with AI. Describe the rule in a sentence, then accept or reject each rule the AI proposes. You can also add rules by hand in the same panel.',
     body_markdown: null,
     list: [],
   },
@@ -1981,21 +1979,21 @@ const c13_faqList = [
   {
     id: 2551,
     header: 'What kinds of rules can I build?',
-    body: 'Show or hide a field, skip a page, make a field required, filter the choices in a dropdown, calculate a value, and route the email or redirect on submit. You can stack them with AND / OR',
+    body: 'Show or hide a field, skip a page, make a field required, hide choices in a dropdown, add to or subtract from a running total, and send people to a different thank-you page. You can combine conditions with AND / OR.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2553,
     header: 'Do I need to write code?',
-    body: "No. Describe the rule in one sentence. Formester's AI translates it into the rule editor. You can also build rules manually in the same editor.",
+    body: "No. Describe the rule in one sentence and Formester's AI proposes it in the rule editor for you to accept or reject. You can also build rules manually in the same editor.",
     body_markdown: null,
     list: [],
   },
   {
     id: 2550,
-    header: ' Can I edit what the AI wrote? ',
-    body: 'Yes. Every rule the AI generates appears in the standard rule editor. Open it, change the condition, change the action, save.',
+    header: 'Can I edit what the AI wrote?',
+    body: 'Yes. Rules arrive as proposals you accept or reject. Once accepted, they sit in the standard rule editor, where you can change the condition or the action and save.',
     body_markdown: null,
     list: [],
   },
@@ -2015,22 +2013,22 @@ const c13_faqList = [
   },
   {
     id: 2555,
-    header: 'Can I send different emails based on the answers? ',
-    body: 'Yes. Route submissions to different inboxes, change the email body, or redirect to a different thank-you page based on the response.',
+    header: 'Can I send different emails based on the answers?',
+    body: 'Yes, on the Personal plan and up. Send team notifications to different inboxes, send a different autoresponder, or show a different thank-you page (which can redirect to a URL) based on the answers.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2556,
     header: 'Can I add conditional logic to a form I built somewhere else?',
-    body: 'Yes. Import from Google Forms, Microsoft Forms, or Typeform; paste a list of questions; or upload a PDF. Then describe the rules.',
+    body: 'Yes. Import from Google Forms, Typeform, Jotform or Formstack, upload a PDF, or paste a list of questions. Then describe the rules.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2559,
     header: 'Is conditional logic on the free plan?',
-    body: 'Conditional logic is on the Personal plan and above. The Free plan covers form building and AI form generation; rules ship from $12/month',
+    body: 'No. Conditional logic, including writing rules with AI, is on the Personal plan and up, from $12/month billed yearly. The Free plan covers form building and AI form generation.',
     body_markdown: null,
     list: [],
   },
@@ -2044,7 +2042,7 @@ const c13_faqList = [
   {
     id: 2557,
     header: 'How many rules can a form have?',
-    body: "No hard limit. We've seen forms with 80+ rules running cleanly. We'd recommend stress-testing anything past 50 rules in preview before publish.",
+    body: 'There is no limit on the number of rules in a form. For long rule sets, test every path in preview before you publish.',
     body_markdown: null,
     list: [],
   },
@@ -2058,7 +2056,7 @@ const c13_faqList = [
 ]
 
 useHead({
-  title: 'Smart Conditional Logic AI Form Builder with Six Logic Types.',
+  title: 'AI Conditional Logic: Plain-English Form Rules | Formester',
   link: [
     {
       hid: 'canonical',
@@ -2075,12 +2073,12 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        "Show, hide, skip, or calculate fields based on user answers. Describe the rule in plain English and Formester's AI builds it. Six logic types, no code.",
+        "AI conditional logic for your forms. Describe a rule in plain English and Formester's AI drafts show, hide, skip and calculation rules you accept or reject.",
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Smart Conditional Logic AI Form Builder with Six Logic Types.',
+      content: 'Formester',
     },
     {
       hid: 'og:type',
@@ -2090,18 +2088,18 @@ useHead({
     {
       hid: 'og:url',
       property: 'og:url',
-      content: 'https://formester.com/build-conditional-logic-forms-with-ai​​/',
+      content: 'https://formester.com/build-conditional-logic-forms-with-ai/',
     },
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'Smart Conditional Logic AI Form Builder with Six Logic Types.',
+      content: 'AI Conditional Logic: Plain-English Form Rules | Formester',
     },
     {
       hid: 'og:description',
       property: 'og:description',
       content:
-        "Show, hide, skip, or calculate fields based on user answers. Describe the rule in plain English and Formester's AI builds it. Six logic types, no code.",
+        "AI conditional logic for your forms. Describe a rule in plain English and Formester's AI drafts show, hide, skip and calculation rules you accept or reject.",
     },
     {
       hid: 'og:image',
@@ -2116,7 +2114,7 @@ useHead({
     {
       hid: 'twitter:url',
       name: 'twitter:url',
-      content: 'https://formester.com/build-conditional-logic-forms-with-ai​​/',
+      content: 'https://formester.com/build-conditional-logic-forms-with-ai/',
     },
     {
       name: 'twitter:site',
@@ -2125,13 +2123,13 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Smart Conditional Logic AI Form Builder with Six Logic Types.',
+      content: 'AI Conditional Logic: Plain-English Form Rules | Formester',
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        "Show, hide, skip, or calculate fields based on user answers. Describe the rule in plain English and Formester's AI builds it. Six logic types, no code.",
+        "AI conditional logic for your forms. Describe a rule in plain English and Formester's AI drafts show, hide, skip and calculation rules you accept or reject.",
     },
     {
       hid: 'twitter:image',
@@ -2203,8 +2201,8 @@ useJsonld([
         },
       },
       {
-        url: 'CURRENT_PAGE_URL_HERE',
-        name: 'Formester Conditional Logic Forms',
+        url: 'https://formester.com/build-conditional-logic-forms-with-ai/',
+        name: 'Formester AI Conditional Logic',
         '@type': 'SoftwareApplication',
         offers: {
           url: 'https://formester.com/pricing/',
@@ -2214,7 +2212,7 @@ useJsonld([
           priceCurrency: 'USD',
         },
         description:
-          'Formester helps you build conditional logic forms with AI. Create smart forms that show or hide fields based on user responses and improve data collection.',
+          'Describe form rules in plain English and Formester AI drafts the conditional logic: show, hide, skip and calculation rules you accept or reject.',
         aggregateRating: {
           '@type': 'AggregateRating',
           bestRating: '5',
@@ -2226,8 +2224,8 @@ useJsonld([
         applicationCategory: 'BusinessApplication',
       },
       {
-        url: 'CURRENT_PAGE_URL_HERE',
-        name: 'Conditional Logic Forms - Formester',
+        url: 'https://formester.com/build-conditional-logic-forms-with-ai/',
+        name: 'AI Conditional Logic: Plain-English Form Rules | Formester',
         '@type': 'WebPage',
         publisher: {
           logo: {
@@ -2240,64 +2238,11 @@ useJsonld([
       },
       {
         '@type': 'FAQPage',
-        mainEntity: [
-          {
-            name: 'What is conditional logic?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Conditional logic is a feature that makes forms interactive by displaying questions based on previous answers. It ensures users only see relevant fields, making forms shorter and easier to complete.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What is conditional logic in forms?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Conditional logic in forms allows fields or questions to show, hide, or change based on user responses. It helps create dynamic forms that collect relevant information and improve user experience.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How do I create conditional logic forms?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Create your form, choose fields, and set rules based on user responses. With Formester, you can use AI to automatically generate conditional logic and build smart forms quickly.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Can I use branching questions in forms?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes, you can add branching questions that guide users through different paths based on their answers. This helps you collect accurate and structured responses.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What are forms with conditional logic?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Forms with conditional logic adapt in real time by showing or hiding fields based on user input. They help businesses collect better data and improve form completion rates.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Is this feature easy to use?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes, Formester makes it simple to set up conditional fields using AI and an easy visual builder. No coding or technical skills are needed.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Are there templates for conditional forms?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes, Formester provides ready-to-use templates for different use cases. You can customize them and add conditional logic to get started faster.',
-              '@type': 'Answer',
-            },
-          },
-        ],
+        mainEntity: c13_faqList.map((faq) => ({
+          '@type': 'Question',
+          name: faq.header.trim(),
+          acceptedAnswer: { '@type': 'Answer', text: faq.body.trim() },
+        })),
       },
     ],
     '@context': 'https://schema.org',
@@ -2404,6 +2349,11 @@ useJsonld([
   line-height: var(--fmstr-cmp-cl-rule-types-lh-md);
   color: var(--fmstr-cmp-cl-rule-types-fg-2);
   margin: 0;
+}
+.fmstr-cmp-cl-rule-types__intro a {
+  color: var(--fmstr-cmp-cl-rule-types-violet-600);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .fmstr-cmp-cl-rule-types__table-wrap {

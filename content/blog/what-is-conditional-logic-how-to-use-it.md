@@ -11,9 +11,9 @@ coverImgAlt: "an illustration of conditional logic"
 featured: false
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/Blog_post_cover_1_7f09e73c8f.png","width":1214,"height":630}
 metaImage: []
-jsonld: [{"@type":"Article","image":"https://formester.com/blog/what-is-conditional-logic-how-to-use-it/preview.png","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"@context":"https://schema.org","headline":"What is Conditional Logic in Forms? A Practical Guide with 8 Examples","publisher":{"logo":{"url":"https://formester.com/logo.svg","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Conditional logic in forms shows or hides questions based on previous answers. See 8 real examples, the 8 builders that support it, and how to set it up in minutes.","dateModified":"2026-06-11","datePublished":"2024-09-13","mainEntityOfPage":"https://formester.com/blog/what-is-conditional-logic-how-to-use-it/"}]
+jsonld: [{"@type":"Article","image":"https://formester.com/blog/what-is-conditional-logic-how-to-use-it/preview.png","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"@context":"https://schema.org","headline":"What is Conditional Logic in Forms? A Practical Guide with 8 Examples","publisher":{"logo":{"url":"https://formester.com/logo.svg","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Conditional logic in forms shows or hides questions based on previous answers. See 8 real examples, the 8 builders that support it, and how to set it up in minutes.","dateModified":"2026-12-13","datePublished":"2024-09-13","mainEntityOfPage":"https://formester.com/blog/what-is-conditional-logic-how-to-use-it/"}]
 createdAt: "2024-09-12T19:11:07.554Z"
-updatedAt: "2026-06-15T04:44:05.295Z"
+updatedAt: "2026-12-13T00:00:00.000Z"
 publishedAt: "2026-06-15T04:44:05.290Z"
 ---
 <style>
@@ -266,7 +266,7 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 <th>Formester</th>
 <td data-h="Conditional logic supported?">Yes</td>
 <td data-h="Cheapest plan">Personal plan ($12/mo billed yearly)</td>
-<td data-h="Notes">Show/hide, skip-page and AND/OR rules start on Personal; conditional emails work on every plan, Free included</td>
+<td data-h="Notes">Show/hide, skip-page, AND/OR rules and conditional emails all start on Personal</td>
 </tr>
 <tr>
 <th><a href="https://www.jotform.com/form-features/conditional-logic/">Jotform</a></th>
@@ -315,7 +315,7 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 </div>
 </div>
 <p class="fmstr-cmp-wicl-cmp__close">Pricing and feature claims verified against each vendor's pricing page as of 2026. Plan tiers change frequently; check the live pricing page before publishing this anywhere downstream.</p>
-<p class="fmstr-cmp-wicl-cmp__close">For multi-branch trees and AND/OR operators at a low flat price, with conditional emails free on every plan, the cleanest fit is Formester's conditional logic.</p>
+<p class="fmstr-cmp-wicl-cmp__close">For multi-branch trees and AND/OR operators at a low flat price, the cleanest fit is Formester's <a href="https://formester.com/features/conditional-logic/">form builder with conditional logic</a>.</p>
 </div>
 </section>
 
@@ -540,7 +540,7 @@ color: var(--c-violet-600); margin: 0 0 4px;
 <div class="fmstr-cmp-tmpl-midcta__inner">
 <span class="fmstr-cmp-tmpl-midcta__eyebrow">Conditional logic</span>
 <h2 class="fmstr-cmp-tmpl-midcta__h2" id="fmstr-cmp-tmpl-midcta-h2">Add conditional logic to any form, without writing a single rule</h2>
-<p class="fmstr-cmp-tmpl-midcta__body">Drag-and-drop logic builder, show or hide by answer, route to the right page. Available on the free plan.</p>
+<p class="fmstr-cmp-tmpl-midcta__body">Drag-and-drop logic builder, show or hide by answer, route to the right page.</p>
 <a class="fmstr-cmp-tmpl-midcta__cta" href="https://app.formester.com/users/sign_up" style="background: #7f56d9 !important; color: #ffffff !important; border-color: #7f56d9 !important; text-decoration: none !important;">Start free on Formester</a>
 <p class="fmstr-cmp-tmpl-midcta__strip">Free forever plan<span>&bull;</span>No credit card<span>&bull;</span>Setup in 2 minutes</p>
 </div>
@@ -638,7 +638,7 @@ transition: transform .15s ease, background-color .15s ease;
 
 <details class="fmstr-cmp-tmpl-faq__item">
 <summary>Is conditional logic free in Formester?</summary>
-<div class="fmstr-cmp-tmpl-faq__answer">Partly. Formester's Free plan sends conditional emails, so different answers can trigger different emails. Show/hide, section-jump and AND/OR rules on fields start on the Personal plan ($13/mo, or $12/mo billed yearly).</div>
+<div class="fmstr-cmp-tmpl-faq__answer">No. Show/hide, section-jump and AND/OR rules, plus conditional emails, start on the Personal plan ($13/mo, or $12/mo billed yearly).</div>
 </details>
 
 <details class="fmstr-cmp-tmpl-faq__item">
@@ -729,7 +729,7 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/features/conditional-logic/">
 <span class="fmstr-cmp-tmpl-rel__chip">Feature</span>
 <h3 class="fmstr-cmp-tmpl-rel__title">Conditional logic form builder</h3>
-<p class="fmstr-cmp-tmpl-rel__body">Show, hide, jump, and route fields with AND/OR rules. Free on every plan, AND/OR on Personal+.</p>
+<p class="fmstr-cmp-tmpl-rel__body">Show, hide, jump, and route fields with AND/OR rules.</p>
 <span class="fmstr-cmp-tmpl-rel__arrow">Open</span>
 </a>
 
@@ -743,7 +743,7 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/features/drag-and-drop-form-builder/">
 <span class="fmstr-cmp-tmpl-rel__chip">Product</span>
 <h3 class="fmstr-cmp-tmpl-rel__title">Online form builder</h3>
-<p class="fmstr-cmp-tmpl-rel__body">Drag-and-drop form builder with conditional logic, payments, and unlimited responses on the free plan.</p>
+<p class="fmstr-cmp-tmpl-rel__body">Drag-and-drop form builder with conditional logic, payments, and unlimited responses.</p>
 <span class="fmstr-cmp-tmpl-rel__arrow">Open</span>
 </a>
 
