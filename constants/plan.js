@@ -8,7 +8,7 @@ export const free = {
     'Unlimited forms',
     'Unlimited responses',
     'AI form creator',
-    'Workflows (100 runs/mo)',
+    'Workflows',
     'All field types',
     'Card-style forms',
     'Quiz auto-scoring',
@@ -25,7 +25,7 @@ export const enterprise = {
   features: [
     'Everything in Business',
     'HIPAA compliance with a signed BAA',
-    'Custom limits, including workflow runs',
+    'Custom limits',
     'Custom form building',
     'Unlimited webhooks',
     'High-volume file uploads',
@@ -43,7 +43,6 @@ export const personalMonthly = {
     'For individuals who need to create beautiful, branded forms on a regular basis.',
   features: [
     'Everything in Free',
-    'Workflows (1,000 runs/mo)',
     'Remove all branding',
     'Conditional logic and rules',
     'Unlimited Google Sheets',
@@ -63,9 +62,7 @@ export const businessMonthly = {
     'For organizations to create unlimited forms that are fully customizable.',
     features: [
       'Everything in Personal',
-      'Workflows (10,000 runs/mo)',
-      'Approval workflows',
-      'API access',
+          'API access',
       'PDF exports',
       '25 Team members',
       'Real-time collaboration',
@@ -85,8 +82,7 @@ export const personalYearly = {
     'For individuals who need to create beautiful, branded forms on a regular basis.',
     features: [
       'Everything in Free',
-      'Workflows (1,000 runs/mo)',
-      'Remove all branding',
+        'Remove all branding',
       'Conditional logic and rules',
       'Unlimited Google Sheets',
       'Backend only forms',
@@ -106,8 +102,6 @@ export const businessYearly = {
     'For organizations to create unlimited forms that are fully customizable.',
   features: [
     'Everything in Personal',
-    'Workflows (10,000 runs/mo)',
-    'Approval workflows',
     'API access',
     'PDF exports',
     '25 Team members',

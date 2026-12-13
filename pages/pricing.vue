@@ -105,7 +105,7 @@ const faqs = [
   },
   {
     header: 'Are workflows included on every plan?',
-    body: 'Yes. Every plan, including Free, can build workflows that run after a form is submitted. Plans differ in how many workflow runs you get each month: 100 on Free, 1,000 on Personal, 10,000 on Business, and custom limits on Enterprise.',
+    body: 'Yes. Every plan, including Free, can build workflows that run after a form is submitted. Plans differ in how many workflow runs you get each month. The comparison table above lists the limit for each plan.',
   },
   {
     header: 'Which plans include approval workflows?',
