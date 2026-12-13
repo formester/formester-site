@@ -128,6 +128,22 @@
     }
   },
   {
+    "id": 666,
+    "slug": "approvals",
+    "navTitle": "Approvals",
+    "navDescription": "Get sign-off on requests by email",
+    "featureCategory": "Form Logic and Automations",
+    "featurePlan": "Free",
+    "navIcon": {
+      "imageUrl": null,
+      "imageAlt": "Approvals",
+      "image": {
+        "url": "/approvals.svg",
+        "alt": "Approvals"
+      }
+    }
+  },
+  {
     "id": 9,
     "slug": "information-recall",
     "navTitle": "Information Recall",
