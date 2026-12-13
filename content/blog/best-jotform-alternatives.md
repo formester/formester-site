@@ -79,7 +79,7 @@ publishedAt: "2026-12-12T00:00:00.000Z"
 <li>Unlimited forms and responses on Free, compared with Jotform's 5 forms and 100 submissions a month.</li>
 <li><a href="/features/online-payments/">Stripe, PayPal and Authorize.net payments</a> on the Free plan.</li>
 <li>25 seats on the Business plan for $45 a month billed yearly. Every Jotform self-serve plan has one user.</li>
-<li><a href="/features/workflows/">Workflows with approval steps</a>, so a request can wait for a yes or no before anything else happens.</li>
+<li><a href="/features/workflows/">Workflows</a> with <a href="/features/approvals/">approval steps</a>, so a request can wait for a yes or no before anything else happens.</li>
 <li>A <a href="/features/form-to-pdf/">PDF of every submission</a> on the Business plan.</li>
 <li><a href="/hipaa-compliant-form-builder/">HIPAA-compliant forms with a signed BAA</a> on the Enterprise plan.</li>
 <li>A built-in Jotform importer that brings your existing forms across (see how to switch below).</li>

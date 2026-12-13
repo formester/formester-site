@@ -1,0 +1,9 @@
+<svg width="100" height="100" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M15 21V19C15 16.7909 13.2091 15 11 15H6C3.79086 15 2 16.7909 2 19V21M12.5 7.5C12.5 9.70914 10.7091 11.5 8.5 11.5C6.29086 11.5 4.5 9.70914 4.5 7.5C4.5 5.29086 6.29086 3.5 8.5 3.5C10.7091 3.5 12.5 5.29086 12.5 7.5ZM15.5 11L17.5 13L21.5 9" stroke="url(#approvals_gradient)" stroke-width="1.68" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<linearGradient id="approvals_gradient" x1="12" y1="3" x2="12" y2="21" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8651FF"/>
+<stop offset="1" stop-color="#6434D0"/>
+</linearGradient>
+</defs>
+</svg>
