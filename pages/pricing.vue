@@ -104,8 +104,12 @@ const faqs = [
     body: 'You do, If you buy yearly plan you only have to pay for 11 months and you get 1 month free.',
   },
   {
+    header: 'Are workflows included on every plan?',
+    body: 'Yes. Every plan, including Free, can build workflows that run after a form is submitted. Plans differ in how many workflow runs you get each month: 100 on Free, 1,000 on Personal, 10,000 on Business, and custom limits on Enterprise.',
+  },
+  {
     header: 'Which plans include approval workflows?',
-    body: 'Approval workflows are on the Business and Enterprise plans. They send a submission to the right person, who approves or rejects it before it moves forward. They are not part of the Free or Personal plans.',
+    body: 'The approval step in workflows is on the Business and Enterprise plans. It sends a submission to the right person, who approves or rejects it before it moves forward. Free and Personal plans get workflows without the approval step.',
   },
   {
     header: 'Is Formester HIPAA compliant?',

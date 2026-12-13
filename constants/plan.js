@@ -8,6 +8,7 @@ export const free = {
     'Unlimited forms',
     'Unlimited responses',
     'AI form creator',
+    'Workflows (100 runs/mo)',
     'All field types',
     'Card-style forms',
     'Quiz auto-scoring',
@@ -24,7 +25,7 @@ export const enterprise = {
   features: [
     'Everything in Business',
     'HIPAA compliance with a signed BAA',
-    'Custom limits',
+    'Custom limits, including workflow runs',
     'Custom form building',
     'Unlimited webhooks',
     'High-volume file uploads',
@@ -42,6 +43,7 @@ export const personalMonthly = {
     'For individuals who need to create beautiful, branded forms on a regular basis.',
   features: [
     'Everything in Free',
+    'Workflows (1,000 runs/mo)',
     'Remove all branding',
     'Conditional logic and rules',
     'Unlimited Google Sheets',
@@ -61,6 +63,7 @@ export const businessMonthly = {
     'For organizations to create unlimited forms that are fully customizable.',
     features: [
       'Everything in Personal',
+      'Workflows (10,000 runs/mo)',
       'Approval workflows',
       'API access',
       'PDF exports',
@@ -82,6 +85,7 @@ export const personalYearly = {
     'For individuals who need to create beautiful, branded forms on a regular basis.',
     features: [
       'Everything in Free',
+      'Workflows (1,000 runs/mo)',
       'Remove all branding',
       'Conditional logic and rules',
       'Unlimited Google Sheets',
@@ -102,6 +106,7 @@ export const businessYearly = {
     'For organizations to create unlimited forms that are fully customizable.',
   features: [
     'Everything in Personal',
+    'Workflows (10,000 runs/mo)',
     'Approval workflows',
     'API access',
     'PDF exports',
@@ -594,6 +599,14 @@ export const comparisonTableFeatures =
   {
     "category": "Automation",
     "features": [
+      {
+        "name": "Workflows",
+        "description": "Automate what happens after a submission. Runs per month",
+        "free": "100 runs/mo",
+        "pro": "1,000 runs/mo",
+        "business": "10,000 runs/mo",
+        "link": null
+      },
       {
         "name": "Webhooks",
         "description": "Push form data instantly to other tools or services",
