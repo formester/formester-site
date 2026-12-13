@@ -18,10 +18,6 @@ publishedAt: "2026-08-20T05:15:18.080Z"
 ---
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/cover_d45029e1c6.png" alt="11 Best Legal Form Management Software 2026 cover" style="width:100%;max-width:1200px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="eager" /></p>
 
-<div style="background:#F9FAFB;border-left:4px solid #7f56d9;padding:14px 18px;margin:0 0 24px 0;border-radius:6px;font-family:inherit;">
-<p style="margin:0;font-size:14px;color:#475467;font-family:inherit;"><strong>How we verified this:</strong> every figure on this page comes from the vendor's own pricing page or its public G2 profile. <a href="https://docs.google.com/document/d/1dm9Gghx5wJwcCjE3Md5FqlVx8o4mNoz_FTmo2PQ5mY4/edit?usp=sharing" target="_blank" rel="noopener">You can check every source here</a>.</p>
-</div>
-
 <h2>Which legal form management software should you choose?</h2>
 
 <p>Law firms buying form software are usually solving one of two problems. Either intake is messy and clients arrive through email and phone notes, or document production is slow because the same details get retyped into every engagement letter.</p>
@@ -65,12 +61,6 @@ publishedAt: "2026-08-20T05:15:18.080Z"
 </tbody>
 </table>
 </div>
-
-<h2>How we picked and ranked these 11 tools</h2>
-
-<p>Everything here comes from the vendors' own pricing pages and plan limits, read in full. For legal work the pricing model matters most, because per-user billing across a firm of fifteen behaves very differently from a flat monthly fee.</p>
-
-<p>The ranking weighs what a firm actually pays, what the tool does with the data after intake, and whether confidentiality requirements are met. Several vendors publish nothing, and where that is the case this page says so.</p>
 
 <h2>1. Formester, best flat-rate intake forms</h2>
 

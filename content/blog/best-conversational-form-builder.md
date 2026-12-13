@@ -18,10 +18,6 @@ publishedAt: "2026-08-20T05:15:05.142Z"
 ---
 ![18 Best Conversational Form Builders for 2026, Formester cover](https://formester-strapi.s3.ap-south-1.amazonaws.com/best_conversational_form_builder_cc70ac0a81.png)
 
-<div style="background:#F9FAFB;border-left:4px solid #7f56d9;padding:14px 18px;margin:0 0 24px 0;border-radius:6px;font-family:inherit;">
-<p style="margin:0;font-size:14px;color:#475467;font-family:inherit;"><strong>How we verified this:</strong> every figure on this page comes from the vendor's own pricing page or its public G2 profile. <a href="https://docs.google.com/document/d/1GqYroyaAC2a-nDmslcANuXARF14K62LZOqbzstCXRRc/edit?usp=sharing" target="_blank" rel="noopener">You can check every source here</a>.</p>
-</div>
-
 <h2>Which conversational form builder should you choose?</h2>
 
 <p>Conversational forms cover two quite different things. One is the one-question-at-a-time format Typeform popularised, where a form feels like a series of prompts. The other is an actual chatbot that holds a conversation and branches on what people say.</p>
@@ -71,12 +67,6 @@ publishedAt: "2026-08-20T05:15:05.142Z"
 </tbody>
 </table>
 </div>
-
-<h2>How we picked and ranked these 18 tools</h2>
-
-<p>Everything here comes from the vendors' own pricing pages and plan limits, read in full. The first question was whether a tool genuinely holds a conversation or simply presents questions one at a time, since those are different products at very different prices.</p>
-
-<p>After that the ranking weighs what each free plan allows and what the conversational capability costs. Several vendors advertise annual rates, and two price in euros, so the figures below note the basis wherever it differs.</p>
 
 <h2>1. Formester, best card-style forms without caps</h2>
 
