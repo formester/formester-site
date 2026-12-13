@@ -549,14 +549,6 @@ export const comparisonTableFeatures =
         "link": null
       },
       {
-        "name": "Approval Workflows",
-        "description": "Send submissions to approvers who approve or reject them",
-        "free": "-",
-        "pro": "-",
-        "business": "Yes",
-        "link": null
-      },
-      {
         "name": "Real-Time Submission Collaboration",
         "description": "Let team members fill parts of a form in stages (great for approvals)",
         "free": "-",

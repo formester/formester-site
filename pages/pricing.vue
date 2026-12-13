@@ -108,10 +108,6 @@ const faqs = [
     body: 'Yes. Every plan, including Free, can build workflows that run after a form is submitted. Plans differ in how many workflow runs you get each month. The comparison table above lists the limit for each plan.',
   },
   {
-    header: 'Which plans include approval workflows?',
-    body: 'The approval step in workflows is on the Business and Enterprise plans. It sends a submission to the right person, who approves or rejects it before it moves forward. Free and Personal plans get workflows without the approval step.',
-  },
-  {
     header: 'Is Formester HIPAA compliant?',
     body: 'Yes, on the Enterprise plan. We sign a Business Associate Agreement (BAA) with you and turn on HIPAA protections for your account. Our HIPAA compliance program is verified by Accountable.',
   },
