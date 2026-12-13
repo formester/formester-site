@@ -8,6 +8,7 @@ export const free = {
     'Unlimited forms',
     'Unlimited responses',
     'AI form creator',
+    'Workflows',
     'All field types',
     'Card-style forms',
     'Quiz auto-scoring',
@@ -23,6 +24,7 @@ export const enterprise = {
   type: 'All',
   features: [
     'Everything in Business',
+    'HIPAA compliance with a signed BAA',
     'Custom limits',
     'Custom form building',
     'Unlimited webhooks',
@@ -60,7 +62,7 @@ export const businessMonthly = {
     'For organizations to create unlimited forms that are fully customizable.',
     features: [
       'Everything in Personal',
-      'API access',
+          'API access',
       'PDF exports',
       '25 Team members',
       'Real-time collaboration',
@@ -80,7 +82,7 @@ export const personalYearly = {
     'For individuals who need to create beautiful, branded forms on a regular basis.',
     features: [
       'Everything in Free',
-      'Remove all branding',
+        'Remove all branding',
       'Conditional logic and rules',
       'Unlimited Google Sheets',
       'Backend only forms',
@@ -584,6 +586,14 @@ export const comparisonTableFeatures =
     "category": "Automation",
     "features": [
       {
+        "name": "Workflows",
+        "description": "Automate what happens after a submission. Runs per month",
+        "free": "100 runs/mo",
+        "pro": "1,000 runs/mo",
+        "business": "10,000 runs/mo",
+        "link": null
+      },
+      {
         "name": "Webhooks",
         "description": "Push form data instantly to other tools or services",
         "free": 1.0,
@@ -824,6 +834,19 @@ export const comparisonTableFeatures =
         "pro": "Yes",
         "business": "Yes",
         "link": null
+      }
+    ]
+  },
+  {
+    "category": "Security & compliance",
+    "features": [
+      {
+        "name": "HIPAA Compliance",
+        "description": "Enterprise plan only, with a signed Business Associate Agreement (BAA)",
+        "free": "-",
+        "pro": "-",
+        "business": "-",
+        "link": "https://formester.com/hipaa-compliant-form-builder/"
       }
     ]
   },

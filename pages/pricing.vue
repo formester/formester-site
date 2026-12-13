@@ -104,6 +104,18 @@ const faqs = [
     body: 'You do, If you buy yearly plan you only have to pay for 11 months and you get 1 month free.',
   },
   {
+    header: 'Are workflows included on every plan?',
+    body: 'Yes. Every plan, including Free, can build workflows that run after a form is submitted. Plans differ in how many workflow runs you get each month. The comparison table above lists the limit for each plan.',
+  },
+  {
+    header: 'Is Formester HIPAA compliant?',
+    body: 'Yes, on the Enterprise plan. We sign a Business Associate Agreement (BAA) with you and turn on HIPAA protections for your account. Our HIPAA compliance program is verified by Accountable.',
+  },
+  {
+    header: 'Can I sign a BAA on the Business plan?',
+    body: 'No. HIPAA compliance and the signed BAA are only on the Enterprise plan. The Free, Personal, and Business plans are not covered by a BAA, so do not use them to collect protected health information (PHI). Contact us for an Enterprise quote.',
+  },
+  {
     header: 'Is there an referral/affiliate program?',
     body: "Yes we do. It's an invite only program. If you need access to this please reach out to our support.",
   },
@@ -126,7 +138,7 @@ const meta = computed(() => {
     type: 'website',
     url: 'https://formester.com/pricing/',
     title: 'Pricing that feels just right',
-    description: 'Select the perfect plan for your needs, and star building beautiful forms!',
+    description: 'Select the perfect plan for your needs, and start building beautiful forms!',
     mainImage: 'https://formester.com/formester-logo-meta-image.png',
     mainImageAlt: 'Formester Logo',
   }
