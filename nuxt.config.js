@@ -123,6 +123,11 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
+    // 2023 listicle refreshed and moved to the SERP slug (Dec 2026).
+    // Static output only emits a meta-refresh; Amplify holds the real 301.
+    '/blog/top-5-web-forms-with-conditional-logic-to-integrate-with-your-website-in-2023/': {
+      redirect: { to: '/blog/best-form-builders-with-conditional-logic/', statusCode: 301 },
+    },
     // Thin pitch post merged into the Google Forms alternative landing page (Dec 2026).
     // Static output only emits a meta-refresh; Amplify holds the real 301.
     '/blog/why-formester-is-the-best-google-forms-alternative/': {
