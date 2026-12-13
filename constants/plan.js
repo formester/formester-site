@@ -23,6 +23,7 @@ export const enterprise = {
   type: 'All',
   features: [
     'Everything in Business',
+    'HIPAA compliance with a signed BAA',
     'Custom limits',
     'Custom form building',
     'Unlimited webhooks',
@@ -60,6 +61,7 @@ export const businessMonthly = {
     'For organizations to create unlimited forms that are fully customizable.',
     features: [
       'Everything in Personal',
+      'Approval workflows',
       'API access',
       'PDF exports',
       '25 Team members',
@@ -100,6 +102,7 @@ export const businessYearly = {
     'For organizations to create unlimited forms that are fully customizable.',
   features: [
     'Everything in Personal',
+    'Approval workflows',
     'API access',
     'PDF exports',
     '25 Team members',
@@ -547,6 +550,14 @@ export const comparisonTableFeatures =
         "link": null
       },
       {
+        "name": "Approval Workflows",
+        "description": "Send submissions to approvers who approve or reject them",
+        "free": "-",
+        "pro": "-",
+        "business": "Yes",
+        "link": null
+      },
+      {
         "name": "Real-Time Submission Collaboration",
         "description": "Let team members fill parts of a form in stages (great for approvals)",
         "free": "-",
@@ -824,6 +835,19 @@ export const comparisonTableFeatures =
         "pro": "Yes",
         "business": "Yes",
         "link": null
+      }
+    ]
+  },
+  {
+    "category": "Security & compliance",
+    "features": [
+      {
+        "name": "HIPAA Compliance",
+        "description": "Enterprise plan only, with a signed Business Associate Agreement (BAA)",
+        "free": "-",
+        "pro": "-",
+        "business": "-",
+        "link": "https://formester.com/hipaa-compliant-form-builder/"
       }
     ]
   },
