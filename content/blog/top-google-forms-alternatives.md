@@ -198,7 +198,7 @@ publishedAt: "2023-11-07T02:23:02.066Z"
 <div class="rank" id="typeform">
 <h3>6. Typeform</h3>
 <p class="note">Best for: marketing surveys and lead forms where the look matters most.</p>
-<p>Typeform shows one question at a time, full screen, so a form feels more like a conversation. Branching, scoring and calculations are included even on the free plan. The catch is volume: Free allows 10 responses a month, and the self-serve paid plans have monthly response limits too. Payment and file upload questions need a paid plan. Compare it on our <a href="/typeform-alternative/">Typeform alternative page</a> or in <a href="/typeform-vs-google-forms/">Typeform vs Google Forms</a>, and see these <a href="/blog/top-5-typeform-alternatives/">Typeform alternatives</a> if the response limits are a problem.</p>
+<p>Typeform shows one question at a time, full screen, so a form feels more like a conversation. Branching, scoring and calculations are included even on the free plan. The catch is volume: Free allows 10 responses a month, and the self-serve paid plans have monthly response limits too. Payment and file upload questions need a paid plan. Compare it on our <a href="/typeform-alternative/">Typeform alternative page</a> or in <a href="/typeform-vs-google-forms/">Typeform vs Google Forms</a>, and see these <a href="/blog/best-typeform-alternatives/">Typeform alternatives</a> if the response limits are a problem.</p>
 <h4>Where it beats Google Forms</h4>
 <ul>
 <li>A polished one-question-per-screen layout.</li>

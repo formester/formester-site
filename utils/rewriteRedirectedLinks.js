@@ -12,6 +12,7 @@ export const REDIRECTED_LINKS = {
   '/features/create-fillable-pdf-forms': '/features/document-generation/',
   '/blog/why-formester-is-the-best-google-forms-alternative': '/google-forms-alternative/',
   '/blog/top-10-jotform-alternatives-or-sme-and-budget-friendly': '/blog/best-jotform-alternatives/',
+  '/blog/top-5-typeform-alternatives': '/blog/best-typeform-alternatives/',
   '/blog/top-5-web-forms-with-conditional-logic-to-integrate-with-your-website-in-2023': '/blog/best-form-builders-with-conditional-logic/',
 }
 
