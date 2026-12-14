@@ -52,7 +52,6 @@
       colThem2="Jotform Free"
       :title="compareTitle"
       :rows="compareRows"
-      note="Google Forms and Jotform details from their own pricing and help pages, December 2026."
       class="page-component-item"
     />
 
