@@ -17,7 +17,7 @@ import getSiteMeta from '../../utils/getSiteMeta'
 import getTemplatesAndCategories from '@/utils/getTemplatesAndCategories'
 import getRecommendedTemplatesMap from '@/utils/getRecommendedTemplatesMap'
 import resolveShowcaseTabs from '@/utils/resolveShowcaseTabs'
-import { getWorkflowTemplateForForm } from '@/utils/getWorkflowTemplates'
+import { WORKFLOW_TEMPLATES_PATH, getWorkflowTemplateForForm } from '@/utils/getWorkflowTemplates'
 
 const route = useRoute()
 const { appUrl } = useRuntimeConfig().public
@@ -140,14 +140,24 @@ if (fetchError.value) {
   })
 }
 
-const template = computed(() => fetchedData.value?.template || {})
+const workflow = computed(() => fetchedData.value?.workflow || null)
+const template = computed(() => withWorkflowLink(fetchedData.value?.template || {}, workflow.value))
 const categories = computed(() => fetchedData.value?.categories || {})
 const data = computed(() => fetchedData.value?.data || null)
-const workflow = computed(() => fetchedData.value?.workflow || null)
 const showcaseTabs = computed(() => fetchedData.value?.showcaseTabs || [])
 const hasCustomShowcase = computed(() => fetchedData.value?.hasCustomShowcase === true)
 const moreTemplatesTitle = computed(() => fetchedData.value?.moreTemplatesTitle || [])
 const moreTemplatesDescription = computed(() => fetchedData.value?.moreTemplatesDescription || '')
+
+// Links the overview's sidebar to the workflow template that uses this form, when there is one.
+function withWorkflowLink(template, workflow) {
+  if (!workflow || !template.tabs) return template
+  const link = { name: workflow.name, to: `${WORKFLOW_TEMPLATES_PATH}/${workflow.slug}/` }
+  const tabs = template.tabs.map((tab) =>
+    tab.id === 'overview' ? { ...tab, props: { ...tab.props, workflow: link } } : tab
+  )
+  return { ...template, tabs }
+}
 
 const meta = computed(() => {
   const { name, description, metaTitle, metaDescription, previewImageUrl } = template.value || {}
