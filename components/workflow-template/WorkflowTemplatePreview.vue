@@ -88,6 +88,8 @@ const props = defineProps({
   graph: { type: Object, required: true },
   // The form it comes with, e.g. {name: "Expense claim form", surveyUrl: "https://app.formester.com/f/abc"}; null when none.
   form: { type: Object, default: null },
+  // Puts the Form tab before the Workflow tab, e.g. on a form template page, which opens on the form.
+  formFirst: { type: Boolean, default: false },
 })
 
 const WORKFLOW_TAB = { id: 'workflow', label: 'Workflow', icon: 'workflow' }
@@ -109,7 +111,10 @@ const tabSurface = computed(() => {
   return TAB_SURFACES[active.value]
 })
 
-const tabs = computed(() => (props.form ? [WORKFLOW_TAB, FORM_TAB] : [WORKFLOW_TAB]))
+const tabs = computed(() => {
+  if (!props.form) return [WORKFLOW_TAB]
+  return props.formFirst ? [FORM_TAB, WORKFLOW_TAB] : [WORKFLOW_TAB, FORM_TAB]
+})
 // The open tab, "workflow" or "form"; the page names its preview button after it.
 const active = defineModel('tab', { type: String, default: 'workflow' })
 // The pop-up shares the open tab with the page, so it opens on the tab being looked at.

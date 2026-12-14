@@ -4,7 +4,17 @@
 
       <div class="tmpl-detail__preview-col">
         <slot name="preview">
+          <!-- A form a workflow template uses shows the workflow too, opening on the form. -->
+          <WorkflowTemplatePreview
+            v-if="workflow"
+            ref="workflowPreviewRef"
+            v-model:tab="workflowTab"
+            :graph="workflow.graph"
+            :form="workflow.formTemplate"
+            form-first
+          />
           <TemplatePreviewPanel
+            v-else
             ref="previewPanelRef"
             :pdf-data="pdfData"
             :survey-url="template.surveyUrl"
@@ -78,7 +88,7 @@
             </FButton>
             <FButton size="lg" variant="violet-text" class="tmpl-detail__cta-full" @click="openPreviewModal">
               <IconEye :size="15" />
-              Preview full form
+              {{ previewButtonLabel }}
             </FButton>
           </slot>
         </div>
@@ -92,6 +102,7 @@
 import { ref, computed } from 'vue'
 import FButton              from '@/components/UI/FButton.vue'
 import TemplatePreviewPanel from './TemplatePreviewPanel.vue'
+import WorkflowTemplatePreview from '@/components/workflow-template/WorkflowTemplatePreview.vue'
 import IconDocument     from '@/components/icons/Document.vue'
 import IconListLines    from '@/components/icons/ListLines.vue'
 import IconLayout       from '@/components/icons/Layout.vue'
@@ -103,6 +114,8 @@ import IconEye          from '@/components/icons/Eye.vue'
 const props = defineProps({
   template: { type: Object, required: true },
   pdfData:  { type: Object, default: null },
+  // The workflow template that comes with this form, e.g. {slug, name, graph, formTemplate}; null when none.
+  workflow: { type: Object, default: null },
   // The breadcrumb's first link and the root of its category link, e.g. "Workflow Templates" and "/workflow-templates".
   rootLabel: { type: String, default: 'Form Templates' },
   basePath:  { type: String, default: '/templates' },
@@ -122,6 +135,11 @@ const isDescLong = computed(
 )
 
 const previewPanelRef = useTemplateRef('previewPanelRef')
+const workflowPreviewRef = useTemplateRef('workflowPreviewRef')
+// The open tab of the workflow preview, "form" or "workflow"; the preview button is named after it.
+const workflowTab = ref('form')
+const PREVIEW_BUTTON_LABELS = { form: 'Preview full form', workflow: 'Preview the workflow' }
+const previewButtonLabel = computed(() => PREVIEW_BUTTON_LABELS[props.workflow ? workflowTab.value : 'form'])
 
 const hasAnyMeta = computed(() =>
   !!(props.template.category?.name || props.template.fieldCount || props.template.sectionCount || props.template.estimatedSeconds)
@@ -144,7 +162,11 @@ function redirectTo() {
 }
 
 function openPreviewModal() {
-  previewPanelRef.value?.openModal()
+  if (props.workflow) {
+    workflowPreviewRef.value?.openPreview()
+  } else {
+    previewPanelRef.value?.openModal()
+  }
 }
 </script>
 
