@@ -204,6 +204,11 @@ export default defineNuxtConfig({
     '/forms/': {
       redirect: { to: '/', statusCode: 301 },
     },
+    // Retired Dec 2026: thin GoDaddy-specific page; /free-form-builder-for-website/ covers GoDaddy embeds.
+    // Static output only emits a meta-refresh; Amplify holds the real 301.
+    '/godaddy-form-builder/': {
+      redirect: { to: '/free-form-builder-for-website/', statusCode: 301 },
+    },
   },
 
   // Nitro configuration
