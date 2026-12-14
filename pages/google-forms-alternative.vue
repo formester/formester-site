@@ -75,9 +75,7 @@
         </table>
         <p class="gfa-footnote">
           Google Forms details come from Google’s help pages on
-          <a href="https://support.google.com/docs/answer/7322334" target="_blank" rel="noopener">question types</a>,
-          <a href="https://support.google.com/docs/answer/141062" target="_blank" rel="noopener">sections</a> and
-          <a href="https://support.google.com/docs/answer/2839588" target="_blank" rel="noopener">sharing</a>. Comparing
+          question types, sections and sharing. Comparing
           more tools? See the
           <NuxtLink to="/blog/top-google-forms-alternatives/">best Google Forms alternatives, compared</NuxtLink>.
         </p>
@@ -216,9 +214,9 @@ import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const PAGE_URL = 'https://formester.com/google-forms-alternative/'
-const META_TITLE = 'Free Google Forms Alternative for Business | Formester'
+const META_TITLE = 'Free Google Forms Alternative with Payments | Formester'
 const META_DESCRIPTION =
-  'Switch from Google Forms to Formester. Take payments, collect files without a Google sign-in, and import your forms. Free plan, unlimited responses.'
+  'Take payments and collect signatures in your forms, send responses for approval, and import your Google Forms. Free plan with unlimited responses.'
 const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
 const signUpUrl = 'https://app.formester.com/users/sign_up'
 const IMPORT_PATH = '/forms/create/import/google-forms'
@@ -286,8 +284,8 @@ const whyDescription =
   'Google Forms works well for simple, internal forms. These limits show up when customers, applicants or parents fill out your form.'
 const whyCards = [
   {
-    title: 'One upload question locks the whole form',
-    body: 'Add a file upload to a Google Form and people must sign in to Google before they can see any question. Anyone can open a public Formester form and attach files without an account.',
+    title: 'File uploads need a Google sign-in',
+    body: 'Add a file upload question to a Google Form and people have to sign in to a Google account to answer it. Anyone can open a public Formester form and attach files without an account.',
     link: '/features/file-upload-forms/',
     linkText: 'File upload forms',
   },
