@@ -8,7 +8,7 @@
           tag="h1"
           size="xl"
           eyebrow="Free tool · runs in your browser"
-          :title="[{ text: 'Create a fillable PDF,' }, { text: 'free.', highlight: true }]"
+          :title="[{ text: 'Fillable PDF creator:' }, { text: 'make a PDF fillable, free', highlight: true }]"
           description="Add text fields, checkboxes, dropdowns and signature boxes to any PDF, or build a form from a blank page. No signup, no watermark. Your file never leaves this tab."
           spacing="none"
         />
@@ -23,6 +23,13 @@
               </div>
             </template>
           </ClientOnly>
+        </div>
+
+        <div class="fpc-strip">
+          <span class="fpc-strip__text"
+            >Want people to fill this online and get every answer in one place? Send a link instead of a file.</span
+          >
+          <FButton variant="primary" size="sm" :href="stripHref" @click="stripClick">Turn it into an online form</FButton>
         </div>
 
         <ul class="fpc-trust">
@@ -227,6 +234,7 @@ import CardGrid from '@/components/v2/CardGrid.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import FButton from '@/components/UI/FButton.vue'
 import FillablePdfEditor from '@/components/tools/pdf/FillablePdfEditor.vue'
+import { useToolAnalytics } from '@/composables/useToolAnalytics'
 
 const config = useRuntimeConfig()
 const toolStarted = ref(false)
@@ -236,6 +244,11 @@ function bookmark() {
   const mac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent)
   bookmarkMsg.value = `Press ${mac ? '⌘' : 'Ctrl'} + D to bookmark this page`
   setTimeout(() => (bookmarkMsg.value = ''), 4000)
+}
+const stripHref = computed(() => `${config.public.appUrl}/users/sign_up?utm_source=pdf-tool&utm_medium=tool-strip`)
+const { track } = useToolAnalytics()
+function stripClick() {
+  track('pdf_tool_bridge_click', { target: 'tool-strip' })
 }
 const signupHref = computed(() => `${config.public.appUrl}/users/sign_up?utm_source=pdf-tool&utm_medium=bridge-section`)
 
@@ -381,9 +394,9 @@ const guides = [
 ]
 
 const pageUrl = 'https://formester.com/tools/fillable-pdf-creator/'
-const title = 'Free Fillable PDF Creator - Make Any PDF Fillable Online | Formester'
+const title = 'Fillable PDF Creator: Make a PDF Fillable (Free) | Formester'
 const description =
-  'Create a fillable PDF for free. Add text fields, checkboxes, dropdowns and signature boxes to any PDF, or start from a blank page. No signup, no watermark, runs in your browser.'
+  'Free fillable PDF creator. Make a PDF fillable by adding text fields, checkboxes, dropdowns and signature boxes to any PDF, or start from a blank page. No signup, no watermark, runs in your browser.'
 
 useHead({
   title,
@@ -616,6 +629,24 @@ useJsonld([
 }
 
 /* ---- bridge ---- */
+.fpc-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin: 20px auto 0;
+  padding: 12px 16px;
+  max-width: 880px;
+  border: 1px solid var(--border-violet);
+  border-radius: var(--r-xl);
+  background: var(--bg-violet-25);
+}
+.fpc-strip__text {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--fg-1);
+}
 .fpc-bridge {
   padding: var(--space-20) var(--space-6);
 }
