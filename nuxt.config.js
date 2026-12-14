@@ -199,6 +199,11 @@ export default defineNuxtConfig({
     '/field-service-management/': {
       redirect: { to: '/inspection-form-builder/', statusCode: 301 },
     },
+    // Retired Dec 2026: a near-copy of the homepage competing with it for the same queries.
+    // Static output only emits a meta-refresh; Amplify holds the real 301.
+    '/forms/': {
+      redirect: { to: '/', statusCode: 301 },
+    },
   },
 
   // Nitro configuration
