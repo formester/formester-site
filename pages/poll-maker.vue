@@ -2483,7 +2483,7 @@ useHead({
     {
       hid: 'og:url',
       property: 'og:url',
-      content: 'https://formester.com/poll-maker​​/',
+      content: 'https://formester.com/poll-maker/',
     },
     {
       hid: 'og:title',
@@ -2509,7 +2509,7 @@ useHead({
     {
       hid: 'twitter:url',
       name: 'twitter:url',
-      content: 'https://formester.com/poll-maker​​/',
+      content: 'https://formester.com/poll-maker/',
     },
     {
       name: 'twitter:site',
