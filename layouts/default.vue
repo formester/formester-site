@@ -4,6 +4,7 @@
     <main class="main-content">
       <NuxtPage />
     </main>
+    <CompetitorsMoreComparisons />
     <V2Footer />
     <CookieConsent />
   </div>

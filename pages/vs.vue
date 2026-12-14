@@ -1,654 +1,490 @@
 <template>
   <div>
-    <HeroRowLayout
-      title="Looking for a Better Form Builder?"
-      description="See how Formester stacks up against popular tools like Typeform, Jotform, Google Forms, and more."
-      :buttons="c0_buttons"
-      :titleParts="c0_titleParts"
-      :button="c0_button"
-      :clickTriggers="c0_clickTriggers"
-      :heroImage="c0_heroImage"
-      :stats="c0_stats"
+    <HeroV2
+      :badge="heroBadge"
+      :title="heroTitle"
+      :description="heroDescription"
+      :buttons="heroButtons"
       class="page-component-item"
     />
 
-    <ThreeColBenefits :title="c1_title" :itemList="c1_itemList" class="page-component-item" />
+    <section id="at-a-glance" class="vsh-glance page-component-item">
+      <div class="vsh-glance__inner">
+        <SectionHeader eyebrow="At a glance" :title="glanceTitle" :description="glanceDescription" />
 
-    <StandoutFeatureDetail :title="c2_title" :itemList="c2_itemList" class="page-component-item" />
+        <div class="vsh-scroll">
+          <table class="vsh-table">
+            <thead>
+              <tr>
+                <th scope="col">Form builder</th>
+                <th scope="col">Good for</th>
+                <th scope="col">Where teams start looking elsewhere</th>
+                <th scope="col"><span class="vsh-sr">Full comparison</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr v-for="row in glanceRows" :key="row.tool" :class="{ 'vsh-us': row.us }">
+                <th scope="row">{{ row.tool }}</th>
+                <td data-label="Good for">{{ row.goodFor }}</td>
+                <td data-label="Where teams start looking elsewhere">{{ row.watchFor }}</td>
+                <td class="vsh-table__link">
+                  <NuxtLink :to="row.link">{{ row.linkText }}</NuxtLink>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
 
-    <TestimonialsV2
-      description="Discover what our customers have to say about their experience with us"
-      version="feature"
-      :heading="c3_heading"
-      :testimonials="c3_testimonials"
+        <p class="vsh-glance__note">
+          Need plan-by-plan detail? The
+          <NuxtLink to="/comparison-tool/">form builder comparison tool</NuxtLink>
+          puts up to four tools side by side. For Formester's plans, see
+          <NuxtLink to="/pricing/">pricing</NuxtLink>.
+        </p>
+      </div>
+    </section>
+
+    <CardGrid
+      id="switching-from"
+      eyebrow="Switching from"
+      :title="switchTitle"
+      description="Each page compares Formester with one tool: features, pricing, and how to move your forms over."
+      columns="4"
+      background="var(--gray-25, #fcfcfd)"
+      :cards="switchCards"
       class="page-component-item"
     />
 
-    <CallToActionSection :ctaValue="c4_ctaValue" class="page-component-item" />
+    <CardGrid
+      id="head-to-head"
+      eyebrow="Head to head"
+      :title="headToHeadTitle"
+      description="These pages put two tools side by side and show where each one wins."
+      columns="3"
+      :cards="headToHeadCards"
+      class="page-component-item"
+    />
 
-    <FaqSection :title="c5_title" :faqList="c5_faqList" class="page-component-item" />
+    <CardGrid
+      id="guides"
+      eyebrow="Tools and guides"
+      :title="guidesTitle"
+      description="Deep dives on single tools, roundups from our blog, and a side-by-side comparison tool."
+      columns="4"
+      background="var(--gray-25, #fcfcfd)"
+      :cards="guideCards"
+      class="page-component-item"
+    />
+
+    <TestimonialWall
+      :title="testimonialTitle"
+      description="Reviews from G2, Trustpilot, Capterra, and Product Hunt."
+      class="page-component-item"
+    />
+
+    <FaqSection
+      :title="faqTitle"
+      :faqList="faqList"
+      description="Common questions from people comparing form builders."
+      class="page-component-item"
+    />
+
+    <CtaDark
+      badge="Free to start"
+      heading="Try Formester with your own form"
+      description="Import a form from Typeform, Google Forms, Jotform, or Formstack, or describe one and let AI build it. Then compare it with what you use today."
+      :buttons="ctaButtons"
+      class="page-component-item"
+    />
   </div>
 </template>
 
 <script setup>
-import CallToActionSection from '@/components/CallToActionSection.vue'
+import CardGrid from '@/components/v2/CardGrid.vue'
+import CtaDark from '@/components/v2/CtaDark.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
-import HeroRowLayout from '@/components/v2/HeroRowLayout.vue'
-import StandoutFeatureDetail from '@/components/features/StandoutFeatureDetail.vue'
-import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
-import ThreeColBenefits from '@/components/features/ThreeColBenefits.vue'
+import HeroV2 from '@/components/v2/HeroV2.vue'
+import SectionHeader from '@/components/v2/SectionHeader.vue'
+import TestimonialWall from '@/components/v2/TestimonialWall.vue'
+import {
+  allComparisonPages,
+  alternativePages,
+  comparisonGuides,
+  headToHeadPages,
+} from '@/constants/comparisons.js'
 
-const c0_buttons = []
-const c0_titleParts = []
-const c0_button = {
-  id: 1002,
-  link: 'https://app.formester.com/users/sign_up',
-  text: 'Get Started!',
-  type: 'Primary',
-  showArrow: null,
-}
-const c0_clickTriggers = []
-const c0_heroImage = {
-  id: 2403,
-  imageAlt: "a mockup of formester's form builder",
-  imageUrl: null,
-  width: null,
-  height: null,
-  image: {
-    id: 2738,
-    name: "a mockup of formester's form builder.svg",
-    alternativeText: "a mockup of formester's form builder",
-    caption: "a mockup of formester's form builder",
-    width: null,
-    height: null,
-    formats: null,
-    hash: 'a_mockup_of_formester_s_form_building_service_d64e6c1eb4',
-    ext: '.svg',
-    mime: 'image/svg+xml',
-    size: 17048.06,
-    url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/a_mockup_of_formester_s_form_building_service_d64e6c1eb4.svg',
-    previewUrl: null,
-    provider: 'aws-s3',
-    provider_metadata: null,
-    createdAt: '2025-02-03T07:52:13.800Z',
-    updatedAt: '2025-06-20T01:48:44.299Z',
-  },
-}
-const c0_stats = []
-const c1_title = []
-const c1_itemList = [
+const PAGE_URL = 'https://formester.com/vs/'
+const SITE_URL = 'https://formester.com'
+const SIGN_UP_URL = 'https://app.formester.com/users/sign_up'
+const META_TITLE = 'Formester Alternatives: Compare Form Builders'
+const META_DESCRIPTION =
+  'Compare Formester with Typeform, Jotform, Google Forms, Tally, Fillout, and more. See where each form builder fits, then open the full comparison.'
+const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
+
+// Hero
+const heroBadge = { text: 'Compare up to four tools side by side', tag: 'Tool', link: '/comparison-tool/' }
+const heroTitle = [
+  { id: 1, text: 'Compare form builders: ', highlight: false },
+  { id: 2, text: 'Formester vs the alternatives', highlight: true },
+]
+const heroDescription =
+  'See what Formester and the most popular alternatives are each good at, then open the full comparison for the tool you use today.'
+const heroButtons = [
+  { id: 1, link: '#switching-from', text: 'Find your current tool', type: 'Primary', showArrow: false },
+  { id: 2, link: SIGN_UP_URL, text: 'Start free', type: 'Secondary', showArrow: true },
+]
+
+// At a glance. A one-off table (the shared ComparisonTable only fits two tools), so it is written inline.
+const glanceTitle = [
+  { text: 'Formester vs the', highlight: false },
+  { text: 'most popular form builders', highlight: true },
+]
+const glanceDescription =
+  'What each tool does well, and the limits that send people looking for something else. Open a comparison for the full feature and pricing breakdown.'
+const glanceRows = [
   {
-    id: 1856,
-    title: 'Fast Forms',
-    description: 'Your forms load fast and work on every screen.',
-    description_markdown: 'Your forms load fast and work on every screen.',
-    icon: null,
-    cardImage: {
-      id: 2401,
-      imageAlt: 'rocket icon',
-      imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_2_352aa8f482.svg',
-      width: null,
-      height: null,
-      image: null,
-    },
+    tool: 'Formester',
+    us: true,
+    goodFor:
+      'Teams that need more than a form: payments, approvals, auto-filled PDF documents, and offline forms in one tool.',
+    watchFor: 'A smaller template library than Jotform.',
+    link: '/pricing/',
+    linkText: 'See plans',
   },
   {
-    id: 1857,
-    title: 'Better Builder',
-    description: 'Build modern forms without limits or confusion.',
-    description_markdown: 'Build modern forms without limits or confusion.',
-    icon: null,
-    cardImage: {
-      id: 2400,
-      imageAlt: 'form icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2319,
-        name: 'form icon.svg',
-        alternativeText: 'form icon',
-        caption: 'form icon',
-        width: 68,
-        height: 68,
-        formats: null,
-        hash: 'Form_02c936e043',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 1.06,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Form_02c936e043.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T18:39:46.248Z',
-        updatedAt: '2025-02-28T02:41:18.307Z',
-      },
-    },
+    tool: 'Typeform',
+    goodFor: 'Polished forms that show one question at a time.',
+    watchFor: 'Plans cap monthly responses, so the cost grows with your volume.',
+    link: '/typeform-alternative/',
+    linkText: 'Formester vs Typeform',
   },
   {
-    id: 1858,
-    title: 'Easy Integrations',
-    description: 'Connect forms with apps you already use easily.',
-    description_markdown: 'Connect forms with apps you already use easily.',
-    icon: null,
-    cardImage: {
-      id: 2402,
-      imageAlt: 'click icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2332,
-        name: 'robust-analytics-3.svg',
-        alternativeText: 'click icon',
-        caption: 'click icon',
-        width: 68,
-        height: 68,
-        formats: null,
-        hash: 'robust_analytics_3_31e60d1ac7',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 0.87,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_3_31e60d1ac7.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T18:59:22.852Z',
-        updatedAt: '2025-01-31T03:04:21.700Z',
-      },
-    },
+    tool: 'Jotform',
+    goodFor: 'A very large library of templates and widgets.',
+    watchFor: 'Plans cap monthly submissions, and free forms carry Jotform branding.',
+    link: '/jotform-alternative/',
+    linkText: 'Formester vs Jotform',
+  },
+  {
+    tool: 'Google Forms',
+    goodFor: 'Free, quick surveys and quizzes inside Google Workspace.',
+    watchFor: 'No built-in payments, basic design, and file uploads need respondents to sign in to Google.',
+    link: '/google-forms-alternative/',
+    linkText: 'Formester vs Google Forms',
+  },
+  {
+    tool: 'Tally',
+    goodFor: 'A generous free plan and an editor that feels like writing a doc.',
+    watchFor: 'Custom domains, removing Tally branding, and team members need the paid Pro plan.',
+    link: '/tally-forms-alternative/',
+    linkText: 'Formester vs Tally',
+  },
+  {
+    tool: 'Fillout',
+    goodFor: 'Forms that read and write data in Airtable, Notion, and similar databases.',
+    watchFor: 'Plans cap monthly responses, and there is no offline mode for field work.',
+    link: '/fillout-alternative/',
+    linkText: 'Formester vs Fillout',
   },
 ]
-const c2_title = [
-  {
-    id: 1405,
-    text: 'Best Form Builder Alternative',
-    highlight: false,
-    color: '#475467',
-    bold: false,
-  },
+
+// Hub grids, all driven by constants/comparisons.js.
+const switchTitle = [
+  { text: 'Switching from', highlight: false },
+  { text: 'another form builder?', highlight: true },
 ]
-const c2_itemList = [
-  {
-    id: 1860,
-    title: 'Formester vs Typeform ',
-    description: "Typeform alternative that's cleaner, faster, and simpler.",
-    description_markdown:
-      "Typeform alternative that's cleaner, faster, and simpler.\n\n**[Learn more ->](/typeform-alternative/)**",
-    icon: null,
-    cardImage: {
-      id: 2405,
-      imageAlt: 'formester vs typeform',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 3559,
-        name: 'formester vs typeform.svg',
-        alternativeText: 'formester vs typeform',
-        caption: 'formester vs typeform',
-        width: 542,
-        height: 465,
-        formats: null,
-        hash: 'Group_4_07185f1b4e',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 18.5,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Group_4_07185f1b4e.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2025-06-20T01:44:28.541Z',
-        updatedAt: '2025-06-20T01:47:24.552Z',
-      },
-    },
-  },
-  {
-    id: 1859,
-    title: 'Formester vs Jotform ',
-    description: 'Jotform alternative with easier steps and full control.',
-    description_markdown:
-      'Jotform alternative with easier steps and full control.\n\n**[Learn more ->](/jotform-alternative/)**',
-    icon: null,
-    cardImage: {
-      id: 2408,
-      imageAlt: 'formester vs jotform',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 3565,
-        name: 'formester vs jotform.svg',
-        alternativeText: 'formester vs jotform',
-        caption: 'formester vs jotform',
-        width: 491,
-        height: 465,
-        formats: null,
-        hash: 'Group_5_3fc95312df',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 60.98,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Group_5_3fc95312df.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2025-06-20T01:44:29.121Z',
-        updatedAt: '2025-06-20T01:47:13.458Z',
-      },
-    },
-  },
-  {
-    id: 1861,
-    title: 'Formester vs Google Forms ',
-    description: 'Google Forms alternative with smarter, modern forms.',
-    description_markdown:
-      'Google Forms alternative with smarter, modern forms.\n\n**[Learn more ->](/google-forms-alternative/)**',
-    icon: null,
-    cardImage: {
-      id: 2406,
-      imageAlt: 'formester vs google forms',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 3563,
-        name: 'formester vs google forms.svg',
-        alternativeText: 'formester vs google forms',
-        caption: 'formester vs google forms',
-        width: 542,
-        height: 465,
-        formats: null,
-        hash: 'Group_8_7ac51fc922',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 34.56,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Group_8_7ac51fc922.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2025-06-20T01:44:28.832Z',
-        updatedAt: '2025-06-20T01:47:03.618Z',
-      },
-    },
-  },
-  {
-    id: 1862,
-    title: 'Formester vs Zoho Form ',
-    description: "Zoho Form alternative that's clean, fast, and simple.",
-    description_markdown:
-      "Zoho Form alternative that's clean, fast, and simple.\n\n**[Learn more ->](/zoho-forms-alternative/)**",
-    icon: null,
-    cardImage: {
-      id: 2407,
-      imageAlt: 'formester vs zohoform',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 3558,
-        name: 'formester vs zohoform.svg',
-        alternativeText: 'formester vs zohoform',
-        caption: 'formester vs zohoform',
-        width: 542,
-        height: 465,
-        formats: null,
-        hash: 'Group_1_662bec161c',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 29.88,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Group_1_662bec161c.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2025-06-20T01:44:28.456Z',
-        updatedAt: '2025-06-20T01:46:40.522Z',
-      },
-    },
-  },
-  {
-    id: 1867,
-    title: 'Formester vs Paperform ',
-    description: 'Paperform alternative with better logic and speed.',
-    description_markdown:
-      'Paperform alternative with better logic and speed.\n\n**[Learn more ->](/paperform-alternative/)**',
-    icon: null,
-    cardImage: {
-      id: 2411,
-      imageAlt: 'formester vs paperform',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 3561,
-        name: 'formester vs paperform.svg',
-        alternativeText: 'formester vs paperform',
-        caption: 'formester vs paperform',
-        width: 542,
-        height: 465,
-        formats: null,
-        hash: 'Group_2_00b4e4206f',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 39.13,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Group_2_00b4e4206f.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2025-06-20T01:44:28.620Z',
-        updatedAt: '2025-06-20T01:46:30.472Z',
-      },
-    },
-  },
-  {
-    id: 1865,
-    title: 'Formester vs Formstack ',
-    description: 'Formstack alternative without all the extra stuff.',
-    description_markdown:
-      'Formstack alternative without all the extra stuff.\n\n**[Learn more ->](/formstack-alternative/)**',
-    icon: null,
-    cardImage: {
-      id: 2412,
-      imageAlt: 'formester vs formstack',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 3564,
-        name: 'formester vs formstack.svg',
-        alternativeText: 'formester vs formstack',
-        caption: 'formester vs formstack',
-        width: 504,
-        height: 465,
-        formats: null,
-        hash: 'Group_6_33827dc4da',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 42.93,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Group_6_33827dc4da.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2025-06-20T01:44:28.960Z',
-        updatedAt: '2025-06-20T01:46:20.807Z',
-      },
-    },
-  },
+const switchCards = alternativePages.map((page) => ({
+  title: page.tool,
+  body: page.summary,
+  link: page.path,
+  linkText: `Formester vs ${page.tool}`,
+}))
+
+const headToHeadTitle = [
+  { text: 'Comparing two', highlight: false },
+  { text: 'other tools?', highlight: true },
 ]
-const c3_heading = [
-  {
-    id: 1403,
-    text: 'Testimonials',
-    highlight: false,
-    color: null,
-    bold: null,
-  },
+const headToHeadCards = headToHeadPages.map((page) => ({
+  title: page.title,
+  body: page.summary,
+  link: page.path,
+  linkText: 'Read the comparison',
+}))
+
+const guidesTitle = [
+  { text: 'More ways to', highlight: false },
+  { text: 'compare', highlight: true },
 ]
-const c3_testimonials = [
+const TAG_COLORS = { Tool: 'green', Guide: 'blue', Blog: 'violet' }
+const guideCards = comparisonGuides.map((page) => ({
+  tag: page.tag,
+  tagColor: TAG_COLORS[page.tag],
+  title: page.title,
+  body: page.summary,
+  link: page.path,
+  linkText: page.tag === 'Tool' ? 'Open the tool' : 'Read it',
+}))
+
+const testimonialTitle = [
+  { text: 'What Formester', highlight: false },
+  { text: 'users say', highlight: true },
+]
+
+// The visible FAQ and the FAQPage JSON-LD both read from this list, so they always match.
+const faqTitle = 'Questions about comparing form builders'
+const faqList = [
   {
-    id: 5,
-    name: 'Deanna Bugalski',
-    position: 'Founder/CEO',
-    organization: 'Suggesterfy',
-    comment:
-      'I was searching for a long time for a product I could use to send newsletters and surveys to my database. I tried so many different types of software and I found many of them difficult to use and slow to learn how to operate. But Formester was super easy to set up, and the usability is seamless! I highly recommend!',
-    createdAt: '2024-06-18T03:52:39.354Z',
-    updatedAt: '2025-01-22T02:57:47.756Z',
-    publishedAt: '2024-06-18T03:52:43.800Z',
-    companyLogo: {
-      id: 226,
-      imageAlt: 'suggesterfy-logo',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1683,
-        name: 'suggesterfy_logo.webp',
-        alternativeText: 'suggesterfy-logo',
-        caption: 'suggesterfy-logo',
-        width: 100,
-        height: 50,
-        formats: null,
-        hash: 'suggesterfy_logo_d1d7f996b9',
-        ext: '.webp',
-        mime: 'image/webp',
-        size: 1.91,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/suggesterfy_logo_d1d7f996b9.webp',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-08-01T14:38:23.921Z',
-        updatedAt: '2024-12-01T07:49:52.459Z',
-      },
-    },
+    id: 1,
+    header: 'How do I choose the right form builder?',
+    body: 'Start with what has to happen after someone submits the form. Do you need to take a payment, collect files, get a manager to approve it, or send a filled PDF? Do people fill it in without internet? Write down those must-haves, then compare two or three tools on just those. The form builder comparison tool puts up to four tools side by side.',
   },
   {
     id: 2,
-    name: 'Jilson',
-    position: 'Organiser',
-    organization: 'Vue Conference',
-    comment:
-      'Formester is really easy to use and an exceptional alternative for Typeform. We use it for call for papers, lead registrations, feedback and surveys and it cannot be simpler.',
-    createdAt: '2024-06-18T03:48:46.610Z',
-    updatedAt: '2025-01-22T02:57:08.760Z',
-    publishedAt: '2024-06-18T03:48:50.595Z',
-    companyLogo: {
-      id: 228,
-      imageAlt: 'photo-of-vue-conference',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1680,
-        name: 'vueconf.webp',
-        alternativeText: 'photo-of-vue-conference',
-        caption: 'photo-of-vue-conference',
-        width: 80,
-        height: 80,
-        formats: null,
-        hash: 'vueconf_1bc3dc0827',
-        ext: '.webp',
-        mime: 'image/webp',
-        size: 1.07,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/vueconf_1bc3dc0827.webp',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-08-01T14:38:23.731Z',
-        updatedAt: '2024-12-01T07:47:11.024Z',
-      },
-    },
-  },
-]
-const c4_ctaValue = {
-  id: 67,
-  description: 'Get access to advanced AI, unlimited forms & more. See pricing for more details.',
-  type: 'default',
-  createdAt: '2024-11-04T07:07:43.916Z',
-  updatedAt: '2025-06-12T18:47:31.840Z',
-  publishedAt: '2024-11-04T07:08:18.018Z',
-  locale: 'en',
-  title: [
-    {
-      id: 393,
-      text: 'Ready to build your perfect form?',
-      highlight: false,
-      color: null,
-      bold: null,
-    },
-  ],
-  buttons: [
-    {
-      id: 338,
-      link: 'https://app.formester.com/users/sign_up',
-      text: 'Get Started–It’s Free!',
-      type: 'Primary',
-      showArrow: null,
-    },
-  ],
-  localizations: [],
-}
-const c5_title = [
-  {
-    id: 1404,
-    text: 'Frequently Asked Questions',
-    highlight: false,
-    color: null,
-    bold: null,
-  },
-]
-const c5_faqList = [
-  {
-    id: 1077,
-    header: 'Is Formester a good Typeform alternative?',
-    body: 'Yes. You get all the modern features of Typeform—like logic jumps and clean layouts—without the price or learning curve.',
-    body_markdown:
-      'Yes. You get all the modern features of Typeform—like logic jumps and clean layouts—without the price or learning curve.',
-    list: [],
+    header: 'What are the best Formester alternatives?',
+    body: 'It depends on the job. Typeform is a good pick for one-question-at-a-time forms with a polished look. Jotform has the largest template library. Google Forms is free and fine for simple surveys inside Google Workspace. Tally has a generous free plan and a doc-style editor. Each one has its own comparison page above.',
   },
   {
-    id: 1078,
-    header: 'What makes Formester a better formbuilder?',
-    body: 'It’s faster to use, easier to set up, and gives you full control without technical skills.',
-    body_markdown: 'It’s faster to use, easier to set up, and gives you full control without technical skills.',
-    list: [],
+    id: 3,
+    header: 'Can I import my forms from another form builder?',
+    body: 'Yes. In Formester, click Create New Form, then Import Form. You can import from Typeform by pasting the form link, from Google Forms by connecting your Google account, from Jotform with your Jotform API key, and from Formstack with a Formstack personal access token. For other tools, describe the form to the AI form generator or upload a PDF version and convert it into a form.',
   },
   {
-    id: 1079,
-    header: 'Can I import forms from other platforms?',
-    body: 'Yes. You can recreate forms easily, and our team can help with onboarding if needed.',
-    body_markdown: 'Yes. You can recreate forms easily, and our team can help with onboarding if needed.',
-    list: [],
+    id: 4,
+    header: 'Which form builder is cheapest for my use case?',
+    body: 'Prices change often, so check each vendor before you decide. Compare plans on the limits you will actually hit: monthly responses, team members, and the features you need, like payments or PDF documents. A cheap plan that caps responses can cost more later. Formester plans are on the pricing page, and the comparison tool shows other tools plan by plan.',
   },
   {
-    id: 1076,
-    header: 'Is Formester good for teams?',
-    body: 'Absolutely. You can collaborate, manage access, and build forms together without confusion.',
-    body_markdown: 'Absolutely. You can collaborate, manage access, and build forms together without confusion.',
-    list: [],
-  },
-  {
-    id: 1080,
-    header: 'Do I need to know how to code?',
-    body: 'No. Everything is drag and drop. Build powerful forms without touching a single line of code.',
-    body_markdown: 'No. Everything is drag and drop. Build powerful forms without touching a single line of code.',
-    list: [],
+    id: 5,
+    header: 'Is there a free plan to try Formester?',
+    body: 'Yes. You can sign up and build forms for free, with no credit card. The pricing page lists what each plan includes.',
   },
 ]
 
+const ctaButtons = [
+  { link: SIGN_UP_URL, text: 'Start free', type: 'Primary', showArrow: true },
+  { link: '/pricing/', text: 'See pricing', type: 'White', showArrow: false },
+]
+
 useHead({
-  title: 'Formester - Better Alternative to Other Form Builders',
-  link: [
-    {
-      hid: 'canonical',
-      rel: 'canonical',
-      href: 'https://formester.com/vs/',
-    },
-  ],
+  title: META_TITLE,
+  link: [{ hid: 'canonical', rel: 'canonical', href: PAGE_URL }],
   meta: [
-    {
-      property: 'article:modified_time',
-      content: '2026-01-28T04:35:54.344Z',
-    },
-    {
-      hid: 'description',
-      name: 'description',
-      content:
-        'Create modern, responsive forms without the clutter. Build faster, connect with your tools, and grow without limits using a smarter form builder.',
-    },
-    {
-      hid: 'og:site_name',
-      name: 'og:site_name',
-      content: 'Formester - Better Alternative to Other Form Builders',
-    },
-    {
-      hid: 'og:type',
-      property: 'og:type',
-      content: 'website',
-    },
-    {
-      hid: 'og:url',
-      property: 'og:url',
-      content: 'https://formester.com/vs/ /',
-    },
-    {
-      hid: 'og:title',
-      property: 'og:title',
-      content: 'Formester - Better Alternative to Other Form Builders',
-    },
-    {
-      hid: 'og:description',
-      property: 'og:description',
-      content:
-        'Create modern, responsive forms without the clutter. Build faster, connect with your tools, and grow without limits using a smarter form builder.',
-    },
-    {
-      hid: 'og:image',
-      property: 'og:image',
-      content: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png',
-    },
-    {
-      hid: 'og:image:alt',
-      name: 'og:image:alt',
-      content: 'Formester Logo',
-    },
-    {
-      hid: 'twitter:url',
-      name: 'twitter:url',
-      content: 'https://formester.com/vs/ /',
-    },
-    {
-      name: 'twitter:site',
-      content: '@_formester_',
-    },
-    {
-      hid: 'twitter:title',
-      name: 'twitter:title',
-      content: 'Formester - Better Alternative to Other Form Builders',
-    },
-    {
-      hid: 'twitter:description',
-      name: 'twitter:description',
-      content:
-        'Create modern, responsive forms without the clutter. Build faster, connect with your tools, and grow without limits using a smarter form builder.',
-    },
-    {
-      hid: 'twitter:image',
-      name: 'twitter:image',
-      content: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png',
-    },
-    {
-      hid: 'twitter:image:alt',
-      name: 'twitter:image:alt',
-      content: 'Formester Logo',
-    },
-    {
-      hid: 'twitter:card',
-      name: 'twitter:card',
-      content: 'summary_large_image',
-    },
-    {
-      hid: 'apple-mobile-web-app-title',
-      name: 'apple-mobile-web-app-title',
-      content: 'Formester',
-    },
-    {
-      hid: 'image',
-      name: 'image',
-      property: 'og:image',
-      content: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png',
-    },
+    { hid: 'description', name: 'description', content: META_DESCRIPTION },
+    { hid: 'og:site_name', name: 'og:site_name', content: 'Formester' },
+    { hid: 'og:type', property: 'og:type', content: 'website' },
+    { hid: 'og:url', property: 'og:url', content: PAGE_URL },
+    { hid: 'og:title', property: 'og:title', content: META_TITLE },
+    { hid: 'og:description', property: 'og:description', content: META_DESCRIPTION },
+    { hid: 'og:image', property: 'og:image', content: META_IMAGE },
+    { hid: 'og:image:alt', name: 'og:image:alt', content: 'Formester Logo' },
+    { hid: 'twitter:url', name: 'twitter:url', content: PAGE_URL },
+    { name: 'twitter:site', content: '@_formester_' },
+    { hid: 'twitter:title', name: 'twitter:title', content: META_TITLE },
+    { hid: 'twitter:description', name: 'twitter:description', content: META_DESCRIPTION },
+    { hid: 'twitter:image', name: 'twitter:image', content: META_IMAGE },
+    { hid: 'twitter:image:alt', name: 'twitter:image:alt', content: 'Formester Logo' },
+    { hid: 'twitter:card', name: 'twitter:card', content: 'summary_large_image' },
+    { hid: 'apple-mobile-web-app-title', name: 'apple-mobile-web-app-title', content: 'Formester' },
     {
       hid: 'keywords',
       name: 'keywords',
-      content: [
-        'form builder',
-        'typeform alternative',
-        'jotform alternative',
-        'formstack alternative',
-        'paperform alternative',
-        'formsapp alternative',
-      ],
+      content: ['compare form builders', 'form builder comparison', 'formester alternatives', 'formester vs'],
     },
   ],
 })
+
+useJsonld([
+  {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@id': `${PAGE_URL}#webpage`,
+        '@type': 'CollectionPage',
+        url: PAGE_URL,
+        name: META_TITLE,
+        description: META_DESCRIPTION,
+        inLanguage: 'en-US',
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        breadcrumb: { '@id': `${PAGE_URL}#breadcrumb` },
+        mainEntity: { '@id': `${PAGE_URL}#comparisons` },
+      },
+      {
+        '@id': `${PAGE_URL}#comparisons`,
+        '@type': 'ItemList',
+        name: 'Form builder comparisons',
+        numberOfItems: allComparisonPages.length,
+        itemListElement: allComparisonPages.map((page, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: page.title,
+          url: `${SITE_URL}${page.path}`,
+        })),
+      },
+      {
+        '@id': `${PAGE_URL}#breadcrumb`,
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: 'Comparisons', item: PAGE_URL },
+        ],
+      },
+      {
+        '@id': `${PAGE_URL}#faq`,
+        '@type': 'FAQPage',
+        mainEntity: faqList.map((faq) => ({
+          '@type': 'Question',
+          name: faq.header,
+          acceptedAnswer: { '@type': 'Answer', text: faq.body },
+        })),
+      },
+    ],
+  },
+])
 </script>
+
+<style scoped>
+.vsh-glance {
+  padding: var(--space-16) var(--space-6);
+}
+
+.vsh-glance__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.vsh-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.vsh-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  font-size: var(--fs-sm);
+  line-height: 1.55;
+}
+
+.vsh-table th,
+.vsh-table td {
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--gray-200);
+  text-align: left;
+  vertical-align: top;
+}
+
+.vsh-table thead th {
+  font-weight: var(--fw-semibold);
+  color: var(--fg-2);
+  background: var(--gray-25, #fcfcfd);
+}
+
+.vsh-table tbody th {
+  font-weight: var(--fw-semibold);
+  color: var(--fg-1);
+  white-space: nowrap;
+}
+
+.vsh-table td {
+  color: var(--fg-2);
+}
+
+.vsh-table tbody tr:last-child th,
+.vsh-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.vsh-us th,
+.vsh-us td {
+  background: var(--violet-50);
+}
+
+.vsh-us th {
+  color: var(--violet-600);
+}
+
+.vsh-table__link {
+  white-space: nowrap;
+}
+
+.vsh-table__link a,
+.vsh-glance__note a {
+  font-weight: var(--fw-semibold);
+  color: var(--violet-600);
+  text-decoration: none;
+}
+
+.vsh-table__link a:hover,
+.vsh-glance__note a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vsh-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.vsh-glance__note {
+  margin: var(--space-5) 0 0;
+  font-size: var(--fs-sm);
+  color: var(--fg-2);
+  text-align: center;
+}
+
+/* Stack each tool into a card on small screens instead of a wide scrolling table. */
+@media (max-width: 760px) {
+  .vsh-table,
+  .vsh-table tbody,
+  .vsh-table tr,
+  .vsh-table th,
+  .vsh-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .vsh-table thead {
+    display: none;
+  }
+
+  .vsh-table tr {
+    border-bottom: 1px solid var(--gray-200);
+  }
+
+  .vsh-table tbody tr:last-child {
+    border-bottom: none;
+  }
+
+  .vsh-table th,
+  .vsh-table td {
+    border-bottom: none;
+    padding: var(--space-2) var(--space-4);
+  }
+
+  .vsh-table tbody th {
+    padding-top: var(--space-4);
+    font-size: var(--fs-md);
+  }
+
+  .vsh-table td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-semibold);
+    color: var(--fg-muted);
+    margin-bottom: 2px;
+  }
+
+  .vsh-table__link {
+    padding-bottom: var(--space-4) !important;
+  }
+}
+</style>
