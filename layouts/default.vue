@@ -4,6 +4,7 @@
     <main class="main-content">
       <NuxtPage />
     </main>
+    <MoreComparisons />
     <V2Footer />
     <CookieConsent />
   </div>
@@ -12,9 +13,10 @@
 <script>
 import Navbar from '../components/v2/nav/Navbar.vue'
 import CookieConsent from '../components/CookieConsent.vue'
+import MoreComparisons from '../components/competitors/MoreComparisons.vue'
 
 export default {
-  components: { Navbar, CookieConsent },
+  components: { Navbar, CookieConsent, MoreComparisons },
   mounted() {
     this.trackReferrer()
   },

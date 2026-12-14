@@ -179,8 +179,8 @@
                 </NuxtLink>
               </li>
               <li class="mt-2">
-                <NuxtLink to="/wp-forms-alternative/" class="footer__link">
-                  Formester vs WPForms
+                <NuxtLink to="/blog/wpforms-alternatives/" class="footer__link">
+                  WPForms Alternatives
                 </NuxtLink>
               </li>
               <li class="mt-2">

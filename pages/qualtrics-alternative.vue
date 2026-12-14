@@ -2002,8 +2002,8 @@ useJsonld([
             position: 1,
           },
           {
-            item: 'https://formester.com/alternatives/',
-            name: 'Alternatives',
+            item: 'https://formester.com/vs/',
+            name: 'Comparisons',
             '@type': 'ListItem',
             position: 2,
           },
