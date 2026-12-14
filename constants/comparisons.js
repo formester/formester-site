@@ -66,7 +66,7 @@ export const alternativePages = [
   {
     path: '/contact-form-7-alternative/',
     tool: 'Contact Form 7',
-    summary: 'Stores every submission and adds logic and spam protection without extra WordPress plugins.',
+    summary: 'Stores every submission and adds conditional logic without extra WordPress plugins.',
   },
   {
     path: '/123formbuilder-alternative/',
@@ -95,7 +95,7 @@ export const headToHeadPages = [
   {
     path: '/jotform-vs-typeform/',
     title: 'Jotform vs Typeform',
-    summary: 'What each one really costs once you count responses, plus features and templates.',
+    summary: 'What each one costs once you count responses, plus features and templates.',
   },
   {
     path: '/typeform-vs-google-forms/',

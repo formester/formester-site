@@ -128,7 +128,7 @@ const heroTitle = [
   { id: 2, text: 'Formester vs the alternatives', highlight: true },
 ]
 const heroDescription =
-  'Every form builder says it is the best one. This page shows what Formester and the most popular alternatives are each good at, with a full comparison for every tool.'
+  'See what Formester and the most popular alternatives are each good at, then open the full comparison for the tool you use today.'
 const heroButtons = [
   { id: 1, link: '#switching-from', text: 'Find your current tool', type: 'Primary', showArrow: false },
   { id: 2, link: SIGN_UP_URL, text: 'Start free', type: 'Secondary', showArrow: true },
@@ -236,7 +236,7 @@ const faqList = [
   {
     id: 1,
     header: 'How do I choose the right form builder?',
-    body: 'Start with what has to happen after someone submits the form. Do you need to take a payment, collect files, get a manager to approve it, or send a filled PDF? Do people fill it in without internet? Write down those must-haves, then compare two or three tools on just those. The comparison tool on this page puts up to four tools side by side.',
+    body: 'Start with what has to happen after someone submits the form. Do you need to take a payment, collect files, get a manager to approve it, or send a filled PDF? Do people fill it in without internet? Write down those must-haves, then compare two or three tools on just those. The form builder comparison tool puts up to four tools side by side.',
   },
   {
     id: 2,
@@ -246,7 +246,7 @@ const faqList = [
   {
     id: 3,
     header: 'Can I import my forms from another form builder?',
-    body: 'Yes. In Formester, click Create new, then Import Form. You can import from Typeform by pasting the form link, from Google Forms by connecting your Google account, from Jotform with your Jotform API key, and from Formstack with a Formstack personal access token. For other tools, describe the form to the AI form generator or upload a PDF version and convert it into a form.',
+    body: 'Yes. In Formester, click Create New Form, then Import Form. You can import from Typeform by pasting the form link, from Google Forms by connecting your Google account, from Jotform with your Jotform API key, and from Formstack with a Formstack personal access token. For other tools, describe the form to the AI form generator or upload a PDF version and convert it into a form.',
   },
   {
     id: 4,

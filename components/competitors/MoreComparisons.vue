@@ -33,14 +33,16 @@ const route = useRoute()
 // Only renders on routes listed in constants/comparisons.js.
 const current = computed(() => findComparisonPage(route.path))
 
-// A few sibling comparisons (excluding blog posts and the current page), so readers
-// can hop between comparisons without going back to the hub.
-const related = computed(() =>
-  allComparisonPages
-    .filter((page) => !page.path.startsWith('/blog/') && page.path !== current.value?.path)
-    .filter((page) => (current.value?.tool ? page.tool : !page.tool))
-    .slice(0, RELATED_COUNT),
-)
+// The next few comparisons of the same kind (wrapping round the list), so every page,
+// not just the popular ones, gets sibling links. Blog posts are left out.
+const related = computed(() => {
+  const siblings = allComparisonPages.filter(
+    (page) => !page.path.startsWith('/blog/') && Boolean(page.tool) === Boolean(current.value?.tool),
+  )
+  const start = siblings.findIndex((page) => page.path === current.value?.path)
+  const count = Math.min(RELATED_COUNT, siblings.length - 1)
+  return Array.from({ length: count }, (_, i) => siblings[(start + 1 + i) % siblings.length])
+})
 </script>
 
 <style scoped>
