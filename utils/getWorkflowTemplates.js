@@ -44,7 +44,20 @@ async function fetchWorkflowTemplatesAndCategories(appUrl) {
     templates: templates.map((template) => withCategories(pick(template, CARD_FIELDS), categoriesBySlug)),
     categories: sortedCategories,
     pagesBySlug,
+    workflowsByFormSlug: workflowsByFormSlug(pagesBySlug),
   }
+}
+
+// Each form template's workflow, built once per build so every form page is a single lookup.
+// A form two workflows use keeps the first one listed.
+function workflowsByFormSlug(pagesBySlug) {
+  const workflows = new Map()
+  for (const { slug, name, graph, formTemplate } of pagesBySlug.values()) {
+    if (formTemplate && !workflows.has(formTemplate.slug)) {
+      workflows.set(formTemplate.slug, { slug, name, graph, formTemplate })
+    }
+  }
+  return workflows
 }
 
 function pick(object, keys) {
@@ -106,16 +119,11 @@ export async function getWorkflowTemplate(slug, appUrl = APP_URL) {
  * The workflow template that comes with a form template, for the form template page's Workflow tab.
  * @param {string} formSlug the form template's slug, e.g. "timesheet-approval-form"
  * @param {string} [appUrl] the runtime config's `appUrl`, e.g. "http://localhost:5000"
- * @returns {Promise<?Object>} e.g. {slug: "timesheet-approval", name: "Timesheet approval", graph: {nodes, edges}, formTemplate: {slug, name, surveyUrl}}; null when no workflow uses the form
+ * @returns {Promise<?Object>} only what the preview and its link need, e.g. {slug: "timesheet-approval", name: "Timesheet approval", graph: {nodes, edges}, formTemplate: {slug, name, surveyUrl}}; null when no workflow uses the form
  */
 export async function getWorkflowTemplateForForm(formSlug, appUrl = APP_URL) {
-  const { pagesBySlug } = await loadWorkflowTemplates(appUrl)
-  const template = [...pagesBySlug.values()].find((page) => page.formTemplate?.slug === formSlug)
-  if (!template) return null
-
-  // Only what the preview needs, so the form page's payload stays small.
-  const { slug, name, graph, formTemplate } = template
-  return { slug, name, graph, formTemplate }
+  const { workflowsByFormSlug } = await loadWorkflowTemplates(appUrl)
+  return workflowsByFormSlug.get(formSlug) ?? null
 }
 
 async function fetchWorkflowTemplatePage(slug, appUrl) {
