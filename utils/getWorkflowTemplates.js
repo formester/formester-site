@@ -102,6 +102,22 @@ export async function getWorkflowTemplate(slug, appUrl = APP_URL) {
   }
 }
 
+/**
+ * The workflow template that comes with a form template, for the form template page's Workflow tab.
+ * @param {string} formSlug the form template's slug, e.g. "timesheet-approval-form"
+ * @param {string} [appUrl] the runtime config's `appUrl`, e.g. "http://localhost:5000"
+ * @returns {Promise<?Object>} e.g. {slug: "timesheet-approval", name: "Timesheet approval", graph: {nodes, edges}, formTemplate: {slug, name, surveyUrl}}; null when no workflow uses the form
+ */
+export async function getWorkflowTemplateForForm(formSlug, appUrl = APP_URL) {
+  const { pagesBySlug } = await loadWorkflowTemplates(appUrl)
+  const template = [...pagesBySlug.values()].find((page) => page.formTemplate?.slug === formSlug)
+  if (!template) return null
+
+  // Only what the preview needs, so the form page's payload stays small.
+  const { slug, name, graph, formTemplate } = template
+  return { slug, name, graph, formTemplate }
+}
+
 async function fetchWorkflowTemplatePage(slug, appUrl) {
   const { data } = await fetchWithRetry(`${appUrl}/workflow_templates/${encodeURIComponent(slug)}.json`)
   return data
