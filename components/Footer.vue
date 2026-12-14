@@ -139,6 +139,11 @@
                 </NuxtLink>
               </li>
               <li class="mt-2">
+                <NuxtLink to="/google-forms-alternative/" class="footer__link">
+                  Formester vs Google Forms
+                </NuxtLink>
+              </li>
+              <li class="mt-2">
                 <NuxtLink to="/typeform-alternative/" class="footer__link">
                   Formester vs Typeform
                 </NuxtLink>
