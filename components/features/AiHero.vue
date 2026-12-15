@@ -100,6 +100,7 @@
                 :text="chip.text"
                 hint="Click to use this prompt"
                 size="lg"
+                :delay="500"
                 class="ai-example"
               >
                 <FButton

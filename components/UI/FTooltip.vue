@@ -28,6 +28,8 @@ const props = defineProps({
   hint: { type: String, default: null },
   // sm: short centred text. lg: wider, left-aligned, for a sentence or two.
   size: { type: String, default: 'sm' },
+  // Milliseconds to wait before showing, so passing the mouse over doesn't flash it, e.g. 500.
+  delay: { type: Number, default: 0 },
 })
 
 const GAP = 6
@@ -46,16 +48,26 @@ const isCutOff = () => {
 // Phones fire a fake mouseenter on tap, which would leave the tooltip stuck open.
 const isTouchScreen = () => window.matchMedia('(hover: none)').matches
 
+let showTimer = null
+
 const show = () => {
   if (isTouchScreen()) return
   if (props.whenCutOff && !isCutOff()) return
 
+  showTimer = setTimeout(open, props.delay)
+}
+
+// Measures on open, not on hover, in case the page scrolled during the delay.
+const open = () => {
   position.value = positionAbove(trigger.value.getBoundingClientRect())
 }
 
 const hide = () => {
+  clearTimeout(showTimer)
   position.value = null
 }
+
+onBeforeUnmount(() => clearTimeout(showTimer))
 
 function positionAbove(rect) {
   const center = rect.left + rect.width / 2
