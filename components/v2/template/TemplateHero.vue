@@ -4,20 +4,14 @@
 
       <div class="tmpl-detail__preview-col">
         <slot name="preview">
-          <!-- A form a workflow template uses shows the workflow too, opening on the form. -->
-          <WorkflowTemplatePreview
-            v-if="workflow"
-            ref="workflowPreviewRef"
-            v-model:tab="workflowTab"
-            :graph="workflow.graph"
-            :form="workflow.formTemplate"
-            form-first
-          />
-          <TemplatePreviewPanel
-            v-else
-            ref="previewPanelRef"
+          <!-- Opens on the form; the PDF and the workflow that uses the form follow when there are any. -->
+          <TemplatePreview
+            ref="previewRef"
+            v-model:tab="previewTab"
+            :form="previewForm"
             :pdf-data="pdfData"
-            :survey-url="template.surveyUrl"
+            :graph="workflow?.graph"
+            :tab-order="FORM_PAGE_TAB_ORDER"
           />
         </slot>
       </div>
@@ -88,7 +82,7 @@
             </FButton>
             <FButton size="lg" variant="violet-text" class="tmpl-detail__cta-full" @click="openPreviewModal">
               <IconEye :size="15" />
-              {{ previewButtonLabel }}
+              {{ PREVIEW_BUTTON_LABELS[previewTab] }}
             </FButton>
           </slot>
         </div>
@@ -101,8 +95,7 @@
 <script setup>
 import { ref, computed } from 'vue'
 import FButton              from '@/components/UI/FButton.vue'
-import TemplatePreviewPanel from './TemplatePreviewPanel.vue'
-import WorkflowTemplatePreview from '@/components/workflow-template/WorkflowTemplatePreview.vue'
+import TemplatePreview, { PREVIEW_BUTTON_LABELS } from '@/components/v2/template/TemplatePreview.vue'
 import IconDocument     from '@/components/icons/Document.vue'
 import IconListLines    from '@/components/icons/ListLines.vue'
 import IconLayout       from '@/components/icons/Layout.vue'
@@ -134,12 +127,12 @@ const isDescLong = computed(
   () => (props.template.description?.length ?? 0) > props.descriptionLines * CHARS_PER_LINE
 )
 
-const previewPanelRef = useTemplateRef('previewPanelRef')
-const workflowPreviewRef = useTemplateRef('workflowPreviewRef')
-// The open tab of the workflow preview, "form" or "workflow"; the preview button is named after it.
-const workflowTab = ref('form')
-const PREVIEW_BUTTON_LABELS = { form: 'Preview full form', workflow: 'Preview the workflow' }
-const previewButtonLabel = computed(() => PREVIEW_BUTTON_LABELS[props.workflow ? workflowTab.value : 'form'])
+const FORM_PAGE_TAB_ORDER = ['form', 'pdf', 'workflow']
+
+const previewRef = useTemplateRef('previewRef')
+// The open preview tab, "form", "pdf" or "workflow"; the preview button is named after it.
+const previewTab = ref('form')
+const previewForm = computed(() => ({ name: props.template.name, surveyUrl: props.template.surveyUrl }))
 
 const hasAnyMeta = computed(() =>
   !!(props.template.category?.name || props.template.fieldCount || props.template.sectionCount || props.template.estimatedSeconds)
@@ -162,11 +155,7 @@ function redirectTo() {
 }
 
 function openPreviewModal() {
-  if (props.workflow) {
-    workflowPreviewRef.value?.openPreview()
-  } else {
-    previewPanelRef.value?.openModal()
-  }
+  previewRef.value?.openPreview()
 }
 </script>
 

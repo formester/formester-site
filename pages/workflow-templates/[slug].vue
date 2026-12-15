@@ -9,7 +9,7 @@
         clear-navbar
       >
         <template #preview>
-          <WorkflowTemplatePreview
+          <TemplatePreview
             ref="previewRef"
             v-model:tab="previewTab"
             :graph="template.graph"
@@ -44,9 +44,9 @@ import FaqSection from '@/components/v2/FaqSection.vue'
 import TemplateDetail from '@/components/v2/template/TemplateDetail.vue'
 import TemplateHero from '@/components/v2/template/TemplateHero.vue'
 import TemplateOverviewPanel from '@/components/v2/template/TemplateOverviewPanel.vue'
+import TemplatePreview, { PREVIEW_BUTTON_LABELS } from '@/components/v2/template/TemplatePreview.vue'
 import WorkflowCategoryTags from '@/components/workflow-template/WorkflowCategoryTags.vue'
 import WorkflowRelatedTemplates from '@/components/workflow-template/WorkflowRelatedTemplates.vue'
-import WorkflowTemplatePreview from '@/components/workflow-template/WorkflowTemplatePreview.vue'
 import { useWorkflowTemplateSeo } from '@/composables/useWorkflowTemplateListSeo'
 import {
   WORKFLOW_TEMPLATES_PATH,
@@ -70,9 +70,6 @@ if (error.value) {
     fatal: true,
   })
 }
-
-// The hero's second button opens the preview tab being looked at, full screen.
-const PREVIEW_BUTTON_LABELS = { workflow: 'Preview the workflow', form: 'Preview the form' }
 
 const previewRef = useTemplateRef('previewRef')
 const previewTab = ref('workflow')
