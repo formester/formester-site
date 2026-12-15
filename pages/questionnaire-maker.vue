@@ -939,8 +939,9 @@ const c4_itemList = [
   {
     id: 9005,
     title: 'Integrations',
+    title_url: '/integrations/',
     description: 'Send answers to one Google Sheet, and to Slack, Notion, Mailchimp or Zapier.',
-    description_markdown: '',
+    description_markdown: 'Send answers to one Google Sheet, and to [Slack](/integrations/slack/), [Notion](/integrations/notion/), Mailchimp or Zapier.',
   },
   {
     id: 9006,
