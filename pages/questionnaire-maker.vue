@@ -1628,15 +1628,19 @@ useJsonld([
 .fmstr-cmp-question-types__sub a,
 .fmstr-cmp-who-builds-questionnaires__desc a,
 .fmstr-cmp-qm-privacy__text p a {
-  color: var(--violet-500);
+  color: inherit;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
 .fmstr-cmp-question-types__sub a:hover,
-.fmstr-cmp-who-builds-questionnaires__desc a:hover,
+.fmstr-cmp-who-builds-questionnaires__desc a:hover {
+  color: var(--violet-500);
+}
+
+/* The privacy card is dark, so its link hovers to a light violet. */
 .fmstr-cmp-qm-privacy__text p a:hover {
-  color: var(--violet-600);
+  color: var(--violet-300);
 }
 
 

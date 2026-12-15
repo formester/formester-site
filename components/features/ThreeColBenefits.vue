@@ -146,13 +146,13 @@ export default {
 }
 
 .benefits-v2__title-link {
-  color: var(--violet-500);
+  color: inherit;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
 .benefits-v2__title-link:hover {
-  color: var(--violet-600);
+  color: var(--violet-500);
 }
 
 .benefits-v2__body {
