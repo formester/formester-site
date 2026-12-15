@@ -152,14 +152,17 @@
         <div v-else key="result" class="canvas-result">
           <!-- Toolbar -->
           <div class="result-toolbar">
-            <button class="toolbar-back" @click="reset">
+            <FButton variant="secondary" size="sm" class="toolbar-back" @click="reset">
               <LucideIcon name="arrow-left" :size="14" :stroke-width="2.5" />
               Try another
-            </button>
+            </FButton>
             <span class="toolbar-title">{{ generatedTitle }}</span>
             <div class="toolbar-actions">
               <span class="toolbar-save-note">No account yet? Save your form and keep editing it free.</span>
-              <a :href="editUrl" target="_blank" class="toolbar-cta">Save this form free →</a>
+              <FButton :href="editUrl" target="_blank" size="sm">
+                Save this form free
+                <LucideIcon name="arrow-right" :size="14" />
+              </FButton>
             </div>
           </div>
 
@@ -881,28 +884,7 @@ const editUrl = computed(() =>
   border-bottom: 1px solid var(--clr-secondary-gray-stroke);
 }
 
-.toolbar-back {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--clr-text-secondary);
-  background: none;
-  border: 1px solid var(--clr-secondary-gray-stroke);
-  border-radius: 6px;
-  padding: 5px 10px;
-  cursor: pointer;
-  white-space: nowrap;
-  font-family: inherit;
-  transition: color 0.15s, border-color 0.15s;
-  flex-shrink: 0;
-}
-
-.toolbar-back:hover {
-  color: var(--clr-text-primary);
-  border-color: #98a2b3;
-}
+.toolbar-back { flex-shrink: 0; }
 
 .toolbar-title {
   flex: 1;
@@ -929,23 +911,6 @@ const editUrl = computed(() =>
   line-height: 1.3;
   text-align: right;
 }
-
-.toolbar-cta {
-  display: inline-flex;
-  align-items: center;
-  padding: 6px 14px;
-  background: var(--clr-primary);
-  color: #ffffff;
-  border-radius: 6px;
-  font-size: 12px;
-  font-weight: 600;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: background 0.15s;
-  flex-shrink: 0;
-}
-
-.toolbar-cta:hover { background: var(--clr-primary-hover); color: #ffffff; }
 
 @media (max-width: 640px) {
   .result-toolbar { align-items: flex-start; flex-wrap: wrap; }
