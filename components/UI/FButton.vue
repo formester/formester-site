@@ -158,17 +158,23 @@ export default {
   color: var(--violet-500);
 }
 
-/* Disabled: after the hover rules so hovering changes nothing. */
-.fbt:disabled {
-  cursor: not-allowed;
+/* Disabled: after the hover rules so hovering changes nothing.
+   aria-disabled="true" looks the same but stays hoverable and clickable, e.g. for a tooltip saying why. */
+.fbt:disabled,
+.fbt[aria-disabled="true"] {
   box-shadow: none;
 }
-.fbt--primary:disabled {
+.fbt:disabled {
+  cursor: not-allowed;
+}
+.fbt--primary:disabled,
+.fbt--primary[aria-disabled="true"] {
   background: var(--bg-violet-50);
   border-color: var(--violet-100);
   color: var(--violet-300);
 }
-.fbt:not(.fbt--primary):disabled {
+.fbt:not(.fbt--primary):disabled,
+.fbt:not(.fbt--primary)[aria-disabled="true"] {
   opacity: 0.5;
 }
 </style>
