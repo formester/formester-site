@@ -148,7 +148,9 @@
                   Question types, and when to use each
                 </h2>
                 <p class="fmstr-cmp-question-types__sub">
-                  Pick the question type that matches the data you actually need. Wrong type, wrong analysis.
+                  Pick the type that fits the answer you need. The AI can use all of them: short and long text,
+                  single and multiple choice, picture choice, dropdown, rating scale, star rating, ranking, matrix
+                  grid, number, date, file upload and signature.
                 </p>
               </header>
 
@@ -171,10 +173,9 @@
                       <rect x="15.5" y="13" width="3.5" height="7" rx="0.5"></rect>
                     </svg>
                   </span>
-                  <h3 class="fmstr-cmp-question-types__title">Likert scale</h3>
+                  <h3 class="fmstr-cmp-question-types__title">Rating scale</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use when measuring intensity of an attitude or opinion. Five-point or seven-point. Keep wording
-                    balanced. Don't ask "how strongly do you agree" if you also want neutrals.
+                    Use it to measure how much someone agrees or how satisfied they are. A 5-point scale is easy to answer. Keep the labels balanced, with as many positive points as negative ones.
                   </p>
                 </article>
 
@@ -194,10 +195,9 @@
                       <polyline points="9 12 11 14 15 10"></polyline>
                     </svg>
                   </span>
-                  <h3 class="fmstr-cmp-question-types__title">Multiple choice</h3>
+                  <h3 class="fmstr-cmp-question-types__title">Single and multiple choice</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use for demographic data, factual answers, or pre-defined categories. Easy to analyze, fast to
-                    answer. Limit to 5 to 7 options on mobile. Add "Other" only if you'll read open-ended replies.
+                    Use them for facts and fixed categories, like age group or which features someone uses. They are fast to answer and easy to chart. Keep the list short on phones.
                   </p>
                 </article>
 
@@ -220,10 +220,9 @@
                       <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"></path>
                     </svg>
                   </span>
-                  <h3 class="fmstr-cmp-question-types__title">Open-ended</h3>
+                  <h3 class="fmstr-cmp-question-types__title">Open text</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use when exploring something you don't know yet, or capturing the language respondents use in their
-                    own words. Costs completion rate. Keep to three or fewer per questionnaire.
+                    Use it when you want answers in people's own words, or when you don't know the options yet. Each one takes effort to answer, so use only a few per questionnaire.
                   </p>
                 </article>
 
@@ -252,8 +251,7 @@
                   </span>
                   <h3 class="fmstr-cmp-question-types__title">Ranking</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use when you need a hierarchy of preferences across more than three options. Avoid on mobile
-                    (drag-and-drop is finicky). Use forced-choice pairs if respondents are on phones.
+                    Use it when you need to know what matters most, out of several options. People drag the options into order, so keep the list to about five.
                   </p>
                 </article>
               </div>
@@ -1027,11 +1025,11 @@ const c10_itemList = [
   }
 ]
 const c14_description =
-  'Forty-plus questionnaire templates across research, HR, customer feedback, and academic use. Every one ships with question logic, scoring, and a sensible default field order. You change the words; the structure works.'
+  'Start from one of more than 70 free survey and questionnaire templates, then change the questions to fit.'
 const c14_title = [
   {
     id: 325,
-    text: 'Questionnaire Templates with the Structure already Built',
+    text: 'Free Questionnaire Templates',
     highlight: false,
     color: null,
     bold: null,
@@ -1044,7 +1042,11 @@ const c14_button = {
   type: 'Primary',
   showArrow: null,
 }
-const c14_specificTemplate = []
+const c14_specificTemplate = [
+  { id: 9301, text: 'market-research-survey-701' },
+  { id: 9302, text: 'likert-scale-survey-27591' },
+  { id: 9303, text: 'medical-questionnaire-25366' },
+]
 const c16_heading = [
   {
     id: 323,
