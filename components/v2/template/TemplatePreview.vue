@@ -249,6 +249,13 @@ function toPdfPage(item) {
   background: #28c840;
 }
 
+/* On a phone the window buttons give their room to the tabs. */
+@media (max-width: 480px) {
+  .preview__dots {
+    display: none;
+  }
+}
+
 .preview__devices {
   align-self: center;
   margin-left: auto;
