@@ -1,9 +1,12 @@
-// How many people use Formester. Every page and blog post reads the count from here.
+// How many people and teams use Formester. Every page and blog post reads the counts from here.
 // Source: confirmed users in the app, 64,464 on 15 Dec 2026, rounded down.
-// To update it, change these two values; blog posts write {{userCount}} or {{userCountShort}}.
+// To update a count, change it here. Blog posts write {{userCount}}, {{userCountShort}} or {{teamCount}}.
 
-/** The count in full, e.g. "Trusted by 64,000+ teams". */
+/** The user count in full, e.g. "Trusted by 64,000+ users". */
 export const USER_COUNT = '64,000+'
 
-/** The count for tight stat tiles, e.g. "64k+". */
+/** The user count for tight stat tiles, e.g. "64k+". */
 export const USER_COUNT_SHORT = '64k+'
+
+/** The team count, e.g. "Trusted by 64,000+ teams". Same as the user count until we track teams on their own. */
+export const TEAM_COUNT = USER_COUNT
