@@ -127,6 +127,16 @@
       class="page-component-item"
     />
 
+    <CardGrid
+      eyebrow="Healthcare templates"
+      :description="templatesDescription"
+      columns="3"
+      background="var(--gray-25, #fcfcfd)"
+      :title="templatesTitle"
+      :cards="templateCards"
+      class="page-component-item"
+    />
+
     <ComparisonTable
       eyebrow="What HIPAA adds"
       colUs="Other plans"
@@ -181,6 +191,8 @@ import ChevronDown from '@/components/icons/ChevronDown.vue'
 // Formester HTML form backend endpoint for HIPAA access requests.
 const REQUEST_ACCESS_URL = 'https://app.formester.com/forms/ljbqxsDs1/submissions.json'
 const REQUEST_ACCESS_ANCHOR = '#request-access'
+// Same booking calendar as the Enterprise page.
+const BOOK_DEMO_URL = 'https://calendar.app.google/So3CCei31oYjhoM47'
 
 const orgTypes = [
   'Medical clinic or practice',
@@ -263,7 +275,10 @@ const heroTitle = [
 ]
 const heroDescription =
   'Formester is HIPAA compliant. Build patient intake, consent, and medical history forms, then share them as online forms or embed them as web forms on your site. A signed Business Associate Agreement (BAA) covers every one. HIPAA is on the Enterprise plan.'
-const heroButtons = [{ link: REQUEST_ACCESS_ANCHOR, text: 'Request HIPAA access', type: 'Primary', showArrow: true }]
+const heroButtons = [
+  { id: 1, link: REQUEST_ACCESS_ANCHOR, text: 'Request HIPAA access', type: 'Primary', showArrow: true },
+  { id: 2, link: BOOK_DEMO_URL, text: 'Book a demo', type: 'Secondary', showArrow: false },
+]
 
 const requirementsTitle = [
   { text: 'What makes online forms ', highlight: false, color: '#475467', bold: false },
@@ -307,6 +322,88 @@ const requirementCards = [
     tagColor: 'violet',
     title: 'Control over how long data stays',
     body: 'Set how long submissions are kept and delete them for good when they are no longer needed.',
+  },
+]
+
+const templatesTitle = [
+  { text: 'Start from a ', highlight: false, color: '#475467', bold: false },
+  { text: 'healthcare form template', highlight: true, color: '#475467', bold: false },
+]
+const templatesDescription =
+  'Ready-made patient forms you can copy into your account and edit. Consent and authorization forms collect the patient\'s e-signature. On a HIPAA account, every response is covered by your BAA.'
+const T = (slug) => `/templates/${slug}/`
+const templateCards = [
+  {
+    tag: 'Intake',
+    tagColor: 'violet',
+    title: 'Patient intake form',
+    body: 'Contact details, date of birth, reason for visit, medications, allergies, insurance and an insurance card upload.',
+    link: T('patient-intake-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'HIPAA',
+    tagColor: 'blue',
+    title: 'HIPAA authorization form',
+    body: 'Patients choose who releases and receives their records, which records, the purpose and an end date, then sign.',
+    link: T('hipaa-authorization-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'HIPAA',
+    tagColor: 'blue',
+    title: 'HIPAA acknowledgement form',
+    body: 'Patients confirm they received your Notice of Privacy Practices, name who you may talk to, pick contact methods and sign.',
+    link: T('hipaa-acknowledgement-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Consent',
+    tagColor: 'green',
+    title: 'Informed consent form',
+    body: 'Patients confirm they were told the purpose, benefits, risks and alternatives of a procedure, then sign online.',
+    link: T('informed-consent-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Consent',
+    tagColor: 'green',
+    title: 'Telehealth consent form',
+    body: 'Patients agree to the limits of video and phone visits, their right to an in-person visit and what to do in an emergency.',
+    link: T('telehealth-consent-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'History',
+    tagColor: 'amber',
+    title: 'Medication list form',
+    body: 'Prescription and over-the-counter medicines, supplements, allergies and pharmacy, so the care team has the full picture.',
+    link: T('medication-list-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'History',
+    tagColor: 'amber',
+    title: 'Immunization record form',
+    body: 'Vaccines with dates and doses, a vaccination card upload, and any past reactions.',
+    link: T('immunization-record-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Clinical',
+    tagColor: 'rose',
+    title: 'Nursing head-to-toe assessment',
+    body: 'Vital signs, each body system, skin and mobility, with a summary and the nurse\'s signature.',
+    link: T('nursing-head-to-toe-assessment'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Clinical',
+    tagColor: 'rose',
+    title: 'Against medical advice (AMA) form',
+    body: 'The reason a patient is leaving early and the risks explained, signed by the patient and a witness.',
+    link: T('against-medical-advice-form'),
+    linkText: 'Use this template',
   },
 ]
 
@@ -377,7 +474,7 @@ const faqList = [
   {
     id: 2,
     header: 'How do I get HIPAA on Formester?',
-    body: 'Request HIPAA access on this page or contact us about the Enterprise plan. We sign the BAA with you, then turn on HIPAA for your account. Do not collect PHI until both are done.',
+    body: 'Request HIPAA access on this page, or book a demo and we will walk you through it. We sign the BAA with you, then turn on HIPAA for your account. Do not collect PHI until both are done.',
   },
   {
     id: 3,
@@ -392,7 +489,7 @@ const faqList = [
   {
     id: 5,
     header: 'How much does HIPAA cost?',
-    body: 'HIPAA is part of the Enterprise plan, which is priced for your team. Contact us for a quote.',
+    body: 'HIPAA is part of the Enterprise plan, which is priced for your team. Book a demo or request access for a quote.',
   },
   {
     id: 6,
@@ -445,8 +542,8 @@ const compareCards = [
 ]
 
 const ctaButtons = [
-  { link: REQUEST_ACCESS_ANCHOR, text: 'Request HIPAA access', type: 'Primary', showArrow: true },
-  { link: '/security/', text: 'See our security practices', type: 'White', showArrow: false },
+  { id: 1, link: REQUEST_ACCESS_ANCHOR, text: 'Request HIPAA access', type: 'Primary', showArrow: true },
+  { id: 2, link: BOOK_DEMO_URL, text: 'Book a demo', type: 'White', showArrow: false },
 ]
 
 useHead({
@@ -468,6 +565,38 @@ useHead({
 })
 
 useJsonld([
+  {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'Formester HIPAA Compliant Form Builder',
+    applicationCategory: 'BusinessApplication',
+    applicationSubCategory: 'HIPAA compliant online forms',
+    operatingSystem: 'Web',
+    url: PAGE_URL,
+    image: 'https://formester.com/formester-logo-meta-image.png',
+    description: META_DESCRIPTION,
+    featureList: [
+      'Signed Business Associate Agreement (BAA)',
+      'Encryption in transit (TLS) and at rest',
+      'Audit log of who viewed, edited, exported, or deleted submissions',
+      'Role-based access and two-factor sign-in',
+      'E-signatures on consent and authorization forms',
+      'Healthcare form templates',
+    ],
+    offers: {
+      '@type': 'Offer',
+      name: 'Enterprise',
+      description: 'HIPAA compliance with a signed BAA. Priced for your team.',
+      url: PAGE_URL,
+      availability: 'https://schema.org/InStock',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Formester',
+      url: 'https://formester.com/',
+      logo: 'https://formester.com/logo.svg',
+    },
+  },
   {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
