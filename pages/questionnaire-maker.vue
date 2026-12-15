@@ -35,111 +35,6 @@
     <section class="page-component-item">
       <div class="raw-html-content">
         <div class="raw-html-embed">
-          <section
-            class="fmstr-cmp-questionnaire-vs-survey-vs-form"
-            aria-labelledby="fmstr-cmp-questionnaire-vs-survey-vs-form-heading"
-          >
-            <div class="fmstr-cmp-questionnaire-vs-survey-vs-form__inner">
-              <header class="fmstr-cmp-questionnaire-vs-survey-vs-form__header">
-                <span class="fmstr-cmp-questionnaire-vs-survey-vs-form__eyebrow">Pick the right tool</span>
-                <h2
-                  id="fmstr-cmp-questionnaire-vs-survey-vs-form-heading"
-                  class="fmstr-cmp-questionnaire-vs-survey-vs-form__heading"
-                >
-                  Questionnaire vs survey vs form. Pick the right tool for the job.
-                </h2>
-                <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
-                  The three terms get used interchangeably. They are not the same thing. The choice changes how you
-                  design questions, how you analyze data, and which Formester template you should start from.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-questionnaire-vs-survey-vs-form__table-wrap">
-                <table class="fmstr-cmp-questionnaire-vs-survey-vs-form__table">
-                  <thead>
-                    <tr>
-                      <th></th>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__th--us">Questionnaire</th>
-                      <th>Survey</th>
-                      <th>Form</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">What it is</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
-                        The instrument. A structured set of questions.
-                      </td>
-                      <td>The whole research process: design, sample, distribute, analyze.</td>
-                      <td>A data-capture interface for one-off transactions.</td>
-                    </tr>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Used for</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
-                        Measuring attitudes, opinions, behaviors. Research-grade work.
-                      </td>
-                      <td>Generalizing findings to a population. Statistical analysis.</td>
-                      <td>Booking, signing up, applying, paying, contacting.</td>
-                    </tr>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Sample size</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">Often small and purposive.</td>
-                      <td>Large enough for inference (typically 100+).</td>
-                      <td>One respondent per submission.</td>
-                    </tr>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Question types</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
-                        Likert, rating, ranking, open-ended, multiple choice.
-                      </td>
-                      <td>Same as questionnaire, plus screeners and quotas.</td>
-                      <td>Short answer, dropdown, file upload. Logic optional.</td>
-                    </tr>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Time to complete</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">5 to 12 minutes.</td>
-                      <td>Same range as the questionnaire it uses.</td>
-                      <td>Under 2 minutes is the goal.</td>
-                    </tr>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Start here</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
-                        <a href="https://formester.com/templates/categories/survey-forms/">Questionnaire templates</a>
-                      </td>
-                      <td><a href="https://formester.com/ai-survey-generator/">AI Survey Generator</a></td>
-                      <td><a href="/ai-form-generator/#ai-form-builder">AI Form Generator</a></td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__caption">
-                A medical history form is a questionnaire. A clinical study using it across 400 patients is a survey. A
-                doctor's appointment booking page is a form. Same input field types, three different jobs.
-              </p>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <ThreeColBenefits
-      :description="c8_description"
-      :title="c8_title"
-      :itemList="c8_itemList"
-      class="page-component-item"
-    />
-
-    <ThreeColBenefits
-      :description="c10_description"
-      :title="c10_title"
-      :itemList="c10_itemList"
-      class="page-component-item"
-    />
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
           <section class="fmstr-cmp-question-types" aria-labelledby="fmstr-cmp-question-types-heading">
             <div class="fmstr-cmp-question-types__inner">
               <header class="fmstr-cmp-question-types__header">
@@ -260,6 +155,28 @@
         </div>
       </div>
     </section>
+
+    <ThreeColBenefits
+      :description="c8_description"
+      :title="c8_title"
+      :itemList="c8_itemList"
+      class="page-component-item"
+    />
+
+    <ThreeColBenefits
+      :description="c10_description"
+      :title="c10_title"
+      :itemList="c10_itemList"
+      class="page-component-item"
+    />
+
+    <TemplateSection
+      :description="c14_description"
+      :title="c14_title"
+      :button="c14_button"
+      :specificTemplate="c14_specificTemplate"
+      class="page-component-item"
+    />
 
     <section class="page-component-item">
       <div class="raw-html-content">
@@ -548,14 +465,6 @@
       </div>
     </section>
 
-    <TemplateSection
-      :description="c14_description"
-      :title="c14_title"
-      :button="c14_button"
-      :specificTemplate="c14_specificTemplate"
-      class="page-component-item"
-    />
-
     <section class="page-component-item">
       <div class="raw-html-content">
         <div class="raw-html-embed">
@@ -608,9 +517,77 @@
       class="page-component-item"
     />
 
-    <CallToActionSection :ctaValue="c17_ctaValue" class="page-component-item" />
+    <section class="page-component-item">
+      <div class="raw-html-content">
+        <div class="raw-html-embed">
+          <section
+            class="fmstr-cmp-questionnaire-vs-survey-vs-form"
+            aria-labelledby="fmstr-cmp-questionnaire-vs-survey-vs-form-heading"
+          >
+            <div class="fmstr-cmp-questionnaire-vs-survey-vs-form__inner">
+              <header class="fmstr-cmp-questionnaire-vs-survey-vs-form__header">
+                <span class="fmstr-cmp-questionnaire-vs-survey-vs-form__eyebrow">Questionnaire or survey?</span>
+                <h2
+                  id="fmstr-cmp-questionnaire-vs-survey-vs-form-heading"
+                  class="fmstr-cmp-questionnaire-vs-survey-vs-form__heading"
+                >
+                  Questionnaire, survey or form: what's the difference?
+                </h2>
+                <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
+                  People often use the three words for the same thing. The difference tells you which template to
+                  start from. Read more in
+                  <a href="/blog/survey-vs-questionnaire/">survey vs questionnaire</a>.
+                </p>
+              </header>
+
+              <div class="fmstr-cmp-questionnaire-vs-survey-vs-form__table-wrap">
+                <table class="fmstr-cmp-questionnaire-vs-survey-vs-form__table">
+                  <thead>
+                    <tr>
+                      <th></th>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__th--us">Questionnaire</th>
+                      <th>Survey</th>
+                      <th>Form</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">What it is</th>
+                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">The list of questions.</td>
+                      <td>The whole study: who you ask, how many, and what the answers show.</td>
+                      <td>A page that collects details for one task.</td>
+                    </tr>
+                    <tr>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Used for</th>
+                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">Finding out opinions, habits and facts from people.</td>
+                      <td>Drawing conclusions about a larger group.</td>
+                      <td>Sign-ups, bookings, applications and payments.</td>
+                    </tr>
+                    <tr>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Start here</th>
+                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
+                        <a href="https://formester.com/templates/categories/survey-forms/">Questionnaire templates</a>
+                      </td>
+                      <td><a href="https://formester.com/ai-survey-generator/">AI Survey Generator</a></td>
+                      <td><a href="/ai-form-generator/#ai-form-builder">AI Form Generator</a></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__caption">
+                For example, a medical history form is a questionnaire. A study that gives it to 400 patients is a
+                survey. A page for booking a doctor's appointment is a form.
+              </p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
 
     <FaqSection :title="c19_title" :faqList="c19_faqList" class="page-component-item" />
+
+    <CallToActionSection :ctaValue="c17_ctaValue" class="page-component-item" />
   </div>
 </template>
 
@@ -1041,7 +1018,7 @@ const c14_specificTemplate = [
 const c16_heading = [
   {
     id: 323,
-    text: 'What customers say after they shipped Questionnaires',
+    text: 'What Formester Customers Say',
     highlight: false,
     color: null,
     bold: null,
