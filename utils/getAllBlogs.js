@@ -31,7 +31,7 @@ const USER_COUNT_PLACEHOLDERS = {
 /**
  * Swaps the user and team count placeholders for the shared counts in every text field of a post.
  * @param {Object} attributes - The post's frontmatter and body, e.g. { body: 'Used by {{teamCount}} teams' }
- * @returns {Object} The same fields with the count filled in, e.g. { body: 'Used by 56,000+ teams' }
+ * @returns {Object} The same fields with the count filled in, e.g. { body: 'Used by 37,000+ teams' }
  */
 function fillUserCount(attributes) {
   let json = JSON.stringify(attributes)
