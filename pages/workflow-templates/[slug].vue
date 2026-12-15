@@ -14,6 +14,7 @@
             v-model:tab="previewTab"
             :graph="template.graph"
             :form="template.formTemplate"
+            :pdf-data="template.formTemplate?.pdfData"
           />
         </template>
 

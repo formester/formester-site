@@ -1,4 +1,5 @@
 import { APP_URL } from '../constants/urls.js'
+import { pdfTemplates } from '../constants/pdf-templates.js'
 import fetchWithRetry from './fetchWithRetry.js'
 
 export const WORKFLOW_TEMPLATES_PATH = '/workflow-templates'
@@ -101,7 +102,7 @@ function loadWorkflowTemplates(appUrl) {
  * One workflow template's page data, with its categories and related templates' categories named.
  * @param {string} slug e.g. "expense-claim-approval"
  * @param {string} [appUrl] the runtime config's `appUrl`, e.g. "http://localhost:5000"
- * @returns {Promise<Object>} the API's template, e.g. {slug, name, graph: {nodes, edges}, categories: [{slug: "approvals", name: "Approvals"}], relatedTemplates: [...], formTemplate: {slug, name, surveyUrl}}
+ * @returns {Promise<Object>} the API's template, e.g. {slug, name, graph: {nodes, edges}, categories: [{slug: "approvals", name: "Approvals"}], relatedTemplates: [...], formTemplate: {slug, name, surveyUrl, pdfData}}, where `pdfData` is the form's PDF template, or null when it has none
  * @throws {AxiosError} with `response.status` 404 when no listed template has this slug
  */
 export async function getWorkflowTemplate(slug, appUrl = APP_URL) {
@@ -111,8 +112,16 @@ export async function getWorkflowTemplate(slug, appUrl = APP_URL) {
 
   return {
     ...withCategories(template, categoriesBySlug),
+    formTemplate: withPdfData(template.formTemplate),
     relatedTemplates: template.relatedTemplates.map((related) => withCategories(related, categoriesBySlug)),
   }
+}
+
+// A form with a PDF template shows it in a PDF tab, as on its own form template page.
+function withPdfData(formTemplate) {
+  if (!formTemplate) return null
+  const pdfData = pdfTemplates.find((pdfTemplate) => pdfTemplate.slug === formTemplate.slug) || null
+  return { ...formTemplate, pdfData }
 }
 
 /**
