@@ -25,6 +25,13 @@
       class="page-component-item"
     />
 
+    <ThreeColBenefits
+      :description="c4_description"
+      :title="c4_title"
+      :itemList="c4_itemList"
+      class="page-component-item"
+    />
+
     <section class="page-component-item">
       <div class="raw-html-content">
         <div class="raw-html-embed">
@@ -678,11 +685,11 @@ const c2_title = [
 ]
 const c2_badges = []
 const c3_description =
-  'Use a template, an AI prompt, or a blank canvas to start. From there it is four steps: build, refine, ship, and learn. Most teams launch their first questionnaire in under seconds.'
+  'Start from a prompt, a file, a template or a blank questionnaire. Then follow these four steps.'
 const c3_title = [
   {
     id: 324,
-    text: 'How to Create a Free Online Questionnaire in Four Steps?',
+    text: 'How to Make a Free Online Questionnaire',
     highlight: false,
     color: null,
     bold: null,
@@ -691,11 +698,10 @@ const c3_title = [
 const c3_itemList = [
   {
     id: 493,
-    title: 'Start from a template, a prompt, or a PDF',
+    title: 'Start with AI or a template',
     description:
-      'Pick a market-research, HR, customer-feedback, or NPS template. Or paste a brief and the AI questionnaire generator builds the structure for you. Or upload the PDF the questionnaire is meant to support and the AI grounds questions in the source. You always edit before publishing.',
-    description_markdown:
-      'Use one of the free, pre-built templates or let the AI questionnaire maker create one based on your prompt. This feature saves you the effort of crafting each question from scratch, giving you a solid starting point.',
+      'Describe your questionnaire, paste questions you already have, or upload a PDF or image. The AI writes a draft with fitting question types, such as rating scales for opinions and choices for facts. You can also pick a template or start blank.',
+    description_markdown: '',
     icon: null,
     cardImage: {
       id: 669,
@@ -749,11 +755,10 @@ const c3_itemList = [
   },
   {
     id: 491,
-    title: 'Refine: question types, branching, and brand',
+    title: 'Edit the questions',
     description:
-      'Drag in single choice, multiple choice, dropdown, rating, Likert, matrix, short answer, paragraph, picture choice, file upload, or signature fields. Add skip logic so respondents only see what applies to them. Apply your branding kit so the questionnaire looks like the rest of the campaign.',
-    description_markdown:
-      'Use the **[drag-and-drop interface](/features/drag-and-drop-form-builder/)** to easily add or remove questions. You can include advanced fields like ratings or scales and customize your questionnaire with your own branding to make it truly yours.',
+      'Reword, reorder or delete any question. Add the types the draft missed, like a ranking question or a matrix grid. Then add your logo and pick a theme so the questionnaire looks like your brand.',
+    description_markdown: '',
     icon: null,
     cardImage: {
       id: 671,
@@ -784,11 +789,10 @@ const c3_itemList = [
   },
   {
     id: 498,
-    title: 'Pilot, set the rules, and lock it down',
+    title: 'Preview and test it',
     description:
-      'Send a draft to a small group, watch the drop-off pattern, and tighten the questions that lose people. Set a response limit, an open-and-close window, and a submission cap. Restrict retakes by IP or email if you need clean data. Turn on Partial Submissions to keep insight from sessions that never finish.',
-    description_markdown:
-      'Improve your questionnaire with smart features like question branching, form limiter, and auto-save. \n\nThese will help you guide respondents more smoothly and ensure you gather the data you need in an efficient and engaging way.',
+      'Open the preview and answer it yourself, on a phone and a laptop. Mark the questions people must answer. You can also limit the number of responses or set a closing date.',
+    description_markdown: '',
     icon: null,
     cardImage: {
       id: 679,
@@ -842,11 +846,10 @@ const c3_itemList = [
   },
   {
     id: 492,
-    title: 'Publish, share, and watch responses land',
+    title: 'Share it and read the answers',
     description:
-      'end by link or email, generate a QR code, embed inline on a website, drop a popup or sidebar, or share natively to WordPress, Webflow, Wix, Shopify, or Canva. Inside the dashboard, completion rate, drop-off pages, time-on-page, and per-question summaries update live. Export to CSV or PDF whenever you need a hand-off.',
-    description_markdown:
-      'Share your questionnaire through multiple channels. Publish it on social media, send it via email, or generate a QR code for easy sharing. \n\nYou can also embed the questionnaire on your website or collaborate with team members using multi-user access.',
+      'Publish, then share the link, print the QR code, or embed the questionnaire on your website. Answers show up in your dashboard as people submit them, with a chart for each question.',
+    description_markdown: '',
     icon: null,
     cardImage: {
       id: 672,
@@ -898,6 +901,55 @@ const c3_itemList = [
       },
     },
   },
+]
+const c4_description =
+  'You can make, share and analyze a questionnaire without paying. Here is what the free plan covers, and what costs extra.'
+const c4_title = [
+  {
+    id: 9000,
+    text: "What's Free in Formester's Questionnaire Maker",
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c4_itemList = [
+  {
+    id: 9001,
+    title: 'Unlimited questionnaires and responses',
+    description: 'Make as many questionnaires as you need and collect as many answers as you get. There is no cap on questions per questionnaire either.',
+    description_markdown: '',
+  },
+  {
+    id: 9002,
+    title: 'AI that reads your files',
+    description: 'Build 2 questionnaires a day with AI. Upload a PDF or an image (PNG, JPG, GIF or WebP) up to 10 MB, and the AI turns it into questions.',
+    description_markdown: '',
+  },
+  {
+    id: 9003,
+    title: 'Every question type',
+    description: 'Rating scales, ranking, matrix grids, picture choice, file uploads and signatures are all on the free plan.',
+    description_markdown: '',
+  },
+  {
+    id: 9004,
+    title: 'Sharing and reports',
+    description: 'Share by link, QR code or embed. See a chart for each question, where people drop off, and download the answers as a CSV file.',
+    description_markdown: '',
+  },
+  {
+    id: 9005,
+    title: 'Integrations',
+    description: 'Send answers to one Google Sheet, and to Slack, Notion, Mailchimp or Zapier.',
+    description_markdown: '',
+  },
+  {
+    id: 9006,
+    title: 'What needs a paid plan',
+    description: 'Logic that shows or skips questions, and removing Formester branding, start on the Personal plan. Seeing unfinished answers and PDF exports are on Business.',
+    description_markdown: '',
+  }
 ]
 const c8_description =
   'Create, customize, and share professional questionnaires and surveys in seconds. It helps you collect better responses, automate workflows, partial-submission recovery, drop-off analytics, and analyze results without any coding.'
