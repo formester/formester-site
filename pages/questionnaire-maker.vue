@@ -48,7 +48,7 @@
                 <p class="fmstr-cmp-question-types__sub">
                   Pick the type that fits the answer you need. The AI can use all of them: short and long text,
                   single and multiple choice, picture choice, dropdown, rating scale, star rating, ranking, matrix
-                  grid, number, date, file upload and signature.
+                  grid, number, date, <a href="/features/file-upload-forms/">file upload</a> and <a href="/features/electronic-signature/">signature</a>.
                 </p>
               </header>
 
@@ -308,7 +308,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Customer success</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    NPS, CSAT and follow-ups after a support ticket. Send one email to happy customers and another to unhappy ones, based on their score.
+                    <a href="/blog/how-to-make-a-net-promoter-score-survey/">NPS</a>, CSAT and follow-ups after a support ticket. Send one email to happy customers and another to unhappy ones, based on their score.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -351,7 +351,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Marketing and lead generation</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Lead qualification and content preference questionnaires. Add a calculated score to rank leads, and send answers to Mailchimp or your CRM.
+                    Lead qualification and content preference questionnaires. Add a <a href="/features/calculating-fields/">calculated score</a> to rank leads, and send answers to <a href="/integrations/mailchimp/">Mailchimp</a> or your CRM.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -699,7 +699,7 @@ const c3_itemList = [
     title: 'Start with AI or a template',
     description:
       'Describe your questionnaire, paste questions you already have, or upload a PDF or image. The AI writes a draft with fitting question types, such as rating scales for opinions and choices for facts. You can also pick a template or start blank.',
-    description_markdown: '',
+    description_markdown: 'Describe your questionnaire, paste questions you already have, or [upload a PDF](/features/convert-pdf-to-fillable-form/) or image. The AI writes a draft with fitting question types, such as rating scales for opinions and choices for facts. You can also pick a template or start blank.',
     icon: null,
     cardImage: {
       id: 669,
@@ -756,7 +756,7 @@ const c3_itemList = [
     title: 'Edit the questions',
     description:
       'Reword, reorder or delete any question. Add the types the draft missed, like a ranking question or a matrix grid. Then add your logo and pick a theme so the questionnaire looks like your brand.',
-    description_markdown: '',
+    description_markdown: 'Reword, reorder or delete any question. Add the types the draft missed, like a ranking question or a matrix grid. Then [add your logo and pick a theme](/features/branding-kit/) so the questionnaire looks like your brand.',
     icon: null,
     cardImage: {
       id: 671,
@@ -790,7 +790,7 @@ const c3_itemList = [
     title: 'Preview and test it',
     description:
       'Open the preview and answer it yourself, on a phone and a laptop. Mark the questions people must answer. You can also limit the number of responses or set a closing date.',
-    description_markdown: '',
+    description_markdown: 'Open the preview and answer it yourself, on a phone and a laptop. Mark the questions people must answer. You can also [limit the number of responses or set a closing date](/features/form-limiter/).',
     icon: null,
     cardImage: {
       id: 679,
@@ -946,7 +946,7 @@ const c4_itemList = [
     id: 9006,
     title: 'What needs a paid plan',
     description: 'Logic that shows or skips questions, and removing Formester branding, start on the Personal plan. Seeing unfinished answers and PDF exports are on Business.',
-    description_markdown: '',
+    description_markdown: 'Logic that shows or skips questions, and removing Formester branding, start on the [Personal plan](/pricing/). [Seeing unfinished answers](/features/partial-submissions/) and PDF exports are on Business.',
   }
 ]
 const c8_description =
@@ -965,7 +965,7 @@ const c8_itemList = [
     id: 9101,
     title: 'Logic that skips questions',
     description: 'Show or skip questions based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
-    description_markdown: '',
+    description_markdown: '[Show or skip questions](/features/conditional-logic/) based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
     cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/flexible_289850105c.svg', imageAlt: 'logic icon' },
   },
   {
@@ -979,7 +979,7 @@ const c8_itemList = [
     id: 9103,
     title: 'Share it where people are',
     description: 'Share a link, print a QR code for a room or a flyer, or embed the questionnaire on your website. Close it on a set date or after a set number of answers.',
-    description_markdown: '',
+    description_markdown: 'Share a link, [print a QR code](/features/qr-code-generator/) for a room or a flyer, or [embed the questionnaire](/features/embed-forms/) on your website. Close it on a set date or after a set number of answers.',
     cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/connected_cefd076a47.svg', imageAlt: 'sharing icon' },
   }
 ]
@@ -999,21 +999,21 @@ const c10_itemList = [
     id: 9201,
     title: 'A chart for every question',
     description: 'Each question gets its own chart, so you see how people answered at a glance. Drop-off data shows the question where people stop.',
-    description_markdown: '',
+    description_markdown: 'Each question gets [its own chart](/features/form-analytics/), so you see how people answered at a glance. Drop-off data shows the question where people stop.',
     cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_cd40e12719.svg', imageAlt: 'chart icon' },
   },
   {
     id: 9202,
     title: 'Download or sync the answers',
     description: 'Download every answer as a CSV file for Excel, SPSS or R. Or send new answers to Google Sheets as they come in.',
-    description_markdown: '',
+    description_markdown: 'Download every answer as a CSV file for Excel, SPSS or R. Or send new answers to [Google Sheets](/integrations/google-sheets/) as they come in.',
     cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/integrations_f083da9aaf.svg', imageAlt: 'download icon' },
   },
   {
     id: 9203,
     title: 'Act on each answer',
     description: 'Get an email when someone submits, post answers to Slack, or start a workflow. Zapier and webhooks connect Formester to thousands of other apps.',
-    description_markdown: '',
+    description_markdown: '[Get an email when someone submits](/features/email-notification-for-form-submission/), post answers to Slack, or [start a workflow](/features/workflows/). [Zapier](/integrations/zapier/) and webhooks connect Formester to thousands of other apps.',
     cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/payment_processing_3f1b353410.svg', imageAlt: 'automation icon' },
   }
 ]
