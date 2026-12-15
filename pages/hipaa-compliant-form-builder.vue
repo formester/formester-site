@@ -16,6 +16,62 @@
 
     <TrustSeals label="Trusted by 56,000+ teams worldwide" showTrustBadges class="page-component-item" />
 
+    <CardGrid
+      eyebrow="What HIPAA asks of a form builder"
+      :description="requirementsDescription"
+      columns="3"
+      :title="requirementsTitle"
+      :cards="requirementCards"
+      class="page-component-item"
+    />
+
+    <CardGrid
+      eyebrow="How it works"
+      description="HIPAA is switched on for your whole account, so every form you build after that is covered."
+      columns="3"
+      background="var(--gray-25, #fcfcfd)"
+      :title="stepsTitle"
+      :cards="stepCards"
+      class="page-component-item"
+    />
+
+    <AlternatingRows
+      eyebrow="Sign and connect"
+      :title="signConnectTitle"
+      :description="signConnectDescription"
+      :rows="signConnectRows"
+      class="page-component-item"
+    />
+
+    <CardGrid
+      eyebrow="Healthcare templates"
+      :description="templatesDescription"
+      columns="3"
+      background="var(--gray-25, #fcfcfd)"
+      :title="templatesTitle"
+      :cards="templateCards"
+      class="page-component-item"
+    />
+
+    <ComparisonTable
+      eyebrow="What HIPAA adds"
+      colUs="Other plans"
+      colThem="Enterprise with HIPAA"
+      :title="statusTitle"
+      :rows="statusRows"
+      class="page-component-item"
+    />
+
+    <CardGrid
+      eyebrow="Who it is for"
+      description="Any team that collects patient details on a form, and wants the same builder for its clinical and non-clinical forms."
+      columns="3"
+      background="var(--gray-25, #fcfcfd)"
+      :title="audienceTitle"
+      :cards="audienceCards"
+      class="page-component-item"
+    />
+
     <section id="request-access" class="wl page-component-item">
       <div class="wl__inner">
         <div class="wl__intro">
@@ -118,34 +174,6 @@
       </div>
     </section>
 
-    <CardGrid
-      eyebrow="What HIPAA asks of a form builder"
-      :description="requirementsDescription"
-      columns="3"
-      :title="requirementsTitle"
-      :cards="requirementCards"
-      class="page-component-item"
-    />
-
-    <ComparisonTable
-      eyebrow="What HIPAA adds"
-      colUs="Other plans"
-      colThem="Enterprise with HIPAA"
-      :title="statusTitle"
-      :rows="statusRows"
-      class="page-component-item"
-    />
-
-    <CardGrid
-      eyebrow="Who it is for"
-      description="Any team that collects patient details on a form, and wants the same builder for its clinical and non-clinical forms."
-      columns="3"
-      background="var(--gray-25, #fcfcfd)"
-      :title="audienceTitle"
-      :cards="audienceCards"
-      class="page-component-item"
-    />
-
     <FaqSection centered :title="faqTitle" :faqList="faqList" :ctaButton="faqCta" class="page-component-item" />
 
     <CardGrid
@@ -172,6 +200,7 @@
 import CardGrid from '@/components/v2/CardGrid.vue'
 import ComparisonTable from '@/components/v2/ComparisonTable.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'
+import AlternatingRows from '@/components/v2/AlternatingRows.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import HeroV2 from '@/components/v2/HeroV2.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
@@ -181,6 +210,8 @@ import ChevronDown from '@/components/icons/ChevronDown.vue'
 // Formester HTML form backend endpoint for HIPAA access requests.
 const REQUEST_ACCESS_URL = 'https://app.formester.com/forms/ljbqxsDs1/submissions.json'
 const REQUEST_ACCESS_ANCHOR = '#request-access'
+// Same booking calendar as the Enterprise page.
+const BOOK_DEMO_URL = 'https://calendar.app.google/So3CCei31oYjhoM47'
 
 const orgTypes = [
   'Medical clinic or practice',
@@ -263,7 +294,10 @@ const heroTitle = [
 ]
 const heroDescription =
   'Formester is HIPAA compliant. Build patient intake, consent, and medical history forms, then share them as online forms or embed them as web forms on your site. A signed Business Associate Agreement (BAA) covers every one. HIPAA is on the Enterprise plan.'
-const heroButtons = [{ link: REQUEST_ACCESS_ANCHOR, text: 'Request HIPAA access', type: 'Primary', showArrow: true }]
+const heroButtons = [
+  { id: 1, link: REQUEST_ACCESS_ANCHOR, text: 'Request HIPAA access', type: 'Primary', showArrow: true },
+  { id: 2, link: BOOK_DEMO_URL, text: 'Book a demo', type: 'Secondary', showArrow: false },
+]
 
 const requirementsTitle = [
   { text: 'What makes online forms ', highlight: false, color: '#475467', bold: false },
@@ -307,6 +341,156 @@ const requirementCards = [
     tagColor: 'violet',
     title: 'Control over how long data stays',
     body: 'Set how long submissions are kept and delete them for good when they are no longer needed.',
+  },
+]
+
+const stepsTitle = [
+  { text: 'From first call to ', highlight: false, color: '#475467', bold: false },
+  { text: 'your first patient form', highlight: true, color: '#475467', bold: false },
+]
+const stepCards = [
+  {
+    tag: 'Step 1',
+    tagColor: 'violet',
+    title: 'Tell us what you collect',
+    body: 'Request access or book a demo. We go through your forms, your team and where the answers need to go.',
+  },
+  {
+    tag: 'Step 2',
+    tagColor: 'blue',
+    title: 'Sign the BAA',
+    body: 'We sign a Business Associate Agreement with you and switch on HIPAA protections for your account.',
+  },
+  {
+    tag: 'Step 3',
+    tagColor: 'green',
+    title: 'Build and share your forms',
+    body: 'Start from a healthcare template or a blank form, then send it as a link or embed it on your website.',
+  },
+]
+
+const signConnectTitle = [
+  { text: 'Collect signatures, ', highlight: false, color: '#475467', bold: false },
+  { text: 'send answers where they belong', highlight: true, color: '#475467', bold: false },
+]
+const signConnectDescription =
+  'Consent and authorization forms need a signature, and the answers usually need to reach another system. Both work on a HIPAA account.'
+
+const signMock = `<div style='max-width:340px;margin:0 auto;${CARD}padding:16px;display:flex;flex-direction:column;gap:10px;text-align:left;'><div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'><span style='font-size:13px;font-weight:700;color:#101828;'>Telehealth consent</span>${pill('Signed', ...GREEN)}</div><div style='font-size:11.5px;color:#475467;line-height:1.45;'>I agree to receive care by video or phone and understand I can ask for an in-person visit at any time.</div><div style='border:1px dashed #d0d5dd;border-radius:10px;height:74px;display:flex;align-items:center;justify-content:center;font-family:"Brush Script MT","Segoe Script",cursive;font-size:30px;color:#3b2a8a;'>Maria Lopez</div><div style='display:flex;gap:6px;flex-wrap:wrap;'>${pill('Drawn or typed', ...VIOLET)}${pill('Name, email and time saved', ...GRAY)}</div></div>`
+
+const tool = (name, icon, status) =>
+  `<div style='display:flex;align-items:center;gap:9px;font-size:12px;color:#101828;border:1px solid #eaecf0;border-radius:9px;padding:8px 10px;'><img src='${icon}' alt='' width='18' height='18' style='flex-shrink:0;'/><span style='flex:1;min-width:0;'>${name}</span>${status}</div>`
+const connectMock = `<div style='max-width:340px;margin:0 auto;${CARD}padding:16px;display:flex;flex-direction:column;gap:8px;text-align:left;'><div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'><span style='font-size:13px;font-weight:700;color:#101828;'>Where answers go</span>${pill('HIPAA account', ...VIOLET)}</div>${tool('Your own system (webhook)', '/integrations/webhook.svg', pill('Your servers', ...GREEN))}${tool('Google Sheets', '/icons/googlesheets.svg', pill('Vendor BAA first', ...AMBER))}${tool('Salesforce', '/icons/salesforce.svg', pill('Vendor BAA first', ...AMBER))}${tool('HubSpot', '/icons/hubspot.svg', pill('Vendor BAA first', ...AMBER))}${tool('Slack alert', '/icons/slack.svg', pill('No PHI', ...GRAY))}</div>`
+
+const signConnectRows = [
+  {
+    kicker: 'E-signatures',
+    title: 'Get consent forms signed before the visit',
+    body: 'Add a signature field to any form. Patients sign on their phone, tablet or computer, and the signature is saved with the rest of their answers.',
+    bullets: [
+      { text: 'Patients draw their signature or type their name' },
+      { text: 'Signer name, email and the time of signing are saved with the response' },
+      { text: 'Use it on consent, HIPAA authorization and acknowledgement forms' },
+      { text: 'Signed responses are stored encrypted and covered by your BAA' },
+    ],
+    mediaHtml: signMock,
+    link: '/features/electronic-signature/',
+    linkText: 'See e-signatures',
+  },
+  {
+    kicker: 'Integrations',
+    title: 'Send answers to the tools your team uses',
+    body: 'Connect Formester to Google Sheets, Salesforce, HubSpot, Slack, Zapier, Make, webhooks and 30+ other tools. Our BAA covers Formester. Before a tool receives PHI, that vendor needs to sign a BAA with you too.',
+    bullets: [
+      { text: 'Webhooks send each response straight to your own system or EHR' },
+      { text: 'Many vendors, including Google Workspace and Salesforce, sign a BAA on their business plans' },
+      { text: 'For tools without a BAA, send only non-health fields, or just an alert that a form came in' },
+    ],
+    mediaHtml: connectMock,
+    link: '/integrations/',
+    linkText: 'Browse all integrations',
+  },
+]
+
+const templatesTitle = [
+  { text: 'Start from a ', highlight: false, color: '#475467', bold: false },
+  { text: 'healthcare form template', highlight: true, color: '#475467', bold: false },
+]
+const templatesDescription =
+  'Ready-made patient forms you can copy into your account and edit. Consent and authorization forms collect the patient\'s e-signature. On a HIPAA account, every response is covered by your BAA.'
+const T = (slug) => `/templates/${slug}/`
+const templateCards = [
+  {
+    tag: 'Intake',
+    tagColor: 'violet',
+    title: 'Patient intake form',
+    body: 'Contact details, date of birth, reason for visit, medications, allergies, insurance and an insurance card upload.',
+    link: T('patient-intake-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'HIPAA',
+    tagColor: 'blue',
+    title: 'HIPAA authorization form',
+    body: 'Patients choose who releases and receives their records, which records, the purpose and an end date, then sign.',
+    link: T('hipaa-authorization-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'HIPAA',
+    tagColor: 'blue',
+    title: 'HIPAA acknowledgement form',
+    body: 'Patients confirm they received your Notice of Privacy Practices, name who you may talk to, pick contact methods and sign.',
+    link: T('hipaa-acknowledgement-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Consent',
+    tagColor: 'green',
+    title: 'Informed consent form',
+    body: 'Patients confirm they were told the purpose, benefits, risks and alternatives of a procedure, then sign online.',
+    link: T('informed-consent-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Consent',
+    tagColor: 'green',
+    title: 'Telehealth consent form',
+    body: 'Patients agree to the limits of video and phone visits, their right to an in-person visit and what to do in an emergency.',
+    link: T('telehealth-consent-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'History',
+    tagColor: 'amber',
+    title: 'Medication list form',
+    body: 'Prescription and over-the-counter medicines, supplements, allergies and pharmacy, so the care team has the full picture.',
+    link: T('medication-list-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'History',
+    tagColor: 'amber',
+    title: 'Immunization record form',
+    body: 'Vaccines with dates and doses, a vaccination card upload, and any past reactions.',
+    link: T('immunization-record-form'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Clinical',
+    tagColor: 'rose',
+    title: 'Nursing head-to-toe assessment',
+    body: 'Vital signs, each body system, skin and mobility, with a summary and the nurse\'s signature.',
+    link: T('nursing-head-to-toe-assessment'),
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Clinical',
+    tagColor: 'rose',
+    title: 'Against medical advice (AMA) form',
+    body: 'The reason a patient is leaving early and the risks explained, signed by the patient and a witness.',
+    link: T('against-medical-advice-form'),
+    linkText: 'Use this template',
   },
 ]
 
@@ -377,7 +561,7 @@ const faqList = [
   {
     id: 2,
     header: 'How do I get HIPAA on Formester?',
-    body: 'Request HIPAA access on this page or contact us about the Enterprise plan. We sign the BAA with you, then turn on HIPAA for your account. Do not collect PHI until both are done.',
+    body: 'Request HIPAA access on this page, or book a demo and we will walk you through it. We sign the BAA with you, then turn on HIPAA for your account. Do not collect PHI until both are done.',
   },
   {
     id: 3,
@@ -392,7 +576,7 @@ const faqList = [
   {
     id: 5,
     header: 'How much does HIPAA cost?',
-    body: 'HIPAA is part of the Enterprise plan, which is priced for your team. Contact us for a quote.',
+    body: 'HIPAA is part of the Enterprise plan, which is priced for your team. Book a demo or request access for a quote.',
   },
   {
     id: 6,
@@ -445,8 +629,8 @@ const compareCards = [
 ]
 
 const ctaButtons = [
-  { link: REQUEST_ACCESS_ANCHOR, text: 'Request HIPAA access', type: 'Primary', showArrow: true },
-  { link: '/security/', text: 'See our security practices', type: 'White', showArrow: false },
+  { id: 1, link: REQUEST_ACCESS_ANCHOR, text: 'Request HIPAA access', type: 'Primary', showArrow: true },
+  { id: 2, link: BOOK_DEMO_URL, text: 'Book a demo', type: 'White', showArrow: false },
 ]
 
 useHead({
@@ -468,6 +652,38 @@ useHead({
 })
 
 useJsonld([
+  {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'Formester HIPAA Compliant Form Builder',
+    applicationCategory: 'BusinessApplication',
+    applicationSubCategory: 'HIPAA compliant online forms',
+    operatingSystem: 'Web',
+    url: PAGE_URL,
+    image: 'https://formester.com/formester-logo-meta-image.png',
+    description: META_DESCRIPTION,
+    featureList: [
+      'Signed Business Associate Agreement (BAA)',
+      'Encryption in transit (TLS) and at rest',
+      'Audit log of who viewed, edited, exported, or deleted submissions',
+      'Role-based access and two-factor sign-in',
+      'E-signatures on consent and authorization forms',
+      'Healthcare form templates',
+    ],
+    offers: {
+      '@type': 'Offer',
+      name: 'Enterprise',
+      description: 'HIPAA compliance with a signed BAA. Priced for your team.',
+      url: PAGE_URL,
+      availability: 'https://schema.org/InStock',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Formester',
+      url: 'https://formester.com/',
+      logo: 'https://formester.com/logo.svg',
+    },
+  },
   {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
