@@ -16,6 +16,62 @@
 
     <TrustSeals label="Trusted by 56,000+ teams worldwide" showTrustBadges class="page-component-item" />
 
+    <CardGrid
+      eyebrow="What HIPAA asks of a form builder"
+      :description="requirementsDescription"
+      columns="3"
+      :title="requirementsTitle"
+      :cards="requirementCards"
+      class="page-component-item"
+    />
+
+    <CardGrid
+      eyebrow="How it works"
+      description="HIPAA is switched on for your whole account, so every form you build after that is covered."
+      columns="3"
+      background="var(--gray-25, #fcfcfd)"
+      :title="stepsTitle"
+      :cards="stepCards"
+      class="page-component-item"
+    />
+
+    <AlternatingRows
+      eyebrow="Sign and connect"
+      :title="signConnectTitle"
+      :description="signConnectDescription"
+      :rows="signConnectRows"
+      class="page-component-item"
+    />
+
+    <CardGrid
+      eyebrow="Healthcare templates"
+      :description="templatesDescription"
+      columns="3"
+      background="var(--gray-25, #fcfcfd)"
+      :title="templatesTitle"
+      :cards="templateCards"
+      class="page-component-item"
+    />
+
+    <ComparisonTable
+      eyebrow="What HIPAA adds"
+      colUs="Other plans"
+      colThem="Enterprise with HIPAA"
+      :title="statusTitle"
+      :rows="statusRows"
+      class="page-component-item"
+    />
+
+    <CardGrid
+      eyebrow="Who it is for"
+      description="Any team that collects patient details on a form, and wants the same builder for its clinical and non-clinical forms."
+      columns="3"
+      background="var(--gray-25, #fcfcfd)"
+      :title="audienceTitle"
+      :cards="audienceCards"
+      class="page-component-item"
+    />
+
     <section id="request-access" class="wl page-component-item">
       <div class="wl__inner">
         <div class="wl__intro">
@@ -118,44 +174,6 @@
       </div>
     </section>
 
-    <CardGrid
-      eyebrow="What HIPAA asks of a form builder"
-      :description="requirementsDescription"
-      columns="3"
-      :title="requirementsTitle"
-      :cards="requirementCards"
-      class="page-component-item"
-    />
-
-    <CardGrid
-      eyebrow="Healthcare templates"
-      :description="templatesDescription"
-      columns="3"
-      background="var(--gray-25, #fcfcfd)"
-      :title="templatesTitle"
-      :cards="templateCards"
-      class="page-component-item"
-    />
-
-    <ComparisonTable
-      eyebrow="What HIPAA adds"
-      colUs="Other plans"
-      colThem="Enterprise with HIPAA"
-      :title="statusTitle"
-      :rows="statusRows"
-      class="page-component-item"
-    />
-
-    <CardGrid
-      eyebrow="Who it is for"
-      description="Any team that collects patient details on a form, and wants the same builder for its clinical and non-clinical forms."
-      columns="3"
-      background="var(--gray-25, #fcfcfd)"
-      :title="audienceTitle"
-      :cards="audienceCards"
-      class="page-component-item"
-    />
-
     <FaqSection centered :title="faqTitle" :faqList="faqList" :ctaButton="faqCta" class="page-component-item" />
 
     <CardGrid
@@ -182,6 +200,7 @@
 import CardGrid from '@/components/v2/CardGrid.vue'
 import ComparisonTable from '@/components/v2/ComparisonTable.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'
+import AlternatingRows from '@/components/v2/AlternatingRows.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import HeroV2 from '@/components/v2/HeroV2.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
@@ -322,6 +341,74 @@ const requirementCards = [
     tagColor: 'violet',
     title: 'Control over how long data stays',
     body: 'Set how long submissions are kept and delete them for good when they are no longer needed.',
+  },
+]
+
+const stepsTitle = [
+  { text: 'From first call to ', highlight: false, color: '#475467', bold: false },
+  { text: 'your first patient form', highlight: true, color: '#475467', bold: false },
+]
+const stepCards = [
+  {
+    tag: 'Step 1',
+    tagColor: 'violet',
+    title: 'Tell us what you collect',
+    body: 'Request access or book a demo. We go through your forms, your team and where the answers need to go.',
+  },
+  {
+    tag: 'Step 2',
+    tagColor: 'blue',
+    title: 'Sign the BAA',
+    body: 'We sign a Business Associate Agreement with you and switch on HIPAA protections for your account.',
+  },
+  {
+    tag: 'Step 3',
+    tagColor: 'green',
+    title: 'Build and share your forms',
+    body: 'Start from a healthcare template or a blank form, then send it as a link or embed it on your website.',
+  },
+]
+
+const signConnectTitle = [
+  { text: 'Collect signatures, ', highlight: false, color: '#475467', bold: false },
+  { text: 'send answers where they belong', highlight: true, color: '#475467', bold: false },
+]
+const signConnectDescription =
+  'Consent and authorization forms need a signature, and the answers usually need to reach another system. Both work on a HIPAA account.'
+
+const signMock = `<div style='max-width:340px;margin:0 auto;${CARD}padding:16px;display:flex;flex-direction:column;gap:10px;text-align:left;'><div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'><span style='font-size:13px;font-weight:700;color:#101828;'>Telehealth consent</span>${pill('Signed', ...GREEN)}</div><div style='font-size:11.5px;color:#475467;line-height:1.45;'>I agree to receive care by video or phone and understand I can ask for an in-person visit at any time.</div><div style='border:1px dashed #d0d5dd;border-radius:10px;height:74px;display:flex;align-items:center;justify-content:center;font-family:"Brush Script MT","Segoe Script",cursive;font-size:30px;color:#3b2a8a;'>Maria Lopez</div><div style='display:flex;gap:6px;flex-wrap:wrap;'>${pill('Drawn or typed', ...VIOLET)}${pill('Name, email and time saved', ...GRAY)}</div></div>`
+
+const tool = (name, icon, status) =>
+  `<div style='display:flex;align-items:center;gap:9px;font-size:12px;color:#101828;border:1px solid #eaecf0;border-radius:9px;padding:8px 10px;'><img src='${icon}' alt='' width='18' height='18' style='flex-shrink:0;'/><span style='flex:1;min-width:0;'>${name}</span>${status}</div>`
+const connectMock = `<div style='max-width:340px;margin:0 auto;${CARD}padding:16px;display:flex;flex-direction:column;gap:8px;text-align:left;'><div style='display:flex;align-items:center;justify-content:space-between;gap:6px;'><span style='font-size:13px;font-weight:700;color:#101828;'>Where answers go</span>${pill('HIPAA account', ...VIOLET)}</div>${tool('Your own system (webhook)', '/integrations/webhook.svg', pill('Your servers', ...GREEN))}${tool('Google Sheets', '/icons/googlesheets.svg', pill('Vendor BAA first', ...AMBER))}${tool('Salesforce', '/icons/salesforce.svg', pill('Vendor BAA first', ...AMBER))}${tool('HubSpot', '/icons/hubspot.svg', pill('Vendor BAA first', ...AMBER))}${tool('Slack alert', '/icons/slack.svg', pill('No PHI', ...GRAY))}</div>`
+
+const signConnectRows = [
+  {
+    kicker: 'E-signatures',
+    title: 'Get consent forms signed before the visit',
+    body: 'Add a signature field to any form. Patients sign on their phone, tablet or computer, and the signature is saved with the rest of their answers.',
+    bullets: [
+      { text: 'Patients draw their signature or type their name' },
+      { text: 'Signer name, email and the time of signing are saved with the response' },
+      { text: 'Use it on consent, HIPAA authorization and acknowledgement forms' },
+      { text: 'Signed responses are stored encrypted and covered by your BAA' },
+    ],
+    mediaHtml: signMock,
+    link: '/features/electronic-signature/',
+    linkText: 'See e-signatures',
+  },
+  {
+    kicker: 'Integrations',
+    title: 'Send answers to the tools your team uses',
+    body: 'Connect Formester to Google Sheets, Salesforce, HubSpot, Slack, Zapier, Make, webhooks and 30+ other tools. Our BAA covers Formester. Before a tool receives PHI, that vendor needs to sign a BAA with you too.',
+    bullets: [
+      { text: 'Webhooks send each response straight to your own system or EHR' },
+      { text: 'Many vendors, including Google Workspace and Salesforce, sign a BAA on their business plans' },
+      { text: 'For tools without a BAA, send only non-health fields, or just an alert that a form came in' },
+    ],
+    mediaHtml: connectMock,
+    link: '/integrations/',
+    linkText: 'Browse all integrations',
   },
 ]
 
