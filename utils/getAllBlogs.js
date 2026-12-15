@@ -1,3 +1,5 @@
+import { USER_COUNT, USER_COUNT_SHORT } from '@/constants/userCount'
+
 // Same exported function names/shapes as the original Strapi-backed version
 // (see plans/session-handoff.md's adapter-boundary-reuse principle) — every
 // consumer (useBlogData.js, pages/blog/[slug].vue, pages/blog/index.vue,
@@ -18,6 +20,26 @@ function stripFrontmatter(raw) {
   return closeIdx === -1 ? raw : raw.slice(closeIdx + 5)
 }
 
+// Blog posts can't import a constant, so they write {{userCount}} or
+// {{userCountShort}} and get the shared count here, in every field.
+const USER_COUNT_PLACEHOLDERS = {
+  '{{userCount}}': USER_COUNT,
+  '{{userCountShort}}': USER_COUNT_SHORT,
+}
+
+/**
+ * Swaps the user count placeholders for the shared count in every text field of a post.
+ * @param {Object} attributes - The post's frontmatter and body, e.g. { body: 'Used by {{userCount}} teams' }
+ * @returns {Object} The same fields with the count filled in, e.g. { body: 'Used by 64,000+ teams' }
+ */
+function fillUserCount(attributes) {
+  let json = JSON.stringify(attributes)
+  for (const [placeholder, count] of Object.entries(USER_COUNT_PLACEHOLDERS)) {
+    json = json.replaceAll(placeholder, count)
+  }
+  return JSON.parse(json)
+}
+
 async function _fetchAllBlogs() {
   const docs = await queryCollection('blog').order('publishedAt', 'DESC').all()
   const blogs = docs.map((doc) => {
@@ -29,7 +51,7 @@ async function _fetchAllBlogs() {
     // as `body` — same plain-string shape BlogPostView.vue's
     // marked()/TOC/FAQ pipeline already expects.
     const { id, rawbody, body: _parsedBody, path, stem, extension, seo, navigation, meta, __metadata, ...rest } = doc
-    return { id, attributes: { ...rest, body: stripFrontmatter(rawbody) } }
+    return { id, attributes: fillUserCount({ ...rest, body: stripFrontmatter(rawbody) }) }
   })
   console.log(`[getAllBlogs] Loaded ${blogs.length} blogs from content/blog`)
   return blogs
