@@ -27,25 +27,15 @@
         >
           <div v-if="isDragging" class="drop-overlay">Drop files here</div>
 
-          <div class="source-picker" aria-label="Choose a form source">
-            <span class="source-picker__label">Start with</span>
-            <button
-              v-for="source in sources"
-              :key="source.id"
-              type="button"
-              class="source-picker__option"
-              :class="{ 'is-active': selectedSource === source.id }"
-              @click="selectSource(source.id)"
-            >{{ source.label }}</button>
-          </div>
-
-          <div class="chat-box">
+          <div class="ai-card">
+            <label for="ai-prompt" class="visually-hidden">{{ placeholder }}</label>
             <textarea
+              id="ai-prompt"
               ref="textareaRef"
               v-model="prompt"
-              class="chat-textarea"
+              class="ai-card__textarea"
               :placeholder="activePlaceholder"
-              rows="3"
+              rows="4"
               @paste="onPaste"
             ></textarea>
 
@@ -54,49 +44,82 @@
               type="file"
               :accept="ACCEPTED_TYPES.join(',')"
               multiple
-              style="display: none"
+              hidden
               @change="handleFileSelect"
             />
 
-            <div v-if="fileEntries.length" class="attach-tray">
-              <div class="file-chips">
-                <div
-                  v-for="entry in fileEntries"
-                  :key="entry.uid"
-                  class="file-chip"
-                  :title="entry.file.name"
+            <ul v-if="fileEntries.length" class="file-chips">
+              <li v-for="entry in fileEntries" :key="entry.uid" class="file-chip" :title="entry.file.name">
+                <span v-if="entry.status === 'uploading'" class="file-chip__spinner"></span>
+                <img v-else-if="isImage(entry.file)" :src="getPreviewUrl(entry)" class="file-chip__img" alt="" />
+                <LucideIcon v-else name="file-text" :size="16" class="file-chip__icon" />
+                <span class="file-chip__name">{{ entry.file.name }}</span>
+                <span class="file-chip__size">{{ formatFileSize(entry.file.size) }}</span>
+                <button
+                  type="button"
+                  class="file-chip__remove"
+                  :aria-label="`Remove ${entry.file.name}`"
+                  @click="removeFile(entry.uid)"
                 >
-                  <span v-if="entry.status === 'uploading'" class="file-chip-spinner"></span>
-                  <img v-else-if="entry.file.type.startsWith('image/')" :src="getPreviewUrl(entry)" class="file-chip-img" alt="" />
-                  <svg v-else width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="file-chip-icon"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-                  <span class="file-chip-name">{{ entry.file.name }}</span>
-                  <button type="button" class="file-chip-remove" @click="removeFile(entry.uid)">✕</button>
-                </div>
-              </div>
-            </div>
-
-            <button type="button" class="attach-fab" :disabled="fileEntries.length >= MAX_FILES" aria-label="Attach a PDF or image" @click="fileInputRef.click()">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
-            </button>
+                  <LucideIcon name="x" :size="12" :stroke-width="2.5" />
+                </button>
+              </li>
+            </ul>
             <p v-if="uploadError" class="upload-error">{{ uploadError }}</p>
+
+            <div class="ai-card__bar">
+              <div class="ai-card__attach">
+                <FButton variant="secondary" :disabled="fileEntries.length >= MAX_FILES" @click="fileInputRef.click()">
+                  <LucideIcon name="paperclip" :size="16" />
+                  Add PDF or image
+                </FButton>
+                <span class="ai-card__limits">Up to {{ MAX_FILES }} files, {{ MAX_SIZE_MB }} MB each</span>
+              </div>
+              <FButton class="ai-card__create" :disabled="!canGenerate" @click="handleGenerate">
+                {{ buttonText }}
+                <LucideIcon name="arrow-right" :size="16" />
+              </FButton>
+              <FButton
+                class="ai-card__send"
+                size="icon"
+                :disabled="!canGenerate"
+                :aria-label="buttonText"
+                @click="handleGenerate"
+              >
+                <LucideIcon name="arrow-right" :size="20" />
+              </FButton>
+            </div>
           </div>
 
-          <div v-if="suggestions && suggestions.length" class="canvas-chips">
-            <button
-              v-for="(chip, i) in suggestions"
-              :key="i"
-              class="canvas-chip"
-              @click="setPrompt(chip.text)"
-            >{{ chip.label || chip.text }}</button>
+          <div v-if="suggestions && suggestions.length" class="ai-examples">
+            <span class="ai-examples__title">{{ suggestionsTitle }}</span>
+            <div class="ai-examples__list">
+              <FTooltip
+                v-for="chip in suggestions"
+                :key="chip.id || chip.text"
+                :text="chip.text"
+                hint="Click to use this prompt"
+                size="lg"
+                class="ai-example"
+              >
+                <FButton
+                  variant="chip"
+                  :aria-pressed="prompt === chip.text"
+                  class="ai-example__button"
+                  @click="usePrompt(chip.text)"
+                >
+                  <LucideIcon v-if="chip.icon" :name="chip.icon" :size="15" />
+                  <span class="ai-example__label">{{ chip.label || chip.text }}</span>
+                </FButton>
+              </FTooltip>
+            </div>
           </div>
 
-          <button
-            class="canvas-btn"
-            :disabled="!prompt || isAnyUploading"
-            @click="handleGenerate"
-          >
-            {{ buttonText }}
-          </button>
+          <a v-if="templatesUrl" :href="templatesUrl" class="ai-templates-link">
+            {{ templatesText }}
+            <LucideIcon name="arrow-right" :size="16" />
+          </a>
+
           <p v-if="footerItems && footerItems.length" class="canvas-footer">
             <template v-for="(item, i) in footerItems" :key="i">
               <span v-if="i > 0" class="canvas-footer__sep">·</span>
@@ -129,7 +152,7 @@
           <!-- Toolbar -->
           <div class="result-toolbar">
             <button class="toolbar-back" @click="reset">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M5 12l7-7M5 12l7 7"/></svg>
+              <LucideIcon name="arrow-left" :size="14" :stroke-width="2.5" />
               Try another
             </button>
             <span class="toolbar-title">{{ generatedTitle }}</span>
@@ -158,12 +181,21 @@
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import axios from 'axios'
 import SectionHeader from '@/components/v2/SectionHeader.vue'
+import FButton from '@/components/UI/FButton.vue'
+import FTooltip from '@/components/UI/FTooltip.vue'
+import LucideIcon from '@/components/LucideIcon.vue'
 
 const props = defineProps({
   title: { type: Array, default: () => [] },
   description: String,
   type: { type: String, default: 'form' },
+  // Example prompts, e.g. [{ id: 1, text: "Create a patient intake…", label: "Patient intake", icon: "stethoscope" }].
+  // label and icon are optional; without a label the pill shows the whole text.
   suggestions: { type: Array, default: () => [] },
+  suggestionsTitle: { type: String, default: 'Try an example' },
+  // A link under the examples, e.g. to the matching templates. Hidden when empty.
+  templatesUrl: { type: String, default: null },
+  templatesText: { type: String, default: 'Prefer a ready-made one? Browse templates' },
   buttonText: { type: String, default: 'Generate Form' },
   placeholder: { type: String, default: 'Describe the form you need…' },
   footerItems: { type: Array, default: () => [
@@ -184,7 +216,6 @@ const config = useRuntimeConfig()
 const { $notify } = useNuxtApp()
 const prompt = ref('')
 const textareaRef = ref(null)
-const selectedSource = ref('describe')
 const isGenerating = ref(false)
 const surveyUrl = ref('')
 const generatedTitle = ref('')
@@ -226,6 +257,7 @@ const {
   isAnyUploading,
   readyFiles,
   ACCEPTED_TYPES,
+  MAX_SIZE,
   MAX_FILES,
   getPreviewUrl,
   onDragEnter,
@@ -237,29 +269,33 @@ const {
   clearFiles,
 } = useAiFileAttachments()
 
-const sources = [
-  { id: 'describe', label: 'Describe it' },
-  { id: 'questions', label: 'Paste questions' },
-  { id: 'pdf', label: 'PDF' },
-  { id: 'image', label: 'Image' },
-]
+const MAX_SIZE_MB = MAX_SIZE / (1024 * 1024)
 
-const activePlaceholder = computed(() => {
-  if (selectedSource.value === 'questions') return 'Paste the questions you already have…'
-  return typedPlaceholder.value || props.placeholder
-})
+const activePlaceholder = computed(() => typedPlaceholder.value || props.placeholder)
 
-function selectSource(source) {
-  selectedSource.value = source
-  if (source === 'pdf' || source === 'image') {
-    fileInputRef.value.accept = source === 'pdf' ? 'application/pdf' : 'image/*'
-    fileInputRef.value.click()
-    return
-  }
+// A prompt, a file or both is enough; the app builds the form from whichever it gets.
+const hasInput = computed(() => prompt.value.trim() !== '' || readyFiles.value.length > 0)
+const canGenerate = computed(() => hasInput.value && !isAnyUploading.value)
+
+/** Puts an example's full prompt in the box, ready to edit or send. */
+function usePrompt(text) {
+  prompt.value = text
   textareaRef.value?.focus()
 }
 
-const setPrompt = (text) => { prompt.value = text }
+const isImage = (file) => file.type.startsWith('image/')
+
+/**
+ * Shows a file size the way people read it.
+ * @param {number} bytes e.g. 245760
+ * @returns {string} e.g. "240 KB" or "2.4 MB"
+ */
+function formatFileSize(bytes) {
+  const kilobytes = bytes / 1024
+  if (kilobytes < 1024) return `${Math.max(1, Math.round(kilobytes))} KB`
+
+  return `${(kilobytes / 1024).toFixed(1)} MB`
+}
 
 const typedPlaceholder = ref('')
 let typeTimer = null
@@ -309,7 +345,7 @@ const pollStatus = async (processId) => {
 }
 
 const handleGenerate = async () => {
-  if (!prompt.value) return
+  if (!canGenerate.value) return
   isGenerating.value = true
   surveyUrl.value = ''
   generatedTitle.value = ''
@@ -317,7 +353,7 @@ const handleGenerate = async () => {
   startProgress()
 
   try {
-    const body = { prompt: prompt.value, type: apiType.value }
+    const body = { prompt: prompt.value.trim(), type: apiType.value }
     if (readyFiles.value.length) body.files = readyFiles.value
 
     const { data } = await axios.post(`${config.public.appUrl}/api/site/public_ai_previews`, body)
@@ -449,57 +485,6 @@ const editUrl = computed(() =>
   margin: 0 auto;
 }
 
-.canvas-footer {
-  margin-top: 12px;
-  font-size: 12px;
-  color: var(--clr-text-secondary);
-  text-align: center;
-}
-
-.canvas-footer__sep {
-  margin: 0 4px;
-}
-
-.source-picker {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 14px;
-}
-
-.source-picker__label {
-  color: #667085;
-  font-size: 12.5px;
-  font-weight: 600;
-}
-
-.source-picker__option {
-  padding: 7px 11px;
-  background: #ffffff;
-  border: 1px solid #e4d7ff;
-  border-radius: 8px;
-  color: #5b34b1;
-  font: inherit;
-  font-size: 12.5px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background .15s, border-color .15s, color .15s;
-}
-
-.source-picker__option:hover,
-.source-picker__option.is-active {
-  background: #f4f0ff;
-  border-color: #9777e0;
-  color: #53389e;
-}
-
-.source-picker__option:focus-visible {
-  outline: 3px solid rgba(127, 86, 217, .24);
-  outline-offset: 2px;
-}
-
 /* ─── Canvas ────────────────────────────────────────────── */
 .ai-canvas {
   width: 100%;
@@ -508,120 +493,79 @@ const editUrl = computed(() =>
 
 /* ─── Input state ───────────────────────────────────────── */
 .canvas-input {
-  background: #ffffff;
-  border: 1px solid #eaecf0;
-  border-radius: 18px;
-  padding: 24px;
-  box-shadow: 0 20px 50px rgba(16, 24, 40, 0.12);
-}
-
-/* Chat box: textarea + attachment tray in one bordered container */
-.chat-box {
   position: relative;
   display: flex;
   flex-direction: column;
-  border: 1px solid #eaecf0;
-  border-radius: 10px;
-  background: #ffffff;
-  overflow: hidden;
-  transition: border-color 0.2s, box-shadow 0.2s;
-  margin-bottom: 16px;
+  align-items: center;
+  gap: var(--space-5);
 }
 
-.chat-box:focus-within {
-  border-color: var(--clr-primary);
-  box-shadow: 0 0 0 3px rgba(100, 52, 208, 0.1);
-}
-
-.chat-textarea {
+.ai-card {
   width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-2) var(--space-2) var(--space-3);
+  background: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(16, 24, 40, 0.12);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.ai-card:focus-within,
+.canvas-input.is-dragging .ai-card {
+  border-color: var(--border-violet);
+  box-shadow: 0 20px 50px rgba(16, 24, 40, 0.12), 0 0 0 3px rgba(100, 52, 208, 0.1);
+}
+
+.ai-card__textarea {
+  display: block;
+  width: 100%;
+  min-height: 112px;
+  padding: 14px var(--space-4) var(--space-2);
   border: none;
   outline: none;
   background: transparent;
-  padding: 14px 16px 44px;
-  font-size: 15px;
+  color: var(--fg-1);
   font-family: inherit;
-  color: var(--clr-text-primary);
-  resize: none;
+  font-size: var(--fs-md);
   line-height: 1.5;
+  resize: none;
 }
 
-.attach-tray {
-  border-top: 1px solid #eaecf0;
-  padding: 5px 8px;
-  background: #f9fafb;
-}
+.ai-card__textarea::placeholder { color: var(--fg-muted); }
 
-.attach-fab {
-  position: absolute;
-  left: 10px;
-  bottom: 10px;
-  display: inline-grid;
-  place-items: center;
-  width: 28px;
-  height: 28px;
-  padding: 0;
-  border: 1px solid #d0d5dd;
-  border-radius: 50%;
-  background: #ffffff;
-  color: #667085;
-  cursor: pointer;
-  transition: background .15s, border-color .15s, color .15s;
-}
-
-.attach-fab:hover:not(:disabled) {
-  border-color: #9777e0;
-  background: #f7f3ff;
-  color: #6941c6;
-}
-
-.attach-fab:disabled { opacity: .45; cursor: not-allowed; }
-
-.attach-fab:focus-visible {
-  outline: 3px solid rgba(127, 86, 217, .24);
-  outline-offset: 2px;
-}
-
-.canvas-chips {
+.ai-card__bar {
   display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 18px;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: 0 var(--space-1) 0 var(--space-2);
 }
 
-.canvas-chip {
-  padding: 6px 10px;
-  background: #ffffff;
-  border: 1px solid #e4d7ff;
-  color: #5b34b1;
-  border-radius: 9999px;
-  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 0.15s, transform 0.15s;
-  font-family: inherit;
-  max-width: 100%;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+.ai-card__attach {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
 }
 
-.canvas-chip:hover {
-  background: #f7f3ff;
-  border-color: #b9a2f3;
-  transform: translateY(-1px);
+.ai-card__limits {
+  color: var(--fg-3);
+  font-size: var(--fs-xs);
 }
 
-.canvas-input {
-  position: relative;
+.ai-card__create {
+  min-height: 44px;
+  font-size: 15px;
 }
 
-.canvas-input.is-dragging .chat-box {
-  border-color: var(--clr-primary);
-  box-shadow: 0 0 0 3px rgba(100, 52, 208, 0.15);
+.ai-card__create:not(:disabled) {
+  box-shadow: 0 14px 30px rgba(100, 52, 208, 0.28), 0 4px 10px rgba(86, 37, 189, 0.16);
 }
+
+/* Shown only on phones. Two classes, so it wins over FButton's own display rule. */
+.ai-card__bar .ai-card__send { display: none; }
 
 .drop-overlay {
   position: absolute;
@@ -631,163 +575,186 @@ const editUrl = computed(() =>
   align-items: center;
   justify-content: center;
   background: rgba(245, 240, 255, 0.94);
-  border: 2px dashed var(--clr-primary);
+  border: 2px dashed var(--violet-500);
   border-radius: 20px;
-  color: var(--clr-primary);
-  font-size: 14px;
-  font-weight: 600;
+  color: var(--violet-500);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
   pointer-events: none;
 }
 
+/* Attached files */
 .file-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 10px;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-1) var(--space-3) var(--space-2);
+  list-style: none;
 }
 
 .file-chip {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  max-width: 160px;
-  padding: 3px 7px;
-  background: var(--clr-primary-light);
-  border: 1px solid var(--clr-primary-light-hover);
-  border-radius: 6px;
-  font-size: 11px;
-  color: var(--clr-primary);
+  gap: var(--space-2);
+  max-width: 100%;
+  padding: 6px var(--space-2) 6px 10px;
+  border: 1px solid var(--border-light);
+  border-radius: var(--r-lg);
+  background: var(--bg-grey-50);
+  color: var(--fg-strong);
+  font-size: 13px;
 }
 
-.file-chip-icon {
+.file-chip__icon {
   flex-shrink: 0;
-  width: 12px;
-  height: 12px;
+  color: var(--violet-500);
 }
 
-.file-chip-img {
+.file-chip__img {
   width: 16px;
   height: 16px;
-  object-fit: cover;
-  border-radius: 4px;
   flex-shrink: 0;
+  border-radius: 4px;
+  object-fit: cover;
 }
 
-.file-chip-spinner {
-  width: 13px;
-  height: 13px;
+.file-chip__spinner {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
   border: 2px solid rgba(100, 52, 208, 0.2);
-  border-top-color: var(--clr-primary);
+  border-top-color: var(--violet-500);
   border-radius: 50%;
   animation: chip-spin 0.7s linear infinite;
-  flex-shrink: 0;
 }
 
 @keyframes chip-spin {
   to { transform: rotate(360deg); }
 }
 
-.file-chip-name {
-  flex: 1;
+.file-chip__name {
+  min-width: 0;
   overflow: hidden;
+  font-weight: 500;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-weight: 500;
 }
 
-.file-chip-remove {
-  background: none;
-  border: none;
-  cursor: pointer;
-  font-size: 11px;
-  color: var(--clr-primary);
-  padding: 0 2px;
-  line-height: 1;
+.file-chip__size {
   flex-shrink: 0;
+  color: var(--fg-3);
 }
 
-.attach-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-
-.attach-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 3px 8px;
-  background: none;
-  border: 1px solid #d0d5dd;
-  border-radius: 8px;
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--clr-text-secondary);
+.file-chip__remove {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  padding: 0;
+  border: none;
+  border-radius: var(--r-full);
+  background: transparent;
+  color: var(--fg-3);
   cursor: pointer;
-  font-family: inherit;
-  transition: border-color 0.15s, color 0.15s, background 0.15s;
 }
 
-.attach-btn svg {
-  width: 12px;
-  height: 12px;
-}
-
-.attach-btn:hover:not(:disabled) {
-  border-color: var(--clr-primary);
-  color: var(--clr-primary);
-  background: var(--clr-primary-light);
-}
-
-.attach-btn:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
-}
-
-.attach-meta {
-  font-size: 10px;
-  color: var(--clr-text-secondary);
-  opacity: 0.8;
+.file-chip__remove:hover {
+  background: var(--gray-200);
+  color: var(--fg-1);
 }
 
 .upload-error {
-  font-size: 11px;
+  margin: 0 var(--space-3) var(--space-2);
   color: #d92d20;
-  margin: 8px 0 0;
+  font-size: var(--fs-xs);
 }
 
-.canvas-btn {
-  width: 100%;
-  min-height: 48px;
-  padding: 14px 22px;
-  background: #7f56d9;
-  color: #fff;
-  border: 1px solid #7f56d9;
-  border-radius: 9999px;
-  box-shadow: 0 6px 16px rgba(127, 86, 217, 0.28);
-  font-size: 15.5px;
-  font-weight: 600;
-  font-family: inherit;
-  cursor: pointer;
-  transition: background 0.2s, transform 0.15s;
+/* Example prompts */
+.ai-examples {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
 }
 
-.canvas-btn:hover:not(:disabled) {
-  background: #6941c6;
-  border-color: #6941c6;
-  transform: translateY(-1px);
-  box-shadow: 0 10px 22px rgba(127, 86, 217, 0.34);
+.ai-examples__title {
+  color: var(--fg-3);
+  font-size: 13px;
+  font-weight: var(--fw-semibold);
 }
 
-.canvas-btn:disabled {
-  background: #f4f0ff;
-  border-color: #e4d7ff;
-  box-shadow: none;
-  color: #a18ad1;
-  cursor: not-allowed;
+.ai-examples__list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
 }
 
+.ai-examples .ai-example__button {
+  max-width: 100%;
+  min-height: 38px;
+  padding: 0 14px 0 12px;
+  gap: 7px;
+  font-size: 13.5px;
+}
+
+.ai-example__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ai-templates-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--violet-500);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  text-decoration: none;
+}
+
+.ai-templates-link:hover { color: var(--violet-600); }
+
+.canvas-footer {
+  margin: 0;
+  color: var(--fg-2);
+  font-size: 13px;
+  text-align: center;
+}
+
+.canvas-footer__sep { margin: 0 4px; }
+
+/* Phone: attach and a round send button in one row; examples as a list. */
+@media (max-width: 575px) {
+  .canvas-input { align-items: stretch; }
+  .ai-card { padding: 6px var(--space-3) var(--space-3); border-radius: 16px; gap: 10px; }
+  .ai-card__textarea { min-height: 124px; padding: 10px var(--space-1) 0; }
+  .ai-card__bar { padding: 0; }
+  .ai-card__bar .ai-card__limits,
+  .ai-card__bar .ai-card__create { display: none; }
+  .ai-card__bar .ai-card__send { display: inline-flex; }
+  .file-chips { padding: 0; }
+  .upload-error { margin: 0; }
+
+  .ai-examples { align-items: stretch; gap: var(--space-2); }
+  .ai-examples__list { flex-direction: column; flex-wrap: nowrap; }
+  .ai-examples .ai-example { display: flex; }
+  .ai-examples .ai-example__button {
+    flex: 1;
+    justify-content: flex-start;
+    min-height: 44px;
+    padding: var(--space-2) var(--space-3);
+    gap: 10px;
+    border-radius: var(--r-xl);
+    box-shadow: none;
+    white-space: normal;
+    text-align: left;
+    line-height: 18px;
+  }
+  .ai-templates-link { justify-content: center; text-align: center; }
+}
 
 /* ─── Loading state ─────────────────────────────────────── */
 .canvas-loading {
