@@ -5,7 +5,10 @@
       type="Form"
       :hideIcons="false"
       buttonText="Create free questionnaire"
-      placeholder="Describe the questionnaire you need…"
+      placeholder="Describe your questionnaire, paste your questions, or add a PDF or image…"
+      suggestionsTitle="Try one of the most asked for"
+      templatesUrl="/templates/categories/survey-forms/"
+      templatesText="Prefer a ready-made one? Browse questionnaire templates"
       badgeText="TRY IT NOW. NO SIGN-UP REQUIRED."
       :title="c0_title"
       :suggestions="c0_suggestions"
@@ -614,21 +617,43 @@ const c0_title = [
     bold: true,
   },
 ]
+// Examples built from the most common questionnaire prompts people typed into the AI builder.
 const c0_suggestions = [
   {
     id: 9,
+    icon: 'graduation-cap',
+    label: 'Student feedback on this term',
     text: 'Create a student feedback questionnaire about this term, with rating scales and one open question.',
-    label: null,
   },
   {
     id: 10,
+    icon: 'stethoscope',
+    label: 'Patient intake with medical history',
     text: 'Create a patient intake questionnaire with symptoms, medical history and contact details.',
-    label: null,
   },
   {
     id: 8,
+    icon: 'flask-conical',
+    label: 'Anonymous research with consent',
     text: 'Create an anonymous questionnaire for my research project, with a consent question and Likert-scale items.',
-    label: null,
+  },
+  {
+    id: 11,
+    icon: 'users',
+    label: 'Employee workload and support',
+    text: 'Create an anonymous employee survey about workload, team support and growth, with rating scales.',
+  },
+  {
+    id: 12,
+    icon: 'shopping-bag',
+    label: 'Market research for a new product',
+    text: 'Create a market research questionnaire about a new product: who buys it, how often, and what price feels fair.',
+  },
+  {
+    id: 13,
+    icon: 'smile',
+    label: 'Customer satisfaction, 0 to 10',
+    text: 'Create a customer satisfaction survey with a 0 to 10 recommend question and one open comment box.',
   },
 ]
 const c0_footerItems = [
