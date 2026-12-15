@@ -236,7 +236,7 @@ function toPdfPage(item) {
   border-radius: var(--r-full);
 }
 
-/* The same window-button colours as the form template preview's browser bar. */
+/* The usual red, yellow and green window-button colours. */
 .preview__dot--red {
   background: #ff5f57;
 }
@@ -268,7 +268,7 @@ function toPdfPage(item) {
   box-shadow: none;
 }
 
-/* Device sizes mean little on a small screen, as on form template pages. */
+/* Device sizes mean little on a small screen. */
 @media (max-width: 1024px) {
   .preview__devices {
     display: none;
