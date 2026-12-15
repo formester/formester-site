@@ -915,30 +915,35 @@ const c4_itemList = [
   {
     id: 9001,
     title: 'Unlimited questionnaires and responses',
+    icon: 'infinity',
     description: 'Make as many questionnaires as you need and collect as many answers as you get. There is no cap on questions per questionnaire either.',
     description_markdown: '',
   },
   {
     id: 9002,
     title: 'AI that reads your files',
+    icon: 'scan-text',
     description: 'Build 2 questionnaires a day with AI. Upload a PDF or an image (PNG, JPG, GIF or WebP) up to 10 MB, and the AI turns it into questions.',
     description_markdown: '',
   },
   {
     id: 9003,
     title: 'Every question type',
+    icon: 'list-checks',
     description: 'Rating scales, ranking, matrix grids, picture choice, file uploads and signatures are all on the free plan.',
     description_markdown: '',
   },
   {
     id: 9004,
     title: 'Sharing and reports',
+    icon: 'share-2',
     description: 'Share by link, QR code or embed. See a chart for each question, where people drop off, and download the answers as a CSV file.',
     description_markdown: '',
   },
   {
     id: 9005,
     title: 'Integrations',
+    icon: 'blocks',
     title_url: '/integrations/',
     description: 'Send answers to one Google Sheet, and to Slack, Notion, Mailchimp or Zapier.',
     description_markdown: 'Send answers to one Google Sheet, and to [Slack](/integrations/slack/), [Notion](/integrations/notion/), Mailchimp or Zapier.',
@@ -946,6 +951,7 @@ const c4_itemList = [
   {
     id: 9006,
     title: 'What needs a paid plan',
+    icon: 'crown',
     description: 'Logic that shows or skips questions, and removing Formester branding, start on the Personal plan. Seeing unfinished answers and PDF exports are on Business.',
     description_markdown: 'Logic that shows or skips questions, and removing Formester branding, start on the [Personal plan](/pricing/). [Seeing unfinished answers](/features/partial-submissions/) and PDF exports are on Business.',
   }
