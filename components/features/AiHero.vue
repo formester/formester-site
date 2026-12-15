@@ -242,12 +242,10 @@ const sources = [
   { id: 'questions', label: 'Paste questions' },
   { id: 'pdf', label: 'PDF' },
   { id: 'image', label: 'Image' },
-  { id: 'url', label: 'URL' },
 ]
 
 const activePlaceholder = computed(() => {
   if (selectedSource.value === 'questions') return 'Paste the questions you already have…'
-  if (selectedSource.value === 'url') return 'Paste a public URL you want to turn into a form…'
   return typedPlaceholder.value || props.placeholder
 })
 
