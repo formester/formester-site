@@ -174,7 +174,7 @@ publishedAt: "2026-05-17T03:51:03.593Z"
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Run the vote with a ranking question</p>
 <p style="margin:0 0 20px 0;font-size:14px;line-height:1.55;color:#f4ebff;font-family:inherit;">Voters put the candidates in order, each position used once. Keep it anonymous and cap the responses. Close it on a date. Voters never need to sign in. Free plan with unlimited forms and responses.</p>
 <a href="https://app.formester.com/users/sign_up" style="display:inline-block;padding:12px 24px;background:#ffffff;color:#6941c6;text-decoration:none;font-weight:700;border-radius:9999px;font-family:inherit;">Try Formester free</a>
-<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever · No credit card · {{userCount}} teams</p>
+<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever · No credit card · {{teamCount}} teams</p>
 </div>
 
 <h2>Related reading</h2>
