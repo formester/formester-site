@@ -130,6 +130,13 @@
       class="page-component-item"
     />
 
+    <ThreeColBenefits
+      :description="c10_description"
+      :title="c10_title"
+      :itemList="c10_itemList"
+      class="page-component-item"
+    />
+
     <section class="page-component-item">
       <div class="raw-html-content">
         <div class="raw-html-embed">
@@ -952,11 +959,11 @@ const c4_itemList = [
   }
 ]
 const c8_description =
-  'Create, customize, and share professional questionnaires and surveys in seconds. It helps you collect better responses, automate workflows, partial-submission recovery, drop-off analytics, and analyze results without any coding.'
+  'Make the questionnaire fit the people answering it, then put it where they are.'
 const c8_title = [
   {
-    id: 321,
-    text: 'Use Our AI Questionnaire Maker that Built For Actual Research',
+    id: 9100,
+    text: 'Logic, Design and Sharing',
     highlight: false,
     color: null,
     bold: null,
@@ -964,208 +971,60 @@ const c8_title = [
 ]
 const c8_itemList = [
   {
-    id: 500,
-    title: 'Templates that fit real research',
-    description:
-      'Pick from market-research questionnaires, employee engagement, customer satisfaction, NPS, Likert-scale assessments, course evaluations, and event feedback. Every template ships with question logic and scoring already wired up. You change the words; the structure stays the same.',
+    id: 9101,
+    title: 'Logic that skips questions',
+    description: 'Show or skip questions based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
     description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 678,
-      imageAlt: 'rocket icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2130,
-        name: 'flexible.svg',
-        alternativeText: null,
-        caption: null,
-        width: 69,
-        height: 69,
-        formats: null,
-        hash: 'flexible_289850105c',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 0.9,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/flexible_289850105c.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-30T07:55:34.441Z',
-        updatedAt: '2024-09-30T07:55:34.441Z',
-      },
-    },
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/flexible_289850105c.svg', imageAlt: 'logic icon' },
   },
   {
-    id: 497,
-    title: 'AI Generated Questions that takes a PDF, a list, or a prompt',
-    description:
-      'Paste a research brief and get a full questionnaire back. Upload a PDF (study protocol, training deck, course outline) and the AI builds questions grounded in the source. Or paste your existing question list and let the AI structure it, score it, and apply skip logic.',
+    id: 9102,
+    title: 'Your brand, on any plan',
+    description: 'Add your logo and pick a theme. Show one question at a time with card-style questionnaires, which are easy to answer on a phone. Removing Formester branding starts on Personal.',
     description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 670,
-      imageAlt: 'star icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2129,
-        name: 'payment-processing.svg',
-        alternativeText: 'star icon',
-        caption: 'star icon',
-        width: 68,
-        height: 68,
-        formats: null,
-        hash: 'payment_processing_3f1b353410',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 1.2,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/payment_processing_3f1b353410.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-30T07:55:34.424Z',
-        updatedAt: '2024-10-21T05:56:20.012Z',
-      },
-    },
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/legal_document_signatures_3d7c2e2658.svg', imageAlt: 'brand icon' },
   },
   {
-    id: 496,
-    title: 'Custom Branding',
-    description: 'Add your logo, colors, fonts, and a custom domain. Match the questionnaire to a campaign or a study.',
+    id: 9103,
+    title: 'Share it where people are',
+    description: 'Share a link, print a QR code for a room or a flyer, or embed the questionnaire on your website. Close it on a set date or after a set number of answers.',
     description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 673,
-      imageAlt: 'workflow icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1623,
-        name: 'legal-document-signatures.svg',
-        alternativeText: 'signature icon',
-        caption: 'signature icon',
-        width: 69,
-        height: 69,
-        formats: null,
-        hash: 'legal_document_signatures_3d7c2e2658',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 3.59,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/legal_document_signatures_3d7c2e2658.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-07-31T17:26:39.621Z',
-        updatedAt: '2024-10-21T05:56:01.247Z',
-      },
-    },
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/connected_cefd076a47.svg', imageAlt: 'sharing icon' },
+  }
+]
+const c10_description =
+  'Every answer is stored in your Formester account. Read it there, or send it to the tools you already use.'
+const c10_title = [
+  {
+    id: 9200,
+    text: 'See and Use the Answers',
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c10_itemList = [
+  {
+    id: 9201,
+    title: 'A chart for every question',
+    description: 'Each question gets its own chart, so you see how people answered at a glance. Drop-off data shows the question where people stop.',
+    description_markdown: '',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_cd40e12719.svg', imageAlt: 'chart icon' },
   },
   {
-    id: 499,
-    title: 'Smart Logic and Personalization',
-    description:
-      'Show, hide, or branch questions based on previous answers. Skip whole sections for respondents they don\'t apply to. Pipe earlier answers into later questions for context. Set up branching in plain English ("if role is contractor, hide salary section") and Formester converts it.',
+    id: 9202,
+    title: 'Download or sync the answers',
+    description: 'Download every answer as a CSV file for Excel, SPSS or R. Or send new answers to Google Sheets as they come in.',
     description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 676,
-      imageAlt: 'data flow icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1613,
-        name: 'integrations.svg',
-        alternativeText: 'security icon',
-        caption: 'security icon',
-        width: 69,
-        height: 69,
-        formats: null,
-        hash: 'integrations_f083da9aaf',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 3.3,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/integrations_f083da9aaf.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-07-31T16:42:03.856Z',
-        updatedAt: '2024-10-21T05:56:12.217Z',
-      },
-    },
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/integrations_f083da9aaf.svg', imageAlt: 'download icon' },
   },
   {
-    id: 495,
-    title: '1,000+ integrations, plus webhooks and an MCP server',
-    description:
-      'Native connections to HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, GA4, n8n, Pabbly Connect, Mailgun, SendGrid, and Outlook. Add Zapier for the long tail. For developers, Formester ships a public REST API and an MCP server, so Claude or ChatGPT can read responses directly.',
+    id: 9203,
+    title: 'Act on each answer',
+    description: 'Get an email when someone submits, post answers to Slack, or start a workflow. Zapier and webhooks connect Formester to thousands of other apps.',
     description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 677,
-      imageAlt: 'rocket icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1674,
-        name: 'connected.svg',
-        alternativeText: 'connected icon',
-        caption: 'connected icon',
-        width: 69,
-        height: 69,
-        formats: null,
-        hash: 'connected_cefd076a47',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 2.7,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/connected_cefd076a47.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-08-01T07:45:49.427Z',
-        updatedAt: '2024-10-21T05:56:37.557Z',
-      },
-    },
-  },
-  {
-    id: 501,
-    title: 'Real-Time Reports and Insights',
-    description:
-      "Watch responses land in real time. The dashboard shows completion rate, drop-off rate by page, average time spent, and a per-question breakdown for choice and rating fields. Partial Submissions captures answers from respondents who never reached the submit button, so you don't lose insight to incomplete sessions.",
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 675,
-      imageAlt: 'analytics icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1886,
-        name: 'analytics icon.svg',
-        alternativeText: 'analytics icon',
-        caption: 'analytics icon',
-        width: 69,
-        height: 68,
-        formats: null,
-        hash: 'robust_analytics_cd40e12719',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 1.04,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_cd40e12719.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-05T04:56:59.983Z',
-        updatedAt: '2024-09-05T05:03:59.073Z',
-      },
-    },
-  },
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/payment_processing_3f1b353410.svg', imageAlt: 'automation icon' },
+  }
 ]
 const c14_description =
   'Forty-plus questionnaire templates across research, HR, customer feedback, and academic use. Every one ships with question logic, scoring, and a sensible default field order. You change the words; the structure works.'
