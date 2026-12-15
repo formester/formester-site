@@ -55,6 +55,15 @@ export function localeFromPath(path) {
  * @param {Array<Record<string, string>>} [translations]
  * @returns {Array<{hreflang: string, href: string}>} e.g. [{hreflang: "en", href: "https://formester.com/pricing/"}, ...]
  */
+// The `locale` version of an English page path, or `path` unchanged when that page
+// has no translation in `locale` (anchors and external URLs never match).
+export function localizedPath(path, locale, translations = TRANSLATIONS) {
+  if (locale === DEFAULT_LOCALE) return path
+  const target = withTrailingSlash(path)
+  const entry = translations.find((paths) => paths[DEFAULT_LOCALE] === target)
+  return entry?.[locale] ?? path
+}
+
 export function alternateLinks(path, translations = TRANSLATIONS) {
   const target = withTrailingSlash(path)
   const entry = translations.find((paths) => Object.values(paths).includes(target))

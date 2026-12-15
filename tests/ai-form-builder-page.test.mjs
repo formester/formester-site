@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import test from 'node:test'
+import en from '../i18n/messages/en.js'
 
 const page = await readFile(new URL('../pages/ai-form-generator.vue', import.meta.url), 'utf8')
 const hero = await readFile(new URL('../components/features/AiHero.vue', import.meta.url), 'utf8')
@@ -21,9 +22,9 @@ test('AI form builder page leads with proof and does not market a daily AI limit
 })
 
 test('hero exposes every real form source and gives the live builder full width', () => {
-  for (const source of ['Describe it', 'Paste questions', 'PDF', 'Image', 'URL']) {
-    assert.match(hero, new RegExp(`label: '${source}'`))
-  }
+  assert.match(hero, /const SOURCES = \['describe', 'questions', 'pdf', 'image', 'url'\]/)
+  assert.match(hero, /m\.aiHero\.sources\[source\]/)
+  assert.deepEqual(Object.values(en.aiHero.sources), ['Describe it', 'Paste questions', 'PDF', 'Image', 'URL'])
   assert.match(hero, /grid-template-columns: 1fr/)
   assert.match(hero, /rows="3"/)
   assert.match(hero, /class="attach-fab"/)
@@ -46,8 +47,10 @@ test('workflow follows trust proof', () => {
 })
 
 test('generated-form result gives visitors a save path, not only an edit path', () => {
-  assert.match(hero, /Save this form free/)
-  assert.match(hero, /No account yet\? Save your form and keep editing it free\./)
+  assert.match(hero, /m\.aiHero\.saveCta/)
+  assert.match(hero, /m\.aiHero\.saveNote/)
+  assert.match(en.aiHero.saveCta, /Save this form free/)
+  assert.equal(en.aiHero.saveNote, 'No account yet? Save your form and keep editing it free.')
 })
 
 test('the lower CTA returns visitors to the live generator', () => {

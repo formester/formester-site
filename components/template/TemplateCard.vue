@@ -36,13 +36,13 @@
     </div>
     <div class="template-footer">
       <button type="button" class="template-footer__preview" @click="onPreview">
-        <LucideIcon name="eye" :size="15" /> Preview
+        <LucideIcon name="eye" :size="15" /> {{ m.templateCard.preview }}
       </button>
       <a v-if="useUrl" :href="useUrl" class="template-footer__use">
-        Use template <LucideIcon name="arrow-right" :size="14" />
+        {{ m.templateCard.useTemplate }} <LucideIcon name="arrow-right" :size="14" />
       </a>
       <button v-else type="button" class="template-footer__use" @click="onUse">
-        Use template <LucideIcon name="arrow-right" :size="14" />
+        {{ m.templateCard.useTemplate }} <LucideIcon name="arrow-right" :size="14" />
       </button>
     </div>
   </div>
@@ -61,6 +61,8 @@ const props = defineProps({
   // 'h2' when the grid sits right under the page's H1; 'h3' under a section's H2.
   headingTag: { type: String, default: 'h3' },
 })
+
+const m = useMessages()
 
 const emit = defineEmits(['preview'])
 

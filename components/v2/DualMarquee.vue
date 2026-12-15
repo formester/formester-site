@@ -52,7 +52,7 @@
 
     <div v-if="cta?.link" class="dm-cta">
       <FButton :href="cta.link" variant="secondary" size="lg">
-        {{ cta.text || 'Browse all integrations' }} 
+        {{ cta.text || m.integrations.browseAll }} 
         <ArrowRightIcon />
       </FButton>
     </div>
@@ -80,6 +80,8 @@ const props = defineProps({
   cta: { type: Object, default: () => null },
   background: { type: String, default: '' },
 })
+
+const m = useMessages()
 
 const allItems = computed(() => [...props.integrations])
 const rowOneItems = computed(() => allItems.value.slice(0, Math.ceil(allItems.value.length / 2)))

@@ -25,18 +25,18 @@
           @dragleave.prevent="onDragLeave"
           @drop.prevent="onDrop"
         >
-          <div v-if="isDragging" class="drop-overlay">Drop files here</div>
+          <div v-if="isDragging" class="drop-overlay">{{ m.aiHero.dropFiles }}</div>
 
-          <div class="source-picker" aria-label="Choose a form source">
-            <span class="source-picker__label">Start with</span>
+          <div class="source-picker" :aria-label="m.aiHero.sourcePicker">
+            <span class="source-picker__label">{{ m.aiHero.startWith }}</span>
             <button
-              v-for="source in sources"
-              :key="source.id"
+              v-for="source in SOURCES"
+              :key="source"
               type="button"
               class="source-picker__option"
-              :class="{ 'is-active': selectedSource === source.id }"
-              @click="selectSource(source.id)"
-            >{{ source.label }}</button>
+              :class="{ 'is-active': selectedSource === source }"
+              @click="selectSource(source)"
+            >{{ m.aiHero.sources[source] }}</button>
           </div>
 
           <div class="chat-box">
@@ -75,7 +75,7 @@
               </div>
             </div>
 
-            <button type="button" class="attach-fab" :disabled="fileEntries.length >= MAX_FILES" aria-label="Attach a PDF or image" @click="fileInputRef.click()">
+            <button type="button" class="attach-fab" :disabled="fileEntries.length >= MAX_FILES" :aria-label="m.aiHero.attach" @click="fileInputRef.click()">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
             </button>
             <p v-if="uploadError" class="upload-error">{{ uploadError }}</p>
@@ -95,10 +95,10 @@
             :disabled="!prompt || isAnyUploading"
             @click="handleGenerate"
           >
-            {{ buttonText }}
+            {{ resolvedButtonText }}
           </button>
-          <p v-if="footerItems && footerItems.length" class="canvas-footer">
-            <template v-for="(item, i) in footerItems" :key="i">
+          <p v-if="resolvedFooterItems && resolvedFooterItems.length" class="canvas-footer">
+            <template v-for="(item, i) in resolvedFooterItems" :key="i">
               <span v-if="i > 0" class="canvas-footer__sep">·</span>
               {{ item.text }}
             </template>
@@ -109,9 +109,9 @@
         <div v-else-if="isGenerating" key="loading" class="canvas-loading">
           <div class="loading-label">
             <span class="loading-dot"></span>
-            Generating your form…
+            {{ m.aiHero.generating }}
           </div>
-          <p class="loading-hint">This may take a minute. Hang tight!</p>
+          <p class="loading-hint">{{ m.aiHero.generatingHint }}</p>
           <div class="loading-skeleton" aria-hidden="true">
             <div v-for="n in 4" :key="n" class="sk-row" :style="{ animationDelay: 0.2 + n * 0.45 + 's' }">
               <span class="sk-label" :style="{ width: 28 + (n % 3) * 14 + '%' }"></span>
@@ -121,7 +121,7 @@
           <div class="progress-bar-wrap">
             <div class="progress-bar-fill" :style="{ width: progress + '%' }"></div>
           </div>
-          <div class="progress-text">{{ progress }}% completed</div>
+          <div class="progress-text">{{ m.aiHero.progress(progress) }}</div>
         </div>
 
         <!-- State: Result -->
@@ -130,12 +130,12 @@
           <div class="result-toolbar">
             <button class="toolbar-back" @click="reset">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M5 12l7-7M5 12l7 7"/></svg>
-              Try another
+              {{ m.aiHero.tryAnother }}
             </button>
             <span class="toolbar-title">{{ generatedTitle }}</span>
             <div class="toolbar-actions">
-              <span class="toolbar-save-note">No account yet? Save your form and keep editing it free.</span>
-              <a :href="editUrl" target="_blank" class="toolbar-cta">Save this form free →</a>
+              <span class="toolbar-save-note">{{ m.aiHero.saveNote }}</span>
+              <a :href="editUrl" target="_blank" class="toolbar-cta">{{ m.aiHero.saveCta }}</a>
             </div>
           </div>
 
@@ -144,7 +144,7 @@
             :src="surveyUrl"
             class="result-iframe"
             frameborder="0"
-            title="Form preview"
+            :title="m.aiHero.previewTitle"
           ></iframe>
         </div>
 
@@ -164,14 +164,18 @@ const props = defineProps({
   description: String,
   type: { type: String, default: 'form' },
   suggestions: { type: Array, default: () => [] },
-  buttonText: { type: String, default: 'Generate Form' },
-  placeholder: { type: String, default: 'Describe the form you need…' },
-  footerItems: { type: Array, default: () => [
-    { text: 'Free forever' },
-    { text: 'No credit card' },
-    { text: 'Your prompt stays private' },
-  ]},
+  // buttonText, placeholder and footerItems default to the locale's messages when left out.
+  buttonText: { type: String, default: undefined },
+  placeholder: { type: String, default: undefined },
+  footerItems: { type: Array, default: undefined },
 })
+
+const m = useMessages()
+const resolvedButtonText = computed(() => (props.buttonText === undefined ? m.value.aiHero.button : props.buttonText))
+const resolvedPlaceholder = computed(() => (props.placeholder === undefined ? m.value.aiHero.placeholder : props.placeholder))
+const resolvedFooterItems = computed(() =>
+  props.footerItems === undefined ? m.value.aiHero.footer.map((text) => ({ text })) : props.footerItems,
+)
 
 const CMS_TYPE_MAP = {
   'Form': 'form',
@@ -237,18 +241,12 @@ const {
   clearFiles,
 } = useAiFileAttachments()
 
-const sources = [
-  { id: 'describe', label: 'Describe it' },
-  { id: 'questions', label: 'Paste questions' },
-  { id: 'pdf', label: 'PDF' },
-  { id: 'image', label: 'Image' },
-  { id: 'url', label: 'URL' },
-]
+const SOURCES = ['describe', 'questions', 'pdf', 'image', 'url']
 
 const activePlaceholder = computed(() => {
-  if (selectedSource.value === 'questions') return 'Paste the questions you already have…'
-  if (selectedSource.value === 'url') return 'Paste a public URL you want to turn into a form…'
-  return typedPlaceholder.value || props.placeholder
+  if (selectedSource.value === 'questions') return m.value.aiHero.questionsPlaceholder
+  if (selectedSource.value === 'url') return m.value.aiHero.urlPlaceholder
+  return typedPlaceholder.value || resolvedPlaceholder.value
 })
 
 function selectSource(source) {
@@ -335,7 +333,7 @@ const handleGenerate = async () => {
   } catch (err) {
     stopProgress()
     console.error('Generation failed:', err)
-    $notify({ text: 'Unable to generate your form. Please try again.', type: 'error' })
+    $notify({ text: m.value.aiHero.error, type: 'error' })
   } finally {
     isGenerating.value = false
   }

@@ -1,18 +1,22 @@
 <template>
   <div class="col-lg-3 col-sm-8 mt-3">
-    <div class="pricing__card d-flex flex-column" :class="{ hglt: highlight }">
+    <div
+      class="pricing__card d-flex flex-column"
+      :class="{ hglt: highlighted }"
+      :data-badge="highlighted ? m.pricing.mostPopular : undefined"
+    >
       <div class="d-flex flex-column align-items-stretch text-start p-4">
         <h2 class="pricing__category">{{ plan.name }}</h2>
         <div class="d-flex align-items-baseline mt-2 mb-3">
           <span v-if="false" class="pricing__striked me-2">
             {{ plan.prevPrice }}
           </span>
-          <div v-if="plan.name === 'Enterprise'">
-            <span class="pricing__amount">Let's Talk</span>
+          <div v-if="plan.id === 'enterprise'">
+            <span class="pricing__amount">{{ m.pricing.letsTalk }}</span>
           </div>
           <div v-else>
             <span class="pricing__amount">{{ plan.price }}</span>
-            <span class="pricing__timeline ms-1">per month</span>
+            <span class="pricing__timeline ms-1">{{ m.pricing.perMonth }}</span>
           </div>
         </div>
         <p class="pricing__description mb-4">
@@ -39,54 +43,25 @@
   </div>
 </template>
 
-<script>
-export default {
-  props: {
-    plan: { type: Object, required: true },
-    highlighted: { type: Boolean, default: false },
-    muted: { type: Boolean, default: false },
-    contactSales: { type: Boolean, default: false },
-  },
-  data() {
-    return {
-      highlight: this.highlighted,
-    }
-  },
-  computed: {
-    planTextButton() {
-      if (this.plan.name === 'Free') {
-        return 'Free forever'
-      } else if (this.plan.name === 'Enterprise') {
-        return 'Contact sales'
-      }
-      return 'Get Started'
-    },
-    buttonLink() {
-      if (this.contactSales) {
-        return 'mailto:sales@formester.com'
-      } else {
-        return 'https://app.formester.com/users/sign_up'
-      }
-    },
-    keyFeaturesHeading() {
-      if (this.plan.name === 'Free') {
-        return 'Key Features'
-      } else if (this.plan.name === 'Personal') {
-        return 'Everthing in free, plus'
-      } else {
-        return 'Everthing in personal, plus'
-      }
-    },
-  },
-  methods: {
-    addHighlight() {
-      this.highlight = true
-    },
-    removeHighlight() {
-      this.highlight = false
-    },
-  },
-}
+<script setup>
+const props = defineProps({
+  // plan.id ('free', 'personal', 'business', 'enterprise') drives the button text;
+  // plan.name is display text and can be translated.
+  plan: { type: Object, required: true },
+  highlighted: { type: Boolean, default: false },
+  muted: { type: Boolean, default: false },
+  contactSales: { type: Boolean, default: false },
+})
+
+const m = useMessages()
+
+const planTextButton = computed(() => {
+  if (props.plan.id === 'free') return m.value.pricing.freeForever
+  if (props.plan.id === 'enterprise') return m.value.pricing.contactSales
+  return m.value.pricing.getStarted
+})
+
+const buttonLink = computed(() => (props.contactSales ? 'mailto:sales@formester.com' : m.value.links.signup))
 </script>
 
 <style scoped>
@@ -125,7 +100,7 @@ export default {
 }
 
 .pricing__card.hglt::before {
-  content: 'MOST POPULAR';
+  content: attr(data-badge);
   position: absolute;
   top: -12px;
   left: 50%;

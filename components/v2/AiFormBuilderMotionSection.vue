@@ -2,18 +2,17 @@
   <section id="ai-form-builder-demo" class="ai-motion-section">
     <div class="ai-motion-section__inner">
       <div class="ai-motion-section__intro">
-        <p class="ai-motion-section__eyebrow">AI Form Builder</p>
-        <h2 class="ai-motion-section__heading">From an idea to a working form</h2>
+        <p class="ai-motion-section__eyebrow">{{ m.aiBuilderDemo.eyebrow }}</p>
+        <h2 class="ai-motion-section__heading">{{ m.aiBuilderDemo.heading }}</h2>
         <p class="ai-motion-section__description">
-          Describe what you need. Formester’s AI agent structures the questions, adds logic and validation, and gives
-          you a form that is ready to edit and publish.
+          {{ m.aiBuilderDemo.description }}
         </p>
       </div>
 
       <div class="ai-motion-section__demo">
         <iframe
           src="/ai-form-builder-motion/index.html"
-          title="Formester AI agent building and reviewing a client onboarding form"
+          :title="m.aiBuilderDemo.frameTitle"
           loading="lazy"
           scrolling="no"
           class="ai-motion-section__frame"
@@ -22,8 +21,8 @@
       </div>
 
       <div class="ai-motion-section__cta-row">
-        <FButton href="/ai-form-generator/" variant="primary" size="lg">
-          Try the AI form builder
+        <FButton :href="localePath('/ai-form-generator/')" variant="primary" size="lg">
+          {{ m.aiBuilderDemo.cta }}
           <IconArrowRight />
         </FButton>
       </div>
@@ -35,6 +34,9 @@
 import FButton from '@/components/UI/FButton.vue'
 import IconArrowRight from '@/components/icons/ArrowRightIcon.vue'
 import AiFormBuilderMobileGraphic from '@/components/v2/AiFormBuilderMobileGraphic.vue'
+
+const m = useMessages()
+const localePath = useLocalePath()
 </script>
 
 <style scoped>

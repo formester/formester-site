@@ -42,33 +42,43 @@
 <script setup>
 import { computed } from 'vue'
 import { getStrapiImage } from '@/utils/strapiImage'
+import { LOCALES } from '~/i18n/routes.js'
 
-const stars5 = { url: '/5-stars.svg', alternativeText: '5 stars', width: 139, height: 24 }
-const stars4_5 = { url: '/4.5-stars.svg', alternativeText: '4.5 stars', width: 139, height: 24 }
+const m = useMessages()
+const locale = useLocale()
 
-const DEFAULT_BADGES = [
-  {
-    id: 'default-product-hunt',
-    ratingNumber: '5/5',
-    href: 'https://www.producthunt.com/products/formester',
-    logo: { url: '/product-hunt.svg', alternativeText: 'Product Hunt', width: 171, height: 40 },
-    stars: stars5,
-  },
-  {
-    id: 'default-trustpilot',
-    ratingNumber: '4.4/5',
-    href: 'https://www.trustpilot.com/review/formester.com',
-    logo: { url: '/trustpilot.svg', alternativeText: 'Trustpilot', width: 163, height: 40 },
-    stars: stars4_5,
-  },
-  {
-    id: 'default-g2-crowd',
-    ratingNumber: '4.7/5',
-    href: 'https://www.g2.com/products/formester/reviews',
-    logo: { url: '/g2-crowd.svg', alternativeText: 'G2 Crowd', width: 40, height: 40 },
-    stars: stars4_5,
-  },
-]
+const stars = (url, alternativeText) => ({ url, alternativeText, width: 139, height: 24 })
+
+const defaultBadges = computed(() => {
+  // Ratings use the locale's decimal separator: 4.4/5 in English, 4,4/5 in German.
+  const number = new Intl.NumberFormat(LOCALES[locale.value].lang)
+  const rating = (value) => `${number.format(value)}/5`
+  const stars5 = stars('/5-stars.svg', m.value.trustBadges.fiveStars)
+  const stars4_5 = stars('/4.5-stars.svg', m.value.trustBadges.fourAndHalfStars)
+  return [
+    {
+      id: 'default-product-hunt',
+      ratingNumber: rating(5),
+      href: 'https://www.producthunt.com/products/formester',
+      logo: { url: '/product-hunt.svg', alternativeText: 'Product Hunt', width: 171, height: 40 },
+      stars: stars5,
+    },
+    {
+      id: 'default-trustpilot',
+      ratingNumber: rating(4.4),
+      href: 'https://www.trustpilot.com/review/formester.com',
+      logo: { url: '/trustpilot.svg', alternativeText: 'Trustpilot', width: 163, height: 40 },
+      stars: stars4_5,
+    },
+    {
+      id: 'default-g2-crowd',
+      ratingNumber: rating(4.7),
+      href: 'https://www.g2.com/products/formester/reviews',
+      logo: { url: '/g2-crowd.svg', alternativeText: 'G2 Crowd', width: 40, height: 40 },
+      stars: stars4_5,
+    },
+  ]
+})
 
 const props = defineProps({
   title: {
@@ -89,7 +99,7 @@ const props = defineProps({
 const isRetiredBadge = (badge) => /capterra/i.test(JSON.stringify(badge?.logo || {}))
 
 const displayBadges = computed(() => {
-  const source = props.badges && props.badges.length ? props.badges : DEFAULT_BADGES
+  const source = props.badges && props.badges.length ? props.badges : defaultBadges.value
   return source.filter((badge) => !isRetiredBadge(badge)).slice(0, 3)
 })
 

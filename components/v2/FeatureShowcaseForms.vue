@@ -1,43 +1,47 @@
 <template>
   <div class="fsv-forms">
     <div class="fsv-forms__prompt">
-      <span class="fsv-forms__spark">AI</span>
-      <span class="fsv-forms__prompt-text">Create a client intake form</span>
+      <span class="fsv-forms__spark">{{ m.platform.formsMock.ai }}</span>
+      <span class="fsv-forms__prompt-text">{{ m.platform.formsMock.prompt }}</span>
       <span class="fsv-forms__prompt-arrow" aria-hidden="true">→</span>
     </div>
 
     <div class="fsv-forms__builder">
       <div class="fsv-forms__builder-bar">
-        <span class="fsv-forms__builder-title">Client intake</span>
-        <span class="fsv-forms__status">Ready</span>
+        <span class="fsv-forms__builder-title">{{ m.platform.formsMock.title }}</span>
+        <span class="fsv-forms__status">{{ m.platform.formsMock.ready }}</span>
       </div>
       <div class="fsv-forms__field">
-        <span>Full name</span>
-        <span class="fsv-forms__type">Short text</span>
+        <span>{{ m.platform.formsMock.fields[0].label }}</span>
+        <span class="fsv-forms__type">{{ m.platform.formsMock.fields[0].type }}</span>
       </div>
       <div class="fsv-forms__field">
-        <span>Work email</span>
-        <span class="fsv-forms__type">Email</span>
+        <span>{{ m.platform.formsMock.fields[1].label }}</span>
+        <span class="fsv-forms__type">{{ m.platform.formsMock.fields[1].type }}</span>
       </div>
       <div class="fsv-forms__field fsv-forms__field--active">
-        <span>Upload documents</span>
-        <span class="fsv-forms__type">File upload</span>
+        <span>{{ m.platform.formsMock.fields[2].label }}</span>
+        <span class="fsv-forms__type">{{ m.platform.formsMock.fields[2].type }}</span>
       </div>
       <div class="fsv-forms__logic">
         <span class="fsv-forms__logic-dot" />
-        Conditional follow-up added
+        {{ m.platform.formsMock.logic }}
       </div>
     </div>
 
-    <div class="fsv-forms__flow" aria-label="Submission data flows into the connected platform">
-      <span>Submission</span>
+    <div class="fsv-forms__flow" :aria-label="m.platform.formsMock.flowLabel">
+      <span>{{ m.platform.formsMock.flow[0] }}</span>
       <b aria-hidden="true">→</b>
-      <span>Database</span>
+      <span>{{ m.platform.formsMock.flow[1] }}</span>
       <b aria-hidden="true">→</b>
-      <span>Workflow</span>
+      <span>{{ m.platform.formsMock.flow[2] }}</span>
     </div>
   </div>
 </template>
+
+<script setup>
+const m = useMessages()
+</script>
 
 <style scoped>
 .fsv-forms {

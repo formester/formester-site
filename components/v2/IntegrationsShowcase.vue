@@ -1,10 +1,10 @@
 <template>
   <V2DualMarquee
-    :badge="badge"
+    :badge="resolvedBadge"
     :heading="resolvedHeading"
-    :description="description"
+    :description="resolvedDescription"
     :integrations="resolvedIntegrations"
-    :cta="cta"
+    :cta="resolvedCta"
     :background="background"
   />
 </template>
@@ -39,21 +39,32 @@ const DEFAULT_INTEGRATIONS = [
 ]
 
 const props = defineProps({
-  badge:        { type: String, default: 'Integrations' },
+  // badge, heading, description and cta default to the locale's messages when left out.
+  badge:        { type: String, default: undefined },
   title:        { type: [String, Array], default: null },
-  heading:      { type: String, default: 'Plays well with your stack.' },
-  description:  { type: String, default: 'Native connections to 50+ tools, plus webhooks and a typed API for the rest.' },
+  heading:      { type: String, default: undefined },
+  description:  { type: String, default: undefined },
   integrations: { type: Array,  default: () => [] },
-  cta:          { type: Object, default: () => ({ link: '/integrations/', text: 'Browse all integrations' }) },
+  cta:          { type: Object, default: undefined },
   background:   { type: String, default: '' },
 })
+
+const m = useMessages()
+const localePath = useLocalePath()
+const orDefault = (value, fallback) => (value === undefined ? fallback : value)
+
+const resolvedBadge = computed(() => orDefault(props.badge, m.value.integrations.badge))
+const resolvedDescription = computed(() => orDefault(props.description, m.value.integrations.description))
+const resolvedCta = computed(() =>
+  orDefault(props.cta, { link: localePath('/integrations/'), text: m.value.integrations.browseAll })
+)
 
 const resolvedHeading = computed(() => {
   if (props.title) {
     if (Array.isArray(props.title)) return props.title.map(t => t.text).join('')
     return props.title
   }
-  return props.heading
+  return orDefault(props.heading, m.value.integrations.heading)
 })
 
 const resolvedIntegrations = computed(() =>

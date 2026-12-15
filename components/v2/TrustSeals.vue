@@ -1,7 +1,7 @@
 <template>
   <section class="trust-seals-section" :class="{ 'trust-seals-section--compact': compact }">
-    <div class="flex justify-center text-center mb-4" v-if="label">
-      <UISectionBadge :text="label" />
+    <div class="flex justify-center text-center mb-4" v-if="resolvedLabel">
+      <UISectionBadge :text="resolvedLabel" />
     </div>
 
     <div v-if="heading || description" class="trust-seals-header">
@@ -33,14 +33,18 @@
 </template>
 
 <script setup>
-defineProps({
-  label: { type: String, default: 'Trusted by leading organisations' },
+const props = defineProps({
+  // Defaults to the locale's label; null or '' hides it.
+  label: { type: String, default: undefined },
   heading: { type: String, default: null },
   description: { type: String, default: null },
   showTrustBadges: { type: Boolean, default: false },
   compact: { type: Boolean, default: false },
   rawHtml: { type: String, default: null },
 })
+
+const m = useMessages()
+const resolvedLabel = computed(() => (props.label === undefined ? m.value.trustSeals.label : props.label))
 
 const logos = [
   { src: '/v2/trustseals/01.svg', alt: 'Peabody', width: 118, height: 40 },

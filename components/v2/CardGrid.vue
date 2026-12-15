@@ -15,7 +15,7 @@
           <p class="fcg-card__body">{{ card.body }}</p>
           <div v-if="card.mockHtml" class="fcg-card__mock" v-html="card.mockHtml" />
           <a v-if="card.link" :href="card.link" class="fcg-card__link">
-            {{ card.linkText || 'Learn more' }} <span aria-hidden="true">&rarr;</span>
+            {{ card.linkText || m.cardGrid.learnMore }} <span aria-hidden="true">&rarr;</span>
           </a>
         </article>
       </div>
@@ -35,6 +35,8 @@ const props = defineProps({
   background: { type: String, default: '' },
   cards: { type: Array, default: () => [] },
 })
+
+const m = useMessages()
 
 const gridStyle = computed(() => ({
   '--fcg-cols': String(props.columns || 3),

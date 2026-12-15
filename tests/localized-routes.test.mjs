@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os'
 import { join, relative } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import test from 'node:test'
-import { DEFAULT_LOCALE, LOCALES, TRANSLATIONS, alternateLinks, localeFromPath } from '../i18n/routes.js'
+import { DEFAULT_LOCALE, LOCALES, TRANSLATIONS, alternateLinks, localeFromPath, localizedPath } from '../i18n/routes.js'
 import { verifyHreflang } from '../utils/verifyHreflang.js'
 
 const PAGES_DIR = fileURLToPath(new URL('../pages', import.meta.url))
@@ -36,6 +36,15 @@ test('every version of a page gets the same hreflang set, x-default included', (
 test('pages without a translation get no hreflang', () => {
   assert.deepEqual(alternateLinks('/poll-maker/', [PRICING]), [])
   assert.deepEqual(alternateLinks('/pricing/', [{ en: '/pricing/' }]), [])
+})
+
+test('internal links go to the translated page when there is one', () => {
+  assert.equal(localizedPath('/pricing/', 'de', [PRICING]), '/de/preise/')
+  assert.equal(localizedPath('/pricing', 'es', [PRICING]), '/es/precios/')
+  assert.equal(localizedPath('/pricing/', 'en', [PRICING]), '/pricing/')
+  assert.equal(localizedPath('/features/workflows/', 'de', [PRICING]), '/features/workflows/')
+  assert.equal(localizedPath('/pricing/', 'de', [{ en: '/pricing/', es: '/es/precios/' }]), '/pricing/')
+  assert.equal(localizedPath('#ai-form-builder', 'de', [PRICING]), '#ai-form-builder')
 })
 
 test('every translated path has a page file and every localized page file is listed', () => {

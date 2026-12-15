@@ -44,12 +44,12 @@
         </Swiper>
 
         <!-- Nav buttons -->
-        <button class="cc-btn-prev cc-nav" aria-label="Previous card">
+        <button class="cc-btn-prev cc-nav" :aria-label="m.cardCarousel.previous">
           <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
             <path d="M11 13L7 9l4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </button>
-        <button class="cc-btn-next cc-nav" aria-label="Next card">
+        <button class="cc-btn-next cc-nav" :aria-label="m.cardCarousel.next">
           <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
             <path d="M7 5l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
@@ -82,6 +82,7 @@ defineProps({
   background:  { type: String, default: '' },
 })
 
+const m = useMessages()
 const modules = [Navigation, Pagination, Autoplay]
 </script>
 

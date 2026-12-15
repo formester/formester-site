@@ -1,5 +1,6 @@
 import { ref, computed } from 'vue'
 import axios from 'axios'
+import { DEFAULT_LOCALE } from '~/i18n/routes.js'
 
 const ACCEPTED_TYPES = ['application/pdf', 'image/*']
 const MAX_SIZE = 10 * 1024 * 1024
@@ -9,6 +10,8 @@ const MAX_FILES = 10
 // public presign endpoint instead of the authenticated one.
 export function useAiFileAttachments() {
   const config = useRuntimeConfig()
+  const m = useMessages()
+  const locale = useLocale()
   const fileEntries = ref([])
   const uploadError = ref('')
   const isDragging = ref(false)
@@ -78,18 +81,18 @@ export function useAiFileAttachments() {
     uploadError.value = ''
 
     if (fileEntries.value.length >= MAX_FILES) {
-      uploadError.value = `Maximum ${MAX_FILES} files allowed.`
+      uploadError.value = m.value.aiHero.uploadErrors.tooMany(MAX_FILES)
       return
     }
     const isAccepted = ACCEPTED_TYPES.some((t) =>
       t.endsWith('/*') ? file.type.startsWith(t.replace('/*', '/')) : file.type === t
     )
     if (!isAccepted) {
-      uploadError.value = 'Unsupported file type. Please upload a PDF or image file.'
+      uploadError.value = m.value.aiHero.uploadErrors.unsupported
       return
     }
     if (file.size > MAX_SIZE) {
-      uploadError.value = 'File exceeds 10 MB limit.'
+      uploadError.value = m.value.aiHero.uploadErrors.tooLarge
       return
     }
 
@@ -109,7 +112,9 @@ export function useAiFileAttachments() {
         URL.revokeObjectURL(previewUrls.get(uid))
         previewUrls.delete(uid)
       }
-      uploadError.value = err?.response?.data?.message || 'Upload failed. Please try again.'
+      // The app answers in English, so other locales show their own generic message.
+      const serverMessage = locale.value === DEFAULT_LOCALE ? err?.response?.data?.message : null
+      uploadError.value = serverMessage || m.value.aiHero.uploadErrors.failed
     }
   }
 

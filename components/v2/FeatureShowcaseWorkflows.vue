@@ -3,10 +3,10 @@
     <div class="fsv-flow__canvas">
       <div class="fsv-flow__header">
         <div>
-          <span class="fsv-flow__eyebrow">Client onboarding</span>
-          <strong class="fsv-flow__title">Workflow</strong>
+          <span class="fsv-flow__eyebrow">{{ m.platform.workflowsMock.eyebrow }}</span>
+          <strong class="fsv-flow__title">{{ m.platform.workflowsMock.title }}</strong>
         </div>
-        <span class="fsv-flow__live">Live</span>
+        <span class="fsv-flow__live">{{ m.platform.workflowsMock.live }}</span>
       </div>
 
       <div class="fsv-flow__steps">
@@ -24,12 +24,17 @@
 </template>
 
 <script setup>
-const steps = [
-  { title: 'Client submits intake', detail: 'Form step', state: 'Done', stateKey: 'done', kind: 'form' },
-  { title: 'Team reviews details', detail: 'Human approval', state: 'Active', stateKey: 'active', kind: 'review' },
-  { title: 'Generate agreement', detail: 'Document step', state: 'Next', stateKey: 'next', kind: 'document' },
-  { title: 'Send for signature', detail: 'Final step', state: 'Queued', stateKey: 'next', kind: 'sign' },
+const m = useMessages()
+
+// Step text comes from useMessages().platform.workflowsMock.steps, in this order.
+const STEP_STYLES = [
+  { stateKey: 'done', kind: 'form' },
+  { stateKey: 'active', kind: 'review' },
+  { stateKey: 'next', kind: 'document' },
+  { stateKey: 'next', kind: 'sign' },
 ]
+
+const steps = computed(() => m.value.platform.workflowsMock.steps.map((step, i) => ({ ...step, ...STEP_STYLES[i] })))
 </script>
 
 <style scoped>
