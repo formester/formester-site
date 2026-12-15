@@ -17,7 +17,7 @@ import getSiteMeta from '../../utils/getSiteMeta'
 import getTemplatesAndCategories from '@/utils/getTemplatesAndCategories'
 import getRecommendedTemplatesMap from '@/utils/getRecommendedTemplatesMap'
 import resolveShowcaseTabs from '@/utils/resolveShowcaseTabs'
-import { WORKFLOW_TEMPLATES_PATH, getWorkflowTemplateForForm } from '@/utils/getWorkflowTemplates'
+import { getWorkflowTemplateForForm, workflowTemplateUrl } from '@/utils/getWorkflowTemplates'
 
 const route = useRoute()
 const { appUrl } = useRuntimeConfig().public
@@ -152,7 +152,7 @@ const moreTemplatesDescription = computed(() => fetchedData.value?.moreTemplates
 // Links the overview's sidebar to the workflow template that uses this form, when there is one.
 function withWorkflowLink(template, workflow) {
   if (!workflow || !template.tabs) return template
-  const link = { name: workflow.name, to: `${WORKFLOW_TEMPLATES_PATH}/${workflow.slug}/` }
+  const link = { name: workflow.name, to: workflowTemplateUrl(workflow.slug) }
   const tabs = template.tabs.map((tab) =>
     tab.id === 'overview' ? { ...tab, props: { ...tab.props, workflow: link } } : tab
   )
