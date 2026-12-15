@@ -617,17 +617,17 @@ const c0_title = [
 const c0_suggestions = [
   {
     id: 9,
-    text: 'Create a UX research questionnaire with 8 questions and rating scales.',
+    text: 'Create a student feedback questionnaire about this term, with rating scales and one open question.',
     label: null,
   },
   {
     id: 10,
-    text: 'Create an employee engagement questionnaire with 10 Likert questions and NPS scoring.',
+    text: 'Create a patient intake questionnaire with symptoms, medical history and contact details.',
     label: null,
   },
   {
     id: 8,
-    text: 'Create a customer satisfaction questionnaire with NPS, CSAT, and an open feedback box.',
+    text: 'Create an anonymous questionnaire for my research project, with a consent question and Likert-scale items.',
     label: null,
   },
 ]
