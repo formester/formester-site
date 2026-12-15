@@ -22,7 +22,12 @@ export default {
 
 <style>
 .markdown-content a {
-    color: #0d6efd;
+    color: var(--violet-500);
     text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.markdown-content a:hover {
+    color: var(--violet-600);
 }
 </style>
