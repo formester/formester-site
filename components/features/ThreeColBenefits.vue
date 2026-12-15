@@ -24,7 +24,10 @@
               loading="lazy"
             />
           </div>
-          <h3 class="benefits-v2__title">{{ item?.title }}</h3>
+          <h3 class="benefits-v2__title">
+            <NuxtLink v-if="item?.title_url" :to="item.title_url" class="benefits-v2__title-link">{{ item.title }}</NuxtLink>
+            <template v-else>{{ item?.title }}</template>
+          </h3>
 
           <MarkdownContent
             v-if="item?.description_markdown"
@@ -140,6 +143,16 @@ export default {
   color: var(--fg-1);
   line-height: 1.4;
   margin: 0 0 var(--space-2);
+}
+
+.benefits-v2__title-link {
+  color: var(--violet-500);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.benefits-v2__title-link:hover {
+  color: var(--violet-600);
 }
 
 .benefits-v2__body {
