@@ -149,7 +149,7 @@ publishedAt: "2024-06-20T22:18:04.926Z"
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">A form that makes its own QR code</p>
 <p style="margin:0 0 20px 0;font-size:14px;line-height:1.55;color:#f4ebff;font-family:inherit;">Publish, click Generate QR Code, pick a colour and download. Nothing to sign up for and nothing that expires.</p>
 <a href="https://app.formester.com/users/sign_up" style="display:inline-block;padding:12px 24px;background:#ffffff;color:#6941c6;text-decoration:none;font-weight:700;border-radius:9999px;font-family:inherit;">Try Formester free</a>
-<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever &middot; No credit card &middot; 56,000+ teams</p>
+<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever &middot; No credit card &middot; {{userCount}} teams</p>
 </div>
 
 <h2 id="related">Related reading</h2>

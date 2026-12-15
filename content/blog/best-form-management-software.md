@@ -833,7 +833,7 @@ color: var(--p-fg-3);
 </ul>
 <a href="https://app.formester.com/users/sign_up" class="fmstr-cmp-bfms-exit__cta">Try Formester free</a>
 <button type="button" class="fmstr-cmp-bfms-exit__dismiss" data-fmstr-exit-close>Keep reading the comparison</button>
-<p class="fmstr-cmp-bfms-exit__meta">Free forever plan &middot; No credit card &middot; 56,000+ teams</p>
+<p class="fmstr-cmp-bfms-exit__meta">Free forever plan &middot; No credit card &middot; {{userCount}} teams</p>
 </div>
 </div>
 <script>
