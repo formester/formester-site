@@ -55,9 +55,9 @@
 
     <section class="page-component-item">
       <div class="raw-html-content">
-        <section class="fmstr-cmp-zfa-trust" aria-label="Trusted by 56,000+ teams who chose the Zoho Forms alternative">
+        <section class="fmstr-cmp-zfa-trust" :aria-label="`Trusted by ${USER_COUNT} teams who chose the Zoho Forms alternative`">
           <div class="fmstr-cmp-zfa-trust__inner">
-            <span class="fmstr-cmp-zfa-trust__line">Trusted by 56,000+ teams</span>
+            <span class="fmstr-cmp-zfa-trust__line">Trusted by {{ USER_COUNT }} teams</span>
 
             <a
               href="https://www.g2.com/products/formester/reviews"
@@ -1723,6 +1723,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import IntegrationsShowcase from '@/components/v2/IntegrationsShowcase.vue'
 import StandoutFeatureDetail from '@/components/features/StandoutFeatureDetail.vue'

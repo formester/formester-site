@@ -16,7 +16,7 @@
     />
 
     <TrustSeals
-      label="Trusted by 56k+ teams, creators &amp; event organizers"
+      :label="`Trusted by ${USER_COUNT} teams, creators & event organizers`"
       showTrustBadges
       :title="c1_title"
       :logos="c1_logos"
@@ -71,6 +71,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'

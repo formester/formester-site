@@ -2,7 +2,7 @@
   <div>
     <HeroV2
       description="Build, customize, and embed powerful forms on your Canva website in minutes. No coding required. Collect leads, feedback, and payments securely with Formester."
-      trustText="✓ Free Plan · ✓ Higher Submission Limits · ✓ Trusted by 5,000+ Users"
+      :trustText="`✓ Free Plan · ✓ Higher Submission Limits · ✓ Trusted by ${USER_COUNT} Users`"
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
       blobColorC="#f4efff"
@@ -16,7 +16,7 @@
     />
 
     <TrustSeals
-      label="Trusted by 10,000+ teams collecting data on the web"
+      :label="`Trusted by ${USER_COUNT} teams collecting data on the web`"
       showTrustBadges
       :title="c1_title"
       :logos="c1_logos"
@@ -259,6 +259,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import CtaDark from '@/components/v2/CtaDark.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import HeroV2 from '@/components/v2/HeroV2.vue'

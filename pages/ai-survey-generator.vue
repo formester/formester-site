@@ -1341,6 +1341,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import AiHero from '@/components/features/AiHero.vue'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
@@ -1402,7 +1403,7 @@ const c0_footerItems = [
   },
   {
     id: 2656,
-    text: '✓ Trusted by 56,000+ Users',
+    text: `✓ Trusted by ${USER_COUNT} Users`,
   },
   {
     id: 2658,
@@ -1467,7 +1468,7 @@ const c1_logos = [
 const c2_title = [
   {
     id: 4941,
-    text: 'Trusted by 56,000+ Businesses Across Globe',
+    text: `Trusted by ${USER_COUNT} Businesses Across Globe`,
     highlight: false,
     color: '#475467',
     bold: false,

@@ -14,7 +14,7 @@
       class="page-component-item"
     />
 
-    <TrustSeals label="Trusted by 56,000+ teams worldwide" showTrustBadges class="page-component-item" />
+    <TrustSeals :label="`Trusted by ${USER_COUNT} teams worldwide`" showTrustBadges class="page-component-item" />
 
     <CardGrid
       eyebrow="Where assessment breaks down"
@@ -97,6 +97,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import AlternatingRows from '@/components/v2/AlternatingRows.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import ComparisonTable from '@/components/v2/ComparisonTable.vue'

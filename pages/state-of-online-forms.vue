@@ -552,13 +552,14 @@
       badge="Build on the data"
       heading="Start your next form with a prompt instead of a blank page"
       description="Describe the form you need and edit it from there. Free forever plan, no credit card required."
-      trustText="56,000+ teams &middot; Free forever &middot; Live support"
+      :trustText="`${USER_COUNT} teams · Free forever · Live support`"
       :buttons="ctaButtons"
     />
   </div>
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 
 import CtaDark from '@/components/v2/CtaDark.vue'

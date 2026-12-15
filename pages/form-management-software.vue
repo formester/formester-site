@@ -29,7 +29,7 @@
                   >
                 </div>
                 <div class="fmstr-cmp-fmg-hero3__meta">
-                  <span>Trusted by 56,000+ teams</span>
+                  <span>Trusted by {{ USER_COUNT }} teams</span>
                   <span class="fmstr-cmp-fmg-hero3__meta-dot"></span>
                   <span>Unlimited forms and responses</span>
                   <span class="fmstr-cmp-fmg-hero3__meta-dot"></span>
@@ -1103,6 +1103,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import SimpleStepsCreate from '@/components/features/SimpleStepsCreate.vue'

@@ -14,7 +14,7 @@
       class="page-component-item"
     />
 
-    <TrustSeals label="Trusted by 56k+ teams worldwide" showTrustBadges class="page-component-item" />
+    <TrustSeals :label="`Trusted by ${USER_COUNT} teams worldwide`" showTrustBadges class="page-component-item" />
 
     <section id="pricing" class="fsa-pricing page-component-item">
       <div class="fsa-pricing__inner">
@@ -133,6 +133,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import AlternatingRows from '@/components/v2/AlternatingRows.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import ComparisonTable from '@/components/v2/ComparisonTable.vue'
