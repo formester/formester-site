@@ -75,14 +75,16 @@
                 </FButton>
                 <span class="ai-card__limits">Up to {{ MAX_FILES }} files, {{ MAX_SIZE_MB }} MB each</span>
               </div>
-              <FButton class="ai-card__create" :disabled="!canGenerate" @click="handleGenerate">
-                {{ buttonText }}
-                <LucideIcon name="arrow-right" :size="16" />
-              </FButton>
+              <FTooltip :text="createHint" :disabled="canGenerate" :delay="300" class="ai-card__create-tip">
+                <FButton class="ai-card__create" :aria-disabled="!canGenerate" @click="handleGenerate">
+                  {{ buttonText }}
+                  <LucideIcon name="arrow-right" :size="16" />
+                </FButton>
+              </FTooltip>
               <FButton
                 class="ai-card__send"
                 size="icon"
-                :disabled="!canGenerate"
+                :aria-disabled="!canGenerate"
                 :aria-label="buttonText"
                 @click="handleGenerate"
               >
@@ -280,6 +282,10 @@ const activePlaceholder = computed(() => typedPlaceholder.value || props.placeho
 // A prompt, a file or both is enough; the app builds the form from whichever it gets.
 const hasInput = computed(() => prompt.value.trim() !== '' || readyFiles.value.length > 0)
 const canGenerate = computed(() => hasInput.value && !isAnyUploading.value)
+// Why Create can't run yet, shown when hovering it.
+const createHint = computed(() =>
+  isAnyUploading.value ? 'Wait for your files to finish uploading' : 'Type your prompt first, or pick an example below'
+)
 
 /** Puts an example's full prompt in the box, ready to edit or send. */
 function usePrompt(text) {
@@ -349,7 +355,10 @@ const pollStatus = async (processId) => {
 }
 
 const handleGenerate = async () => {
-  if (!canGenerate.value) return
+  if (!canGenerate.value) {
+    textareaRef.value?.focus()
+    return
+  }
   isGenerating.value = true
   surveyUrl.value = ''
   generatedTitle.value = ''
@@ -564,7 +573,7 @@ const editUrl = computed(() =>
   font-size: 15px;
 }
 
-.ai-card__create:not(:disabled) {
+.ai-card__create:not([aria-disabled="true"]) {
   box-shadow: 0 14px 30px rgba(100, 52, 208, 0.28), 0 4px 10px rgba(86, 37, 189, 0.16);
 }
 
@@ -737,7 +746,7 @@ const editUrl = computed(() =>
   .ai-card__textarea { min-height: 124px; padding: 10px var(--space-1) 0; }
   .ai-card__bar { padding: 0; }
   .ai-card__bar .ai-card__limits,
-  .ai-card__bar .ai-card__create { display: none; }
+  .ai-card__bar .ai-card__create-tip { display: none; }
   .ai-card__bar .ai-card__send { display: inline-flex; }
   .file-chips { padding: 0; }
   .upload-error { margin: 0; }
