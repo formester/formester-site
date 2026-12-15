@@ -90,4 +90,4 @@ All Vue components must use `<script setup>` (Composition API). Do not write `ex
 
 ## UI Buttons
 
-Use `components/UI/FButton.vue` for all CTA and action buttons. Available variants: `primary`, `secondary`, `ghost`, `white`, `text`, `violet-outline`, `violet-text`. Sizes: `sm`, `md`, `lg`.
+Use `components/UI/FButton.vue` for all CTA and action buttons. Available variants: `primary`, `secondary`, `ghost`, `white`, `text`, `violet-outline`, `violet-text`, `chip` (compact pill; `aria-pressed="true"` marks it picked). Sizes: `sm`, `md`, `lg`, `icon` (48px round, icon only; give it an `aria-label`). A `disabled` button gets a pale look.

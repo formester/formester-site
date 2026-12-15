@@ -40,6 +40,8 @@ export default {
 .fbt--sm { padding: 7px 14px;  font-size: var(--fs-xs); }
 .fbt--md { padding: 10px 18px; font-size: var(--fs-sm); }
 .fbt--lg { padding: 13px 22px; font-size: 15px; }
+/* Icon only: a round button with a LucideIcon in the slot and an aria-label for its name. */
+.fbt--icon { width: 48px; height: 48px; padding: 0; flex-shrink: 0; }
 
 /* Primary */
 .fbt--primary {
@@ -131,5 +133,42 @@ export default {
 .fbt--text:hover {
   background: var(--bg-violet-25);
   color: var(--violet-500);
+}
+
+/* Chip: a compact pill, e.g. an example prompt. aria-pressed="true" marks the picked one. */
+.fbt--chip {
+  background: var(--bg-primary);
+  color: var(--fg-strong);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-xs);
+}
+.fbt--chip:hover {
+  background: var(--bg-violet-25);
+  border-color: var(--border-violet);
+  color: var(--fg-strong);
+}
+.fbt--chip[aria-pressed="true"] {
+  background: var(--bg-violet-50);
+  border-color: var(--border-violet);
+  color: var(--violet-700);
+  box-shadow: none;
+}
+.fbt--chip :slotted(svg) {
+  flex-shrink: 0;
+  color: var(--violet-500);
+}
+
+/* Disabled: after the hover rules so hovering changes nothing. */
+.fbt:disabled {
+  cursor: not-allowed;
+  box-shadow: none;
+}
+.fbt--primary:disabled {
+  background: var(--bg-violet-50);
+  border-color: var(--violet-100);
+  color: var(--violet-300);
+}
+.fbt:not(.fbt--primary):disabled {
+  opacity: 0.5;
 }
 </style>
