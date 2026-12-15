@@ -175,8 +175,12 @@ const buttonLink = computed(() => (props.contactSales ? 'mailto:sales@formester.
   border-radius: 10px;
   font-size: 16px;
   font-weight: 600;
-  text-transform: capitalize;
   transition: background 160ms ease, color 160ms ease;
+}
+
+/* Title case is English only: German capitalizes nouns, not every word. */
+.pricing__button:lang(en) {
+  text-transform: capitalize;
 }
 
 .pricing__button.muted {

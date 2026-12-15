@@ -7,6 +7,7 @@
     <CompetitorsMoreComparisons />
     <V2Footer />
     <CookieConsent />
+    <I18nLanguageSuggestion />
   </div>
 </template>
 

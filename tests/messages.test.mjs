@@ -45,6 +45,19 @@ test('no message is empty and every function uses its value', () => {
   }
 })
 
+test('sign-up and log-in links open the app in the page language', () => {
+  assert.ok(MESSAGES.de, 'German messages are not registered in i18n/messages/index.js')
+  assert.equal(MESSAGES.en.links.signup, 'https://app.formester.com/users/sign_up')
+  assert.equal(MESSAGES.en.links.login, 'https://app.formester.com/users/sign_in')
+  for (const [locale, messages] of Object.entries(MESSAGES)) {
+    if (locale === DEFAULT_LOCALE) continue
+    for (const key of ['signup', 'login']) {
+      const expected = `${MESSAGES.en.links[key]}?locale=${LOCALES[locale].lang}`
+      assert.equal(messages.links[key], expected, `${locale}.links.${key}`)
+    }
+  }
+})
+
 test('every plan has the right id, since PricingCard picks its button by id', () => {
   const expected = {
     free: 'free',

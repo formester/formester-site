@@ -3,23 +3,23 @@
     <nav class="navbar navbar-expand-lg floating-navbar">
       <div class="container d-flex align-items-center pr-3">
         <!-- Logo -->
-        <NuxtLink class="navbar-brand-wrapper" to="/">
+        <NuxtLink class="navbar-brand-wrapper" :to="localePath('/')">
           <nuxt-img class="navbar-brand" src="/logo.svg" alt="Formester" width="175" height="24" />
         </NuxtLink>
 
         <!-- Mobile: auth buttons always visible beside hamburger -->
         <div class="nav-mobile-actions">
-          <FButton href="https://app.formester.com/users/sign_in" variant="text" size="sm" class="nav-login-btn">Log in
+          <FButton :href="m.links.login" variant="text" size="sm" class="nav-login-btn">{{ m.nav.login }}
           </FButton>
-          <button class="navbar-toggler" type="button" aria-controls="navbarSupportedContent" aria-expanded="false"
-            aria-label="Toggle navigation" @click="toggleNav">
-            <nuxt-img src="/toggle.svg" alt="Nav-menu-button" width="24" height="24" />
+          <button class="navbar-toggler" type="button" aria-controls="navbarSupportedContent" :aria-expanded="String(navOpen)"
+            :aria-label="m.nav.toggle" @click="toggleNav">
+            <nuxt-img src="/toggle.svg" :alt="m.nav.menuIconAlt" width="24" height="24" />
           </button>
         </div>
 
         <!-- Navigation Menu -->
         <div class="collapse navbar-collapse" ref="siteNav" id="navbarSupportedContent">
-          <ul class="navbar-nav ms-auto navbar-nav-scroll" style="--bs-scroll-height: calc(100vh - 54px)">
+          <ul v-if="isDefaultLocale" class="navbar-nav ms-auto navbar-nav-scroll" style="--bs-scroll-height: calc(100vh - 54px)">
             <li class="nav-item dropdown me-2 position-static" :class="{ open: dropdownActive }"
               @mouseenter="!isMobile && onDropdownMouseEnter()" @mouseleave="!isMobile && onDropdownMouseLeave()">
               <template v-if="isMobile">
@@ -201,12 +201,19 @@
             </li>
           </ul>
 
+          <!-- Translated pages: links to the pages that exist in their language, English otherwise -->
+          <ul v-else class="navbar-nav navbar-nav--short ms-auto navbar-nav-scroll" style="--bs-scroll-height: calc(100vh - 54px)">
+            <li v-for="item in SHORT_NAV" :key="item.key" class="nav-item me-2" @click="collapseNav">
+              <NuxtLink :to="localePath(item.path)" class="nav-link">{{ m.nav.short[item.key] }}</NuxtLink>
+            </li>
+          </ul>
+
           <!-- Auth Buttons -->
           <div class="nav-auth">
-            <FButton href="https://app.formester.com/users/sign_in" variant="text" size="md" @click="collapseNav">Log in
+            <FButton :href="m.links.login" variant="text" size="md" @click="collapseNav">{{ m.nav.login }}
             </FButton>
-            <FButton href="https://app.formester.com/users/sign_up" variant="primary" size="md" @click="collapseNav">
-              Start free
+            <FButton :href="m.links.signup" variant="primary" size="md" @click="collapseNav">
+              {{ m.nav.startFree }}
             </FButton>
           </div>
         </div>
@@ -216,15 +223,36 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onBeforeUnmount } from 'vue'
+import { computed, ref, onMounted, onBeforeUnmount } from 'vue'
 import FButton from '@/components/UI/FButton.vue'
 import FeaturesDropdown from './FeaturesDropdown.vue'
 import ResourcesDropdown from './ResourcesDropdown.vue'
 import TemplatesDropdown from './TemplatesDropdown.vue'
 import PluginsDropdown from './PluginsDropdown.vue'
 import IntegrationsDropdown from './IntegrationsDropdown.vue'
+import { DEFAULT_LOCALE } from '~/i18n/routes.js'
+
+const m = useMessages()
+const locale = useLocale()
+const localePath = useLocalePath()
+const isDefaultLocale = computed(() => locale.value === DEFAULT_LOCALE)
+
+// Short nav for translated pages. English paths; localePath() swaps in the
+// translated page where one exists.
+const SHORT_NAV = [
+  { key: 'aiFormGenerator', path: '/ai-form-generator/' },
+  { key: 'surveys', path: '/ai-survey-generator/' },
+  { key: 'questionnaires', path: '/questionnaire-maker/' },
+  { key: 'quizzes', path: '/ai-quiz-maker/' },
+  { key: 'tests', path: '/test-creator/' },
+  { key: 'pricing', path: '/pricing/' },
+]
 
 const siteNav = ref(null)
+// The collapse is driven from script, so Bootstrap doesn't update the toggler's aria-expanded itself.
+const navOpen = ref(false)
+const onNavShow = () => (navOpen.value = true)
+const onNavHide = () => (navOpen.value = false)
 
 const dropdownActive = ref(false)
 const hoveringDropdown = ref(false)
@@ -426,6 +454,8 @@ const handleIntegrationsDropdownClose = () => {
 onMounted(() => {
   checkIsMobile()
   window.addEventListener('resize', checkIsMobile)
+  siteNav.value?.addEventListener('show.bs.collapse', onNavShow)
+  siteNav.value?.addEventListener('hide.bs.collapse', onNavHide)
   if (typeof window !== 'undefined' && window.bootstrap) {
     bsCollapse = new window.bootstrap.Collapse(siteNav.value, { toggle: false })
   }
@@ -433,6 +463,8 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   window.removeEventListener('resize', checkIsMobile)
+  siteNav.value?.removeEventListener('show.bs.collapse', onNavShow)
+  siteNav.value?.removeEventListener('hide.bs.collapse', onNavHide)
 })
 </script>
 
@@ -637,6 +669,16 @@ nav {
   .nav-link .chevron {
     width: 14px;
     height: 14px;
+  }
+
+  /* Translated labels run longer than the English ones. */
+  .navbar-nav--short .nav-item.me-2 {
+    margin-right: 0 !important;
+  }
+
+  .navbar-nav--short .nav-item .nav-link {
+    padding-left: 5px;
+    padding-right: 5px;
   }
 }
 

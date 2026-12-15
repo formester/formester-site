@@ -5,7 +5,16 @@ import { tmpdir } from 'node:os'
 import { join, relative } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import test from 'node:test'
-import { DEFAULT_LOCALE, LOCALES, TRANSLATIONS, alternateLinks, localeFromPath, localizedPath } from '../i18n/routes.js'
+import {
+  DEFAULT_LOCALE,
+  LOCALES,
+  TRANSLATIONS,
+  alternateLinks,
+  localeFromPath,
+  localizedPath,
+  pageVersions,
+  suggestedVersion,
+} from '../i18n/routes.js'
 import { verifyHreflang } from '../utils/verifyHreflang.js'
 
 const PAGES_DIR = fileURLToPath(new URL('../pages', import.meta.url))
@@ -45,6 +54,46 @@ test('internal links go to the translated page when there is one', () => {
   assert.equal(localizedPath('/features/workflows/', 'de', [PRICING]), '/features/workflows/')
   assert.equal(localizedPath('/pricing/', 'de', [{ en: '/pricing/', es: '/es/precios/' }]), '/pricing/')
   assert.equal(localizedPath('#ai-form-builder', 'de', [PRICING]), '#ai-form-builder')
+  assert.equal(
+    localizedPath('https://app.formester.com/pricing/', 'de', [PRICING]),
+    'https://app.formester.com/pricing/',
+  )
+})
+
+test('internal links keep their query string and hash', () => {
+  const HOME = { en: '/', de: '/de/' }
+  assert.equal(localizedPath('/pricing/#faq', 'de', [PRICING]), '/de/preise/#faq')
+  assert.equal(localizedPath('/pricing?plan=business', 'de', [PRICING]), '/de/preise/?plan=business')
+  assert.equal(localizedPath('/', 'de', [HOME]), '/de/')
+  assert.equal(localizedPath('/#ai-form-builder', 'de', [HOME]), '/de/#ai-form-builder')
+  // A bare anchor stays on the current page, even when the homepage is translated.
+  assert.equal(localizedPath('#ai-form-builder', 'de', [HOME]), '#ai-form-builder')
+  assert.equal(localizedPath('?ref=nav', 'de', [HOME]), '?ref=nav')
+})
+
+test('the language switcher lists every version of a page, in LOCALES order', () => {
+  const expected = [
+    { locale: 'en', path: '/pricing/' },
+    { locale: 'es', path: '/es/precios/' },
+    { locale: 'de', path: '/de/preise/' },
+  ]
+  assert.deepEqual(pageVersions('/de/preise/', [PRICING]), expected)
+  assert.deepEqual(pageVersions('/pricing', [PRICING]), expected)
+  assert.deepEqual(pageVersions('/poll-maker/', [PRICING]), [])
+  assert.deepEqual(pageVersions('/pricing/', [{ en: '/pricing/' }]), [])
+})
+
+test('the language bar suggests the first browser language the page exists in', () => {
+  const page = { en: '/pricing/', de: '/de/preise/' }
+  assert.deepEqual(suggestedVersion('/pricing/', ['de-DE', 'en'], [page]), { locale: 'de', path: '/de/preise/' })
+  assert.deepEqual(suggestedVersion('/pricing/', ['fr-FR', 'de'], [page]), { locale: 'de', path: '/de/preise/' })
+  assert.deepEqual(suggestedVersion('/de/preise/', ['en-US'], [page]), { locale: 'en', path: '/pricing/' })
+  // The visitor already prefers the page's language, or the page isn't in any of theirs.
+  assert.equal(suggestedVersion('/pricing/', ['en-GB', 'de'], [page]), null)
+  assert.equal(suggestedVersion('/de/preise/', ['de-AT'], [page]), null)
+  assert.equal(suggestedVersion('/pricing/', ['es-MX'], [page]), null)
+  assert.equal(suggestedVersion('/poll-maker/', ['de'], [page]), null)
+  assert.equal(suggestedVersion('/pricing/', undefined, [page]), null)
 })
 
 test('every translated path has a page file and every localized page file is listed', () => {

@@ -1,9 +1,12 @@
-import { localeFromPath, localizedPath } from '~/i18n/routes.js'
+import { DEFAULT_LOCALE, localeFromPath, localizedPath } from '~/i18n/routes.js'
 
-// The current page's locale ('en', 'de', ...), following the route.
+// The current page's locale ('en', 'de', ...), following the route. Error pages
+// are English: the host serves the one static 404.html for every missing path,
+// /de/... included, so the nav and footer must hydrate to match it.
 export function useLocale() {
   const route = useRoute()
-  return computed(() => localeFromPath(route.path))
+  const error = useError()
+  return computed(() => (error.value ? DEFAULT_LOCALE : localeFromPath(route.path)))
 }
 
 // Turns an English path into the current locale's version of that page, or keeps

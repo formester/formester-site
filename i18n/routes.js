@@ -47,26 +47,76 @@ export function localeFromPath(path) {
   return Object.hasOwn(LOCALES, segment) ? segment : DEFAULT_LOCALE
 }
 
+// The translation entry a path belongs to, in any of its languages. Takes a
+// pathname (route.path), without query string or hash.
+function entryFor(path, translations) {
+  const target = withTrailingSlash(path)
+  return translations.find((paths) => Object.values(paths).includes(target))
+}
+
+/**
+ * The `locale` version of an English page path, or `path` unchanged when that
+ * page has no translation in `locale`. A query string or hash is kept; bare
+ * anchors and external URLs never match.
+ * @param {string} path e.g. "/pricing/" or "/pricing/#faq"
+ * @param {string} locale e.g. "de"
+ * @param {Array<Record<string, string>>} [translations]
+ * @returns {string} e.g. "/de/preise/" or "/de/preise/#faq"
+ */
+export function localizedPath(path, locale, translations = TRANSLATIONS) {
+  if (locale === DEFAULT_LOCALE) return path
+  const [, pathname, suffix] = path.match(/^([^?#]*)(.*)$/s)
+  if (!pathname.startsWith('/')) return path
+  const target = withTrailingSlash(pathname)
+  const entry = translations.find((paths) => paths[DEFAULT_LOCALE] === target)
+  return entry?.[locale] ? entry[locale] + suffix : path
+}
+
+/**
+ * Every language version of a page, in LOCALES order, itself included. Empty
+ * when the page has no translation. Feeds the footer language switcher.
+ * @param {string} path a pathname (route.path), e.g. "/de/preise/"
+ * @param {Array<Record<string, string>>} [translations]
+ * @returns {Array<{locale: string, path: string}>} e.g. [{locale: "en", path: "/pricing/"}, ...]
+ */
+export function pageVersions(path, translations = TRANSLATIONS) {
+  const entry = entryFor(path, translations)
+  if (!entry || Object.keys(entry).length < 2) return []
+  return Object.keys(LOCALES)
+    .filter((locale) => entry[locale])
+    .map((locale) => ({ locale, path: entry[locale] }))
+}
+
+/**
+ * The version of a page to suggest to a visitor, from their browser languages.
+ * The first browser language the page exists in wins; when that's the page's
+ * own language there's nothing to suggest.
+ * @param {string} path a pathname (route.path), e.g. "/pricing/"
+ * @param {string[]} browserLanguages navigator.languages, e.g. ["de-DE", "en"]
+ * @param {Array<Record<string, string>>} [translations]
+ * @returns {{locale: string, path: string} | null} e.g. {locale: "de", path: "/de/preise/"}
+ */
+export function suggestedVersion(path, browserLanguages, translations = TRANSLATIONS) {
+  const versions = pageVersions(path, translations)
+  const current = localeFromPath(path)
+  for (const tag of browserLanguages || []) {
+    const language = String(tag).toLowerCase().split('-')[0]
+    const match = versions.find((version) => LOCALES[version.locale].lang === language)
+    if (match) return match.locale === current ? null : match
+  }
+  return null
+}
+
 /**
  * hreflang links for a page: one per language it exists in, itself included,
  * plus x-default pointing at the English page. Empty when the page has no
  * translation.
- * @param {string} path e.g. "/pricing/"
+ * @param {string} path a pathname (route.path), e.g. "/pricing/"
  * @param {Array<Record<string, string>>} [translations]
  * @returns {Array<{hreflang: string, href: string}>} e.g. [{hreflang: "en", href: "https://formester.com/pricing/"}, ...]
  */
-// The `locale` version of an English page path, or `path` unchanged when that page
-// has no translation in `locale` (anchors and external URLs never match).
-export function localizedPath(path, locale, translations = TRANSLATIONS) {
-  if (locale === DEFAULT_LOCALE) return path
-  const target = withTrailingSlash(path)
-  const entry = translations.find((paths) => paths[DEFAULT_LOCALE] === target)
-  return entry?.[locale] ?? path
-}
-
 export function alternateLinks(path, translations = TRANSLATIONS) {
-  const target = withTrailingSlash(path)
-  const entry = translations.find((paths) => Object.values(paths).includes(target))
+  const entry = entryFor(path, translations)
   if (!entry || Object.keys(entry).length < 2) return []
 
   const links = Object.entries(entry).map(([locale, localePath]) => ({

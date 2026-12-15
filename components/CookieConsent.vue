@@ -1,56 +1,56 @@
 <template>
-  <transition name="fade">
-    <div v-if="visible" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent">
+  <transition name="fade" @after-leave="bannerOpen = false">
+    <div v-if="visible" class="cookie-banner" role="dialog" aria-live="polite" :aria-label="m.cookieBanner.label">
       <div class="cookie-card">
-        <div class="cookie-heading">We use cookies to improve your experience</div>
+        <div class="cookie-heading">{{ m.cookieBanner.heading }}</div>
         <div class="cookie-subtext">
-          Cookies help us understand site performance, visitor interactions, and technical issues.
-          Learn more in our <nuxt-link class="link-underline" to="/cookie-policy/">Cookie Policy</nuxt-link>.
+          {{ m.cookieBanner.text }}
+          <nuxt-link class="link-underline" :to="localePath('/cookie-policy/')">{{ m.cookieBanner.policyLink }}</nuxt-link>.
         </div>
         <div class="cookie-actions">
-          <button class="btn reject" @click="reject">Reject</button>
-          <button class="btn accept" @click="accept">Accept</button>
+          <button class="btn reject" @click="reject">{{ m.cookieBanner.reject }}</button>
+          <button class="btn accept" @click="accept">{{ m.cookieBanner.accept }}</button>
         </div>
       </div>
     </div>
   </transition>
 </template>
 
-<script>
-export default {
-  name: 'CookieConsent',
-  data() {
-    return {
-      visible: false,
-    }
-  },
-  mounted() {
-    try {
-      const consent = this.$getConsent ? this.$getConsent() : (window.__getConsent && window.__getConsent())
-      this.visible = consent !== 'accepted' && consent !== 'rejected'
-    } catch (e) {
-      this.visible = true
-    }
-  },
-  methods: {
-    accept() {
-      try {
-        if (this.$setConsent) this.$setConsent('accepted')
-        else if (window.__setConsent) window.__setConsent('accepted')
-        if (this.$enableTracking) this.$enableTracking()
-        else if (window.__enableTracking) window.__enableTracking()
-      } finally {
-        this.visible = false
-      }
-    },
-    reject() {
-      try {
-        // Do not set any cookies on reject; simply close the banner
-      } finally {
-        this.visible = false
-      }
-    },
-  },
+<script setup>
+import { onMounted, ref } from 'vue'
+
+const m = useMessages()
+const localePath = useLocalePath()
+const { $getConsent, $setConsent, $enableTracking } = useNuxtApp()
+
+const visible = ref(false)
+// Shared with the language bar, which waits until the banner has fully faded out.
+const bannerOpen = useCookieBanner()
+
+onMounted(() => {
+  try {
+    const consent = $getConsent ? $getConsent() : window.__getConsent && window.__getConsent()
+    visible.value = consent !== 'accepted' && consent !== 'rejected'
+  } catch (e) {
+    visible.value = true
+  }
+  bannerOpen.value = visible.value
+})
+
+const accept = () => {
+  try {
+    if ($setConsent) $setConsent('accepted')
+    else if (window.__setConsent) window.__setConsent('accepted')
+    if ($enableTracking) $enableTracking()
+    else if (window.__enableTracking) window.__enableTracking()
+  } finally {
+    visible.value = false
+  }
+}
+
+// Do not set any cookies on reject; simply close the banner.
+const reject = () => {
+  visible.value = false
 }
 </script>
 

@@ -8,6 +8,77 @@
 export default {
   links: {
     signup: 'https://app.formester.com/users/sign_up',
+    login: 'https://app.formester.com/users/sign_in',
+  },
+
+  // English pages keep the full nav with its dropdowns (Navbar.vue). Translated
+  // pages get a short nav that links to the pages that exist in their language.
+  nav: {
+    login: 'Log in',
+    startFree: 'Start free',
+    toggle: 'Toggle navigation',
+    menuIconAlt: 'Nav-menu-button',
+    short: {
+      aiFormGenerator: 'AI Form Generator',
+      surveys: 'Surveys',
+      questionnaires: 'Questionnaires',
+      quizzes: 'Quizzes',
+      tests: 'Tests',
+      pricing: 'Pricing',
+    },
+  },
+
+  // Same split as the nav: English pages keep their footer columns, translated
+  // pages get the short columns.
+  footer: {
+    tagline: 'The AI form builder for teams that move fast — without breaking compliance.',
+    hipaaTitle: 'View our HIPAA compliance status',
+    hipaaAlt: 'HIPAA Compliant - Verified by Accountable',
+    copyright: (year) => `© ${year} Formester, Inc. All rights reserved.`,
+    legal: {
+      dpa: 'DPA',
+      privacy: 'Privacy',
+      terms: 'Terms',
+      cookies: 'Cookies',
+      status: 'Status',
+      security: 'Security',
+    },
+    short: {
+      product: 'Product',
+      company: 'Company',
+      aiFormGenerator: 'AI Form Generator',
+      surveys: 'AI Survey Generator',
+      questionnaires: 'Questionnaire Maker',
+      quizzes: 'AI Quiz Maker',
+      tests: 'AI Test Creator',
+      pricing: 'Pricing',
+      about: 'About',
+      security: 'Security',
+      contact: 'Contact',
+      help: 'Help Center',
+    },
+  },
+
+  languageSwitcher: {
+    label: 'Choose a language',
+  },
+
+  // Suggests this language's version of a page to visitors whose browser prefers
+  // it, so each file holds the text in its own language.
+  languageBar: {
+    text: 'This page is also available in English.',
+    cta: 'View in English',
+    close: 'Close',
+  },
+
+  cookieBanner: {
+    label: 'Cookie consent',
+    heading: 'We use cookies to improve your experience',
+    // Followed by the policy link and a full stop.
+    text: 'Cookies help us understand site performance, visitor interactions, and technical issues. Learn more in our',
+    policyLink: 'Cookie Policy',
+    reject: 'Reject',
+    accept: 'Accept',
   },
 
   callToAction: {
