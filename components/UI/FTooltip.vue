@@ -30,6 +30,8 @@ const props = defineProps({
   size: { type: String, default: 'sm' },
   // Milliseconds to wait before showing, so passing the mouse over doesn't flash it, e.g. 500.
   delay: { type: Number, default: 0 },
+  // Turns the tooltip off, e.g. once the hint it gives no longer applies.
+  disabled: { type: Boolean, default: false },
 })
 
 const GAP = 6
@@ -51,7 +53,7 @@ const isTouchScreen = () => window.matchMedia('(hover: none)').matches
 let showTimer = null
 
 const show = () => {
-  if (isTouchScreen()) return
+  if (props.disabled || isTouchScreen()) return
   if (props.whenCutOff && !isCutOff()) return
 
   showTimer = setTimeout(open, props.delay)
