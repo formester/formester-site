@@ -278,7 +278,7 @@
                   Who builds questionnaires with Formester
                 </h2>
                 <p class="fmstr-cmp-who-builds-questionnaires__sub">
-                  Six teams that ship questionnaires regularly. Each tile links to a template you can clone in seconds.
+                  Each card links to a template you can copy and edit.
                 </p>
               </header>
 
@@ -303,8 +303,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Market researchers</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Brand awareness questionnaires, product concept tests, segmentation studies. Skip logic for screener
-                    questions, calculated fields for rolling NPS, pilot-testing before fielding to a panel.
+                    Brand awareness checks, product concept tests and customer segment studies. Use rating scales and matrix grids, then download the answers as a CSV file.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -348,8 +347,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">HR and people teams</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Engagement pulses, onboarding check-ins, exit interviews, training feedback. Anonymous submissions,
-                    scheduled distribution, completion-rate dashboards by team.
+                    Engagement pulses, onboarding check-ins, exit interviews and training feedback. Read the results for each question as answers come in.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -390,8 +388,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Customer success</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    NPS, CSAT, post-support follow-ups, churn-risk diagnostics. Conditional autoresponder for promoters
-                    vs detractors, integration with HubSpot, partial-submission recovery.
+                    NPS, CSAT and follow-ups after a support ticket. Send one email to happy customers and another to unhappy ones, based on their score.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -434,8 +431,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Marketing and lead generation</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Lead-qualification questionnaires, gated-content scoring, content preference surveys. Calculated
-                    fields for lead score, branching for persona routing, native HubSpot push.
+                    Lead qualification and content preference questionnaires. Add a calculated score to rank leads, and send answers to Mailchimp or your CRM.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -479,8 +475,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Event and operations teams</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Pre-event registrations, in-event polling, post-event satisfaction. QR-code distribution, partial
-                    submission recovery for offline mode, multi-language for global events.
+                    Questions before the event, session feedback and surveys after it. Print a QR code so people can answer from their phones at the venue.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -523,8 +518,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Academic and student researchers</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Coursework questionnaires, dissertation fieldwork, classroom feedback, university-wide pulse
-                    studies. Anonymous submissions, AI-assisted question drafting, CSV export for SPSS or R.
+                    Coursework questionnaires, dissertation fieldwork and class feedback. The free plan has no response limit, and answers download as a CSV file for SPSS or R.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -571,20 +565,17 @@
                 <div class="fmstr-cmp-qm-privacy__text">
                   <span class="fmstr-cmp-qm-privacy__eyebrow">Privacy and data ownership</span>
                   <h2 id="fmstr-cmp-qm-privacy-heading" class="fmstr-cmp-qm-privacy__heading">
-                    Your questionnaire data is yours. We don't train on it.
+                    Your questionnaire data is yours. We don't train AI on it.
                   </h2>
                   <div class="fmstr-cmp-qm-privacy__body">
                     <p>
-                      The brief you write to describe the questionnaire, the AI-generated items, and the responses
-                      participants submit are all Customer Data. Per Section 4.4 of our Data Processing Addendum,
-                      Formester does not use Customer Data to train AI models, run advertising, run analytics, or feed
-                      marketing. The Google Gemini integration that drafts the items inherits the same boundary.
+                      Your prompts, files, questions and answers are your data. Our Data Processing Addendum says we
+                      don't use them to train AI models, run ads or do marketing.
                     </p>
                     <p>
-                      Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
-                      AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO
-                      27001 certified yet, and we say so on the security page rather than implying otherwise. For HIPAA
-                      workloads, we sign a BAA on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                      Data is encrypted at rest and sent over TLS. Formester follows GDPR, UK GDPR and CCPA. We are
+                      not SOC 2 or ISO 27001 certified yet. For health data, we sign a HIPAA BAA on the
+                      <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
