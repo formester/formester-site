@@ -4,8 +4,8 @@
       :description="c0_description"
       type="Form"
       :hideIcons="false"
-      buttonText="Generate Form"
-      placeholder="Describe the form you need…"
+      buttonText="Create free questionnaire"
+      placeholder="Describe the questionnaire you need…"
       badgeText="TRY IT NOW. NO SIGN-UP REQUIRED."
       :title="c0_title"
       :suggestions="c0_suggestions"
@@ -624,11 +624,11 @@ import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_description =
-  'Generate a complete questionnaire or survey from one prompt or a PDF in seconds. Add skip logic, branding, and rating scales. Share by link, QR, or email. Track responses, completion rates, and drop-off in real time. Researchers, HR teams, and marketers ship in seconds, not minutes.'
+  'Describe what you want to ask, paste questions you already have, or upload a PDF or image. The AI builds a draft questionnaire that you can edit, then share by link, QR code or embed. The free plan has no limit on questionnaires or responses.'
 const c0_title = [
   {
     id: 3953,
-    text: 'Free Online Questionnaire Maker Built for Actionable Insights',
+    text: 'Free Online Questionnaire Maker',
     highlight: false,
     color: '#000000',
     bold: true,
@@ -637,7 +637,7 @@ const c0_title = [
 const c0_suggestions = [
   {
     id: 9,
-    text: 'Create a UX research questionnaire with 8 questions, Likert scales, and skip logic.',
+    text: 'Create a UX research questionnaire with 8 questions and rating scales.',
     label: null,
   },
   {
@@ -654,7 +654,7 @@ const c0_suggestions = [
 const c0_footerItems = [
   {
     id: 2241,
-    text: 'Free to start - No credit card required',
+    text: 'Free plan, no credit card needed',
   },
   {
     id: 2239,
@@ -1487,7 +1487,7 @@ const c19_faqList = [
 ]
 
 useHead({
-  title: 'Free Online Questionnaire Maker and Survey Creator',
+  title: 'Free Online Questionnaire Maker with AI | Formester',
   link: [
     {
       hid: 'canonical',
@@ -1504,12 +1504,12 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'Build free online questionnaires in 30 seconds. Generate questions with AI, add skip logic and branding, share by link or QR, and analyze responses in real time.',
+        'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Free Online Questionnaire Maker and Survey Creator',
+      content: 'Free Online Questionnaire Maker with AI | Formester',
     },
     {
       hid: 'og:type',
@@ -1519,18 +1519,18 @@ useHead({
     {
       hid: 'og:url',
       property: 'og:url',
-      content: 'https://formester.com/questionnaire-maker​​/',
+      content: 'https://formester.com/questionnaire-maker/',
     },
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'Free Online Questionnaire Maker and Survey Creator',
+      content: 'Free Online Questionnaire Maker with AI | Formester',
     },
     {
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Build free online questionnaires in 30 seconds. Generate questions with AI, add skip logic and branding, share by link or QR, and analyze responses in real time.',
+        'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
     },
     {
       hid: 'og:image',
@@ -1545,7 +1545,7 @@ useHead({
     {
       hid: 'twitter:url',
       name: 'twitter:url',
-      content: 'https://formester.com/questionnaire-maker​​/',
+      content: 'https://formester.com/questionnaire-maker/',
     },
     {
       name: 'twitter:site',
@@ -1554,13 +1554,13 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Free Online Questionnaire Maker and Survey Creator',
+      content: 'Free Online Questionnaire Maker with AI | Formester',
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Build free online questionnaires in 30 seconds. Generate questions with AI, add skip logic and branding, share by link or QR, and analyze responses in real time.',
+        'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
     },
     {
       hid: 'twitter:image',
@@ -1592,14 +1592,14 @@ useHead({
       hid: 'keywords',
       name: 'keywords',
       content: [
-        'questionnaire maker​',
-        'team building questionnaire​',
-        'how make questionnaire​',
+        'questionnaire maker',
+        'team building questionnaire',
+        'how make questionnaire',
         'Online questionnaire ',
-        'free questionnaire builder​',
-        'how to make likert scale questionnaire​',
-        'ai questionnaire​',
-        'online questionnaire maker​',
+        'free questionnaire builder',
+        'how to make likert scale questionnaire',
+        'ai questionnaire',
+        'online questionnaire maker',
         'free online questionnaire',
       ],
     },
@@ -1645,9 +1645,9 @@ useJsonld([
       {
         '@id': 'https://formester.com/questionnaire-maker/#webpage',
         url: 'https://formester.com/questionnaire-maker/',
-        name: 'Free Online Questionnaire Maker and Survey Creator',
+        name: 'Free Online Questionnaire Maker with AI | Formester',
         '@type': 'WebPage',
-        headline: 'Free Online Questionnaire Built for Actionable Insights',
+        headline: 'Free Online Questionnaire Maker',
         isPartOf: {
           '@id': 'https://formester.com/#organization',
         },
@@ -1656,8 +1656,8 @@ useJsonld([
         },
         inLanguage: 'en-US',
         description:
-          'Create and share professional questionnaires online with Formester. Use templates, AI question generation, logic branching, and analytics to collect better responses.',
-        dateModified: '2026-05-09',
+          'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
+        dateModified: '2026-12-15',
         datePublished: '2024-06-07',
       },
       {
@@ -1725,7 +1725,7 @@ useJsonld([
           '@id': 'https://formester.com/#organization',
         },
         description:
-          'Online questionnaire maker with templates, AI question generation, conditional logic, and built-in analytics. Free plan covers unlimited questionnaires and unlimited responses with all field types.',
+          'Online questionnaire maker with AI, templates and response reports. The free plan has unlimited questionnaires, unlimited responses and every question type. Logic starts on the Personal plan.',
         aggregateRating: {
           '@type': 'AggregateRating',
           bestRating: '5',
