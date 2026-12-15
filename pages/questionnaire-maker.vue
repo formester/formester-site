@@ -493,7 +493,7 @@
                 </div>
 
                 <aside class="fmstr-cmp-qm-privacy__card">
-                  <span class="fmstr-cmp-qm-privacy__pill">DPA §4.4 · January 2026</span>
+                  <span class="fmstr-cmp-qm-privacy__pill">DPA section 4.4 · January 2026</span>
                   <blockquote class="fmstr-cmp-qm-privacy__quote">
                     "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or
                     training of artificial intelligence or machine learning models, except as strictly necessary to
