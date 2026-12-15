@@ -44,6 +44,13 @@
           <span class="tmpl-detail__form-name">{{ form.name }}</span>
         </NuxtLink>
       </div>
+      <div v-if="workflow" class="tmpl-detail__sidebar-block">
+        <h3 class="tmpl-detail__sidebar-h3">Workflow template</h3>
+        <NuxtLink :to="workflow.to" class="tmpl-detail__form-link" :title="workflow.name">
+          <LucideIcon name="workflow" :size="16" class="tmpl-detail__form-icon" />
+          <span class="tmpl-detail__form-name">{{ workflow.name }}</span>
+        </NuxtLink>
+      </div>
     </aside>
   </div>
 </template>
@@ -63,6 +70,8 @@ const props = defineProps({
   stepCount: { type: Number, default: 0 },
   // The form the workflow comes with, e.g. {name: "Expense claim form", to: "/templates/expense-claim-form/"}
   form: { type: Object, default: null },
+  // The workflow template that uses this form, e.g. {name: "Expense claim approval", to: "/workflow-templates/expense-claim-approval/"}
+  workflow: { type: Object, default: null },
 })
 
 // A step's opening sentence when it is a short title, e.g. "Form submitted." in "Form submitted. An employee fills in..."

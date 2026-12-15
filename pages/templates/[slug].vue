@@ -2,6 +2,7 @@
   <V2TemplateDetail
     :template="template"
     :pdf-data="data"
+    :workflow="workflow"
     :categories="categories"
     :showcase-tabs="showcaseTabs"
     :has-custom-showcase="hasCustomShowcase"
@@ -16,8 +17,10 @@ import getSiteMeta from '../../utils/getSiteMeta'
 import getTemplatesAndCategories from '@/utils/getTemplatesAndCategories'
 import getRecommendedTemplatesMap from '@/utils/getRecommendedTemplatesMap'
 import resolveShowcaseTabs from '@/utils/resolveShowcaseTabs'
+import { getWorkflowTemplateForForm, workflowTemplateUrl } from '@/utils/getWorkflowTemplates'
 
 const route = useRoute()
+const { appUrl } = useRuntimeConfig().public
 
 const isPreview = route.query.preview === 'true'
 
@@ -37,6 +40,7 @@ const { data: fetchedData, error: fetchError } = await useAsyncData(
       // PDF data is already in the templateRoutes payload
       const routePayload = result.templateRoutes.find((r) => r.route === `/templates/${slug}`)
       const pdfData = routePayload?.payload?.data || null
+      const workflow = await getWorkflowTemplateForForm(slug, appUrl)
 
       // Build showcase tabs from recommended-templates entry (if any).
       // When a custom Template Showcase is configured, it REPLACES the legacy
@@ -113,6 +117,7 @@ const { data: fetchedData, error: fetchError } = await useAsyncData(
         template,
         categories: result.categories,
         data: pdfData,
+        workflow,
         showcaseTabs,
         hasCustomShowcase,
         moreTemplatesTitle,
@@ -135,13 +140,24 @@ if (fetchError.value) {
   })
 }
 
-const template = computed(() => fetchedData.value?.template || {})
+const workflow = computed(() => fetchedData.value?.workflow || null)
+const template = computed(() => withWorkflowLink(fetchedData.value?.template || {}, workflow.value))
 const categories = computed(() => fetchedData.value?.categories || {})
 const data = computed(() => fetchedData.value?.data || null)
 const showcaseTabs = computed(() => fetchedData.value?.showcaseTabs || [])
 const hasCustomShowcase = computed(() => fetchedData.value?.hasCustomShowcase === true)
 const moreTemplatesTitle = computed(() => fetchedData.value?.moreTemplatesTitle || [])
 const moreTemplatesDescription = computed(() => fetchedData.value?.moreTemplatesDescription || '')
+
+// Links the overview's sidebar to the workflow template that uses this form, when there is one.
+function withWorkflowLink(template, workflow) {
+  if (!workflow || !template.tabs) return template
+  const link = { name: workflow.name, to: workflowTemplateUrl(workflow.slug) }
+  const tabs = template.tabs.map((tab) =>
+    tab.id === 'overview' ? { ...tab, props: { ...tab.props, workflow: link } } : tab
+  )
+  return { ...template, tabs }
+}
 
 const meta = computed(() => {
   const { name, description, metaTitle, metaDescription, previewImageUrl } = template.value || {}

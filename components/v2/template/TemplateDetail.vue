@@ -4,7 +4,7 @@
     <div ref="stickyHeaderRef" class="tmpl-detail__sticky-header" :style="{ '--hero-h': heroHeight + 'px' }">
       <div ref="heroWrapRef">
         <slot name="hero">
-          <TemplateHero :template="template" :pdf-data="pdfData" :clear-navbar="clearNavbar" />
+          <TemplateHero :template="template" :pdf-data="pdfData" :workflow="workflow" :clear-navbar="clearNavbar" />
         </slot>
       </div>
 
@@ -25,6 +25,8 @@ import TemplateTabContent from './TemplateTabContent.vue'
 const props = defineProps({
   template: { type: Object, required: true },
   pdfData: { type: Object, default: null },
+  // The workflow template that comes with this form, shown as a Workflow tab in the preview; null when none.
+  workflow: { type: Object, default: null },
   categories: { type: [Object, Array], default: () => ({}) },
   showcaseTabs: { type: Array, default: () => [] },
   hasCustomShowcase: { type: Boolean, default: false },

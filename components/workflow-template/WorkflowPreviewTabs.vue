@@ -76,4 +76,12 @@ const active = defineModel({ type: String, required: true })
 .preview-tabs__tab--active :deep(svg) {
   color: var(--color-primary);
 }
+
+/* Three tabs fit on a phone when each one is narrower. */
+@media (max-width: 480px) {
+  .preview-tabs__tab {
+    gap: var(--space-1);
+    padding: 0 var(--space-2);
+  }
+}
 </style>
