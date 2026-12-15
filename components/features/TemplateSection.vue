@@ -17,8 +17,8 @@
       </div>
       <TemplatePreviewModal :is-open="!!previewUrl" :survey-url="previewUrl || ''" @close="closePreview" />
       <div class="d-flex align-items-center justify-content-center mt-4">
-        <NuxtLink :to="button.link">
-          <button class="btn-all-templates">{{button.text}}</button>
+        <NuxtLink :to="button.link" custom v-slot="{ href, navigate }">
+          <FButton :href="href" variant="secondary" @click="navigate">{{ button.text }}</FButton>
         </NuxtLink>
       </div>
     </div>
@@ -26,6 +26,7 @@
 </template>
 
 <script setup>
+import FButton from '@/components/UI/FButton.vue'
 import TemplateCard from '@/components/template/TemplateCard.vue'
 import TemplatePreviewModal from '@/components/v2/template/TemplatePreviewModal.vue'
 import { getRandomTemplates } from '@/utils/getTemplatesAndCategories'
@@ -83,21 +84,6 @@ const { data: templates } = await useAsyncData(
 </script>
 
 <style>
-.btn-all-templates {
-  padding: 12px 16px;
-  border-radius: 8px;
-  font-weight: 500;
-  font-size: 14px;
-  line-height: 18px;
-  transition: all 0.2s ease-out;
-  background-color: var(--clr-primary);
-  color: white;
-}
-.btn-all-templates:hover {
-  color: white;
-  background-color: var(--clr-primary-hover);
-}
-
 .templates {
   /* padding: 24px; */
   display: grid;
