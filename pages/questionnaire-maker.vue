@@ -2378,6 +2378,8 @@ const c19_faqList = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Free Online Questionnaire Maker and Survey Creator',
   link: [

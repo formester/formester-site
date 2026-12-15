@@ -2095,6 +2095,8 @@ const c17_faqList = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Free AI Survey Generator: Build a Survey From a Prompt or PDF',
   link: [

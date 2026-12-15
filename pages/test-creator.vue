@@ -3199,6 +3199,8 @@ const c15_categories = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Free AI Test Generator and Exam Maker: PDF or Prompt to Test',
   link: [

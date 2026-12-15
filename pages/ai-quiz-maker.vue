@@ -2154,6 +2154,8 @@ const c16_faqList = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Free AI Quiz Maker for Teachers, Trainers, HR | Formester',
   link: [

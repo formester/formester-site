@@ -1494,6 +1494,8 @@ const c15_faqList = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Free AI Form Builder & Generator | Formester',
   link: [

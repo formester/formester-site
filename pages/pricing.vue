@@ -157,6 +157,8 @@ const pricingPlansYearly = {
   business: businessYearly.price,
 }
 
+useLocalizedHead()
+
 // Use useHead for Nuxt 3 head management
 useHead({
   title: 'Plans & Pricing | Formester',
