@@ -14,7 +14,10 @@
           :key="item.id"
           class="benefits-v2__card"
         >
-          <div class="benefits-v2__icon-tile" v-if="cardImg(item).src">
+          <div class="benefits-v2__icon-tile" v-if="item?.icon">
+            <LucideIcon :name="item.icon" :size="22" class="benefits-v2__lucide" />
+          </div>
+          <div class="benefits-v2__icon-tile" v-else-if="cardImg(item).src">
             <nuxt-img
               class="benefit-icon"
               :src="cardImg(item).src"
@@ -44,11 +47,12 @@
 </template>
 
 <script>
+import LucideIcon from '@/components/LucideIcon.vue'
 import MarkdownContent from '~/components/MarkdownContent.vue'
 import { getStrapiImage } from '@/utils/strapiImage'
 
 export default {
-  components: { MarkdownContent },
+  components: { LucideIcon, MarkdownContent },
   props: {
     title: {
       type: Array,
@@ -129,6 +133,10 @@ export default {
   align-items: center;
   justify-content: center;
   margin-bottom: var(--space-4);
+}
+
+.benefits-v2__lucide {
+  color: var(--violet-500);
 }
 
 .benefit-icon {
