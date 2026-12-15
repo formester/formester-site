@@ -1623,6 +1623,21 @@ useJsonld([
 </script>
 
 <style scoped>
+/* Links inside body text: violet and underlined, like the card links (MarkdownContent). */
+.fmstr-cmp-question-types__sub a,
+.fmstr-cmp-who-builds-questionnaires__desc a,
+.fmstr-cmp-qm-privacy__text p a {
+  color: var(--violet-500);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.fmstr-cmp-question-types__sub a:hover,
+.fmstr-cmp-who-builds-questionnaires__desc a:hover,
+.fmstr-cmp-qm-privacy__text p a:hover {
+  color: var(--violet-600);
+}
+
 
 .fmstr-cmp-questionnaire-vs-survey-vs-form {
   --fmstr-cmp-questionnaire-vs-survey-vs-form-bg-section: #f9fafb;
