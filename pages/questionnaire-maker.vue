@@ -1308,15 +1308,8 @@ const c19_title = [
 const c19_faqList = [
   {
     id: 9401,
-    header: "How can I create my own questionnaire?",
-    body: "Sign up for free, then describe your questionnaire to the AI, upload a PDF or image, pick a template, or start blank. Edit the questions, preview it, and share it as a link, a QR code or an embed on your website.",
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 9402,
-    header: "How can I create a free questionnaire?",
-    body: "Use Formester's free plan. It has unlimited questionnaires and responses, every question type, AI building from prompts and from files up to 10 MB, and CSV downloads. You don't need a credit card to sign up.",
+    header: "How can I create my own questionnaire for free?",
+    body: "Type what you want to ask in the box at the top of this page, or add a PDF or image of questions you already have. The AI builds a draft you can edit, or you can start from a template. Formester's free plan has unlimited questionnaires and responses, and you don't need a credit card. When it's ready, share it as a link, a QR code or an embed.",
     body_markdown: null,
     list: [],
   },
@@ -1337,14 +1330,14 @@ const c19_faqList = [
   {
     id: 9405,
     header: "What app can I use to create a questionnaire?",
-    body: "Any online form builder can make one. Formester runs in your web browser, so there is nothing to install, and people can answer on any phone or computer.",
+    body: "You can use Formester in your web browser, so there's nothing to install. People can answer on any phone or computer. Other online form builders work too, such as Google Forms or Typeform.",
     body_markdown: null,
     list: [],
   },
   {
     id: 9406,
     header: "Does Formester have skip logic?",
-    body: "Yes, on the Personal plan and up. Logic shows or skips questions based on earlier answers, so people only see what applies to them. On those plans you can also ask the AI to add the rules for you.",
+    body: "Yes, on the Personal plan and up. Logic shows or skips questions based on earlier answers, so people only see what applies to them.",
     body_markdown: null,
     list: [],
   },
