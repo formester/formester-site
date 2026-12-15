@@ -1,4 +1,4 @@
-import { USER_COUNT, USER_COUNT_SHORT } from '@/constants/userCount'
+import { USER_COUNT, USER_COUNT_SHORT, TEAM_COUNT } from '@/constants/userCount'
 
 // Same exported function names/shapes as the original Strapi-backed version
 // (see plans/session-handoff.md's adapter-boundary-reuse principle) — every
@@ -20,16 +20,17 @@ function stripFrontmatter(raw) {
   return closeIdx === -1 ? raw : raw.slice(closeIdx + 5)
 }
 
-// Blog posts can't import a constant, so they write {{userCount}} or
-// {{userCountShort}} and get the shared count here, in every field.
+// Blog posts can't import a constant, so they write {{userCount}},
+// {{userCountShort}} or {{teamCount}} and get the shared count here, in every field.
 const USER_COUNT_PLACEHOLDERS = {
   '{{userCount}}': USER_COUNT,
   '{{userCountShort}}': USER_COUNT_SHORT,
+  '{{teamCount}}': TEAM_COUNT,
 }
 
 /**
- * Swaps the user count placeholders for the shared count in every text field of a post.
- * @param {Object} attributes - The post's frontmatter and body, e.g. { body: 'Used by {{userCount}} teams' }
+ * Swaps the user and team count placeholders for the shared counts in every text field of a post.
+ * @param {Object} attributes - The post's frontmatter and body, e.g. { body: 'Used by {{teamCount}} teams' }
  * @returns {Object} The same fields with the count filled in, e.g. { body: 'Used by 64,000+ teams' }
  */
 function fillUserCount(attributes) {
