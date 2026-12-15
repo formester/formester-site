@@ -1238,7 +1238,7 @@ const c16_testimonials = [
 const c17_ctaValue = {
   id: 100,
   description:
-    'Free plan: unlimited questionnaires and responses, AI generator, all field types, drop-off analytics. No credit card required to start',
+    'The free plan has unlimited questionnaires and responses, every question type and the AI builder. No credit card needed.',
   type: 'Questionnaire CTA',
   createdAt: '2026-04-28T10:47:37.393Z',
   updatedAt: '2026-05-07T18:23:42.339Z',
@@ -1247,7 +1247,7 @@ const c17_ctaValue = {
   title: [
     {
       id: 3863,
-      text: 'Build a Questionnaire that Respondents Actually Finish',
+      text: 'Make Your Free Questionnaire',
       highlight: false,
       color: '#475467',
       bold: false,
@@ -1257,14 +1257,14 @@ const c17_ctaValue = {
     {
       id: 1222,
       link: 'https://app.formester.com/users/sign_up',
-      text: 'Get Started For Free Today!',
+      text: 'Start for free',
       type: 'Primary',
       showArrow: null,
     },
     {
       id: 1223,
       link: 'https://formester.com/templates/categories/survey-forms/',
-      text: 'See all questionnaire templates → ',
+      text: 'See questionnaire templates',
       type: 'Secondary',
       showArrow: null,
     },
@@ -1282,89 +1282,61 @@ const c19_title = [
 ]
 const c19_faqList = [
   {
-    id: 193,
-    header: 'What is a questionnaire maker?',
-    body: 'A questionnaire maker is a tool that helps you create and share questionnaires online. It lets you add questions, customize the design, and collect responses in one place without technical skills.',
+    id: 9401,
+    header: "How can I create my own questionnaire?",
+    body: "Sign up for free, then describe your questionnaire to the AI, upload a PDF or image, pick a template, or start blank. Edit the questions, preview it, and share it as a link, a QR code or an embed on your website.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 188,
-    header: 'Is Formester free to use?',
-    body: 'Yes. The free plan includes unlimited questionnaires, unlimited responses, all field types, the AI questionnaire generator, drop-off analytics, payment collection, and templates. Conditional logic and PDF export start at the Personal plan ($13/month). Branded URLs and team seats start at Business ($49/month). No credit card to start.',
+    id: 9402,
+    header: "How can I create a free questionnaire?",
+    body: "Use Formester's free plan. It has unlimited questionnaires and responses, every question type, AI building from prompts and from files up to 10 MB, and CSV downloads. You don't need a credit card to sign up.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 191,
-    header: 'How do I create an online questionnaire?',
-    body: 'Three ways: pick a template from the questionnaire category, paste a brief and let the AI generator build the structure, or upload a PDF (study protocol, training deck, course outline) for the AI to ground questions in your source. Edit, apply branding, set skip logic, and ship by link, QR, or embed.',
+    id: 9403,
+    header: "Can AI create a questionnaire?",
+    body: "Yes. Describe the topic and who will answer, and the AI writes the questions and picks a type for each one. You can also upload a PDF or a photo of a paper questionnaire, and the AI turns it into an online one. Read the draft and edit it before you share it.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 190,
-    header: 'How does the AI questionnaire generator work?',
-    body: 'You describe the questionnaire ("post-event satisfaction for a B2B conference, 12 questions, mostly Likert"), upload a PDF for grounding, or paste a list of questions for the AI to format and score. The AI returns a full draft with field types, skip logic, and scoring already wired up. You edit before publishing. Per our DPA, your prompts and uploads are not used to train the AI or to advertise to you.',
+    id: 9404,
+    header: "Can ChatGPT create a survey?",
+    body: "ChatGPT can write survey questions as text, but it can't put them online or collect answers. Paste those questions into Formester's AI box and it turns them into a questionnaire people can fill in.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 189,
-    header: 'What question types can I use? ',
-    body: 'Single choice, multiple choice, dropdown, rating, Likert scale, matrix, picture choice, short answer, paragraph, file upload, and signature. The AI generator auto-creates single, multiple, dropdown, and true/false out of the box. You add the rest manually after the AI builds the structure.',
+    id: 9405,
+    header: "What app can I use to create a questionnaire?",
+    body: "Any online form builder can make one. Formester runs in your web browser, so there is nothing to install, and people can answer on any phone or computer.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 192,
-    header: 'What is question branching?',
-    body: 'Question branching shows different questions based on a person’s previous answer. This keeps questionnaires relevant and helps you collect more accurate responses.',
+    id: 9406,
+    header: "Does Formester have skip logic?",
+    body: "Yes, on the Personal plan and up. Logic shows or skips questions based on earlier answers, so people only see what applies to them. On those plans you can also ask the AI to add the rules for you.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 1505,
-    header: 'Can I collect responses if someone doesn’t finish the questionnaire?',
-    body: 'Yes. Partial submission recovery allows you to capture responses even if a user leaves before completing the questionnaire.',
+    id: 9407,
+    header: "What is the difference between a questionnaire and a survey?",
+    body: "A questionnaire is the list of questions. A survey is the whole study that uses it: who you ask, how many people, and what the answers show. A medical history form is a questionnaire, and a study that gives it to 400 patients is a survey.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 1506,
-    header: 'How can I share my questionnaire with others?',
-    body: 'You can share your questionnaire using a direct link, email, QR code, or by embedding it on your website. This makes it easy for anyone to respond from any device.',
+    id: 9408,
+    header: "Is my data used to train AI?",
+    body: "No. Our Data Processing Addendum says we don't use your questions or answers to train AI models, run ads or do marketing.",
     body_markdown: null,
     list: [],
-  },
-  {
-    id: 1721,
-    header: 'What is the difference between a questionnaire and a survey?',
-    body: 'A questionnaire is the instrument: a structured set of written questions designed to collect specific information. A survey is the entire research process that uses the questionnaire, including sampling, distribution, and analysis. A medical history form is a questionnaire; a study using it across 400 patients is a survey. Formester helps you build the questionnaire and run the survey end to end.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 1722,
-    header: 'How long should a questionnaire be? ',
-    body: "For most use cases, 10-15 questions and under 10 minutes. The Drag'nSurvey study shows completion rates above 80 percent for surveys under 10 minutes vs about 20 percent for long surveys. If you need more depth, split into a screener (under 5 questions) and a follow-up sent only to qualified respondents.",
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 1723,
-    header: 'Is my respondent data used to train AI or sold to advertisers? ',
-    body: 'No. Per the Formester DPA, customer data is not used for analytics, advertising, marketing, or product training. Encryption in transit (TLS) and at rest. Annual third-party penetration testing. Compliant with GDPR,; the security page lists current compliance status.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 1724,
-    header: 'Can I run an academic research questionnaire on Formester? ',
-    body: 'Yes. The free plan supports unlimited responses and includes anonymous submissions, partial submission recovery, all field types, and CSV export for SPSS or R. The AI generator can draft questions from a study protocol PDF.',
-    body_markdown: null,
-    list: [],
-  },
+  }
 ]
 
 useHead({
@@ -1620,104 +1592,11 @@ useJsonld([
       {
         '@id': 'https://formester.com/questionnaire-maker/#faq',
         '@type': 'FAQPage',
-        mainEntity: [
-          {
-            name: 'What is a questionnaire maker?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'A questionnaire maker is a tool that helps you create and share questionnaires online. It lets you add questions, customize the design, and collect responses in one place without technical skills.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Is Formester free to use?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. The free plan includes unlimited questionnaires, unlimited responses, all field types, the AI questionnaire generator, drop-off analytics, payment collection, and templates. Conditional logic and PDF export start at the Personal plan ($13/month). Branded URLs and team seats start at Business ($49/month). No credit card to start.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How do I create an online questionnaire?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Three ways: pick a template from the questionnaire category, paste a brief and let the AI generator build the structure, or upload a PDF (study protocol, training deck, course outline) for the AI to ground questions in your source. Edit, apply branding, set skip logic, and ship by link, QR, or embed.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How does the AI questionnaire generator work?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'You describe the questionnaire ("post-event satisfaction for a B2B conference, 12 questions, mostly Likert"), upload a PDF for grounding, or paste a list of questions for the AI to format and score. The AI returns a full draft with field types, skip logic, and scoring already wired up. You edit before publishing. Per our DPA, your prompts and uploads are not used to train the AI or to advertise to you.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What question types can I use?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Single choice, multiple choice, dropdown, rating, Likert scale, matrix, picture choice, short answer, paragraph, file upload, and signature. The AI generator auto-creates single, multiple, dropdown, and true/false out of the box. You add the rest manually after the AI builds the structure.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What is question branching?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Question branching shows different questions based on a person’s previous answer. This keeps questionnaires relevant and helps you collect more accurate responses.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Can I collect responses if someone doesn’t finish the questionnaire?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. Partial submission recovery allows you to capture responses even if a user leaves before completing the questionnaire.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How can I share my questionnaire with others?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'You can share your questionnaire using a direct link, email, QR code, or by embedding it on your website. This makes it easy for anyone to respond from any device.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What is the difference between a questionnaire and a survey?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'A questionnaire is the instrument: a structured set of written questions designed to collect specific information. A survey is the entire research process that uses the questionnaire, including sampling, distribution, and analysis. A medical history form is a questionnaire; a study using it across 400 patients is a survey. Formester helps you build the questionnaire and run the survey end to end.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How long should a questionnaire be?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: "For most use cases, 10-15 questions and under 10 minutes. The Drag'nSurvey study shows completion rates above 80 percent for surveys under 10 minutes vs about 20 percent for long surveys. If you need more depth, split into a screener (under 5 questions) and a follow-up sent only to qualified respondents.",
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Is my respondent data used to train AI or sold to advertisers?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'No. Per the Formester DPA, customer data is not used for analytics, advertising, marketing, or product training. Encryption in transit (TLS) and at rest. Annual third-party penetration testing. Compliant with GDPR,; the security page lists current compliance status.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Can I run an academic research questionnaire on Formester?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. The free plan supports unlimited responses and includes anonymous submissions, partial submission recovery, all field types, and CSV export for SPSS or R. The AI generator can draft questions from a study protocol PDF.',
-              '@type': 'Answer',
-            },
-          },
-        ],
+        mainEntity: c19_faqList.map((faq) => ({
+          name: faq.header,
+          '@type': 'Question',
+          acceptedAnswer: { text: faq.body, '@type': 'Answer' },
+        })),
       },
     ],
     '@context': 'https://schema.org',
