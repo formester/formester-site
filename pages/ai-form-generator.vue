@@ -1258,7 +1258,7 @@
 </template>
 
 <script setup>
-import { USER_COUNT } from '@/constants/userCount'
+import { TEAM_COUNT } from '@/constants/userCount'
 import AiHero from '@/components/features/AiHero.vue'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
@@ -1310,7 +1310,7 @@ const c0_suggestions = [
 const c0_footerItems = [
   {
     id: 3588,
-    text: `Trusted by ${USER_COUNT} teams`,
+    text: `Trusted by ${TEAM_COUNT} teams`,
   },
   {
     id: 3589,
@@ -1513,7 +1513,7 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${USER_COUNT} teams.`,
+        `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
     },
     {
       hid: 'og:site_name',
@@ -1539,7 +1539,7 @@ useHead({
       hid: 'og:description',
       property: 'og:description',
       content:
-        `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${USER_COUNT} teams.`,
+        `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
     },
     {
       hid: 'og:image',
@@ -1569,7 +1569,7 @@ useHead({
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${USER_COUNT} teams.`,
+        `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
     },
     {
       hid: 'twitter:image',
@@ -1650,7 +1650,7 @@ useJsonld([
         },
         inLanguage: 'en-US',
         description:
-          `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${USER_COUNT} teams.`,
+          `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
         dateModified: '2026-09-04',
         datePublished: '2024-07-12',
         primaryImageOfPage: {

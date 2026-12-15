@@ -55,9 +55,9 @@
 
     <section class="page-component-item">
       <div class="raw-html-content">
-        <section class="fmstr-cmp-tvt-trust" :aria-label="`Trusted by ${USER_COUNT} teams who chose the Typeform alternative`">
+        <section class="fmstr-cmp-tvt-trust" :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Typeform alternative`">
           <div class="fmstr-cmp-tvt-trust__inner">
-            <span class="fmstr-cmp-tvt-trust__line">Trusted by {{ USER_COUNT }} teams</span>
+            <span class="fmstr-cmp-tvt-trust__line">Trusted by {{ TEAM_COUNT }} teams</span>
 
             <a
               href="https://www.g2.com/products/formester/reviews"
@@ -3341,7 +3341,7 @@
 </template>
 
 <script setup>
-import { USER_COUNT } from '@/constants/userCount'
+import { TEAM_COUNT } from '@/constants/userCount'
 useHead({
   title: 'Tally vs Typeform (2026): Full Comparison | Formester',
   link: [

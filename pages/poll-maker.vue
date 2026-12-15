@@ -1413,7 +1413,7 @@
 </template>
 
 <script setup>
-import { USER_COUNT } from '@/constants/userCount'
+import { USER_COUNT, TEAM_COUNT } from '@/constants/userCount'
 import AiHero from '@/components/features/AiHero.vue'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
@@ -1480,7 +1480,7 @@ const c0_footerItems = [
   },
   {
     id: 2672,
-    text: `✓ ${USER_COUNT} teams use Formester`,
+    text: `✓ ${TEAM_COUNT} teams use Formester`,
   },
 ]
 const c1_title = []

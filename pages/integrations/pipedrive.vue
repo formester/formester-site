@@ -15,7 +15,7 @@
     />
 
     <TrustSeals
-      :label="`Trusted by ${USER_COUNT} teams worldwide`"
+      :label="`Trusted by ${TEAM_COUNT} teams worldwide`"
       :showTrustBadges="false"
       :title="[]"
       :logos="[]"
@@ -105,7 +105,7 @@
 </template>
 
 <script setup>
-import { USER_COUNT } from '@/constants/userCount'
+import { TEAM_COUNT } from '@/constants/userCount'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import ComparisonTable from '@/components/v2/ComparisonTable.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'

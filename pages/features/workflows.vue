@@ -14,7 +14,7 @@
       class="page-component-item"
     />
 
-    <TrustSeals :label="`Trusted by ${USER_COUNT} teams worldwide`" showTrustBadges class="page-component-item" />
+    <TrustSeals :label="`Trusted by ${TEAM_COUNT} teams worldwide`" showTrustBadges class="page-component-item" />
 
     <CardGrid
       eyebrow="Triggers"
@@ -103,7 +103,7 @@
 </template>
 
 <script setup>
-import { USER_COUNT } from '@/constants/userCount'
+import { TEAM_COUNT } from '@/constants/userCount'
 import { ACCENTS } from '@/constants/workflow-steps'
 import AlternatingRows from '@/components/v2/AlternatingRows.vue'
 import CalloutDiagram from '@/components/v2/CalloutDiagram.vue'

@@ -52,9 +52,9 @@
 
     <section class="page-component-item">
       <div class="raw-html-content">
-        <section class="fmstr-cmp-jvf-trust" :aria-label="`Trusted by ${USER_COUNT} teams who chose the Formstack alternative`">
+        <section class="fmstr-cmp-jvf-trust" :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Formstack alternative`">
           <div class="fmstr-cmp-jvf-trust__inner">
-            <span class="fmstr-cmp-jvf-trust__line">Trusted by {{ USER_COUNT }} teams</span>
+            <span class="fmstr-cmp-jvf-trust__line">Trusted by {{ TEAM_COUNT }} teams</span>
 
             <a
               href="https://www.g2.com/products/formester/reviews"
@@ -3420,7 +3420,7 @@
 </template>
 
 <script setup>
-import { USER_COUNT } from '@/constants/userCount'
+import { TEAM_COUNT } from '@/constants/userCount'
 useHead({
   title: 'Jotform vs Formstack 2026 Comparison | Formester',
   link: [
