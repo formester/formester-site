@@ -60,7 +60,8 @@ export default {
   },
 
   languageSwitcher: {
-    label: 'Choose a language',
+    // Names the button, e.g. "English – Choose a language".
+    label: (language) => `${language} – Choose a language`,
   },
 
   // Suggests this language's version of a page to visitors whose browser prefers
@@ -99,6 +100,7 @@ export default {
     readLess: 'Read less',
     previous: 'Previous testimonial',
     next: 'Next testimonial',
+    quote: (text) => `"${text}"`,
   },
 
   trustSeals: {
@@ -350,6 +352,7 @@ export default {
     description:
       'Describe what you need. Formester’s AI agent structures the questions, adds logic and validation, and gives you a form that is ready to edit and publish.',
     frameTitle: 'Formester AI agent building and reviewing a client onboarding form',
+    frameSrc: '/ai-form-builder-motion/index.html',
     cta: 'Try the AI form builder',
     mobile: {
       label: 'AI-generated client onboarding form ready to publish',
@@ -364,6 +367,7 @@ export default {
       contactName: 'Contact name',
       contactNameHint: 'First and last name',
       workEmail: 'Work email',
+      workEmailHint: 'name@company.com',
       companyName: 'Company name',
       companyNameHint: 'Registered company name',
       projectSection: 'Project requirements',

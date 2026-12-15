@@ -10,6 +10,7 @@
             :class="item.highlight ? 'tv2-highlight' : ''"
           >{{ item.text }}</span>
         </h2>
+        <p v-if="note" class="tv2-note">{{ note }}</p>
       </div>
 
       <!-- Carousel (full-width, outside the max-width cap) -->
@@ -27,8 +28,8 @@
               <div>
                 <nuxt-img src="/quotes.svg" alt="" width="40" height="31" loading="lazy" class="tv2-quote-img" />
                 <p class="tv2-comment">
-                  <template v-if="isExpanded(t.id) || t.comment.length <= COMMENT_LIMIT">"{{ t.comment }}"</template>
-                  <template v-else>"{{ t.comment.slice(0, COMMENT_LIMIT) }}…"</template>
+                  <template v-if="isExpanded(t.id) || t.comment.length <= COMMENT_LIMIT">{{ m.testimonials.quote(t.comment) }}</template>
+                  <template v-else>{{ m.testimonials.quote(`${t.comment.slice(0, COMMENT_LIMIT)}…`) }}</template>
                 </p>
                 <button
                   v-if="t.comment.length > COMMENT_LIMIT"
@@ -75,6 +76,8 @@ const props = defineProps({
   heading:      { type: Array, default: () => [] },
   testimonials: { type: Array, default: () => [] },
   background:   { type: String, default: '' },
+  // Shown under the heading, e.g. to say the quotes were translated.
+  note:         { type: String, default: '' },
 })
 
 const track = ref(null)
@@ -303,6 +306,13 @@ onBeforeUnmount(() => teardown())
 
 .tv2-highlight {
   color: var(--violet-500);
+}
+
+.tv2-note {
+  margin: var(--space-1) 0 0;
+  font-size: var(--fs-sm);
+  line-height: var(--lh-sm);
+  color: var(--fg-3);
 }
 
 /* Card internals */

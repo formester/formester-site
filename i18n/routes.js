@@ -27,7 +27,7 @@ export const LOCALES = {
   de: { lang: 'de', hreflang: 'de', ogLocale: 'de_DE', name: 'Deutsch' },
 }
 
-export const TRANSLATIONS = []
+export const TRANSLATIONS = [{ en: '/', de: '/de/' }]
 
 /**
  * @param {string} path e.g. "/es/precios" or "/es/precios/"

@@ -1,0 +1,11 @@
+{
+  "i18n/messages/de.js": {
+    "i18n/messages/en.js": "dd725bf044c58235ce7b648935e54fc8aa10de2d"
+  },
+  "pages/de/index.vue": {
+    "pages/index.vue": "36b054cee8c9033c57dd7efd994be9279c34a4fd"
+  },
+  "public/ai-form-builder-motion/index.de.html": {
+    "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
+  }
+}

@@ -4,7 +4,7 @@
       ref="trigger"
       type="button"
       class="lang-switch__button"
-      :aria-label="`${LOCALES[locale].name} – ${m.languageSwitcher.label}`"
+      :aria-label="m.languageSwitcher.label(LOCALES[locale].name)"
       :aria-expanded="String(open)"
       aria-controls="lang-switch-menu"
       @click="open = !open"

@@ -26,9 +26,9 @@ export default {
   },
 
   footer: {
-    tagline: 'Der KI-Formular-Builder für Teams, die schnell vorankommen – ohne Abstriche bei der Compliance.',
+    tagline: 'Der KI-Formular-Generator für Teams, die schnell arbeiten und dabei Compliance-Vorgaben einhalten.',
     hipaaTitle: 'Unseren HIPAA-Compliance-Status ansehen',
-    hipaaAlt: 'HIPAA-konform – verifiziert von Accountable',
+    hipaaAlt: 'HIPAA-konform, verifiziert von Accountable',
     copyright: (year) => `© ${year} Formester, Inc. Alle Rechte vorbehalten.`,
     legal: {
       dpa: 'AVV',
@@ -55,7 +55,7 @@ export default {
   },
 
   languageSwitcher: {
-    label: 'Sprache wählen',
+    label: (language) => `${language}, Sprache wählen`,
   },
 
   languageBar: {
@@ -92,6 +92,7 @@ export default {
     readLess: 'Weniger anzeigen',
     previous: 'Vorherige Kundenstimme',
     next: 'Nächste Kundenstimme',
+    quote: (text) => `„${text}“`,
   },
 
   trustSeals: {
@@ -139,7 +140,7 @@ export default {
 
   templatePreview: {
     label: 'Formularvorschau',
-    banner: 'Dies ist eine schreibgeschützte Vorschau – Antworten werden nicht gespeichert',
+    banner: 'Dies ist eine schreibgeschützte Vorschau. Antworten werden nicht gespeichert.',
     badge: 'Vorschaumodus',
     close: 'Vorschau schließen',
     frameTitle: 'Vollständige Formularvorschau',
@@ -226,7 +227,7 @@ export default {
       database: {
         label: 'Datenbank',
         cta: 'Verbundene Daten entdecken',
-        title: 'Führen Sie Ihre Geschäftsdaten zusammen – und setzen Sie sie ein.',
+        title: 'Führen Sie Ihre Geschäftsdaten zusammen und nutzen Sie sie direkt.',
         description:
           'Speichern Sie Formularantworten, importieren Sie Datensätze aus anderen Systemen und nutzen Sie dieselben Daten in Formularen, Dokumenten, Workflows und Automatisierungen.',
         features: [
@@ -268,7 +269,7 @@ export default {
           {
             title: 'Alle Beteiligten koordinieren',
             description:
-              'Weisen Sie jeder Person zur richtigen Zeit den passenden Schritt zu – mit allen Daten, die sie für ihre Entscheidung braucht.',
+              'Weisen Sie jeder Person zur richtigen Zeit den passenden Schritt zu. Geben Sie ihr alle Daten, die sie für ihre Entscheidung braucht.',
           },
           {
             title: 'Den ganzen Kontext behalten',
@@ -350,6 +351,8 @@ export default {
     description:
       'Beschreiben Sie, was Sie brauchen. Der KI-Agent von Formester strukturiert die Fragen, ergänzt Logik und Validierung und liefert Ihnen ein Formular, das Sie direkt bearbeiten und veröffentlichen können.',
     frameTitle: 'Der Formester-KI-Agent erstellt und prüft ein Formular für das Kunden-Onboarding',
+    // Built by scripts/translate-motion-demo.mjs
+    frameSrc: '/ai-form-builder-motion/index.de.html',
     cta: 'KI-Formular-Generator testen',
     mobile: {
       label: 'KI-generiertes Onboarding-Formular, bereit zur Veröffentlichung',
@@ -364,6 +367,7 @@ export default {
       contactName: 'Ansprechperson',
       contactNameHint: 'Vor- und Nachname',
       workEmail: 'Geschäftliche E-Mail',
+      workEmailHint: 'name@firma.de',
       companyName: 'Firmenname',
       companyNameHint: 'Eingetragener Firmenname',
       projectSection: 'Projektanforderungen',

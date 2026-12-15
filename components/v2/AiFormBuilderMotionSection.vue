@@ -11,7 +11,7 @@
 
       <div class="ai-motion-section__demo">
         <iframe
-          src="/ai-form-builder-motion/index.html"
+          :src="m.aiBuilderDemo.frameSrc"
           :title="m.aiBuilderDemo.frameTitle"
           loading="lazy"
           scrolling="no"

@@ -25,7 +25,7 @@
       </div>
       <div class="mobile-ai-graphic__field">
         <span>{{ m.aiBuilderDemo.mobile.workEmail }}</span>
-        <div>name@company.com</div>
+        <div>{{ m.aiBuilderDemo.mobile.workEmailHint }}</div>
       </div>
       <div class="mobile-ai-graphic__field">
         <span>{{ m.aiBuilderDemo.mobile.companyName }}</span>
