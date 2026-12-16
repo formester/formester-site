@@ -1915,6 +1915,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import AiHero from '@/components/features/AiHero.vue'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqWithCategories from '@/components/features/FaqWithCategories.vue'
@@ -1969,7 +1970,7 @@ const c0_footerItems = [
   },
   {
     id: 2680,
-    text: 'Used by 56,000 teachers, trainers, and L&D teams.',
+    text: `Used by ${USER_COUNT} teachers, trainers, and L&D teams.`,
   },
 ]
 const c1_title = []
@@ -2018,7 +2019,7 @@ const c1_logos = [
 const c2_title = [
   {
     id: 4955,
-    text: 'Trusted by 56,000+ businesses, educators, and marketers worldwide.',
+    text: `Trusted by ${USER_COUNT} businesses, educators, and marketers worldwide.`,
     highlight: false,
     color: '#475467',
     bold: false,

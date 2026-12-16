@@ -1413,6 +1413,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT, TEAM_COUNT } from '@/constants/userCount'
 import AiHero from '@/components/features/AiHero.vue'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
@@ -1479,7 +1480,7 @@ const c0_footerItems = [
   },
   {
     id: 2672,
-    text: '✓ 56,000+ teams use Formester',
+    text: `✓ ${TEAM_COUNT} teams use Formester`,
   },
 ]
 const c1_title = []
@@ -1528,7 +1529,7 @@ const c1_logos = [
 const c2_title = [
   {
     id: 4945,
-    text: 'Trusted by 56,000 Businesses Across the Globe',
+    text: `Trusted by ${USER_COUNT} Businesses Across the Globe`,
     highlight: false,
     color: '#475467',
     bold: false,

@@ -16,7 +16,7 @@
     />
 
     <TrustSeals
-      label="Trusted by 10,000+ teams collecting data on the web"
+      :label="`Trusted by ${TEAM_COUNT} teams collecting data on the web`"
       showTrustBadges
       :title="c1_title"
       :logos="c1_logos"
@@ -325,6 +325,7 @@
 </template>
 
 <script setup>
+import { TEAM_COUNT } from '@/constants/userCount'
 import CtaDark from '@/components/v2/CtaDark.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import HeroV2 from '@/components/v2/HeroV2.vue'

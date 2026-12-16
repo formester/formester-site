@@ -57,10 +57,10 @@
       <div class="raw-html-content">
         <section
           class="fmstr-cmp-tvg-trust"
-          aria-label="Trusted by 56,000+ teams who chose the Google Forms alternative"
+          :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Google Forms alternative`"
         >
           <div class="fmstr-cmp-tvg-trust__inner">
-            <span class="fmstr-cmp-tvg-trust__line">Trusted by 56,000+ teams</span>
+            <span class="fmstr-cmp-tvg-trust__line">Trusted by {{ TEAM_COUNT }} teams</span>
 
             <a
               href="https://www.g2.com/products/formester/reviews"
@@ -3413,6 +3413,7 @@
 </template>
 
 <script setup>
+import { TEAM_COUNT } from '@/constants/userCount'
 useHead({
   title: 'Typeform vs Google Forms 2026 Comparison | Formester',
   link: [

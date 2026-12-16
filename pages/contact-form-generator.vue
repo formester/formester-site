@@ -45,7 +45,7 @@
                   stroke-linejoin="round"
                 >
                   <polyline points="20 6 9 17 4 12" /></svg
-                >Trusted by 56,000+ teams</span
+                >Trusted by {{ TEAM_COUNT }} teams</span
               >
               <span class="fmstr-cmp-cfg-hero__footer-item"
                 ><svg
@@ -992,6 +992,7 @@
 </template>
 
 <script setup>
+import { TEAM_COUNT } from '@/constants/userCount'
 import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 

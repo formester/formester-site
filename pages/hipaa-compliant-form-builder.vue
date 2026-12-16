@@ -14,7 +14,7 @@
       class="page-component-item"
     />
 
-    <TrustSeals label="Trusted by 56,000+ teams worldwide" showTrustBadges class="page-component-item" />
+    <TrustSeals :label="`Trusted by ${TEAM_COUNT} teams worldwide`" showTrustBadges class="page-component-item" />
 
     <CardGrid
       eyebrow="What HIPAA asks of a form builder"
@@ -197,6 +197,7 @@
 </template>
 
 <script setup>
+import { TEAM_COUNT } from '@/constants/userCount'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import ComparisonTable from '@/components/v2/ComparisonTable.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'

@@ -15,7 +15,7 @@
     />
 
     <TrustSeals
-      label="Trusted by 56k+ users worldwide"
+      :label="`Trusted by ${USER_COUNT} users worldwide`"
       showTrustBadges
       :title="c1_title"
       :logos="c1_logos"
@@ -70,6 +70,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT, USER_COUNT_SHORT } from '@/constants/userCount'
 import AlternatingRows from '@/components/v2/AlternatingRows.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'
@@ -143,7 +144,7 @@ const c2_stats = [
   },
   {
     id: 82,
-    value: '56k+',
+    value: USER_COUNT_SHORT,
     label: 'users worldwide',
   },
 ]

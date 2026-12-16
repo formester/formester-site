@@ -14,7 +14,7 @@
       class="page-component-item"
     />
 
-    <TrustSeals label="Trusted by 56k+ teams worldwide" showTrustBadges class="page-component-item" />
+    <TrustSeals :label="`Trusted by ${TEAM_COUNT} teams worldwide`" showTrustBadges class="page-component-item" />
 
     <section id="what-is-document-generation" class="dg-define page-component-item">
       <SectionHeader eyebrow="Definition" :title="defineTitle" :description="defineBody" spacing="none" />
@@ -135,6 +135,7 @@
 </template>
 
 <script setup>
+import { TEAM_COUNT } from '@/constants/userCount'
 import CalloutDiagram from '@/components/v2/CalloutDiagram.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import ComparisonTable from '@/components/v2/ComparisonTable.vue'

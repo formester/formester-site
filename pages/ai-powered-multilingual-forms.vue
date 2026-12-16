@@ -1014,6 +1014,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import FeatureShowcase from '@/components/features/FeatureShowcase.vue'
@@ -1071,7 +1072,7 @@ const c2_logos = []
 const c3_title = [
   {
     id: 4972,
-    text: 'Trusted by 56,000+ Businesses Creating Forms Worldwide',
+    text: `Trusted by ${USER_COUNT} Businesses Creating Forms Worldwide`,
     highlight: false,
     color: '#475467',
     bold: false,
