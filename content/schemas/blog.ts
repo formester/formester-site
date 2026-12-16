@@ -23,6 +23,9 @@ export const blog = z.object({
   authorImage: z.string().optional(),
   coverImgAlt: z.string().optional(),
   featured: z.boolean().default(false),
+  // Slugs from constants/blogCategories.js; checked by tests/blog-categories.test.mjs.
+  category: z.string().optional(),
+  subcategory: z.string().optional(),
   rawbody: z.string(),
   coverImg: media,
   metaImage: z.array(z.object({ imageURL: z.string().optional() }).passthrough()).default([]),

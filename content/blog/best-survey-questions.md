@@ -9,6 +9,7 @@ author: "Vivek Badani"
 authorProfile: "https://www.linkedin.com/in/vivek--badani/"
 coverImgAlt: "Cover image for the blog, \"The Best Survey Questions in 2024\""
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/the_best_15_survey_questions_in_2023_with_examples_9ae1543627.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

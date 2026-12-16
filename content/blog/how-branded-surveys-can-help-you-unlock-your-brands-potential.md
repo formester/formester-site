@@ -9,6 +9,7 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "How Branded Surveys Can Help You Unlock Your Brand’s Potential"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_branded_surveys_can_help_you_unlock_your_brand_s_potential_e2b47ffefb.png","width":1200,"height":630}
 metaImage: []
 jsonld: []

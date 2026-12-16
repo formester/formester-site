@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "a blog post cover about how to add math formulas in google forms"
 featured: false
+category: "google-forms"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/a_blog_post_cover_about_how_to_add_math_formulas_in_google_forms_541ba07053.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

@@ -9,6 +9,8 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "illustration of wordpress anti spam plugins"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/anti_spam_wordpress_plugins_69a6203ac7.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "Registration Forms 101: Definition, Types, Use-Cases & More + How to Create & Free Template"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/registration_forms_101_definition_types_use_cases_more_how_to_create_free_template_fcf3c8f291.png","width":1214,"height":630}
 metaImage: []
 jsonld: [{"@type":"Article","image":"https://formester.com/blog/registration-forms-101-definition-types-use-cases-more-how-to-create-free-template/preview.png","author":{"name":"Navni Dighe","@type":"Person"},"@context":"https://schema.org","headline":"Registration Form: 7 Types, Sample Fields, and a Free Template","publisher":{"logo":{"url":"https://formester.com/logo.svg","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Learn what a registration form is, the 7 types with sample fields and examples, plus a free template and 6-step builder you can use today.","dateModified":"2026-06-11"}]

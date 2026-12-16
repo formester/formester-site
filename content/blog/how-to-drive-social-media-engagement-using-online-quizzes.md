@@ -9,6 +9,7 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "How to Drive Social Media Engagement using Online Quizzes?"
 featured: false
+category: "quizzes-and-tests"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_drive_social_media_engagement_using_online_quizzes_6b535acce4.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

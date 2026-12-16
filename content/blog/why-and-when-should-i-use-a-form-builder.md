@@ -9,6 +9,7 @@ author: "Vivek Badani"
 authorProfile: "https://www.linkedin.com/in/vivek--badani/"
 coverImgAlt: "Hero image for blog title why and when should I use a html form builder"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/why_and_when_should_i_use_a_form_builder_hero_4e5710ffbd.png","width":1200,"height":630}
 metaImage: []
 jsonld: []

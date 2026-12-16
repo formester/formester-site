@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about must have ai tools for event management "
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/a_blog_post_cover_about_must_have_ai_tools_for_event_management_131985a05c.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

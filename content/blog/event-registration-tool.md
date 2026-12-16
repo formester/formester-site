@@ -9,6 +9,8 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "Illustration of event registration tool"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/aks0510_80887_hand_drawn_illustration_of_a_person_asking_a_coup_5f9fcdfc_20f1_485d_a44e_6716659c908e_76d4a498e1.webp","width":1536,"height":768}
 metaImage: []
 jsonld: []

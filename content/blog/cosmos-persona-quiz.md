@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of cosmos persona quiz"
 featured: false
+category: "quizzes-and-tests"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_cosmos_persona_quiz_b8d5185d91.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

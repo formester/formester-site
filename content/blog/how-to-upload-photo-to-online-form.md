@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of how to upload a photo to an online form"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_upload_media_7471b3ff7c.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

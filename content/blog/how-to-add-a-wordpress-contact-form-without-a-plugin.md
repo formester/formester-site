@@ -9,6 +9,7 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "How to add a WordPress Contact Form without a Plugin"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_add_a_wordpress_contact_form_without_a_plugin_2_6dba85f80e.png","width":1200,"height":630}
 metaImage: [{"id":61,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/no_one_users_whenever_they_encounter_a_contact_form_c139de2c28.png"},{"id":62,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/pie_chart_4eadc53a83.png"},{"id":67,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/plugin_dos_and_donts_3ce42e5797.png"},{"id":63,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_sign_up_5d4aa4be7f.png"},{"id":64,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/create_form_5a09cc7a4b.png"},{"id":65,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/wp_img_1_6b82a5c787.png"},{"id":66,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/wp_img_2_bb2aa9aeb2.png"},{"id":68,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/wp_img_3_6c680e0c99.png"},{"id":69,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/use_as_needed_c5254076b3.png"}]
 jsonld: []

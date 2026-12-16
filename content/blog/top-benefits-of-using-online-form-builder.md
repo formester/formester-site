@@ -9,6 +9,7 @@ author: "Vivek Badani"
 authorProfile: "https://www.linkedin.com/in/vivek--badani/"
 coverImgAlt: "Cover image for the blog, \"Top benefits of using online form builder\""
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/top_benefits_of_using_online_top_benefits_of_using_online_form_builder_9be49f0817.png","width":1200,"height":630}
 metaImage: [{"id":151,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/top_benefits_of_using_online_top_benefits_of_using_online_form_builder_4d3b7020ff.png"},{"id":152,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/top_benefits_of_using_online_formester_landing_page_6fa49e6fb0.png"}]
 jsonld: []

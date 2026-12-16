@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of top employee exit survey questions to ask"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_top_employee_exit_survey_questions_to_ask_2ef76165cd.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

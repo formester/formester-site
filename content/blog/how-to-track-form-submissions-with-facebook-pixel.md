@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about How to Track Form Submissions with Facebook Pixel "
 featured: false
+category: "automation-and-integrations"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/a_blog_post_cover_about_How_to_Track_Form_Submissions_with_Facebook_Pixel_854e614607.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

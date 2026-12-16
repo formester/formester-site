@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "an illustration of 10 must have demographics questions"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_10_must_have_demographics_questions_2aa9744335.png","width":1214,"height":630}
 metaImage: []
 jsonld: [{"@type":"Article","image":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_10_must_have_demographics_questions_2aa9744335.png","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"@context":"https://schema.org","headline":"Demographic Survey Questions: 15 Inclusive Examples (2026)","publisher":{"logo":{"url":"https://formester.com/favicon.ico","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"15 demographic survey questions with copy-ready answer options, inclusive 2026 phrasing, and when to skip each one.","dateModified":"2026-06-11","datePublished":"2024-09-02","mainEntityOfPage":"https://formester.com/blog/must-have-demographic-questions-for-survey/"}]

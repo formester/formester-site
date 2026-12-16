@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of how qr codes improve web form traffic"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_how_qr_codes_improve_web_form_traffic_ff6a309c07.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

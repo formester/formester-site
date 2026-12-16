@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of how to create fillable forms"
 featured: false
+category: "product-updates"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_how_to_create_fillable_forms_bd1d23c10e.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

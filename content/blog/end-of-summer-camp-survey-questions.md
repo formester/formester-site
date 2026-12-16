@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "an illustration of end of summer camp survey"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_end_of_summer_camp_survey_e5c979f948.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

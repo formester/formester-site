@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "Illustration of how to merge cells in google sheets"
 featured: false
+category: "google-forms"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/sheets_image_7084ff599c.webp","width":1100,"height":550}
 metaImage: []
 jsonld: []
