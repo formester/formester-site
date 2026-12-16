@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about how to create an mbti 16 personality test in formester"
 featured: false
+category: "quizzes-and-tests"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/126_4872de226f.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

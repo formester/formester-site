@@ -9,6 +9,8 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "illustration of jotform vs formsapp"
 featured: false
+category: "formester-picks"
+subcategory: "comparisons"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/jotform_vs_forms_app_who_wins_the_price_performance_battle_4ba1f44114.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

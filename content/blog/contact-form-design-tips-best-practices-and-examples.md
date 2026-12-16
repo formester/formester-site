@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "Illustration of Contact Form Design Tips"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/contact_form_design_tips_762299a428.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

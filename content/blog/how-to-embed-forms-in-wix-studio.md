@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "an illustration of how to embed forms in wix studio"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/1214630_1_733d626350.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

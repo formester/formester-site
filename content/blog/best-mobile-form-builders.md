@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "Best mobile form builders 2026: native apps vs mobile-responsive web compared"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_mobile_form_builders_97b891620c.png","width":2400,"height":1350}
 metaImage: []
 jsonld: []

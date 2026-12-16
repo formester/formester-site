@@ -9,6 +9,7 @@ author: "Shashank Mishra"
 authorProfile: "https://www.linkedin.com/in/shashank-mishra-8a34051b5/"
 coverImgAlt: "Illustration of hottest ecommerce trends in 2024"
 featured: false
+category: "marketing-and-lead-gen"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/aks0510_80887_a_neatly_designed_minimalistic_product_illustrati_8b14c271_5ef4_4036_bc5e_8af8615a1a6a_c60c774e36.webp","width":1536,"height":768}
 metaImage: []
 jsonld: []

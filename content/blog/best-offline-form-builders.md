@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "Offline form builders compared: 9 tools for field surveys and no-signal data collection"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_offline_form_builders_0104127b93.png","width":2400,"height":1350}
 metaImage: []
 jsonld: []

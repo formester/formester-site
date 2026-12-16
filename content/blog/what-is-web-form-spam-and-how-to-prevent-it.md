@@ -9,6 +9,7 @@ author: "Piyush Singhania"
 authorProfile: "https://www.linkedin.com/in/piyushsinghaniya/"
 coverImgAlt: "Cover image for the blog, \"What is web form spam, and how to prevent it?\""
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/what_is_web_form_spam_and_how_to_prevent_it_64576fba08.png","width":1200,"height":630}
 metaImage: [{"id":157,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/what_is_web_form_spam_and_how_to_prevent_it_757acfe521.png"}]
 jsonld: []

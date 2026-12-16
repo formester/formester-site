@@ -1,5 +1,6 @@
 <template>
   <div class="container upper-margin">
+    <BlogCategoryNav class="blog-cat-nav" />
     <div class="row mt-4">
       <h2 class="section__heading" id="all-blogs">All Blogs</h2>
       <div class="blog-container-wrapper">
@@ -237,6 +238,9 @@ watch(
 <style scoped>
 .upper-margin {
   margin-top: 8em;
+}
+.blog-cat-nav {
+  margin-top: 32px;
 }
 @media only screen and (max-width: 768px) {
   .upper-margin {

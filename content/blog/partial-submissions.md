@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of how to enable partial submissions"
 featured: false
+category: "product-updates"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_how_to_enable_partial_submissions_900bd7e96a.webp","width":1214,"height":630}
 metaImage: []
 jsonld: []

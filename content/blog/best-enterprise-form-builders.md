@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "Best enterprise form builders 2026: SOC 2, SSO, audit logs, and dedicated CSM compared"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_enterprise_form_builders_1b804f5e8e.png","width":2400,"height":1350}
 metaImage: []
 jsonld: []

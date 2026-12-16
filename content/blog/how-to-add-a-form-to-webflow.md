@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "How to Add a Form to Webflow Illustration"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_add_forms_to_webflow_1_c187057144.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about ai testing tools for testing form device and browser compatibility"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/a_blog_post_cover_about_ai_testing_tools_for_testing_form_device_and_browser_compatibility_6b5188153a.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

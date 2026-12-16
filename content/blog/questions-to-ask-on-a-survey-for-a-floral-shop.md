@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of the questions to ask on a floral shop survey"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_the_questions_to_ask_on_a_floral_shop_survey_4cdeb3ee9b.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

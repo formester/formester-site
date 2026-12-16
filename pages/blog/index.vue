@@ -1,5 +1,6 @@
 <template>
   <div class="container upper-margin">
+    <BlogCategoryNav class="blog-cat-nav" />
     <div>
       <h1 class="section__heading">Featured Blog</h1>
       <BlogFeatured v-for="article in heroArticles" :key="article.slug" :article="article" class="my-4" />
@@ -174,6 +175,9 @@ useJsonld([
 <style scoped>
 .upper-margin {
   margin-top: 8em;
+}
+.blog-cat-nav {
+  margin-top: 32px;
 }
 @media only screen and (max-width: 768px) {
   .upper-margin {

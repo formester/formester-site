@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "Best field service form software 2026: 10 tools for mobile crews and offline data capture"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_field_service_form_software_f8d0093510.png","width":2400,"height":1350}
 metaImage: []
 jsonld: []

@@ -9,6 +9,7 @@ author: "Vivek Badani"
 authorProfile: "https://www.linkedin.com/in/vivek--badani/"
 coverImgAlt: "Cover image for the blog, \"Seven Assured Ways to Improve Your Online Surveys\""
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/seven_assured_way_to_improve_seven_assured_ways_to_improve_your_online_surveys_6adfc9eca8.png","width":1199,"height":630}
 metaImage: [{"id":127,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/seven_assured_way_to_improve_seven_assured_ways_to_improve_your_online_surveys_275bbaa736.png"},{"id":128,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/seven_assured_way_to_improve_average_survey_response_rate_17c11d51dc.png"},{"id":129,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/seven_assured_way_to_improve_survey_form_4e8fd6f28e.svg"}]
 jsonld: []

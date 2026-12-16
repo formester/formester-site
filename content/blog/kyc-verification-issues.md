@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "a blog post cover about kyc verification issues"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/11_b141a73ea0.png","width":1214,"height":630}
 metaImage: []
 jsonld: [{"@type":"Article","image":"https://formester.com/blog/kyc-verification-issues/preview.png","author":{"url":"https://formester.com/","name":"Formester","@type":"Organization"},"@context":"https://schema.org","headline":"KYC Verification Issues: How to Build an Intake Form That Doesn't Lose Customers","publisher":{"logo":{"url":"https://formester.com/logo.svg","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Fix the seven intake-form mistakes that quietly tank KYC pass rates: weak mobile UX, document upload friction, no save-and-resume, no failure recovery. With a decision frame for when a form is enough and when you need Sumsub, Onfido, or Persona.","dateModified":"2026-06-11","datePublished":"2025-04-10"}]

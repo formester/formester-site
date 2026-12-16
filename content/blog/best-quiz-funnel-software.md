@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "8 best quiz funnel software compared for 2026"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_quiz_funnel_software_c28285a266.png","width":2400,"height":1350}
 metaImage: []
 jsonld: []

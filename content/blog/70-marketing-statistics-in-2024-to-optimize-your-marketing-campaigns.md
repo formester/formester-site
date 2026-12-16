@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "70+ Marketing Statistics in 2024"
 featured: false
+category: "marketing-and-lead-gen"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/marketing_statistics_21ed2a7be4.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

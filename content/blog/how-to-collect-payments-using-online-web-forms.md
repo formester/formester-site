@@ -9,6 +9,7 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "How to Collect Payments Using Online Web Forms?"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_collect_payments_using_online_web_forms_034c9f75ad.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a mockup of best qualtrics alternatives"
 featured: false
+category: "formester-picks"
+subcategory: "alternatives"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/a_mockup_of_best_qualtrics_alternatives_347f59c38a.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

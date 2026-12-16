@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "an illustration of how to create qr code in formester"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_how_to_create_qr_code_in_formester_2e10b94de8.webp","width":1214,"height":630}
 metaImage: []
 jsonld: []

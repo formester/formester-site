@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration on how to setup auto email response on form submissions"
 featured: false
+category: "automation-and-integrations"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_on_how_to_setup_auto_email_response_on_form_submissions_750a865067.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

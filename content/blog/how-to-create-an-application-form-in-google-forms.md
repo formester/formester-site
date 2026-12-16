@@ -10,6 +10,7 @@ authorProfile: "https://linkedin.com/in/harshshahseo"
 authorImage: "https://formester-strapi.s3.ap-south-1.amazonaws.com/41fc6df7f8a7952a_harsh-shah.jpg"
 coverImgAlt: "Cover art for a guide to building an application form in Google Forms"
 featured: false
+category: "google-forms"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/383cf7fdfb6a3d89_google-forms-application-form-cover.png","width":1200,"height":630}
 metaImage: []
 promoPopup: {"enabled":true,"id":"gforms-application-ai","delaySeconds":10,"eyebrow":"Formester AI","heading":"Generate this application form in one click","text":"One click writes the fields, the CV upload and the pages. Your applicants never sign in to anything.","image":"https://formester-strapi.s3.ap-south-1.amazonaws.com/15a868d17b3b1d99_formester-ai-application-form-one-click.gif","imageAlt":"Generating a job application form in Formester in one click, with the AI adding a CV upload field","ctaLabel":"Generate my form free","ctaHref":"https://app.formester.com/users/sign_up"}

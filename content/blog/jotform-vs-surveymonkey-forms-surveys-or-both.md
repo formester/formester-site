@@ -9,6 +9,8 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "Jotform Vs SurveyMonkey: Forms, Surveys, or Both?"
 featured: false
+category: "formester-picks"
+subcategory: "comparisons"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/jotform_vs_surveymonkey_forms_surveys_or_both_ece2630105.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

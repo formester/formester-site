@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of how to use webhooks in formester"
 featured: false
+category: "product-updates"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_use_webhooks_af059eb02c.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

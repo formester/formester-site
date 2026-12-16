@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "No-code form builders compared: 10 tools tested for real-world use cases"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_no_code_form_builders_f89031d235.png","width":2400,"height":1350}
 metaImage: []
 jsonld: []

@@ -29,6 +29,8 @@ export const blog = z.object({
   authorImage: z.string().optional(),
   coverImgAlt: z.string().optional(),
   featured: z.boolean().default(false),
+  category: z.string().optional(),    // required in practice, see Categories below
+  subcategory: z.string().optional(), // only for formester-picks
   rawbody: z.string(),
   coverImg: media, // { url, width, height }
   metaImage: z.array(z.object({ imageURL: z.string().optional() }).passthrough()).default([]),
@@ -61,6 +63,24 @@ export const blog = z.object({
 - **`featured: true`** puts a post in the homepage-of-blog hero section
   (`composables/useBlogData.js` → `heroArticles`); everything else paginates 9-per-page.
   Don't set it without being asked — it's a deliberate editorial choice.
+- **Every post needs a `category`** (a slug from `constants/blogCategories.js`), and posts in
+  `formester-picks` also need a `subcategory`. `tests/blog-categories.test.mjs` fails otherwise.
+  The category drives the card label, the post breadcrumb (visible and `BreadcrumbList`
+  schema) and which `/blog/category/<slug>/` page lists the post. Pick by what the post is:
+  - `formester-picks` + `best-tools`: "Best X" / "Top N X" tool lists
+  - `formester-picks` + `alternatives`: "X alternatives" posts
+  - `formester-picks` + `comparisons`: "X vs Y" tool matchups
+  - `formester-picks` + `reviews`: single-tool reviews ("X Review 2026", "Is X HIPAA compliant")
+  - `google-forms`: how to do something in Google Forms (or Google Sheets alongside it)
+  - `form-guides`: building a specific kind of form, PDFs, embedding on website builders, spam, form UX
+  - `surveys-and-feedback`: survey questions, NPS, CSAT, Likert, survey design
+  - `quizzes-and-tests`: quizzes, scored tests, personality/outcome quizzes
+  - `automation-and-integrations`: what happens after submit: Sheets, CRMs, email, webhooks, Zapier, tracking
+  - `marketing-and-lead-gen`: lead capture, lead magnets, events, marketing ideas
+  - `hr-and-hiring`: interviews, background checks, onboarding, HR paperwork
+  - `product-updates`: how to use a Formester feature, company news
+  Don't add a new category without asking; a new one also needs its intro and meta in
+  `constants/blogCategories.js`.
 - **Dates are ISO 8601 strings** (`"2026-08-20T00:00:00.000Z"`), not bare dates. `publishedAt`
   drives sort order (`queryCollection('blog').order('publishedAt', 'DESC')`) and gating (a post
   with `publishedAt` in the future may still build — there's no publish-date gate in the
@@ -90,6 +110,8 @@ authorProfile: "https://linkedin.com/in/harshshahseo"
 authorImage: "https://formester-strapi.s3.ap-south-1.amazonaws.com/41fc6df7f8a7952a_harsh-shah.jpg"
 coverImgAlt: "Alt text for the cover image"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://.../cover.png","width":1200,"height":631}
 metaImage: []
 jsonld: []
@@ -101,7 +123,8 @@ Body markdown starts here.
 ```
 
 Quote every string value (titles/descriptions often contain colons or quotes — YAML will
-misparse unquoted). Omit `rawbody` entirely.
+misparse unquoted). Omit `rawbody` entirely. Don't put a `BreadcrumbList` in `jsonld`: the post page generates
+one with the category path and drops any authored one.
 
 ## Workflows
 

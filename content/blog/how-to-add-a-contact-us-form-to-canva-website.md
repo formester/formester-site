@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "cover of a blog post about how to add a contact us form to canva website"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/cover_of_a_blog_post_about_how_to_add_a_contact_us_form_to_canva_website_d4c98caa18.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

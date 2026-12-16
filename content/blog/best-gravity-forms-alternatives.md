@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of best gravity forms alternatives"
 featured: false
+category: "formester-picks"
+subcategory: "alternatives"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/5_e3b334d8e1.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

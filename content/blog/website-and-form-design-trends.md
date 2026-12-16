@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "a blog post cover about latest website and form design trends"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_22_321c6a0561.png","width":1214,"height":630}
 metaImage: []
 jsonld: [{"@type":"Article","image":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_22_321c6a0561.png","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"@context":"https://schema.org","headline":"Form Design Trends in 2026: 12 Patterns That Lift Completion Rates","publisher":{"logo":{"url":"https://formester.com/logo.svg","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"The 12 form and website design trends shaping 2026, from AI-personalized fields and conversational flows to neo-brutalism and guided scrolling.","dateModified":"2026-06-11","datePublished":"2025-08-26","mainEntityOfPage":"https://formester.com/blog/website-and-form-design-trends/"}]

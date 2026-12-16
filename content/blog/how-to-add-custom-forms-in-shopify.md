@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illlustration of how to add custom forms in shopify"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/Untitled_design_1_4a74150c0c.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

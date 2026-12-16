@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of how to automate client onboarding with online forms"
 featured: false
+category: "automation-and-integrations"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_how_to_automate_client_onboarding_with_online_forms_c4f6cce728.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

@@ -68,6 +68,7 @@ import IconLinkChain from '../../components/icons/IconLinkChain.vue'
 import getSiteMeta from '../../utils/getSiteMeta'
 import readingTime from '@/utils/readingTime'
 import { getBlogBySlug, getAllBlogs } from '@/utils/getAllBlogs'
+import { getBlogCategory, getBlogSubcategory, blogCategoryPath } from '@/constants/blogCategories'
 
 const route = useRoute()
 const config = useRuntimeConfig()
@@ -137,6 +138,8 @@ const blogPostViewData = computed(() => {
     author: blogData.value.author,
     authorProfile: blogData.value.authorProfile,
     authorImage: blogData.value.authorImage,
+    category: blogData.value.category,
+    subcategory: blogData.value.subcategory,
     coverImgUrl: null,
     coverImgAlt: blogData.value.coverImgAlt,
     publishedAt: blogData.value.publishedAt,
@@ -242,6 +245,38 @@ useHead({
   ],
 })
 
+// Home › Blog › Category › (Subcategory) › Post. Replaces any BreadcrumbList a
+// post ships in its own `jsonld`, so every post carries its category path.
+const breadcrumbLd = computed(() => {
+  const site = 'https://formester.com'
+  const url = `${site}/blog/${blogData.value?.slug}/`
+  const cat = getBlogCategory(blogData.value?.category)
+  const sub = getBlogSubcategory(blogData.value?.category, blogData.value?.subcategory)
+  const crumbs = [
+    { name: 'Home', item: `${site}/` },
+    { name: 'Blog', item: `${site}/blog/` },
+    ...(cat ? [{ name: cat.name, item: `${site}${blogCategoryPath(cat.slug)}` }] : []),
+    ...(sub ? [{ name: sub.name, item: `${site}${blogCategoryPath(cat.slug, sub.slug)}` }] : []),
+    { name: blogData.value?.title, item: url },
+  ]
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    '@id': `${url}#breadcrumb`,
+    itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, ...c })),
+  }
+})
+
+const isBreadcrumb = (node) => node?.['@type'] === 'BreadcrumbList'
+const withBreadcrumb = (entries) => [
+  ...entries
+    .filter((entry) => !isBreadcrumb(entry))
+    .map((entry) =>
+      Array.isArray(entry?.['@graph']) ? { ...entry, '@graph': entry['@graph'].filter((n) => !isBreadcrumb(n)) } : entry
+    ),
+  breadcrumbLd.value,
+]
+
 const jsonldData = computed(() => {
   const imagesArray = []
 
@@ -298,7 +333,7 @@ const jsonldData = computed(() => {
       console.error('Error parsing jsonld for', blogData.value?.slug, error)
     }
   }
-  if (authored.length > 0) return authored
+  if (authored.length > 0) return withBreadcrumb(authored)
 
   // Legacy Strapi shape, kept so any record still carrying `schema` keeps working.
   blogData.value?.schema?.forEach((s) => {
@@ -317,7 +352,7 @@ const jsonldData = computed(() => {
     jsonData.push(typeof entry['@context'] === 'string' ? entry : { '@context': 'https://schema.org', ...entry })
   })
 
-  return jsonData
+  return withBreadcrumb(jsonData)
 })
 
 useJsonld(() => jsonldData.value)

@@ -9,6 +9,7 @@ author: "Vivek Badani"
 authorProfile: "https://www.linkedin.com/in/vivek--badani/"
 coverImgAlt: "Cover image for the blog, \"How to Create a Lead Capture Form Effectively?\""
 featured: false
+category: "marketing-and-lead-gen"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_create_a_lead_capture_form_create_lead_capture_form_effectively_1ac20c7374.png","width":1199,"height":630}
 metaImage: [{"id":40,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_create_a_lead_capture_form_create_lead_capture_form_effectively_48a701cf89.png"}]
 jsonld: []
