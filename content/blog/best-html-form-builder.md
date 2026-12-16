@@ -210,7 +210,7 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 
 <p>Yearly billing drops those to $12.50, $24.17, $40.83, and $108.33, and a 25 percent yearly coupon was running when we checked.</p>
 
-<p>One note on the advertised numbers: Basin's pricing page shows the yearly-billed rates first, so the prices you see there are not what month-to-month billing costs.</p>
+<p>Basin's headline prices are yearly-billed rates. Month-to-month billing costs more.</p>
 
 <div class="table-wrap">
 <table>
@@ -254,15 +254,13 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 
 <p>Pro costs $190 a year (5,000 submissions a month, 1 GB of storage, 10 forms). Business costs $594 a year (50,000 submissions a month, 10 GB of storage, unlimited forms). Monthly billing is also offered.</p>
 
-<p>Forminit's pricing page shows two different monthly figures for each paid plan, so check the page for the month-to-month price before you budget.</p>
-
 <div class="table-wrap">
 <table>
 <thead><tr><th>Strengths</th><th>Weaknesses</th></tr></thead>
 <tbody>
 <tr><td>File storage built in, from 100 MB on the free plan, up to 25 MB per submission</td><td>No hosted builder; you write the markup</td></tr>
 <tr><td>250 submissions a month free, the largest here among endpoints</td><td>The free plan allows only 1 form</td></tr>
-<tr><td>Honeypot, Turnstile, reCAPTCHA v3, and hCaptcha spam protection on every plan</td><td>The pricing page shows two different monthly prices per paid plan</td></tr>
+<tr><td>Honeypot, Turnstile, reCAPTCHA v3, and hCaptcha spam protection on every plan</td><td>Only one form on the free plan</td></tr>
 <tr><td>Webhooks, Slack, Discord, and Zapier on the free plan</td><td>Google Sheets and the REST API need a paid plan</td></tr>
 </tbody>
 </table>
@@ -281,7 +279,7 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 
 <p><strong>Best for:</strong> endpoint workflows where file uploads are the point.</p>
 
-<p><strong>The catch:</strong> the pricing page lists two different monthly prices for each paid plan, so the month-to-month cost is unclear. Getform rebranded to Forminit, so older tutorials and reviews may still use the old name.</p>
+<p><strong>The catch:</strong> the free plan allows only one form, so you'll need Pro as soon as you have a second site or form. Getform rebranded to Forminit, so older tutorials and reviews may still use the old name.</p>
 
 <p><strong>G2 rating:</strong> we could not verify a G2 profile for Forminit under its new name, so we claim no rating for it.</p>
 
@@ -421,8 +419,6 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 <p>That trade is often fine. For an internal survey, an event RSVP, or a quick poll on a personal site, the iframe drops in and works. For a branded, customer-facing form, the Google styling gives it away instantly.</p>
 
 <p>There's no Forms-specific paid plan; it comes bundled with Google Workspace, where Business Starter runs $7 per user per month, Standard $14, and Plus $22 on an annual basis.</p>
-
-<p>Google doesn't publish flexible monthly-billing rates on its pricing page, so we won't quote them. A 50-percent-off promotion for the first three months was running when we checked.</p>
 
 <div class="table-wrap">
 <table>
