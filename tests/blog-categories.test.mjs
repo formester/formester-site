@@ -53,3 +53,16 @@ test('category and subcategory slugs are unique and URL-safe', () => {
     }
   }
 })
+
+test('no post body ships its own BreadcrumbList (the post page generates one with the category)', async () => {
+  const files = (await readdir(BLOG_DIR)).filter((f) => f.endsWith('.md'))
+  const offenders = []
+  for (const file of files) {
+    const text = await readFile(new URL(file, BLOG_DIR), 'utf8')
+    const body = text.slice(text.indexOf('\n---\n', 4) + 5)
+    for (const [, json] of body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      if (json.includes('BreadcrumbList')) offenders.push(file)
+    }
+  }
+  assert.deepEqual(offenders, [])
+})

@@ -213,20 +213,24 @@ useJsonld(() => [
   gap: 8px;
   min-height: 36px;
   padding: 0 14px;
-  border: 1px solid var(--violet-300);
+  border: 1px solid var(--border-light);
   border-radius: var(--r-full);
-  background: var(--bg-violet-25);
+  background: #fff;
   font-size: 14px;
   font-weight: var(--fw-semibold);
-  color: var(--violet-600);
+  color: var(--fg-2);
   text-decoration: none;
 }
 
-.bcl-sub:hover,
+.bcl-sub:hover {
+  border-color: var(--violet-300);
+  color: var(--violet-600);
+}
+
 .bcl-sub.active {
-  background: var(--violet-500);
-  border-color: var(--violet-500);
-  color: #fff;
+  background: var(--bg-violet-50);
+  border-color: var(--violet-300);
+  color: var(--violet-600);
 }
 
 .bcl-sub__count {

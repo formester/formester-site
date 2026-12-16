@@ -1,5 +1,5 @@
 <template>
-  <nav class="bcat-nav" aria-label="Blog categories">
+  <nav ref="nav" class="bcat-nav" aria-label="Blog categories">
     <ul class="bcat-nav__list">
       <li>
         <NuxtLink to="/blog/" class="bcat-nav__link" :class="{ active: !active }">All</NuxtLink>
@@ -24,6 +24,16 @@ import { BLOG_CATEGORIES, blogCategoryPath } from '@/constants/blogCategories'
 defineProps({
   // Slug of the category to highlight; empty highlights All.
   active: { type: String, default: '' },
+})
+
+// On phones the nav is a sideways-scrolling row. Scroll the selected pill
+// into the middle of the row so it isn't hidden off-screen on page load.
+const nav = useTemplateRef('nav')
+onMounted(() => {
+  const el = nav.value
+  const pill = el?.querySelector('.bcat-nav__link.active')
+  if (!el || !pill || el.scrollWidth <= el.clientWidth) return
+  el.scrollLeft = pill.offsetLeft - (el.clientWidth - pill.offsetWidth) / 2
 })
 </script>
 
@@ -50,6 +60,7 @@ defineProps({
 
 @media (max-width: 768px) {
   .bcat-nav {
+    position: relative;
     overflow-x: auto;
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
@@ -84,9 +95,11 @@ defineProps({
   color: var(--violet-600);
 }
 
+/* Light fill, not solid violet, so the selected filter doesn't compete
+   with the solid primary CTA in the navbar. */
 .bcat-nav__link.active {
-  background: var(--violet-500);
-  border-color: var(--violet-500);
-  color: #fff;
+  background: var(--bg-violet-50);
+  border-color: var(--violet-300);
+  color: var(--violet-600);
 }
 </style>
