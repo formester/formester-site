@@ -28,10 +28,11 @@ defineProps({
 </script>
 
 <style scoped>
+/* Wraps onto two lines on desktop so every category is visible without
+   horizontal scrolling (a mouse wheel can't scroll sideways). Phones and
+   tablets get a single swipeable row instead. */
 .bcat-nav {
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
+  overflow: visible;
 }
 
 .bcat-nav::-webkit-scrollbar {
@@ -44,7 +45,20 @@ defineProps({
   list-style: none;
   margin: 0;
   padding: 2px 0;
-  white-space: nowrap;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .bcat-nav {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .bcat-nav__list {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+  }
 }
 
 .bcat-nav__link {

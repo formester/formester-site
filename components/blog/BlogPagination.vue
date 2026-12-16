@@ -35,12 +35,15 @@ const props = defineProps({
 
 const pagePath = (n) => (n === 1 ? props.basePath : `${props.basePath}page/${n}/`)
 
-// First, last, and the pages next to the current one, with gaps between.
+// Like Zapier: a run of up to WINDOW page numbers around the current page,
+// plus the first and last page, with a gap marker where pages are skipped.
+const WINDOW = 10
 const items = computed(() => {
   const { currentPage: current, totalPages: total } = props
-  const pages = [...new Set([1, current - 1, current, current + 1, total])]
-    .filter((n) => n >= 1 && n <= total)
-    .sort((a, b) => a - b)
+  const start = Math.max(1, Math.min(current - Math.floor(WINDOW / 2), total - WINDOW + 1))
+  const end = Math.min(total, start + WINDOW - 1)
+  const run = Array.from({ length: end - start + 1 }, (_, i) => start + i)
+  const pages = [...new Set([1, ...run, total])].sort((a, b) => a - b)
   const out = []
   pages.forEach((page, i) => {
     if (i > 0 && page - pages[i - 1] > 1) out.push({ key: `gap-${page}` })
@@ -110,6 +113,11 @@ const items = computed(() => {
   min-width: 32px;
   text-align: center;
   color: #888;
+}
+
+.bpag__pages {
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 @media (max-width: 600px) {
