@@ -190,6 +190,7 @@ import SectionHeader from '@/components/v2/SectionHeader.vue'
 import FButton from '@/components/UI/FButton.vue'
 import FTooltip from '@/components/UI/FTooltip.vue'
 import LucideIcon from '@/components/LucideIcon.vue'
+import { DEFAULT_LOCALE } from '~/i18n/routes.js'
 
 const props = defineProps({
   title: { type: Array, default: () => [] },
@@ -399,9 +400,10 @@ const handleGenerate = async () => {
   }
 }
 
-const editUrl = computed(() =>
-  `${config.public.appUrl}/guest_sessions?preview_token=${previewToken.value}`
-)
+const editUrl = computed(() => {
+  const url = `${config.public.appUrl}/guest_sessions?preview_token=${previewToken.value}`
+  return locale.value === DEFAULT_LOCALE ? url : `${url}&locale=${locale.value}`
+})
 </script>
 
 <style scoped>
