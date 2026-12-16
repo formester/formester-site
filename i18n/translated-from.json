@@ -1,9 +1,30 @@
 {
+  "constants/plan.de.js": {
+    "constants/plan.js": "917f7a3e141bca86c96f180602771b5a0e1a5571"
+  },
   "i18n/messages/de.js": {
     "i18n/messages/en.js": "dd725bf044c58235ce7b648935e54fc8aa10de2d"
   },
+  "pages/de/fragebogen-erstellen.vue": {
+    "pages/questionnaire-maker.vue": "ad5b2bd20204dc23a7b2fdbf46581013798f8dff"
+  },
   "pages/de/index.vue": {
     "pages/index.vue": "36b054cee8c9033c57dd7efd994be9279c34a4fd"
+  },
+  "pages/de/ki-formular-generator.vue": {
+    "pages/ai-form-generator.vue": "9a8ab8fae9083e566e5a4fd63d9151dd885efe2c"
+  },
+  "pages/de/preise.vue": {
+    "pages/pricing.vue": "e51c1a9f6046464329afdc7119a566de94e50fba"
+  },
+  "pages/de/quiz-erstellen.vue": {
+    "pages/ai-quiz-maker.vue": "62aedfc4a38cc6167aba484e71d0c51ab7db1ddb"
+  },
+  "pages/de/test-erstellen.vue": {
+    "pages/test-creator.vue": "22d20471d6d0c5b5fc41d99b499d8ce953a8859f"
+  },
+  "pages/de/umfrage-erstellen.vue": {
+    "pages/ai-survey-generator.vue": "feedc41e8fc9e486dd134e2678dd84cd3f96a644"
   },
   "public/ai-form-builder-motion/index.de.html": {
     "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"

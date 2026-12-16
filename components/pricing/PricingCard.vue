@@ -161,6 +161,15 @@ const buttonLink = computed(() => (props.contactSales ? 'mailto:sales@formester.
   letter-spacing: -0.96px;
 }
 
+/* The Enterprise price is text, alone in its wrapper. "Let's Talk" fits at 48px,
+   longer translations such as "Auf Anfrage" wrap, so they get a smaller size with
+   the same line height to keep the cards aligned. */
+.pricing__amount:only-child:not(:lang(en)) {
+  font-size: 36px;
+  letter-spacing: -0.72px;
+  white-space: nowrap;
+}
+
 .pricing__timeline {
   color: var(--clr-text-secondary);
   font-size: 16px;

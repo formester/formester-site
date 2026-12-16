@@ -29,7 +29,7 @@
     <CardCarousel
       badge="Für jedes Team"
       heading="Ein Formular-Tool für alle Workflows."
-      description="So nutzen verschiedene Teams Formester im Arbeitsalltag."
+      description="Erfahren Sie, wie Ihr Unternehmen mit Formester effizient wächst und skaliert."
       :usecases="usecases"
       class="page-component-item"
     />
@@ -114,7 +114,7 @@ const usecases = [
   {
     id: 14,
     category: 'IT & Betrieb',
-    description: 'Bearbeiten Sie interne Tickets, verfolgen Sie Fehler und verwalten Sie Geräteanfragen.',
+    description: 'Vereinfachen Sie die Abläufe für interne Tickets, Fehlerverfolgung und Geräteanfragen.',
     icon: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="color:#7C3AED"><rect x="2" y="3" width="20" height="5" rx="1" stroke="currentColor" stroke-width="1.8"/><rect x="2" y="11" width="20" height="5" rx="1" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="5.5" r="1" fill="currentColor"/><circle cx="6" cy="13.5" r="1" fill="currentColor"/></svg>',
     iconBg: '#EDE9FE',
   },
@@ -186,7 +186,7 @@ const testimonials = [
     name: 'Bob',
     position: 'Senior Web Developer',
     comment:
-      'Wir sind seit über dreißig Jahren im Geschäft und waren mit unseren Formularen nie zufrieden, bis wir Formester gefunden haben. Jetzt füllen unsere Kunden Online-Formulare sogar gern aus. Wenn Sie eine Plattform für Online-Formulare suchen, müssen Sie nicht weitersuchen: Formester ist die beste. Ihre Kunden werden es Ihnen danken!',
+      'Wir sind seit über dreißig Jahren im Geschäft und waren mit unseren Formularen nie zufrieden, bis wir Formester gefunden haben. Jetzt füllen unsere Kunden Online-Formulare sogar gern aus und senden sie ab. Wenn Sie eine Plattform für Online-Formulare suchen, müssen Sie nicht weitersuchen: Formester ist die beste. Ihre Kunden werden es Ihnen danken!',
   },
   {
     id: 39,
@@ -242,7 +242,7 @@ const faqList = [
   {
     id: 5,
     header: 'Kann ich über Formulare Zahlungen annehmen?',
-    body: 'Ja. Über sichere Zahlungsintegrationen ziehen Sie Gebühren ein, nehmen Bestellungen an und rechnen Abonnements ab.',
+    body: 'Ja. Über sichere Zahlungsintegrationen ziehen Sie Gebühren ein, nehmen Bestellungen an und rechnen Abonnements ab. Formester unterstützt flexible Zahlungen und ihre Automatisierung.',
   },
   {
     id: 6,
@@ -252,7 +252,7 @@ const faqList = [
   {
     id: 7,
     header: 'Sind meine Daten bei Formester sicher?',
-    body: 'Ja. Formester schützt Ihre Einreichungen durch eine sichere Infrastruktur und klare Datenschutzprozesse. Sie bestimmen, wer auf Ihre Daten zugreifen darf.',
+    body: 'Ja. Formester schützt Ihre Einreichungen durch eine sichere Infrastruktur und klare Datenschutzprozesse. Sie verwalten Berechtigungen, Zugriffe und Daten sicher.',
   },
   {
     id: 8,
@@ -262,7 +262,7 @@ const faqList = [
   {
     id: 9,
     header: 'Für wen ist Formester gedacht?',
-    body: 'Für Unternehmen, Marketing- und HR-Teams, Lehrkräfte, Start-ups und Content-Creator, die Formulare erstellen und die Datenerfassung ohne Programmierung automatisieren möchten.',
+    body: 'Für Unternehmen, Marketing- und HR-Teams, Lehrkräfte, Start-ups und Content-Creator, die intelligente Formulare erstellen und die Datenerfassung ohne Programmierung automatisieren möchten.',
   },
   {
     id: 10,
@@ -272,7 +272,7 @@ const faqList = [
   {
     id: 11,
     header: 'Kann ich das Design meiner Formulare anpassen?',
-    body: 'Ja. Mit Themes, Layouts, Farben und Feldeinstellungen passen Sie Ihre Formulare an Ihre Marke an. So sehen sie professionell aus und passen zu Ihrer Website.',
+    body: 'Ja. Mit Themes, Layouts, Farben und Feldeinstellungen passen Sie Ihre Formulare vollständig an Ihre Marke an. So sehen sie professionell aus und passen zu Ihrer Website.',
   },
 ]
 
@@ -330,6 +330,20 @@ useJsonld({
       logo: 'https://formester.com/logo.svg',
       name: 'Formester',
       email: 'support@formester.com',
+      address: [
+        {
+          '@type': 'PostalAddress',
+          streetAddress: '49D, Jugsalai',
+          addressLocality: 'Jamshedpur',
+          addressCountry: 'India',
+        },
+        {
+          '@type': 'PostalAddress',
+          streetAddress: '2035 Sunset Lake',
+          addressRegion: 'Delaware',
+          addressCountry: 'USA',
+        },
+      ],
       sameAs: [
         'https://www.linkedin.com/company/formester-inc/',
         'https://www.youtube.com/channel/UCVfBesiZINubCEC9Xu5Z6gQ',
@@ -345,10 +359,10 @@ useJsonld({
       image: 'https://formester.com/logo.svg',
       inLanguage: 'de',
       description:
-        'Formester ist ein KI-gestützter Online-Formular-Generator. Unternehmen erstellen damit per Drag-and-Drop Formulare, Umfragen und Workflows, automatisieren Aufgaben und binden andere Tools an.',
+        'Formester ist ein KI-gestützter Online-Formular-Generator. Unternehmen und Creator erstellen damit per Drag-and-Drop Formulare, Umfragen und Workflows, automatisieren Aufgaben und binden andere Tools an.',
       offers: {
         '@type': 'Offer',
-        url: 'https://formester.com/pricing/',
+        url: 'https://formester.com/de/preise/',
         price: '0',
         priceCurrency: 'USD',
         availability: 'https://schema.org/InStock',

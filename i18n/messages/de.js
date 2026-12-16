@@ -274,7 +274,7 @@ export default {
           {
             title: 'Den ganzen Kontext behalten',
             description:
-              'Begleiten Sie denselben Datensatz von der Erfassung über Prüfung und Freigabe bis zur Auslieferung.',
+              'Nutzen Sie durchgängig denselben Datensatz, von der Erfassung über Prüfung und Freigabe bis zur Auslieferung.',
           },
         ],
       },
@@ -375,7 +375,7 @@ export default {
       projectChoices: ['Website-Relaunch', 'Neues Produkt'],
       documents: 'Unterlagen',
       upload: 'Dateien hochladen',
-      consent: 'Einwilligung zur Kontaktaufnahme',
+      consent: 'Zustimmung zur Freigabe enthalten',
     },
   },
 }

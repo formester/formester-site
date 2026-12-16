@@ -27,7 +27,15 @@ export const LOCALES = {
   de: { lang: 'de', hreflang: 'de', ogLocale: 'de_DE', name: 'Deutsch' },
 }
 
-export const TRANSLATIONS = [{ en: '/', de: '/de/' }]
+export const TRANSLATIONS = [
+  { en: '/', de: '/de/' },
+  { en: '/pricing/', de: '/de/preise/' },
+  { en: '/ai-form-generator/', de: '/de/ki-formular-generator/' },
+  { en: '/questionnaire-maker/', de: '/de/fragebogen-erstellen/' },
+  { en: '/test-creator/', de: '/de/test-erstellen/' },
+  { en: '/ai-survey-generator/', de: '/de/umfrage-erstellen/' },
+  { en: '/ai-quiz-maker/', de: '/de/quiz-erstellen/' },
+]
 
 /**
  * @param {string} path e.g. "/es/precios" or "/es/precios/"
