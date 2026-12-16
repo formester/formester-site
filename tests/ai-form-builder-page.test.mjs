@@ -12,7 +12,7 @@ const testimonials = await readFile(new URL('../components/v2/testimonials/Testi
 test('AI form builder page leads with proof and does not market a daily AI limit', () => {
   assert.match(page, /Free AI Form Builder & Generator \| Formester/)
   assert.match(page, /Create a live form in 30 seconds from a prompt, PDF, image, or URL\./)
-  assert.match(page, /Trusted by 56,000\+ teams/)
+  assert.match(page, /Trusted by \$\{TEAM_COUNT\} teams/)
   assert.match(page, /Free forever/)
   assert.doesNotMatch(page, /2 AI generations/)
   assert.doesNotMatch(page, /about 30 seconds/)
@@ -21,17 +21,13 @@ test('AI form builder page leads with proof and does not market a daily AI limit
   assert.match(page, /Compare current free-plan limits and pricing\./)
 })
 
-test('hero exposes every real form source and gives the live builder full width', () => {
-  assert.match(hero, /const SOURCES = \['describe', 'questions', 'pdf', 'image', 'url'\]/)
-  assert.match(hero, /m\.aiHero\.sources\[source\]/)
-  assert.deepEqual(Object.values(en.aiHero.sources), ['Describe it', 'Paste questions', 'PDF', 'Image', 'URL'])
+test('hero takes a prompt, files or both and gives the live builder full width', () => {
+  assert.match(hero, /m\.aiHero\.attach/)
+  assert.match(hero, /m\.aiHero\.limits\(MAX_FILES, MAX_SIZE_MB\)/)
+  assert.equal(en.aiHero.attach, 'Add PDF or image')
+  assert.match(hero, /prompt\.value\.trim\(\) !== '' \|\| readyFiles\.value\.length > 0/)
   assert.match(hero, /grid-template-columns: 1fr/)
-  assert.match(hero, /rows="3"/)
-  assert.match(hero, /class="attach-fab"/)
-  assert.doesNotMatch(hero, /class="attach-row"/)
   assert.doesNotMatch(hero, /AI drafts the form\. You edit every field before publishing\./)
-  assert.match(hero, /justify-content: center/)
-  assert.match(hero, /border-radius: 9999px/)
 })
 
 test('trust proof comes before workflow and the PDF proof follows it', () => {

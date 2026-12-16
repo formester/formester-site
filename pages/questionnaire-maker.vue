@@ -4,8 +4,11 @@
       :description="c0_description"
       type="Form"
       :hideIcons="false"
-      buttonText="Generate Form"
-      placeholder="Describe the form you need…"
+      buttonText="Create free questionnaire"
+      placeholder="Describe your questionnaire, paste your questions, or add a PDF or image…"
+      suggestionsTitle="Try one of the most asked for"
+      templatesUrl="/templates/categories/survey-forms/"
+      templatesText="Prefer a ready-made one? Browse questionnaire templates"
       badgeText="TRY IT NOW. NO SIGN-UP REQUIRED."
       :title="c0_title"
       :suggestions="c0_suggestions"
@@ -25,513 +28,10 @@
       class="page-component-item"
     />
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section
-            class="fmstr-cmp-inputs-sharing-analytics"
-            aria-labelledby="fmstr-cmp-inputs-sharing-analytics-heading"
-          >
-            <div class="fmstr-cmp-inputs-sharing-analytics__inner">
-              <header class="fmstr-cmp-inputs-sharing-analytics__header">
-                <span class="fmstr-cmp-inputs-sharing-analytics__eyebrow">At a glance</span>
-                <h2 id="fmstr-cmp-inputs-sharing-analytics-heading" class="fmstr-cmp-inputs-sharing-analytics__heading">
-                  Inputs, question types, sharing, and analytics
-                </h2>
-                <p class="fmstr-cmp-inputs-sharing-analytics__sub">
-                  A scannable reference for the most-asked capability questions. Direct from the help center, verified
-                  before each rewrite ships.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-inputs-sharing-analytics__card">
-                <div class="fmstr-cmp-inputs-sharing-analytics__row">
-                  <div class="fmstr-cmp-inputs-sharing-analytics__label">
-                    <span class="fmstr-cmp-inputs-sharing-analytics__icon" aria-hidden="true">
-                      <svg
-                        width="20"
-                        height="20"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.8"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <path d="M3 7h2"></path>
-                        <path d="M7 7h14"></path>
-                        <path d="M3 12h2"></path>
-                        <path d="M7 12h14"></path>
-                        <path d="M3 17h2"></path>
-                        <path d="M7 17h14"></path>
-                      </svg>
-                    </span>
-                    <span class="fmstr-cmp-inputs-sharing-analytics__label-text">
-                      <span class="fmstr-cmp-inputs-sharing-analytics__label-name">AI generator inputs</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__label-meta">Three confirmed sources</span>
-                    </span>
-                  </div>
-                  <div class="fmstr-cmp-inputs-sharing-analytics__body">
-                    <p class="fmstr-cmp-inputs-sharing-analytics__desc">
-                      Plain text prompt, paste-list of questions, or PDF upload up to 100 MB on the free plan. DOCX,
-                      PPT, image, and URL inputs are not supported today.
-                    </p>
-                    <div class="fmstr-cmp-inputs-sharing-analytics__pills">
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Text prompt</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Paste-list</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">PDF upload</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="fmstr-cmp-inputs-sharing-analytics__row">
-                  <div class="fmstr-cmp-inputs-sharing-analytics__label">
-                    <span class="fmstr-cmp-inputs-sharing-analytics__icon" aria-hidden="true">
-                      <svg
-                        width="20"
-                        height="20"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.8"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <rect x="3" y="3" width="8" height="8" rx="1.5"></rect>
-                        <rect x="13" y="3" width="8" height="8" rx="1.5"></rect>
-                        <rect x="3" y="13" width="8" height="8" rx="1.5"></rect>
-                        <rect x="13" y="13" width="8" height="8" rx="1.5"></rect>
-                      </svg>
-                    </span>
-                    <span class="fmstr-cmp-inputs-sharing-analytics__label-text">
-                      <span class="fmstr-cmp-inputs-sharing-analytics__label-name">Question types</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__label-meta"
-                        >Field types vs AI auto-generated</span
-                      >
-                    </span>
-                  </div>
-                  <div class="fmstr-cmp-inputs-sharing-analytics__body">
-                    <p class="fmstr-cmp-inputs-sharing-analytics__desc">
-                      Single choice, multiple choice, dropdown, picture choice, matrix, rating, Likert scale, short
-                      answer, paragraph, file upload, signature. AI auto-generates: single, multiple, dropdown,
-                      true/false. Other types you add manually.
-                    </p>
-                    <div class="fmstr-cmp-inputs-sharing-analytics__pills">
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Likert</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Multiple choice</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Open-ended</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Rating</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Matrix</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">File upload</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="fmstr-cmp-inputs-sharing-analytics__row">
-                  <div class="fmstr-cmp-inputs-sharing-analytics__label">
-                    <span class="fmstr-cmp-inputs-sharing-analytics__icon" aria-hidden="true">
-                      <svg
-                        width="20"
-                        height="20"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.8"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <circle cx="18" cy="5" r="2.5"></circle>
-                        <circle cx="6" cy="12" r="2.5"></circle>
-                        <circle cx="18" cy="19" r="2.5"></circle>
-                        <path d="m8.2 10.8 7.6-4.6"></path>
-                        <path d="m8.2 13.2 7.6 4.6"></path>
-                      </svg>
-                    </span>
-                    <span class="fmstr-cmp-inputs-sharing-analytics__label-text">
-                      <span class="fmstr-cmp-inputs-sharing-analytics__label-name">Sharing channels</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__label-meta">Web, mobile, in-person</span>
-                    </span>
-                  </div>
-                  <div class="fmstr-cmp-inputs-sharing-analytics__body">
-                    <p class="fmstr-cmp-inputs-sharing-analytics__desc">
-                      Direct link, email, QR code (JPEG, SVG, PNG), inline embed, popup, sidebar, side tab, popover,
-                      fullscreen takeover. Native share to WordPress, Webflow, Wix, Shopify, and Canva. Custom subdomain
-                      on business plans.
-                    </p>
-                    <div class="fmstr-cmp-inputs-sharing-analytics__pills">
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Link</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">QR</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Embed</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Popup</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">WordPress</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Webflow</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Shopify</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="fmstr-cmp-inputs-sharing-analytics__row">
-                  <div class="fmstr-cmp-inputs-sharing-analytics__label">
-                    <span class="fmstr-cmp-inputs-sharing-analytics__icon" aria-hidden="true">
-                      <svg
-                        width="20"
-                        height="20"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.8"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <path d="M3 3v18h18"></path>
-                        <path d="M7 14l4-4 4 4 5-5"></path>
-                      </svg>
-                    </span>
-                    <span class="fmstr-cmp-inputs-sharing-analytics__label-text">
-                      <span class="fmstr-cmp-inputs-sharing-analytics__label-name">Analytics and exports</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__label-meta">Real-time dashboard</span>
-                    </span>
-                  </div>
-                  <div class="fmstr-cmp-inputs-sharing-analytics__body">
-                    <p class="fmstr-cmp-inputs-sharing-analytics__desc">
-                      Completion rate, drop-off rate by page, time spent, per-question summaries, partial-submission
-                      dashboard. CSV export, per-submission PDF, API access on Business plans, GA4 and GTM connection,
-                      MCP server for AI agents.
-                    </p>
-                    <div class="fmstr-cmp-inputs-sharing-analytics__pills">
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Completion rate</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Drop-off</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">Time on page</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">CSV / PDF</span>
-                      <span class="fmstr-cmp-inputs-sharing-analytics__pill">GA4</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-qm-quality-control" aria-labelledby="fmstr-cmp-qm-quality-control-heading">
-            <div class="fmstr-cmp-qm-quality-control__container">
-              <div class="fmstr-cmp-qm-quality-control__inner">
-                <div class="fmstr-cmp-qm-quality-control__text">
-                  <span class="fmstr-cmp-qm-quality-control__eyebrow">Instrument quality</span>
-                  <h2 id="fmstr-cmp-qm-quality-control-heading" class="fmstr-cmp-qm-quality-control__heading">
-                    Research-grade questionnaires, vetted before respondents see them.
-                  </h2>
-                  <div class="fmstr-cmp-qm-quality-control__body">
-                    <p>
-                      Leading questions, double-barrelled items, absolute phrasing, and prescriptive scales get flagged
-                      before the questionnaire goes live. The generator borrows from established questionnaire design
-                      (CSAT, NPS, eNPS, pulse) and warns you when an AI-drafted item drifts from those patterns.
-                    </p>
-                    <p>
-                      Every draft lands in the editor with bias warnings inline. Rewrite the item, change the scale,
-                      reorder for response-order effects. Validity is the kind of detail that's hard to retrofit; the
-                      editor surfaces it while it's still cheap to fix.
-                    </p>
-                  </div>
-                </div>
-
-                <aside class="fmstr-cmp-qm-quality-control__card">
-                  <span class="fmstr-cmp-qm-quality-control__pill">What the editor flags</span>
-                  <h3 class="fmstr-cmp-qm-quality-control__card-title">Five validity checks before launch.</h3>
-                  <ul class="fmstr-cmp-qm-quality-control__list">
-                    <li class="fmstr-cmp-qm-quality-control__item">
-                      <svg
-                        class="fmstr-cmp-qm-quality-control__check"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span class="fmstr-cmp-qm-quality-control__item-text"
-                        ><strong>Leading items</strong> that nudge the respondent toward a specific answer.</span
-                      >
-                    </li>
-                    <li class="fmstr-cmp-qm-quality-control__item">
-                      <svg
-                        class="fmstr-cmp-qm-quality-control__check"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span class="fmstr-cmp-qm-quality-control__item-text"
-                        ><strong>Double-barrelled items</strong> that ask two things at once and produce uncodable
-                        responses.</span
-                      >
-                    </li>
-                    <li class="fmstr-cmp-qm-quality-control__item">
-                      <svg
-                        class="fmstr-cmp-qm-quality-control__check"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span class="fmstr-cmp-qm-quality-control__item-text"
-                        ><strong>Absolute phrasing</strong> with 'always,' 'never,' 'every' that force a binary read on
-                        a continuous trait.</span
-                      >
-                    </li>
-                    <li class="fmstr-cmp-qm-quality-control__item">
-                      <svg
-                        class="fmstr-cmp-qm-quality-control__check"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span class="fmstr-cmp-qm-quality-control__item-text"
-                        ><strong>Prescriptive scales</strong> where the option labels carry a value judgment ('excellent
-                        / poor').</span
-                      >
-                    </li>
-                    <li class="fmstr-cmp-qm-quality-control__item">
-                      <svg
-                        class="fmstr-cmp-qm-quality-control__check"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span class="fmstr-cmp-qm-quality-control__item-text"
-                        ><strong>Order effects</strong> where one item's framing biases the next; reorder warning
-                        surfaces in the editor.</span
-                      >
-                    </li>
-                  </ul>
-                </aside>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section
-            class="fmstr-cmp-questionnaire-vs-survey-vs-form"
-            aria-labelledby="fmstr-cmp-questionnaire-vs-survey-vs-form-heading"
-          >
-            <div class="fmstr-cmp-questionnaire-vs-survey-vs-form__inner">
-              <header class="fmstr-cmp-questionnaire-vs-survey-vs-form__header">
-                <span class="fmstr-cmp-questionnaire-vs-survey-vs-form__eyebrow">Pick the right tool</span>
-                <h2
-                  id="fmstr-cmp-questionnaire-vs-survey-vs-form-heading"
-                  class="fmstr-cmp-questionnaire-vs-survey-vs-form__heading"
-                >
-                  Questionnaire vs survey vs form. Pick the right tool for the job.
-                </h2>
-                <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
-                  The three terms get used interchangeably. They are not the same thing. The choice changes how you
-                  design questions, how you analyze data, and which Formester template you should start from.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-questionnaire-vs-survey-vs-form__table-wrap">
-                <table class="fmstr-cmp-questionnaire-vs-survey-vs-form__table">
-                  <thead>
-                    <tr>
-                      <th></th>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__th--us">Questionnaire</th>
-                      <th>Survey</th>
-                      <th>Form</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">What it is</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
-                        The instrument. A structured set of questions.
-                      </td>
-                      <td>The whole research process: design, sample, distribute, analyze.</td>
-                      <td>A data-capture interface for one-off transactions.</td>
-                    </tr>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Used for</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
-                        Measuring attitudes, opinions, behaviors. Research-grade work.
-                      </td>
-                      <td>Generalizing findings to a population. Statistical analysis.</td>
-                      <td>Booking, signing up, applying, paying, contacting.</td>
-                    </tr>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Sample size</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">Often small and purposive.</td>
-                      <td>Large enough for inference (typically 100+).</td>
-                      <td>One respondent per submission.</td>
-                    </tr>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Question types</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
-                        Likert, rating, ranking, open-ended, multiple choice.
-                      </td>
-                      <td>Same as questionnaire, plus screeners and quotas.</td>
-                      <td>Short answer, dropdown, file upload. Logic optional.</td>
-                    </tr>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Time to complete</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">5 to 12 minutes.</td>
-                      <td>Same range as the questionnaire it uses.</td>
-                      <td>Under 2 minutes is the goal.</td>
-                    </tr>
-                    <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Start here</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
-                        <a href="https://formester.com/templates/categories/survey-forms/">Questionnaire templates</a>
-                      </td>
-                      <td><a href="https://formester.com/ai-survey-generator/">AI Survey Generator</a></td>
-                      <td><a href="/ai-form-generator/#ai-form-builder">AI Form Generator</a></td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__caption">
-                A medical history form is a questionnaire. A clinical study using it across 400 patients is a survey. A
-                doctor's appointment booking page is a form. Same input field types, three different jobs.
-              </p>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section
-            class="fmstr-cmp-completion-rate-benchmarks"
-            aria-labelledby="fmstr-cmp-completion-rate-benchmarks-heading"
-          >
-            <div class="fmstr-cmp-completion-rate-benchmarks__inner">
-              <header class="fmstr-cmp-completion-rate-benchmarks__header">
-                <span class="fmstr-cmp-completion-rate-benchmarks__eyebrow">Benchmarks</span>
-                <h2
-                  id="fmstr-cmp-completion-rate-benchmarks-heading"
-                  class="fmstr-cmp-completion-rate-benchmarks__heading"
-                >
-                  What completion rate should you expect?
-                </h2>
-                <p class="fmstr-cmp-completion-rate-benchmarks__sub">
-                  Knowing the benchmark for your industry tells you whether to push the questionnaire harder or accept
-                  the data and ship the analysis.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-completion-rate-benchmarks__table-wrap">
-                <table class="fmstr-cmp-completion-rate-benchmarks__table">
-                  <thead>
-                    <tr>
-                      <th>Use case</th>
-                      <th class="fmstr-cmp-completion-rate-benchmarks__th--rate">Typical completion rate</th>
-                      <th>What lifts it</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__use-case">Customer feedback (web, email)</td>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__rate-cell">20% to 30%</td>
-                      <td>Short forms, mobile-first design, branded look</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__use-case">Employee engagement / pulse</td>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__rate-cell">30% to 50%</td>
-                      <td>Manager endorsement, on-the-clock time, anonymity</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__use-case">Healthcare patient intake</td>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__rate-cell">30% to 40%</td>
-                      <td>Pre-filling known answers, plain language</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__use-case">B2B SaaS demo or trial form</td>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__rate-cell">30% to 38%</td>
-                      <td>Logic that hides irrelevant fields</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__use-case">E-commerce post-purchase</td>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__rate-cell">28% to 35%</td>
-                      <td>Send within 48 hours of purchase</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__use-case">Real estate property inquiry</td>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__rate-cell">25% to 35%</td>
-                      <td>Mobile-first, three questions or fewer</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__use-case">SMS or WhatsApp questionnaire</td>
-                      <td class="fmstr-cmp-completion-rate-benchmarks__rate-cell">40% to 50%</td>
-                      <td>Single-question prompts, tap-to-answer</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <p class="fmstr-cmp-completion-rate-benchmarks__note">
-                Benchmarks aggregated from third-party industry reports (2026). Cite the original source if you publish
-                results externally.
-              </p>
-
-              <div class="fmstr-cmp-completion-rate-benchmarks__callout">
-                A questionnaire under 12 questions, optimized for mobile, with skip logic that hides irrelevant fields,
-                generally clears the upper end of the band. Above 30 questions and the rate drops sharply. Industry
-                research shows completion rates above <b>80%</b> for surveys under 10 minutes vs about <b>20%</b> for
-                long surveys.
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
     <ThreeColBenefits
-      :description="c8_description"
-      :title="c8_title"
-      :itemList="c8_itemList"
-      class="page-component-item"
-    />
-
-    <FeatureShowcase
-      description="Six powerful features that make the difference between data you act on and data you toss out."
-      :steps="false"
-      :title="c9_title"
-      :itemList="c9_itemList"
+      :description="c4_description"
+      :title="c4_title"
+      :itemList="c4_itemList"
       class="page-component-item"
     />
 
@@ -546,7 +46,9 @@
                   Question types, and when to use each
                 </h2>
                 <p class="fmstr-cmp-question-types__sub">
-                  Pick the question type that matches the data you actually need. Wrong type, wrong analysis.
+                  Pick the type that fits the answer you need. The AI can use all of them: short and long text,
+                  single and multiple choice, picture choice, dropdown, rating scale, star rating, ranking, matrix
+                  grid, number, date, <a href="/features/file-upload-forms/">file upload</a> and <a href="/features/electronic-signature/">signature</a>.
                 </p>
               </header>
 
@@ -569,10 +71,9 @@
                       <rect x="15.5" y="13" width="3.5" height="7" rx="0.5"></rect>
                     </svg>
                   </span>
-                  <h3 class="fmstr-cmp-question-types__title">Likert scale</h3>
+                  <h3 class="fmstr-cmp-question-types__title">Rating scale</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use when measuring intensity of an attitude or opinion. Five-point or seven-point. Keep wording
-                    balanced. Don't ask "how strongly do you agree" if you also want neutrals.
+                    Use it to measure how much someone agrees or how satisfied they are. A 5-point scale is easy to answer. Keep the labels balanced, with as many positive points as negative ones.
                   </p>
                 </article>
 
@@ -592,10 +93,9 @@
                       <polyline points="9 12 11 14 15 10"></polyline>
                     </svg>
                   </span>
-                  <h3 class="fmstr-cmp-question-types__title">Multiple choice</h3>
+                  <h3 class="fmstr-cmp-question-types__title">Single and multiple choice</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use for demographic data, factual answers, or pre-defined categories. Easy to analyze, fast to
-                    answer. Limit to 5 to 7 options on mobile. Add "Other" only if you'll read open-ended replies.
+                    Use them for facts and fixed categories, like age group or which features someone uses. They are fast to answer and easy to chart. Keep the list short on phones.
                   </p>
                 </article>
 
@@ -618,10 +118,9 @@
                       <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"></path>
                     </svg>
                   </span>
-                  <h3 class="fmstr-cmp-question-types__title">Open-ended</h3>
+                  <h3 class="fmstr-cmp-question-types__title">Open text</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use when exploring something you don't know yet, or capturing the language respondents use in their
-                    own words. Costs completion rate. Keep to three or fewer per questionnaire.
+                    Use it when you want answers in people's own words, or when you don't know the options yet. Each one takes effort to answer, so use only a few per questionnaire.
                   </p>
                 </article>
 
@@ -650,8 +149,7 @@
                   </span>
                   <h3 class="fmstr-cmp-question-types__title">Ranking</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use when you need a hierarchy of preferences across more than three options. Avoid on mobile
-                    (drag-and-drop is finicky). Use forced-choice pairs if respondents are on phones.
+                    Use it when you need to know what matters most, out of several options. People drag the options into order, so keep the list to about five.
                   </p>
                 </article>
               </div>
@@ -661,54 +159,27 @@
       </div>
     </section>
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-methodology-research" aria-labelledby="fmstr-cmp-methodology-research-heading">
-            <div class="fmstr-cmp-methodology-research__container">
-              <div class="fmstr-cmp-methodology-research__inner">
-                <div class="fmstr-cmp-methodology-research__text">
-                  <span class="fmstr-cmp-methodology-research__eyebrow">Methodology</span>
-                  <h2 id="fmstr-cmp-methodology-research-heading" class="fmstr-cmp-methodology-research__heading">
-                    Built on questionnaire methodology research, not just feature parity
-                  </h2>
-                  <div class="fmstr-cmp-methodology-research__body">
-                    <p>
-                      Most form tools sell features. We design the questionnaire builder around the rules that actually
-                      move completion rate.
-                      <strong
-                        >Ten to fifteen questions per questionnaire. Under ten minutes to complete. Three or fewer
-                        open-ended questions. Mobile-first layouts. Skip logic that hides irrelevant fields instead of
-                        asking everyone everything. Pilot-testing before launch.</strong
-                      >
-                    </p>
-                    <p>
-                      The product enforces what we can. The dashboard surfaces drop-off pages so you can see where the
-                      design fails. The AI generator caps default question counts. Partial Submissions captures the data
-                      even when the design loses someone halfway through. The rest is on you, and we will tell you what
-                      we know.
-                    </p>
-                  </div>
-                </div>
+    <ThreeColBenefits
+      :description="c8_description"
+      :title="c8_title"
+      :itemList="c8_itemList"
+      class="page-component-item"
+    />
 
-                <aside class="fmstr-cmp-methodology-research__card">
-                  <span class="fmstr-cmp-methodology-research__pill">Why short matters</span>
-                  <blockquote class="fmstr-cmp-methodology-research__quote">
-                    "Surveys should be limited to 10 to 15 questions, aiming for a completion time of under 10 minutes.
-                    Shorter surveys can achieve completion rates above 80%, whereas longer ones may see rates drop to
-                    around 20%."
-                  </blockquote>
-                  <hr class="fmstr-cmp-methodology-research__divider" />
-                  <p class="fmstr-cmp-methodology-research__cite">
-                    Industry research on questionnaire design and mobile-completion guidelines, 2025.
-                  </p>
-                </aside>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+    <ThreeColBenefits
+      :description="c10_description"
+      :title="c10_title"
+      :itemList="c10_itemList"
+      class="page-component-item"
+    />
+
+    <TemplateSection
+      :description="c14_description"
+      :title="c14_title"
+      :button="c14_button"
+      :specificTemplate="c14_specificTemplate"
+      class="page-component-item"
+    />
 
     <section class="page-component-item">
       <div class="raw-html-content">
@@ -727,7 +198,7 @@
                   Who builds questionnaires with Formester
                 </h2>
                 <p class="fmstr-cmp-who-builds-questionnaires__sub">
-                  Six teams that ship questionnaires regularly. Each tile links to a template you can clone in seconds.
+                  Each card links to a template you can copy and edit.
                 </p>
               </header>
 
@@ -752,8 +223,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Market researchers</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Brand awareness questionnaires, product concept tests, segmentation studies. Skip logic for screener
-                    questions, calculated fields for rolling NPS, pilot-testing before fielding to a panel.
+                    Brand awareness checks, product concept tests and customer segment studies. Use rating scales and matrix grids, then download the answers as a CSV file.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -797,8 +267,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">HR and people teams</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Engagement pulses, onboarding check-ins, exit interviews, training feedback. Anonymous submissions,
-                    scheduled distribution, completion-rate dashboards by team.
+                    Engagement pulses, onboarding check-ins, exit interviews and training feedback. Read the results for each question as answers come in.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -839,8 +308,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Customer success</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    NPS, CSAT, post-support follow-ups, churn-risk diagnostics. Conditional autoresponder for promoters
-                    vs detractors, integration with HubSpot, partial-submission recovery.
+                    <a href="/blog/how-to-make-a-net-promoter-score-survey/">NPS</a>, CSAT and follow-ups after a support ticket. Send one email to happy customers and another to unhappy ones, based on their score.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -883,8 +351,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Marketing and lead generation</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Lead-qualification questionnaires, gated-content scoring, content preference surveys. Calculated
-                    fields for lead score, branching for persona routing, native HubSpot push.
+                    Lead qualification and content preference questionnaires. Add a <a href="/features/calculating-fields/">calculated score</a> to rank leads, and send answers to <a href="/integrations/mailchimp/">Mailchimp</a> or your CRM.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -928,8 +395,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Event and operations teams</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Pre-event registrations, in-event polling, post-event satisfaction. QR-code distribution, partial
-                    submission recovery for offline mode, multi-language for global events.
+                    Questions before the event, session feedback and surveys after it. Print a QR code so people can answer from their phones at the venue.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -972,8 +438,7 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Academic and student researchers</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Coursework questionnaires, dissertation fieldwork, classroom feedback, university-wide pulse
-                    studies. Anonymous submissions, AI-assisted question drafting, CSV export for SPSS or R.
+                    Coursework questionnaires, dissertation fieldwork and class feedback. The free plan has no response limit, and answers download as a CSV file for SPSS or R.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -1006,136 +471,29 @@
     <section class="page-component-item">
       <div class="raw-html-content">
         <div class="raw-html-embed">
-          <section class="fmstr-cmp-api-mcp-developers" aria-labelledby="fmstr-cmp-api-mcp-developers-heading">
-            <div class="fmstr-cmp-api-mcp-developers__inner">
-              <header class="fmstr-cmp-api-mcp-developers__header">
-                <span class="fmstr-cmp-api-mcp-developers__eyebrow">For builders</span>
-                <h2 id="fmstr-cmp-api-mcp-developers-heading" class="fmstr-cmp-api-mcp-developers__heading">
-                  Your questionnaire data, ready for the AI you already use
-                </h2>
-                <p class="fmstr-cmp-api-mcp-developers__sub">
-                  Every response is queryable through Formester's REST API or its MCP server. Your AI agents can pull
-                  data the moment it lands. No scrape, no proxy.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-api-mcp-developers__grid">
-                <article class="fmstr-cmp-api-mcp-developers__card">
-                  <span class="fmstr-cmp-api-mcp-developers__badge">Plug in any AI agent</span>
-                  <h3 class="fmstr-cmp-api-mcp-developers__card-title">
-                    MCP server for Claude, ChatGPT, and any MCP-compatible model
-                  </h3>
-                  <div class="fmstr-cmp-api-mcp-developers__chips">
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Claude</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">ChatGPT</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Custom agents</span>
-                  </div>
-                  <p class="fmstr-cmp-api-mcp-developers__desc">
-                    Connect Claude or ChatGPT directly to Formester. Ask "which respondents flagged a delivery issue
-                    this week," "which question has the highest drop-off," or "summarize this week's NPS comments and
-                    group by theme." The agent reads the answer set in real time. No CSV export, no copy-paste, no glue
-                    code.
-                  </p>
-                  <a
-                    class="fmstr-cmp-api-mcp-developers__cta"
-                    href="https://docs.formester.com/formester-mcp-server.html"
-                  >
-                    MCP server guide
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M5 12h14"></path>
-                      <path d="m12 5 7 7-7 7"></path>
-                    </svg>
-                  </a>
-                </article>
-
-                <article class="fmstr-cmp-api-mcp-developers__card">
-                  <span class="fmstr-cmp-api-mcp-developers__badge fmstr-cmp-api-mcp-developers__badge--alt"
-                    >REST API v2</span
-                  >
-                  <h3 class="fmstr-cmp-api-mcp-developers__card-title">Or build directly on the REST API</h3>
-                  <div class="fmstr-cmp-api-mcp-developers__chips">
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Self-service token</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Org-level scope</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Business plan and up</span>
-                  </div>
-                  <p class="fmstr-cmp-api-mcp-developers__desc">
-                    Generate an org-level token from app.formester.com/api in two clicks. Push responses into a
-                    warehouse, trigger a downstream job, or build a custom dashboard. Webhooks fire on submission
-                    created, updated, or deleted. v1 is still around for legacy form-level integrations, but new builds
-                    should start on v2.
-                  </p>
-                  <a class="fmstr-cmp-api-mcp-developers__cta" href="https://docs.formester.com/formester-api.html">
-                    API documentation
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M5 12h14"></path>
-                      <path d="m12 5 7 7-7 7"></path>
-                    </svg>
-                  </a>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <TemplateSection
-      :description="c14_description"
-      :title="c14_title"
-      :button="c14_button"
-      :specificTemplate="c14_specificTemplate"
-      class="page-component-item"
-    />
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
           <section class="fmstr-cmp-qm-privacy" aria-labelledby="fmstr-cmp-qm-privacy-heading">
             <div class="fmstr-cmp-qm-privacy__container">
               <div class="fmstr-cmp-qm-privacy__inner">
                 <div class="fmstr-cmp-qm-privacy__text">
                   <span class="fmstr-cmp-qm-privacy__eyebrow">Privacy and data ownership</span>
                   <h2 id="fmstr-cmp-qm-privacy-heading" class="fmstr-cmp-qm-privacy__heading">
-                    Your questionnaire data is yours. We don't train on it.
+                    Your questionnaire data is yours. We don't train AI on it.
                   </h2>
                   <div class="fmstr-cmp-qm-privacy__body">
                     <p>
-                      The brief you write to describe the questionnaire, the AI-generated items, and the responses
-                      participants submit are all Customer Data. Per Section 4.4 of our Data Processing Addendum,
-                      Formester does not use Customer Data to train AI models, run advertising, run analytics, or feed
-                      marketing. The Google Gemini integration that drafts the items inherits the same boundary.
+                      Your prompts, files, questions and answers are your data. Our Data Processing Addendum says we
+                      don't use them to train AI models, run ads or do marketing.
                     </p>
                     <p>
-                      Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
-                      AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO
-                      27001 certified yet, and we say so on the security page rather than implying otherwise. For HIPAA
-                      workloads, we sign a BAA on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                      Data is encrypted at rest and sent over TLS. Formester follows GDPR, UK GDPR and CCPA. We are
+                      not SOC 2 or ISO 27001 certified yet. For health data, we sign a HIPAA BAA on the
+                      <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
 
                 <aside class="fmstr-cmp-qm-privacy__card">
-                  <span class="fmstr-cmp-qm-privacy__pill">DPA §4.4 · January 2026</span>
+                  <span class="fmstr-cmp-qm-privacy__pill">DPA section 4.4 · January 2026</span>
                   <blockquote class="fmstr-cmp-qm-privacy__quote">
                     "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or
                     training of artificial intelligence or machine learning models, except as strictly necessary to
@@ -1162,99 +520,68 @@
       class="page-component-item"
     />
 
-    <CallToActionSection :ctaValue="c17_ctaValue" class="page-component-item" />
-
     <section class="page-component-item">
       <div class="raw-html-content">
         <div class="raw-html-embed">
-          <section class="fmstr-cmp-more-ai-tools-qm" aria-labelledby="fmstr-cmp-more-ai-tools-qm-heading">
-            <div class="fmstr-cmp-more-ai-tools-qm__inner">
-              <header class="fmstr-cmp-more-ai-tools-qm__header">
-                <span class="fmstr-cmp-more-ai-tools-qm__eyebrow">More from Formester</span>
-                <h2 id="fmstr-cmp-more-ai-tools-qm-heading" class="fmstr-cmp-more-ai-tools-qm__heading">
-                  More AI tools from Formester
+          <section
+            class="fmstr-cmp-questionnaire-vs-survey-vs-form"
+            aria-labelledby="fmstr-cmp-questionnaire-vs-survey-vs-form-heading"
+          >
+            <div class="fmstr-cmp-questionnaire-vs-survey-vs-form__inner">
+              <header class="fmstr-cmp-questionnaire-vs-survey-vs-form__header">
+                <span class="fmstr-cmp-questionnaire-vs-survey-vs-form__eyebrow">Questionnaire or survey?</span>
+                <h2
+                  id="fmstr-cmp-questionnaire-vs-survey-vs-form-heading"
+                  class="fmstr-cmp-questionnaire-vs-survey-vs-form__heading"
+                >
+                  Questionnaire, survey or form: what's the difference?
                 </h2>
-                <p class="fmstr-cmp-more-ai-tools-qm__sub">
-                  If a questionnaire is not the right fit, one of these probably is.
+                <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
+                  People often use the three words for the same thing. The difference tells you which template to
+                  start from. Read more in
+                  <a href="/blog/survey-vs-questionnaire/">survey vs questionnaire</a>.
                 </p>
               </header>
 
-              <div class="fmstr-cmp-more-ai-tools-qm__grid">
-                <a class="fmstr-cmp-more-ai-tools-qm__card" href="/ai-form-generator/#ai-form-builder">
-                  <span class="fmstr-cmp-more-ai-tools-qm__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="3" y="3" width="18" height="18" rx="2"></rect>
-                      <path d="M8 9h8"></path>
-                      <path d="M8 13h6"></path>
-                      <path d="M8 17h4"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-more-ai-tools-qm__card-title">AI Form Generator</h3>
-                  <p class="fmstr-cmp-more-ai-tools-qm__desc">Build any form from a prompt or PDF. Ship in minutes.</p>
-                  <span class="fmstr-cmp-more-ai-tools-qm__cta">Open AI Form Generator →</span>
-                </a>
-
-                <a class="fmstr-cmp-more-ai-tools-qm__card" href="https://formester.com/ai-survey-generator/">
-                  <span class="fmstr-cmp-more-ai-tools-qm__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <line x1="3" y1="20" x2="21" y2="20"></line>
-                      <rect x="5" y="11" width="3.5" height="9" rx="0.5"></rect>
-                      <rect x="10.25" y="6" width="3.5" height="14" rx="0.5"></rect>
-                      <rect x="15.5" y="13" width="3.5" height="7" rx="0.5"></rect>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-more-ai-tools-qm__card-title">AI Survey Generator</h3>
-                  <p class="fmstr-cmp-more-ai-tools-qm__desc">
-                    Generate a full survey from a description. Logic, branding, analytics included.
-                  </p>
-                  <span class="fmstr-cmp-more-ai-tools-qm__cta">Open AI Survey Generator →</span>
-                </a>
-
-                <a class="fmstr-cmp-more-ai-tools-qm__card" href="https://formester.com/ai-quiz-maker/">
-                  <span class="fmstr-cmp-more-ai-tools-qm__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path
-                        d="M9.5 2A2.5 2.5 0 0 0 7 4.5v.5a2.5 2.5 0 0 0-2 4 2.5 2.5 0 0 0 0 4 2.5 2.5 0 0 0 2 4v.5A2.5 2.5 0 0 0 9.5 20a2.5 2.5 0 0 0 2.5-2.5V4.5A2.5 2.5 0 0 0 9.5 2Z"
-                      ></path>
-                      <path
-                        d="M14.5 2A2.5 2.5 0 0 1 17 4.5v.5a2.5 2.5 0 0 1 2 4 2.5 2.5 0 0 1 0 4 2.5 2.5 0 0 1-2 4v.5a2.5 2.5 0 0 1-2.5 2.5 2.5 2.5 0 0 1-2.5-2.5V4.5A2.5 2.5 0 0 1 14.5 2Z"
-                      ></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-more-ai-tools-qm__card-title">AI Quiz Maker</h3>
-                  <p class="fmstr-cmp-more-ai-tools-qm__desc">
-                    Auto-generate quizzes with scoring, retake control, and outcome routing.
-                  </p>
-                  <span class="fmstr-cmp-more-ai-tools-qm__cta">Open AI Quiz Maker →</span>
-                </a>
+              <div class="fmstr-cmp-questionnaire-vs-survey-vs-form__table-wrap">
+                <table class="fmstr-cmp-questionnaire-vs-survey-vs-form__table">
+                  <thead>
+                    <tr>
+                      <th></th>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__th--us">Questionnaire</th>
+                      <th>Survey</th>
+                      <th>Form</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">What it is</th>
+                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">The list of questions.</td>
+                      <td>The whole study: who you ask, how many, and what the answers show.</td>
+                      <td>A page that collects details for one task.</td>
+                    </tr>
+                    <tr>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Used for</th>
+                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">Finding out opinions, habits and facts from people.</td>
+                      <td>Drawing conclusions about a larger group.</td>
+                      <td>Sign-ups, bookings, applications and payments.</td>
+                    </tr>
+                    <tr>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Start here</th>
+                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
+                        <a href="https://formester.com/templates/categories/survey-forms/">Questionnaire templates</a>
+                      </td>
+                      <td><a href="https://formester.com/ai-survey-generator/">AI Survey Generator</a></td>
+                      <td><a href="/ai-form-generator/#ai-form-builder">AI Form Generator</a></td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
+
+              <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__caption">
+                For example, a medical history form is a questionnaire. A study that gives it to 400 patients is a
+                survey. A page for booking a doctor's appointment is a form.
+              </p>
             </div>
           </section>
         </div>
@@ -1262,10 +589,13 @@
     </section>
 
     <FaqSection :title="c19_title" :faqList="c19_faqList" class="page-component-item" />
+
+    <CallToActionSection :ctaValue="c17_ctaValue" class="page-component-item" />
   </div>
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import AiHero from '@/components/features/AiHero.vue'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
@@ -1277,37 +607,59 @@ import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_description =
-  'Generate a complete questionnaire or survey from one prompt or a PDF in seconds. Add skip logic, branding, and rating scales. Share by link, QR, or email. Track responses, completion rates, and drop-off in real time. Researchers, HR teams, and marketers ship in seconds, not minutes.'
+  'Describe what you want to ask, paste questions you already have, or upload a PDF or image. The AI builds a draft questionnaire that you can edit, then share by link, QR code or embed. The free plan has no limit on questionnaires or responses.'
 const c0_title = [
   {
     id: 3953,
-    text: 'Free Online Questionnaire Maker Built for Actionable Insights',
+    text: 'Free Online Questionnaire Maker',
     highlight: false,
     color: '#000000',
     bold: true,
   },
 ]
+// Examples built from the most common questionnaire prompts people typed into the AI builder.
 const c0_suggestions = [
   {
     id: 9,
-    text: 'Create a UX research questionnaire with 8 questions, Likert scales, and skip logic.',
-    label: null,
+    icon: 'graduation-cap',
+    label: 'Student feedback on this term',
+    text: 'Create a student feedback questionnaire about this term, with rating scales and one open question.',
   },
   {
     id: 10,
-    text: 'Create an employee engagement questionnaire with 10 Likert questions and NPS scoring.',
-    label: null,
+    icon: 'stethoscope',
+    label: 'Patient intake with medical history',
+    text: 'Create a patient intake questionnaire with symptoms, medical history and contact details.',
   },
   {
     id: 8,
-    text: 'Create a customer satisfaction questionnaire with NPS, CSAT, and an open feedback box.',
-    label: null,
+    icon: 'flask-conical',
+    label: 'Anonymous research with consent',
+    text: 'Create an anonymous questionnaire for my research project, with a consent question and Likert-scale items.',
+  },
+  {
+    id: 11,
+    icon: 'users',
+    label: 'Employee workload and support',
+    text: 'Create an anonymous employee survey about workload, team support and growth, with rating scales.',
+  },
+  {
+    id: 12,
+    icon: 'shopping-bag',
+    label: 'Market research for a new product',
+    text: 'Create a market research questionnaire about a new product: who buys it, how often, and what price feels fair.',
+  },
+  {
+    id: 13,
+    icon: 'smile',
+    label: 'Customer satisfaction, 0 to 10',
+    text: 'Create a customer satisfaction survey with a 0 to 10 recommend question and one open comment box.',
   },
 ]
 const c0_footerItems = [
   {
     id: 2241,
-    text: 'Free to start - No credit card required',
+    text: 'Free plan, no credit card needed',
   },
   {
     id: 2239,
@@ -1315,7 +667,7 @@ const c0_footerItems = [
   },
   {
     id: 2240,
-    text: '✓   Trusted by 56,000+ users',
+    text: `✓   Trusted by ${USER_COUNT} users`,
   },
 ]
 const c1_title = []
@@ -1323,7 +675,7 @@ const c1_logos = []
 const c2_title = [
   {
     id: 3955,
-    text: 'Trusted by 56,000+ businesses worldwide',
+    text: `Trusted by ${USER_COUNT} businesses worldwide`,
     highlight: false,
     color: '#475467',
     bold: false,
@@ -1331,11 +683,11 @@ const c2_title = [
 ]
 const c2_badges = []
 const c3_description =
-  'Use a template, an AI prompt, or a blank canvas to start. From there it is four steps: build, refine, ship, and learn. Most teams launch their first questionnaire in under seconds.'
+  'Start from a prompt, a file, a template or a blank questionnaire. Then follow these four steps.'
 const c3_title = [
   {
     id: 324,
-    text: 'How to Create a Free Online Questionnaire in Four Steps?',
+    text: 'How to Make a Free Online Questionnaire',
     highlight: false,
     color: null,
     bold: null,
@@ -1344,11 +696,10 @@ const c3_title = [
 const c3_itemList = [
   {
     id: 493,
-    title: 'Start from a template, a prompt, or a PDF',
+    title: 'Start with AI or a template',
     description:
-      'Pick a market-research, HR, customer-feedback, or NPS template. Or paste a brief and the AI questionnaire generator builds the structure for you. Or upload the PDF the questionnaire is meant to support and the AI grounds questions in the source. You always edit before publishing.',
-    description_markdown:
-      'Use one of the free, pre-built templates or let the AI questionnaire maker create one based on your prompt. This feature saves you the effort of crafting each question from scratch, giving you a solid starting point.',
+      'Describe your questionnaire, paste questions you already have, or upload a PDF or image. The AI writes a draft with fitting question types, such as rating scales for opinions and choices for facts. You can also pick a template or start blank.',
+    description_markdown: 'Describe your questionnaire, paste questions you already have, or [upload a PDF](/features/convert-pdf-to-fillable-form/) or image. The AI writes a draft with fitting question types, such as rating scales for opinions and choices for facts. You can also pick a template or start blank.',
     icon: null,
     cardImage: {
       id: 669,
@@ -1402,11 +753,10 @@ const c3_itemList = [
   },
   {
     id: 491,
-    title: 'Refine: question types, branching, and brand',
+    title: 'Edit the questions',
     description:
-      'Drag in single choice, multiple choice, dropdown, rating, Likert, matrix, short answer, paragraph, picture choice, file upload, or signature fields. Add skip logic so respondents only see what applies to them. Apply your branding kit so the questionnaire looks like the rest of the campaign.',
-    description_markdown:
-      'Use the **[drag-and-drop interface](/features/drag-and-drop-form-builder/)** to easily add or remove questions. You can include advanced fields like ratings or scales and customize your questionnaire with your own branding to make it truly yours.',
+      'Reword, reorder or delete any question. Add the types the draft missed, like a ranking question or a matrix grid. Then add your logo and pick a theme so the questionnaire looks like your brand.',
+    description_markdown: 'Reword, reorder or delete any question. Add the types the draft missed, like a ranking question or a matrix grid. Then [add your logo and pick a theme](/features/branding-kit/) so the questionnaire looks like your brand.',
     icon: null,
     cardImage: {
       id: 671,
@@ -1437,11 +787,10 @@ const c3_itemList = [
   },
   {
     id: 498,
-    title: 'Pilot, set the rules, and lock it down',
+    title: 'Preview and test it',
     description:
-      'Send a draft to a small group, watch the drop-off pattern, and tighten the questions that lose people. Set a response limit, an open-and-close window, and a submission cap. Restrict retakes by IP or email if you need clean data. Turn on Partial Submissions to keep insight from sessions that never finish.',
-    description_markdown:
-      'Improve your questionnaire with smart features like question branching, form limiter, and auto-save. \n\nThese will help you guide respondents more smoothly and ensure you gather the data you need in an efficient and engaging way.',
+      'Open the preview and answer it yourself, on a phone and a laptop. Mark the questions people must answer. You can also limit the number of responses or set a closing date.',
+    description_markdown: 'Open the preview and answer it yourself, on a phone and a laptop. Mark the questions people must answer. You can also [limit the number of responses or set a closing date](/features/form-limiter/).',
     icon: null,
     cardImage: {
       id: 679,
@@ -1495,11 +844,10 @@ const c3_itemList = [
   },
   {
     id: 492,
-    title: 'Publish, share, and watch responses land',
+    title: 'Share it and read the answers',
     description:
-      'end by link or email, generate a QR code, embed inline on a website, drop a popup or sidebar, or share natively to WordPress, Webflow, Wix, Shopify, or Canva. Inside the dashboard, completion rate, drop-off pages, time-on-page, and per-question summaries update live. Export to CSV or PDF whenever you need a hand-off.',
-    description_markdown:
-      'Share your questionnaire through multiple channels. Publish it on social media, send it via email, or generate a QR code for easy sharing. \n\nYou can also embed the questionnaire on your website or collaborate with team members using multi-user access.',
+      'Publish, then share the link, print the QR code, or embed the questionnaire on your website. Answers show up in your dashboard as people submit them, with a chart for each question.',
+    description_markdown: '',
     icon: null,
     cardImage: {
       id: 672,
@@ -1552,12 +900,68 @@ const c3_itemList = [
     },
   },
 ]
+const c4_description =
+  'You can make, share and analyze a questionnaire without paying. Here is what the free plan covers, and what costs extra.'
+const c4_title = [
+  {
+    id: 9000,
+    text: "What's Free in Formester's Questionnaire Maker",
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c4_itemList = [
+  {
+    id: 9001,
+    title: 'Unlimited questionnaires and responses',
+    icon: 'infinity',
+    description: 'Make as many questionnaires as you need and collect as many answers as you get. There is no cap on questions per questionnaire either.',
+    description_markdown: '',
+  },
+  {
+    id: 9002,
+    title: 'AI that reads your files',
+    icon: 'scan-text',
+    description: 'Build 2 questionnaires a day with AI. Upload a PDF or an image (PNG, JPG, GIF or WebP) up to 10 MB, and the AI turns it into questions.',
+    description_markdown: '',
+  },
+  {
+    id: 9003,
+    title: 'Every question type',
+    icon: 'list-checks',
+    description: 'Rating scales, ranking, matrix grids, picture choice, file uploads and signatures are all on the free plan.',
+    description_markdown: '',
+  },
+  {
+    id: 9004,
+    title: 'Sharing and reports',
+    icon: 'share-2',
+    description: 'Share by link, QR code or embed. See a chart for each question, where people drop off, and download the answers as a CSV file.',
+    description_markdown: '',
+  },
+  {
+    id: 9005,
+    title: 'Integrations',
+    icon: 'blocks',
+    title_url: '/integrations/',
+    description: 'Send answers to one Google Sheet, and to Slack, Notion, Mailchimp or Zapier.',
+    description_markdown: 'Send answers to one Google Sheet, and to [Slack](/integrations/slack/), [Notion](/integrations/notion/), Mailchimp or Zapier.',
+  },
+  {
+    id: 9006,
+    title: 'What needs a paid plan',
+    icon: 'crown',
+    description: 'Logic that shows or skips questions, and removing Formester branding, start on the Personal plan. Seeing unfinished answers and PDF exports are on Business.',
+    description_markdown: 'Logic that shows or skips questions, and removing Formester branding, start on the [Personal plan](/pricing/). [Seeing unfinished answers](/features/partial-submissions/) and PDF exports are on Business.',
+  }
+]
 const c8_description =
-  'Create, customize, and share professional questionnaires and surveys in seconds. It helps you collect better responses, automate workflows, partial-submission recovery, drop-off analytics, and analyze results without any coding.'
+  'Make the questionnaire fit the people answering it, then put it where they are.'
 const c8_title = [
   {
-    id: 321,
-    text: 'Use Our AI Questionnaire Maker that Built For Actual Research',
+    id: 9100,
+    text: 'Logic, Design and Sharing',
     highlight: false,
     color: null,
     bold: null,
@@ -1565,454 +969,67 @@ const c8_title = [
 ]
 const c8_itemList = [
   {
-    id: 500,
-    title: 'Templates that fit real research',
-    description:
-      'Pick from market-research questionnaires, employee engagement, customer satisfaction, NPS, Likert-scale assessments, course evaluations, and event feedback. Every template ships with question logic and scoring already wired up. You change the words; the structure stays the same.',
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 678,
-      imageAlt: 'rocket icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2130,
-        name: 'flexible.svg',
-        alternativeText: null,
-        caption: null,
-        width: 69,
-        height: 69,
-        formats: null,
-        hash: 'flexible_289850105c',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 0.9,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/flexible_289850105c.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-30T07:55:34.441Z',
-        updatedAt: '2024-09-30T07:55:34.441Z',
-      },
-    },
+    id: 9101,
+    title: 'Logic that skips questions',
+    description: 'Show or skip questions based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
+    description_markdown: '[Show or skip questions](/features/conditional-logic/) based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/flexible_289850105c.svg', imageAlt: 'logic icon' },
   },
   {
-    id: 497,
-    title: 'AI Generated Questions that takes a PDF, a list, or a prompt',
-    description:
-      'Paste a research brief and get a full questionnaire back. Upload a PDF (study protocol, training deck, course outline) and the AI builds questions grounded in the source. Or paste your existing question list and let the AI structure it, score it, and apply skip logic.',
+    id: 9102,
+    title: 'Your brand, on any plan',
+    description: 'Add your logo and pick a theme. Show one question at a time with card-style questionnaires, which are easy to answer on a phone. Removing Formester branding starts on Personal.',
     description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 670,
-      imageAlt: 'star icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2129,
-        name: 'payment-processing.svg',
-        alternativeText: 'star icon',
-        caption: 'star icon',
-        width: 68,
-        height: 68,
-        formats: null,
-        hash: 'payment_processing_3f1b353410',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 1.2,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/payment_processing_3f1b353410.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-30T07:55:34.424Z',
-        updatedAt: '2024-10-21T05:56:20.012Z',
-      },
-    },
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/legal_document_signatures_3d7c2e2658.svg', imageAlt: 'brand icon' },
   },
   {
-    id: 496,
-    title: 'Custom Branding',
-    description: 'Add your logo, colors, fonts, and a custom domain. Match the questionnaire to a campaign or a study.',
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 673,
-      imageAlt: 'workflow icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1623,
-        name: 'legal-document-signatures.svg',
-        alternativeText: 'signature icon',
-        caption: 'signature icon',
-        width: 69,
-        height: 69,
-        formats: null,
-        hash: 'legal_document_signatures_3d7c2e2658',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 3.59,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/legal_document_signatures_3d7c2e2658.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-07-31T17:26:39.621Z',
-        updatedAt: '2024-10-21T05:56:01.247Z',
-      },
-    },
-  },
-  {
-    id: 499,
-    title: 'Smart Logic and Personalization',
-    description:
-      'Show, hide, or branch questions based on previous answers. Skip whole sections for respondents they don\'t apply to. Pipe earlier answers into later questions for context. Set up branching in plain English ("if role is contractor, hide salary section") and Formester converts it.',
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 676,
-      imageAlt: 'data flow icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1613,
-        name: 'integrations.svg',
-        alternativeText: 'security icon',
-        caption: 'security icon',
-        width: 69,
-        height: 69,
-        formats: null,
-        hash: 'integrations_f083da9aaf',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 3.3,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/integrations_f083da9aaf.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-07-31T16:42:03.856Z',
-        updatedAt: '2024-10-21T05:56:12.217Z',
-      },
-    },
-  },
-  {
-    id: 495,
-    title: '1,000+ integrations, plus webhooks and an MCP server',
-    description:
-      'Native connections to HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, GA4, n8n, Pabbly Connect, Mailgun, SendGrid, and Outlook. Add Zapier for the long tail. For developers, Formester ships a public REST API and an MCP server, so Claude or ChatGPT can read responses directly.',
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 677,
-      imageAlt: 'rocket icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1674,
-        name: 'connected.svg',
-        alternativeText: 'connected icon',
-        caption: 'connected icon',
-        width: 69,
-        height: 69,
-        formats: null,
-        hash: 'connected_cefd076a47',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 2.7,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/connected_cefd076a47.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-08-01T07:45:49.427Z',
-        updatedAt: '2024-10-21T05:56:37.557Z',
-      },
-    },
-  },
-  {
-    id: 501,
-    title: 'Real-Time Reports and Insights',
-    description:
-      "Watch responses land in real time. The dashboard shows completion rate, drop-off rate by page, average time spent, and a per-question breakdown for choice and rating fields. Partial Submissions captures answers from respondents who never reached the submit button, so you don't lose insight to incomplete sessions.",
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 675,
-      imageAlt: 'analytics icon',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1886,
-        name: 'analytics icon.svg',
-        alternativeText: 'analytics icon',
-        caption: 'analytics icon',
-        width: 69,
-        height: 68,
-        formats: null,
-        hash: 'robust_analytics_cd40e12719',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 1.04,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_cd40e12719.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-05T04:56:59.983Z',
-        updatedAt: '2024-09-05T05:03:59.073Z',
-      },
-    },
-  },
+    id: 9103,
+    title: 'Share it where people are',
+    description: 'Share a link, print a QR code for a room or a flyer, or embed the questionnaire on your website. Close it on a set date or after a set number of answers.',
+    description_markdown: 'Share a link, [print a QR code](/features/qr-code-generator/) for a room or a flyer, or [embed the questionnaire](/features/embed-forms/) on your website. Close it on a set date or after a set number of answers.',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/connected_cefd076a47.svg', imageAlt: 'sharing icon' },
+  }
 ]
-const c9_title = [
+const c10_description =
+  'Every answer is stored in your Formester account. Read it there, or send it to the tools you already use.'
+const c10_title = [
   {
-    id: 322,
-    text: 'Powerful Features that researchers, marketers and ops teams actually use',
+    id: 9200,
+    text: 'See and Use the Answers',
     highlight: false,
     color: null,
     bold: null,
   },
 ]
-const c9_itemList = [
+const c10_itemList = [
   {
-    id: 490,
-    title: 'Question Branching',
-    description:
-      "Show or hide whole sections based on previous answers. A researcher sees the researcher block; an employee sees the employee block; nobody sees what doesn't apply to them. Branching cuts apparent length, which lifts completion rate.",
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 667,
-      imageAlt: "formester's conditional logic ui",
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2336,
-        name: 'Component 942.png',
-        alternativeText: null,
-        caption: null,
-        width: 682,
-        height: 521,
-        formats: {
-          small: {
-            ext: '.png',
-            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/small_Component_942_1cfab7e277.png',
-            hash: 'small_Component_942_1cfab7e277',
-            mime: 'image/png',
-            name: 'small_Component 942.png',
-            path: null,
-            size: 32.92,
-            width: 500,
-            height: 382,
-          },
-          thumbnail: {
-            ext: '.png',
-            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/thumbnail_Component_942_1cfab7e277.png',
-            hash: 'thumbnail_Component_942_1cfab7e277',
-            mime: 'image/png',
-            name: 'thumbnail_Component 942.png',
-            path: null,
-            size: 9.36,
-            width: 204,
-            height: 156,
-          },
-        },
-        hash: 'Component_942_1cfab7e277',
-        ext: '.png',
-        mime: 'image/png',
-        size: 11.22,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_942_1cfab7e277.png',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T19:02:15.599Z',
-        updatedAt: '2024-11-05T19:02:15.599Z',
-      },
-    },
+    id: 9201,
+    title: 'A chart for every question',
+    description: 'Each question gets its own chart, so you see how people answered at a glance. Drop-off data shows the question where people stop.',
+    description_markdown: 'Each question gets [its own chart](/features/form-analytics/), so you see how people answered at a glance. Drop-off data shows the question where people stop.',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_cd40e12719.svg', imageAlt: 'chart icon' },
   },
   {
-    id: 488,
-    title: 'Partial Submission Recovery',
-    description:
-      ' Capture answers from respondents who close the tab on question 12. The dashboard surfaces partial responses next to full ones, so you can see where people drop off and what they answered before they left. Many basic form tools throw partial data away; Formester does not.',
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 666,
-      imageAlt: "formester's partial submissions ui",
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1994,
-        name: "a screenshot of formester's partial submission.svg",
-        alternativeText: "a screenshot of formester's partial submission",
-        caption: "a screenshot of formester's partial submission",
-        width: 682,
-        height: 521,
-        formats: null,
-        hash: 'Component_925_09c922c915',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 79.32,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_925_09c922c915.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-06T10:47:36.313Z',
-        updatedAt: '2024-09-06T10:47:55.583Z',
-      },
-    },
+    id: 9202,
+    title: 'Download or sync the answers',
+    description: 'Download every answer as a CSV file for Excel, SPSS or R. Or send new answers to Google Sheets as they come in.',
+    description_markdown: 'Download every answer as a CSV file for Excel, SPSS or R. Or send new answers to [Google Sheets](/integrations/google-sheets/) as they come in.',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/integrations_f083da9aaf.svg', imageAlt: 'download icon' },
   },
   {
-    id: 487,
-    title: 'Email Autoresponder with Conditional Triggers',
-    description:
-      'Send a follow-up the moment a respondent submits a response. Branch the email by their answer (different copy for "promoter" vs "detractor", different attachment for "interested" vs "evaluating"). Use it to thank, route, schedule, or kick off the next step.',
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 664,
-      imageAlt: "formester's email autoresponder ui",
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2381,
-        name: "a screenshot of formester's email autoresponder ui.svg",
-        alternativeText: "a screenshot of formester's email autoresponder ui",
-        caption: "a screenshot of formester's email autoresponder ui",
-        width: 682,
-        height: 522,
-        formats: null,
-        hash: 'a_screenshot_of_formester_s_email_autoresponder_ui_d2039cda00',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 209.5,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/a_screenshot_of_formester_s_email_autoresponder_ui_d2039cda00.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-11T03:27:24.204Z',
-        updatedAt: '2024-11-11T04:25:47.541Z',
-      },
-    },
-  },
-  {
-    id: 489,
-    title: 'Scoring and Weighted Ranking',
-    description:
-      'Assign points per answer, weight some questions heavier than others, and apply pass thresholds. Useful for lead scoring, NPS calculations, employee assessments, and academic evaluations. Show the score on the thank-you page or keep it admin-only.',
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 665,
-      imageAlt: "formester's scoring ui",
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1655,
-        name: 'create-interactive-forms.svg',
-        alternativeText: null,
-        caption: null,
-        width: 486,
-        height: 287,
-        formats: null,
-        hash: 'create_interactive_forms_6bf83e19cf',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 126.4,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/create_interactive_forms_6bf83e19cf.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-07-31T18:40:41.492Z',
-        updatedAt: '2024-07-31T18:40:41.492Z',
-      },
-    },
-  },
-  {
-    id: 485,
-    title: 'Form Limiter',
-    description:
-      'Cap the questionnaire at a number of responses, an open window, or a per-respondent rule (one submission per email or per IP). Useful for sample-size targets, time-bounded studies, and exclusive-access campaigns.',
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 698,
-      imageAlt: "formester's form limiter ui",
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2020,
-        name: 'a screenshot of setting form submission start date in formester.svg',
-        alternativeText: 'a screenshot of setting form submission start date in formester',
-        caption: 'a screenshot of setting form submission start date in formester',
-        width: 682,
-        height: 522,
-        formats: null,
-        hash: 'Component_926_c9c3c80b09',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 162.77,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_926_c9c3c80b09.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-06T11:00:40.348Z',
-        updatedAt: '2024-09-06T11:01:42.939Z',
-      },
-    },
-  },
-  {
-    id: 486,
-    title: 'QR Code Generation',
-    description:
-      'Generate a per-questionnaire QR code in your own brand colors. Download as JPEG, SVG, or PNG. Useful for events, classrooms, retail intercepts, healthcare intake stations, and any setting where a phone is the easiest way to start.',
-    description_markdown:
-      'Make your questionnaire more accessible by generating a unique QR code. This feature allows respondents to access your questionnaire quickly by simply scanning the code with their mobile device.',
-    icon: null,
-    cardImage: {
-      id: 699,
-      imageAlt: "formester's qr code generator ui",
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2013,
-        name: 'a screenshot of sharing a custom qr code in formester.svg',
-        alternativeText: 'a screenshot of sharing a custom qr code in formester',
-        caption: 'a screenshot of sharing a custom qr code in formester',
-        width: 682,
-        height: 521,
-        formats: null,
-        hash: 'Component_925_3_35ae251d81',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 110.6,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_925_3_35ae251d81.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-06T10:56:21.303Z',
-        updatedAt: '2024-09-06T10:58:02.629Z',
-      },
-    },
-  },
+    id: 9203,
+    title: 'Act on each answer',
+    description: 'Get an email when someone submits, post answers to Slack, or start a workflow. Zapier and webhooks connect Formester to thousands of other apps.',
+    description_markdown: '[Get an email when someone submits](/features/email-notification-for-form-submission/), post answers to Slack, or [start a workflow](/features/workflows/). [Zapier](/integrations/zapier/) and webhooks connect Formester to thousands of other apps.',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/payment_processing_3f1b353410.svg', imageAlt: 'automation icon' },
+  }
 ]
 const c14_description =
-  'Forty-plus questionnaire templates across research, HR, customer feedback, and academic use. Every one ships with question logic, scoring, and a sensible default field order. You change the words; the structure works.'
+  'Start from one of more than 70 free survey and questionnaire templates, then change the questions to fit.'
 const c14_title = [
   {
     id: 325,
-    text: 'Questionnaire Templates with the Structure already Built',
+    text: 'Free Questionnaire Templates',
     highlight: false,
     color: null,
     bold: null,
@@ -2025,11 +1042,15 @@ const c14_button = {
   type: 'Primary',
   showArrow: null,
 }
-const c14_specificTemplate = []
+const c14_specificTemplate = [
+  { id: 9301, text: 'market-research-survey-701' },
+  { id: 9302, text: 'likert-scale-survey-27591' },
+  { id: 9303, text: 'medical-questionnaire-25366' },
+]
 const c16_heading = [
   {
     id: 323,
-    text: 'What customers say after they shipped Questionnaires',
+    text: 'What Formester Customers Say',
     highlight: false,
     color: null,
     bold: null,
@@ -2249,7 +1270,7 @@ const c16_testimonials = [
 const c17_ctaValue = {
   id: 100,
   description:
-    'Free plan: unlimited questionnaires and responses, AI generator, all field types, drop-off analytics. No credit card required to start',
+    'The free plan has unlimited questionnaires and responses, every question type and the AI builder. No credit card needed.',
   type: 'Questionnaire CTA',
   createdAt: '2026-04-28T10:47:37.393Z',
   updatedAt: '2026-05-07T18:23:42.339Z',
@@ -2258,7 +1279,7 @@ const c17_ctaValue = {
   title: [
     {
       id: 3863,
-      text: 'Build a Questionnaire that Respondents Actually Finish',
+      text: 'Make Your Free Questionnaire',
       highlight: false,
       color: '#475467',
       bold: false,
@@ -2268,14 +1289,14 @@ const c17_ctaValue = {
     {
       id: 1222,
       link: 'https://app.formester.com/users/sign_up',
-      text: 'Get Started For Free Today!',
+      text: 'Start for free',
       type: 'Primary',
       showArrow: null,
     },
     {
       id: 1223,
       link: 'https://formester.com/templates/categories/survey-forms/',
-      text: 'See all questionnaire templates → ',
+      text: 'See questionnaire templates',
       type: 'Secondary',
       showArrow: null,
     },
@@ -2293,95 +1314,60 @@ const c19_title = [
 ]
 const c19_faqList = [
   {
-    id: 193,
-    header: 'What is a questionnaire maker?',
-    body: 'A questionnaire maker is a tool that helps you create and share questionnaires online. It lets you add questions, customize the design, and collect responses in one place without technical skills.',
+    id: 9401,
+    header: "How can I create my own questionnaire for free?",
+    body: "Type what you want to ask in the box at the top of this page, or add a PDF or image of questions you already have. The AI builds a draft you can edit, or you can start from a template. Formester's free plan has unlimited questionnaires and responses, and you don't need a credit card. When it's ready, share it as a link, a QR code or an embed.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 188,
-    header: 'Is Formester free to use?',
-    body: 'Yes. The free plan includes unlimited questionnaires, unlimited responses, all field types, the AI questionnaire generator, drop-off analytics, payment collection, and templates. Conditional logic and PDF export start at the Personal plan ($13/month). Branded URLs and team seats start at Business ($49/month). No credit card to start.',
+    id: 9403,
+    header: "Can AI create a questionnaire?",
+    body: "Yes. Describe the topic and who will answer, and the AI writes the questions and picks a type for each one. You can also upload a PDF or a photo of a paper questionnaire, and the AI turns it into an online one. Read the draft and edit it before you share it.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 191,
-    header: 'How do I create an online questionnaire?',
-    body: 'Three ways: pick a template from the questionnaire category, paste a brief and let the AI generator build the structure, or upload a PDF (study protocol, training deck, course outline) for the AI to ground questions in your source. Edit, apply branding, set skip logic, and ship by link, QR, or embed.',
+    id: 9404,
+    header: "Can ChatGPT create a survey?",
+    body: "ChatGPT can write survey questions as text, but it can't put them online or collect answers. Paste those questions into Formester's AI box and it turns them into a questionnaire people can fill in.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 190,
-    header: 'How does the AI questionnaire generator work?',
-    body: 'You describe the questionnaire ("post-event satisfaction for a B2B conference, 12 questions, mostly Likert"), upload a PDF for grounding, or paste a list of questions for the AI to format and score. The AI returns a full draft with field types, skip logic, and scoring already wired up. You edit before publishing. Per our DPA, your prompts and uploads are not used to train the AI or to advertise to you.',
+    id: 9405,
+    header: "What app can I use to create a questionnaire?",
+    body: "You can use Formester in your web browser, so there's nothing to install. People can answer on any phone or computer. Other online form builders work too, such as Google Forms or Typeform.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 189,
-    header: 'What question types can I use? ',
-    body: 'Single choice, multiple choice, dropdown, rating, Likert scale, matrix, picture choice, short answer, paragraph, file upload, and signature. The AI generator auto-creates single, multiple, dropdown, and true/false out of the box. You add the rest manually after the AI builds the structure.',
+    id: 9406,
+    header: "Does Formester have skip logic?",
+    body: "Yes, on the Personal plan and up. Logic shows or skips questions based on earlier answers, so people only see what applies to them.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 192,
-    header: 'What is question branching?',
-    body: 'Question branching shows different questions based on a person’s previous answer. This keeps questionnaires relevant and helps you collect more accurate responses.',
+    id: 9407,
+    header: "What is the difference between a questionnaire and a survey?",
+    body: "A questionnaire is the list of questions. A survey is the whole study that uses it: who you ask, how many people, and what the answers show. A medical history form is a questionnaire, and a study that gives it to 400 patients is a survey.",
     body_markdown: null,
     list: [],
   },
   {
-    id: 1505,
-    header: 'Can I collect responses if someone doesn’t finish the questionnaire?',
-    body: 'Yes. Partial submission recovery allows you to capture responses even if a user leaves before completing the questionnaire.',
+    id: 9408,
+    header: "Is my data used to train AI?",
+    body: "No. Our Data Processing Addendum says we don't use your questions or answers to train AI models, run ads or do marketing.",
     body_markdown: null,
     list: [],
-  },
-  {
-    id: 1506,
-    header: 'How can I share my questionnaire with others?',
-    body: 'You can share your questionnaire using a direct link, email, QR code, or by embedding it on your website. This makes it easy for anyone to respond from any device.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 1721,
-    header: 'What is the difference between a questionnaire and a survey?',
-    body: 'A questionnaire is the instrument: a structured set of written questions designed to collect specific information. A survey is the entire research process that uses the questionnaire, including sampling, distribution, and analysis. A medical history form is a questionnaire; a study using it across 400 patients is a survey. Formester helps you build the questionnaire and run the survey end to end.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 1722,
-    header: 'How long should a questionnaire be? ',
-    body: "For most use cases, 10-15 questions and under 10 minutes. The Drag'nSurvey study shows completion rates above 80 percent for surveys under 10 minutes vs about 20 percent for long surveys. If you need more depth, split into a screener (under 5 questions) and a follow-up sent only to qualified respondents.",
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 1723,
-    header: 'Is my respondent data used to train AI or sold to advertisers? ',
-    body: 'No. Per the Formester DPA, customer data is not used for analytics, advertising, marketing, or product training. Encryption in transit (TLS) and at rest. Annual third-party penetration testing. Compliant with GDPR,; the security page lists current compliance status.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 1724,
-    header: 'Can I run an academic research questionnaire on Formester? ',
-    body: 'Yes. The free plan supports unlimited responses and includes anonymous submissions, partial submission recovery, all field types, and CSV export for SPSS or R. The AI generator can draft questions from a study protocol PDF.',
-    body_markdown: null,
-    list: [],
-  },
+  }
 ]
 
 useLocalizedHead()
 
 useHead({
-  title: 'Free Online Questionnaire Maker and Survey Creator',
+  title: 'Free Online Questionnaire Maker with AI | Formester',
   link: [
     {
       hid: 'canonical',
@@ -2398,12 +1384,12 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'Build free online questionnaires in 30 seconds. Generate questions with AI, add skip logic and branding, share by link or QR, and analyze responses in real time.',
+        'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Free Online Questionnaire Maker and Survey Creator',
+      content: 'Free Online Questionnaire Maker with AI | Formester',
     },
     {
       hid: 'og:type',
@@ -2413,18 +1399,18 @@ useHead({
     {
       hid: 'og:url',
       property: 'og:url',
-      content: 'https://formester.com/questionnaire-maker​​/',
+      content: 'https://formester.com/questionnaire-maker/',
     },
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'Free Online Questionnaire Maker and Survey Creator',
+      content: 'Free Online Questionnaire Maker with AI | Formester',
     },
     {
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Build free online questionnaires in 30 seconds. Generate questions with AI, add skip logic and branding, share by link or QR, and analyze responses in real time.',
+        'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
     },
     {
       hid: 'og:image',
@@ -2439,7 +1425,7 @@ useHead({
     {
       hid: 'twitter:url',
       name: 'twitter:url',
-      content: 'https://formester.com/questionnaire-maker​​/',
+      content: 'https://formester.com/questionnaire-maker/',
     },
     {
       name: 'twitter:site',
@@ -2448,13 +1434,13 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Free Online Questionnaire Maker and Survey Creator',
+      content: 'Free Online Questionnaire Maker with AI | Formester',
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Build free online questionnaires in 30 seconds. Generate questions with AI, add skip logic and branding, share by link or QR, and analyze responses in real time.',
+        'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
     },
     {
       hid: 'twitter:image',
@@ -2486,14 +1472,14 @@ useHead({
       hid: 'keywords',
       name: 'keywords',
       content: [
-        'questionnaire maker​',
-        'team building questionnaire​',
-        'how make questionnaire​',
+        'questionnaire maker',
+        'team building questionnaire',
+        'how make questionnaire',
         'Online questionnaire ',
-        'free questionnaire builder​',
-        'how to make likert scale questionnaire​',
-        'ai questionnaire​',
-        'online questionnaire maker​',
+        'free questionnaire builder',
+        'how to make likert scale questionnaire',
+        'ai questionnaire',
+        'online questionnaire maker',
         'free online questionnaire',
       ],
     },
@@ -2539,9 +1525,9 @@ useJsonld([
       {
         '@id': 'https://formester.com/questionnaire-maker/#webpage',
         url: 'https://formester.com/questionnaire-maker/',
-        name: 'Free Online Questionnaire Maker and Survey Creator',
+        name: 'Free Online Questionnaire Maker with AI | Formester',
         '@type': 'WebPage',
-        headline: 'Free Online Questionnaire Built for Actionable Insights',
+        headline: 'Free Online Questionnaire Maker',
         isPartOf: {
           '@id': 'https://formester.com/#organization',
         },
@@ -2550,8 +1536,8 @@ useJsonld([
         },
         inLanguage: 'en-US',
         description:
-          'Create and share professional questionnaires online with Formester. Use templates, AI question generation, logic branching, and analytics to collect better responses.',
-        dateModified: '2026-05-09',
+          'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
+        dateModified: '2026-12-15',
         datePublished: '2024-06-07',
       },
       {
@@ -2619,7 +1605,7 @@ useJsonld([
           '@id': 'https://formester.com/#organization',
         },
         description:
-          'Online questionnaire maker with templates, AI question generation, conditional logic, and built-in analytics. Free plan covers unlimited questionnaires and unlimited responses with all field types.',
+          'Online questionnaire maker with AI, templates and response reports. The free plan has unlimited questionnaires, unlimited responses and every question type. Logic starts on the Personal plan.',
         aggregateRating: {
           '@type': 'AggregateRating',
           bestRating: '5',
@@ -2633,104 +1619,11 @@ useJsonld([
       {
         '@id': 'https://formester.com/questionnaire-maker/#faq',
         '@type': 'FAQPage',
-        mainEntity: [
-          {
-            name: 'What is a questionnaire maker?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'A questionnaire maker is a tool that helps you create and share questionnaires online. It lets you add questions, customize the design, and collect responses in one place without technical skills.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Is Formester free to use?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. The free plan includes unlimited questionnaires, unlimited responses, all field types, the AI questionnaire generator, drop-off analytics, payment collection, and templates. Conditional logic and PDF export start at the Personal plan ($13/month). Branded URLs and team seats start at Business ($49/month). No credit card to start.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How do I create an online questionnaire?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Three ways: pick a template from the questionnaire category, paste a brief and let the AI generator build the structure, or upload a PDF (study protocol, training deck, course outline) for the AI to ground questions in your source. Edit, apply branding, set skip logic, and ship by link, QR, or embed.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How does the AI questionnaire generator work?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'You describe the questionnaire ("post-event satisfaction for a B2B conference, 12 questions, mostly Likert"), upload a PDF for grounding, or paste a list of questions for the AI to format and score. The AI returns a full draft with field types, skip logic, and scoring already wired up. You edit before publishing. Per our DPA, your prompts and uploads are not used to train the AI or to advertise to you.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What question types can I use?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Single choice, multiple choice, dropdown, rating, Likert scale, matrix, picture choice, short answer, paragraph, file upload, and signature. The AI generator auto-creates single, multiple, dropdown, and true/false out of the box. You add the rest manually after the AI builds the structure.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What is question branching?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Question branching shows different questions based on a person’s previous answer. This keeps questionnaires relevant and helps you collect more accurate responses.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Can I collect responses if someone doesn’t finish the questionnaire?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. Partial submission recovery allows you to capture responses even if a user leaves before completing the questionnaire.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How can I share my questionnaire with others?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'You can share your questionnaire using a direct link, email, QR code, or by embedding it on your website. This makes it easy for anyone to respond from any device.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What is the difference between a questionnaire and a survey?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'A questionnaire is the instrument: a structured set of written questions designed to collect specific information. A survey is the entire research process that uses the questionnaire, including sampling, distribution, and analysis. A medical history form is a questionnaire; a study using it across 400 patients is a survey. Formester helps you build the questionnaire and run the survey end to end.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How long should a questionnaire be?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: "For most use cases, 10-15 questions and under 10 minutes. The Drag'nSurvey study shows completion rates above 80 percent for surveys under 10 minutes vs about 20 percent for long surveys. If you need more depth, split into a screener (under 5 questions) and a follow-up sent only to qualified respondents.",
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Is my respondent data used to train AI or sold to advertisers?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'No. Per the Formester DPA, customer data is not used for analytics, advertising, marketing, or product training. Encryption in transit (TLS) and at rest. Annual third-party penetration testing. Compliant with GDPR,; the security page lists current compliance status.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Can I run an academic research questionnaire on Formester?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. The free plan supports unlimited responses and includes anonymous submissions, partial submission recovery, all field types, and CSV export for SPSS or R. The AI generator can draft questions from a study protocol PDF.',
-              '@type': 'Answer',
-            },
-          },
-        ],
+        mainEntity: c19_faqList.map((faq) => ({
+          name: faq.header,
+          '@type': 'Question',
+          acceptedAnswer: { text: faq.body, '@type': 'Answer' },
+        })),
       },
     ],
     '@context': 'https://schema.org',
@@ -2738,9 +1631,4 @@ useJsonld([
 ])
 </script>
 
-<style scoped>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-</style>
-
-<!-- Shared with the German page (pages/de/fragebogen-erstellen.vue). -->
 <style scoped src="../assets/css/pages/questionnaire-maker.css"></style>

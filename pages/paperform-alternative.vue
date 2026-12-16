@@ -82,6 +82,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import HeroTabShowcase from '@/components/home/HeroTabShowcase/HeroTabShowcase.vue'
@@ -403,7 +404,7 @@ const c1_logos = []
 const c2_title = [
   {
     id: 2660,
-    text: 'Used by 15000+ global users',
+    text: `Used by ${USER_COUNT} global users`,
     highlight: false,
     color: '#475467',
     bold: false,

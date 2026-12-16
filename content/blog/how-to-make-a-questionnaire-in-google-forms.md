@@ -173,7 +173,7 @@ publishedAt: "2026-06-04T14:27:46.055Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/97c25bb247896fd8_formester-ai-survey-rating-one-click.gif" alt="Formester AI generating an event feedback survey with a five-star rating question and a ranking question" loading="lazy"></p>
 
-<p>If writing the questions is the slow part, describe the questionnaire instead of building it. <a href="/questionnaire-maker/">The questionnaire maker</a> takes a sentence, a pasted list of questions or a PDF and writes the form, with the answer types chosen for you and rating scales where they belong. Every question arrives as a suggestion you can edit, and it works on the free plan.</p>
+<p>If writing the questions is the slow part, describe the questionnaire instead of building it. <a href="/questionnaire-maker/">Formester's free questionnaire maker</a> takes a sentence, a pasted list of questions or a PDF and writes the form, with the answer types chosen for you and rating scales where they belong. Every question arrives as a suggestion you can edit, and it works on the free plan.</p>
 
 <p>The results show completion rate and drop-off by page, so you can see where people quit. Google Forms doesn't track either. On the Personal plan, branching works on star and scale ratings as well as choices, and the form can drop the Formester branding.</p>
 
@@ -183,7 +183,7 @@ publishedAt: "2026-06-04T14:27:46.055Z"
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">A questionnaire the AI writes for you</p>
 <p style="margin:0 0 20px 0;font-size:14px;line-height:1.55;color:#f4ebff;font-family:inherit;">Describe who you are asking and what you want to learn. The questions, the answer types and the scales arrive built.</p>
 <a href="https://app.formester.com/users/sign_up" style="display:inline-block;padding:12px 24px;background:#ffffff;color:#6941c6;text-decoration:none;font-weight:700;border-radius:9999px;font-family:inherit;">Try Formester free</a>
-<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever &middot; No credit card &middot; 56,000+ teams</p>
+<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever &middot; No credit card &middot; {{teamCount}} teams</p>
 </div>
 
 <section class="faq">

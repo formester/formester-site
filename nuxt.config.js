@@ -171,6 +171,10 @@ export default defineNuxtConfig({
     '/blog/top-10-jotform-alternatives-or-sme-and-budget-friendly/': {
       redirect: { to: '/blog/best-jotform-alternatives/', statusCode: 301 },
     },
+    // Rewritten under the SERP slug (Dec 2026). Amplify holds the real 301.
+    '/blog/top-5-typeform-alternatives/': {
+      redirect: { to: '/blog/best-typeform-alternatives/', statusCode: 301 },
+    },
     // Duplicate slug of /integrations/hubspot/ (identical page, different URL).
     // The page itself canonicalized there but the URL stayed in the sitemap and
     // served a second copy. Amplify holds the real 301.

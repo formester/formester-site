@@ -52,7 +52,7 @@
                 </div>
                 <div class="fmstr-cmp-gdr-hero__trust">
                   <span class="fmstr-cmp-gdr-hero__trust-dot" aria-hidden="true"></span>
-                  Used by recruiting, legal, and operations teams on 56,000+ Formester forms
+                  Used by recruiting, legal, and operations teams, part of {{ USER_COUNT }} Formester users
                 </div>
               </div>
 
@@ -2340,6 +2340,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c1_title = []

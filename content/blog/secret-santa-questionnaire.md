@@ -144,7 +144,7 @@ publishedAt: "2026-05-13T04:32:37.161Z"
 
 <ol class="steps">
 <li><h4>Open the template</h4><p>Go to the <a href="/templates/secret-santa-questionnaire-17483/">Secret Santa Questionnaire template</a> and click <strong>Use Template</strong>. It comes with 20 questions ready to go. You need a free Formester account.</p></li>
-<li><h4>Edit the questions</h4><p>Delete the ones that don't fit your group, swap in any from the list above, and add your own in the <a href="/features/drag-and-drop-form-builder/">drag-and-drop form builder</a>. Put the budget, exchange date and return-by date in the intro text, and make the name question required so you know whose answers are whose.</p></li>
+<li><h4>Edit the questions</h4><p>Delete the ones that don't fit your group, swap in any from the list above, and add your own in the <a href="/features/drag-and-drop-form-builder/">drag-and-drop form builder</a>. For a different list, describe it to the <a href="/questionnaire-maker/">free questionnaire maker</a> and it writes the questions for you. Put the budget, exchange date and return-by date in the intro text, and make the name question required so you know whose answers are whose.</p></li>
 <li><h4>Share the link</h4><p>Publish the form and paste the link into Slack, Microsoft Teams, WhatsApp or an email. For an office, print a <a href="/features/qr-code-generator/">QR code for the form</a> and pin it near the coffee machine.</p></li>
 <li><h4>Collect the answers</h4><p>Every response shows up on the form's submissions page. Click <strong>Export CSV</strong> to get a spreadsheet, or connect <a href="/integrations/google-sheets/">Google Sheets</a> so each new answer is added as a row.</p></li>
 <li><h4>Send each Santa their answers</h4><p>After the draw, open the submission for each person and send it privately to the Santa who drew them.</p></li>
@@ -175,7 +175,7 @@ publishedAt: "2026-05-13T04:32:37.161Z"
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Send your Secret Santa questionnaire today</p>
 <p style="margin:0 0 20px 0;font-size:14px;line-height:1.55;color:#f4ebff;font-family:inherit;">Start from the free 20-question template, share one link, and see every answer in one place. Export them as a CSV when it's time to draw names.</p>
 <a href="https://app.formester.com/users/sign_up" style="display:inline-block;padding:12px 24px;background:#ffffff;color:#6941c6;text-decoration:none;font-weight:700;border-radius:9999px;font-family:inherit;">Try Formester free</a>
-<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever · No credit card · 56,000+ teams</p>
+<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever · No credit card · {{teamCount}} teams</p>
 </div>
 
 <section class="faq">

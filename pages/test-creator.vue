@@ -1187,7 +1187,8 @@
                 <p class="fmstr-cmp-tc-why-pick__sub">
                   A practice quiz can be loose. A midterm or a certification exam can't. When the score counts, you need
                   a clock, a fair way to score guesses, and a fixed window to take it. Formester gives you all of that in
-                  the same test you just generated.
+                  the same test you just generated. Making a lighter practice quiz instead? Try the
+                  <a href="/ai-quiz-maker/">AI quiz maker</a>.
                 </p>
               </header>
 
@@ -1915,6 +1916,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import AiHero from '@/components/features/AiHero.vue'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqWithCategories from '@/components/features/FaqWithCategories.vue'
@@ -1924,11 +1926,11 @@ import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_description =
-  'Drop a PDF or notes. Type a prompt like "HR compliance test, 15 questions, pulled from the policy attached." In seconds you have a full test with the answer  written.'
+  'Make a test or an exam online. Drop a PDF or notes, or type a prompt like "HR compliance test, 15 questions, pulled from the policy attached." In seconds you have a full test with the answer key written, ready to time, score, and share.'
 const c0_title = [
   {
     id: 4953,
-    text: 'AI Test and Exam Generator That Turns a PDF or Prompt Into ',
+    text: 'Online Test Maker and Exam Creator With AI: Turn a PDF or Prompt Into ',
     highlight: false,
     color: '#000000',
     bold: false,
@@ -1969,7 +1971,7 @@ const c0_footerItems = [
   },
   {
     id: 2680,
-    text: 'Used by 56,000 teachers, trainers, and L&D teams.',
+    text: `Used by ${USER_COUNT} teachers, trainers, and L&D teams.`,
   },
 ]
 const c1_title = []
@@ -2018,7 +2020,7 @@ const c1_logos = [
 const c2_title = [
   {
     id: 4955,
-    text: 'Trusted by 56,000+ businesses, educators, and marketers worldwide.',
+    text: `Trusted by ${USER_COUNT} businesses, educators, and marketers worldwide.`,
     highlight: false,
     color: '#475467',
     bold: false,
@@ -3029,6 +3031,22 @@ const c15_categories = [
         list: [],
       },
       {
+        id: 9002,
+        header: 'Is there a free online exam maker for teachers?',
+        body: 'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, add a timer and sections, and share it as a link. Objective questions are graded automatically, and AI grading suggests scores for written answers.',
+        body_markdown:
+          'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, add a timer and sections, and share it as a link. Objective questions are graded automatically, and [AI grading](/ai-grading-software/) suggests scores for written answers.',
+        list: [],
+      },
+      {
+        id: 9003,
+        header: 'What is the difference between a test maker and a quiz maker?',
+        body: 'A quiz is usually short and low stakes. A test or exam counts toward a grade, so it needs a timer, scoring rules, and a fixed window. Formester does both. For short practice quizzes, see the AI quiz maker.',
+        body_markdown:
+          'A quiz is usually short and low stakes. A test or exam counts toward a grade, so it needs a timer, scoring rules, and a fixed window. Formester does both. For short practice quizzes, see the [AI quiz maker](/ai-quiz-maker/).',
+        list: [],
+      },
+      {
         id: 2531,
         header: 'How does an AI test generator work?',
         body: 'You type a topic such as “basic algebra test” or “employee safety training quiz.” The AI analyzes your input and generates relevant questions with answer choices. You can then edit the questions, adjust difficulty, set scores, and publish the test.\n',
@@ -3202,7 +3220,7 @@ const c15_categories = [
 useLocalizedHead()
 
 useHead({
-  title: 'Free AI Test Generator and Exam Maker: PDF or Prompt to Test',
+  title: 'Online Test Maker & Exam Creator with AI (Free) | Formester',
   link: [
     {
       hid: 'canonical',
@@ -3219,12 +3237,12 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'Free AI test generator and exam maker for teachers, trainers, and L&D. Upload a PDF, paste a prompt, or drop a URL. Get a timed exam with an answer key, auto-grading, and Moodle or Google Forms export.',
+        'Free online test maker and exam creator with AI. Turn a PDF, prompt, or URL into a timed test with an answer key, negative marking, sections, and auto-grading. For teachers and trainers.',
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Free AI Test Generator and Exam Maker: PDF or Prompt to Test',
+      content: 'Online Test Maker & Exam Creator with AI (Free) | Formester',
     },
     {
       hid: 'og:type',
@@ -3239,13 +3257,13 @@ useHead({
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'Free AI Test Generator and Exam Maker: PDF or Prompt to Test',
+      content: 'Online Test Maker & Exam Creator with AI (Free) | Formester',
     },
     {
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Free AI test generator and exam maker for teachers, trainers, and L&D. Upload a PDF, paste a prompt, or drop a URL. Get a timed exam with an answer key, auto-grading, and Moodle or Google Forms export.',
+        'Free online test maker and exam creator with AI. Turn a PDF, prompt, or URL into a timed test with an answer key, negative marking, sections, and auto-grading. For teachers and trainers.',
     },
     {
       hid: 'og:image',
@@ -3269,13 +3287,13 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Free AI Test Generator and Exam Maker: PDF or Prompt to Test',
+      content: 'Online Test Maker & Exam Creator with AI (Free) | Formester',
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Free AI test generator and exam maker for teachers, trainers, and L&D. Upload a PDF, paste a prompt, or drop a URL. Get a timed exam with an answer key, auto-grading, and Moodle or Google Forms export.',
+        'Free online test maker and exam creator with AI. Turn a PDF, prompt, or URL into a timed test with an answer key, negative marking, sections, and auto-grading. For teachers and trainers.',
     },
     {
       hid: 'twitter:image',
@@ -3370,9 +3388,9 @@ useJsonld([
       {
         '@id': 'https://formester.com/test-creator/#webpage',
         url: 'https://formester.com/test-creator/',
-        name: 'Free AI Test Generator and Exam Maker: PDF or Prompt to Test',
+        name: 'Online Test Maker & Exam Creator with AI (Free) | Formester',
         '@type': 'WebPage',
-        headline: 'AI Test and Exam Generator That Turns a PDF or Prompt Into a Scored Test',
+        headline: 'Online Test Maker and Exam Creator With AI: Turn a PDF or Prompt Into a Scored Test',
         isPartOf: {
           '@id': 'https://formester.com/#organization',
         },
@@ -3455,6 +3473,22 @@ useJsonld([
             '@type': 'Question',
             acceptedAnswer: {
               text: 'Yes. Generate the questions from your syllabus, notes, or a PDF, then split the exam into sections with one page each. Set a time limit, add negative marking if you want to discourage guessing, and <a href="https://formester.com/features/form-limiter/">schedule when the exam opens and closes</a>. Formester grades the objective questions on submit, and <a href="https://formester.com/ai-grading-software/">AI grading</a> helps with written answers.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Is there a free online exam maker for teachers?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, add a timer and sections, and share it as a link. Objective questions are graded automatically, and <a href="https://formester.com/ai-grading-software/">AI grading</a> suggests scores for written answers.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'What is the difference between a test maker and a quiz maker?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'A quiz is usually short and low stakes. A test or exam counts toward a grade, so it needs a timer, scoring rules, and a fixed window. Formester does both. For short practice quizzes, see the <a href="https://formester.com/ai-quiz-maker/">AI quiz maker</a>.',
               '@type': 'Answer',
             },
           },

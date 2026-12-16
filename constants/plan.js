@@ -231,7 +231,7 @@ export const comparisonTableFeatures =
         "free": "-",
         "pro": "Yes",
         "business": "Yes",
-        "link": "https://formester.com/features/conditional-logic"
+        "link": "https://formester.com/features/conditional-logic/"
       },
       {
         "name": "Pre-built Themes",

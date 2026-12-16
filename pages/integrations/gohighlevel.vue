@@ -52,7 +52,7 @@
                 </div>
                 <div class="fmstr-cmp-ghl-hero__trust">
                   <span class="fmstr-cmp-ghl-hero__trust-dot" aria-hidden="true"></span>
-                  Used by GHL agencies and operators on 56,000+ Formester forms
+                  Used by GHL agencies and operators, part of {{ USER_COUNT }} Formester users
                 </div>
               </div>
 
@@ -2074,6 +2074,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c1_title = []

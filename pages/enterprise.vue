@@ -47,6 +47,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT_SHORT } from '@/constants/userCount'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
@@ -107,7 +108,7 @@ const c1_title = [
   },
   {
     id: 5315,
-    text: '56k+',
+    text: USER_COUNT_SHORT,
     highlight: true,
     color: '#475467',
     bold: false,
@@ -549,12 +550,12 @@ useHead({
       hid: 'keywords',
       name: 'keywords',
       content: [
-        'enterprise form builder​',
-        'best online form builder for enterprise​',
-        'enterprise generative ai tools​',
-        'enterprise tools​',
-        'enterprise data collection​',
-        'enterprise survey software​',
+        'enterprise form builder',
+        'best online form builder for enterprise',
+        'enterprise generative ai tools',
+        'enterprise tools',
+        'enterprise data collection',
+        'enterprise survey software',
       ],
     },
   ],

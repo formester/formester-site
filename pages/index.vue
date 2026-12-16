@@ -16,7 +16,7 @@
 
     <TrustSeals
       label="Trusted by leading companies"
-      heading="56,000+ businesses build with Formester"
+      :heading="`${USER_COUNT} businesses build with Formester`"
       description="Teams use Formester to collect data, create documents, and automate the work that follows."
       showTrustBadges
       compact
@@ -50,7 +50,7 @@
       badge="Get started in a minute"
       heading="Ship your next form before your coffee gets cold."
       description="Unlimited forms and responses on every plan, with human support when you need it."
-      trustText="56,000+ businesses · Unlimited responses · Live support"
+      :trustText="`${USER_COUNT} businesses · Unlimited responses · Live support`"
       :buttons="c8_buttons"
       class="page-component-item"
     />
@@ -64,6 +64,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import CardCarousel from '@/components/v2/CardCarousel.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'

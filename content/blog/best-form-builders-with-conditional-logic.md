@@ -220,7 +220,7 @@ publishedAt: "2023-04-29T08:48:16.443Z"
 
 <h2 id="google-microsoft">What about Google Forms and Microsoft Forms?</h2>
 
-<p>Both are free and both can branch, but neither has a full rule builder. Google Forms can send people to a different section based on their answer, or submit the form, and only from multiple choice and dropdown questions. It has no way to show or hide a single question, combine conditions or calculate a total. Our guide to <a href="/blog/how-to-add-conditional-questions-in-google-forms/">adding conditional questions in Google Forms</a> walks through section branching.</p>
+<p>Both are free and both can branch, but neither has a full rule builder. Google Forms can send people to a different section based on their answer, or submit the form, and only from multiple choice and dropdown questions. It has no way to show or hide a single question, combine conditions or calculate a total. Our guide to <a href="/blog/how-to-add-conditional-questions-in-google-forms/">adding conditional questions in Google Forms</a> walks through section branching. Google Forms also can't send a notification to a different person based on an answer. Our guide to <a href="/blog/google-forms-email-notifications/">Google Forms email notifications</a> covers the add-on and Apps Script workarounds.</p>
 
 <p>Microsoft Forms lets you pick, for each answer, which later question comes next or whether the form ends. Branching only moves forward. Free personal accounts get up to 200 responses per form. Both tools are fine for a quick internal survey, and both stop being enough once you need required-if rules, totals or conditional emails.</p>
 
@@ -246,7 +246,7 @@ publishedAt: "2023-04-29T08:48:16.443Z"
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Build forms that change with every answer</p>
 <p style="margin:0 0 20px 0;font-size:14px;line-height:1.55;color:#f4ebff;font-family:inherit;">Show, hide, skip, require and total with AND/OR rule groups, or describe the logic and review the rules AI drafts for you.</p>
 <a href="https://app.formester.com/users/sign_up" style="display:inline-block;padding:12px 24px;background:#ffffff;color:#6941c6;text-decoration:none;font-weight:700;border-radius:9999px;font-family:inherit;">Try Formester free</a>
-<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever · No credit card · 56,000+ teams</p>
+<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever · No credit card · {{teamCount}} teams</p>
 </div>
 
 <section class="faq">

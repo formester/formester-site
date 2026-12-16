@@ -66,6 +66,8 @@ publishedAt: "2026-08-20T05:14:54.996Z"
 
 <p>Question types cover the usual range, conditional logic arrives on the Personal plan, and quiz auto-scoring is included, which suits assessments and knowledge checks.</p>
 
+<p>To skip the blank page, describe your questionnaire or upload a PDF of it, and the <a href="/questionnaire-maker/">free questionnaire maker</a> builds a first draft you can edit.</p>
+
 <p>Pricing stays flat as volume grows. Personal is $13 a month, Business is $49 with 25 seats and a custom domain, and neither adds a response allowance because there is not one.</p>
 
 <div class="table-wrap">
@@ -619,7 +621,7 @@ color: var(--p-fg-3);
 </ul>
 <a href="https://app.formester.com/users/sign_up" class="fmstr-cmp-qns-exit__cta">Try Formester free</a>
 <button type="button" class="fmstr-cmp-qns-exit__dismiss" data-fmstr-exit-close>Keep reading the comparison</button>
-<p class="fmstr-cmp-qns-exit__meta">Free forever plan &middot; No credit card &middot; 56,000+ teams</p>
+<p class="fmstr-cmp-qns-exit__meta">Free forever plan &middot; No credit card &middot; {{teamCount}} teams</p>
 </div>
 </div>
 <script>

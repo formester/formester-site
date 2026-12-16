@@ -1237,6 +1237,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import AiHero from '@/components/features/AiHero.vue'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
@@ -1293,7 +1294,7 @@ const c0_footerItems = [
   },
   {
     id: 2653,
-    text: '56,000+ Active Users',
+    text: `${USER_COUNT} Active Users`,
   },
   {
     id: 2654,
@@ -1307,7 +1308,7 @@ const c2_description =
 const c2_title = [
   {
     id: 4928,
-    text: 'Trusted by 56,000+ Teachers, HR, Marketers, and Trainers',
+    text: `Trusted by ${USER_COUNT} Teachers, HR, Marketers, and Trainers`,
     highlight: false,
     color: '#475467',
     bold: false,
@@ -2189,7 +2190,7 @@ useHead({
     {
       hid: 'og:url',
       property: 'og:url',
-      content: 'https://formester.com/ai-quiz-maker​​/',
+      content: 'https://formester.com/ai-quiz-maker/',
     },
     {
       hid: 'og:title',
@@ -2215,7 +2216,7 @@ useHead({
     {
       hid: 'twitter:url',
       name: 'twitter:url',
-      content: 'https://formester.com/ai-quiz-maker​​/',
+      content: 'https://formester.com/ai-quiz-maker/',
     },
     {
       name: 'twitter:site',

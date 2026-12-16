@@ -148,7 +148,7 @@ publishedAt: "2026-12-12T00:00:00.000Z"
 <div class="rank" id="typeform">
 <h3>4. Typeform</h3>
 <p class="note">Best for: conversational forms that show one question per screen.</p>
-<p>Typeform is known for its one-question-at-a-time design, which makes surveys and lead forms feel more like a chat. It's one of the most common Jotform competitors, but its plans have tight response limits. For other options in this style, read our <a href="/blog/top-5-typeform-alternatives/">Typeform alternatives</a> roundup.</p>
+<p>Typeform is known for its one-question-at-a-time design, which makes surveys and lead forms feel more like a chat. It's one of the most common Jotform competitors, but its plans have tight response limits. For other options in this style, read our <a href="/blog/best-typeform-alternatives/">Typeform alternatives</a> roundup.</p>
 <h4>Where it beats Jotform</h4>
 <ul>
 <li>A polished one-question-per-screen layout for respondents.</li>
@@ -343,7 +343,7 @@ publishedAt: "2026-12-12T00:00:00.000Z"
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Bring your Jotform forms to Formester</p>
 <p style="margin:0 0 20px 0;font-size:14px;line-height:1.55;color:#f4ebff;font-family:inherit;">Import your Jotform forms, then collect unlimited responses and payments on the free plan. Add approvals and up to 25 teammates when you're ready.</p>
 <a href="https://app.formester.com/users/sign_up" style="display:inline-block;padding:12px 24px;background:#ffffff;color:#6941c6;text-decoration:none;font-weight:700;border-radius:9999px;font-family:inherit;">Try Formester free</a>
-<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever · No credit card · 56,000+ teams</p>
+<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever · No credit card · {{teamCount}} teams</p>
 </div>
 
 <section class="faq">

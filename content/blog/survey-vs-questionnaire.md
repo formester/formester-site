@@ -37,7 +37,7 @@ A questionnaire is just a set of questions you give people to gather information
 * **Qualitative data** (like opinions or written responses)
 
 Businesses use questionnaires to learn more about their audience, their behaviors, and their preferences(i.e Market Research). 
-It’s a handy tool when you need to know specific details like age, gender, or how people feel about something. Nowadays you can even use an **[AI questionnaire maker](/questionnaire-maker/)** to quickly create a complete and fillable questionnaire with a simple prompt.  
+It’s a handy tool when you need to know specific details like age, gender, or how people feel about something. You can also use a [free questionnaire maker](/questionnaire-maker/) to build a complete, fillable questionnaire from a short prompt.  
 
 ### Types of Questionnaires
 

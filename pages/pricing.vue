@@ -138,7 +138,7 @@ const meta = computed(() => {
     type: 'website',
     url: 'https://formester.com/pricing/',
     title: 'Pricing that feels just right',
-    description: 'Select the perfect plan for your needs, and start building beautiful forms!',
+    description: 'Formester pricing: a free plan with unlimited forms and responses, then Personal from $12/mo and Business from $45/mo billed yearly. Compare plans and limits.',
     mainImage: 'https://formester.com/formester-logo-meta-image.png',
     mainImageAlt: 'Formester Logo',
   }

@@ -65,6 +65,7 @@
 </template>
 
 <script setup>
+import { TEAM_COUNT } from '@/constants/userCount'
 import HeroV2 from '@/components/v2/HeroV2.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 import StatsSection from '@/components/v2/StatsSection.vue'
@@ -766,7 +767,7 @@ const cta = {
     { id: 1, text: 'Start free', link: 'https://app.formester.com/users/sign_up', type: 'Primary', showArrow: true },
     { id: 2, text: 'Talk to sales', link: 'https://calendar.app.google/So3CCei31oYjhoM47', type: 'Secondary' },
   ],
-  trustText: '56,000+ teams · Free forever · Live support',
+  trustText: `${TEAM_COUNT} teams · Free forever · Live support`,
 }
 
 useHead(() => ({

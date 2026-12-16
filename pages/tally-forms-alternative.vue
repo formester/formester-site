@@ -63,6 +63,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import HeroTabShowcase from '@/components/home/HeroTabShowcase/HeroTabShowcase.vue'
@@ -592,7 +593,7 @@ const c1_logos = []
 const c2_title = [
   {
     id: 2477,
-    text: 'Join 15,000+ happy users',
+    text: `Join ${USER_COUNT} happy users`,
     highlight: false,
     color: '#475467',
     bold: false,
@@ -1256,7 +1257,7 @@ const c11_title = [
   },
   {
     id: 1600,
-    text: ' 15000+ ',
+    text: ` ${USER_COUNT} `,
     highlight: true,
     color: '#475467',
     bold: false,

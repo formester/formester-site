@@ -158,8 +158,11 @@ const cardImg = (item) => getStrapiImage(item.cardImage)
   line-height: 1.6;
 }
 .card-description :deep(a) {
-  color: var(--violet-600);
-  font-weight: var(--fw-semibold);
+  color: inherit;
+}
+
+.card-description :deep(a:hover) {
+  color: var(--violet-500);
 }
 
 .fs-media {
