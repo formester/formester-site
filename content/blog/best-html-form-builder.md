@@ -1,30 +1,30 @@
 ---
 slug: "best-html-form-builder"
-title: "8 Best HTML Form Builders and Form Endpoints in 2026: Compared"
-description: "8 top HTML form builders and form endpoints for developers: Formester, Formspree, Netlify Forms, Basin, Getform, Jotform, Gravity Forms, Google Forms. Pure endpoints vs hosted builders compared with pricing and spam protection."
-metaTitle: "8 Best HTML Form Builders + Endpoints 2026 | Formester"
-metaDescription: "The 8 best HTML form builders and form endpoints in 2026 for developers. Pricing, spam protection, integrations, and which fits your stack."
+title: "9 Best HTML Form Builders and Form Endpoints in 2026: Compared"
+description: "9 top HTML form builders and form endpoints for developers: Formester, Formspree, Netlify Forms, Basin, Forminit, Formgrid, Jotform, Gravity Forms, Google Forms. Pure endpoints vs hosted builders compared with pricing and spam protection."
+metaTitle: "9 Best HTML Form Builders + Endpoints 2026 | Formester"
+metaDescription: "The 9 best HTML form builders and form endpoints in 2026 for developers. Pricing, spam protection, integrations, and which fits your stack."
 keywords: "best html form builder, html form builder, form endpoint service, static site form backend, best form backend"
 author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
-coverImgAlt: "8 best HTML form builders and endpoints compared for 2026"
+coverImgAlt: "9 best HTML form builders and endpoints compared for 2026"
 featured: false
 category: "formester-picks"
 subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_html_form_builder_559fb99bc4.png","width":2400,"height":1350}
 metaImage: []
-jsonld: [{"@context":"https://schema.org","@id":"https://formester.com/#organization","url":"https://formester.com/","logo":{"url":"https://formester.com/logo.png","@type":"ImageObject"},"name":"Formester","@type":"Organization"},{"@context":"https://schema.org","@id":"https://formester.com/blog/best-html-form-builder/#webpage","url":"https://formester.com/blog/best-html-form-builder/","name":"8 Best HTML Form Builders and Form Endpoints in 2026: Compared","@type":"WebPage","headline":"8 Best HTML Form Builders and Form Endpoints in 2026: Compared","isPartOf":{"@id":"https://formester.com/#organization"},"breadcrumb":{"@id":"https://formester.com/blog/best-html-form-builder/#breadcrumb"},"inLanguage":"en-US","dateModified":"2026-07-15","datePublished":"2026-07-15"},{"@context":"https://schema.org","@id":"https://formester.com/blog/best-html-form-builder/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"item":"https://formester.com/","name":"Home","@type":"ListItem","position":1},{"item":"https://formester.com/blog/","name":"Blog","@type":"ListItem","position":2},{"item":"https://formester.com/blog/best-html-form-builder/","name":"8 Best HTML Form Builders and Form Endpoints in 2026: Compared","@type":"ListItem","position":3}]},{"@context":"https://schema.org","@id":"https://formester.com/blog/best-html-form-builder/#article","@type":"Article","image":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_html_form_builder_559fb99bc4.png","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"headline":"8 Best HTML Form Builders and Form Endpoints in 2026: Compared","publisher":{"@id":"https://formester.com/#organization"},"description":"The 8 best HTML form builders and form endpoints in 2026 for developers. Pricing, spam protection, integrations, and which fits your stack.","dateModified":"2026-07-15","datePublished":"2026-07-15","mainEntityOfPage":{"@id":"https://formester.com/blog/best-html-form-builder/#webpage"}},{"@context":"https://schema.org","@id":"https://formester.com/blog/best-html-form-builder/#faq","@type":"FAQPage","mainEntity":[{"name":"What is an HTML form builder?","@type":"Question","acceptedAnswer":{"text":"Two categories: (1) hosted form builders (Formester, Jotform, Google Forms) that let you build a form visually and embed via snippet, and (2) form endpoints (Formspree, Basin, Getform, Netlify Forms) where you write raw HTML and POST to a URL for backend processing.","@type":"Answer"}},{"name":"What is the best free HTML form builder?","@type":"Question","acceptedAnswer":{"text":"Formester (hosted, unlimited responses on free) or Basin (endpoint, 500 submissions/month on free). Depends on whether you want to write HTML yourself.","@type":"Answer"}},{"name":"Do I need a server for HTML forms?","@type":"Question","acceptedAnswer":{"text":"No. Both hosted form builders and form endpoints handle the backend for you. Form endpoints like Formspree, Basin, and Getform are designed specifically to eliminate the need for a server.","@type":"Answer"}},{"name":"Can I use HTML forms with Astro, Hugo, or Jekyll?","@type":"Question","acceptedAnswer":{"text":"Yes. All static site generators work with form endpoints. Write your HTML, POST to Formspree / Basin / Getform. Or embed a hosted form via Formester / Jotform / Google Forms.","@type":"Answer"}},{"name":"Which HTML form builder has the best spam protection?","@type":"Question","acceptedAnswer":{"text":"Formester and Basin have honeypot + rate limiting + keyword blocklist on free. Formspree and Getform have honeypot + reCAPTCHA integration. Netlify Forms has spam filter built-in on Netlify hosting.","@type":"Answer"}},{"name":"Can HTML form endpoints handle file uploads?","@type":"Question","acceptedAnswer":{"text":"Yes on Getform (best file storage), Formspree Business, and Basin Pro. Formester and Jotform (as hosted builders) include file upload fields as well.","@type":"Answer"}},{"name":"What's the difference between Formspree and Formester?","@type":"Question","acceptedAnswer":{"text":"Formspree is a pure form endpoint: you write HTML, POST to a URL. Formester is a hosted form builder: you use a visual editor and embed via snippet. Both work on HTML sites; different workflows.","@type":"Answer"}},{"name":"Is Google Forms a proper HTML form builder?","@type":"Question","acceptedAnswer":{"text":"Google Forms is a hosted form builder with an iframe embed. Not a pure HTML form builder (you can't customize the HTML), but the iframe drops onto any HTML site.","@type":"Answer"}},{"name":"Do any of these support GDPR compliance?","@type":"Question","acceptedAnswer":{"text":"Yes on all of them. Formester, Jotform, Formspree, Netlify Forms, Basin, Getform, Google Forms all offer GDPR-compliant data handling. Formester adds UK GDPR and CCPA baseline. ---","@type":"Answer"}}]},{"@context":"https://schema.org","@id":"https://formester.com/#software","url":"https://formester.com/","name":"Formester","@type":"SoftwareApplication","publisher":{"@id":"https://formester.com/#organization"},"aggregateRating":{"@type":"AggregateRating","bestRating":"5","ratingCount":"11","ratingValue":"4.7","worstRating":"1"},"operatingSystem":"Web","applicationCategory":"BusinessApplication"}]
+jsonld: [{"@context":"https://schema.org","@id":"https://formester.com/#organization","url":"https://formester.com/","logo":{"url":"https://formester.com/logo.png","@type":"ImageObject"},"name":"Formester","@type":"Organization"},{"@context":"https://schema.org","@id":"https://formester.com/blog/best-html-form-builder/#webpage","url":"https://formester.com/blog/best-html-form-builder/","name":"9 Best HTML Form Builders and Form Endpoints in 2026: Compared","@type":"WebPage","headline":"9 Best HTML Form Builders and Form Endpoints in 2026: Compared","isPartOf":{"@id":"https://formester.com/#organization"},"breadcrumb":{"@id":"https://formester.com/blog/best-html-form-builder/#breadcrumb"},"inLanguage":"en-US","dateModified":"2026-12-16","datePublished":"2026-07-15"},{"@context":"https://schema.org","@id":"https://formester.com/blog/best-html-form-builder/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"item":"https://formester.com/","name":"Home","@type":"ListItem","position":1},{"item":"https://formester.com/blog/","name":"Blog","@type":"ListItem","position":2},{"item":"https://formester.com/blog/best-html-form-builder/","name":"9 Best HTML Form Builders and Form Endpoints in 2026: Compared","@type":"ListItem","position":3}]},{"@context":"https://schema.org","@id":"https://formester.com/blog/best-html-form-builder/#article","@type":"Article","image":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_html_form_builder_559fb99bc4.png","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"headline":"9 Best HTML Form Builders and Form Endpoints in 2026: Compared","publisher":{"@id":"https://formester.com/#organization"},"description":"The 9 best HTML form builders and form endpoints in 2026 for developers. Pricing, spam protection, integrations, and which fits your stack.","dateModified":"2026-12-16","datePublished":"2026-07-15","mainEntityOfPage":{"@id":"https://formester.com/blog/best-html-form-builder/#webpage"}},{"@context":"https://schema.org","@id":"https://formester.com/blog/best-html-form-builder/#faq","@type":"FAQPage","mainEntity":[{"name":"What is an HTML form builder?","@type":"Question","acceptedAnswer":{"text":"An HTML form builder is a tool that gives your HTML page a working form without you building the backend that receives the submissions. They come in two shapes: hosted builders (Formester, Jotform, Google Forms), where you design the form visually and embed it with a snippet, and form endpoints (Formspree, Basin, Forminit, Formgrid, Netlify Forms), where you write the markup yourself and point the form's action attribute at a URL that stores what comes in.","@type":"Answer"}},{"name":"What is the best free HTML form builder?","@type":"Question","acceptedAnswer":{"text":"The best free HTML form builder depends on which camp you're in. Hosted: Formester, with unlimited forms and responses on its free plan. Endpoint: Forminit's 250 free submissions a month is the largest allowance, and Netlify Forms is free and unlimited if your site already runs on Netlify's current plans. Formspree and Basin both cap free use at 50 submissions a month.","@type":"Answer"}},{"name":"Do I need a server for HTML forms?","@type":"Question","acceptedAnswer":{"text":"No, you don't need a server for HTML forms if you use any tool in this list. Endpoints exist precisely to replace the server: your HTML posts to their URL and they handle storage and notifications. Hosted builders skip the question entirely by hosting the form for you.","@type":"Answer"}},{"name":"Can I use HTML forms with Astro, Hugo, or Jekyll?","@type":"Question","acceptedAnswer":{"text":"Yes, you can use HTML forms with Astro, Hugo, or Jekyll. A static site can POST to Formspree, Basin, Forminit, or Formgrid like any other HTML page, or embed a hosted form from Formester, Jotform, or Google Forms with a snippet.","@type":"Answer"}},{"name":"Which HTML form builder has the best spam protection?","@type":"Question","acceptedAnswer":{"text":"The best spam protection among these tools comes from layering. Formester and Basin ship honeypots with rate limiting and keyword blocklists on their free tiers; Formgrid adds Turnstile and hCaptcha to honeypots and rate limiting on every plan; Forminit supports honeypots plus Turnstile, reCAPTCHA v3, and hCaptcha on every plan; Formspree pairs honeypots with reCAPTCHA integration; Netlify Forms filters spam within its own hosting.","@type":"Answer"}},{"name":"Can HTML form endpoints handle file uploads?","@type":"Question","acceptedAnswer":{"text":"Yes, HTML form endpoints can handle file uploads, and Forminit is the strongest fit because it meters storage alongside submissions: 100 MB on Free, 1 GB on Pro, and 10 GB on Business. Basin supports uploads on paid plans, Formgrid on Premium and above, and Formspree on its upper tiers. The hosted builders, Formester and Jotform, include file-upload fields as standard.","@type":"Answer"}},{"name":"What's the difference between Formspree and Formester?","@type":"Question","acceptedAnswer":{"text":"The difference between Formspree and Formester is who writes the HTML. With Formspree, you write the markup and POST it to their URL. With Formester, you design the form in a visual editor and embed the result with a snippet. Both end with a working form on an HTML site; they start from opposite ends.","@type":"Answer"}},{"name":"Is Google Forms a proper HTML form builder?","@type":"Question","acceptedAnswer":{"text":"Google Forms is not a proper HTML form builder in the strict sense, because you never touch the markup; it embeds as an iframe you can't customize. It earns its place on this list because that iframe drops onto any HTML page and costs nothing.","@type":"Answer"}},{"name":"Do any of these support GDPR compliance?","@type":"Question","acceptedAnswer":{"text":"Yes, all of these tools support GDPR-compliant data handling. Formester additionally states UK GDPR and CCPA compliance as its baseline.","@type":"Answer"}}]},{"@context":"https://schema.org","@id":"https://formester.com/#software","url":"https://formester.com/","name":"Formester","@type":"SoftwareApplication","publisher":{"@id":"https://formester.com/#organization"},"aggregateRating":{"@type":"AggregateRating","bestRating":"5","ratingCount":"11","ratingValue":"4.7","worstRating":"1"},"operatingSystem":"Web","applicationCategory":"BusinessApplication"}]
 createdAt: "2026-07-15T02:31:45.944Z"
-updatedAt: "2026-12-13T00:00:00.000Z"
+updatedAt: "2026-12-16T00:00:00.000Z"
 publishedAt: "2026-08-20T05:14:15.957Z"
 ---
-![8 best HTML form builders and endpoints compared for 2026](https://formester-strapi.s3.ap-south-1.amazonaws.com/best_html_form_builder_559fb99bc4.png)
+![9 best HTML form builders and endpoints compared for 2026](https://formester-strapi.s3.ap-south-1.amazonaws.com/best_html_form_builder_559fb99bc4.png)
 
 <h2>Which HTML form builder should you choose?</h2>
 
 <p>An HTML form builder solves an old problem: your site needs a form, and you'd rather not build and maintain the backend that catches the submissions. The tools that solve it fall into two camps.</p>
 
-<p>Hosted builders (Formester, Jotform, Google Forms) give you a visual editor and an embed snippet. Form endpoints (Formspree, Basin, Getform, Netlify Forms) let you write the HTML yourself and point it at a URL that does the rest.</p>
+<p>Hosted builders (Formester, Jotform, Google Forms) give you a visual editor and an embed snippet. Form endpoints (Formspree, Basin, Forminit, Formgrid, Netlify Forms) let you write the HTML yourself and point it at a URL that does the rest.</p>
 
 <p>Which camp you belong to decides most of this comparison, so settle that first: do you want to write your own markup, or would you rather never see it?</p>
 
@@ -37,14 +37,15 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 <li><strong>Best pure form endpoint for developers:</strong> Formspree, POST to a URL, from $10/mo</li>
 <li><strong>Best if you already host on Netlify:</strong> Netlify Forms, free and unlimited on current plans</li>
 <li><strong>Best endpoint with team features:</strong> Basin, from $15/mo</li>
-<li><strong>Best endpoint for file uploads:</strong> Getform, 100 free submissions/mo, paid from $15.83/mo billed yearly</li>
+<li><strong>Best endpoint for file uploads:</strong> Forminit, 250 free submissions/mo, paid from $190/yr (Pro)</li>
+<li><strong>Best open-source endpoint with a built-in lead CRM:</strong> Formgrid, free for 3 forms and 50 submissions/mo, paid from $12/mo</li>
 <li><strong>Best hosted builder for template depth:</strong> Jotform, 20,000+ templates, from $39/mo</li>
 <li><strong>Best for WordPress-hosted forms:</strong> Gravity Forms, annual licenses from $59/year</li>
 <li><strong>Best free workspace embed:</strong> Google Forms, iframe embed with any Google account</li>
 </ul>
 </div>
 
-<h2>How the eight tools compare at a glance</h2>
+<h2>How the nine tools compare at a glance</h2>
 
 <p>Before the detailed reviews, here's the whole comparison in one table: what each free plan actually includes, what the paid entry point costs on monthly billing, and what each tool is built for.</p>
 
@@ -58,7 +59,8 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 <tr><td>Formspree</td><td>50 submissions/mo</td><td>$10/mo (200 submissions/mo)</td><td>Pure form endpoint</td><td>3.0/5 (3 reviews)</td></tr>
 <tr><td>Netlify Forms</td><td>Free and unlimited on current Netlify plans</td><td>$9/mo (Netlify Personal plan)</td><td>Sites hosted on Netlify</td><td>No standalone G2 profile</td></tr>
 <tr><td>Basin</td><td>1 form, 50 submissions/mo</td><td>$15/mo (Starter, 250 submissions)</td><td>Form endpoint with team features</td><td>Could not be verified on G2</td></tr>
-<tr><td>Getform</td><td>100 submissions/mo</td><td>$15.83/mo, billed yearly only</td><td>Endpoint with file storage</td><td>5.0/5 (3 reviews)</td></tr>
+<tr><td>Forminit</td><td>1 form, 250 submissions/mo</td><td>$190/yr (Pro, 5,000 submissions/mo)</td><td>Endpoint with file storage</td><td>Could not be verified on G2</td></tr>
+<tr><td>Formgrid</td><td>3 forms, 50 submissions/mo</td><td>$12/mo (Premium, 1,000 submissions/mo)</td><td>Open-source endpoint and builder with a lead CRM</td><td>No G2 profile found</td></tr>
 <tr><td>Jotform</td><td>5 forms, 100 submissions/mo</td><td>$39/mo (Bronze)</td><td>Hosted builder, deepest template library</td><td>4.7/5 (5,426 reviews)</td></tr>
 <tr><td>Gravity Forms</td><td>No free plan</td><td>$59/year, annual licenses only</td><td>WordPress sites</td><td>4.7/5 (248 reviews)</td></tr>
 <tr><td>Google Forms</td><td>Free with a Google account</td><td>Bundled with Workspace, from $7/user/mo annual</td><td>Simple iframe embeds</td><td>No standalone profile (Workspace: 4.6/5, 48,175)</td></tr>
@@ -208,7 +210,7 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 
 <p>Yearly billing drops those to $12.50, $24.17, $40.83, and $108.33, and a 25 percent yearly coupon was running when we checked.</p>
 
-<p>One note on the advertised numbers: Basin's pricing page shows the yearly-billed rates first, so the prices you see there are not what month-to-month billing costs.</p>
+<p>Basin's headline prices are yearly-billed rates. Month-to-month billing costs more.</p>
 
 <div class="table-wrap">
 <table>
@@ -242,28 +244,24 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 
 <p><strong>G2 rating:</strong> we could not verify a G2 profile for Basin; the page would not load through either of the scrapers we used, so we claim no rating for it.</p>
 
-<h2>5. Getform, best for file uploads via endpoint</h2>
+<h2>5. Forminit, best for file uploads via endpoint</h2>
 
-<p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/shot_getform_caead2beba.png" alt="Getform homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
+<p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/shot_getform_caead2beba.png" alt="Forminit homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>Getform is an endpoint with a storage bent: submissions can carry file uploads, and the paid tiers meter storage alongside submissions. That suits forms that collect documents, images, or job applications better than any other endpoint here.</p>
+<p>Forminit (formerly Getform) is an endpoint with a storage bent: submissions can carry file uploads, and every plan meters storage alongside submissions. That suits forms that collect documents, images, or job applications better than any other endpoint here.</p>
 
-<p>The free tier covers 100 submissions a month, the most generous free allowance among the pure endpoints in this list.</p>
+<p>The free plan covers 1 form and 250 submissions a month, with 100 MB of file storage. That is the most generous free allowance among the pure endpoints in this list.</p>
 
-<p>Paid plans are published at yearly-billed rates only: Pro at $15.83 a month (5,000 submissions, 1 GB of storage), Business at $40.83, and Volume at $82.50 (50,000 submissions, 10 GB).</p>
-
-<p>Two honesty notes. Getform does not display monthly-billed prices on its pricing page, so we can't tell you what month-to-month costs; assume the rates above involve an annual commitment.</p>
-
-<p>And Business-tier submission limits aren't published either, so we won't guess at them.</p>
+<p>Pro costs $190 a year (5,000 submissions a month, 1 GB of storage, 10 forms). Business costs $594 a year (50,000 submissions a month, 10 GB of storage, unlimited forms). Monthly billing is also offered.</p>
 
 <div class="table-wrap">
 <table>
 <thead><tr><th>Strengths</th><th>Weaknesses</th></tr></thead>
 <tbody>
-<tr><td>File storage built in, from 100 MB on the free plan</td><td>No hosted builder; you write the markup</td></tr>
-<tr><td>100 submissions a month free, the largest here among endpoints</td><td>Only yearly-billed prices are published</td></tr>
-<tr><td>reCAPTCHA with honeypot spam protection</td><td>Business-tier submission limit is not published</td></tr>
-<tr><td>Zapier and webhook support</td><td>SSO sits on the higher tiers</td></tr>
+<tr><td>File storage built in, from 100 MB on the free plan, up to 25 MB per submission</td><td>No hosted builder; you write the markup</td></tr>
+<tr><td>250 submissions a month free, the largest here among endpoints</td><td>The free plan allows only 1 form</td></tr>
+<tr><td>Honeypot, Turnstile, reCAPTCHA v3, and hCaptcha spam protection on every plan</td><td>Only one form on the free plan</td></tr>
+<tr><td>Webhooks, Slack, Discord, and Zapier on the free plan</td><td>Google Sheets and the REST API need a paid plan</td></tr>
 </tbody>
 </table>
 </div>
@@ -272,21 +270,59 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 <table>
 <thead><tr><th>Plan</th><th>What you get</th></tr></thead>
 <tbody>
-<tr><td>Free</td><td>$0. 100 submissions/mo</td></tr>
-<tr><td>Pro</td><td>$15.83/mo, billed yearly. 5,000 submissions/mo, 1 GB file storage</td></tr>
-<tr><td>Business</td><td>$40.83/mo, billed yearly. Submission limit not published</td></tr>
-<tr><td>Volume</td><td>$82.50/mo, billed yearly. 50,000 submissions/mo, 10 GB file storage</td></tr>
+<tr><td>Free</td><td>$0. 1 form, 250 submissions/mo, 100 MB file storage</td></tr>
+<tr><td>Pro</td><td>$190/yr. 5,000 submissions/mo, 1 GB file storage, 10 forms</td></tr>
+<tr><td>Business</td><td>$594/yr. 50,000 submissions/mo, 10 GB file storage, unlimited forms</td></tr>
 </tbody>
 </table>
 </div>
 
 <p><strong>Best for:</strong> endpoint workflows where file uploads are the point.</p>
 
-<p><strong>The catch:</strong> only yearly-billed prices are published, so there's no visible month-to-month option to budget against. The site also shows early signs of a rebrand to "Forminit", worth knowing in case the name changes under you.</p>
+<p><strong>The catch:</strong> the free plan allows only one form, so you'll need Pro as soon as you have a second site or form. Getform rebranded to Forminit, so older tutorials and reviews may still use the old name.</p>
 
-<p><strong>G2 rating:</strong> 5.0/5, from 3 reviews. Like Formspree's score at the other extreme, the sample is too small to carry weight.</p>
+<p><strong>G2 rating:</strong> we could not verify a G2 profile for Forminit under its new name, so we claim no rating for it.</p>
 
-<h2>6. Jotform, best for template depth + HTML embed flexibility</h2>
+<h2>6. Formgrid, best open-source endpoint with a built-in lead CRM</h2>
+
+<p>Formgrid is a form backend and a form builder in one product. You can point your own HTML form, a React component, or a Next.js export at an endpoint URL, or build the form in its drag-and-drop editor and share it as a link.</p>
+
+<p>What sets it apart from Formspree and Basin is the lead CRM. Each submission becomes a lead with a pipeline stage (New, Contacted, Converted), private notes, and follow-up email reminders, so you can work through inquiries without moving them to another tool. The core of the backend is open source under the MIT license, and you can self-host it with Docker if you'd rather run it yourself. The hosted version is at <a href="https://formgrid.dev">formgrid.dev</a>.</p>
+
+<p>The free plan covers 3 forms, 1 project, and 50 submissions a month, with 30 days of inbox history. Premium is $12 a month ($10 a month billed yearly) for unlimited forms, 1,000 submissions, file uploads, and custom domains. Business is $29 a month ($24.17 billed yearly) for 15,000 submissions, webhooks, and a read and write Submissions API.</p>
+
+<p>Spam protection includes honeypot fields, rate limiting, Turnstile, and hCaptcha, and it comes on every plan.</p>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Strengths</th><th>Weaknesses</th></tr></thead>
+<tbody>
+<tr><td>Lead pipeline, notes, and follow-up reminders built in</td><td>Free plan allows 50 submissions a month</td></tr>
+<tr><td>MIT-licensed backend you can self-host</td><td>No file uploads on the free plan</td></tr>
+<tr><td>Works as an endpoint or as a hosted builder</td><td>Webhooks and Zapier only on Business</td></tr>
+<tr><td>Honeypot, rate limiting, Turnstile, and hCaptcha on every plan</td><td>Free inbox shows the last 30 days only</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Plan</th><th>What you get</th></tr></thead>
+<tbody>
+<tr><td>Free</td><td>$0. 3 forms, 1 project, 50 submissions/mo</td></tr>
+<tr><td>Premium</td><td>$12/mo ($10/mo billed yearly). Unlimited forms, 10 projects, 1,000 submissions/mo, file uploads, custom domains</td></tr>
+<tr><td>Business</td><td>$29/mo ($24.17/mo billed yearly). Unlimited projects, 15,000 submissions/mo, webhooks, Submissions API</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>Best for:</strong> developers and small teams that want an endpoint and a simple lead pipeline in the same place, or want the option to self-host.</p>
+
+<p><strong>The catch:</strong> the free plan stops accepting new submissions once you pass 50 in a month, and custom pipeline stages need Premium.</p>
+
+<p><strong>G2 rating:</strong> we found no G2 profile for Formgrid, so there is no rating to report.</p>
+
+<h2>7. Jotform, best for template depth + HTML embed flexibility</h2>
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/jotform_52dafaf96f.png" alt="Jotform homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
@@ -329,7 +365,7 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 
 <p><strong>G2 rating:</strong> 4.7/5, from 5,426 reviews, the largest base of any dedicated form tool in this list. A score that holds at that volume means more than the same score on a handful of reviews.</p>
 
-<h2>7. Gravity Forms, best for WordPress-hosted HTML forms</h2>
+<h2>8. Gravity Forms, best for WordPress-hosted HTML forms</h2>
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/shot_gravity_271d0e8a00.png" alt="Gravity Forms homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
@@ -372,7 +408,7 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 
 <p><strong>G2 rating:</strong> 4.7/5, from 248 reviews built up over years of WordPress use. A stable, credible base for a developer-leaning plugin.</p>
 
-<h2>8. Google Forms, best for Workspace teams with HTML embed</h2>
+<h2>9. Google Forms, best for Workspace teams with HTML embed</h2>
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/google_forms_1165c9a16e.png" alt="Google Forms homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
@@ -383,8 +419,6 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 <p>That trade is often fine. For an internal survey, an event RSVP, or a quick poll on a personal site, the iframe drops in and works. For a branded, customer-facing form, the Google styling gives it away instantly.</p>
 
 <p>There's no Forms-specific paid plan; it comes bundled with Google Workspace, where Business Starter runs $7 per user per month, Standard $14, and Plus $22 on an annual basis.</p>
-
-<p>Google doesn't publish flexible monthly-billing rates on its pricing page, so we won't quote them. A 50-percent-off promotion for the first three months was running when we checked.</p>
 
 <div class="table-wrap">
 <table>
@@ -430,11 +464,11 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 
 <p>If you want to write your own HTML and just need somewhere to send it, you're choosing between the endpoints, and the tie-breaker is what you need around the endpoint.</p>
 
-<p>Formspree fits the cleanest developer workflow, Basin adds team features, Getform handles file uploads, and Netlify Forms costs nothing extra if your site already lives on Netlify.</p>
+<p>Formspree fits the cleanest developer workflow, Basin adds team features, Forminit handles file uploads, Formgrid adds a lead CRM and a self-hosting option, and Netlify Forms costs nothing extra if your site already lives on Netlify.</p>
 
 <p>If you'd rather design a form visually and embed it, you're choosing between the hosted builders: Formester for unmetered responses, Jotform for template depth, Google Forms for free and simple.</p>
 
-<p><strong>You want to write HTML yourself and POST to an endpoint</strong> → Formspree (developers, from $10/mo), Basin (teams, from $15/mo), Getform (file uploads), Netlify Forms (free if you're on Netlify).</p>
+<p><strong>You want to write HTML yourself and POST to an endpoint</strong> → Formspree (developers, from $10/mo), Basin (teams, from $15/mo), Forminit (file uploads), Formgrid (open source, lead CRM, from $12/mo), Netlify Forms (free if you're on Netlify).</p>
 
 <p><strong>You want a hosted form and a copy-paste embed</strong> → Formester (unlimited responses free), Jotform (20,000+ templates, from $39/mo), Google Forms (free, iframe only).</p>
 
@@ -442,12 +476,12 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 
 <h2>Common questions about HTML form builders</h2>
 
-<details><summary>What is an HTML form builder?</summary><div>An HTML form builder is a tool that gives your HTML page a working form without you building the backend that receives the submissions. They come in two shapes: hosted builders (Formester, Jotform, Google Forms), where you design the form visually and embed it with a snippet, and form endpoints (Formspree, Basin, Getform, Netlify Forms), where you write the markup yourself and point the form's action attribute at a URL that stores what comes in.</div></details>
-<details><summary>What is the best free HTML form builder?</summary><div>The best free HTML form builder depends on which camp you're in. Hosted: Formester, with unlimited forms and responses on its free plan. Endpoint: Getform's 100 free submissions a month is the largest allowance, and Netlify Forms is free and unlimited if your site already runs on Netlify's current plans. Formspree and Basin both cap free use at 50 submissions a month.</div></details>
+<details><summary>What is an HTML form builder?</summary><div>An HTML form builder is a tool that gives your HTML page a working form without you building the backend that receives the submissions. They come in two shapes: hosted builders (Formester, Jotform, Google Forms), where you design the form visually and embed it with a snippet, and form endpoints (Formspree, Basin, Forminit, Formgrid, Netlify Forms), where you write the markup yourself and point the form's action attribute at a URL that stores what comes in.</div></details>
+<details><summary>What is the best free HTML form builder?</summary><div>The best free HTML form builder depends on which camp you're in. Hosted: Formester, with unlimited forms and responses on its free plan. Endpoint: Forminit's 250 free submissions a month is the largest allowance, and Netlify Forms is free and unlimited if your site already runs on Netlify's current plans. Formspree and Basin both cap free use at 50 submissions a month.</div></details>
 <details><summary>Do I need a server for HTML forms?</summary><div>No, you don't need a server for HTML forms if you use any tool in this list. Endpoints exist precisely to replace the server: your HTML posts to their URL and they handle storage and notifications. Hosted builders skip the question entirely by hosting the form for you.</div></details>
-<details><summary>Can I use HTML forms with Astro, Hugo, or Jekyll?</summary><div>Yes, you can use HTML forms with Astro, Hugo, or Jekyll. A static site can POST to Formspree, Basin, or Getform like any other HTML page, or embed a hosted form from Formester, Jotform, or Google Forms with a snippet.</div></details>
-<details><summary>Which HTML form builder has the best spam protection?</summary><div>The best spam protection among these tools comes from layering. Formester and Basin ship honeypots with rate limiting and keyword blocklists on their free tiers; Formspree and Getform pair honeypots with reCAPTCHA integration; Netlify Forms filters spam within its own hosting.</div></details>
-<details><summary>Can HTML form endpoints handle file uploads?</summary><div>Yes, HTML form endpoints can handle file uploads, and Getform is the strongest fit because it meters storage alongside submissions: 1 GB on Pro and 10 GB on Volume. Basin supports uploads on paid plans, and Formspree on its upper tiers. The hosted builders, Formester and Jotform, include file-upload fields as standard.</div></details>
+<details><summary>Can I use HTML forms with Astro, Hugo, or Jekyll?</summary><div>Yes, you can use HTML forms with Astro, Hugo, or Jekyll. A static site can POST to Formspree, Basin, Forminit, or Formgrid like any other HTML page, or embed a hosted form from Formester, Jotform, or Google Forms with a snippet.</div></details>
+<details><summary>Which HTML form builder has the best spam protection?</summary><div>The best spam protection among these tools comes from layering. Formester and Basin ship honeypots with rate limiting and keyword blocklists on their free tiers; Formgrid adds Turnstile and hCaptcha to honeypots and rate limiting on every plan; Forminit supports honeypots plus Turnstile, reCAPTCHA v3, and hCaptcha on every plan; Formspree pairs honeypots with reCAPTCHA integration; Netlify Forms filters spam within its own hosting.</div></details>
+<details><summary>Can HTML form endpoints handle file uploads?</summary><div>Yes, HTML form endpoints can handle file uploads, and Forminit is the strongest fit because it meters storage alongside submissions: 100 MB on Free, 1 GB on Pro, and 10 GB on Business. Basin supports uploads on paid plans, Formgrid on Premium and above, and Formspree on its upper tiers. The hosted builders, Formester and Jotform, include file-upload fields as standard.</div></details>
 <details><summary>What's the difference between Formspree and Formester?</summary><div>The difference between Formspree and Formester is who writes the HTML. With Formspree, you write the markup and POST it to their URL. With Formester, you design the form in a visual editor and embed the result with a snippet. Both end with a working form on an HTML site; they start from opposite ends.</div></details>
 <details><summary>Is Google Forms a proper HTML form builder?</summary><div>Google Forms is not a proper HTML form builder in the strict sense, because you never touch the markup; it embeds as an iframe you can't customize. It earns its place on this list because that iframe drops onto any HTML page and costs nothing.</div></details>
 <details><summary>Do any of these support GDPR compliance?</summary><div>Yes, all of these tools support GDPR-compliant data handling. Formester additionally states UK GDPR and CCPA compliance as its baseline.</div></details>
@@ -628,7 +662,7 @@ color: var(--p-fg-3);
 </button>
 <span class="fmstr-cmp-hfb-exit__eyebrow">Before you wire up an endpoint</span>
 <h2 id="fmstr-hfb-exit-heading" class="fmstr-cmp-hfb-exit__heading">What you actually buy from a form backend <em>is the submission cap</em></h2>
-<p class="fmstr-cmp-hfb-exit__sub">Formspree, Basin and Getform all meter submissions, and the free tiers run out during testing.</p>
+<p class="fmstr-cmp-hfb-exit__sub">Formspree, Basin and Forminit all meter submissions, and the free tiers run out during testing.</p>
 <ul class="fmstr-cmp-hfb-exit__list">
 <li class="fmstr-cmp-hfb-exit__item">
 <span class="fmstr-cmp-hfb-exit__ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg></span>
