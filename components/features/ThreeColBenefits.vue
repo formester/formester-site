@@ -14,7 +14,10 @@
           :key="item.id"
           class="benefits-v2__card"
         >
-          <div class="benefits-v2__icon-tile" v-if="cardImg(item).src">
+          <div class="benefits-v2__icon-tile" v-if="item?.icon">
+            <LucideIcon :name="item.icon" :size="22" class="benefits-v2__lucide" />
+          </div>
+          <div class="benefits-v2__icon-tile" v-else-if="cardImg(item).src">
             <nuxt-img
               class="benefit-icon"
               :src="cardImg(item).src"
@@ -24,7 +27,10 @@
               loading="lazy"
             />
           </div>
-          <h3 class="benefits-v2__title">{{ item?.title }}</h3>
+          <h3 class="benefits-v2__title">
+            <NuxtLink v-if="item?.title_url" :to="item.title_url" class="benefits-v2__title-link">{{ item.title }}</NuxtLink>
+            <template v-else>{{ item?.title }}</template>
+          </h3>
 
           <MarkdownContent
             v-if="item?.description_markdown"
@@ -41,11 +47,12 @@
 </template>
 
 <script>
+import LucideIcon from '@/components/LucideIcon.vue'
 import MarkdownContent from '~/components/MarkdownContent.vue'
 import { getStrapiImage } from '@/utils/strapiImage'
 
 export default {
-  components: { MarkdownContent },
+  components: { LucideIcon, MarkdownContent },
   props: {
     title: {
       type: Array,
@@ -128,6 +135,10 @@ export default {
   margin-bottom: var(--space-4);
 }
 
+.benefits-v2__lucide {
+  color: var(--violet-500);
+}
+
 .benefit-icon {
   width: 40px;
   height: 40px;
@@ -140,6 +151,16 @@ export default {
   color: var(--fg-1);
   line-height: 1.4;
   margin: 0 0 var(--space-2);
+}
+
+.benefits-v2__title-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.benefits-v2__title-link:hover {
+  color: var(--violet-500);
 }
 
 .benefits-v2__body {

@@ -173,7 +173,7 @@ publishedAt: "2026-06-04T14:27:46.055Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/97c25bb247896fd8_formester-ai-survey-rating-one-click.gif" alt="Formester AI generating an event feedback survey with a five-star rating question and a ranking question" loading="lazy"></p>
 
-<p>If writing the questions is the slow part, describe the questionnaire instead of building it. <a href="/questionnaire-maker/">The questionnaire maker</a> takes a sentence, a pasted list of questions or a PDF and writes the form, with the answer types chosen for you and rating scales where they belong. Every question arrives as a suggestion you can edit, and it works on the free plan.</p>
+<p>If writing the questions is the slow part, describe the questionnaire instead of building it. <a href="/questionnaire-maker/">Formester's free questionnaire maker</a> takes a sentence, a pasted list of questions or a PDF and writes the form, with the answer types chosen for you and rating scales where they belong. Every question arrives as a suggestion you can edit, and it works on the free plan.</p>
 
 <p>The results show completion rate and drop-off by page, so you can see where people quit. Google Forms doesn't track either. On the Personal plan, branching works on star and scale ratings as well as choices, and the form can drop the Formester branding.</p>
 
