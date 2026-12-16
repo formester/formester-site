@@ -138,7 +138,7 @@
             <div class="fmstr-cmp-why-teams-pick-formester__inner">
               <header class="fmstr-cmp-why-teams-pick-formester__header">
                 <h2 id="fmstr-cmp-why-teams-pick-formester-heading" class="fmstr-cmp-why-teams-pick-formester__heading">
-                  Warum sich Teams für Formester statt für die zehn anderen KI-Quiz-Generatoren entscheiden
+                  Warum sich Teams für Formester statt für die zehn anderen KI-Quiz-Maker entscheiden
                 </h2>
                 <p class="fmstr-cmp-why-teams-pick-formester__subhead">
                   Das Quiz zu generieren ist der einfache Teil. Was danach kommt, ist der Grund zu bleiben.

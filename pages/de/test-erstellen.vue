@@ -818,7 +818,7 @@ const qualityChecks = [
 const strapiImage = (url, alt, width, height) => ({ imageAlt: alt, imageUrl: null, image: { url, width, height } })
 const S3 = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/'
 
-const stepsTitle = [{ text: 'So erstellen Sie einen Test in Sekunden', highlight: false }]
+const stepsTitle = [{ text: 'So erstellen Sie einen Online-Test in Sekunden', highlight: false }]
 const steps = [
   {
     id: 1,

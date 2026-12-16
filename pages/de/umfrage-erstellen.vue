@@ -210,7 +210,7 @@
               <header class="fmstr-cmp-benefits__header">
                 <span class="fmstr-cmp-benefits__eyebrow">Warum unser Generator</span>
                 <h2 id="fmstr-cmp-benefits-heading" class="fmstr-cmp-benefits__heading">
-                  Drei Dinge, die unser Umfragegenerator kann und ein leeres Blatt nicht
+                  Drei Dinge, die unser Umfragetool kann und ein leeres Blatt nicht
                 </h2>
                 <p class="fmstr-cmp-benefits__sub">
                   Erstellen Sie Umfragen sofort: Der KI-Umfragegenerator macht aus Ihrem Prompt passende Fragen und
@@ -524,7 +524,7 @@ const lp = useLocalePath()
 const PAGE_URL = 'https://formester.com/de/umfrage-erstellen/'
 const TITLE = 'Umfrage erstellen mit KI: kostenlos starten | Formester'
 const DESCRIPTION =
-  'Umfrage erstellen mit KI: Beschreiben Sie Ihre Umfrage, und die KI erstellt die Fragen. Online teilen per Link, QR-Code oder Einbettung. Kostenlos starten.'
+  'Umfrage erstellen mit dem kostenlosen KI-Umfragetool: Thema beschreiben, Fragen von der KI erhalten und online per Link oder QR-Code teilen.'
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 const heroTitle = [
