@@ -561,6 +561,7 @@ const editUrl = computed(() =>
 
 .ai-card__bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
@@ -571,12 +572,20 @@ const editUrl = computed(() =>
   display: flex;
   align-items: center;
   gap: 10px;
-  min-width: 0;
+  /* The limits wrap first. Create only moves to its own line when long texts, e.g. German, still don't fit. */
+  flex: 1 1 0;
+  min-width: min-content;
 }
 
 .ai-card__limits {
   color: var(--fg-3);
   font-size: var(--fs-xs);
+  line-height: 1.4;
+}
+
+.ai-card__create-tip {
+  flex-shrink: 0;
+  margin-left: auto;
 }
 
 .ai-card__create {
@@ -726,6 +735,8 @@ const editUrl = computed(() =>
 
 .ai-example__label {
   overflow: hidden;
+  /* FButton's line-height of 1 cuts off the bottom of letters like g. */
+  line-height: 1.4;
   text-overflow: ellipsis;
 }
 

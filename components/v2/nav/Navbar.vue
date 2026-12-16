@@ -621,6 +621,13 @@ nav {
   margin-left: auto;
 }
 
+/* "Anmelden" is wider than "Log in" and wrapped onto a second row at 360px. */
+@media (max-width: 375px) {
+  .nav-mobile-actions {
+    gap: 2px;
+  }
+}
+
 /* Desktop navbar styles (lg and up) */
 @media (min-width: 992px) {
   .navbar-nav {
