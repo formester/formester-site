@@ -2188,7 +2188,7 @@ useHead({
     {
       hid: 'og:url',
       property: 'og:url',
-      content: 'https://formester.com/ai-quiz-maker​​/',
+      content: 'https://formester.com/ai-quiz-maker/',
     },
     {
       hid: 'og:title',
@@ -2214,7 +2214,7 @@ useHead({
     {
       hid: 'twitter:url',
       name: 'twitter:url',
-      content: 'https://formester.com/ai-quiz-maker​​/',
+      content: 'https://formester.com/ai-quiz-maker/',
     },
     {
       name: 'twitter:site',

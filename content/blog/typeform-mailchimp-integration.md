@@ -105,7 +105,7 @@ If your main goal is a clean Mailchimp audience, Formester's <a href="/integrati
 
 There are trade-offs. Formester tags are chosen once at setup and apply to every contact from that integration, rather than varying by answer the way Typeform's choice-question tags do. If you want a different tag for each answer, Typeform handles that better. Formester's integration also only works for forms built in Formester, so moving means rebuilding your form. The <a href="/templates/newsletter-signup-27615/">newsletter sign-up template</a> and <a href="/templates/lead-generation-form-700/">lead generation form template</a> make that quick. Formester also supports <a href="/features/conditional-logic/">conditional logic</a> if you want a longer form that adapts to answers.
 
-For a wider look at the switch, read <a href="/typeform-alternative/">Formester as a Typeform alternative</a> or our list of the <a href="/blog/top-5-typeform-alternatives/">top Typeform alternatives</a>. Check the <a href="/pricing/">pricing page</a> for which plan includes the Mailchimp integration.
+For a wider look at the switch, read <a href="/typeform-alternative/">Formester as a Typeform alternative</a> or our list of the <a href="/blog/best-typeform-alternatives/">top Typeform alternatives</a>. Check the <a href="/pricing/">pricing page</a> for which plan includes the Mailchimp integration.
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Connect your form to Mailchimp without the workarounds</p>

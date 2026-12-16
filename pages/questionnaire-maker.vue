@@ -2412,7 +2412,7 @@ useHead({
     {
       hid: 'og:url',
       property: 'og:url',
-      content: 'https://formester.com/questionnaire-maker​​/',
+      content: 'https://formester.com/questionnaire-maker/',
     },
     {
       hid: 'og:title',
@@ -2438,7 +2438,7 @@ useHead({
     {
       hid: 'twitter:url',
       name: 'twitter:url',
-      content: 'https://formester.com/questionnaire-maker​​/',
+      content: 'https://formester.com/questionnaire-maker/',
     },
     {
       name: 'twitter:site',
@@ -2485,14 +2485,14 @@ useHead({
       hid: 'keywords',
       name: 'keywords',
       content: [
-        'questionnaire maker​',
-        'team building questionnaire​',
-        'how make questionnaire​',
+        'questionnaire maker',
+        'team building questionnaire',
+        'how make questionnaire',
         'Online questionnaire ',
-        'free questionnaire builder​',
-        'how to make likert scale questionnaire​',
-        'ai questionnaire​',
-        'online questionnaire maker​',
+        'free questionnaire builder',
+        'how to make likert scale questionnaire',
+        'ai questionnaire',
+        'online questionnaire maker',
         'free online questionnaire',
       ],
     },

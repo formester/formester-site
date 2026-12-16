@@ -47,6 +47,20 @@
             <div class="dl__card-sub">Know someone who still sends non-fillable PDFs? Share this free tool.</div>
           </div>
         </div>
+        <div class="dl__next">
+          <div class="dl__next-text">
+            Want people to fill this online and get the answers in one place? Turn it into an online form.
+          </div>
+          <FButton
+            variant="primary"
+            size="md"
+            :href="onlineFormHref"
+            target="_blank"
+            rel="noopener"
+            @click="$emit('bridge', 'after-download')"
+            >Turn it into an online form</FButton
+          >
+        </div>
         <div class="dl__share-row">
           <button type="button" class="dl__share-btn" @click="copyLink">
             <Link2 :size="14" /> {{ copied ? 'Link copied' : 'Copy link' }}
@@ -161,6 +175,7 @@ async function nativeShare() {
 const config = useRuntimeConfig()
 // Phase 3 replaces these with the fill-link endpoint; until then the CTAs land on signup with attribution.
 const fillLinkHref = computed(() => `${config.public.appUrl}/users/sign_up?utm_source=pdf-tool&utm_medium=fill-link`)
+const onlineFormHref = computed(() => `${config.public.appUrl}/users/sign_up?utm_source=pdf-tool&utm_medium=after-download`)
 const signatureHref = computed(() => `${config.public.appUrl}/users/sign_up?utm_source=pdf-tool&utm_medium=signature`)
 void props
 </script>
@@ -196,6 +211,22 @@ void props
   border: 1px solid var(--border-light);
   border-radius: var(--r-xl);
   background: var(--bg-primary);
+}
+.dl__next {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  margin: var(--space-3) 0;
+  padding: var(--space-3);
+  border: 1px solid var(--border-violet);
+  border-radius: var(--r-lg);
+  background: var(--bg-violet-25);
+}
+.dl__next-text {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-1);
 }
 .dl__card--bridge {
   border-color: var(--border-violet);

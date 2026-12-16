@@ -2208,7 +2208,7 @@ useHead({
         'ai survey questions',
         'ai survey maker',
         'ai survey',
-        'ai survey generator​',
+        'ai survey generator',
       ],
     },
   ],
