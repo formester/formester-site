@@ -60,7 +60,7 @@
                   <div class="fmstr-cmp-adf-hero__meta">
                     <span>Available on Business plan and above</span>
                     <span class="fmstr-cmp-adf-hero__meta-dot"></span>
-                    <span>Trusted by 56,000+ teams</span>
+                    <span>Trusted by {{ TEAM_COUNT }} teams</span>
                     <span class="fmstr-cmp-adf-hero__meta-dot"></span>
                     <span>Live in 10 minutes</span>
                   </div>
@@ -2299,6 +2299,7 @@ Looking for a low-mileage AWD. Trading in a 2018 Honda CR-V, 62k miles, clean ti
 </template>
 
 <script setup>
+import { TEAM_COUNT } from '@/constants/userCount'
 import RawHtml from '@/components/strapi/RawHtml.vue'
 
 const c7_markup =

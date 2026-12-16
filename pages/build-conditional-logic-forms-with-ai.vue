@@ -2,7 +2,7 @@
   <div>
     <HeroV2
       description="Describe the rule in one sentence. Formester's AI drafts the show, hide, skip and calculation rules for your form, and you accept or reject each one before it goes live."
-      trustText="Accept or reject every rule · Preview before publish · Trusted by 56k+ users"
+      :trustText="`Accept or reject every rule · Preview before publish · Trusted by ${USER_COUNT} users`"
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
       blobColorC="#f4efff"
@@ -937,6 +937,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import FeatureShowcase from '@/components/features/FeatureShowcase.vue'
@@ -986,7 +987,7 @@ const c1_logos = []
 const c3_title = [
   {
     id: 4964,
-    text: 'Join 56,000+ Happy Users Building Smarter Forms',
+    text: `Join ${USER_COUNT} Happy Users Building Smarter Forms`,
     highlight: false,
     color: '#475467',
     bold: false,

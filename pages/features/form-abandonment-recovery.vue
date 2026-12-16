@@ -52,7 +52,7 @@
                 </div>
                 <div class="fmstr-cmp-far-hero__trust">
                   <span class="fmstr-cmp-far-hero__trust-dot" aria-hidden="true"></span>
-                  Trusted by 56,000+ teams to capture leads they would have lost
+                  Trusted by {{ TEAM_COUNT }} teams to capture leads they would have lost
                 </div>
               </div>
 
@@ -2093,6 +2093,7 @@
 </template>
 
 <script setup>
+import { TEAM_COUNT } from '@/constants/userCount'
 import RawHtml from '@/components/strapi/RawHtml.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 

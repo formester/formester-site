@@ -318,7 +318,7 @@ publishedAt: "2026-10-15T00:00:00.000Z"
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Turn every form submission into a branded PDF</p>
 <p style="margin:0 0 20px 0;font-size:14px;line-height:1.55;color:#f4ebff;font-family:inherit;">Design the PDF once, and each submission fills it with the answers and the signature, then sends it where you choose. Documents is part of the Business plan.</p>
 <a href="https://app.formester.com/users/sign_up" style="display:inline-block;padding:12px 24px;background:#ffffff;color:#6941c6;text-decoration:none;font-weight:700;border-radius:9999px;font-family:inherit;">Try Formester free</a>
-<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free plan for forms · No credit card · 56,000+ teams</p>
+<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free plan for forms · No credit card · {{teamCount}} teams</p>
 </div>
 
 <section class="faq">

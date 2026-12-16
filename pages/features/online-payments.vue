@@ -68,6 +68,7 @@
 </template>
 
 <script setup>
+import { USER_COUNT_SHORT } from '@/constants/userCount'
 import AlternatingRows from '@/components/v2/AlternatingRows.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'
@@ -186,7 +187,7 @@ const c3_stats = [
   },
   {
     id: 101,
-    value: '56k+',
+    value: USER_COUNT_SHORT,
     label: 'users worldwide',
   },
 ]
