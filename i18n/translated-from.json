@@ -1,30 +1,30 @@
 {
   "constants/plan.de.js": {
-    "constants/plan.js": "917f7a3e141bca86c96f180602771b5a0e1a5571"
+    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
   },
   "i18n/messages/de.js": {
-    "i18n/messages/en.js": "dd725bf044c58235ce7b648935e54fc8aa10de2d"
+    "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
   },
   "pages/de/fragebogen-erstellen.vue": {
-    "pages/questionnaire-maker.vue": "ad5b2bd20204dc23a7b2fdbf46581013798f8dff"
+    "pages/questionnaire-maker.vue": "35d3f65b4e87f4dd6d1dbb6b2ee35db7211772de"
   },
   "pages/de/index.vue": {
-    "pages/index.vue": "36b054cee8c9033c57dd7efd994be9279c34a4fd"
+    "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
   },
   "pages/de/ki-formular-generator.vue": {
-    "pages/ai-form-generator.vue": "9a8ab8fae9083e566e5a4fd63d9151dd885efe2c"
+    "pages/ai-form-generator.vue": "b3c3a92086f06f7aeacf7b75f361c2fd999444ff"
   },
   "pages/de/preise.vue": {
-    "pages/pricing.vue": "e51c1a9f6046464329afdc7119a566de94e50fba"
+    "pages/pricing.vue": "3cd6dcf6e45e0cc70b45e17661d1193eca285d8a"
   },
   "pages/de/quiz-erstellen.vue": {
-    "pages/ai-quiz-maker.vue": "62aedfc4a38cc6167aba484e71d0c51ab7db1ddb"
+    "pages/ai-quiz-maker.vue": "ed808ff2a5a0238a44b3d7bfb7e481047902029d"
   },
   "pages/de/test-erstellen.vue": {
-    "pages/test-creator.vue": "22d20471d6d0c5b5fc41d99b499d8ce953a8859f"
+    "pages/test-creator.vue": "246706d1ee1da33b38b440bb3b3adc2ec6f05714"
   },
   "pages/de/umfrage-erstellen.vue": {
-    "pages/ai-survey-generator.vue": "feedc41e8fc9e486dd134e2678dd84cd3f96a644"
+    "pages/ai-survey-generator.vue": "3aab74d8a80278e51c6259264a7bc1b98b2234de"
   },
   "public/ai-form-builder-motion/index.de.html": {
     "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"

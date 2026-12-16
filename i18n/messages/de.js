@@ -154,7 +154,7 @@ export default {
     usePrompt: 'Klicken, um diesen Prompt zu verwenden',
     templatesText: 'Lieber mit einer Vorlage starten? Vorlagen ansehen',
     dropFiles: 'Dateien hier ablegen',
-    attach: 'PDF oder Bild hinzufügen',
+    attach: 'PDF oder Bild anhängen',
     removeFile: (name) => `${name} entfernen`,
     limits: (files, mb) => `Bis zu ${files} Dateien mit je ${mb} MB`,
     waitForUploads: 'Warten Sie, bis Ihre Dateien hochgeladen sind',

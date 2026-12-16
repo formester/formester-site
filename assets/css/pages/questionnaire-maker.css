@@ -520,6 +520,11 @@
   margin: 0;
 }
 
+/* The German page renders the text from Markdown, which wraps it in its own paragraph. */
+.fmstr-cmp-who-builds-questionnaires__desc :deep(p) {
+  margin: 0;
+}
+
 .fmstr-cmp-who-builds-questionnaires__cta {
   display: flex;
   align-items: center;

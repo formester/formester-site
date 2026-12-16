@@ -442,6 +442,7 @@ import IconStarOutline from '@/components/icons/IconStarOutline.vue'
 import IconTableGrid from '@/components/icons/IconTableGrid.vue'
 import IconUserProfile from '@/components/icons/IconUserProfile.vue'
 import IconZap from '@/components/icons/IconZap.vue'
+import { USER_COUNT } from '@/constants/userCount.de'
 import { personalMonthly } from '@/constants/plan.de'
 import * as englishPlans from '@/constants/plan'
 
@@ -476,13 +477,13 @@ const heroSuggestions = [
 ]
 const heroFooterItems = [
   { text: 'Keine Programmierkenntnisse nötig' },
-  { text: 'Über 56.000 aktive Nutzer' },
+  { text: `Über ${USER_COUNT} aktive Nutzer` },
   { text: 'Keine Kreditkarte nötig' },
 ]
 
 const trustbadgesTitle = [
   {
-    text: 'Über 56.000 Lehrkräfte, HR-, Marketing- und Trainingsteams vertrauen Formester',
+    text: `Über ${USER_COUNT} Lehrkräfte, Personalverantwortliche, Marketingfachleute und Trainer vertrauen Formester`,
     highlight: false,
     color: '#475467',
     bold: false,

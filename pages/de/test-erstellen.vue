@@ -311,7 +311,9 @@
                 <p class="fmstr-cmp-tc-why-pick__sub">
                   Ein Übungsquiz darf locker sein, eine Klassenarbeit oder Zertifizierungsprüfung nicht. Wenn die
                   Punktzahl zählt, brauchen Sie eine Uhr, eine faire Bewertung für geratene Antworten und einen festen
-                  Zeitraum. Das alles bietet Formester in demselben Test, den Sie gerade generiert haben.
+                  Zeitraum. Das alles bietet Formester in demselben Test, den Sie gerade generiert haben. Sie möchten
+                  lieber ein lockeres Übungsquiz erstellen? Probieren Sie den
+                  <a :href="lp('/ai-quiz-maker/')">KI-Quiz-Generator</a> aus.
                 </p>
               </header>
 
@@ -584,6 +586,7 @@ import IconTableLayout from '@/components/icons/IconTableLayout.vue'
 import IconTranslate from '@/components/icons/IconTranslate.vue'
 import IconUploadTray from '@/components/icons/IconUploadTray.vue'
 import IconUserCheck from '@/components/icons/IconUserCheck.vue'
+import { USER_COUNT } from '@/constants/userCount.de'
 import * as englishPlans from '@/constants/plan'
 
 const m = useMessages()
@@ -600,7 +603,7 @@ const heroTitle = [
   { text: 'mit automatischer Bewertung', highlight: true, color: '#000000' },
 ]
 const heroDescription =
-  'Laden Sie ein PDF oder Ihre Notizen hoch. Geben Sie einen Prompt ein, zum Beispiel „HR-Compliance-Test, 15 Fragen, auf Grundlage der angehängten Richtlinie“. In Sekunden haben Sie einen vollständigen Test mit den Lösungen.'
+  'Erstellen Sie einen Test oder eine Prüfung online. Laden Sie ein PDF oder Ihre Notizen hoch oder geben Sie einen Prompt ein, zum Beispiel „HR-Compliance-Test, 15 Fragen, auf Grundlage der angehängten Richtlinie“. In Sekunden haben Sie einen vollständigen Test mit fertigem Lösungsschlüssel. Danach können Sie ein Zeitlimit festlegen, den Test bewerten und teilen.'
 // The suggestions are prompts the AI receives, so they're written as short briefs.
 const heroSuggestions = [
   {
@@ -619,12 +622,12 @@ const heroSuggestions = [
 const heroFooterItems = [
   { text: 'Tests in Sekunden erstellen' },
   { text: 'Keine technische Einrichtung nötig' },
-  { text: 'Von 56.000 Lehrkräften, Trainern und Weiterbildungsteams genutzt' },
+  { text: `Von über ${USER_COUNT} Lehrkräften, Trainern und Weiterbildungsteams genutzt` },
 ]
 
 const trustbadgesTitle = [
   {
-    text: 'Über 56.000 Unternehmen, Lehrkräfte und Marketer weltweit vertrauen Formester',
+    text: `Über ${USER_COUNT} Unternehmen, Lehrkräfte und Marketer weltweit vertrauen Formester`,
     highlight: false,
     color: '#475467',
     bold: false,
@@ -1057,6 +1060,16 @@ const faqCategories = [
         header: 'Kann ich mit Formester eine Klassenarbeit oder Prüfung erstellen?',
         body: 'Ja. Generieren Sie die Fragen aus Ihrem Lehrplan, Ihren Notizen oder einem PDF und teilen Sie die Prüfung in Abschnitte mit je einer Seite. Legen Sie ein Zeitlimit fest, vergeben Sie Minuspunkte, wenn Sie vom Raten abhalten möchten, und bestimmen Sie, wann die Prüfung beginnt und endet. Formester bewertet Fragen mit festen Antworten beim Absenden, und die KI-Bewertung hilft bei schriftlichen Antworten.',
         body_markdown: `Ja. Generieren Sie die Fragen aus Ihrem Lehrplan, Ihren Notizen oder einem PDF und teilen Sie die Prüfung in Abschnitte mit je einer Seite. Legen Sie ein Zeitlimit fest, vergeben Sie Minuspunkte, wenn Sie vom Raten abhalten möchten, und [bestimmen Sie, wann die Prüfung beginnt und endet](${lp('/features/form-limiter/')}). Formester bewertet Fragen mit festen Antworten beim Absenden, und die [KI-Bewertung](${lp('/ai-grading-software/')}) hilft bei schriftlichen Antworten.`,
+      },
+      {
+        header: 'Gibt es ein kostenloses Online-Tool, mit dem Lehrkräfte Prüfungen erstellen können?',
+        body: 'Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, fügen einen Timer und Abschnitte hinzu und teilen sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die KI-Bewertung schlägt Punkte für schriftliche Antworten vor.',
+        body_markdown: `Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, fügen einen Timer und Abschnitte hinzu und teilen sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die [KI-Bewertung](${lp('/ai-grading-software/')}) schlägt Punkte für schriftliche Antworten vor.`,
+      },
+      {
+        header: 'Was ist der Unterschied zwischen einem Testgenerator und einem Quiz-Generator?',
+        body: 'Ein Quiz ist meist kurz, und es hängt wenig davon ab. Ein Test oder eine Prüfung zählt für die Note und braucht deshalb ein Zeitlimit, Bewertungsregeln und einen festen Zeitraum. Formester kann beides. Für kurze Übungsquizze nutzen Sie den KI-Quiz-Generator.',
+        body_markdown: `Ein Quiz ist meist kurz, und es hängt wenig davon ab. Ein Test oder eine Prüfung zählt für die Note und braucht deshalb ein Zeitlimit, Bewertungsregeln und einen festen Zeitraum. Formester kann beides. Für kurze Übungsquizze nutzen Sie den [KI-Quiz-Generator](${lp('/ai-quiz-maker/')}).`,
       },
       {
         header: 'Wie funktioniert ein KI-Testgenerator?',

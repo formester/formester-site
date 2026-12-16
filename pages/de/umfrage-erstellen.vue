@@ -515,6 +515,7 @@ import IconShieldTick from '@/components/icons/IconShieldTick.vue'
 import IconSmile from '@/components/icons/IconSmile.vue'
 import IconStar from '@/components/icons/IconStar.vue'
 import IconUser from '@/components/icons/IconUser.vue'
+import { USER_COUNT } from '@/constants/userCount.de'
 import { personalMonthly } from '@/constants/plan.de'
 import * as englishPlans from '@/constants/plan'
 
@@ -550,7 +551,7 @@ const heroSuggestions = [
 const heroFooterItems = [
   { text: 'Unbegrenzte Formulare' },
   { text: 'Keine Kreditkarte nötig' },
-  { text: 'Von über 56.000 Nutzern verwendet' },
+  { text: `Von über ${USER_COUNT} Nutzern verwendet` },
   { text: 'Dauerhaft kostenlos' },
   { text: 'Unbegrenzte Antworten' },
   { text: 'Über 100 Umfragevorlagen' },
@@ -558,7 +559,12 @@ const heroFooterItems = [
 ]
 
 const trustbadgesTitle = [
-  { text: 'Über 56.000 Unternehmen weltweit vertrauen Formester', highlight: false, color: '#475467', bold: false },
+  {
+    text: `Über ${USER_COUNT} Unternehmen weltweit vertrauen Formester`,
+    highlight: false,
+    color: '#475467',
+    bold: false,
+  },
 ]
 
 // The three surveys shown on the English page, translated.

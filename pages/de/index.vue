@@ -16,7 +16,7 @@
 
     <TrustSeals
       label="Im Einsatz bei führenden Unternehmen"
-      heading="Über 56.000 Unternehmen arbeiten mit Formester"
+      :heading="`Über ${USER_COUNT} Unternehmen arbeiten mit Formester`"
       description="Teams erfassen mit Formester Daten, erstellen Dokumente und automatisieren die nächsten Arbeitsschritte."
       showTrustBadges
       compact
@@ -49,7 +49,7 @@
       badge="In einer Minute startklar"
       heading="Ihr Formular steht, bevor der Kaffee kalt ist."
       description="Unbegrenzte Formulare und Antworten in jedem Tarif, mit persönlichem Support, wenn Sie ihn brauchen."
-      trustText="Über 56.000 Unternehmen · Unbegrenzte Antworten · Live-Support"
+      :trustText="`Über ${USER_COUNT} Unternehmen · Unbegrenzte Antworten · Live-Support`"
       :buttons="signupButtons"
       class="page-component-item"
     />
@@ -67,6 +67,7 @@ import HeroV2 from '@/components/v2/HeroV2.vue'
 import IntegrationsShowcase from '@/components/v2/IntegrationsShowcase.vue'
 import AiFormBuilderMotionSection from '@/components/v2/AiFormBuilderMotionSection.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
+import { USER_COUNT } from '@/constants/userCount.de'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const PAGE_URL = 'https://formester.com/de/'

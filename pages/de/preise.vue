@@ -89,8 +89,7 @@ import * as englishPlans from '@/constants/plan'
 
 const PAGE_URL = 'https://formester.com/de/preise/'
 const TITLE = 'Tarife und Preise | Formester'
-const DESCRIPTION =
-  'Vergleichen Sie die Tarife von Formester. Jeder Tarif enthält unbegrenzte Formulare und Antworten, und Sie können kostenlos starten. Alle Preise in US-Dollar.'
+const DESCRIPTION = `Tarife von Formester: Free mit unbegrenzten Formularen und Antworten, Personal ab ${personalYearly.price} und Business ab ${businessYearly.price} pro Monat bei jährlicher Zahlung, in US-Dollar.`
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 const isYearly = ref(true)

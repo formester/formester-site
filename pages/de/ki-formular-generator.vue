@@ -502,6 +502,7 @@ import IconPeoplePair from '@/components/icons/IconPeoplePair.vue'
 import IconSearchPlus from '@/components/icons/IconSearchPlus.vue'
 import IconUsers from '@/components/icons/IconUsers.vue'
 import IconZap from '@/components/icons/IconZap.vue'
+import { TEAM_COUNT } from '@/constants/userCount.de'
 import { businessMonthly, personalMonthly, personalYearly } from '@/constants/plan.de'
 import * as englishPlans from '@/constants/plan'
 
@@ -541,7 +542,7 @@ const heroSuggestions = [
   },
 ]
 const heroFooterItems = [
-  { text: 'Von über 56.000 Teams genutzt' },
+  { text: `Von über ${TEAM_COUNT} Teams genutzt` },
   { text: 'Bewertung 4,7/5 auf G2' },
   { text: 'Dauerhaft kostenlos' },
   { text: 'Keine Kreditkarte nötig' },
