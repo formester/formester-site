@@ -3,7 +3,7 @@
     <AiHero
       :title="heading(t.hero.title)"
       :description="t.hero.description"
-      :type="aiType"
+      type="Form"
       :buttonText="t.hero.button"
       :placeholder="t.hero.placeholder"
       :suggestions="[t.hero.suggestions.first, t.hero.suggestions.compliance, t.hero.suggestions.javascript]"
@@ -438,7 +438,7 @@ import IconUploadTray from '@/components/icons/IconUploadTray.vue'
 import IconUserCheck from '@/components/icons/IconUserCheck.vue'
 import * as plans from '@/constants/plan'
 import { heading, splitLinks } from '~/i18n/pageText.js'
-import { DEFAULT_LOCALE, LOCALES, SITE_URL } from '~/i18n/routes.js'
+import { LOCALES, SITE_URL } from '~/i18n/routes.js'
 
 // One layout for every language. The text is in i18n/pages/test-creator/,
 // one file per language, so a section added or removed here changes all of them.
@@ -449,9 +449,6 @@ const locale = useLocale()
 
 const S3 = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/'
 const image = (file, width, height, imageAlt = '') => ({ imageUrl: S3 + file, imageAlt, width, height })
-
-// English still builds a plain form from the prompt, the other languages a scored quiz.
-const aiType = locale.value === DEFAULT_LOCALE ? 'Form' : 'Score Quiz'
 
 // The first questions of three generated tests. `correct` is the index of the right option;
 // questions without options are open questions with a model answer.
