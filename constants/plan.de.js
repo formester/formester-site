@@ -1,13 +1,11 @@
 // Plans and the comparison table for the German pricing page (/de/preise/).
 //
-// Built from the English data in plan.js, so prices, limits, ticks and links
-// always match the English page. Only the text goes through DE below. When
-// plan.js gains a string, add its German here: tests/plan-de.test.mjs lists any
-// that are missing, and until then the English text shows.
-import * as en from './plan.js'
-import { SITE_URL, localizedPath } from '../i18n/routes.js'
+// Prices, limits, ticks and links come from plan.js, so only the text is here.
+// When plan.js gains a string, add its German: tests/translated-plans.test.mjs
+// lists any that are missing, and until then the English text shows.
+import { translatePlans } from './translatePlans.js'
 
-export const DE = {
+export const WORDS = {
   // Plan descriptions
   'For individuals who need to quickly collect data through forms.':
     'Für Einzelpersonen, die schnell Daten über Formulare erfassen möchten.',
@@ -284,58 +282,17 @@ export const DE = {
   'Get a dedicated expert to help you solve your queries': 'Eine feste Ansprechperson hilft bei Ihren Fragen',
 }
 
-// Ticks ("Yes"), dashes and numbers carry no text.
-const isText = (value) => typeof value === 'string' && /\p{L}|\$/u.test(value) && value !== 'Yes'
-
-const t = (value) => (isText(value) && Object.hasOwn(DE, value) ? DE[value] : value)
-
-// "$13" -> "13 $", the German order for an amount and its currency.
-const price = (value) => value?.replace(/^\$(.+)$/, '$1 $')
-
-// Links to pages that have a German version go there instead.
-export const localizeLink = (url) => {
-  if (!url?.startsWith(SITE_URL)) return url
-  const path = url.slice(SITE_URL.length)
-  const german = localizedPath(path, 'de')
-  return german === path ? url : SITE_URL + german
-}
-
-const plan = (p) => ({
-  ...p,
-  ...(p.price && { price: price(p.price), prevPrice: price(p.prevPrice) }),
-  description: t(p.description),
-  features: p.features.map(t),
+export const {
+  free,
+  enterprise,
+  personalMonthly,
+  businessMonthly,
+  personalYearly,
+  businessYearly,
+  comparisonTableFeatures,
+} = translatePlans({
+  words: WORDS,
+  locale: 'de',
+  // "$13" -> "13 $", the German order for an amount and its currency.
+  price: (value) => value.replace(/^\$(.+)$/, '$1 $'),
 })
-
-export const free = plan(en.free)
-export const enterprise = plan(en.enterprise)
-export const personalMonthly = plan(en.personalMonthly)
-export const businessMonthly = plan(en.businessMonthly)
-export const personalYearly = plan(en.personalYearly)
-export const businessYearly = plan(en.businessYearly)
-
-export const comparisonTableFeatures = en.comparisonTableFeatures.map((category) => ({
-  category: t(category.category),
-  features: category.features.map((f) => ({
-    ...f,
-    name: t(f.name),
-    description: t(f.description),
-    free: t(f.free),
-    pro: t(f.pro),
-    business: t(f.business),
-    link: localizeLink(f.link),
-  })),
-}))
-
-/** English strings in plan.js that DE has no German for yet. */
-export function untranslated() {
-  const plans = [en.free, en.enterprise, en.personalMonthly, en.businessMonthly, en.personalYearly, en.businessYearly]
-  const strings = [
-    ...plans.flatMap((p) => [p.description, ...p.features]),
-    ...en.comparisonTableFeatures.flatMap((c) => [
-      c.category,
-      ...c.features.flatMap((f) => [f.name, f.description, f.free, f.pro, f.business]),
-    ]),
-  ]
-  return [...new Set(strings.filter((s) => isText(s) && !Object.hasOwn(DE, s)))]
-}

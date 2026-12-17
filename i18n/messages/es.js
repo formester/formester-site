@@ -1,0 +1,374 @@
+// Spanish text for shared components. Same keys as en.js (tests/messages.test.mjs
+// checks that). Neutral Latin American Spanish with "tú", one version for every
+// country. Plan names stay Free, Personal, Business and Enterprise, as in the app.
+
+export default {
+  links: {
+    // The app has no Spanish yet, so it opens in English until it does.
+    signup: 'https://app.formester.com/users/sign_up?locale=es',
+    login: 'https://app.formester.com/users/sign_in?locale=es',
+  },
+
+  nav: {
+    login: 'Ingresar',
+    startFree: 'Empezar gratis',
+    toggle: 'Abrir o cerrar el menú',
+    menuIconAlt: 'Menú',
+    short: {
+      aiFormGenerator: 'Formularios',
+      surveys: 'Encuestas con IA',
+      questionnaires: 'Encuestas',
+      quizzes: 'Quizzes',
+      tests: 'Exámenes',
+      pricing: 'Precios',
+    },
+  },
+
+  footer: {
+    tagline:
+      'El creador de formularios con IA para equipos que avanzan rápido sin descuidar el cumplimiento normativo.',
+    hipaaTitle: 'Ver nuestro estado de cumplimiento de HIPAA',
+    hipaaAlt: 'Cumple con HIPAA, verificado por Accountable',
+    copyright: (year) => `© ${year} Formester, Inc. Todos los derechos reservados.`,
+    legal: {
+      dpa: 'DPA',
+      privacy: 'Privacidad',
+      terms: 'Términos',
+      cookies: 'Cookies',
+      status: 'Estado',
+      security: 'Seguridad',
+    },
+    short: {
+      product: 'Producto',
+      company: 'Empresa',
+      aiFormGenerator: 'Formularios con IA',
+      surveys: 'Encuestas con IA',
+      questionnaires: 'Crear encuestas',
+      quizzes: 'Crear quiz',
+      tests: 'Generador de exámenes',
+      pricing: 'Precios',
+      about: 'Quiénes somos',
+      security: 'Seguridad',
+      contact: 'Contacto',
+      help: 'Centro de ayuda',
+    },
+  },
+
+  languageSwitcher: {
+    label: (language) => `${language}, elegir idioma`,
+  },
+
+  languageBar: {
+    text: 'Esta página también está disponible en español.',
+    cta: 'Ver en español',
+    close: 'Cerrar',
+  },
+
+  cookieBanner: {
+    label: 'Consentimiento de cookies',
+    heading: 'Usamos cookies para mejorar tu experiencia',
+    text: 'Las cookies nos ayudan a entender el rendimiento del sitio, cómo se usa y qué problemas técnicos tiene. Más información en nuestra',
+    policyLink: 'Política de cookies',
+    reject: 'Rechazar',
+    accept: 'Aceptar',
+  },
+
+  callToAction: {
+    heading: '¿Quieres crear tu formulario perfecto?',
+    description: 'Formester es la forma más fácil de crear formularios, recopilar datos y automatizar tu trabajo',
+    button: 'Empieza gratis',
+  },
+
+  faq: {
+    badge: 'Preguntas frecuentes',
+    heading: 'Lo que más nos preguntan.',
+    description:
+      'Aquí tienes las respuestas a las preguntas más comunes. Si necesitas más ayuda, escribe a nuestro equipo.',
+  },
+
+  testimonials: {
+    badge: 'Testimonios',
+    readMore: 'Leer más',
+    readLess: 'Leer menos',
+    previous: 'Testimonio anterior',
+    next: 'Testimonio siguiente',
+    quote: (text) => `“${text}”`,
+  },
+
+  trustSeals: {
+    label: 'Organizaciones líderes confían en nosotros',
+  },
+
+  trustBadges: {
+    fiveStars: '5 estrellas',
+    fourAndHalfStars: '4,5 estrellas',
+  },
+
+  integrations: {
+    badge: 'Integraciones',
+    heading: 'Se conecta con tus herramientas.',
+    description:
+      'Conexiones nativas con más de 50 herramientas, además de webhooks y una API tipada para todo lo demás.',
+    browseAll: 'Ver todas las integraciones',
+  },
+
+  cardCarousel: {
+    previous: 'Tarjeta anterior',
+    next: 'Tarjeta siguiente',
+  },
+
+  cardGrid: {
+    learnMore: 'Más información',
+  },
+
+  featureShowcase: {
+    step: (n) => `PASO ${n}`,
+    imageAlt: 'Imagen de la función',
+  },
+
+  benefits: {
+    iconAlt: 'Icono de la función',
+  },
+
+  heroV2: {
+    screenshotAlt: 'Panel de Formester',
+  },
+
+  templateCard: {
+    preview: 'Vista previa',
+    useTemplate: 'Usar plantilla',
+  },
+
+  templatePreview: {
+    label: 'Vista previa del formulario',
+    banner: 'Esta es una vista previa de solo lectura. Las respuestas no se guardan.',
+    badge: 'Modo de vista previa',
+    close: 'Cerrar vista previa',
+    frameTitle: 'Vista previa completa del formulario',
+  },
+
+  aiHero: {
+    button: 'Generar formulario',
+    placeholder: 'Describe el formulario que necesitas…',
+    footer: ['Gratis para siempre', 'Sin tarjeta de crédito', 'Tu prompt es privado'],
+    suggestionsTitle: 'Prueba un ejemplo',
+    usePrompt: 'Haz clic para usar este prompt',
+    templatesText: '¿Prefieres uno ya hecho? Ver plantillas (en inglés)',
+    dropFiles: 'Suelta los archivos aquí',
+    attach: 'Agregar PDF o imagen',
+    removeFile: (name) => `Quitar ${name}`,
+    limits: (files, mb) => `Hasta ${files} archivos de ${mb} MB`,
+    waitForUploads: 'Espera a que terminen de subir tus archivos',
+    promptFirst: 'Escribe primero tu prompt o elige un ejemplo de abajo',
+    generating: 'Generando tu formulario…',
+    generatingHint: 'Puede tardar un minuto. ¡Ya casi está!',
+    progress: (n) => `${n}% completado`,
+    tryAnother: 'Probar otro',
+    saveNote: '¿Aún no tienes cuenta? Guarda tu formulario y sigue editándolo gratis.',
+    saveCta: 'Guardar este formulario gratis',
+    previewTitle: 'Vista previa del formulario',
+    error: 'No pudimos generar tu formulario. Inténtalo de nuevo.',
+    uploadErrors: {
+      tooMany: (max) => `Máximo ${max} archivos.`,
+      unsupported: 'Este tipo de archivo no es compatible. Sube un PDF o una imagen.',
+      tooLarge: 'El archivo supera el límite de 10 MB.',
+      failed: 'No se pudo subir el archivo. Inténtalo de nuevo.',
+    },
+  },
+
+  pricing: {
+    // Plan names stay English, as in the app.
+    plans: {
+      free: 'Free',
+      personal: 'Personal',
+      business: 'Business',
+    },
+    perMonth: 'al mes',
+    letsTalk: 'Hablemos',
+    popular: 'Popular',
+    mostPopular: 'EL MÁS POPULAR',
+    freeForever: 'Gratis para siempre',
+    contactSales: 'Contactar a ventas',
+    startForFree: 'Empezar gratis',
+    getStarted: 'Empezar',
+    getStartedTable: 'Empezar',
+    included: 'Incluido',
+    infoIconAlt: 'Icono de ayuda',
+  },
+
+  platform: {
+    eyebrow: 'Una plataforma conectada',
+    heading: 'Recopila datos una vez. Úsalos en todas partes.',
+    description:
+      'Recibe datos por formularios o sistemas conectados y úsalos para generar documentos, ejecutar flujos de trabajo y automatizar lo que sigue.',
+    tabs: {
+      forms: {
+        label: 'Formularios',
+        cta: 'Ver formularios',
+        title: 'Recopila la información correcta de cualquier persona.',
+        description:
+          'Crea con IA, parte de una plantilla o un PDF y prellena cada formulario con los datos que ya tienes.',
+        features: [
+          {
+            title: 'Crea más rápido',
+            description: 'Convierte un prompt, una plantilla o un PDF en un formulario editable en minutos.',
+          },
+          {
+            title: 'Pregunta solo lo importante',
+            description: 'Usa lógica y datos existentes para preguntar a cada persona solo lo necesario.',
+          },
+        ],
+      },
+      database: {
+        label: 'Base de datos',
+        cta: 'Ver datos conectados',
+        title: 'Reúne los datos de tu negocio y ponlos a trabajar.',
+        description:
+          'Guarda las respuestas de tus formularios, importa registros de otros sistemas y reutiliza los mismos datos en formularios, documentos, flujos de trabajo y automatizaciones.',
+        features: [
+          {
+            title: 'Reúne tus datos',
+            description: 'Combina respuestas de formularios con registros de hojas de cálculo, apps y API.',
+          },
+          {
+            title: 'Úsalos en todas partes',
+            description:
+              'Prellena formularios, completa documentos e impulsa cada proceso desde una sola base de datos.',
+          },
+        ],
+      },
+      documents: {
+        label: 'Documentos',
+        cta: 'Ver documentos',
+        title: 'Convierte datos en vivo en documentos listos para usar.',
+        description:
+          'Completa contratos, facturas, certificados y PDF con datos de formularios, de la base de datos o de sistemas conectados.',
+        features: [
+          {
+            title: 'Usa tus propias plantillas',
+            description: 'Diseña documentos cuidados que sigan tu marca y tu proceso actual.',
+          },
+          {
+            title: 'Genera y entrega',
+            description: 'Crea el documento adecuado con datos actuales y envíalo automáticamente.',
+          },
+        ],
+      },
+      workflows: {
+        label: 'Flujos de trabajo',
+        cta: 'Ver flujos de trabajo',
+        title: 'Guía a datos y personas en cada paso.',
+        description:
+          'Crea procesos de varios pasos con formularios, asignaciones, aprobaciones, documentos y decisiones humanas.',
+        features: [
+          {
+            title: 'Coordina a cada participante',
+            description: 'Da a cada persona el paso, los datos y la decisión que le tocan en el momento justo.',
+          },
+          {
+            title: 'Conserva todo el contexto',
+            description: 'Lleva el mismo registro desde la solicitud hasta la revisión, la aprobación y la entrega.',
+          },
+        ],
+      },
+      automations: {
+        label: 'Automatizaciones',
+        cta: 'Ver automatizaciones',
+        title: 'Ejecuta la siguiente acción sin seguimiento manual.',
+        description:
+          'Responde a envíos de formularios, cambios en registros y eventos de flujos de trabajo con correos, integraciones, acciones de IA y tareas en segundo plano.',
+        features: [
+          {
+            title: 'Responde a cualquier evento',
+            description: 'Activa mensajes y acciones a tiempo cada vez que cambien los datos o el estado.',
+          },
+          {
+            title: 'Conecta cada sistema',
+            description: 'Envía datos a las apps y API que tu negocio ya usa.',
+          },
+        ],
+      },
+    },
+    formsMock: {
+      ai: 'IA',
+      prompt: 'Crea un formulario de alta',
+      title: 'Alta de clientes',
+      ready: 'Listo',
+      fields: [
+        { label: 'Nombre completo', type: 'Texto corto' },
+        { label: 'Correo del trabajo', type: 'Correo' },
+        { label: 'Subir documentos', type: 'Archivo' },
+      ],
+      logic: 'Pregunta condicional agregada',
+      flowLabel: 'Los datos del envío pasan a la plataforma conectada',
+      flow: ['Envío', 'Base de datos', 'Flujo'],
+    },
+    databaseMock: {
+      eyebrow: 'Base de datos',
+      title: 'Registros de clientes',
+      sources: '3 fuentes conectadas',
+      columns: ['Nombre', 'Estado', 'Fuente'],
+      statuses: { ready: 'Listo', review: 'Revisión', new: 'Nuevo' },
+      sourceNames: { form: 'Formulario', hubspot: 'HubSpot', csv: 'CSV' },
+      usesLabel: 'Usa estos datos en',
+      uses: ['Formularios', 'Documentos', 'Flujos'],
+    },
+    documentsMock: {
+      invoice: 'FACTURA',
+      certificate: 'CERTIFICADO',
+      contract: 'CONTRATO',
+      quote: 'COTIZACIÓN',
+    },
+    workflowsMock: {
+      eyebrow: 'Alta de clientes',
+      title: 'Flujo de trabajo',
+      live: 'Activo',
+      steps: [
+        { title: 'El cliente envía sus datos', detail: 'Paso de formulario', state: 'Hecho' },
+        { title: 'El equipo revisa los datos', detail: 'Aprobación humana', state: 'Activo' },
+        { title: 'Generar contrato', detail: 'Paso de documento', state: 'Sigue' },
+        { title: 'Enviar a firmar', detail: 'Último paso', state: 'En cola' },
+      ],
+    },
+    automationsMock: {
+      newMessage: 'Mensaje nuevo',
+      to: 'Para',
+      subject: 'Asunto',
+      subjectText: '¡Gracias por tu envío! 🎉',
+    },
+  },
+
+  aiBuilderDemo: {
+    eyebrow: 'Creador de formularios con IA',
+    heading: 'De una idea a un formulario que funciona',
+    description:
+      'Describe lo que necesitas. El agente de IA de Formester organiza las preguntas, agrega lógica y validación, y te da un formulario listo para editar y publicar.',
+    frameTitle: 'El agente de IA de Formester crea y revisa un formulario de alta de clientes',
+    // Built by scripts/translate-motion-demo.mjs
+    frameSrc: '/ai-form-builder-motion/index.es.html',
+    cta: 'Probar el creador con IA',
+    mobile: {
+      label: 'Formulario de alta de clientes generado con IA, listo para publicar',
+      ai: 'IA',
+      agentTitle: 'Creado a partir de tu descripción',
+      agentDetail: '7 campos · lógica y validación agregadas',
+      ready: 'Listo',
+      formTitle: 'Alta de clientes',
+      formIntro: 'Cuéntanos sobre tu empresa y tu proyecto.',
+      publish: 'Listo para publicar',
+      companySection: 'Datos de la empresa',
+      contactName: 'Nombre de contacto',
+      contactNameHint: 'Nombre y apellido',
+      workEmail: 'Correo del trabajo',
+      workEmailHint: 'nombre@empresa.com',
+      companyName: 'Nombre de la empresa',
+      companyNameHint: 'Razón social',
+      projectSection: 'Requisitos del proyecto',
+      projectType: 'Tipo de proyecto',
+      projectChoices: ['Rediseño web', 'Producto nuevo'],
+      documents: 'Documentos de apoyo',
+      upload: 'Subir archivos',
+      consent: 'Consentimiento incluido',
+    },
+  },
+}

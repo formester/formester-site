@@ -9,15 +9,6 @@
 // Add a language to an entry in the same PR as its text file, never before:
 // hreflang must only point at pages that exist. tests/localized-routes.test.mjs
 // checks that every path here has its text.
-//
-// Slugs locked from the keyword research, for the pages still to come:
-//   /                     /es/                        /de/
-//   /pricing/             /es/precios/                /de/preise/
-//   /ai-form-generator/   /es/formularios-con-ia/     /de/ki-formular-generator/
-//   /questionnaire-maker/ /es/crear-encuestas/        /de/fragebogen-erstellen/
-//   /test-creator/        /es/generador-de-examenes/  /de/test-erstellen/
-//   /ai-survey-generator/ /es/encuestas-con-ia/       /de/umfrage-erstellen/
-//   /ai-quiz-maker/       /es/crear-quiz/             /de/quiz-erstellen/
 
 export const SITE_URL = 'https://formester.com'
 
@@ -31,13 +22,13 @@ export const LOCALES = {
 }
 
 export const TRANSLATIONS = [
-  { en: '/', de: '/de/' },
-  { en: '/pricing/', de: '/de/preise/' },
-  { en: '/ai-form-generator/', de: '/de/ki-formular-generator/' },
-  { en: '/questionnaire-maker/', de: '/de/fragebogen-erstellen/' },
-  { en: '/test-creator/', de: '/de/test-erstellen/' },
-  { en: '/ai-survey-generator/', de: '/de/umfrage-erstellen/' },
-  { en: '/ai-quiz-maker/', de: '/de/quiz-erstellen/' },
+  { en: '/', es: '/es/', de: '/de/' },
+  { en: '/pricing/', es: '/es/precios/', de: '/de/preise/' },
+  { en: '/ai-form-generator/', es: '/es/formularios-con-ia/', de: '/de/ki-formular-generator/' },
+  { en: '/questionnaire-maker/', es: '/es/crear-encuestas/', de: '/de/fragebogen-erstellen/' },
+  { en: '/test-creator/', es: '/es/generador-de-examenes/', de: '/de/test-erstellen/' },
+  { en: '/ai-survey-generator/', es: '/es/encuestas-con-ia/', de: '/de/umfrage-erstellen/' },
+  { en: '/ai-quiz-maker/', es: '/es/crear-quiz/', de: '/de/quiz-erstellen/' },
 ]
 
 /**
