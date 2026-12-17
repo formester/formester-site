@@ -19,16 +19,28 @@ export const LOCALES = {
   en: { lang: 'en', hreflang: 'en', ogLocale: 'en_US', name: 'English' },
   es: { lang: 'es', hreflang: 'es', ogLocale: 'es_LA', name: 'Español' },
   de: { lang: 'de', hreflang: 'de', ogLocale: 'de_DE', name: 'Deutsch' },
+  // Written for Brazil. hreflang is the language only, so it also serves Portugal.
+  pt: { lang: 'pt', hreflang: 'pt', ogLocale: 'pt_BR', name: 'Português' },
 }
 
 export const TRANSLATIONS = [
-  { en: '/', es: '/es/', de: '/de/' },
-  { en: '/pricing/', es: '/es/precios/', de: '/de/preise/' },
-  { en: '/ai-form-generator/', es: '/es/formularios-con-ia/', de: '/de/ki-formular-generator/' },
-  { en: '/questionnaire-maker/', es: '/es/crear-encuestas/', de: '/de/fragebogen-erstellen/' },
-  { en: '/test-creator/', es: '/es/generador-de-examenes/', de: '/de/test-erstellen/' },
-  { en: '/ai-survey-generator/', es: '/es/encuestas-con-ia/', de: '/de/umfrage-erstellen/' },
-  { en: '/ai-quiz-maker/', es: '/es/crear-quiz/', de: '/de/quiz-erstellen/' },
+  { en: '/', es: '/es/', de: '/de/', pt: '/pt/' },
+  { en: '/pricing/', es: '/es/precios/', de: '/de/preise/', pt: '/pt/precos/' },
+  {
+    en: '/ai-form-generator/',
+    es: '/es/formularios-con-ia/',
+    de: '/de/ki-formular-generator/',
+    pt: '/pt/formulario-com-ia/',
+  },
+  {
+    en: '/questionnaire-maker/',
+    es: '/es/crear-encuestas/',
+    de: '/de/fragebogen-erstellen/',
+    pt: '/pt/questionario-online/',
+  },
+  { en: '/test-creator/', es: '/es/generador-de-examenes/', de: '/de/test-erstellen/', pt: '/pt/gerador-de-provas/' },
+  { en: '/ai-survey-generator/', es: '/es/encuestas-con-ia/', de: '/de/umfrage-erstellen/', pt: '/pt/criar-pesquisa/' },
+  { en: '/ai-quiz-maker/', es: '/es/crear-quiz/', de: '/de/quiz-erstellen/', pt: '/pt/criar-quiz/' },
 ]
 
 /**

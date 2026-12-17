@@ -12,9 +12,10 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import * as de from '../i18n/motion-demo/de.js'
 import * as es from '../i18n/motion-demo/es.js'
+import * as pt from '../i18n/motion-demo/pt.js'
 import { recordTranslation } from './check-translations.mjs'
 
-export const DEMO_WORDS = { de, es }
+export const DEMO_WORDS = { de, es, pt }
 
 const DIR = fileURLToPath(new URL('../public/ai-form-builder-motion/', import.meta.url))
 const SOURCE = 'public/ai-form-builder-motion/index.html'

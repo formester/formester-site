@@ -3,6 +3,7 @@ import test from 'node:test'
 import * as en from '../constants/plan.js'
 import * as de from '../constants/plan.de.js'
 import * as es from '../constants/plan.es.js'
+import * as pt from '../constants/plan.pt.js'
 import { localizeLink, untranslated } from '../constants/translatePlans.js'
 import { SITE_URL, localizedPath } from '../i18n/routes.js'
 
@@ -21,6 +22,14 @@ const LANGUAGES = {
     price: (amount) => `US$${amount}`,
     runs: ['100 al mes', '1.000 al mes', '10.000 al mes'],
     formal: /\busted(es)?\b/i,
+  },
+  pt: {
+    plans: pt,
+    // A no-break space, as in constants/plan.pt.js.
+    price: (amount) => `US$ ${amount}`,
+    runs: ['100 por mês', '1.000 por mês', '10.000 por mês'],
+    // Brazil says "você"; "tu" and its forms read as Portugal or regional.
+    informal: /\b(tu|teus?|tuas?)\b/i,
   },
 }
 
