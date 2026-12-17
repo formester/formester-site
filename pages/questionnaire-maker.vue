@@ -539,7 +539,8 @@
                 <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
                   People often use the three words for the same thing. The difference tells you which template to
                   start from. Read more in
-                  <a href="/blog/survey-vs-questionnaire/">survey vs questionnaire</a>.
+                  <a href="/blog/survey-vs-questionnaire/">survey vs questionnaire</a>, or compare options in our
+                  <a href="/blog/best-questionnaire-software/">best questionnaire software</a> guide.
                 </p>
               </header>
 
