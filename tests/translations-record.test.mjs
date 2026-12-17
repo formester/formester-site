@@ -25,10 +25,6 @@ function tempRoot(files) {
   return root
 }
 
-// The page file behind a route path, e.g. "/de/" -> "pages/de/index.vue".
-const pageFile = (path) =>
-  [`pages${path}index.vue`, `pages${path.slice(0, -1)}.vue`].find((file) => existsSync(`${ROOT}${file}`))
-
 test('blobHash gives the same id as git hash-object', () => {
   assert.equal(blobHash('hello\n'), 'ce013625030ba8dba906f756967f9e9ca394464a')
   assert.equal(blobHash('Größe\n'), blobHash(Buffer.from('Größe\n')))
@@ -109,18 +105,12 @@ test('marking a translation done fails for a missing file or an unknown source',
 test('every translation records the English file it came from and is up to date with it', () => {
   const record = readRecord()
   for (const entry of TRANSLATIONS) {
-    // Pages with one layout for every language keep their text in i18n/pages/<page>/.
     const text = `i18n/pages/${entry[DEFAULT_LOCALE].slice(1, -1) || 'home'}/`
-    const shared = existsSync(`${ROOT}${text}`)
-    const english = shared ? `${text}${DEFAULT_LOCALE}.js` : pageFile(entry[DEFAULT_LOCALE])
-    assert.ok(english, `no page file for ${entry[DEFAULT_LOCALE]}`)
-    for (const [locale, path] of Object.entries(entry)) {
-      if (locale === DEFAULT_LOCALE) continue
-      const file = shared ? `${text}${locale}.js` : pageFile(path)
-      assert.ok(file, `no page file for ${path}`)
+    const english = `${text}${DEFAULT_LOCALE}.js`
+    for (const locale of Object.keys(entry).filter((code) => code !== DEFAULT_LOCALE)) {
       assert.ok(
-        record[file]?.[english],
-        `i18n/translated-from.json doesn't record ${file} as translated from ${english}`,
+        record[`${text}${locale}.js`]?.[english],
+        `i18n/translated-from.json doesn't record ${text}${locale}.js as translated from ${english}`,
       )
     }
   }

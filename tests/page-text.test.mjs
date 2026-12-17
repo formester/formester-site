@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import test from 'node:test'
 import { DEFAULT_LOCALE } from '../i18n/routes.js'
-import { localizeLinks, splitLinks } from '../i18n/pageText.js'
+import { heading, localizeLinks, splitLinks } from '../i18n/pageText.js'
 import { addTranslatedPages } from '../utils/translatedPages.js'
 
 const TEXT_DIR = fileURLToPath(new URL('../i18n/pages/', import.meta.url))
@@ -101,16 +101,29 @@ test('text is split at its links', () => {
   assert.deepEqual(splitLinks('No links (here) [or here].'), [{ text: 'No links (here) [or here].' }])
 })
 
-test('a translated path uses the English page file unless it has its own', () => {
+test('words between ** are highlighted in a title', () => {
+  assert.deepEqual(heading('Make a **free survey** now'), [
+    { text: 'Make a ', highlight: false },
+    { text: 'free survey', highlight: true },
+    { text: ' now', highlight: false },
+  ])
+  assert.deepEqual(heading('**Free** surveys', { color: '#000000' }), [
+    { text: 'Free', highlight: true, color: '#000000' },
+    { text: ' surveys', highlight: false, color: '#000000' },
+  ])
+})
+
+test('a translated path uses the English page file', () => {
   const pages = [
     { name: 'index', path: '/', file: 'pages/index.vue' },
     { name: 'pricing', path: '/pricing', file: 'pages/pricing.vue' },
-    { name: 'de', path: '/de', file: 'pages/de/index.vue' },
   ]
   addTranslatedPages(pages, [{ en: '/', de: '/de/', fr: '/fr/' }, PRICING])
-  assert.deepEqual(pages.slice(3), [
+  assert.deepEqual(pages.slice(2), [
+    { name: 'index-de', path: '/de', file: 'pages/index.vue' },
     { name: 'index-fr', path: '/fr', file: 'pages/index.vue' },
     { name: 'pricing-de', path: '/de/preise', file: 'pages/pricing.vue' },
   ])
   assert.throws(() => addTranslatedPages([], [PRICING]), /\/pricing\/ is in i18n\/routes\.js but has no page file/)
+  assert.throws(() => addTranslatedPages(pages, [PRICING]), /\/de\/preise\/ has its own page file/)
 })

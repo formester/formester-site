@@ -1,4 +1,3 @@
-
 .fmstr-cmp-survey-previews {
   --fmstr-cmp-survey-previews-bg-card: #ffffff;
   --fmstr-cmp-survey-previews-bg-tint: #f7f3ff;
@@ -1475,7 +1474,7 @@
 }
 
 /* Links in the body sit on the dark card, so they need the light link colour. */
-.fmstr-cmp-privacy-data-trust__body a {
+.fmstr-cmp-privacy-data-trust__body :deep(a) {
   color: var(--fmstr-cmp-privacy-data-trust-fg-link);
   text-decoration: underline;
 }

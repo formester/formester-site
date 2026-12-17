@@ -259,6 +259,7 @@ import IconSquareCheck from '@/components/icons/IconSquareCheck.vue'
 import IconTarget from '@/components/icons/IconTarget.vue'
 import IconUsersDuo from '@/components/icons/IconUsersDuo.vue'
 import * as plans from '@/constants/plan'
+import { heading } from '~/i18n/pageText.js'
 import { LOCALES, SITE_URL } from '~/i18n/routes.js'
 
 // One layout for every language. The text is in i18n/pages/questionnaire-maker/,
@@ -266,8 +267,6 @@ import { LOCALES, SITE_URL } from '~/i18n/routes.js'
 const t = await usePageText(import.meta.glob('~/i18n/pages/questionnaire-maker/*.js', { import: 'default' }))
 const lp = useLocalePath()
 const locale = useLocale()
-
-const heading = (text, options) => [{ text, highlight: false, ...options }]
 
 const suggestions = [
   { icon: 'graduation-cap', ...t.hero.suggestions.students },

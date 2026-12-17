@@ -4,11 +4,11 @@
 //
 // One page file serves every language of a page. Its text is in
 // i18n/pages/<page>/<language>.js, and utils/translatedPages.js adds the routes
-// from this list. Pages not moved to that yet have their own file in pages/de/.
+// from this list.
 //
 // Add a language to an entry in the same PR as its text file, never before:
 // hreflang must only point at pages that exist. tests/localized-routes.test.mjs
-// checks that every path here has its file.
+// checks that every path here has its text.
 //
 // Slugs locked from the keyword research, for the pages still to come:
 //   /                     /es/                        /de/

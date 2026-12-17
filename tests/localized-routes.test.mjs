@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
-import { join, relative } from 'node:path'
+import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import test from 'node:test'
 import {
@@ -97,30 +97,29 @@ test('the language bar suggests the first browser language the page exists in', 
   assert.equal(suggestedVersion('/pricing/', undefined, [page]), null)
 })
 
-test('every translated path has a page or text file and every localized page file is listed', () => {
-  const listed = TRANSLATIONS.flatMap((entry) => Object.values(entry))
+test('every translated path has its text file, and the English page reads it', () => {
   for (const entry of TRANSLATIONS) {
     const english = pageFile(entry[DEFAULT_LOCALE])
     assert.ok(english, `${entry[DEFAULT_LOCALE]} is in i18n/routes.js but has no page file`)
 
+    const text = `i18n/pages/${textFolder(entry[DEFAULT_LOCALE])}`
+    assert.ok(readFileSync(english, 'utf8').includes(`~/${text}/*.js`), `${english} doesn't read ${text}`)
+
     for (const [locale, path] of Object.entries(entry)) {
       assert.ok(LOCALES[locale], `unknown locale "${locale}"`)
-      const own = pageFile(path)
-      if (own) {
-        assert.match(readFileSync(own, 'utf8'), /use(LocalizedHead|PageHead)\(/, `${path} must set its language head`)
-        continue
-      }
-      // Without its own file the path shows the English page, so that page must read its text per language.
-      const text = `i18n/pages/${textFolder(entry[DEFAULT_LOCALE])}`
-      assert.ok(existsSync(join(ROOT, text, `${locale}.js`)), `${path} has no page file and no ${text}/${locale}.js`)
-      assert.ok(readFileSync(english, 'utf8').includes(`~/${text}/*.js`), `${english} doesn't read ${text}`)
+      assert.ok(existsSync(join(ROOT, text, `${locale}.js`)), `${path} has no ${text}/${locale}.js`)
     }
   }
+})
 
-  for (const locale of Object.keys(LOCALES).filter((code) => code !== DEFAULT_LOCALE)) {
-    for (const path of pagePaths(join(PAGES_DIR, locale))) {
-      assert.ok(listed.includes(path), `${path} has a page file but isn't in i18n/routes.js`)
-    }
+test('every language with a text file is listed, and no page has a file per language', () => {
+  for (const folder of readdirSync(join(ROOT, 'i18n/pages'))) {
+    const entry = TRANSLATIONS.find((item) => textFolder(item[DEFAULT_LOCALE]) === folder)
+    const files = readdirSync(join(ROOT, 'i18n/pages', folder)).map((file) => file.replace('.js', ''))
+    assert.deepEqual(files.sort(), Object.keys(entry ?? {}).sort(), `i18n/pages/${folder} and i18n/routes.js differ`)
+  }
+  for (const locale of Object.keys(LOCALES)) {
+    assert.ok(!existsSync(join(PAGES_DIR, locale)), `pages/${locale}/ would copy the layout: use i18n/pages/ instead`)
   }
 })
 
@@ -176,17 +175,4 @@ function textFolder(path) {
 function pageFile(path) {
   const base = join(PAGES_DIR, path)
   return [join(base, 'index.vue'), `${base.replace(/\/$/, '')}.vue`].find((file) => existsSync(file))
-}
-
-function pagePaths(dir) {
-  if (!existsSync(dir)) return []
-  return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
-    const full = join(dir, entry.name)
-    if (entry.isDirectory()) return pagePaths(full)
-    if (!entry.name.endsWith('.vue')) return []
-    const route = relative(PAGES_DIR, full)
-      .replace(/(^|\/)index\.vue$/, '')
-      .replace(/\.vue$/, '')
-    return [`/${route}/`.replace(/\/+/g, '/')]
-  })
 }

@@ -42,3 +42,18 @@ export function splitLinks(text) {
   if (end < text.length) parts.push({ text: text.slice(end) })
   return parts
 }
+
+/**
+ * Splits a title into the parts the heading components take. Words between **
+ * are highlighted.
+ * @param {string} title e.g. "Make a **free survey**"
+ * @param {object} [options] added to every part, e.g. { color: '#000000' }
+ * @returns {Array<{text: string, highlight: boolean}>}
+ *   e.g. [{text: "Make a ", highlight: false}, {text: "free survey", highlight: true}]
+ */
+export function heading(title, options) {
+  return title
+    .split('**')
+    .map((text, index) => ({ text, highlight: index % 2 === 1, ...options }))
+    .filter(({ text }) => text)
+}

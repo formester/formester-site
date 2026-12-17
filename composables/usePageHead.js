@@ -5,7 +5,7 @@ const IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_lo
 /**
  * Title, description, canonical, hreflang and share tags for a page whose text
  * comes from usePageText().
- * @param {{title: string, description: string, keywords: string, modified: string}} meta
+ * @param {{title: string, description: string, keywords?: string, modified: string}} meta
  *   modified is the day this language's text last changed, e.g. "2026-12-15"
  * @returns {{url: string}} the page's full URL, e.g. {url: "https://formester.com/de/preise/"}
  */
@@ -18,7 +18,7 @@ export function usePageHead({ title, description, keywords, modified }) {
     link: [{ hid: 'canonical', rel: 'canonical', href: url }],
     meta: [
       { hid: 'description', name: 'description', content: description },
-      { hid: 'keywords', name: 'keywords', content: keywords },
+      ...(keywords ? [{ hid: 'keywords', name: 'keywords', content: keywords }] : []),
       { property: 'article:modified_time', content: modified },
       { hid: 'og:site_name', property: 'og:site_name', content: 'Formester' },
       { hid: 'og:type', property: 'og:type', content: 'website' },
