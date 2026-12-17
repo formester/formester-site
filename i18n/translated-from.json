@@ -5,8 +5,8 @@
   "i18n/messages/de.js": {
     "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
   },
-  "pages/de/fragebogen-erstellen.vue": {
-    "pages/questionnaire-maker.vue": "35d3f65b4e87f4dd6d1dbb6b2ee35db7211772de"
+  "i18n/pages/questionnaire-maker/de.js": {
+    "i18n/pages/questionnaire-maker/en.js": "6dda2b12210a0f75eaafc806fa09329d00b8fe4b"
   },
   "pages/de/index.vue": {
     "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"

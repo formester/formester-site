@@ -2,10 +2,13 @@
 // language to its path. It drives the hreflang tags in the page head and the
 // alternates in the sitemap, so both always agree.
 //
-// Add a language to an entry in the same PR as its page file, never before:
+// One page file serves every language of a page. Its text is in
+// i18n/pages/<page>/<language>.js, and utils/translatedPages.js adds the routes
+// from this list. Pages not moved to that yet have their own file in pages/de/.
+//
+// Add a language to an entry in the same PR as its text file, never before:
 // hreflang must only point at pages that exist. tests/localized-routes.test.mjs
-// checks that every path here has a page file and every file under
-// pages/es/ and pages/de/ is listed here.
+// checks that every path here has its file.
 //
 // Slugs locked from the keyword research, for the pages still to come:
 //   /                     /es/                        /de/

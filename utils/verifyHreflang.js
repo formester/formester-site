@@ -1,20 +1,21 @@
 import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
-import { LOCALES, SITE_URL, TRANSLATIONS, alternateLinks, localeFromPath } from '../i18n/routes.js'
+import { DEFAULT_LOCALE, LOCALES, SITE_URL, TRANSLATIONS, alternateLinks, localeFromPath } from '../i18n/routes.js'
 
 // Google drops hreflang for a page when any version is missing or doesn't link
 // back, and a translated page that copies an English canonical never gets
 // indexed. So every page in i18n/routes.js is checked in the built HTML.
 
 /**
- * Throws when a translated page wasn't written, or its html lang, canonical or
- * hreflang links don't match i18n/routes.js.
+ * Throws when a translated page wasn't written, its html lang, canonical or
+ * hreflang links don't match i18n/routes.js, or it has the English page's title.
  * @param {string} outputDir e.g. ".output/public"
  * @param {Array<Record<string, string>>} [translations]
  * @throws {Error} e.g. "hreflang check failed: /es/: html lang is "en", expected "es""
  */
 export async function verifyHreflang(outputDir, translations = TRANSLATIONS) {
   const problems = []
+  const titles = {}
 
   for (const path of translations.flatMap((entry) => Object.values(entry))) {
     let html
@@ -25,6 +26,7 @@ export async function verifyHreflang(outputDir, translations = TRANSLATIONS) {
       continue
     }
 
+    titles[path] = html.match(/<title>([^<]*)/)?.[1]
     const lang = html.match(/<html[^>]*\slang="([^"]*)"/)?.[1]
     const expectedLang = LOCALES[localeFromPath(path)].lang
     if (lang !== expectedLang) problems.push(`${path}: html lang is "${lang}", expected "${expectedLang}"`)
@@ -44,6 +46,13 @@ export async function verifyHreflang(outputDir, translations = TRANSLATIONS) {
       .sort()
     if (found.join('\n') !== expected.join('\n')) {
       problems.push(`${path}: hreflang is [${found.join(', ')}], expected [${expected.join(', ')}]`)
+    }
+  }
+
+  // One page file serves every language, so a mistake there can put the English text on every URL.
+  for (const { [DEFAULT_LOCALE]: english, ...others } of translations) {
+    for (const path of Object.values(others)) {
+      if (titles[path] && titles[path] === titles[english]) problems.push(`${path}: has the English title`)
     }
   }
 

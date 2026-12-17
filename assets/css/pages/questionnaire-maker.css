@@ -1,19 +1,19 @@
 /* Links inside body text: violet and underlined, like the card links (MarkdownContent). */
-.fmstr-cmp-question-types__sub a,
-.fmstr-cmp-who-builds-questionnaires__desc a,
-.fmstr-cmp-qm-privacy__text p a {
+.fmstr-cmp-question-types__sub :deep(a),
+.fmstr-cmp-who-builds-questionnaires__desc :deep(a),
+.fmstr-cmp-qm-privacy__text p :deep(a) {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
-.fmstr-cmp-question-types__sub a:hover,
-.fmstr-cmp-who-builds-questionnaires__desc a:hover {
+.fmstr-cmp-question-types__sub :deep(a:hover),
+.fmstr-cmp-who-builds-questionnaires__desc :deep(a:hover) {
   color: var(--violet-500);
 }
 
 /* The privacy card is dark, so its link hovers to a light violet. */
-.fmstr-cmp-qm-privacy__text p a:hover {
+.fmstr-cmp-qm-privacy__text p :deep(a:hover) {
   color: var(--violet-300);
 }
 
@@ -517,11 +517,6 @@
   font-size: var(--fmstr-cmp-who-builds-questionnaires-fs-sm);
   line-height: 22px;
   color: var(--fmstr-cmp-who-builds-questionnaires-fg-2);
-  margin: 0;
-}
-
-/* The German page renders the text from Markdown, which wraps it in its own paragraph. */
-.fmstr-cmp-who-builds-questionnaires__desc :deep(p) {
   margin: 0;
 }
 

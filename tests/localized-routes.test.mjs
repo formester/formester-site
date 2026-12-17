@@ -17,7 +17,8 @@ import {
 } from '../i18n/routes.js'
 import { verifyHreflang } from '../utils/verifyHreflang.js'
 
-const PAGES_DIR = fileURLToPath(new URL('../pages', import.meta.url))
+const ROOT = fileURLToPath(new URL('../', import.meta.url))
+const PAGES_DIR = join(ROOT, 'pages')
 const PRICING = { en: '/pricing/', es: '/es/precios/', de: '/de/preise/' }
 
 test('locale comes from the first path segment', () => {
@@ -96,15 +97,24 @@ test('the language bar suggests the first browser language the page exists in', 
   assert.equal(suggestedVersion('/pricing/', undefined, [page]), null)
 })
 
-test('every translated path has a page file and every localized page file is listed', () => {
+test('every translated path has a page or text file and every localized page file is listed', () => {
   const listed = TRANSLATIONS.flatMap((entry) => Object.values(entry))
   for (const entry of TRANSLATIONS) {
-    for (const locale of Object.keys(entry)) assert.ok(LOCALES[locale], `unknown locale "${locale}"`)
-  }
-  for (const path of listed) {
-    const file = pageFile(path)
-    assert.ok(file, `${path} is in i18n/routes.js but has no page file`)
-    assert.match(readFileSync(file, 'utf8'), /useLocalizedHead\(\)/, `${path} must call useLocalizedHead()`)
+    const english = pageFile(entry[DEFAULT_LOCALE])
+    assert.ok(english, `${entry[DEFAULT_LOCALE]} is in i18n/routes.js but has no page file`)
+
+    for (const [locale, path] of Object.entries(entry)) {
+      assert.ok(LOCALES[locale], `unknown locale "${locale}"`)
+      const own = pageFile(path)
+      if (own) {
+        assert.match(readFileSync(own, 'utf8'), /use(LocalizedHead|PageHead)\(/, `${path} must set its language head`)
+        continue
+      }
+      // Without its own file the path shows the English page, so that page must read its text per language.
+      const text = `i18n/pages/${textFolder(entry[DEFAULT_LOCALE])}`
+      assert.ok(existsSync(join(ROOT, text, `${locale}.js`)), `${path} has no page file and no ${text}/${locale}.js`)
+      assert.ok(readFileSync(english, 'utf8').includes(`~/${text}/*.js`), `${english} doesn't read ${text}`)
+    }
   }
 
   for (const locale of Object.keys(LOCALES).filter((code) => code !== DEFAULT_LOCALE)) {
@@ -116,8 +126,8 @@ test('every translated path has a page file and every localized page file is lis
 
 test('the build check passes matching pages and names each broken one', async () => {
   const dir = await mkdtemp(join(tmpdir(), 'formester-hreflang-'))
-  const head = (lang, path, hreflangs) =>
-    `<!DOCTYPE html><html lang="${lang}"><head>` +
+  const head = (lang, path, hreflangs, title = `Title ${lang}`) =>
+    `<!DOCTYPE html><html lang="${lang}"><head><title>${title}</title>` +
     `<link rel="canonical" href="https://formester.com${path}">` +
     hreflangs
       .map(([code, href]) => `<link rel="alternate" hreflang="${code}" href="https://formester.com${href}">`)
@@ -147,6 +157,9 @@ test('the build check passes matching pages and names each broken one', async ()
     await write('/es/precios/', head('es', '/pricing/', all))
     await assert.rejects(verifyHreflang(dir, translations), /canonical is https:\/\/formester.com\/pricing\//)
 
+    await write('/es/precios/', head('es', '/es/precios/', all, 'Title en'))
+    await assert.rejects(verifyHreflang(dir, translations), /\/es\/precios\/: has the English title/)
+
     await write('/es/precios/', head('es', '/es/precios/', all))
     await write('/pricing/', head('en', '/pricing/', []))
     await assert.rejects(verifyHreflang(dir, translations), /\/pricing\/: hreflang is \[\]/)
@@ -154,6 +167,11 @@ test('the build check passes matching pages and names each broken one', async ()
     await rm(dir, { recursive: true, force: true })
   }
 })
+
+// The i18n/pages folder for an English path, e.g. "/questionnaire-maker/" -> "questionnaire-maker".
+function textFolder(path) {
+  return path.slice(1, -1) || 'home'
+}
 
 function pageFile(path) {
   const base = join(PAGES_DIR, path)

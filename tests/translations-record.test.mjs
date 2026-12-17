@@ -106,14 +106,17 @@ test('marking a translation done fails for a missing file or an unknown source',
   }
 })
 
-test('every translated page records the English page it came from', () => {
+test('every translation records the English file it came from and is up to date with it', () => {
   const record = readRecord()
   for (const entry of TRANSLATIONS) {
-    const english = pageFile(entry[DEFAULT_LOCALE])
+    // Pages with one layout for every language keep their text in i18n/pages/<page>/.
+    const text = `i18n/pages/${entry[DEFAULT_LOCALE].slice(1, -1) || 'home'}/`
+    const shared = existsSync(`${ROOT}${text}`)
+    const english = shared ? `${text}${DEFAULT_LOCALE}.js` : pageFile(entry[DEFAULT_LOCALE])
     assert.ok(english, `no page file for ${entry[DEFAULT_LOCALE]}`)
     for (const [locale, path] of Object.entries(entry)) {
       if (locale === DEFAULT_LOCALE) continue
-      const file = pageFile(path)
+      const file = shared ? `${text}${locale}.js` : pageFile(path)
       assert.ok(file, `no page file for ${path}`)
       assert.ok(
         record[file]?.[english],
@@ -122,6 +125,7 @@ test('every translated page records the English page it came from', () => {
     }
   }
   assert.deepEqual(missingTranslations(record), [])
+  assert.deepEqual(staleTranslations(record), [], 'run node scripts/check-translations.mjs to see what changed')
 })
 
 test('the German AI builder demo is built from the current English demo', () => {
