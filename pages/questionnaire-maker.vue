@@ -174,6 +174,7 @@
     />
 
     <TemplateSection
+      slug="questionnaire-maker"
       :description="c14_description"
       :title="c14_title"
       :button="c14_button"
@@ -1044,8 +1045,8 @@ const c14_button = {
   showArrow: null,
 }
 const c14_specificTemplate = [
-  { id: 9301, text: 'market-research-survey-701' },
-  { id: 9302, text: 'likert-scale-survey-27591' },
+  { id: 9301, text: 'client-onboarding-questionnaire' },
+  { id: 9302, text: 'interview-questionnaire-form-31420' },
   { id: 9303, text: 'medical-questionnaire-25366' },
 ]
 const c16_heading = [
