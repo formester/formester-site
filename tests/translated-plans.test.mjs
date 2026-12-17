@@ -4,6 +4,7 @@ import * as en from '../constants/plan.js'
 import * as de from '../constants/plan.de.js'
 import * as es from '../constants/plan.es.js'
 import * as pt from '../constants/plan.pt.js'
+import * as fr from '../constants/plan.fr.js'
 import { localizeLink, untranslated } from '../constants/translatePlans.js'
 import { SITE_URL, localizedPath } from '../i18n/routes.js'
 
@@ -30,6 +31,14 @@ const LANGUAGES = {
     runs: ['100 por mês', '1.000 por mês', '10.000 por mês'],
     // Brazil says "você"; "tu" and its forms read as Portugal or regional.
     informal: /\b(tu|teus?|tuas?)\b/i,
+  },
+  fr: {
+    plans: fr,
+    // No-break spaces, as in constants/plan.fr.js.
+    price: (amount) => `${amount}\u00a0$`,
+    runs: ['100/mois', '1\u00a0000/mois', '10\u00a0000/mois'],
+    // French pages say "vous"; "tu" and its forms are too casual for a product page.
+    informal: /\b(tu|toi|ton|tes)\b/i,
   },
 }
 
@@ -95,8 +104,8 @@ for (const [locale, { plans, price, runs, informal, formal }] of Object.entries(
   })
 
   test(`${locale}: numbers in the text match English`, () => {
-    // "5000+", "1,000" and "1.000" all become their digits.
-    const digits = (text) => (text.replace(/(\d)[.,](?=\d)/g, '$1').match(/\d+/g) ?? []).join(' ')
+    // "5000+", "1,000", "1.000" and French "1 000" (no-break space) all become their digits.
+    const digits = (text) => (text.replace(/(\d)[.,\u00a0](?=\d)/g, '$1').match(/\d+/g) ?? []).join(' ')
     for (const [english, translated] of Object.entries(plans.WORDS)) assert.equal(digits(translated), digits(english))
   })
 

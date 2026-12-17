@@ -21,26 +21,48 @@ export const LOCALES = {
   de: { lang: 'de', hreflang: 'de', ogLocale: 'de_DE', name: 'Deutsch' },
   // Written for Brazil. hreflang is the language only, so it also serves Portugal.
   pt: { lang: 'pt', hreflang: 'pt', ogLocale: 'pt_BR', name: 'Português' },
+  // Written for France. hreflang is the language only, so it also serves Belgium, Switzerland and Canada.
+  fr: { lang: 'fr', hreflang: 'fr', ogLocale: 'fr_FR', name: 'Français' },
 }
 
 export const TRANSLATIONS = [
-  { en: '/', es: '/es/', de: '/de/', pt: '/pt/' },
-  { en: '/pricing/', es: '/es/precios/', de: '/de/preise/', pt: '/pt/precos/' },
+  { en: '/', es: '/es/', de: '/de/', pt: '/pt/', fr: '/fr/' },
+  { en: '/pricing/', es: '/es/precios/', de: '/de/preise/', pt: '/pt/precos/', fr: '/fr/tarifs/' },
   {
     en: '/ai-form-generator/',
     es: '/es/formularios-con-ia/',
     de: '/de/ki-formular-generator/',
     pt: '/pt/formulario-com-ia/',
+    fr: '/fr/generateur-de-formulaire-ia/',
   },
   {
     en: '/questionnaire-maker/',
     es: '/es/crear-encuestas/',
     de: '/de/fragebogen-erstellen/',
     pt: '/pt/questionario-online/',
+    fr: '/fr/creer-un-questionnaire/',
   },
-  { en: '/test-creator/', es: '/es/generador-de-examenes/', de: '/de/test-erstellen/', pt: '/pt/gerador-de-provas/' },
-  { en: '/ai-survey-generator/', es: '/es/encuestas-con-ia/', de: '/de/umfrage-erstellen/', pt: '/pt/criar-pesquisa/' },
-  { en: '/ai-quiz-maker/', es: '/es/crear-quiz/', de: '/de/quiz-erstellen/', pt: '/pt/criar-quiz/' },
+  {
+    en: '/test-creator/',
+    es: '/es/generador-de-examenes/',
+    de: '/de/test-erstellen/',
+    pt: '/pt/gerador-de-provas/',
+    fr: '/fr/generateur-de-qcm/',
+  },
+  {
+    en: '/ai-survey-generator/',
+    es: '/es/encuestas-con-ia/',
+    de: '/de/umfrage-erstellen/',
+    pt: '/pt/criar-pesquisa/',
+    fr: '/fr/creer-un-sondage/',
+  },
+  {
+    en: '/ai-quiz-maker/',
+    es: '/es/crear-quiz/',
+    de: '/de/quiz-erstellen/',
+    pt: '/pt/criar-quiz/',
+    fr: '/fr/creer-un-quiz/',
+  },
 ]
 
 /**
