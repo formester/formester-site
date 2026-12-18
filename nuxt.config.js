@@ -67,8 +67,11 @@ export default defineNuxtConfig({
   },
 
   sitemap: {
-    // No stylesheet: Chrome no longer runs XSLT and shows the sitemap as one block of text
+    // No stylesheet: Chrome no longer runs XSLT
     xsl: false,
+    // Don't copy each page's hreflang links into the sitemap. They stay in the
+    // page head, and xhtml:link entries make Chrome show the sitemap as plain text.
+    autoI18n: false,
     trailingSlash: true,
     sources: [
       '/api/__sitemap__/urls'

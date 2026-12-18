@@ -1,6 +1,6 @@
 // Translated marketing pages (FMST-2786). One entry per page, mapping each
 // language to its path. It drives the hreflang tags in the page head and the
-// alternates in the sitemap, so both always agree.
+// translated URLs in the sitemap.
 //
 // Each translated page is a copy of the English file with the language code
 // before .vue: pages/pricing.de.vue is served at the German path below
