@@ -70,8 +70,12 @@ const specificSlugs = props.specificTemplate?.length > 0
   : null
 
 // Get templates from cached data (no API calls)
+const cacheKey = specificSlugs?.length
+  ? `templates-${props.slug}-${specificSlugs.join(',')}`
+  : `templates-${props.slug}`
+
 const { data: templates } = await useAsyncData(
-  `templates-${props.slug}`,
+  cacheKey,
   async () => {
     try {
       return await getRandomTemplates(3, props.slug, specificSlugs)
