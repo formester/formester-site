@@ -210,7 +210,7 @@
                   On emploie souvent ces trois mots pour la même chose. La différence vous indique par quel modèle
                   commencer. Pour aller plus loin, lisez
                   <a :href="lp('/blog/survey-vs-questionnaire/')">sondage ou questionnaire (en anglais)</a>, ou comparez
-                  les options dans notre guide
+                  les options dans notre guide des
                   <a :href="lp('/blog/best-questionnaire-software/')"
                     >meilleurs logiciels de questionnaire (en anglais)</a
                   >.

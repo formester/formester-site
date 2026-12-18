@@ -249,7 +249,7 @@ const freeItems = [
   },
   {
     id: 9103,
-    title: 'Notation automatique et feedback immédiat',
+    title: 'Notation automatique et correction en temps réel',
     icon: 'list-checks',
     description:
       'Créez des quiz notés, des quiz à profils ou des formats mixtes avec des points pondérés, des points négatifs et des explications immédiates des réponses, le tout gratuitement.',
@@ -272,7 +272,7 @@ const freeItems = [
     id: 9106,
     title: 'Ce qui commence avec les offres payantes',
     icon: 'crown',
-    description_markdown: `La suppression de la marque Formester, les comptes à rebours, la logique conditionnelle et la charte graphique commencent avec [l’offre Personal (${personalMonthly.price} par mois, ou ${personalYearly.price} par mois en annuel)](${lp('/pricing/')}). Les [envois partiels](${lp('/features/partial-submissions/')}), la traduction en 109 langues et les certificats PDF personnalisés commencent avec l’offre Business (${businessMonthly.price} par mois).`,
+    description_markdown: `La suppression de la marque Formester, les comptes à rebours, la logique conditionnelle et la charte graphique commencent avec [l’offre Personal (${personalMonthly.price} par mois, ou ${personalYearly.price} par mois en paiement annuel)](${lp('/pricing/')}). Les [envois partiels](${lp('/features/partial-submissions/')}), la traduction en 109 langues et les certificats PDF personnalisés commencent avec l’offre Business (${businessMonthly.price} par mois).`,
   },
 ]
 
@@ -283,7 +283,7 @@ const buildSteps = [
   },
   {
     title: 'Relisez, modifiez et réglez la notation',
-    desc: 'Ouvrez le brouillon dans l’éditeur de quiz pour vérifier chaque question avant de publier. Reformulez les questions, ajustez les points, activez les points négatifs ou le feedback immédiat sur les réponses, ou ajoutez des champs à trous et à réponse courte.',
+    desc: 'Ouvrez le brouillon dans l’éditeur de quiz pour vérifier chaque question avant de publier. Reformulez les questions, ajustez les points, activez les points négatifs ou la correction en temps réel des réponses, ou ajoutez des champs à trous et à réponse courte.',
   },
   {
     title: 'Partagez et analysez les résultats',
@@ -312,7 +312,7 @@ const inputRows = [
   },
   {
     icon: IconShareUp,
-    name: 'Où vit votre quiz',
+    name: 'Où diffuser votre quiz',
     meta: 'Partage et intégration',
     desc: [
       'Chaque quiz comprend un lien de partage public, un QR code à télécharger et un code d’intégration pour votre site, votre blog ou votre plateforme de formation. Les participants peuvent répondre sur ordinateur, tablette ou téléphone, sans installer d’application.',
@@ -396,7 +396,7 @@ const personas = [
     tag: 'Enseignants',
     tagColor: 'violet',
     title: 'Des quiz en classe et hors ligne à partir de vos notes de cours',
-    body: 'Importez le PDF d’un chapitre ou collez le plan d’un cours pour préparer un quiz noté qui correspond à vos supports. Utilisez Formester comme créateur de quiz hors ligne gratuit pour les enseignants quand le Wi-Fi de la classe tombe, et activez les explications immédiates pour que les élèves voient pourquoi une réponse est juste.',
+    body: 'Importez le PDF d’un chapitre ou collez le plan d’un cours pour préparer un quiz noté qui correspond à vos supports. Utilisez Formester comme créateur de quiz hors ligne gratuit pour les enseignants quand la connexion Wi-Fi de la classe se coupe, et activez les explications immédiates pour que les élèves voient pourquoi une réponse est juste.',
   },
   {
     id: 727,
@@ -453,7 +453,7 @@ const templateCategories = [
   },
   {
     id: 'industry',
-    label: 'Finance et secteurs',
+    label: 'Finance et secteurs d’activité',
     slugs: [
       'financial-wellness-quiz-46204',
       'real-estate-practice-quiz-46195',
@@ -519,11 +519,11 @@ const faqList = [
   },
   {
     header: 'En quoi Formester est-il différent de ChatGPT pour créer un quiz ?',
-    body: 'ChatGPT rédige des questions en texte brut, qu’il faut encore copier dans un autre outil pour noter et partager le quiz. Formester transforme directement votre prompt ou votre PDF en quiz en ligne prêt à partager, avec notation automatique, feedback immédiat sur les réponses, QR codes, intégration aux sites web et tableau de bord des réponses.',
+    body: 'ChatGPT rédige des questions en texte brut, qu’il faut encore copier dans un autre outil pour noter et partager le quiz. Formester transforme directement votre prompt ou votre PDF en quiz en ligne prêt à partager, avec notation automatique, correction en temps réel des réponses, QR codes, intégration aux sites web et tableau de bord des réponses.',
   },
   {
     header: 'Le créateur de quiz IA de Formester est-il gratuit, et quelles sont les limites ?',
-    body: `Oui. L’offre Free (${free.price} par mois) comprend des quiz illimités, des réponses illimitées, 2 générations de quiz par IA par jour, des imports de PDF ou d’images pour l’IA jusqu’à 10 Mo, la notation automatique, les quiz à profils, les liens publics, les QR codes, l’intégration et l’export CSV. Personal (${personalMonthly.price} par mois, ou ${personalYearly.price} par mois en annuel) supprime la marque Formester et ajoute les comptes à rebours, la logique conditionnelle, la charte graphique et HubSpot. Business (${businessMonthly.price} par mois) ajoute les envois partiels, la traduction en 109 langues, Salesforce, les certificats PDF personnalisés et l’API REST v2. Tous les prix sont en dollars américains.`,
+    body: `Oui. L’offre Free (${free.price} par mois) comprend des quiz illimités, des réponses illimitées, 2 générations de quiz par IA par jour, des imports de PDF ou d’images pour l’IA jusqu’à 10 Mo, la notation automatique, les quiz à profils, les liens publics, les QR codes, l’intégration et l’export CSV. Personal (${personalMonthly.price} par mois, ou ${personalYearly.price} par mois en paiement annuel) supprime la marque Formester et ajoute les comptes à rebours, la logique conditionnelle, la charte graphique et HubSpot. Business (${businessMonthly.price} par mois) ajoute les envois partiels, la traduction en 109 langues, Salesforce, les certificats PDF personnalisés et l’API REST v2. Tous les prix sont en dollars américains.`,
   },
   {
     header: 'Quels fichiers et types de questions le générateur de questions IA prend-il en charge ?',
@@ -535,11 +535,11 @@ const faqList = [
   },
   {
     header: 'Quelle est la différence entre un quiz noté et un quiz à profils ?',
-    body: 'Un quiz noté attribue des points aux réponses et calcule un score total ou un résultat réussi ou échoué, idéal pour les contrôles en classe et la formation des salariés. Un quiz à profils associe les réponses à des pages de résultat personnalisées, idéal pour les recommandations de produits et les quiz de génération de leads. Formester vous permet de combiner les deux dans le même quiz.',
+    body: 'Un quiz noté attribue des points aux réponses et calcule un score total ou indique si le participant a réussi ou échoué, idéal pour les contrôles en classe et la formation des salariés. Un quiz à profils associe les réponses à des pages de résultat personnalisées, idéal pour les recommandations de produits et les quiz de génération de leads. Formester vous permet de combiner les deux dans le même quiz.',
   },
   {
     header: 'Les participants peuvent-ils répondre aux quiz sur mobile ou hors ligne ?',
-    body: 'Oui. Chaque quiz s’adapte automatiquement aux téléphones, tablettes et ordinateurs. Le mode hors ligne enregistre les réponses sur l’appareil quand le Wi-Fi tombe et les synchronise avec votre tableau de bord dès que la connexion revient.',
+    body: 'Oui. Chaque quiz s’adapte automatiquement aux téléphones, tablettes et ordinateurs. Le mode hors ligne enregistre les réponses sur l’appareil quand la connexion Wi-Fi se coupe et les synchronise avec votre tableau de bord dès que la connexion revient.',
   },
   {
     header:
@@ -564,7 +564,7 @@ const moreTools = [
   {
     icon: IconCircleLines,
     name: 'Fonctionnalités de quiz (en anglais)',
-    desc: 'Découvrez la notation automatique, l’orientation selon le résultat, les points négatifs et le feedback immédiat.',
+    desc: 'Découvrez la notation automatique, l’orientation selon le résultat, les points négatifs et la correction en temps réel.',
     path: '/features/quiz-maker-features/',
   },
   {

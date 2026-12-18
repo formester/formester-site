@@ -39,8 +39,8 @@
                   Como criar um quiz com IA em 3 passos
                 </h2>
                 <p class="fmstr-cmp-how-to-build-a-quiz__subhead">
-                  Vá de um prompt ou PDF a um quiz corrigido e pronto para compartilhar, sem escrever cada pergunta à
-                  mão.
+                  Vá de um prompt ou PDF a um quiz com correção automática, pronto para compartilhar, sem escrever cada
+                  pergunta à mão.
                 </p>
               </header>
 
@@ -298,7 +298,7 @@ const inputRows = [
     name: 'O que o Formester lê',
     meta: 'Entradas',
     desc: [
-      'Comece com um prompt em texto simples, uma lista de perguntas colada, um PDF ou uma imagem (PNG, JPG, GIF ou WebP). Na prévia pública, você pode anexar até 10 arquivos de 10 MB cada. Dentro da sua conta, os envios para a IA aceitam até 10 MB no plano Free e 25 MB no Personal e no Business.',
+      'Comece com um prompt em texto simples, uma lista de perguntas que você colou, um PDF ou uma imagem (PNG, JPG, GIF ou WebP). Na prévia pública, você pode anexar até 10 arquivos de 10 MB cada. Dentro da sua conta, os envios para a IA aceitam até 10 MB no plano Free e 25 MB no Personal e no Business.',
     ],
     pills: ['Prompt', 'Lista de perguntas', 'PDF', 'Imagens', '10 MB grátis / 25 MB pago'],
   },
@@ -365,7 +365,7 @@ const extras = [
   {
     id: 1,
     title: 'Limite respostas e defina datas',
-    description_markdown: `Defina uma data de início, uma data de encerramento ou um número máximo de envios para que o quiz feche no prazo. Útil para janelas de aula, campanhas de leads para os 100 primeiros e turmas de treinamento. Os cronômetros de contagem regressiva estão disponíveis a partir do plano Personal. [Saiba mais sobre os limites do formulário →](${lp('/features/form-limiter/')})`,
+    description_markdown: `Defina uma data de início, uma data de encerramento ou um número máximo de envios para que o quiz feche no prazo. Útil para atividades com prazo em sala de aula, campanhas para os 100 primeiros leads e turmas de treinamento. Os cronômetros de contagem regressiva estão disponíveis a partir do plano Personal. [Saiba mais sobre os limites do formulário →](${lp('/features/form-limiter/')})`,
     cardImage: strapiImage('Component_937_1232837894.png', 'Os limites do formulário no Formester', 1364, 1042),
   },
   {
@@ -404,7 +404,7 @@ const personas = [
     tag: 'Professores',
     tagColor: 'violet',
     title: 'Quizzes para a sala de aula e offline a partir das suas anotações de aula',
-    body: 'Envie o PDF de um capítulo ou cole o roteiro da aula para montar um quiz corrigido que acompanha o seu conteúdo. Use o Formester como criador de quiz offline grátis para professores quando o Wi-Fi da sala cair, e ative as explicações instantâneas para que os alunos vejam por que uma resposta está certa.',
+    body: 'Envie o PDF de um capítulo ou cole o roteiro da aula para montar um quiz com correção automática que acompanha o seu conteúdo. Use o Formester como criador de quiz offline grátis para professores quando o Wi-Fi da sala cair, e ative as explicações instantâneas para que os alunos vejam por que uma resposta está certa.',
   },
   {
     id: 727,
@@ -432,7 +432,7 @@ const personas = [
     tag: 'Estudantes e criadores de cursos',
     tagColor: 'rose',
     title: 'Simulados e avaliações por módulo',
-    body: 'Transforme slides de aula, resumos de estudo ou ementas em PDF em quizzes de prática com perguntas de múltipla escolha, lista suspensa e completar lacunas. Combine lógica de pontuação e de resultados em um mesmo quiz para avaliar o conhecimento e indicar o próximo módulo a cada aluno.',
+    body: 'Transforme slides de aula, guias de estudo ou ementas em PDF em quizzes de treino com perguntas de múltipla escolha, lista suspensa e completar lacunas. Combine lógica de pontuação e de resultados em um mesmo quiz para avaliar o conhecimento e indicar o próximo módulo a cada aluno.',
   },
 ]
 
@@ -559,13 +559,13 @@ const moreTools = [
   {
     icon: IconEditSquare,
     name: 'Gerador de formulários com IA',
-    desc: 'Gere qualquer formulário a partir de um prompt, PDF, imagem ou lista de perguntas colada.',
+    desc: 'Gere qualquer formulário a partir de um prompt, PDF, imagem ou de uma lista de perguntas que você colou.',
     path: '/ai-form-generator/',
   },
   {
     icon: IconCheckboxTick,
     name: 'Gerador de provas online',
-    desc: 'Crie provas corrigidas mais longas com cronômetro, nota mínima e seções estruturadas.',
+    desc: 'Crie provas mais longas com correção automática, cronômetro, nota mínima e seções estruturadas.',
     path: '/test-creator/',
   },
   {

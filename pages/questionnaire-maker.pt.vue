@@ -207,7 +207,7 @@
                 <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
                   Muita gente usa as três palavras para a mesma coisa. A diferença mostra por qual modelo começar. Leia
                   mais em <a :href="lp('/blog/survey-vs-questionnaire/')">pesquisa ou questionário (em inglês)</a> ou
-                  compare opções no nosso guia
+                  compare opções no nosso guia com os
                   <a :href="lp('/blog/best-questionnaire-software/')">melhores softwares de questionário (em inglês)</a
                   >.
                 </p>
@@ -624,7 +624,7 @@ const faqList = [
   },
   {
     header: 'Um gerador de questionários com IA consegue criar um questionário a partir do meu tema ou PDF?',
-    body: 'Sim. Descreva o tema e quem vai responder, e o gerador de questionários com IA da Formester escreve as perguntas e escolhe um tipo para cada uma. Você também pode enviar um PDF ou uma foto de um questionário em papel, e a IA o transforma em um questionário online. Leia o rascunho e edite antes de compartilhar.',
+    body: 'Sim. Descreva o tema e quem vai responder, e o gerador de questionários com IA do Formester escreve as perguntas e escolhe um tipo para cada uma. Você também pode enviar um PDF ou uma foto de um questionário em papel, e a IA o transforma em um questionário online. Leia o rascunho e edite antes de compartilhar.',
   },
   {
     header: 'O ChatGPT consegue criar uma pesquisa?',

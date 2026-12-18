@@ -260,7 +260,7 @@ const freeItems = [
     title: 'Compartir, códigos QR e informes',
     icon: 'share-2',
     description:
-      'Publica con un enlace público, un código QR o insertado en tu sitio web. Mira las puntuaciones totales, el tiempo por campo y el abandono por página, y exporta las respuestas a CSV.',
+      'Publica el quiz con un enlace público o un código QR, o insértalo en tu sitio web. Mira las puntuaciones totales, el tiempo por campo y el abandono por página, y exporta las respuestas a CSV.',
   },
   {
     id: 9105,
@@ -365,7 +365,7 @@ const extras = [
   {
     id: 1,
     title: 'Limita las respuestas y define fechas',
-    description_markdown: `Define una fecha de inicio, una fecha de cierre o un número máximo de envíos para que tu quiz cierre a tiempo. Sirve para periodos de clase, campañas de leads para los primeros 100 y grupos de capacitación. Los temporizadores de cuenta regresiva están disponibles desde el plan Personal. [Más sobre los límites del formulario →](${lp('/features/form-limiter/')})`,
+    description_markdown: `Define una fecha de inicio, una fecha de cierre o un número máximo de envíos para que tu quiz cierre a tiempo. Sirve para periodos de clase, campañas de captación limitadas a los primeros 100 leads y grupos de capacitación. Los temporizadores de cuenta regresiva están disponibles desde el plan Personal. [Más sobre los límites del formulario →](${lp('/features/form-limiter/')})`,
     cardImage: strapiImage('Component_937_1232837894.png', 'Los límites del formulario en Formester', 1364, 1042),
   },
   {
@@ -388,7 +388,7 @@ const extras = [
   {
     id: 4,
     title: 'Quizzes sin conexión para docentes y aulas',
-    description_markdown: `Usa Formester como creador de quizzes sin conexión gratis para docentes, trabajo de campo o salas de capacitación con wifi poco confiable. Las respuestas se guardan en el dispositivo y se sincronizan solas con tu panel en cuanto vuelve la conexión. [Más sobre los formularios sin conexión →](${lp('/features/offline-forms/')})`,
+    description_markdown: `Usa Formester como creador de quizzes sin conexión gratis para docentes, trabajo de campo o salas de capacitación con wifi poco confiable. Las respuestas se guardan en el dispositivo y se sincronizan automáticamente con tu panel en cuanto vuelve la conexión. [Más sobre los formularios sin conexión →](${lp('/features/offline-forms/')})`,
     cardImage: strapiImage('step3_de74c10630.svg', 'Ilustración de quizzes sin conexión', 311, 250),
   },
 ]
@@ -548,7 +548,7 @@ const faqList = [
   },
   {
     header: '¿Se pueden responder los quizzes desde el celular o sin conexión?',
-    body: 'Sí. Cada quiz se adapta solo a celulares, tabletas y computadoras. El modo sin conexión guarda las respuestas en el dispositivo cuando se cae el wifi y las sincroniza con tu panel cuando vuelve la conexión.',
+    body: 'Sí. Cada quiz se adapta automáticamente a celulares, tabletas y computadoras. El modo sin conexión guarda las respuestas en el dispositivo cuando se cae el wifi y las sincroniza con tu panel cuando vuelve la conexión.',
   },
   {
     header: '¿Mi contenido se usa para entrenar modelos de IA? ¿Cómo se protegen los datos?',
