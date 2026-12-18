@@ -2,7 +2,25 @@
   "constants/plan.de.js": {
     "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
   },
+  "constants/plan.es.js": {
+    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
+  },
+  "constants/plan.fr.js": {
+    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
+  },
+  "constants/plan.pt.js": {
+    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
+  },
   "i18n/messages/de.js": {
+    "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
+  },
+  "i18n/messages/es.js": {
+    "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
+  },
+  "i18n/messages/fr.js": {
+    "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
+  },
+  "i18n/messages/pt.js": {
     "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
   },
   "pages/ai-form-generator.de.vue": {
@@ -90,6 +108,15 @@
     "pages/test-creator.vue": "375723bc75f95dca676d63f442757a6171a9a2bf"
   },
   "public/ai-form-builder-motion/index.de.html": {
+    "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
+  },
+  "public/ai-form-builder-motion/index.es.html": {
+    "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
+  },
+  "public/ai-form-builder-motion/index.fr.html": {
+    "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
+  },
+  "public/ai-form-builder-motion/index.pt.html": {
     "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
   }
 }
