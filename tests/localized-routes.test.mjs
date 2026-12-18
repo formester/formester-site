@@ -14,8 +14,9 @@ import {
   localizedPath,
   pageVersions,
   suggestedVersion,
+  versionLink,
 } from '../i18n/routes.js'
-import { isTranslatedFile, placeTranslatedPages, translatedFile } from '../utils/translatedPages.js'
+import { checkRouteMap, isTranslatedFile, placeTranslatedPages, translatedFile } from '../utils/translatedPages.js'
 import { verifyHreflang } from '../utils/verifyHreflang.js'
 
 const PAGES_DIR = fileURLToPath(new URL('../pages', import.meta.url))
@@ -97,6 +98,31 @@ test('the language bar suggests the first browser language the page exists in', 
   assert.equal(suggestedVersion('/pricing/', undefined, [page]), null)
 })
 
+test('switching language keeps the query string and #section', () => {
+  assert.equal(versionLink('/de/preise/', '/pricing/'), '/de/preise/')
+  assert.equal(versionLink('/de/preise/', '/pricing/?utm_source=mail'), '/de/preise/?utm_source=mail')
+  assert.equal(versionLink('/de/preise/', '/pricing/#faq'), '/de/preise/#faq')
+  assert.equal(versionLink('/de/preise/', '/pricing/?utm_source=mail#faq'), '/de/preise/?utm_source=mail#faq')
+  assert.equal(versionLink('/pricing/', '/de/preise/#a?b'), '/pricing/#a?b')
+})
+
+test('the route map only takes paths in their own language folder, each listed once', () => {
+  assert.doesNotThrow(() => checkRouteMap())
+  assert.doesNotThrow(() => checkRouteMap([{ en: '/esports/', de: '/de/esports/' }]))
+  assert.throws(
+    () => checkRouteMap([{ en: '/pricing/', es: '/fr/precios/' }]),
+    /\/fr\/precios\/: the "es" path must start with \/es\//,
+  )
+  assert.throws(
+    () => checkRouteMap([{ en: '/de/pricing/', de: '/de/preise/' }]),
+    /\/de\/pricing\/: the English path can't be in a language folder/,
+  )
+  assert.throws(() => checkRouteMap([PRICING, { en: '/plans/', de: '/de/preise/' }]), /\/de\/preise\/ is listed twice/)
+  assert.throws(() => checkRouteMap([{ de: '/de/preise/' }]), /has no en path/)
+  assert.throws(() => checkRouteMap([{ en: '/pricing', de: '/de/preise/' }]), /\/pricing must start and end with \//)
+  assert.throws(() => checkRouteMap([{ en: '/pricing/', it: '/it/prezzi/' }]), /"it" isn't in LOCALES/)
+})
+
 test('every translated path has a page file and every translated page file is listed', () => {
   for (const entry of TRANSLATIONS) {
     for (const locale of Object.keys(entry)) assert.ok(LOCALES[locale], `unknown locale "${locale}"`)
@@ -163,6 +189,15 @@ test('a translated copy is served at its path from i18n/routes.js', () => {
         [],
       ),
     /poll-maker\.de\.vue has no path in i18n\/routes.js/,
+  )
+  // A language that isn't set up would otherwise be served at /pricing.it.
+  assert.throws(
+    () =>
+      placeTranslatedPages(
+        [page('pricing', '/pricing', 'pricing.vue'), page('pricing.it', '/pricing.it', 'pricing.it.vue')],
+        [],
+      ),
+    /pricing\.it\.vue ends in a language code that isn't in LOCALES/,
   )
 })
 
