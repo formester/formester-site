@@ -594,8 +594,6 @@
 
     <FaqSection :title="c16_title" :faqList="c16_faqList" class="page-component-item" />
 
-    <CallToActionSection :ctaValue="c14_ctaValue" class="page-component-item" />
-
     <section class="page-component-item">
       <div class="raw-html-content">
         <div class="raw-html-embed">
@@ -699,6 +697,8 @@
         </div>
       </div>
     </section>
+
+    <CallToActionSection :ctaValue="c14_ctaValue" class="page-component-item" />
   </div>
 </template>
 
