@@ -2,24 +2,23 @@
   <section class="fs">
     <div class="fs__container">
       <header class="fs__header">
-        <span class="fs__header-label">One connected platform</span>
-        <h2 class="fs__header-title">Collect data once. Use it everywhere.</h2>
+        <span class="fs__header-label">{{ m.platform.eyebrow }}</span>
+        <h2 class="fs__header-title">{{ m.platform.heading }}</h2>
         <p class="fs__header-desc">
-          Bring data in through forms or connected systems, then use it to generate documents, run workflows, and
-          automate what happens next.
+          {{ m.platform.description }}
         </p>
       </header>
 
       <!-- ── Tabs (all breakpoints) ────────────────────────── -->
       <div class="fs__tabs">
         <button
-          v-for="tab in TABS"
+          v-for="tab in tabs"
           :key="tab.id"
           class="fs__pill"
           :class="{ 'fs__pill--active': activeTab === tab.id }"
           :style="
             activeTab === tab.id
-              ? { background: CONTENT_DATA[tab.id].theme.pillBg, color: '#fff', borderColor: 'transparent' }
+              ? { background: TAB_CONFIG[tab.id].theme.pillBg, color: '#fff', borderColor: 'transparent' }
               : {}
           "
           @click="activeTab = tab.id"
@@ -30,7 +29,7 @@
 
       <!-- ── Feature card ───────────────────────────────────── -->
       <div
-        v-for="(tabContent, tabId) in CONTENT_DATA"
+        v-for="(tabContent, tabId) in contentData"
         :key="tabId"
         class="fs__card"
         :class="activeTab === tabId ? 'fs__card--visible' : 'fs__card--hidden'"
@@ -97,7 +96,7 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 
 import usersIcon from '~/assets/svg/feature-icons/users.svg?raw'
 import slidersHorizontalIcon from '~/assets/svg/feature-icons/sliders-horizontal.svg?raw'
@@ -119,33 +118,13 @@ const SVG_ICONS = {
   layers: layersIcon,
 }
 
-const TABS = [
-  { id: 'forms', label: 'Forms' },
-  { id: 'database', label: 'Database' },
-  { id: 'documents', label: 'Documents' },
-  { id: 'workflows', label: 'Workflows' },
-  { id: 'automations', label: 'Automations' },
-]
+const TAB_IDS = ['forms', 'database', 'documents', 'workflows', 'automations']
 
-const CONTENT_DATA = {
+// Links, icons and colors per tab. The text comes from useMessages().platform.tabs.
+const TAB_CONFIG = {
   forms: {
     href: '/features/drag-and-drop-form-builder/',
-    cta: 'Explore forms',
-    title: 'Collect the right information from anyone.',
-    desc: 'Create with AI, start from a template or PDF, and prefill each form with data you already have.',
-    badge: 'Forms',
-    features: [
-      {
-        iconKey: 'penTool',
-        title: 'Build faster',
-        desc: 'Turn a prompt, template, or PDF into an editable form in minutes.',
-      },
-      {
-        iconKey: 'slidersHorizontal',
-        title: 'Ask only what matters',
-        desc: 'Use logic and existing data to ask only what each person needs to answer.',
-      },
-    ],
+    icons: ['penTool', 'slidersHorizontal'],
     theme: {
       bg: 'linear-gradient(135deg, #f5f3ff, #faf5ff, #ede9fe)',
       iconBg: '#f5f3ff',
@@ -157,22 +136,7 @@ const CONTENT_DATA = {
   },
   database: {
     href: '/features/auto-fill-forms-with-external-data/',
-    cta: 'Explore connected data',
-    title: 'Bring your business data together—and put it to work.',
-    desc: 'Store form responses, import records from other systems, and reuse the same data across forms, documents, workflows, and automations.',
-    badge: 'Database',
-    features: [
-      {
-        iconKey: 'fileText',
-        title: 'Bring data in',
-        desc: 'Combine form responses with records from spreadsheets, apps, and APIs.',
-      },
-      {
-        iconKey: 'layers',
-        title: 'Use it everywhere',
-        desc: 'Prefill forms, populate documents, and power every process from one data layer.',
-      },
-    ],
+    icons: ['fileText', 'layers'],
     theme: {
       bg: 'linear-gradient(135deg, #f0f9ff, #eff6ff, #e0f2fe)',
       iconBg: '#f0f9ff',
@@ -184,22 +148,7 @@ const CONTENT_DATA = {
   },
   documents: {
     href: '/features/document-generation/',
-    cta: 'Explore documents',
-    title: 'Turn live data into documents that are ready to use.',
-    desc: 'Populate agreements, invoices, certificates, and PDFs using data from forms, the database, or connected systems.',
-    badge: 'Documents',
-    features: [
-      {
-        iconKey: 'penTool',
-        title: 'Use your own templates',
-        desc: 'Design polished documents that match your brand and existing process.',
-      },
-      {
-        iconKey: 'fileText',
-        title: 'Generate and deliver',
-        desc: 'Create the right document from current data and send it automatically.',
-      },
-    ],
+    icons: ['penTool', 'fileText'],
     theme: {
       bg: 'linear-gradient(135deg, #faf5ff, #fdf4ff, #f3e8ff)',
       iconBg: '#faf5ff',
@@ -211,22 +160,7 @@ const CONTENT_DATA = {
   },
   workflows: {
     href: '/features/workflows/',
-    cta: 'Explore workflows',
-    title: 'Guide data and people through every step.',
-    desc: 'Build multi-step processes involving forms, assignments, approvals, documents, and human decisions.',
-    badge: 'Workflows',
-    features: [
-      {
-        iconKey: 'users',
-        title: 'Coordinate every participant',
-        desc: 'Give each person the right step, data, and decision at the right time.',
-      },
-      {
-        iconKey: 'layers',
-        title: 'Keep the full context',
-        desc: 'Carry the same record from intake through review, approval, and delivery.',
-      },
-    ],
+    icons: ['users', 'layers'],
     theme: {
       bg: 'linear-gradient(135deg, #eef2ff, #f5f3ff, #e0e7ff)',
       iconBg: '#eef2ff',
@@ -238,22 +172,7 @@ const CONTENT_DATA = {
   },
   automations: {
     href: '/features/autoresponder-email/',
-    cta: 'Explore automations',
-    title: 'Run the next action without manual follow-up.',
-    desc: 'React to form submissions, record updates, and workflow events with emails, integrations, AI actions, and background tasks.',
-    badge: 'Automations',
-    features: [
-      {
-        iconKey: 'bellRing',
-        title: 'React to any event',
-        desc: 'Trigger timely messages and actions whenever data or status changes.',
-      },
-      {
-        iconKey: 'globe',
-        title: 'Connect every system',
-        desc: 'Send data to the apps and APIs your business already depends on.',
-      },
-    ],
+    icons: ['bellRing', 'globe'],
     theme: {
       bg: 'linear-gradient(135deg, #fff1f2, #fdf2f8, #eef2ff)',
       iconBg: '#fff1f2',
@@ -264,6 +183,32 @@ const CONTENT_DATA = {
     },
   },
 }
+
+const m = useMessages()
+const localePath = useLocalePath()
+
+const tabs = computed(() => TAB_IDS.map((id) => ({ id, label: m.value.platform.tabs[id].label })))
+
+const contentData = computed(() =>
+  Object.fromEntries(
+    TAB_IDS.map((id) => {
+      const text = m.value.platform.tabs[id]
+      const { href, icons, theme } = TAB_CONFIG[id]
+      return [
+        id,
+        {
+          href: localePath(href),
+          cta: text.cta,
+          title: text.title,
+          desc: text.description,
+          badge: text.label,
+          features: text.features.map((f, i) => ({ iconKey: icons[i], title: f.title, desc: f.description })),
+          theme,
+        },
+      ]
+    }),
+  ),
+)
 
 const activeTab = ref('forms')
 </script>

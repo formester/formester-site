@@ -3,6 +3,8 @@ import getBlogRoutes, { getPageRoutes, getTemplateRoutes, getWorkflowTemplateRou
 import { NOT_FOUND_PRERENDER_ROUTE, applyNotFoundFallback, verifyNotFoundFallback } from './utils/notFoundPrerender.js'
 import { STRAPI_URL, APP_URL } from './constants/urls'
 import { verifyPrerenderedPages } from './utils/verifyPrerenderedPages.js'
+import { verifyHreflang } from './utils/verifyHreflang.js'
+import { placeTranslatedPages } from './utils/translatedPages.js'
 import { verifyNoRateLimitedRequests } from './utils/fetchWithRetry.js'
 
 // Workflow template routes from the API, checked once the build is done.
@@ -83,6 +85,11 @@ export default defineNuxtConfig({
     '~/plugins/consent.client.js',
     '~/plugins/bootstrap.client.js'
   ],
+
+  // pages/pricing.de.vue is served at /de/preise/, the path i18n/routes.js gives it.
+  hooks: {
+    'pages:extend': (pages) => placeTranslatedPages(pages),
+  },
 
   // Auto import components
   components: true,
@@ -282,6 +289,7 @@ export default defineNuxtConfig({
       },
       async 'prerender:done'(result) {
         await verifyNotFoundFallback(result, '.output/public')
+        await verifyHreflang('.output/public')
         verifyPrerenderedPages(result, requiredWorkflowTemplateRoutes)
         verifyNoRateLimitedRequests()
       }

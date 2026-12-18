@@ -21,7 +21,7 @@
             <nuxt-img
               class="benefit-icon"
               :src="cardImg(item).src"
-              :alt="cardImg(item).alt || item?.title || 'Feature icon'"
+              :alt="cardImg(item).alt || item?.title || m.benefits.iconAlt"
               :width="cardImg(item).width || 69"
               :height="cardImg(item).height || 69"
               loading="lazy"
@@ -46,33 +46,29 @@
   </div>
 </template>
 
-<script>
+<script setup>
 import LucideIcon from '@/components/LucideIcon.vue'
 import MarkdownContent from '~/components/MarkdownContent.vue'
 import { getStrapiImage } from '@/utils/strapiImage'
 
-export default {
-  components: { LucideIcon, MarkdownContent },
-  props: {
-    title: {
-      type: Array,
-      required: true,
-    },
-    description: {
-      type: String,
-      default: '',
-    },
-    itemList: {
-      type: Array,
-      required: true,
-    },
+defineProps({
+  title: {
+    type: Array,
+    required: true,
   },
-  methods: {
-    cardImg(item) {
-      return getStrapiImage(item.cardImage)
-    }
-  }
-}
+  description: {
+    type: String,
+    default: '',
+  },
+  itemList: {
+    type: Array,
+    required: true,
+  },
+})
+
+const m = useMessages()
+
+const cardImg = (item) => getStrapiImage(item.cardImage)
 </script>
 
 <style scoped>

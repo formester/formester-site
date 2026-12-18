@@ -15,7 +15,7 @@
           :key="item.id"
         >
           <div class="fs-text">
-            <p class="card-step-index" v-if="steps">STEP {{ index + 1 }}</p>
+            <p class="card-step-index" v-if="steps">{{ m.featureShowcase.step(index + 1) }}</p>
             <h3 class="card-title">{{ item.title }}</h3>
             <MarkdownContent
               v-if="item.description_markdown"
@@ -28,7 +28,7 @@
             <nuxt-img
               v-if="!isGif(cardImg(item).src)"
               :src="cardImg(item).src"
-              :alt="cardImg(item).alt || item.title || 'Feature image'"
+              :alt="cardImg(item).alt || item.title || m.featureShowcase.imageAlt"
               :width="cardImg(item).width || 800"
               :height="cardImg(item).height || 600"
               class="fs-img"
@@ -38,7 +38,7 @@
             <img
               v-else
               :src="cardImg(item).src"
-              :alt="cardImg(item).alt || item.title || 'Feature image'"
+              :alt="cardImg(item).alt || item.title || m.featureShowcase.imageAlt"
               :width="cardImg(item).width || 800"
               :height="cardImg(item).height || 600"
               class="fs-img"
@@ -51,42 +51,34 @@
   </section>
 </template>
 
-<script>
+<script setup>
 import MarkdownContent from '~/components/MarkdownContent.vue'
 import { getStrapiImage } from '@/utils/strapiImage'
 
-export default {
-  components: { MarkdownContent },
-  props: {
-    title: {
-      type: Array,
-      required: true,
-    },
-    description: {
-      type: String,
-      default: '',
-    },
-    itemList: {
-      type: Array,
-      required: true,
-    },
-    steps: {
-      type: Boolean,
-      default: false,
-    },
+defineProps({
+  title: {
+    type: Array,
+    required: true,
   },
-  methods: {
-    isOdd(index) {
-      return index % 2 !== 0
-    },
-    isGif(url) {
-      return url?.endsWith('.gif')
-    },
-    cardImg(item) {
-      return getStrapiImage(item.cardImage)
-    },
+  description: {
+    type: String,
+    default: '',
   },
-}
+  itemList: {
+    type: Array,
+    required: true,
+  },
+  steps: {
+    type: Boolean,
+    default: false,
+  },
+})
+
+const m = useMessages()
+
+const isOdd = (index) => index % 2 !== 0
+const isGif = (url) => url?.endsWith('.gif')
+const cardImg = (item) => getStrapiImage(item.cardImage)
 </script>
 
 <style scoped>

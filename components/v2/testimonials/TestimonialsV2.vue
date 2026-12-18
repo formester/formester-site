@@ -2,7 +2,7 @@
   <section class="tv2-section" :style="{ background }">
       <!-- Header -->
       <div class="tv2-header">
-        <SectionBadge text="Testimonials" />
+        <SectionBadge :text="m.testimonials.badge" />
         <h2 class="tv2-heading">
           <span
             v-for="item in heading"
@@ -10,6 +10,7 @@
             :class="item.highlight ? 'tv2-highlight' : ''"
           >{{ item.text }}</span>
         </h2>
+        <p v-if="note" class="tv2-note">{{ note }}</p>
       </div>
 
       <!-- Carousel (full-width, outside the max-width cap) -->
@@ -27,14 +28,14 @@
               <div>
                 <nuxt-img src="/quotes.svg" alt="" width="40" height="31" loading="lazy" class="tv2-quote-img" />
                 <p class="tv2-comment">
-                  <template v-if="isExpanded(t.id) || t.comment.length <= COMMENT_LIMIT">"{{ t.comment }}"</template>
-                  <template v-else>"{{ t.comment.slice(0, COMMENT_LIMIT) }}…"</template>
+                  <template v-if="isExpanded(t.id) || t.comment.length <= COMMENT_LIMIT">{{ m.testimonials.quote(t.comment) }}</template>
+                  <template v-else>{{ m.testimonials.quote(`${t.comment.slice(0, COMMENT_LIMIT)}…`) }}</template>
                 </p>
                 <button
                   v-if="t.comment.length > COMMENT_LIMIT"
                   @click="toggleExpanded(t.id)"
                   class="tv2-read-more"
-                >{{ isExpanded(t.id) ? 'Read less' : 'Read more' }}</button>
+                >{{ isExpanded(t.id) ? m.testimonials.readLess : m.testimonials.readMore }}</button>
                 <div v-else class="tv2-spacer"></div>
               </div>
               <div class="tv2-author">
@@ -50,12 +51,12 @@
 
       <!-- Mobile-only bottom navigation -->
       <div class="tc-nav-mobile">
-        <button @click="scrollPrev" class="tc-btn" aria-label="Previous testimonial">
+        <button @click="scrollPrev" class="tc-btn" :aria-label="m.testimonials.previous">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polyline points="15 18 9 12 15 6"></polyline>
           </svg>
         </button>
-        <button @click="scrollNext" class="tc-btn" aria-label="Next testimonial">
+        <button @click="scrollNext" class="tc-btn" :aria-label="m.testimonials.next">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polyline points="9 18 15 12 9 6"></polyline>
           </svg>
@@ -69,11 +70,14 @@ import { ref, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import SectionBadge from '@/components/UI/SectionBadge.vue'
 
 const COMMENT_LIMIT = 150
+const m = useMessages()
 
 const props = defineProps({
   heading:      { type: Array, default: () => [] },
   testimonials: { type: Array, default: () => [] },
   background:   { type: String, default: '' },
+  // Shown under the heading, e.g. to say the quotes were translated.
+  note:         { type: String, default: '' },
 })
 
 const track = ref(null)
@@ -302,6 +306,13 @@ onBeforeUnmount(() => teardown())
 
 .tv2-highlight {
   color: var(--violet-500);
+}
+
+.tv2-note {
+  margin: var(--space-1) 0 0;
+  font-size: var(--fs-sm);
+  line-height: var(--lh-sm);
+  color: var(--fg-3);
 }
 
 /* Card internals */

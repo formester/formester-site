@@ -24,8 +24,9 @@
             :key="faq.id || `faq-${cIdx}-${fIdx}`"
             class="accordion-item"
           >
-            <h2 class="accordion-header">
+            <h4 class="accordion-header">
               <button
+                :id="`heading-${cIdx}-${fIdx}`"
                 class="accordion-button"
                 :class="{ collapsed: openByCategory[cIdx] !== fIdx }"
                 type="button"
@@ -35,7 +36,7 @@
               >
                 <span class="me-2">{{ faq.header }}</span>
               </button>
-            </h2>
+            </h4>
 
             <div
               :id="`collapse-${cIdx}-${fIdx}`"

@@ -7,50 +7,50 @@
           <tr class="plan-header">
             <td></td>
             <td>
-              <div class="plan__name mb-3">Free</div>
+              <div class="plan__name mb-3">{{ m.pricing.plans.free }}</div>
               <div class="d-flex align-items-baseline mt-2 mb-3">
                 <span class="pricing__amount">{{ pricingPlansMonthly.free }}</span>
                 <span class="pricing__timeline ms-1 text-nowrap"
-                  >per month</span
+                  >{{ m.pricing.perMonth }}</span
                 >
               </div>
               <a
-                href="https://app.formester.com/users/sign_up"
+                :href="m.links.signup"
                 class="table__button muted d-block text-center"
               >
-                Start for free</a
+                {{ m.pricing.startForFree }}</a
               >
             </td>
             <td>
-              <div class="plan__name mb-3">Personal</div>
+              <div class="plan__name mb-3">{{ m.pricing.plans.personal }}</div>
               <div class="d-flex align-items-baseline mt-2 mb-3">
                 <span class="pricing__amount" v-show="!isYearly" :aria-hidden="isYearly">{{ pricingPlansMonthly.personal }}</span>
                 <span class="pricing__amount" v-show="isYearly" :aria-hidden="!isYearly">{{ pricingPlansYearly.personal }}</span>
                 <span class="pricing__timeline ms-1 text-nowrap"
-                  >per month</span
+                  >{{ m.pricing.perMonth }}</span
                 >
               </div>
               <a
-                href="https://app.formester.com/users/sign_up"
+                :href="m.links.signup"
                 class="table__button d-block text-center"
-                >Get started</a
+                >{{ m.pricing.getStartedTable }}</a
               >
             </td>
             <td>
               <div class="plan__name mb-3">
-                Business<span class="badge ms-2">Popular</span>
+                {{ m.pricing.plans.business }}<span class="badge ms-2">{{ m.pricing.popular }}</span>
               </div>
               <div class="d-flex align-items-baseline mt-2 mb-3">
                 <span class="pricing__amount" v-show="!isYearly" :aria-hidden="isYearly">{{ pricingPlansMonthly.business }}</span>
                 <span class="pricing__amount" v-show="isYearly" :aria-hidden="!isYearly">{{ pricingPlansYearly.business }}</span>
                 <span class="pricing__timeline ms-1 text-nowrap"
-                  >per month</span
+                  >{{ m.pricing.perMonth }}</span
                 >
               </div>
               <a
-                href="https://app.formester.com/users/sign_up"
+                :href="m.links.signup"
                 class="table__button hglt d-block text-center"
-                >Get started</a
+                >{{ m.pricing.getStartedTable }}</a
               >
             </td>
           </tr>
@@ -92,31 +92,31 @@
                     <img
                       class="question__icon"
                       src="@/assets/images/icons/question.svg"
-                      alt="question icon"
+                      :alt="m.pricing.infoIconAlt"
                     />
                     <div class="tooltip">{{ feature.description }}</div>
                   </div>
                 </div>
               </th>
               <td>
-                <template v-if="feature.free === 'Yes'">
-                  <nuxt-img src="check-violet.svg" alt="Included" />
+                <template v-if="isIncluded(feature.free)">
+                  <nuxt-img src="check-violet.svg" :alt="m.pricing.included" />
                 </template>
                 <template v-else>
                   {{ feature.free }}
                 </template>
               </td>
               <td>
-                <template v-if="feature.pro === 'Yes'">
-                  <nuxt-img src="check-violet.svg" alt="Included" />
+                <template v-if="isIncluded(feature.pro)">
+                  <nuxt-img src="check-violet.svg" :alt="m.pricing.included" />
                 </template>
                 <template v-else>
                   {{ feature.pro }}
                 </template>
               </td>
               <td>
-                <template v-if="feature.business === 'Yes'">
-                  <nuxt-img src="check-violet.svg" alt="Included" />
+                <template v-if="isIncluded(feature.business)">
+                  <nuxt-img src="check-violet.svg" :alt="m.pricing.included" />
                 </template>
                 <template v-else>
                   {{ feature.business }}
@@ -130,24 +130,24 @@
             <td></td>
             <td>
               <a
-                href="https://app.formester.com/users/sign_up"
+                :href="m.links.signup"
                 class="table__button muted d-block text-center"
-                >Start for free</a
+                >{{ m.pricing.startForFree }}</a
               >
             </td>
             <td>
               <a
-                href="https://app.formester.com/users/sign_up"
+                :href="m.links.signup"
                 class="table__button d-block text-center"
-                >Get started</a
+                >{{ m.pricing.getStartedTable }}</a
               >
             </td>
             <td>
               <a
-                href="https://app.formester.com/users/sign_up"
+                :href="m.links.signup"
                 class="table__button hglt d-block text-center"
               >
-                Get started
+                {{ m.pricing.getStartedTable }}
               </a>
             </td>
           </tr>
@@ -159,16 +159,16 @@
     <div class="d-md-none d-flex flex-column text-start">
       <!-- free -->
       <div class="mt-4">
-        <div class="plan__name mb-3">Free</div>
+        <div class="plan__name mb-3">{{ m.pricing.plans.free }}</div>
         <div class="d-flex align-items-baseline mt-3 mb-4">
           <span class="pricing__amount">{{ pricingPlansMonthly.free }}</span>
-          <span class="pricing__timeline ms-1 text-nowrap">per month</span>
+          <span class="pricing__timeline ms-1 text-nowrap">{{ m.pricing.perMonth }}</span>
         </div>
         <a
-          href="https://app.formester.com/users/sign_up"
+          :href="m.links.signup"
           class="table__button muted d-block text-center"
         >
-          Start for free
+          {{ m.pricing.startForFree }}
         </a>
       </div>
       <table class="table text-start">
@@ -209,15 +209,15 @@
                     <img
                       class="question__icon"
                       src="@/assets/images/icons/question.svg"
-                      alt="question icon"
+                      :alt="m.pricing.infoIconAlt"
                     />
                     <div class="tooltip">{{ feature.description }}</div>
                   </div>
                 </div>
               </th>
               <td>
-                <template v-if="feature.free === 'Yes'">
-                  <nuxt-img src="check-violet.svg" alt="Included" />
+                <template v-if="isIncluded(feature.free)">
+                  <nuxt-img src="check-violet.svg" :alt="m.pricing.included" />
                 </template>
                 <template v-else>
                   {{ feature.free }}
@@ -230,10 +230,10 @@
           <tr>
             <td colspan="2">
               <a
-                href="https://app.formester.com/users/sign_up"
+                :href="m.links.signup"
                 class="table__button muted d-block text-center"
               >
-                Start for free
+                {{ m.pricing.startForFree }}
               </a>
             </td>
           </tr>
@@ -241,17 +241,17 @@
       </table>
       <!-- personal -->
       <div class="mt-5">
-        <div class="plan__name mb-3">Personal</div>
+        <div class="plan__name mb-3">{{ m.pricing.plans.personal }}</div>
         <div class="d-flex align-items-baseline mt-3 mb-4">
           <span class="pricing__amount" v-show="!isYearly" :aria-hidden="isYearly">{{ pricingPlansMonthly.personal }}</span>
           <span class="pricing__amount" v-show="isYearly" :aria-hidden="!isYearly">{{ pricingPlansYearly.personal }}</span>
-          <span class="pricing__timeline ms-1 text-nowrap">per month</span>
+          <span class="pricing__timeline ms-1 text-nowrap">{{ m.pricing.perMonth }}</span>
         </div>
         <a
-          href="https://app.formester.com/users/sign_up"
+          :href="m.links.signup"
           class="table__button d-block text-center"
         >
-          Get Started
+          {{ m.pricing.getStarted }}
         </a>
       </div>
       <table class="table text-start">
@@ -275,15 +275,15 @@
                     <img
           class="question__icon"
           src="@/assets/images/icons/question.svg"
-          alt="question icon"
+          :alt="m.pricing.infoIconAlt"
         />
                     <div class="tooltip">{{ feature.description }}</div>
                   </div>
                 </div>
               </th>
               <td>
-                <template v-if="feature.pro === 'Yes'">
-                  <nuxt-img src="check-violet.svg" alt="Included" />
+                <template v-if="isIncluded(feature.pro)">
+                  <nuxt-img src="check-violet.svg" :alt="m.pricing.included" />
                 </template>
                 <template v-else>
                   {{ feature.pro }}
@@ -296,10 +296,10 @@
           <tr>
             <td colspan="2">
               <a
-                href="https://app.formester.com/users/sign_up"
+                :href="m.links.signup"
                 class="table__button d-block text-center"
               >
-                Get Started
+                {{ m.pricing.getStarted }}
               </a>
             </td>
           </tr>
@@ -308,18 +308,18 @@
       <!-- business -->
       <div class="mt-5">
         <div class="plan__name mb-3">
-          Business<span class="badge ms-2">Popular</span>
+          {{ m.pricing.plans.business }}<span class="badge ms-2">{{ m.pricing.popular }}</span>
         </div>
         <div class="d-flex align-items-baseline mt-3 mb-4">
           <span class="pricing__amount" v-show="!isYearly" :aria-hidden="isYearly">{{ pricingPlansMonthly.business }}</span>
           <span class="pricing__amount" v-show="isYearly" :aria-hidden="!isYearly">{{ pricingPlansYearly.business }}</span>
-          <span class="pricing__timeline ms-1 text-nowrap">per month</span>
+          <span class="pricing__timeline ms-1 text-nowrap">{{ m.pricing.perMonth }}</span>
         </div>
         <a
-          href="https://app.formester.com/users/sign_up"
+          :href="m.links.signup"
           class="table__button hglt d-block text-center"
         >
-          Get Started
+          {{ m.pricing.getStarted }}
         </a>
       </div>
       <table class="table text-start">
@@ -343,15 +343,15 @@
                     <img
                       class="question__icon"
                       src="@/assets/images/icons/question.svg"
-                      alt="question icon"
+                      :alt="m.pricing.infoIconAlt"
                     />
                     <div class="tooltip">{{ feature.description }}</div>
                   </div>
                 </div>
               </th>
               <td>
-                <template v-if="feature.business === 'Yes'">
-                  <nuxt-img src="check-violet.svg" alt="Included" />
+                <template v-if="isIncluded(feature.business)">
+                  <nuxt-img src="check-violet.svg" :alt="m.pricing.included" />
                 </template>
                 <template v-else>
                   {{ feature.business }}
@@ -364,10 +364,10 @@
           <tr>
             <td colspan="2">
               <a
-                href="https://app.formester.com/users/sign_up"
+                :href="m.links.signup"
                 class="table__button hglt d-block text-center"
               >
-                Get Started
+                {{ m.pricing.getStarted }}
               </a>
             </td>
           </tr>
@@ -377,27 +377,30 @@
   </div>
 </template>
 
-<script>
-export default {
-  props: {
-    comparisonTableFeatures: {
-      type: Array,
-      required: true,
-    },
-    pricingPlansMonthly: {
-      type: Object,
-      required: true,
-    },
-    pricingPlansYearly: {
-      type: Object,
-      required: true,
-    },
-    isYearly: {
-      type: Boolean,
-      required: true,
-    },
+<script setup>
+defineProps({
+  comparisonTableFeatures: {
+    type: Array,
+    required: true,
   },
-}
+  pricingPlansMonthly: {
+    type: Object,
+    required: true,
+  },
+  pricingPlansYearly: {
+    type: Object,
+    required: true,
+  },
+  isYearly: {
+    type: Boolean,
+    required: true,
+  },
+})
+
+const m = useMessages()
+
+// A plan includes a feature when the table value is true or the 'Yes' the English data uses.
+const isIncluded = (value) => value === true || value === 'Yes'
 </script>
 
 <style scoped>

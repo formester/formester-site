@@ -57,7 +57,7 @@
             <span class="hero-v2__dot hero-v2__dot--green"></span>
             <span class="hero-v2__url-bar">app.formester.com / forms</span>
           </div>
-          <img :src="image.url" :alt="image.alternativeText || 'Formester dashboard'" class="hero-v2__screenshot" />
+          <img :src="image.url" :alt="image.alternativeText || m.heroV2.screenshotAlt" class="hero-v2__screenshot" />
         </div>
       </div>
     </div>
@@ -87,6 +87,7 @@ defineProps({
   blobColorC: { type: String, default: '#f4efff' },
 })
 
+const m = useMessages()
 const sectionEl = useTemplateRef('sectionEl')
 const blobA = useTemplateRef('blobA')
 const blobB = useTemplateRef('blobB')

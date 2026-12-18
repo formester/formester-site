@@ -3,41 +3,46 @@
     <div class="fsv-db__table">
       <div class="fsv-db__toolbar">
         <div>
-          <span class="fsv-db__eyebrow">Database</span>
-          <strong class="fsv-db__title">Client records</strong>
+          <span class="fsv-db__eyebrow">{{ m.platform.databaseMock.eyebrow }}</span>
+          <strong class="fsv-db__title">{{ m.platform.databaseMock.title }}</strong>
         </div>
-        <span class="fsv-db__import">3 sources connected</span>
+        <span class="fsv-db__import">{{ m.platform.databaseMock.sources }}</span>
       </div>
 
       <div class="fsv-db__columns">
-        <span>Name</span>
-        <span>Status</span>
-        <span>Source</span>
+        <span>{{ m.platform.databaseMock.columns[0] }}</span>
+        <span>{{ m.platform.databaseMock.columns[1] }}</span>
+        <span>{{ m.platform.databaseMock.columns[2] }}</span>
       </div>
       <div v-for="record in records" :key="record.name" class="fsv-db__row">
         <span class="fsv-db__person">
           <span class="fsv-db__avatar">{{ record.initials }}</span>
           {{ record.name }}
         </span>
-        <span :class="['fsv-db__status', `fsv-db__status--${record.statusKey}`]">{{ record.status }}</span>
-        <span class="fsv-db__source">{{ record.source }}</span>
+        <span :class="['fsv-db__status', `fsv-db__status--${record.statusKey}`]">{{
+          m.platform.databaseMock.statuses[record.statusKey]
+        }}</span>
+        <span class="fsv-db__source">{{ m.platform.databaseMock.sourceNames[record.sourceKey] }}</span>
       </div>
     </div>
 
     <div class="fsv-db__uses">
-      <span class="fsv-db__uses-label">Use this data in</span>
-      <span class="fsv-db__use">Forms</span>
-      <span class="fsv-db__use">Documents</span>
-      <span class="fsv-db__use">Workflows</span>
+      <span class="fsv-db__uses-label">{{ m.platform.databaseMock.usesLabel }}</span>
+      <span class="fsv-db__use">{{ m.platform.databaseMock.uses[0] }}</span>
+      <span class="fsv-db__use">{{ m.platform.databaseMock.uses[1] }}</span>
+      <span class="fsv-db__use">{{ m.platform.databaseMock.uses[2] }}</span>
     </div>
   </div>
 </template>
 
 <script setup>
+const m = useMessages()
+
+// Status and source labels come from useMessages().platform.databaseMock.
 const records = [
-  { initials: 'AK', name: 'Aarav Kumar', status: 'Ready', statusKey: 'ready', source: 'Form' },
-  { initials: 'MS', name: 'Maya Shah', status: 'Review', statusKey: 'review', source: 'HubSpot' },
-  { initials: 'RN', name: 'Rohan Nair', status: 'New', statusKey: 'new', source: 'CSV import' },
+  { initials: 'AK', name: 'Aarav Kumar', statusKey: 'ready', sourceKey: 'form' },
+  { initials: 'MS', name: 'Maya Shah', statusKey: 'review', sourceKey: 'hubspot' },
+  { initials: 'RN', name: 'Rohan Nair', statusKey: 'new', sourceKey: 'csv' },
 ]
 </script>
 

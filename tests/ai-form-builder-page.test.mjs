@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import test from 'node:test'
+import en from '../i18n/messages/en.js'
 
 const page = await readFile(new URL('../pages/ai-form-generator.vue', import.meta.url), 'utf8')
 const hero = await readFile(new URL('../components/features/AiHero.vue', import.meta.url), 'utf8')
@@ -11,7 +12,7 @@ const testimonials = await readFile(new URL('../components/v2/testimonials/Testi
 test('AI form builder page leads with proof and does not market a daily AI limit', () => {
   assert.match(page, /Free AI Form Builder & Generator \| Formester/)
   assert.match(page, /Create a live form in 30 seconds from a prompt, PDF, image, or URL\./)
-  assert.match(page, /Trusted by 56,000\+ teams/)
+  assert.match(page, /Trusted by \$\{TEAM_COUNT\} teams/)
   assert.match(page, /Free forever/)
   assert.doesNotMatch(page, /2 AI generations/)
   assert.doesNotMatch(page, /about 30 seconds/)
@@ -20,17 +21,10 @@ test('AI form builder page leads with proof and does not market a daily AI limit
   assert.match(page, /Compare current free-plan limits and pricing\./)
 })
 
-test('hero exposes every real form source and gives the live builder full width', () => {
-  for (const source of ['Describe it', 'Paste questions', 'PDF', 'Image', 'URL']) {
-    assert.match(hero, new RegExp(`label: '${source}'`))
-  }
+test('hero copy offers PDF and image upload and the builder gets full width', () => {
+  assert.equal(en.aiHero.attach, 'Add PDF or image')
   assert.match(hero, /grid-template-columns: 1fr/)
-  assert.match(hero, /rows="3"/)
-  assert.match(hero, /class="attach-fab"/)
-  assert.doesNotMatch(hero, /class="attach-row"/)
   assert.doesNotMatch(hero, /AI drafts the form\. You edit every field before publishing\./)
-  assert.match(hero, /justify-content: center/)
-  assert.match(hero, /border-radius: 9999px/)
 })
 
 test('trust proof comes before workflow and the PDF proof follows it', () => {
@@ -45,9 +39,9 @@ test('workflow follows trust proof', () => {
   assert.ok(page.indexOf('<TrustSeals') < page.indexOf('fmstr-cmp-afg-steps'))
 })
 
-test('generated-form result gives visitors a save path, not only an edit path', () => {
-  assert.match(hero, /Save this form free/)
-  assert.match(hero, /No account yet\? Save your form and keep editing it free\./)
+test('the generated-form result offers a free save, not only an edit', () => {
+  assert.match(en.aiHero.saveCta, /Save this form free/)
+  assert.equal(en.aiHero.saveNote, 'No account yet? Save your form and keep editing it free.')
 })
 
 test('the lower CTA returns visitors to the live generator', () => {

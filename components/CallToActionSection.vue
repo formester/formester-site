@@ -17,14 +17,14 @@
                 {{ item.text }}
               </span>
             </span>
-            <span v-else>Ready to build your perfect form?</span>
+            <span v-else>{{ m.callToAction.heading }}</span>
           </h2>
           <p class="cta-v2__desc">
             <span>
               {{
                 content.subHeading ||
                 description ||
-                'Formester is the easiest way to create forms, collect data and automate your workflow'
+                m.callToAction.description
               }}
             </span>
           </p>
@@ -43,37 +43,29 @@
   </section>
 </template>
 
-<script>
-export default {
-  props: {
-    content: {
-      type: Object,
-      default: () => ({}),
-    },
-    ctaValue: {
-      type: Object,
-      default: () => ({}),
-    },
+<script setup>
+const props = defineProps({
+  content: {
+    type: Object,
+    default: () => ({}),
   },
-  computed: {
-    title() {
-      return this.ctaValue?.title || []
-    },
-    description() {
-      return this.ctaValue?.description || ''
-    },
-    buttons() {
-      return this.ctaValue?.buttons || []
-    },
-    primaryButton() {
-      const button = this.buttons[0] || {}
-      return {
-        link: this.content.btnPrimaryLink || button.link || 'https://app.formester.com/users/sign_up',
-        text: this.content.btnPrimaryText || button.text || 'Get Started – It’s Free!',
-      }
-    },
+  ctaValue: {
+    type: Object,
+    default: () => ({}),
   },
-}
+})
+
+const m = useMessages()
+
+const title = computed(() => props.ctaValue?.title || [])
+const description = computed(() => props.ctaValue?.description || '')
+const primaryButton = computed(() => {
+  const button = props.ctaValue?.buttons?.[0] || {}
+  return {
+    link: props.content.btnPrimaryLink || button.link || m.value.links.signup,
+    text: props.content.btnPrimaryText || button.text || m.value.callToAction.button,
+  }
+})
 </script>
 
 <style scoped>

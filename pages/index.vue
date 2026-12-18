@@ -730,6 +730,8 @@ const c8_buttons = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Free Online Form Builder for Business Workflows | Formester',
   link: [

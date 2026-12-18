@@ -25,7 +25,7 @@
 
           <!-- Invoice -->
           <template v-if="current === 0">
-            <div class="fsv-pdf__doc-title">INVOICE</div>
+            <div class="fsv-pdf__doc-title">{{ m.platform.documentsMock.invoice }}</div>
             <div class="fsv-pdf__doc-row">
               <div class="fsv-pdf__doc-label" />
               <div class="fsv-pdf__doc-value" />
@@ -38,7 +38,7 @@
 
           <!-- Certificate -->
           <template v-else-if="current === 1">
-            <div class="fsv-pdf__doc-title fsv-pdf__doc-title--cert">CERTIFICATE</div>
+            <div class="fsv-pdf__doc-title fsv-pdf__doc-title--cert">{{ m.platform.documentsMock.certificate }}</div>
             <div class="fsv-pdf__doc-seal" />
             <div class="fsv-pdf__doc-line fsv-pdf__doc-line--center fsv-pdf__doc-line--med" />
             <div class="fsv-pdf__doc-line fsv-pdf__doc-line--center" />
@@ -48,7 +48,7 @@
 
           <!-- Contract -->
           <template v-else-if="current === 2">
-            <div class="fsv-pdf__doc-title">CONTRACT</div>
+            <div class="fsv-pdf__doc-title">{{ m.platform.documentsMock.contract }}</div>
             <div class="fsv-pdf__doc-line" />
             <div class="fsv-pdf__doc-line fsv-pdf__doc-line--short" />
             <div class="fsv-pdf__doc-line" />
@@ -67,7 +67,7 @@
 
           <!-- Quote -->
           <template v-else-if="current === 3">
-            <div class="fsv-pdf__doc-title">QUOTE</div>
+            <div class="fsv-pdf__doc-title">{{ m.platform.documentsMock.quote }}</div>
             <div class="fsv-pdf__doc-row">
               <div class="fsv-pdf__doc-label" />
               <div class="fsv-pdf__doc-value fsv-pdf__doc-value--purple" />
@@ -98,6 +98,7 @@
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import pdfIconSvg from '~/assets/svg/feature-visuals/pdf-icon.svg?raw'
 
+const m = useMessages()
 const current = ref(0)
 const DOC_COUNT = 4
 let timer = null

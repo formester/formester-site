@@ -25,10 +25,10 @@
           @dragleave.prevent="onDragLeave"
           @drop.prevent="onDrop"
         >
-          <div v-if="isDragging" class="drop-overlay">Drop files here</div>
+          <div v-if="isDragging" class="drop-overlay">{{ m.aiHero.dropFiles }}</div>
 
           <div class="ai-card">
-            <label for="ai-prompt" class="visually-hidden">{{ placeholder }}</label>
+            <label for="ai-prompt" class="visually-hidden">{{ resolvedPlaceholder }}</label>
             <textarea
               id="ai-prompt"
               ref="textareaRef"
@@ -58,7 +58,7 @@
                 <button
                   type="button"
                   class="file-chip__remove"
-                  :aria-label="`Remove ${entry.file.name}`"
+                  :aria-label="m.aiHero.removeFile(entry.file.name)"
                   @click="removeFile(entry.uid)"
                 >
                   <LucideIcon name="x" :size="12" :stroke-width="2.5" />
@@ -71,13 +71,13 @@
               <div class="ai-card__attach">
                 <FButton variant="secondary" :disabled="fileEntries.length >= MAX_FILES" @click="fileInputRef.click()">
                   <LucideIcon name="paperclip" :size="16" />
-                  Add PDF or image
+                  {{ m.aiHero.attach }}
                 </FButton>
-                <span class="ai-card__limits">Up to {{ MAX_FILES }} files, {{ MAX_SIZE_MB }} MB each</span>
+                <span class="ai-card__limits">{{ m.aiHero.limits(MAX_FILES, MAX_SIZE_MB) }}</span>
               </div>
               <FTooltip :text="createHint" :disabled="canGenerate" :delay="300" class="ai-card__create-tip">
                 <FButton class="ai-card__create" :aria-disabled="!canGenerate" @click="handleGenerate">
-                  {{ buttonText }}
+                  {{ resolvedButtonText }}
                   <LucideIcon name="arrow-right" :size="16" />
                 </FButton>
               </FTooltip>
@@ -85,7 +85,7 @@
                 class="ai-card__send"
                 size="icon"
                 :aria-disabled="!canGenerate"
-                :aria-label="buttonText"
+                :aria-label="resolvedButtonText"
                 @click="handleGenerate"
               >
                 <LucideIcon name="arrow-right" :size="20" />
@@ -94,13 +94,13 @@
           </div>
 
           <div v-if="suggestions && suggestions.length" class="ai-examples">
-            <span class="ai-examples__title">{{ suggestionsTitle }}</span>
+            <span class="ai-examples__title">{{ resolvedSuggestionsTitle }}</span>
             <div class="ai-examples__list">
               <FTooltip
                 v-for="chip in suggestions"
                 :key="chip.id || chip.text"
                 :text="chip.text"
-                hint="Click to use this prompt"
+                :hint="m.aiHero.usePrompt"
                 size="lg"
                 :delay="500"
                 class="ai-example"
@@ -119,12 +119,12 @@
           </div>
 
           <a v-if="templatesUrl" :href="templatesUrl" class="ai-templates-link">
-            {{ templatesText }}
+            {{ resolvedTemplatesText }}
             <LucideIcon name="arrow-right" :size="16" />
           </a>
 
-          <p v-if="footerItems && footerItems.length" class="canvas-footer">
-            <template v-for="(item, i) in footerItems" :key="i">
+          <p v-if="resolvedFooterItems && resolvedFooterItems.length" class="canvas-footer">
+            <template v-for="(item, i) in resolvedFooterItems" :key="i">
               <span v-if="i > 0" class="canvas-footer__sep">·</span>
               {{ item.text }}
             </template>
@@ -135,9 +135,9 @@
         <div v-else-if="isGenerating" key="loading" class="canvas-loading">
           <div class="loading-label">
             <span class="loading-dot"></span>
-            Generating your form…
+            {{ m.aiHero.generating }}
           </div>
-          <p class="loading-hint">This may take a minute. Hang tight!</p>
+          <p class="loading-hint">{{ m.aiHero.generatingHint }}</p>
           <div class="loading-skeleton" aria-hidden="true">
             <div v-for="n in 4" :key="n" class="sk-row" :style="{ animationDelay: 0.2 + n * 0.45 + 's' }">
               <span class="sk-label" :style="{ width: 28 + (n % 3) * 14 + '%' }"></span>
@@ -147,7 +147,7 @@
           <div class="progress-bar-wrap">
             <div class="progress-bar-fill" :style="{ width: progress + '%' }"></div>
           </div>
-          <div class="progress-text">{{ progress }}% completed</div>
+          <div class="progress-text">{{ m.aiHero.progress(progress) }}</div>
         </div>
 
         <!-- State: Result -->
@@ -156,13 +156,13 @@
           <div class="result-toolbar">
             <FButton variant="secondary" size="sm" class="toolbar-back" @click="reset">
               <LucideIcon name="arrow-left" :size="14" :stroke-width="2.5" />
-              Try another
+              {{ m.aiHero.tryAnother }}
             </FButton>
             <span class="toolbar-title">{{ generatedTitle }}</span>
             <div class="toolbar-actions">
-              <span class="toolbar-save-note">No account yet? Save your form and keep editing it free.</span>
+              <span class="toolbar-save-note">{{ m.aiHero.saveNote }}</span>
               <FButton :href="editUrl" target="_blank" size="sm">
-                Save this form free
+                {{ m.aiHero.saveCta }}
                 <LucideIcon name="arrow-right" :size="14" />
               </FButton>
             </div>
@@ -173,7 +173,7 @@
             :src="surveyUrl"
             class="result-iframe"
             frameborder="0"
-            title="Form preview"
+            :title="m.aiHero.previewTitle"
           ></iframe>
         </div>
 
@@ -190,6 +190,7 @@ import SectionHeader from '@/components/v2/SectionHeader.vue'
 import FButton from '@/components/UI/FButton.vue'
 import FTooltip from '@/components/UI/FTooltip.vue'
 import LucideIcon from '@/components/LucideIcon.vue'
+import { DEFAULT_LOCALE } from '~/i18n/routes.js'
 
 const props = defineProps({
   title: { type: Array, default: () => [] },
@@ -198,18 +199,25 @@ const props = defineProps({
   // Example prompts, e.g. [{ id: 1, text: "Create a patient intake…", label: "Patient intake", icon: "stethoscope" }].
   // label and icon are optional; without a label the pill shows the whole text.
   suggestions: { type: Array, default: () => [] },
-  suggestionsTitle: { type: String, default: 'Try an example' },
+  // This, templatesText, buttonText, placeholder and footerItems default to the locale's messages when left out.
+  suggestionsTitle: { type: String, default: undefined },
   // A link under the examples, e.g. to the matching templates. Hidden when empty.
   templatesUrl: { type: String, default: null },
-  templatesText: { type: String, default: 'Prefer a ready-made one? Browse templates' },
-  buttonText: { type: String, default: 'Generate Form' },
-  placeholder: { type: String, default: 'Describe the form you need…' },
-  footerItems: { type: Array, default: () => [
-    { text: 'Free forever' },
-    { text: 'No credit card' },
-    { text: 'Your prompt stays private' },
-  ]},
+  templatesText: { type: String, default: undefined },
+  buttonText: { type: String, default: undefined },
+  placeholder: { type: String, default: undefined },
+  footerItems: { type: Array, default: undefined },
 })
+
+const m = useMessages()
+const locale = useLocale()
+// Only a left-out prop falls back. An empty one from the CMS stays empty.
+const withDefault = (name, message) => computed(() => (props[name] === undefined ? message() : props[name]))
+const resolvedSuggestionsTitle = withDefault('suggestionsTitle', () => m.value.aiHero.suggestionsTitle)
+const resolvedTemplatesText = withDefault('templatesText', () => m.value.aiHero.templatesText)
+const resolvedButtonText = withDefault('buttonText', () => m.value.aiHero.button)
+const resolvedPlaceholder = withDefault('placeholder', () => m.value.aiHero.placeholder)
+const resolvedFooterItems = withDefault('footerItems', () => m.value.aiHero.footer.map((text) => ({ text })))
 
 const CMS_TYPE_MAP = {
   'Form': 'form',
@@ -277,14 +285,14 @@ const {
 
 const MAX_SIZE_MB = MAX_SIZE / (1024 * 1024)
 
-const activePlaceholder = computed(() => typedPlaceholder.value || props.placeholder)
+const activePlaceholder = computed(() => typedPlaceholder.value || resolvedPlaceholder.value)
 
 // A prompt, a file or both is enough; the app builds the form from whichever it gets.
 const hasInput = computed(() => prompt.value.trim() !== '' || readyFiles.value.length > 0)
 const canGenerate = computed(() => hasInput.value && !isAnyUploading.value)
 // Why Create can't run yet, shown when hovering it.
 const createHint = computed(() =>
-  isAnyUploading.value ? 'Wait for your files to finish uploading' : 'Type your prompt first, or pick an example below'
+  isAnyUploading.value ? m.value.aiHero.waitForUploads : m.value.aiHero.promptFirst,
 )
 
 /** Puts an example's full prompt in the box, ready to edit or send. */
@@ -296,15 +304,19 @@ function usePrompt(text) {
 const isImage = (file) => file.type.startsWith('image/')
 
 /**
- * Shows a file size the way people read it.
+ * Shows a file size the way people read it, in the page's number format.
  * @param {number} bytes e.g. 245760
- * @returns {string} e.g. "240 KB" or "2.4 MB"
+ * @returns {string} e.g. "240 KB" or "2.4 MB" ("2,4 MB" in German)
  */
 function formatFileSize(bytes) {
   const kilobytes = bytes / 1024
   if (kilobytes < 1024) return `${Math.max(1, Math.round(kilobytes))} KB`
 
-  return `${(kilobytes / 1024).toFixed(1)} MB`
+  const megabytes = (kilobytes / 1024).toLocaleString(locale.value, {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+  })
+  return `${megabytes} MB`
 }
 
 const typedPlaceholder = ref('')
@@ -382,15 +394,16 @@ const handleGenerate = async () => {
   } catch (err) {
     stopProgress()
     console.error('Generation failed:', err)
-    $notify({ text: 'Unable to generate your form. Please try again.', type: 'error' })
+    $notify({ text: m.value.aiHero.error, type: 'error' })
   } finally {
     isGenerating.value = false
   }
 }
 
-const editUrl = computed(() =>
-  `${config.public.appUrl}/guest_sessions?preview_token=${previewToken.value}`
-)
+const editUrl = computed(() => {
+  const url = `${config.public.appUrl}/guest_sessions?preview_token=${previewToken.value}`
+  return locale.value === DEFAULT_LOCALE ? url : `${url}&locale=${locale.value}`
+})
 </script>
 
 <style scoped>
@@ -550,6 +563,7 @@ const editUrl = computed(() =>
 
 .ai-card__bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-3);
@@ -560,12 +574,20 @@ const editUrl = computed(() =>
   display: flex;
   align-items: center;
   gap: 10px;
-  min-width: 0;
+  /* The limits wrap first. Create only moves to its own line when long texts, e.g. German, still don't fit. */
+  flex: 1 1 0;
+  min-width: min-content;
 }
 
 .ai-card__limits {
   color: var(--fg-3);
   font-size: var(--fs-xs);
+  line-height: 1.4;
+}
+
+.ai-card__create-tip {
+  flex-shrink: 0;
+  margin-left: auto;
 }
 
 .ai-card__create {
@@ -715,6 +737,8 @@ const editUrl = computed(() =>
 
 .ai-example__label {
   overflow: hidden;
+  /* FButton's line-height of 1 cuts off the bottom of letters like g. */
+  line-height: 1.4;
   text-overflow: ellipsis;
 }
 

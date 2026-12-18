@@ -1,4 +1,5 @@
 export const free = {
+  id: 'free',
   name: 'Free',
   price: '$0',
   type: 'All',
@@ -19,6 +20,7 @@ export const free = {
 }
 
 export const enterprise = {
+  id: 'enterprise',
   name: 'Enterprise',
   description: 'For organizations needing custom plan as per the requirements.',
   type: 'All',
@@ -36,6 +38,7 @@ export const enterprise = {
 }
 
 export const personalMonthly = {
+  id: 'personal',
   name: 'Personal',
   price: '$13',
   type: 'Monthly',
@@ -55,6 +58,7 @@ export const personalMonthly = {
 }
 
 export const businessMonthly = {
+  id: 'business',
   name: 'Business',
   price: '$49',
   type: 'Monthly',
@@ -74,6 +78,7 @@ export const businessMonthly = {
 }
 
 export const personalYearly = {
+  id: 'personal',
   name: 'Personal',
   price: '$12',
   prevPrice: '$12',
@@ -94,6 +99,7 @@ export const personalYearly = {
 }
 
 export const businessYearly = {
+  id: 'business',
   name: 'Business',
   price: '$45',
   prevPrice: '$45',

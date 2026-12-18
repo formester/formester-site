@@ -1,0 +1,146 @@
+// Translated marketing pages (FMST-2786). One entry per page, mapping each
+// language to its path. It drives the hreflang tags in the page head and the
+// alternates in the sitemap, so both always agree.
+//
+// Each translated page is a copy of the English file with the language code
+// before .vue: pages/pricing.de.vue is served at the German path below
+// (utils/translatedPages.js does that).
+//
+// Add a language to an entry in the same PR as its page file, never before:
+// hreflang must only point at pages that exist. The build fails when a path
+// here has no page file or a translated page file has no path here.
+//
+// The slugs planned for each language, and why each was picked, are in the
+// translation tracker: https://claude.ai/artifact/FddvKbGDRgecKCTspzDrDA
+
+export const SITE_URL = 'https://formester.com'
+
+export const DEFAULT_LOCALE = 'en'
+
+// hreflang is the language only, so one Spanish page serves Mexico and Spain.
+export const LOCALES = {
+  en: { lang: 'en', hreflang: 'en', ogLocale: 'en_US', name: 'English' },
+  es: { lang: 'es', hreflang: 'es', ogLocale: 'es_LA', name: 'Español' },
+  de: { lang: 'de', hreflang: 'de', ogLocale: 'de_DE', name: 'Deutsch' },
+}
+
+export const TRANSLATIONS = [
+  { en: '/', de: '/de/' },
+  { en: '/pricing/', de: '/de/preise/' },
+  { en: '/ai-form-generator/', de: '/de/ki-formular-generator/' },
+  { en: '/questionnaire-maker/', de: '/de/fragebogen-erstellen/' },
+  { en: '/test-creator/', de: '/de/test-erstellen/' },
+  { en: '/ai-survey-generator/', de: '/de/umfrage-erstellen/' },
+  { en: '/ai-quiz-maker/', de: '/de/quiz-erstellen/' },
+]
+
+/**
+ * @param {string} path e.g. "/es/precios" or "/es/precios/"
+ * @returns {string} e.g. "/es/precios/"
+ */
+export function withTrailingSlash(path) {
+  return path.endsWith('/') ? path : `${path}/`
+}
+
+/**
+ * The locale a path belongs to, from its first segment.
+ * @param {string} path e.g. "/de/preise/"
+ * @returns {string} e.g. "de"; "en" for unprefixed paths
+ */
+export function localeFromPath(path) {
+  const segment = path.split('/')[1]
+  return Object.hasOwn(LOCALES, segment) ? segment : DEFAULT_LOCALE
+}
+
+// The translation entry a path belongs to, in any of its languages. Takes a
+// pathname (route.path), without query string or hash.
+function entryFor(path, translations) {
+  const target = withTrailingSlash(path)
+  return translations.find((paths) => Object.values(paths).includes(target))
+}
+
+/**
+ * The `locale` version of an English page path, or `path` unchanged when that
+ * page has no translation in `locale`. A query string or hash is kept; bare
+ * anchors and external URLs never match.
+ * @param {string} path e.g. "/pricing/" or "/pricing/#faq"
+ * @param {string} locale e.g. "de"
+ * @param {Array<Record<string, string>>} [translations]
+ * @returns {string} e.g. "/de/preise/" or "/de/preise/#faq"
+ */
+export function localizedPath(path, locale, translations = TRANSLATIONS) {
+  if (locale === DEFAULT_LOCALE) return path
+  const [, pathname, suffix] = path.match(/^([^?#]*)(.*)$/s)
+  if (!pathname.startsWith('/')) return path
+  const target = withTrailingSlash(pathname)
+  const entry = translations.find((paths) => paths[DEFAULT_LOCALE] === target)
+  return entry?.[locale] ? entry[locale] + suffix : path
+}
+
+/**
+ * Every language version of a page, in LOCALES order, itself included. Empty
+ * when the page has no translation. Feeds the footer language switcher.
+ * @param {string} path a pathname (route.path), e.g. "/de/preise/"
+ * @param {Array<Record<string, string>>} [translations]
+ * @returns {Array<{locale: string, path: string}>} e.g. [{locale: "en", path: "/pricing/"}, ...]
+ */
+export function pageVersions(path, translations = TRANSLATIONS) {
+  const entry = entryFor(path, translations)
+  if (!entry || Object.keys(entry).length < 2) return []
+  return Object.keys(LOCALES)
+    .filter((locale) => entry[locale])
+    .map((locale) => ({ locale, path: entry[locale] }))
+}
+
+/**
+ * The version of a page to suggest to a visitor, from their browser languages.
+ * The first browser language the page exists in wins; when that's the page's
+ * own language there's nothing to suggest.
+ * @param {string} path a pathname (route.path), e.g. "/pricing/"
+ * @param {string[]} browserLanguages navigator.languages, e.g. ["de-DE", "en"]
+ * @param {Array<Record<string, string>>} [translations]
+ * @returns {{locale: string, path: string} | null} e.g. {locale: "de", path: "/de/preise/"}
+ */
+export function suggestedVersion(path, browserLanguages, translations = TRANSLATIONS) {
+  const versions = pageVersions(path, translations)
+  const current = localeFromPath(path)
+  for (const tag of browserLanguages || []) {
+    const language = String(tag).toLowerCase().split('-')[0]
+    const match = versions.find((version) => LOCALES[version.locale].lang === language)
+    if (match) return match.locale === current ? null : match
+  }
+  return null
+}
+
+/**
+ * The link to another version of the current page. It keeps the visitor's
+ * query string (utm tags) and #section, so switching language doesn't lose them.
+ * @param {string} path the other version, e.g. "/de/preise/"
+ * @param {string} currentFullPath route.fullPath, e.g. "/pricing/?utm_source=mail#faq"
+ * @returns {string} e.g. "/de/preise/?utm_source=mail#faq"
+ */
+export function versionLink(path, currentFullPath) {
+  return path + (String(currentFullPath).match(/[?#].*$/)?.[0] ?? '')
+}
+
+/**
+ * hreflang links for a page: one per language it exists in, itself included,
+ * plus x-default pointing at the English page. Empty when the page has no
+ * translation.
+ * @param {string} path a pathname (route.path), e.g. "/pricing/"
+ * @param {Array<Record<string, string>>} [translations]
+ * @returns {Array<{hreflang: string, href: string}>} e.g. [{hreflang: "en", href: "https://formester.com/pricing/"}, ...]
+ */
+export function alternateLinks(path, translations = TRANSLATIONS) {
+  const entry = entryFor(path, translations)
+  if (!entry || Object.keys(entry).length < 2) return []
+
+  const links = Object.entries(entry).map(([locale, localePath]) => ({
+    hreflang: LOCALES[locale].hreflang,
+    href: SITE_URL + localePath,
+  }))
+  if (entry[DEFAULT_LOCALE]) {
+    links.push({ hreflang: 'x-default', href: SITE_URL + entry[DEFAULT_LOCALE] })
+  }
+  return links
+}

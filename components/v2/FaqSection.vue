@@ -4,9 +4,9 @@
       <div class="faq-layout" :class="{ 'faq-layout--centered': centered }">
         <!-- Left: heading + CTA -->
         <div class="faq-left">
-          <div v-if="badge" class="faq-badge-row">
+          <div v-if="resolvedBadge" class="faq-badge-row">
             <span class="faq-badge-line"></span>
-            <span class="faq-badge-text">{{ badge }}</span>
+            <span class="faq-badge-text">{{ resolvedBadge }}</span>
             <span v-if="centered" class="faq-badge-line"></span>
           </div>
 
@@ -52,7 +52,8 @@ import ArrowRightIcon from '@/components/icons/ArrowRightIcon.vue'
 import FButton from '../UI/FButton.vue'
 
 const props = defineProps({
-  badge: { type: String, default: 'FAQ' },
+  // Defaults for badge, heading and description come from the page's locale messages.
+  badge: { type: String, default: undefined },
   title: { type: [String, Array], default: null },
   description: { type: String, default: null },
   faqList: { type: Array, default: () => [] },
@@ -65,19 +66,21 @@ const props = defineProps({
   compact: { type: Boolean, default: false },
 })
 
-const DEFAULT_DESCRIPTION = 'Find answers to common questions below, or reach out to our team for more help.'
-const DEFAULT_HEADING = 'Questions we get a lot.'
+const m = useMessages()
+
+// Only a missing prop gets the default; null or '' from the CMS still hides the badge.
+const resolvedBadge = computed(() => (props.badge === undefined ? m.value.faq.badge : props.badge))
 
 const resolvedHeading = computed(() => {
   if (Array.isArray(props.title)) {
     const text = props.title.map((t) => t.text).join('')
-    return text || DEFAULT_HEADING
+    return text || m.value.faq.heading
   }
-  return props.title || DEFAULT_HEADING
+  return props.title || m.value.faq.heading
 })
 
 const resolvedDescription = computed(
-  () => props.description || (props.descriptionFallback ? DEFAULT_DESCRIPTION : ''),
+  () => props.description || (props.descriptionFallback ? m.value.faq.description : ''),
 )
 
 const toPlainText = (value) =>

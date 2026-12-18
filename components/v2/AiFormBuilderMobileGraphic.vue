@@ -1,56 +1,60 @@
 <template>
-  <div class="mobile-ai-graphic" role="img" aria-label="AI-generated client onboarding form ready to publish">
+  <div class="mobile-ai-graphic" role="img" :aria-label="m.aiBuilderDemo.mobile.label">
     <div class="mobile-ai-graphic__agent">
-      <span class="mobile-ai-graphic__agent-mark">AI</span>
+      <span class="mobile-ai-graphic__agent-mark">{{ m.aiBuilderDemo.mobile.ai }}</span>
       <div>
-        <strong>Built from your brief</strong>
-        <span>7 fields · logic and validation added</span>
+        <strong>{{ m.aiBuilderDemo.mobile.agentTitle }}</strong>
+        <span>{{ m.aiBuilderDemo.mobile.agentDetail }}</span>
       </div>
-      <span class="mobile-ai-graphic__ready">Ready</span>
+      <span class="mobile-ai-graphic__ready">{{ m.aiBuilderDemo.mobile.ready }}</span>
     </div>
 
     <div class="mobile-ai-graphic__form">
       <div class="mobile-ai-graphic__form-head">
         <div>
-          <p>Client onboarding</p>
-          <span>Tell us about your company and project.</span>
+          <p>{{ m.aiBuilderDemo.mobile.formTitle }}</p>
+          <span>{{ m.aiBuilderDemo.mobile.formIntro }}</span>
         </div>
-        <span class="mobile-ai-graphic__publish">Ready to publish</span>
+        <span class="mobile-ai-graphic__publish">{{ m.aiBuilderDemo.mobile.publish }}</span>
       </div>
 
-      <div class="mobile-ai-graphic__section-label">Company details</div>
+      <div class="mobile-ai-graphic__section-label">{{ m.aiBuilderDemo.mobile.companySection }}</div>
       <div class="mobile-ai-graphic__field">
-        <span>Contact name</span>
-        <div>First and last name</div>
+        <span>{{ m.aiBuilderDemo.mobile.contactName }}</span>
+        <div>{{ m.aiBuilderDemo.mobile.contactNameHint }}</div>
       </div>
       <div class="mobile-ai-graphic__field">
-        <span>Work email</span>
-        <div>name@company.com</div>
+        <span>{{ m.aiBuilderDemo.mobile.workEmail }}</span>
+        <div>{{ m.aiBuilderDemo.mobile.workEmailHint }}</div>
       </div>
       <div class="mobile-ai-graphic__field">
-        <span>Company name</span>
-        <div>Registered company name</div>
+        <span>{{ m.aiBuilderDemo.mobile.companyName }}</span>
+        <div>{{ m.aiBuilderDemo.mobile.companyNameHint }}</div>
       </div>
 
-      <div class="mobile-ai-graphic__section-label">Project requirements</div>
+      <div class="mobile-ai-graphic__section-label">{{ m.aiBuilderDemo.mobile.projectSection }}</div>
       <div class="mobile-ai-graphic__field">
-        <span>Project type</span>
+        <span>{{ m.aiBuilderDemo.mobile.projectType }}</span>
         <div class="mobile-ai-graphic__choices">
-          <b>Website redesign</b>
-          <em>New product</em>
+          <b>{{ m.aiBuilderDemo.mobile.projectChoices[0] }}</b>
+          <em>{{ m.aiBuilderDemo.mobile.projectChoices[1] }}</em>
         </div>
       </div>
       <div class="mobile-ai-graphic__upload">
-        <span>Supporting documents</span>
-        <strong>Upload files</strong>
+        <span>{{ m.aiBuilderDemo.mobile.documents }}</span>
+        <strong>{{ m.aiBuilderDemo.mobile.upload }}</strong>
       </div>
       <div class="mobile-ai-graphic__consent">
         <span>✓</span>
-        Approval consent included
+        {{ m.aiBuilderDemo.mobile.consent }}
       </div>
     </div>
   </div>
 </template>
+
+<script setup>
+const m = useMessages()
+</script>
 
 <style scoped>
 .mobile-ai-graphic {

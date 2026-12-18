@@ -4,11 +4,11 @@
 
       <!-- Brand column -->
       <div class="site-footer__brand">
-        <NuxtLink to="/" class="site-footer__logo-link">
+        <NuxtLink :to="localePath('/')" class="site-footer__logo-link">
           <nuxt-img src="/logo.svg" alt="Formester" width="140" height="24" />
         </NuxtLink>
         <p class="site-footer__brand-desc">
-          The AI form builder for teams that move fast — without breaking compliance.
+          {{ m.footer.tagline }}
         </p>
         <div class="site-footer__socials">
           <a href="https://twitter.com/_Formester_" target="_blank" rel="noopener" aria-label="X / Twitter"
@@ -41,14 +41,27 @@
           <img src="/trustpilot-footer-light.svg" alt="Trustpilot" width="260" height="36" loading="lazy" />
         </a>
         <a href="https://app.accountablehq.com/trust/formester" target="_blank" rel="noopener noreferrer"
-          title="View our HIPAA compliance status" class="site-footer__hipaa">
-          <img src="/hipaa-badge.webp" alt="HIPAA Compliant - Verified by Accountable" width="79" height="80"
+          :title="m.footer.hipaaTitle" class="site-footer__hipaa">
+          <img src="/hipaa-badge.webp" :alt="m.footer.hipaaAlt" width="79" height="80"
             loading="lazy" />
         </a>
       </div>
 
+      <!-- Translated pages: short columns that link to the pages in their language, English otherwise -->
+      <template v-if="!isDefaultLocale">
+        <div v-for="column in SHORT_COLUMNS" :key="column.key" class="site-footer__col">
+          <h3 class="site-footer__col-heading">{{ m.footer.short[column.key] }}</h3>
+          <ul class="site-footer__links">
+            <li v-for="link in column.links" :key="link.key">
+              <a v-if="link.href" :href="link.href" class="site-footer__link">{{ m.footer.short[link.key] }}</a>
+              <NuxtLink v-else :to="localePath(link.path)" class="site-footer__link">{{ m.footer.short[link.key] }}</NuxtLink>
+            </li>
+          </ul>
+        </div>
+      </template>
+
       <!-- Product -->
-      <div class="site-footer__col">
+      <div v-if="isDefaultLocale" class="site-footer__col">
         <h3 class="site-footer__col-heading">Product</h3>
         <ul class="site-footer__links">
           <li>
@@ -91,7 +104,7 @@
       </div>
 
       <!-- AI Builders -->
-      <div class="site-footer__col">
+      <div v-if="isDefaultLocale" class="site-footer__col">
         <h3 class="site-footer__col-heading">AI Builders</h3>
         <ul class="site-footer__links">
           <li>
@@ -123,7 +136,7 @@
       </div>
 
       <!-- Resources -->
-      <div class="site-footer__col">
+      <div v-if="isDefaultLocale" class="site-footer__col">
         <h3 class="site-footer__col-heading">Resources</h3>
         <ul class="site-footer__links">
           <li>
@@ -141,7 +154,7 @@
       </div>
 
       <!-- Company -->
-      <div class="site-footer__col">
+      <div v-if="isDefaultLocale" class="site-footer__col">
         <h3 class="site-footer__col-heading">Company</h3>
         <ul class="site-footer__links">
           <li>
@@ -162,15 +175,16 @@
     </div>
 
     <!-- Bottom bar -->
-    <div class="site-footer__bottom">
-      <span class="site-footer__copy">© {{ currentYear }} Formester, Inc. All rights reserved.</span>
+    <div class="site-footer__bottom" :class="{ 'site-footer__bottom--languages': hasLanguages }">
+      <span class="site-footer__copy">{{ m.footer.copyright(currentYear) }}</span>
+      <LanguageSwitcher class="site-footer__language" />
       <nav class="site-footer__legal">
-        <NuxtLink to="/dpa/" class="site-footer__legal-link">DPA</NuxtLink>
-        <NuxtLink to="/privacy/" class="site-footer__legal-link">Privacy</NuxtLink>
-        <NuxtLink to="/terms-of-service/" class="site-footer__legal-link">Terms</NuxtLink>
-        <NuxtLink to="/cookie-policy/" class="site-footer__legal-link">Cookies</NuxtLink>
-        <NuxtLink to="/status/" class="site-footer__legal-link">Status</NuxtLink>
-        <NuxtLink to="/security/" class="site-footer__legal-link">Security</NuxtLink>
+        <NuxtLink
+          v-for="link in LEGAL_LINKS"
+          :key="link.key"
+          :to="localePath(link.path)"
+          class="site-footer__legal-link"
+        >{{ m.footer.legal[link.key] }}</NuxtLink>
       </nav>
     </div>
   </footer>
@@ -178,6 +192,50 @@
 
 <script setup>
 import { computed } from 'vue'
+import LanguageSwitcher from '@/components/i18n/LanguageSwitcher.vue'
+import { DEFAULT_LOCALE, pageVersions } from '~/i18n/routes.js'
+
+const m = useMessages()
+const locale = useLocale()
+const localePath = useLocalePath()
+const route = useRoute()
+// The language switcher only shows on translated pages, and the bottom row needs more room with it.
+const hasLanguages = computed(() => pageVersions(route.path).length > 0)
+const isDefaultLocale = computed(() => locale.value === DEFAULT_LOCALE)
+
+// Short footer for translated pages. English paths; localePath() swaps in the
+// translated page where one exists.
+const SHORT_COLUMNS = [
+  {
+    key: 'product',
+    links: [
+      { key: 'aiFormGenerator', path: '/ai-form-generator/' },
+      { key: 'surveys', path: '/ai-survey-generator/' },
+      { key: 'questionnaires', path: '/questionnaire-maker/' },
+      { key: 'quizzes', path: '/ai-quiz-maker/' },
+      { key: 'tests', path: '/test-creator/' },
+      { key: 'pricing', path: '/pricing/' },
+    ],
+  },
+  {
+    key: 'company',
+    links: [
+      { key: 'about', path: '/about-us/' },
+      { key: 'security', path: '/security/' },
+      { key: 'contact', path: '/contact/' },
+      { key: 'help', href: 'https://help.formester.com/en/' },
+    ],
+  },
+]
+
+const LEGAL_LINKS = [
+  { key: 'dpa', path: '/dpa/' },
+  { key: 'privacy', path: '/privacy/' },
+  { key: 'terms', path: '/terms-of-service/' },
+  { key: 'cookies', path: '/cookie-policy/' },
+  { key: 'status', path: '/status/' },
+  { key: 'security', path: '/security/' },
+]
 const currentYear = computed(() => Math.max(new Date().getFullYear(), 2026));
 const SOCIAL_ICON_SIZE = 30;
 </script>
@@ -289,6 +347,11 @@ const SOCIAL_ICON_SIZE = 30;
   gap: var(--space-4);
 }
 
+/* Sits right after the copyright; the auto margin pushes the legal links right. */
+.site-footer__language {
+  margin-right: auto;
+}
+
 .site-footer__copy {
   font-size: var(--fs-sm);
   color: var(--fg-muted);
@@ -311,6 +374,20 @@ const SOCIAL_ICON_SIZE = 30;
 }
 
 /* Responsive */
+/* With the language switcher, the bottom row stops fitting on one line well above 640px. */
+@media (max-width: 1000px) {
+  .site-footer__bottom--languages {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3);
+  }
+
+  .site-footer__bottom--languages .site-footer__legal {
+    flex-wrap: wrap;
+    gap: var(--space-3) var(--space-5);
+  }
+}
+
 @media (max-width: 1200px) {
   .site-footer__inner {
     grid-template-columns: 1.5fr auto auto auto auto auto;

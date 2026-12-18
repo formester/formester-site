@@ -24,12 +24,12 @@
           <span class="fsv-auto__dot fsv-auto__dot--yellow" />
           <span class="fsv-auto__dot fsv-auto__dot--green" />
         </div>
-        <span class="fsv-auto__email-label">New Message</span>
+        <span class="fsv-auto__email-label">{{ m.platform.automationsMock.newMessage }}</span>
       </div>
 
       <!-- To field -->
       <div class="fsv-auto__email-row">
-        <span class="fsv-auto__email-field-label">To</span>
+        <span class="fsv-auto__email-field-label">{{ m.platform.automationsMock.to }}</span>
         <div class="fsv-auto__email-chip">
           <span class="fsv-auto__chip-avatar">JD</span>
           <span class="fsv-auto__chip-text">john@company.com</span>
@@ -38,8 +38,8 @@
 
       <!-- Subject field -->
       <div class="fsv-auto__email-row fsv-auto__email-row--subject">
-        <span class="fsv-auto__email-field-label">Subject</span>
-        <span class="fsv-auto__email-subject-text">Thanks for your submission! 🎉</span>
+        <span class="fsv-auto__email-field-label">{{ m.platform.automationsMock.subject }}</span>
+        <span class="fsv-auto__email-subject-text">{{ m.platform.automationsMock.subjectText }}</span>
       </div>
 
       <!-- Divider -->
@@ -54,6 +54,10 @@
     </div>
   </div>
 </template>
+
+<script setup>
+const m = useMessages()
+</script>
 
 <style scoped>
 .fsv-auto {

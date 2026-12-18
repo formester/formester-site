@@ -11,7 +11,7 @@
         v-if="hasCategories"
         class="template-section__categories"
         role="tablist"
-        aria-label="Template categories"
+        :aria-label="m.templateSection.categories"
       >
         <button
           v-for="category in resolvedCategories"
@@ -67,6 +67,8 @@ import FButton from '@/components/UI/FButton.vue'
 import TemplateCard from '@/components/template/TemplateCard.vue'
 import TemplatePreviewModal from '@/components/v2/template/TemplatePreviewModal.vue'
 import getTemplatesAndCategories, { getRandomTemplates } from '@/utils/getTemplatesAndCategories'
+
+const m = useMessages()
 
 const previewUrl = ref(null)
 function openPreview(template) {
@@ -131,7 +133,6 @@ const { data: templatePayload } = await useAsyncData(
         const groups = props.categories
           .map((cat) => ({
             id: cat.id,
-            label: cat.label,
             templates: (cat.slugs || []).map(slug => bySlug.get(slug)).filter(Boolean),
           }))
           .filter(cat => cat.templates.length > 0)
@@ -148,7 +149,13 @@ const { data: templatePayload } = await useAsyncData(
   { default: () => ({ categories: [], templates: [] }) }
 )
 
-const resolvedCategories = computed(() => templatePayload.value?.categories || [])
+// Labels come from the props, not the cached payload: pages in other languages share the cache key.
+const resolvedCategories = computed(() =>
+  (templatePayload.value?.categories || []).map((cat) => ({
+    ...cat,
+    label: props.categories.find((c) => c.id === cat.id)?.label,
+  })),
+)
 const templates = computed(() => templatePayload.value?.templates || [])
 const hasCategories = computed(() => resolvedCategories.value.length > 0)
 const activeCategoryId = ref(resolvedCategories.value[0]?.id ?? null)

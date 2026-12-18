@@ -6,7 +6,7 @@
         class="modal-overlay"
         role="dialog"
         aria-modal="true"
-        :aria-label="label"
+        :aria-label="resolvedLabel"
         @click.self="$emit('close')"
       >
         <Transition name="modal-card">
@@ -16,14 +16,14 @@
             <!-- With tabs, the banner becomes a grey tab strip whose open tab joins the content below it. -->
             <div class="modal-banner" :class="{ 'modal-banner--tabs': $slots.tabs }">
               <div class="modal-banner-left">
-                <span class="modal-preview-badge">Preview Mode</span>
+                <span class="modal-preview-badge">{{ m.templatePreview.badge }}</span>
                 <slot name="tabs" />
-                <span class="modal-banner-text">{{ bannerText }}</span>
+                <span class="modal-banner-text">{{ resolvedBannerText }}</span>
               </div>
               <button
                 type="button"
                 class="modal-close-btn"
-                aria-label="Close preview"
+                :aria-label="m.templatePreview.close"
                 @click="$emit('close')"
               >
                 <IconX :size="14" />
@@ -37,7 +37,7 @@
                 frameborder="0"
                 class="modal-iframe"
                 loading="lazy"
-                title="Full form preview"
+                :title="m.templatePreview.frameTitle"
               />
             </slot>
 
@@ -54,9 +54,16 @@ import IconX from '@/components/icons/X.vue'
 const props = defineProps({
   isOpen:    { type: Boolean, required: true },
   surveyUrl: { type: String, default: '' },
-  label:     { type: String, default: 'Form preview' },
-  bannerText: { type: String, default: "This is a read-only preview — responses won't be saved" },
+  // label and bannerText default to the locale's messages.
+  label:     { type: String, default: undefined },
+  bannerText: { type: String, default: undefined },
 })
+
+const m = useMessages()
+const resolvedLabel = computed(() => (props.label === undefined ? m.value.templatePreview.label : props.label))
+const resolvedBannerText = computed(() =>
+  props.bannerText === undefined ? m.value.templatePreview.banner : props.bannerText,
+)
 
 // Hides the Crisp chat bubble while the preview is open; it would otherwise sit over the form.
 // $chatWidget comes from a client-only plugin, so it is undefined during SSR.
