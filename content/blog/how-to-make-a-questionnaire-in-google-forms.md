@@ -178,7 +178,7 @@ publishedAt: "2026-06-04T14:27:46.055Z"
 
 <p>The results show completion rate and drop-off by page, so you can see where people quit. Google Forms doesn't track either. On the Personal plan, branching works on star and scale ratings as well as choices, and the form can drop the Formester branding.</p>
 
-<p>For a survey specifically, <a href="/ai-survey-generator/">the AI survey generator</a> starts from the established formats, so a satisfaction or NPS survey comes out with the standard questions and scales already in place.</p>
+<p>For a survey specifically, <a href="/ai-survey-generator/">the AI survey generator</a> starts from the established formats, so a satisfaction or NPS survey comes out with the standard questions and scales already in place. If you are weighing Google Forms against other options, see our comparison of the <a href="/blog/best-questionnaire-software/">best questionnaire software and makers</a>.</p>
 
 <div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
 <p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">A questionnaire the AI writes for you</p>

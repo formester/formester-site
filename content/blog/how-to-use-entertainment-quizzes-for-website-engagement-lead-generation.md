@@ -350,4 +350,4 @@ So, whether you're a content creator, marketer, or business owner, it's time to 
 
 With its user-friendly platform, diverse quiz types, and seamless lead capture integration, Formester stands as a leading facilitator of entertainment quizzes.   
 
-[Experience the joy of quiz-making, website engagement and lead generation, all at once with Formester, now!](/)
+Build your next quiz for free with Formester's [free online quiz maker](/ai-quiz-maker/) and turn website visitors into qualified leads.

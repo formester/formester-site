@@ -1,21 +1,79 @@
 <template>
   <div>
     <AiHero
-      description="Create quizzes faster with AI. Just enter a topic and our AI quiz generator will generate questions, answers, and scoring for you."
+      description="Build scored or outcome quizzes with Formester's free AI quiz generator. Type a topic, paste your own questions, or upload a PDF or image, then edit, share, and grade automatically."
       type="Score Quiz"
-      :hideIcons="false"
-      buttonText="Generate my quiz"
-      placeholder="Photosynthesis for grade 8: 10 multiple-choice questions with explanations"
-      badgeText="TRY IT NOW. NO SIGN-UP REQUIRED."
+      buttonText="Create free quiz"
+      placeholder="Describe your quiz, paste questions, or add a PDF or image..."
+      suggestionsTitle="Try one of these quiz prompts"
+      templatesUrl="/templates/categories/quizzes/"
+      templatesText="Prefer a ready-made one? Browse 50+ quiz templates"
       :title="c0_title"
       :suggestions="c0_suggestions"
       :footerItems="c0_footerItems"
       class="page-component-item"
     />
 
-    <TrustSeals :title="c1_title" :logos="c1_logos" class="page-component-item" />
+    <TrustSeals class="page-component-item" />
 
     <Trustbadges :description="c2_description" :title="c2_title" :badges="c2_badges" class="page-component-item" />
+
+    <ThreeColBenefits
+      :description="c3_description"
+      :title="c3_title"
+      :itemList="c3_itemList"
+      class="page-component-item"
+    />
+
+    <section class="page-component-item">
+      <div class="raw-html-content">
+        <div class="raw-html-embed">
+          <section class="fmstr-cmp-how-to-build-a-quiz" aria-labelledby="fmstr-cmp-how-to-build-a-quiz-heading">
+            <div class="fmstr-cmp-how-to-build-a-quiz__inner">
+              <header class="fmstr-cmp-how-to-build-a-quiz__header">
+                <h2 id="fmstr-cmp-how-to-build-a-quiz-heading" class="fmstr-cmp-how-to-build-a-quiz__heading">
+                  How to create a quiz with AI in 3 steps
+                </h2>
+                <p class="fmstr-cmp-how-to-build-a-quiz__subhead">
+                  Go from a prompt or PDF to a shareable, graded quiz without writing every question by hand.
+                </p>
+              </header>
+
+              <div class="fmstr-cmp-how-to-build-a-quiz__grid">
+                <article class="fmstr-cmp-how-to-build-a-quiz__card">
+                  <span class="fmstr-cmp-how-to-build-a-quiz__num" aria-hidden="true">1</span>
+                  <h3 class="fmstr-cmp-how-to-build-a-quiz__title">Enter a prompt or upload a file</h3>
+                  <p class="fmstr-cmp-how-to-build-a-quiz__desc">
+                    Describe your topic and question count, paste a list of questions you already have, or upload a PDF
+                    or image of your chapter, slides, or training notes. The quiz maker AI drafts questions, answer
+                    options, and an answer key from your material.
+                  </p>
+                </article>
+
+                <article class="fmstr-cmp-how-to-build-a-quiz__card">
+                  <span class="fmstr-cmp-how-to-build-a-quiz__num" aria-hidden="true">2</span>
+                  <h3 class="fmstr-cmp-how-to-build-a-quiz__title">Review, edit, and set scoring</h3>
+                  <p class="fmstr-cmp-how-to-build-a-quiz__desc">
+                    Open the draft in the quiz builder to check every question before publishing. Reword prompts, adjust
+                    points, turn on negative marking or instant answer feedback, or add fill-in-the-blank and short
+                    answer fields.
+                  </p>
+                </article>
+
+                <article class="fmstr-cmp-how-to-build-a-quiz__card">
+                  <span class="fmstr-cmp-how-to-build-a-quiz__num" aria-hidden="true">3</span>
+                  <h3 class="fmstr-cmp-how-to-build-a-quiz__title">Share and review results</h3>
+                  <p class="fmstr-cmp-how-to-build-a-quiz__desc">
+                    Publish a public link, download a QR code, or embed the quiz on your site. Every response shows up
+                    in your dashboard with total score, field time spent, completion rate, and page drop-off analysis.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
 
     <section class="page-component-item">
       <div class="raw-html-content">
@@ -24,10 +82,10 @@
             <div class="fmstr-cmp-inputs-question-types__inner">
               <header class="fmstr-cmp-inputs-question-types__header">
                 <h2 id="fmstr-cmp-inputs-question-types-heading" class="fmstr-cmp-inputs-question-types__heading">
-                  Inputs, question types, and everywhere your quiz goes
+                  Inputs, question types, and AI question generator controls
                 </h2>
                 <p class="fmstr-cmp-inputs-question-types__sub">
-                  What you can feed in, what comes out, and where it can live.
+                  See what you can feed into the AI question generator, how scoring works, and where results go.
                 </p>
               </header>
 
@@ -56,15 +114,16 @@
                   </div>
                   <div class="fmstr-cmp-inputs-question-types__body">
                     <p class="fmstr-cmp-inputs-question-types__desc">
-                      A plain text prompt, a list of questions you already have, or a PDF of the source material (up to
-                      100 MB on Free, 1 GB on Personal, 50 GB on Business). Type the topic and let the AI write from
-                      there, or upload the chapter, deck, or article you want to test on.
+                      Start from a plain text prompt, a pasted list of questions, a PDF, or an image (PNG, JPG, GIF, or
+                      WebP). On the public preview you can attach up to 10 files at 10 MB each. Inside your account, AI
+                      uploads support up to 10 MB on the Free plan and 25 MB on Personal and Business.
                     </p>
                     <div class="fmstr-cmp-inputs-question-types__pills">
                       <span class="fmstr-cmp-inputs-question-types__pill">Prompt</span>
                       <span class="fmstr-cmp-inputs-question-types__pill">Question list</span>
                       <span class="fmstr-cmp-inputs-question-types__pill">PDF</span>
-                      <span class="fmstr-cmp-inputs-question-types__pill">Up to 50 GB</span>
+                      <span class="fmstr-cmp-inputs-question-types__pill">Images</span>
+                      <span class="fmstr-cmp-inputs-question-types__pill">10 MB free / 25 MB paid</span>
                     </div>
                   </div>
                 </div>
@@ -87,24 +146,24 @@
                       </svg>
                     </span>
                     <span class="fmstr-cmp-inputs-question-types__label-text">
-                      <span class="fmstr-cmp-inputs-question-types__label-name">What the AI generates</span>
-                      <span class="fmstr-cmp-inputs-question-types__label-meta">Question types</span>
+                      <span class="fmstr-cmp-inputs-question-types__label-name">Question types and scoring</span>
+                      <span class="fmstr-cmp-inputs-question-types__label-meta">Scored, outcome, and hybrid</span>
                     </span>
                   </div>
                   <div class="fmstr-cmp-inputs-question-types__body">
                     <p class="fmstr-cmp-inputs-question-types__desc">
-                      Multiple choice, single choice, dropdowns, and true or false (delivered as single-choice with True
-                      and False as the two options). Mix question types in a single quiz, weight them differently per
-                      question, add negative marking for wrong answers, and turn on answer validation so each wrong pick
-                      gets an instant hint or explanation.
+                      The AI drafts four auto-scored question types: multiple choice, single choice (including true or
+                      false), dropdown, and picture choice. Need a fill in the blank quiz generator or open-ended
+                      prompts? Add short-answer and paragraph fields directly in the editor. Assign weighted points,
+                      negative marking, outcome routing, and instant answer explanations on the Free plan.
                     </p>
                     <div class="fmstr-cmp-inputs-question-types__pills">
                       <span class="fmstr-cmp-inputs-question-types__pill">Multiple choice</span>
                       <span class="fmstr-cmp-inputs-question-types__pill">Single choice</span>
                       <span class="fmstr-cmp-inputs-question-types__pill">Dropdown</span>
-                      <span class="fmstr-cmp-inputs-question-types__pill">True / false</span>
+                      <span class="fmstr-cmp-inputs-question-types__pill">Picture choice</span>
+                      <span class="fmstr-cmp-inputs-question-types__pill">Fill in the blank</span>
                       <span class="fmstr-cmp-inputs-question-types__pill">Negative marking</span>
-                      <span class="fmstr-cmp-inputs-question-types__pill">Answer validation</span>
                     </div>
                   </div>
                 </div>
@@ -133,15 +192,15 @@
                   </div>
                   <div class="fmstr-cmp-inputs-question-types__body">
                     <p class="fmstr-cmp-inputs-question-types__desc">
-                      Public link, QR code, and embed snippet out of the box. Email it, post it on a product page, drop
-                      it in a training portal, or print the QR onto a handout.
+                      Every quiz includes a public share link, a downloadable QR code, and an embed snippet for your
+                      website, blog, or learning portal. Respondents can finish on desktop, tablet, or phone without
+                      installing an app.
                     </p>
                     <div class="fmstr-cmp-inputs-question-types__pills">
-                      <span class="fmstr-cmp-inputs-question-types__pill">Link</span>
+                      <span class="fmstr-cmp-inputs-question-types__pill">Public link</span>
                       <span class="fmstr-cmp-inputs-question-types__pill">QR code</span>
-                      <span class="fmstr-cmp-inputs-question-types__pill">Embed</span>
-                      <span class="fmstr-cmp-inputs-question-types__pill">Email</span>
-                      <span class="fmstr-cmp-inputs-question-types__pill">Print</span>
+                      <span class="fmstr-cmp-inputs-question-types__pill">Website embed</span>
+                      <span class="fmstr-cmp-inputs-question-types__pill">Mobile ready</span>
                     </div>
                   </div>
                 </div>
@@ -164,23 +223,26 @@
                       </svg>
                     </span>
                     <span class="fmstr-cmp-inputs-question-types__label-text">
-                      <span class="fmstr-cmp-inputs-question-types__label-name">What you get back</span>
-                      <span class="fmstr-cmp-inputs-question-types__label-meta">Scoring and analytics</span>
+                      <span class="fmstr-cmp-inputs-question-types__label-name">Analytics, privacy, and integrations</span>
+                      <span class="fmstr-cmp-inputs-question-types__label-meta">Reports and workflows</span>
                     </span>
                   </div>
                   <div class="fmstr-cmp-inputs-question-types__body">
                     <p class="fmstr-cmp-inputs-question-types__desc">
-                      Per-quiz score, per-question breakdown, time spent, completion rate, partial-submission recovery,
-                      and drop-off by question. Push results into HubSpot, Salesforce, Google Sheets, Slack, Mailchimp,
-                      Notion, or any of the 1,000+ apps Formester connects to, or trigger a webhook on every submission.
+                      Track quiz scores, field time spent, completion rate, and page drop-off in one dashboard. Connect
+                      with Google Sheets, Slack, Mailchimp, Notion, Zapier, and webhooks via
+                      <a href="/integrations/">Formester integrations</a>, plus HubSpot on Personal and Salesforce,
+                      <a href="/features/partial-submissions/">partial submissions</a>, custom PDF certificates, and
+                      REST API v2 on Business. Your quiz content is not used to train AI models; review our
+                      <a href="/security/">security overview</a> and <a href="/dpa/">data processing agreement</a> for
+                      full details.
                     </p>
                     <div class="fmstr-cmp-inputs-question-types__pills">
                       <span class="fmstr-cmp-inputs-question-types__pill">Auto-score</span>
-                      <span class="fmstr-cmp-inputs-question-types__pill">Pass / fail</span>
                       <span class="fmstr-cmp-inputs-question-types__pill">Outcome routing</span>
-                      <span class="fmstr-cmp-inputs-question-types__pill">Partial submissions</span>
-                      <span class="fmstr-cmp-inputs-question-types__pill">Webhook</span>
-                      <span class="fmstr-cmp-inputs-question-types__pill">1,000+ integrations</span>
+                      <span class="fmstr-cmp-inputs-question-types__pill">Page drop-off</span>
+                      <span class="fmstr-cmp-inputs-question-types__pill">Webhooks &amp; MCP</span>
+                      <span class="fmstr-cmp-inputs-question-types__pill">AWS hosted</span>
                     </div>
                   </div>
                 </div>
@@ -191,374 +253,11 @@
       </div>
     </section>
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-question-quality" aria-labelledby="fmstr-cmp-question-quality-heading">
-            <div class="fmstr-cmp-question-quality__container">
-              <div class="fmstr-cmp-question-quality__inner">
-                <div class="fmstr-cmp-question-quality__text">
-                  <span class="fmstr-cmp-question-quality__eyebrow">Question quality</span>
-                  <h2 id="fmstr-cmp-question-quality-heading" class="fmstr-cmp-question-quality__heading">
-                    The model writes the first draft. You ship the final one.
-                  </h2>
-                  <div class="fmstr-cmp-question-quality__body">
-                    <p>
-                      Formester runs on Google Gemini, grounds every question in the content you uploaded, shows you the
-                      source passage next to each question during review, flags any answer the model marked correct
-                      where the source text is ambiguous, and locks nothing until you click publish. Your uploaded
-                      content is not used to train any third-party model. The review workflow is not optional, and that
-                      is on purpose.
-                    </p>
-                  </div>
-                </div>
-
-                <aside class="fmstr-cmp-question-quality__card">
-                  <span class="fmstr-cmp-question-quality__pill">Why review matters</span>
-                  <blockquote class="fmstr-cmp-question-quality__quote">
-                    "AI-generated test items need human review before use."
-                  </blockquote>
-                  <hr class="fmstr-cmp-question-quality__divider" />
-                  <p class="fmstr-cmp-question-quality__cite">
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M12 3 4 6v6c0 4.5 3.4 8.4 8 9 4.6-.6 8-4.5 8-9V6l-8-3Z"></path>
-                    </svg>
-                    <span
-                      >Independent research consistently finds that AI-generated questions require human review before
-                      they are used with students or trainees. Formester's review workflow makes that step the default,
-                      not an afterthought.</span
-                    >
-                  </p>
-                </aside>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-how-to-build-a-quiz" aria-labelledby="fmstr-cmp-how-to-build-a-quiz-heading">
-            <div class="fmstr-cmp-how-to-build-a-quiz__inner">
-              <header class="fmstr-cmp-how-to-build-a-quiz__header">
-                <h2 id="fmstr-cmp-how-to-build-a-quiz-heading" class="fmstr-cmp-how-to-build-a-quiz__heading">
-                  How to build a quiz in under a minute
-                </h2>
-                <p class="fmstr-cmp-how-to-build-a-quiz__subhead">Four steps from zero to a quiz you can send.</p>
-              </header>
-
-              <div class="fmstr-cmp-how-to-build-a-quiz__grid">
-                <article class="fmstr-cmp-how-to-build-a-quiz__card">
-                  <span class="fmstr-cmp-how-to-build-a-quiz__num" aria-hidden="true">1</span>
-                  <h3 class="fmstr-cmp-how-to-build-a-quiz__title">Bring your content</h3>
-                  <p class="fmstr-cmp-how-to-build-a-quiz__desc">
-                    Paste a prompt like "Algebra basics for grade 9, 10 multiple-choice questions" or upload a PDF of
-                    the chapter, training deck, or article you want to test on. Formester reads it and pulls out the
-                    facts worth testing.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-how-to-build-a-quiz__card">
-                  <span class="fmstr-cmp-how-to-build-a-quiz__num" aria-hidden="true">2</span>
-                  <h3 class="fmstr-cmp-how-to-build-a-quiz__title">Pick the shape</h3>
-                  <p class="fmstr-cmp-how-to-build-a-quiz__desc">
-                    Choose how many questions and the format you want (multiple choice, single choice, dropdown,
-                    image-based, or video). Scored or outcome, timed or untimed, with answer validation on or off.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-how-to-build-a-quiz__card">
-                  <span class="fmstr-cmp-how-to-build-a-quiz__num" aria-hidden="true">3</span>
-                  <h3 class="fmstr-cmp-how-to-build-a-quiz__title">Review and edit</h3>
-                  <p class="fmstr-cmp-how-to-build-a-quiz__desc">
-                    The draft lands in the quiz builder. Rewrite the wording, swap a correct answer, add a question the
-                    AI missed, change the point values, set a passing score. Nothing ships until you say so.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-how-to-build-a-quiz__card">
-                  <span class="fmstr-cmp-how-to-build-a-quiz__num" aria-hidden="true">4</span>
-                  <h3 class="fmstr-cmp-how-to-build-a-quiz__title">Share and track</h3>
-                  <p class="fmstr-cmp-how-to-build-a-quiz__desc">
-                    Publish a public link, generate a QR, or embed the quiz on your site. Every submission lands in the
-                    dashboard with score, time taken, completion rate, and partial-submission recovery. Push results
-                    into HubSpot, Salesforce, Google Sheets, Slack, or any of the 1,000+ apps Formester connects to.
-                  </p>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section
-            class="fmstr-cmp-why-teams-pick-formester"
-            aria-labelledby="fmstr-cmp-why-teams-pick-formester-heading"
-          >
-            <div class="fmstr-cmp-why-teams-pick-formester__inner">
-              <header class="fmstr-cmp-why-teams-pick-formester__header">
-                <h2 id="fmstr-cmp-why-teams-pick-formester-heading" class="fmstr-cmp-why-teams-pick-formester__heading">
-                  Why teams pick Formester over the ten other AI quiz makers
-                </h2>
-                <p class="fmstr-cmp-why-teams-pick-formester__subhead">
-                  Generating the quiz is the easy part. The reason you stay is what happens after.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-why-teams-pick-formester__grid">
-                <article class="fmstr-cmp-why-teams-pick-formester__card">
-                  <span
-                    class="fmstr-cmp-why-teams-pick-formester__icon fmstr-cmp-why-teams-pick-formester__icon--purple"
-                    aria-hidden="true"
-                  >
-                    <svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path>
-                      <path d="M19 3v2"></path>
-                      <path d="M19 19v2"></path>
-                      <path d="M5 18v2"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-why-teams-pick-formester__title">Create Engaging Quizzes Faster</h3>
-                  <p class="fmstr-cmp-why-teams-pick-formester__desc">
-                    Design fun and interactive quizzes that keep your users engaged using AI, whether they're for
-                    learning or entertainment.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-why-teams-pick-formester__card">
-                  <span
-                    class="fmstr-cmp-why-teams-pick-formester__icon fmstr-cmp-why-teams-pick-formester__icon--orange"
-                    aria-hidden="true"
-                  >
-                    <svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="6" cy="6" r="2.5"></circle>
-                      <circle cx="18" cy="6" r="2.5"></circle>
-                      <circle cx="12" cy="18" r="2.5"></circle>
-                      <path d="M7.5 8 11 16"></path>
-                      <path d="M16.5 8 13 16"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-why-teams-pick-formester__title">Quick and Easy Setup</h3>
-                  <p class="fmstr-cmp-why-teams-pick-formester__desc">
-                    With our AI-powered outcome quiz maker, you can create quizzes quickly, even if you have no prior
-                    experience.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-why-teams-pick-formester__card">
-                  <span
-                    class="fmstr-cmp-why-teams-pick-formester__icon fmstr-cmp-why-teams-pick-formester__icon--blue"
-                    aria-hidden="true"
-                  >
-                    <svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="12" cy="12" r="9"></circle>
-                      <path d="M12 12 18 6"></path>
-                      <path d="M12 3v9h9"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-why-teams-pick-formester__title">Score it your way</h3>
-                  <p class="fmstr-cmp-why-teams-pick-formester__desc">
-                    Scored quizzes with pass/fail thresholds, outcome quizzes that route people to a result based on
-                    their answers, or a hybrid that does both. Weighted points per question, negative marking for wrong
-                    answers, quiz timers, and answer validation that fires an instant hint or explanation when a learner
-                    picks wrong. All built in.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-why-teams-pick-formester__card">
-                  <span
-                    class="fmstr-cmp-why-teams-pick-formester__icon fmstr-cmp-why-teams-pick-formester__icon--pink"
-                    aria-hidden="true"
-                  >
-                    <svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="3.5" y="5" width="17" height="14" rx="2"></rect>
-                      <circle cx="9" cy="11" r="2"></circle>
-                      <path d="M5.5 17c0-1.7 1.6-3 3.5-3s3.5 1.3 3.5 3"></path>
-                      <path d="M14.5 10h4"></path>
-                      <path d="M14.5 13h3"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-why-teams-pick-formester__title">Fully Customizable Outcomes</h3>
-                  <p class="fmstr-cmp-why-teams-pick-formester__desc">
-                    Tailor quiz outcomes based on users' responses, making every quiz unique and relevant.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-why-teams-pick-formester__card">
-                  <span
-                    class="fmstr-cmp-why-teams-pick-formester__icon fmstr-cmp-why-teams-pick-formester__icon--violet"
-                    aria-hidden="true"
-                  >
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="12" cy="12" r="9" fill="currentColor" stroke="none"></circle>
-                      <polyline points="8 12 11 15 16 9" stroke="#7c3aed"></polyline>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-why-teams-pick-formester__title">Edit every question before you ship</h3>
-                  <p class="fmstr-cmp-why-teams-pick-formester__desc">
-                    AI writes the first draft, not the final one. Reorder questions, rewrite answer choices, change the
-                    correct answer, or delete the ones that don't fit. Your quiz, your wording.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-why-teams-pick-formester__card">
-                  <span
-                    class="fmstr-cmp-why-teams-pick-formester__icon fmstr-cmp-why-teams-pick-formester__icon--magenta"
-                    aria-hidden="true"
-                  >
-                    <svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path
-                        d="M12 2c2.5 2 4 5 4 8a8 8 0 0 1-1.5 4.5L12 17l-2.5-2.5A8 8 0 0 1 8 10c0-3 1.5-6 4-8Z"
-                      ></path>
-                      <circle cx="12" cy="10" r="2"></circle>
-                      <path d="M9 17l-2 4 4-1"></path>
-                      <path d="M15 17l2 4-4-1"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-why-teams-pick-formester__title">Instant Results and Feedback</h3>
-                  <p class="fmstr-cmp-why-teams-pick-formester__desc">
-                    Get immediate results for your participants. They'll know their scores or outcomes right after
-                    finishing the quiz.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-why-teams-pick-formester__card">
-                  <span
-                    class="fmstr-cmp-why-teams-pick-formester__icon fmstr-cmp-why-teams-pick-formester__icon--green"
-                    aria-hidden="true"
-                  >
-                    <svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="3" y="3" width="7" height="7" rx="1"></rect>
-                      <rect x="14" y="3" width="7" height="7" rx="1"></rect>
-                      <rect x="3" y="14" width="7" height="7" rx="1"></rect>
-                      <path d="M14 14h3v3h-3z"></path>
-                      <path d="M19 14h2"></path>
-                      <path d="M14 19h3"></path>
-                      <path d="M19 19v2"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-why-teams-pick-formester__title">Share as a link, QR code, or embed</h3>
-                  <p class="fmstr-cmp-why-teams-pick-formester__desc">
-                    Every quiz comes with a public link and a QR code, and embeds on any site with a two-line snippet.
-                    Put it in an email, a training module, a Slack message, or a product page. Responses land in the
-                    same dashboard either way.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-why-teams-pick-formester__card">
-                  <span
-                    class="fmstr-cmp-why-teams-pick-formester__icon fmstr-cmp-why-teams-pick-formester__icon--rose"
-                    aria-hidden="true"
-                  >
-                    <svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M5 3l4 14 2.5-5.5L17 9 5 3Z"></path>
-                      <path d="m14 14 5 5"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-why-teams-pick-formester__title">Use for Multiple Use Cases</h3>
-                  <p class="fmstr-cmp-why-teams-pick-formester__desc">
-                    Use quizzes for various purposes, like education, customer feedback, or team training, making your
-                    quizzes valuable across different fields.
-                  </p>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+    <FeatureShowcase :steps="false" :title="c10_title" :itemList="c10_itemList" class="page-component-item" />
 
     <CardGrid
       eyebrow="Who it's for"
-      description="Built for anyone who needs fast, reliable, professional quizzes without manual work."
+      description="See how teachers, marketers, HR teams, coaches, and students use Formester's AI quiz maker."
       columns="3"
       background="#ffffff"
       :title="c7_title"
@@ -566,565 +265,23 @@
       class="page-component-item"
     />
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-start-from-template" aria-labelledby="fmstr-cmp-start-from-template-heading">
-            <div class="fmstr-cmp-start-from-template__inner">
-              <header class="fmstr-cmp-start-from-template__header">
-                <h2 id="fmstr-cmp-start-from-template-heading" class="fmstr-cmp-start-from-template__heading">
-                  Start from a quiz template
-                </h2>
-                <p class="fmstr-cmp-start-from-template__sub">
-                  Every template below is fully editable. Swap the questions, change the scoring, rebrand in a click.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-start-from-template__grid">
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/categories/quizzes/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="3" y="3" width="18" height="18" rx="2"></rect>
-                      <path d="M3 9h18"></path>
-                      <path d="M9 3v18"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">All quiz templates (50+)</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/employee-training-quiz-assessing-key-skills-46228/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M3 21v-2a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v2"></path>
-                      <circle cx="12" cy="7" r="4"></circle>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Employee Training Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/general-knowledge-mcq-quiz-27608/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="12" cy="12" r="9"></circle>
-                      <path d="M9 10a3 3 0 1 1 5 2c-1 1-2 2-2 3"></path>
-                      <path d="M12 17h.01"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">General Knowledge MCQ Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/real-estate-lead-magnet-quiz-46232/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M3 11l9-8 9 8v10a2 2 0 0 1-2 2h-4v-8H9v8H5a2 2 0 0 1-2-2z"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Real Estate Lead Magnet Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/financial-wellness-quiz-46204/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M12 2v20"></path>
-                      <path d="M17 5H9a3 3 0 0 0 0 6h6a3 3 0 0 1 0 6H7"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Financial Wellness Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/leadership-style-quiz/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="13.5" cy="6.5" r="2.5"></circle>
-                      <circle cx="19" cy="13" r="2.5"></circle>
-                      <circle cx="5" cy="13" r="2.5"></circle>
-                      <circle cx="13.5" cy="19" r="2.5"></circle>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Leadership Style Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/vocabulary-quiz-27609/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Vocabulary Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/job-recommendation-quiz-46211/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="4" y="4" width="16" height="16" rx="2"></rect>
-                      <path d="M8 8h8M8 12h8M8 16h5"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Job Recommendation Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-ai-vs-traditional" aria-labelledby="fmstr-cmp-ai-vs-traditional-heading">
-            <div class="fmstr-cmp-ai-vs-traditional__inner">
-              <header class="fmstr-cmp-ai-vs-traditional__header">
-                <h2 id="fmstr-cmp-ai-vs-traditional-heading" class="fmstr-cmp-ai-vs-traditional__heading">
-                  AI quiz maker vs the traditional way
-                </h2>
-                <p class="fmstr-cmp-ai-vs-traditional__sub">
-                  When the AI is worth it, and when a drag-and-drop builder still wins.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-ai-vs-traditional__table-wrap">
-                <table class="fmstr-cmp-ai-vs-traditional__table">
-                  <thead>
-                    <tr>
-                      <th>Task</th>
-                      <th class="fmstr-cmp-ai-vs-traditional__th--us">Formester AI Quiz Maker</th>
-                      <th>Traditional quiz builder</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td class="fmstr-cmp-ai-vs-traditional__row-label">Time to first question</td>
-                      <td class="fmstr-cmp-ai-vs-traditional__us-cell">Under 20 seconds from a prompt or PDF</td>
-                      <td>15 to 45 minutes to write 10 questions from scratch</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-ai-vs-traditional__row-label">Question writing</td>
-                      <td class="fmstr-cmp-ai-vs-traditional__us-cell">AI drafts, you edit</td>
-                      <td>You write every word</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-ai-vs-traditional__row-label">Grading logic</td>
-                      <td class="fmstr-cmp-ai-vs-traditional__us-cell">
-                        Auto-scored, pass/fail thresholds, outcome routing, weighted points, timers
-                      </td>
-                      <td>Auto-scored, usually with templates</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-ai-vs-traditional__row-label">Generate from a PDF source</td>
-                      <td class="fmstr-cmp-ai-vs-traditional__us-cell">Yes. Upload the chapter or deck.</td>
-                      <td>No. You read the source, then type.</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-ai-vs-traditional__row-label">Editing control</td>
-                      <td class="fmstr-cmp-ai-vs-traditional__us-cell">Every question editable before publish</td>
-                      <td>Every question editable</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-ai-vs-traditional__row-label">
-                        Answer validation (instant feedback / hints)
-                      </td>
-                      <td class="fmstr-cmp-ai-vs-traditional__us-cell">Built in</td>
-                      <td>Usually a separate config</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-ai-vs-traditional__row-label">Best for</td>
-                      <td class="fmstr-cmp-ai-vs-traditional__us-cell">
-                        First drafts, knowledge checks on large content, training at scale
-                      </td>
-                      <td>Small custom quizzes where every word matters</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-ai-vs-traditional__row-label">Honest weakness</td>
-                      <td class="fmstr-cmp-ai-vs-traditional__us-cell">
-                        5 to 10% of generated questions need rewording
-                      </td>
-                      <td>Slow when you have a lot of source material</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <p class="fmstr-cmp-ai-vs-traditional__caption">
-                Both live in Formester. Start a quiz with AI, edit by hand, or skip the AI and build from scratch. Same
-                dashboard either way.
-              </p>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <FeatureShowcase :steps="false" :title="c10_title" :itemList="c10_itemList" class="page-component-item" />
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-api-mcp-developers" aria-labelledby="fmstr-cmp-api-mcp-developers-heading">
-            <div class="fmstr-cmp-api-mcp-developers__inner">
-              <header class="fmstr-cmp-api-mcp-developers__header">
-                <span class="fmstr-cmp-api-mcp-developers__eyebrow">For developers and AI agents</span>
-                <h2 id="fmstr-cmp-api-mcp-developers-heading" class="fmstr-cmp-api-mcp-developers__heading">
-                  Your quiz data, ready for the AI you already use
-                </h2>
-                <p class="fmstr-cmp-api-mcp-developers__sub">
-                  Connect Claude, ChatGPT, or any AI agent directly to your submissions. Or hit the REST API and pull
-                  what you need.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-api-mcp-developers__grid">
-                <article class="fmstr-cmp-api-mcp-developers__card">
-                  <span class="fmstr-cmp-api-mcp-developers__badge">Plug in any AI agent</span>
-                  <h3 class="fmstr-cmp-api-mcp-developers__card-title">
-                    MCP server for Claude, ChatGPT, and any MCP-compatible model
-                  </h3>
-                  <div class="fmstr-cmp-api-mcp-developers__chips">
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Claude</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">ChatGPT</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Custom agents</span>
-                  </div>
-                  <p class="fmstr-cmp-api-mcp-developers__desc">
-                    Formester ships an MCP server that any MCP-compatible model can read in one connection. Ask
-                    plain-language questions: "Show me everyone who scored under 60% on this week's onboarding quiz,"
-                    "Which question did students answer wrong most often?", "Summarize the feedback from yesterday's
-                    training submissions." No CSV export, no copy-paste, no glue code.
-                  </p>
-                  <a
-                    class="fmstr-cmp-api-mcp-developers__cta"
-                    href="https://docs.formester.com/formester-mcp-server.html"
-                  >
-                    MCP server guide
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M5 12h14"></path>
-                      <path d="m12 5 7 7-7 7"></path>
-                    </svg>
-                  </a>
-                </article>
-
-                <article class="fmstr-cmp-api-mcp-developers__card">
-                  <span class="fmstr-cmp-api-mcp-developers__badge fmstr-cmp-api-mcp-developers__badge--alt"
-                    >REST API v2</span
-                  >
-                  <h3 class="fmstr-cmp-api-mcp-developers__card-title">Or build directly on the REST API</h3>
-                  <div class="fmstr-cmp-api-mcp-developers__chips">
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Self-service token</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Org-level scope</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Business plan and up</span>
-                  </div>
-                  <p class="fmstr-cmp-api-mcp-developers__desc">
-                    Organization-level scope, self-service token in two clicks at app.formester.com/api, and full read
-                    access to forms and submissions. v1 is still around for legacy form-level integrations, but new
-                    builds should start on v2.
-                  </p>
-                  <a class="fmstr-cmp-api-mcp-developers__cta" href="https://docs.formester.com/formester-api.html">
-                    API documentation
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M5 12h14"></path>
-                      <path d="m12 5 7 7-7 7"></path>
-                    </svg>
-                  </a>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-privacy-data-ownership" aria-labelledby="fmstr-cmp-privacy-data-ownership-heading">
-            <div class="fmstr-cmp-privacy-data-ownership__container">
-              <div class="fmstr-cmp-privacy-data-ownership__inner">
-                <div class="fmstr-cmp-privacy-data-ownership__text">
-                  <span class="fmstr-cmp-privacy-data-ownership__eyebrow">Privacy and data ownership</span>
-                  <h2 id="fmstr-cmp-privacy-data-ownership-heading" class="fmstr-cmp-privacy-data-ownership__heading">
-                    Your content is not used to train anyone's AI. Yours, ours, or theirs.
-                  </h2>
-                  <div class="fmstr-cmp-privacy-data-ownership__body">
-                    <p>
-                      When you upload a PDF, paste a prompt, or generate a quiz, that content is used to generate your
-                      quiz and nothing else. Per Section 4.4 of our DPA, Formester does not use Customer Data for
-                      analytics, advertising, marketing, or product training. The Google Gemini integration we use to
-                      power AI features inherits the same boundary.
-                    </p>
-                    <p>
-                      Encrypted in transit and at rest, hosted on Heroku and AWS, automated encrypted backups with a
-                      90-day retention, and full data deletion on request. We are GDPR, UK GDPR, and CCPA compliant. We
-                      are not SOC 2 or ISO 27001 certified yet, and we will tell you so directly rather than dance
-                      around it.
-                    </p>
-                  </div>
-                </div>
-
-                <aside class="fmstr-cmp-privacy-data-ownership__card">
-                  <span class="fmstr-cmp-privacy-data-ownership__pill">What's in the DPA</span>
-                  <blockquote class="fmstr-cmp-privacy-data-ownership__quote">
-                    "Formester does not use Customer Data for analytics, advertising, marketing, or product training."
-                  </blockquote>
-                  <hr class="fmstr-cmp-privacy-data-ownership__divider" />
-                  <p class="fmstr-cmp-privacy-data-ownership__cite">
-                    Section 4.4, Formester Data Processing Agreement, effective January 2026.
-                  </p>
-                  <div class="fmstr-cmp-privacy-data-ownership__links">
-                    <a href="https://formester.com/dpa/">Read the DPA →</a>
-                    <a href="https://formester.com/security/">Security overview →</a>
-                  </div>
-                </aside>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+    <TemplateSection
+      :description="c8_description"
+      :title="c8_title"
+      :button="c8_button"
+      :categories="c8_categories"
+      class="page-component-item"
+    />
 
     <TestimonialsV2
-      description="Learn What Our Customers Has to Say!"
+      description="See how teams use Formester for quizzes and forms."
       version="home"
       :heading="c13_heading"
       :testimonials="c13_testimonials"
       class="page-component-item"
     />
 
-    <CallToActionSection :ctaValue="c14_ctaValue" class="page-component-item" />
+    <FaqSection :title="c16_title" :faqList="c16_faqList" class="page-component-item" />
 
     <section class="page-component-item">
       <div class="raw-html-content">
@@ -1132,11 +289,11 @@
           <section class="fmstr-cmp-more-ai-tools-aqm" aria-labelledby="fmstr-cmp-more-ai-tools-aqm-heading">
             <div class="fmstr-cmp-more-ai-tools-aqm__inner">
               <h2 id="fmstr-cmp-more-ai-tools-aqm-heading" class="fmstr-cmp-more-ai-tools-aqm__heading">
-                More AI tools from Formester
+                More AI and quiz tools from Formester
               </h2>
 
               <div class="fmstr-cmp-more-ai-tools-aqm__grid">
-                <a class="fmstr-cmp-more-ai-tools-aqm__card" href="/ai-form-generator/#ai-form-builder">
+                <a class="fmstr-cmp-more-ai-tools-aqm__card" href="/ai-form-generator/">
                   <span class="fmstr-cmp-more-ai-tools-aqm__icon" aria-hidden="true">
                     <svg
                       width="20"
@@ -1154,11 +311,55 @@
                   </span>
                   <h3 class="fmstr-cmp-more-ai-tools-aqm__title">AI Form Generator</h3>
                   <p class="fmstr-cmp-more-ai-tools-aqm__desc">
-                    Generate any form from a prompt, PDF, or paste-list of questions.
+                    Generate any form from a prompt, PDF, image, or pasted list of questions.
                   </p>
                 </a>
 
-                <a class="fmstr-cmp-more-ai-tools-aqm__card" href="https://formester.com/ai-survey-generator/">
+                <a class="fmstr-cmp-more-ai-tools-aqm__card" href="/test-creator/">
+                  <span class="fmstr-cmp-more-ai-tools-aqm__icon" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M9 11l3 3L22 4"></path>
+                      <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                    </svg>
+                  </span>
+                  <h3 class="fmstr-cmp-more-ai-tools-aqm__title">Online Test Creator</h3>
+                  <p class="fmstr-cmp-more-ai-tools-aqm__desc">
+                    Build longer graded exams with timers, pass marks, and structured sections.
+                  </p>
+                </a>
+
+                <a class="fmstr-cmp-more-ai-tools-aqm__card" href="/features/quiz-maker-features/">
+                  <span class="fmstr-cmp-more-ai-tools-aqm__icon" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="9"></circle>
+                      <path d="M9 11h6M9 15h4"></path>
+                    </svg>
+                  </span>
+                  <h3 class="fmstr-cmp-more-ai-tools-aqm__title">Quiz Maker Features</h3>
+                  <p class="fmstr-cmp-more-ai-tools-aqm__desc">
+                    Explore auto-scoring, outcome routing, negative marking, and instant feedback.
+                  </p>
+                </a>
+
+                <a class="fmstr-cmp-more-ai-tools-aqm__card" href="/ai-survey-generator/">
                   <span class="fmstr-cmp-more-ai-tools-aqm__icon" aria-hidden="true">
                     <svg
                       width="20"
@@ -1176,53 +377,7 @@
                   </span>
                   <h3 class="fmstr-cmp-more-ai-tools-aqm__title">AI Survey Generator</h3>
                   <p class="fmstr-cmp-more-ai-tools-aqm__desc">
-                    NPS, CSAT, employee engagement, from a one-line brief.
-                  </p>
-                </a>
-
-                <a
-                  class="fmstr-cmp-more-ai-tools-aqm__card"
-                  href="https://formester.com/ai-powered-multilingual-forms/"
-                >
-                  <span class="fmstr-cmp-more-ai-tools-aqm__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="12" cy="12" r="9"></circle>
-                      <path d="M3 12h18"></path>
-                      <path d="M12 3a13 13 0 0 1 0 18"></path>
-                      <path d="M12 3a13 13 0 0 0 0 18"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-more-ai-tools-aqm__title">AI Multilingual Forms</h3>
-                  <p class="fmstr-cmp-more-ai-tools-aqm__desc">Write once, auto-publish in 180+ languages.</p>
-                </a>
-
-                <a class="fmstr-cmp-more-ai-tools-aqm__card" href="https://formester.com/features/workflows/">
-                  <span class="fmstr-cmp-more-ai-tools-aqm__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-more-ai-tools-aqm__title">Workflow Automation</h3>
-                  <p class="fmstr-cmp-more-ai-tools-aqm__desc">
-                    Trigger logic, routing, and notifications from form responses.
+                    Create NPS, CSAT, and feedback surveys from a short brief.
                   </p>
                 </a>
               </div>
@@ -1232,7 +387,7 @@
       </div>
     </section>
 
-    <FaqSection :title="c16_title" :faqList="c16_faqList" class="page-component-item" />
+    <CallToActionSection :ctaValue="c14_ctaValue" class="page-component-item" />
   </div>
 </template>
 
@@ -1244,27 +399,22 @@ import CardGrid from '@/components/v2/CardGrid.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import FeatureShowcase from '@/components/features/FeatureShowcase.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
+import TemplateSection from '@/components/features/TemplateSection.vue'
+import ThreeColBenefits from '@/components/features/ThreeColBenefits.vue'
 import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_title = [
   {
     id: 4932,
-    text: 'AI Quiz Maker that turns any prompt or a PDF into ',
-    highlight: false,
-    color: '#475467',
-    bold: false,
-  },
-  {
-    id: 4930,
-    text: 'a scored quiz',
+    text: 'Free AI Quiz Maker ',
     highlight: true,
     color: '#475467',
     bold: false,
   },
   {
-    id: 4929,
-    text: ' in 30 seconds',
+    id: 4930,
+    text: 'to Turn Any Prompt or PDF Into a Scored Quiz',
     highlight: false,
     color: '#475467',
     bold: false,
@@ -1278,19 +428,19 @@ const c0_suggestions = [
   },
   {
     id: 39,
-    text: 'Create a 5-question "which plan fits you" outcome quiz with email capture.',
+    text: 'Create a 5-question product recommendation outcome quiz with email capture.',
     label: 'Outcome quiz',
   },
   {
     id: 38,
-    text: 'Create a workplace harassment quiz with 10 questions, 80% pass mark, and certificate.',
+    text: 'Create a workplace safety quiz with 10 multiple-choice questions and an 80% pass mark.',
     label: 'Compliance quiz',
   },
 ]
 const c0_footerItems = [
   {
     id: 2652,
-    text: 'No Coding Required',
+    text: 'Unlimited Free Quizzes',
   },
   {
     id: 2653,
@@ -1301,14 +451,12 @@ const c0_footerItems = [
     text: 'No Credit Card Required',
   },
 ]
-const c1_title = []
-const c1_logos = []
 const c2_description =
-  'Create quizzes with confidence. Formester is rated highly across leading review platforms for its AI quiz generator, ease of use, and automatic scoring features.'
+  'Create quizzes with confidence. Formester is rated highly across leading review platforms for its AI quiz generator, ease of use, and automatic scoring.'
 const c2_title = [
   {
     id: 4928,
-    text: `Trusted by ${USER_COUNT} Teachers, HR, Marketers, and Trainers`,
+    text: `Trusted by ${USER_COUNT} teachers, trainers, HR teams, and marketers`,
     highlight: false,
     color: '#475467',
     bold: false,
@@ -1484,10 +632,75 @@ const c2_badges = [
     },
   },
 ]
+
+const c3_description =
+  'Build, share, and grade quizzes without hitting a low response cap. Here is what the Free plan covers and what starts on paid plans.'
+const c3_title = [
+  {
+    id: 9100,
+    text: "What's free in Formester's AI quiz maker",
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c3_itemList = [
+  {
+    id: 9101,
+    title: 'Unlimited quizzes and responses',
+    icon: 'infinity',
+    description:
+      'Create as many quizzes as you need and collect unlimited submissions on the Free plan. There is no cap on questions per quiz.',
+    description_markdown: '',
+  },
+  {
+    id: 9102,
+    title: 'AI from prompts, PDFs, and images',
+    icon: 'scan-text',
+    description:
+      'Generate up to 2 quizzes a day with AI on the Free plan. Upload PDFs or images up to 10 MB on Free, or up to 25 MB on Personal and Business.',
+    description_markdown: '',
+  },
+  {
+    id: 9103,
+    title: 'Auto-scoring and instant feedback',
+    icon: 'list-checks',
+    description:
+      'Build scored quizzes, outcome quizzes, or hybrids with weighted points, negative marking, and instant answer explanations included free.',
+    description_markdown: '',
+  },
+  {
+    id: 9104,
+    title: 'Sharing, QR codes, and reports',
+    icon: 'share-2',
+    description:
+      'Publish via public link, QR code, or website embed. View total scores, field time spent, page drop-off, and export responses to CSV.',
+    description_markdown: '',
+  },
+  {
+    id: 9105,
+    title: 'Integrations',
+    icon: 'blocks',
+    title_url: '/integrations/',
+    description:
+      'Connect Google Sheets, Slack, Notion, Mailchimp, Zapier, and webhooks. HubSpot starts on Personal; Salesforce and REST API v2 start on Business.',
+    description_markdown:
+      'Connect Google Sheets, [Slack](/integrations/slack/), [Notion](/integrations/notion/), Mailchimp, Zapier, and webhooks. HubSpot starts on Personal; Salesforce and REST API v2 start on Business.',
+  },
+  {
+    id: 9106,
+    title: 'What starts on paid plans',
+    icon: 'crown',
+    description:
+      'Removing Formester branding, countdown timers, conditional logic, and branding kit start on Personal ($13/mo, or $12/mo yearly). Partial submissions, 109-language translation, and custom PDF certificates start on Business ($49/mo).',
+    description_markdown:
+      'Removing Formester branding, countdown timers, conditional logic, and branding kit start on [Personal ($13/mo, or $12/mo yearly)](/pricing/). [Partial submissions](/features/partial-submissions/), 109-language translation, and custom PDF certificates start on Business ($49/mo).',
+  },
+]
 const c7_title = [
   {
     id: 4927,
-    text: 'Who uses the ',
+    text: "Who uses Formester's ",
     highlight: false,
     color: '#475467',
     bold: false,
@@ -1505,8 +718,8 @@ const c7_cards = [
     id: 729,
     tag: 'Teachers',
     tagColor: 'violet',
-    title: '',
-    body: 'Upload a chapter PDF or paste your lesson outline, and Formester drafts a graded quiz that maps to what you actually taught. Auto-score it, turn on answer validation so each wrong answer comes with a hint or explanation, and watch the dashboard for the kid who is falling behind in week four, not week fourteen.',
+    title: 'Classroom and offline quizzes from lesson notes',
+    body: 'Upload a chapter PDF or paste a lesson outline to draft a graded quiz that matches your class material. Use Formester as a free offline quiz maker for teachers when classroom wi-fi drops, and turn on instant explanations so students see why an answer is right.',
     mockHtml: null,
     icon: null,
   },
@@ -1514,8 +727,8 @@ const c7_cards = [
     id: 727,
     tag: 'Marketers',
     tagColor: 'blue',
-    title: '',
-    body: 'Lead-magnet quizzes that score the visitor, route them to a result page with their outcome, and drop the qualified lead into HubSpot, Salesforce, or Mailchimp via the integrations Formester ships with. Apply your branding kit, split-test the result-page copy, and watch drop-off by question in the analytics view.',
+    title: 'Lead-capture and product-match quizzes',
+    body: 'Build outcome quizzes that route visitors to tailored recommendations and capture leads with unlimited free responses. Apply your branding kit and sync leads to HubSpot on Personal, or connect Salesforce on Business, and review page drop-off in analytics.',
     mockHtml: null,
     icon: null,
   },
@@ -1523,8 +736,8 @@ const c7_cards = [
     id: 728,
     tag: 'HR Teams',
     tagColor: 'green',
-    title: '',
-    body: 'Onboarding knowledge checks, annual compliance refreshers, and policy-comprehension tests that prove people read what you sent. Formester tracks attempts, time spent, and passing scores per hire, with conditional-logic branching so a missed question routes the employee back to the right policy doc before they retake.',
+    title: 'Onboarding and policy compliance checks',
+    body: 'Turn employee handbooks and safety PDFs into scored knowledge checks. Track completion rates, field time spent, and passing scores per hire, and add conditional logic on Personal to route employees to review material when they miss a question.',
     mockHtml: null,
     icon: null,
   },
@@ -1532,25 +745,90 @@ const c7_cards = [
     id: 730,
     tag: 'Coaches & Trainers',
     tagColor: 'amber',
-    title: '',
-    body: 'Pre-call diagnostics, personality-style intake quizzes, and progress check-ins. Outcome logic routes each client to a custom result page with their own image, copy, and next step, and responses sync into your CRM so you walk into every session already briefed on what they answered.',
+    title: 'Pre-call diagnostics and training check-ins',
+    body: 'Run quick assessments before a workshop or coaching call. Outcome logic maps answers to custom result pages with next steps, and integrations sync responses to your CRM or spreadsheet before the session starts.',
     mockHtml: null,
     icon: null,
   },
   {
     id: 731,
-    tag: 'Course creators',
+    tag: 'Students & Course Creators',
     tagColor: 'rose',
-    title: '',
-    body: 'Generate a diagnostic quiz from a prompt that names the course topic, a module check from each chapter PDF, and a final summary quiz from the whole syllabus. Mix scored and outcome logic so the same quiz grades knowledge and routes students to the next module based on what they got wrong.',
+    title: 'Practice tests and module assessments',
+    body: 'Turn lecture slides, study guides, or syllabus PDFs into practice quizzes with multiple-choice, dropdown, and fill-in-the-blank questions. Mix scored and outcome logic in one quiz to grade knowledge and point learners to the next module.',
     mockHtml: null,
     icon: null,
+  },
+]
+const c8_description =
+  'Start from 50+ ready-to-use quiz templates, then adjust the questions, scoring, or design in the editor.'
+const c8_title = [
+  {
+    id: 9200,
+    text: 'Free Quiz Templates',
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c8_button = {
+  id: 9201,
+  link: '/templates/categories/quizzes/',
+  text: 'More templates',
+  type: 'Primary',
+  showArrow: null,
+}
+const c8_categories = [
+  {
+    id: 'education',
+    label: 'Education & Classroom',
+    slugs: [
+      'general-knowledge-mcq-quiz-27608',
+      'vocabulary-quiz-27609',
+      'parts-of-speech-quiz-46205',
+    ],
+  },
+  {
+    id: 'marketing',
+    label: 'Marketing & Lead Gen',
+    slugs: [
+      'product-recommendation-quiz',
+      'real-estate-lead-magnet-quiz-46232',
+      'b2b-product-finder-46217',
+    ],
+  },
+  {
+    id: 'training-hr',
+    label: 'Training & HR',
+    slugs: [
+      'employee-training-quiz-assessing-key-skills-46228',
+      'leadership-style-quiz',
+      'company-value-quiz-2785',
+    ],
+  },
+  {
+    id: 'trivia',
+    label: 'Trivia & Fun',
+    slugs: [
+      'funny-trivia-quiz-14818',
+      'word-quiz-27612',
+      'earth-day-knowledge-quiz-46184',
+    ],
+  },
+  {
+    id: 'industry',
+    label: 'Finance & Industry',
+    slugs: [
+      'financial-wellness-quiz-46204',
+      'real-estate-practice-quiz-46195',
+      'sales-qualified-lead-score-calculator-46230',
+    ],
   },
 ]
 const c10_title = [
   {
     id: 4931,
-    text: 'What Teachers, Trainers, and Marketers love about Our Quizzes',
+    text: 'Share, translate, and run quizzes offline',
     highlight: false,
     color: null,
     bold: null,
@@ -1559,11 +837,11 @@ const c10_title = [
 const c10_itemList = [
   {
     id: 2485,
-    title: 'Limit responses',
+    title: 'Limit responses and set dates',
     description:
-      'Set a max number of submissions, a close date, or a passing-score cutoff that hides the quiz after it is met. Useful for timed tests, first-100-respondents lead gen, and waves of training that need to end on a specific day. Learn about form limiter →',
+      'Set a start date, close date, or maximum number of submissions so your quiz closes on schedule. Useful for class windows, first-100 lead campaigns, and training cohorts. Countdown timers are available on the Personal plan and up. Learn about form limiter →',
     description_markdown:
-      'Set a max number of submissions, a close date, or a passing-score cutoff that hides the quiz after it is met. Useful for timed tests, first-100-respondents lead gen, and waves of training that need to end on a specific day. [Learn about form limiter →](https://formester.com/features/form-limiter/)',
+      'Set a start date, close date, or maximum number of submissions so your quiz closes on schedule. Useful for class windows, first-100 lead campaigns, and training cohorts. Countdown timers are available on the Personal plan and up. [Learn about form limiter →](/features/form-limiter/)',
     icon: null,
     cardImage: {
       id: 4074,
@@ -1641,9 +919,9 @@ const c10_itemList = [
     id: 2487,
     title: 'QR code on every quiz',
     description:
-      'Every published quiz ships with a QR code. Print it on a handout, put it on a slide at the back of the room, drop it in an email footer. The QR links to the same takeable quiz as the share link. QR code generator →',
+      'Every published quiz includes a downloadable QR code. Print it on a classroom handout, put it on a presentation slide, or add it to an email footer so respondents can scan and start on their phone. Learn about QR code generator →',
     description_markdown:
-      'Every published quiz ships with a QR code. Print it on a handout, put it on a slide at the back of the room, drop it in an email footer. The QR links to the same takeable quiz as the share link. Learn more about [QR code generator →](https://formester.com/features/qr-code-generator/)\n',
+      'Every published quiz includes a downloadable QR code. Print it on a classroom handout, put it on a presentation slide, or add it to an email footer so respondents can scan and start on their phone. [Learn about QR code generator →](/features/qr-code-generator/)',
     icon: null,
     cardImage: {
       id: 4076,
@@ -1697,11 +975,11 @@ const c10_itemList = [
   },
   {
     id: 2488,
-    title: 'Auto-translate the quiz',
+    title: 'Translate quizzes into 109 languages',
     description:
-      "enerate a quiz in English, then publish localized versions in additional languages with AI translation, without rewriting the logic. Scores, outcomes, and analytics merge across languages so you're reporting on one quiz, not many. Multi-language translations →",
+      'Generate a quiz in English and publish localized versions in 109 supported languages (80+ advertised) on the Business plan without rebuilding your scoring. Scores, outcomes, and analytics merge in one dashboard across every language. Learn about multi-language translations →',
     description_markdown:
-      "enerate a quiz in English, then publish localized versions in additional languages with AI translation, without rewriting the logic. Scores, outcomes, and analytics merge across languages so you're reporting on one quiz, not many. \nLearn more about [Multi-language translations →](https://formester.com/features/multi-language-form-translations/)",
+      'Generate a quiz in English and publish localized versions in 109 supported languages (80+ advertised) on the Business plan without rebuilding your scoring. Scores, outcomes, and analytics merge in one dashboard across every language. [Learn about multi-language translations →](/features/multi-language-form-translations/)',
     icon: null,
     cardImage: {
       id: 4075,
@@ -1732,11 +1010,11 @@ const c10_itemList = [
   },
   {
     id: 2486,
-    title: 'Offline quizzes that sync without internet',
+    title: 'Offline quizzes for teachers and classrooms',
     description:
-      'Install the Formester app on a laptop, tablet, or phone and the quiz works without a connection. Responses cache locally, and the moment the device reconnects, every submission syncs into the dashboard automatically. Useful for fieldwork, on-site events, or training rooms with bad wi-fi. Offline forms →',
+      'Use Formester as a free offline quiz maker for teachers, fieldwork, or training rooms with unreliable wi-fi. Responses save locally on the device and sync automatically to your dashboard as soon as the connection returns. Learn about offline forms →',
     description_markdown:
-      'Install the Formester app on a laptop, tablet, or phone and the quiz works without a connection. Responses cache locally, and the moment the device reconnects, every submission syncs into the dashboard automatically. Useful for fieldwork, on-site events, or training rooms with bad wi-fi. \nLearn more about [Offline forms →](https://formester.com/features/offline-forms/)',
+      'Use Formester as a free offline quiz maker for teachers, fieldwork, or training rooms with unreliable wi-fi. Responses save locally on the device and sync automatically to your dashboard as soon as the connection returns. [Learn about offline forms →](/features/offline-forms/)',
     icon: null,
     cardImage: {
       id: 4077,
@@ -1769,7 +1047,7 @@ const c10_itemList = [
 const c13_heading = [
   {
     id: 4935,
-    text: 'Testimonials',
+    text: 'What customers say',
     highlight: false,
     color: null,
     bold: null,
@@ -1986,18 +1264,14 @@ const c13_testimonials = [
     companyLogo: null,
   },
 ]
+
 const c14_ctaValue = {
-  id: 101,
-  description: 'Or try the generator above first, no sign-up needed.',
-  type: 'quiz-maker',
-  createdAt: '2026-05-07T07:44:16.845Z',
-  updatedAt: '2026-05-07T07:44:29.310Z',
-  publishedAt: '2026-05-07T07:44:29.305Z',
-  locale: 'en',
+  id: 229,
+  documentId: 'ogp86y1o367x15n4j2i2v1h7',
   title: [
     {
       id: 3952,
-      text: 'Generate your first quiz. Free, no credit card.',
+      text: 'Create your first quiz free',
       highlight: false,
       color: '#475467',
       bold: false,
@@ -2007,7 +1281,7 @@ const c14_ctaValue = {
     {
       id: 1226,
       link: 'https://app.formester.com/users/sign_up',
-      text: 'Start Generating For Free',
+      text: 'Start Creating Free',
       type: 'Primary',
       showArrow: null,
     },
@@ -2017,7 +1291,7 @@ const c14_ctaValue = {
 const c16_title = [
   {
     id: 4934,
-    text: 'FAQs About AI Quiz Generator',
+    text: 'Frequently asked questions about our AI quiz generator',
     highlight: false,
     color: null,
     bold: null,
@@ -2026,139 +1300,70 @@ const c16_title = [
 const c16_faqList = [
   {
     id: 2485,
-    header: 'Is the AI quiz maker really free?',
-    body: 'Yes. AI quiz generation and quiz building are on every plan, including the Free plan at $0/month. Free includes unlimited forms, unlimited responses, all field types, quiz auto-scoring, drop-off analysis, and payment collection. Free-plan quizzes show Formester branding (removed on Personal at $13/month). API access starts on the Business plan. Full breakdown on the pricing page.',
-    body_markdown:
-      'Yes. AI quiz generation and quiz building are on every plan, including the Free plan at $0/month. Free includes unlimited forms, unlimited responses, all field types, quiz auto-scoring, drop-off analysis, and payment collection. Free-plan quizzes show Formester branding (removed on Personal at $13/month). API access starts on the Business plan. Full breakdown on the [pricing page](https://formester.com/pricing/).',
-    list: [],
-  },
-  {
-    id: 2487,
-    header: 'What is an outcome quiz?',
-    body: 'An outcome quiz gives personalized results based on user answers. It helps users get tailored recommendations or insights instead of just a score.',
+    header: 'Which AI quiz maker is best for shareable forms, classrooms, and lead capture?',
+    body: 'Formester is built for teams and educators who want a free AI quiz maker that goes beyond study flashcards. You can generate a quiz from a prompt, PDF, or image, customize auto-scoring or outcome routing, embed it on any site, and collect unlimited responses on the Free plan.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2486,
-    header: 'What is a scored quiz?',
-    body: 'A scored quiz assigns points to answers and shows a final score at the end. It is useful for tests, assessments, and knowledge checks.',
+    header: 'How does Formester compare to asking ChatGPT to make a quiz?',
+    body: 'ChatGPT writes raw text questions that you still have to copy into another tool to grade and share. Formester turns your prompt or PDF directly into a live, shareable quiz with automatic scoring, instant answer feedback, QR codes, website embeds, and a response dashboard.',
     body_markdown: null,
     list: [],
   },
   {
-    id: 2489,
-    header: 'How does Formester generate quiz questions from my content?',
-    body: 'Paste a prompt that names the topic ("Algebra basics for grade 9, 10 questions") or upload a PDF of the chapter, deck, or article you want to test on. Formester reads the source, pulls out the facts worth testing, and drafts questions with answer choices, the correct answer, and optional explanations. You then review, edit, and publish. Nothing goes live without your sign-off.',
+    id: 2487,
+    header: 'Is Formester AI quiz maker free, and what are the free limits?',
+    body: 'Yes. The Free plan ($0/month) includes unlimited quizzes, unlimited responses, 2 AI quiz generations per day, up to 10 MB AI PDF or image uploads, auto-scoring, outcome quizzes, public links, QR codes, embeds, and CSV exports. Personal ($13/month, or $12/month yearly) removes Formester branding and adds countdown timers, conditional logic, branding kit, and HubSpot. Business ($49/month) adds partial submissions, 109-language translation, Salesforce, custom PDF certificates, and REST API v2.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2488,
-    header: 'Can I customize quiz results and scoring?',
-    body: 'Yes. You can set scoring rules, adjust points, and customize outcomes based on user responses to match your goal.',
+    header: 'What files and question types does the AI question generator support?',
+    body: 'You can enter a topic prompt, paste existing questions, or upload PDFs and images (PNG, JPG, GIF, or WebP) up to 10 MB on Free or 25 MB on Personal and Business. The AI generates four auto-scored types: multiple choice, single choice (including true or false), dropdown, and picture choice. You can also add fill-in-the-blank, short-answer, and open-text questions in the editor.',
     body_markdown: null,
     list: [],
   },
   {
-    id: 2495,
-    header: 'Can I edit AI-generated quizzes?',
-    body: 'Yes. You can modify questions, answers, scoring, design, and logic anytime before or after publishing.',
+    id: 2489,
+    header: 'Can I edit AI-generated questions, scoring, and answer explanations before sharing?',
+    body: 'Yes. Every draft opens in the Formester quiz builder so you can edit wording, swap correct answers, add or remove questions, set weighted points or negative marking, and turn on instant hints or explanations before you publish.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2490,
-    header: 'What types of quizzes can I create?',
-    body: 'You can create scored quizzes, outcome-based quizzes, personality quizzes, assessments, and feedback quizzes for any use.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2492,
-    header: 'How do I share or embed the quiz?',
-    body: 'Three options ship with every quiz: a public link you can send anywhere, a QR code for handouts or in-person sessions, and an embed snippet that drops the quiz into any webpage. Responses land in the same dashboard whichever channel they came through.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2493,
-    header: 'Will my quizzes work on mobile devices?',
-    body: 'Yes. All quizzes are mobile-friendly and work smoothly on desktop, tablet, and phone.',
+    header: 'What is the difference between a scored quiz and an outcome quiz?',
+    body: 'A scored quiz assigns points to answers and calculates a total score or pass/fail result, which fits classroom tests and employee training. An outcome quiz maps answer choices to personalized result pages, which fits product recommendations and lead-capture quizzes. Formester lets you combine both on the same quiz.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2491,
-    header: 'What can I feed into the AI quiz generator?',
-    body: 'A short prompt, a list of questions you already have, or a PDF of the source material. Type the topic and let the AI write the questions, paste in your own list and let it format and score them, or upload the document you want the quiz to be built from.',
+    header: 'Can respondents take quizzes on mobile or offline?',
+    body: 'Yes. Every quiz adapts automatically to phones, tablets, and desktops. Offline mode caches quiz responses locally on the device when wi-fi drops and syncs them to your dashboard once the connection returns.',
     body_markdown: null,
     list: [],
   },
   {
-    id: 2494,
-    header: 'What question types does the AI generate?',
-    body: 'Multiple choice, single choice, dropdowns, image-based questions, and video questions. A single quiz can mix any of them, and each question can carry its own point value, a correct-answer explanation that fires through answer validation, and a place in a timed or untimed section.',
+    id: 2492,
+    header: 'Is my quiz content used to train AI models, and how is data secured?',
+    body: 'No. Formester does not use your uploaded PDFs, prompts, or quiz responses to train AI models. Data is hosted on Amazon Web Services (AWS) with encryption in transit and at rest, automated encrypted database backups kept for 14 days, and full deletion available on request.',
     body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2496,
-    header: 'Can I edit every question the AI generates?',
-    body: 'Yes. Each question lands in the editor with the source passage next to it. Rewrite the wording, swap the correct answer, add distractors, delete the question, or add one the AI missed. The review step is the default step; you do not have to click around to find it.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2498,
-    header: 'Scored quiz or outcome quiz: which should I use?',
-    body: 'Use a scored quiz when you care about right and wrong — training checks, employee certifications, classroom tests. Use an outcome quiz when the goal is to route the taker to a result based on their answers — lead magnets, personality tests, product recommenders. Formester lets you combine both in one quiz if you want, so a marketing quiz can score the lead and route them to the right offer at the same time.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2497,
-    header: 'How flexible is the quiz scoring?',
-    body: 'Per-question point values, weighted categories, pass/fail thresholds, quiz timers, and conditional branching based on score or specific answers. Outcome routing lets you map any combination of answers to a custom result page with its own copy, image, and CTA. Answer validation can show an instant hint or explanation when a learner picks the wrong answer.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2499,
-    header: 'Can respondents take the quiz on mobile?',
-    body: 'Yes. Every quiz is responsive by default, and quiz takers can finish on phone, tablet, or desktop. Offline mode captures responses on flaky wi-fi and syncs when the device reconnects.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2500,
-    header: 'How accurate are the AI-generated questions?',
-    body: 'Published research (BMC Medical Education, 2025) shows that AI-generated multiple-choice questions hit a decent discrimination bar roughly 38% of the time on the first draft, and around 6% carry a factual error. That is why Formester grounds every question in the content you uploaded, shows the source passage next to the question during review, and ships nothing until you click publish.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2501,
-    header: 'Is my uploaded content used to train the AI?',
-    body: 'No. Per Section 4.4 of our Data Processing Agreement, Formester does not use Customer Data for analytics, advertising, marketing, or product training. The same boundary applies to the Google Gemini integration that powers our AI features. Your uploaded PDFs, prompts, and quiz responses stay on your account, encrypted in transit and at rest, with full deletion available on request. Read the DPA and the security overview.',
-    body_markdown:
-      'No. Per Section 4.4 of our Data Processing Agreement, Formester does not use Customer Data for analytics, advertising, marketing, or product training. The same boundary applies to the Google Gemini integration that powers our AI features. Your uploaded PDFs, prompts, and quiz responses stay on your account, encrypted in transit and at rest, with full deletion available on request. Read the [DPA](https://formester.com/dpa/) and the [security overview](https://formester.com/security/).',
-    list: [],
-  },
-  {
-    id: 2502,
-    header: 'Can I connect my quiz to Claude or ChatGPT to query the responses?',
-    body: 'es. Formester ships an MCP server (Model Context Protocol) that any MCP-compatible AI agent Claude, ChatGPT, custom agents can read in one connection. Ask plain-language questions like "Which students scored under 60% this week?" or "Show me everyone who got Q4 wrong," directly from your AI assistant. There\'s also a public REST API (v2) with a self-service token at app.formester.com/api for direct integration. See the API docs and the MCP server guide.',
-    body_markdown:
-      'es. Formester ships an MCP server (Model Context Protocol) that any MCP-compatible AI agent Claude, ChatGPT, custom agents can read in one connection. Ask plain-language questions like "Which students scored under 60% this week?" or "Show me everyone who got Q4 wrong," directly from your AI assistant. There\'s also a public REST API (v2) with a self-service token for direct integration. See the [API docs](https://docs.formester.com/formester-api.html) and the [MCP server guide](https://docs.formester.com/formester-mcp-server.html).',
     list: [],
   },
 ]
 
+const pageTitle = 'Free AI Quiz Maker & Generator (PDF or Prompt) | Formester'
+const pageDescription =
+  "Create unlimited quizzes free with Formester's AI quiz maker and generator. Turn a prompt, PDF, or image into a scored or outcome quiz and share via link or QR."
+
 useLocalizedHead()
 
 useHead({
-  title: 'Free AI Quiz Maker for Teachers, Trainers, HR | Formester',
+  title: pageTitle,
   link: [
     {
       hid: 'canonical',
@@ -2169,18 +1374,17 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-07-13T04:48:25.845Z',
+      content: '2026-12-18T03:00:00.000Z',
     },
     {
       hid: 'description',
       name: 'description',
-      content:
-        'Turn a prompt or a PDF into a scored or outcome quiz in seconds with Formester free AI quiz maker for teachers, trainers, HR, and marketers. Edit, share, and track.\n',
+      content: pageDescription,
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Free AI Quiz Maker for Teachers, Trainers, HR | Formester',
+      content: pageTitle,
     },
     {
       hid: 'og:type',
@@ -2195,13 +1399,12 @@ useHead({
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'Free AI Quiz Maker for Teachers, Trainers, HR | Formester',
+      content: pageTitle,
     },
     {
       hid: 'og:description',
       property: 'og:description',
-      content:
-        'Turn a prompt or a PDF into a scored or outcome quiz in seconds with Formester free AI quiz maker for teachers, trainers, HR, and marketers. Edit, share, and track.\n',
+      content: pageDescription,
     },
     {
       hid: 'og:image',
@@ -2225,13 +1428,12 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Free AI Quiz Maker for Teachers, Trainers, HR | Formester',
+      content: pageTitle,
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
-      content:
-        'Turn a prompt or a PDF into a scored or outcome quiz in seconds with Formester free AI quiz maker for teachers, trainers, HR, and marketers. Edit, share, and track.\n',
+      content: pageDescription,
     },
     {
       hid: 'twitter:image',
@@ -2266,6 +1468,7 @@ useHead({
     },
   ],
 })
+
 useJsonld([
   {
     '@graph': [
@@ -2306,16 +1509,16 @@ useJsonld([
       {
         '@id': 'https://formester.com/ai-quiz-maker/#webpage',
         url: 'https://formester.com/ai-quiz-maker/',
-        name: 'Free AI Quiz Maker for Teachers, Trainers, HR | Formester',
+        name: pageTitle,
         '@type': 'WebPage',
-        headline: 'AI Quiz Maker that turns any prompt or a PDF into a scored quiz in 30 seconds',
+        headline: 'Free AI Quiz Maker to Turn Any Prompt or PDF Into a Scored Quiz',
         isPartOf: {
           '@id': 'https://formester.com/#organization',
         },
         breadcrumb: {
           '@id': 'https://formester.com/ai-quiz-maker/#breadcrumb',
         },
-        dateModified: '2026-05-07',
+        dateModified: '2026-12-18',
         datePublished: '2024-06-07',
         primaryImageOfPage: {
           '@id': 'https://formester.com/#organization',
@@ -2367,12 +1570,25 @@ useJsonld([
               billingDuration: 'P1M',
             },
           },
+          {
+            url: 'https://formester.com/pricing/',
+            name: 'Business',
+            '@type': 'Offer',
+            price: '49',
+            availability: 'https://schema.org/InStock',
+            priceCurrency: 'USD',
+            priceSpecification: {
+              '@type': 'UnitPriceSpecification',
+              price: '49',
+              priceCurrency: 'USD',
+              billingDuration: 'P1M',
+            },
+          },
         ],
         publisher: {
           '@id': 'https://formester.com/#organization',
         },
-        description:
-          'Turn any prompt or PDF into a scored, outcome, or personality quiz in 30 seconds. Edit every AI-drafted question, share via link, QR code, or embed, and track results in one dashboard.',
+        description: pageDescription,
         aggregateRating: {
           '@type': 'AggregateRating',
           bestRating: '5',
@@ -2386,152 +1602,14 @@ useJsonld([
       {
         '@id': 'https://formester.com/ai-quiz-maker/#faq',
         '@type': 'FAQPage',
-        mainEntity: [
-          {
-            name: 'Is the AI quiz maker really free?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. AI quiz generation and quiz building are on every plan, including the Free plan at $0/month. Free includes unlimited forms, unlimited responses, all field types, quiz auto-scoring, drop-off analysis, and payment collection. Free-plan quizzes show Formester branding (removed on Personal at $13/month). API access starts on the Business plan. Full breakdown on the <a href="https://formester.com/pricing/">pricing page</a>.',
-              '@type': 'Answer',
-            },
+        mainEntity: c16_faqList.map((faq) => ({
+          name: faq.header,
+          '@type': 'Question',
+          acceptedAnswer: {
+            text: faq.body,
+            '@type': 'Answer',
           },
-          {
-            name: 'What is an outcome quiz?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'An outcome quiz gives personalized results based on user answers. It helps users get tailored recommendations or insights instead of just a score.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What is a scored quiz?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'A scored quiz assigns points to answers and shows a final score at the end. It is useful for tests, assessments, and knowledge checks.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How does Formester generate quiz questions from my content?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Paste a prompt that names the topic ("Algebra basics for grade 9, 10 questions") or upload a PDF of the chapter, deck, or article you want to test on. Formester reads the source, pulls out the facts worth testing, and drafts questions with answer choices, the correct answer, and optional explanations. You then review, edit, and publish. Nothing goes live without your sign-off.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Can I customize quiz results and scoring?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. You can set scoring rules, adjust points, and customize outcomes based on user responses to match your goal.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Can I edit AI-generated quizzes?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. You can modify questions, answers, scoring, design, and logic anytime before or after publishing.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What types of quizzes can I create?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'You can create scored quizzes, outcome-based quizzes, personality quizzes, assessments, and feedback quizzes for any use.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How do I share or embed the quiz?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Three options ship with every quiz: a public link you can send anywhere, a QR code for handouts or in-person sessions, and an embed snippet that drops the quiz into any webpage. Responses land in the same dashboard whichever channel they came through.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Will my quizzes work on mobile devices?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. All quizzes are mobile-friendly and work smoothly on desktop, tablet, and phone.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What can I feed into the AI quiz generator?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'A short prompt, a list of questions you already have, or a PDF of the source material. Type the topic and let the AI write the questions, paste in your own list and let it format and score them, or upload the document you want the quiz to be built from.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What question types does the AI generate?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Multiple choice, single choice, dropdowns, image-based questions, and video questions. A single quiz can mix any of them, and each question can carry its own point value, a correct-answer explanation that fires through answer validation, and a place in a timed or untimed section.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Can I edit every question the AI generates?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. Each question lands in the editor with the source passage next to it. Rewrite the wording, swap the correct answer, add distractors, delete the question, or add one the AI missed. The review step is the default step; you do not have to click around to find it.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Scored quiz or outcome quiz: which should I use?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Use a scored quiz when you care about right and wrong, training checks, employee certifications, classroom tests. Use an outcome quiz when the goal is to route the taker to a result based on their answers, lead magnets, personality tests, product recommenders. Formester lets you combine both in one quiz if you want, so a marketing quiz can score the lead and route them to the right offer at the same time.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How flexible is the quiz scoring?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Per-question point values, weighted categories, pass/fail thresholds, quiz timers, and conditional branching based on score or specific answers. Outcome routing lets you map any combination of answers to a custom result page with its own copy, image, and CTA. Answer validation can show an instant hint or explanation when a learner picks the wrong answer.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Can respondents take the quiz on mobile?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. Every quiz is responsive by default, and quiz takers can finish on phone, tablet, or desktop. Offline mode captures responses on flaky wi-fi and syncs when the device reconnects.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How accurate are the AI-generated questions?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Published research (BMC Medical Education, 2025) shows that AI-generated multiple-choice questions hit a decent discrimination bar roughly 38% of the time on the first draft, and around 6% carry a factual error. That is why Formester grounds every question in the content you uploaded, shows the source passage next to the question during review, and ships nothing until you click publish.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Is my uploaded content used to train the AI?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'No. Per Section 4.4 of our Data Processing Agreement, Formester does not use Customer Data for analytics, advertising, marketing, or product training. The same boundary applies to the Google Gemini integration that powers our AI features. Your uploaded PDFs, prompts, and quiz responses stay on your account, encrypted in transit and at rest, with full deletion available on request. Read the <a href="https://formester.com/dpa/">DPA</a> and the <a href="https://formester.com/security/">security overview</a>.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Can I connect my quiz to Claude or ChatGPT to query the responses?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Yes. Formester ships an MCP server (Model Context Protocol) that any MCP-compatible AI agent Claude, ChatGPT, custom agents can read in one connection. Ask plain-language questions like "Which students scored under 60% this week?" or "Show me everyone who got Q4 wrong," directly from your AI assistant. There\'s also a public REST API (v2) with a self-service token for direct integration. See the <a href="https://docs.formester.com/formester-api.html">API docs</a> and the <a href="https://docs.formester.com/formester-mcp-server.html">MCP server guide</a>.',
-              '@type': 'Answer',
-            },
-          },
-        ],
+        })),
       },
     ],
     '@context': 'https://schema.org',
