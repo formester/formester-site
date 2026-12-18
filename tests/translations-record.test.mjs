@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, unlinkSync, w
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import test from 'node:test'
-import { DEFAULT_LOCALE, TRANSLATIONS } from '../i18n/routes.js'
+import { DEFAULT_LOCALE, LOCALES, TRANSLATIONS } from '../i18n/routes.js'
 import {
   blobHash,
   missingTranslations,
@@ -126,6 +126,30 @@ test('every translated page records the English page it came from', () => {
     }
   }
   assert.deepEqual(missingTranslations(record), [])
+})
+
+test('every translated shared file records the English file it came from', () => {
+  const record = readRecord()
+  const copies = {
+    'i18n/messages/en.js': (code) => `i18n/messages/${code}.js`,
+    'constants/plan.js': (code) => `constants/plan.${code}.js`,
+    'public/ai-form-builder-motion/index.html': (code) => `public/ai-form-builder-motion/index.${code}.html`,
+  }
+  for (const code of Object.keys(LOCALES).filter((locale) => locale !== DEFAULT_LOCALE)) {
+    for (const [english, copy] of Object.entries(copies)) {
+      const file = copy(code)
+      if (!existsSync(`${ROOT}${file}`)) continue
+      assert.ok(
+        record[file]?.[english],
+        `i18n/translated-from.json doesn't record ${file} as translated from ${english}`,
+      )
+    }
+  }
+})
+
+test('no translation is behind its English source', () => {
+  const stale = staleTranslations(readRecord()).map(({ target, source }) => `${target} (${source} changed)`)
+  assert.deepEqual(stale, [], 'update these, then run node scripts/check-translations.mjs --done <file>')
 })
 
 test('the German AI builder demo is built from the current English demo', () => {
