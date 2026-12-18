@@ -86,6 +86,7 @@
     />
 
     <TemplateSection
+      slug="questionnaire-maker"
       description="Comece com um dos mais de 70 modelos gratuitos de pesquisa e questionário e depois mude as perguntas como precisar. Os modelos estão em inglês."
       :title="templatesTitle"
       :button="templatesButton"
@@ -205,7 +206,9 @@
                 </h2>
                 <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
                   Muita gente usa as três palavras para a mesma coisa. A diferença mostra por qual modelo começar. Leia
-                  mais em <a :href="lp('/blog/survey-vs-questionnaire/')">pesquisa ou questionário (em inglês)</a>.
+                  mais em <a :href="lp('/blog/survey-vs-questionnaire/')">pesquisa ou questionário (em inglês)</a> ou compare
+                  opções no nosso guia
+                  <a :href="lp('/blog/best-questionnaire-software/')">melhores softwares de questionário (em inglês)</a>.
                 </p>
               </header>
 
@@ -291,7 +294,7 @@ const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 const heroTitle = [{ text: 'Crie seu questionário online grátis', highlight: false, color: '#000000' }]
 const heroDescription =
-  'Descreva o que você quer perguntar, cole perguntas que você já tem ou envie um PDF ou uma imagem. A IA monta um rascunho do questionário que você pode editar e depois compartilhar por link, QR code ou no seu site. O plano gratuito não tem limite de questionários nem de respostas.'
+  'Descreva o que você quer perguntar, cole perguntas que você já tem ou envie um PDF ou uma imagem. Nosso gerador de questionários com IA monta um rascunho que você pode editar e depois compartilhar por link, QR code ou no seu site. O plano gratuito não tem limite de questionários nem de respostas.'
 // The suggestions are prompts the AI receives, so they're written as short briefs.
 const heroSuggestions = [
   {
@@ -545,8 +548,8 @@ const teams = [
 const templatesTitle = [{ text: 'Modelos de questionário grátis', highlight: false }]
 const templatesButton = { link: lp('/templates/categories/survey-forms/'), text: 'Mais modelos' }
 const templates = [
-  { text: 'market-research-survey-701' },
-  { text: 'likert-scale-survey-27591' },
+  { text: 'client-onboarding-questionnaire' },
+  { text: 'interview-questionnaire-form-31420' },
   { text: 'medical-questionnaire-25366' },
 ]
 
@@ -619,8 +622,8 @@ const faqList = [
     body: 'Digite o que você quer perguntar na caixa no topo desta página ou adicione um PDF ou uma imagem com perguntas que você já tem. A IA monta um rascunho que você pode editar, ou você pode começar com um modelo. O plano gratuito do Formester tem questionários e respostas ilimitados, e não é preciso cartão de crédito. Quando estiver pronto, compartilhe por link, QR code ou no seu site.',
   },
   {
-    header: 'A IA consegue criar um questionário?',
-    body: 'Sim. Descreva o tema e quem vai responder, e a IA escreve as perguntas e escolhe um tipo para cada uma. Você também pode enviar um PDF ou uma foto de um questionário em papel, e a IA o transforma em um questionário online. Leia o rascunho e edite antes de compartilhar.',
+    header: 'Um gerador de questionários com IA consegue criar um questionário a partir do meu tema ou PDF?',
+    body: 'Sim. Descreva o tema e quem vai responder, e o gerador de questionários com IA da Formester escreve as perguntas e escolhe um tipo para cada uma. Você também pode enviar um PDF ou uma foto de um questionário em papel, e a IA o transforma em um questionário online. Leia o rascunho e edite antes de compartilhar.',
   },
   {
     header: 'O ChatGPT consegue criar uma pesquisa?',
