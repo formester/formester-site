@@ -6,7 +6,7 @@ import * as en from './userCount.js'
  * @param {string} count e.g. "56,000+"
  * @returns {string} e.g. "56.000"
  */
-const toGerman = (count) => count.replace('+', '').replace(',', '.')
+const toGerman = (count) => count.replace('+', '').replaceAll(',', '.')
 
 /** The user count, e.g. "Von über 56.000 Nutzern verwendet". */
 export const USER_COUNT = toGerman(en.USER_COUNT)

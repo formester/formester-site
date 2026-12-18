@@ -7,18 +7,11 @@
 // (utils/translatedPages.js does that).
 //
 // Add a language to an entry in the same PR as its page file, never before:
-// hreflang must only point at pages that exist. The build fails, and so does
-// tests/localized-routes.test.mjs, when a path here has no page file or a
-// translated page file has no path here.
+// hreflang must only point at pages that exist. The build fails when a path
+// here has no page file or a translated page file has no path here.
 //
-// Slugs locked from the keyword research, for the pages still to come:
-//   /                     /es/                        /de/
-//   /pricing/             /es/precios/                /de/preise/
-//   /ai-form-generator/   /es/formularios-con-ia/     /de/ki-formular-generator/
-//   /questionnaire-maker/ /es/crear-encuestas/        /de/fragebogen-erstellen/
-//   /test-creator/        /es/generador-de-examenes/  /de/test-erstellen/
-//   /ai-survey-generator/ /es/encuestas-con-ia/       /de/umfrage-erstellen/
-//   /ai-quiz-maker/       /es/crear-quiz/             /de/quiz-erstellen/
+// The slugs planned for each language, and why each was picked, are in the
+// translation tracker: https://claude.ai/artifact/FddvKbGDRgecKCTspzDrDA
 
 export const SITE_URL = 'https://formester.com'
 

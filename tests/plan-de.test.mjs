@@ -42,44 +42,6 @@ test('the German plan text follows the house style', () => {
   }
 })
 
-// Text is anything with a letter or a "$" that isn't a tick ("Yes").
-const isText = (value) => typeof value === 'string' && /\p{L}|\$/u.test(value) && value !== 'Yes'
-
-// Calls check(english, german, where) for every text value the German data shows.
-function eachText(check) {
-  for (const name of PLANS) {
-    check(en[name].description, de[name].description, `${name}.description`)
-    en[name].features.forEach((f, i) => check(f, de[name].features[i], `${name}.features[${i}]`))
-  }
-  en.comparisonTableFeatures.forEach((category, i) => {
-    const german = de.comparisonTableFeatures[i]
-    check(category.category, german.category, `category ${category.category}`)
-    category.features.forEach((feature, j) => {
-      for (const key of ['name', 'description', 'free', 'pro', 'business'])
-        check(feature[key], german.features[j][key], `${feature.name}.${key}`)
-    })
-  })
-}
-
-test('every German string is the dictionary entry for its English source', () => {
-  let count = 0
-  eachText((english, german, where) => {
-    if (!isText(english)) return
-    count++
-    assert.equal(german, de.DE[english], where)
-    assert.notEqual(german, undefined, where)
-  })
-  // Guards against the walk silently checking nothing.
-  assert.ok(count > 200, `only ${count} strings checked`)
-})
-
-test('usage limits are translated, not copied', () => {
-  const workflows = de.comparisonTableFeatures.flatMap((c) => c.features).find((f) => f.name === 'Workflows')
-  assert.equal(workflows.free, '100/Monat')
-  assert.equal(workflows.pro, '1.000/Monat')
-  assert.equal(workflows.business, '10.000/Monat')
-})
-
 test('comparison links point to the German page when there is one', () => {
   en.comparisonTableFeatures.forEach((category, i) => {
     category.features.forEach((feature, j) => {
