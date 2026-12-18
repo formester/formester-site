@@ -3,7 +3,7 @@
     <AiHero
       :title="heroTitle"
       :description="heroDescription"
-      type="Score Quiz"
+      type="Form"
       buttonText="Fragen generieren"
       placeholder="Beschreiben Sie Ihren Test oder fügen Sie Unterrichtsnotizen, einen Auszug aus einer Richtlinie oder Schulungsunterlagen ein. Wir erstellen die Fragen aus Ihrem Text und raten das Thema nicht."
       :suggestions="heroSuggestions"

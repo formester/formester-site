@@ -714,8 +714,7 @@ const attributeRows = [
       'Calendly',
       'n8n',
       'Webhooks',
-      'Zapier',
-      'Über 1.000',
+      'Zapier (über 1.000)',
     ],
   },
 ]
