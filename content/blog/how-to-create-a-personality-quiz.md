@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about how to create a personality quiz"
 featured: false
+category: "quizzes-and-tests"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/112_f94b0f0f76.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

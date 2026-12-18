@@ -30,12 +30,47 @@ export function isTranslatedFile(file) {
 }
 
 /**
+ * Checks the route map in i18n/routes.js: every entry has an English path,
+ * every other path starts with its own language folder (/de/...), and no
+ * path is listed twice.
+ * @param {Array<Record<string, string>>} [translations]
+ * @throws {Error} listing every problem
+ */
+export function checkRouteMap(translations = TRANSLATIONS) {
+  const others = Object.keys(LOCALES).filter((code) => code !== DEFAULT_LOCALE)
+  const problems = []
+  const seen = new Set()
+
+  for (const entry of translations) {
+    if (!entry[DEFAULT_LOCALE]) problems.push(`${JSON.stringify(entry)} has no ${DEFAULT_LOCALE} path`)
+    for (const [locale, path] of Object.entries(entry)) {
+      if (seen.has(path)) problems.push(`${path} is listed twice`)
+      seen.add(path)
+      if (!/^\/(.*\/)?$/.test(path)) problems.push(`${path} must start and end with /`)
+      if (!LOCALES[locale]) {
+        problems.push(`${path}: "${locale}" isn't in LOCALES`)
+        continue
+      }
+      const folder = others.find((code) => path.startsWith(`/${code}/`))
+      if (locale === DEFAULT_LOCALE && folder) problems.push(`${path}: the English path can't be in a language folder`)
+      if (locale !== DEFAULT_LOCALE && folder !== locale) {
+        problems.push(`${path}: the "${locale}" path must start with /${locale}/`)
+      }
+    }
+  }
+
+  if (problems.length) throw new Error(`i18n/routes.js: ${problems.join('; ')}`)
+}
+
+/**
  * Serves each translated copy at its path from i18n/routes.js.
  * @param {Array<{name: string, path: string, file: string}>} pages Nuxt's page list, changed in place
  * @param {Array<Record<string, string>>} [translations]
- * @throws {Error} when a path in i18n/routes.js has no file, or a translated file isn't in i18n/routes.js
+ * @throws {Error} when the route map is malformed, a path in it has no file, or a
+ *   translated file (or a file with an unknown language code, like pricing.it.vue) isn't in it
  */
 export function placeTranslatedPages(pages, translations = TRANSLATIONS) {
+  checkRouteMap(translations)
   const placed = new Set()
 
   for (const entry of translations) {
@@ -55,4 +90,7 @@ export function placeTranslatedPages(pages, translations = TRANSLATIONS) {
 
   const stray = pages.find((page) => isTranslatedFile(page.file) && !placed.has(page))
   if (stray) throw new Error(`${stray.file} has no path in i18n/routes.js`)
+
+  const unknown = pages.find((page) => /\.[a-z]{2}\.vue$/.test(page.file) && !isTranslatedFile(page.file))
+  if (unknown) throw new Error(`${unknown.file} ends in a language code that isn't in LOCALES in i18n/routes.js`)
 }

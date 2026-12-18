@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "cover of a blog post about How to Turn Google Forms into a Full Student Assessment Dashboard"
 featured: false
+category: "google-forms"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_1_10fd9b41c9.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

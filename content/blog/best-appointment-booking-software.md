@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "illustration of 10 best appointment booking software"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/Blog_post_cover_1_243ad59a42.webp","width":1214,"height":630}
 metaImage: []
 jsonld: []

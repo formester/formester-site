@@ -5,7 +5,7 @@
     <div class="lang-bar" :lang="LOCALES[suggestion.locale].lang">
       <span class="lang-bar__text">{{ text.text }}</span>
       <NuxtLink
-        :to="suggestion.path"
+        :to="versionLink(suggestion.path, route.fullPath)"
         :hreflang="LOCALES[suggestion.locale].hreflang"
         class="lang-bar__link"
         @click="dismiss"
@@ -23,7 +23,7 @@
 import { computed, onMounted, ref } from 'vue'
 import IconX from '@/components/icons/X.vue'
 import { MESSAGES } from '~/i18n/messages/index.js'
-import { LOCALES, suggestedVersion } from '~/i18n/routes.js'
+import { LOCALES, suggestedVersion, versionLink } from '~/i18n/routes.js'
 
 // Offers the visitor's browser language version of the page. It never redirects,
 // renders only in the browser (so it can't affect what search engines index),

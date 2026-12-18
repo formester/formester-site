@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "Employee Onboarding Form Illustration"
 featured: false
+category: "hr-and-hiring"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_online_forms_simplify_employee_onboarding_for_hr_a4b171b767.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

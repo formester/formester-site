@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about product event marketing automation"
 featured: false
+category: "automation-and-integrations"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_38_5cb525c34c.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

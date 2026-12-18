@@ -19,7 +19,7 @@
       <!-- Capture runs before the link's own navigation, so choose() can cancel it. -->
       <li v-for="version in versions" :key="version.locale" @click.capture="choose(version, $event)">
         <NuxtLink
-          :to="version.path"
+          :to="mounted ? versionLink(version.path, route.fullPath) : version.path"
           :hreflang="LOCALES[version.locale].hreflang"
           :lang="LOCALES[version.locale].lang"
           :aria-current="version.locale === locale ? 'page' : undefined"
@@ -38,7 +38,7 @@ import { computed, onBeforeUnmount, onMounted, ref, useTemplateRef } from 'vue'
 import ChevronDown from '@/components/icons/ChevronDown.vue'
 import IconCheck from '@/components/icons/IconCheck.vue'
 import IconGlobe from '@/components/icons/IconGlobe.vue'
-import { LOCALES, pageVersions } from '~/i18n/routes.js'
+import { LOCALES, pageVersions, versionLink } from '~/i18n/routes.js'
 
 // Lists the languages the current page exists in; hidden on pages without a translation.
 const route = useRoute()
@@ -48,6 +48,9 @@ const versions = computed(() => pageVersions(route.path))
 const { dismiss: dismissLanguageBar } = useLanguageBar()
 
 const open = ref(false)
+// The prerendered HTML links to the bare paths, which is what crawlers should see.
+// Once mounted, the links keep the visitor's query string and #section.
+const mounted = ref(false)
 const root = useTemplateRef('root')
 const trigger = useTemplateRef('trigger')
 
@@ -55,8 +58,7 @@ const trigger = useTemplateRef('trigger')
 const choose = (version, event) => {
   open.value = false
   dismissLanguageBar()
-  // Already on this language: stay put instead of reloading the bare path, which would
-  // drop the query string and hash. Modified clicks (new tab) are left alone.
+  // Already on this language: stay put. Modified clicks (new tab) are left alone.
   const plainClick = event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey
   if (version.locale === locale.value && plainClick) {
     event.preventDefault()
@@ -78,7 +80,10 @@ const closeOnFocusOut = (event) => {
 const closeOnOutsideClick = (event) => {
   if (open.value && root.value && !root.value.contains(event.target)) open.value = false
 }
-onMounted(() => document.addEventListener('click', closeOnOutsideClick))
+onMounted(() => {
+  mounted.value = true
+  document.addEventListener('click', closeOnOutsideClick)
+})
 onBeforeUnmount(() => document.removeEventListener('click', closeOnOutsideClick))
 </script>
 

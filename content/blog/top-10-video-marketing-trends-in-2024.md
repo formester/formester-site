@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "Illustration of video marketing"
 featured: false
+category: "marketing-and-lead-gen"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/video_marketing_trends_illustration_1_19c1adad62.webp","width":1536,"height":768}
 metaImage: []
 jsonld: []

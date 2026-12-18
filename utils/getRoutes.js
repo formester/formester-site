@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url'
 import getTemplatesAndCategories from './getTemplatesAndCategories.js'
 import { DEFAULT_LOCALE, TRANSLATIONS } from '../i18n/routes.js'
 import { isTranslatedFile } from './translatedPages.js'
+import { BLOG_CATEGORIES, blogCategoryPath } from '../constants/blogCategories.js'
 import getWorkflowTemplatesAndCategories, { WORKFLOW_TEMPLATES_PATH, workflowCategoryUrl, workflowTemplateUrl } from './getWorkflowTemplates.js'
 
 // import.meta.dirname isn't reliably preserved once Vite/Rollup bundles a
@@ -121,7 +122,33 @@ export default async () => {
     })
   }
 
-  return [...articles, ...paginationUrls]
+  return [...articles, ...paginationUrls, ...blogCategoryUrls(entries)]
+}
+
+// Category and subcategory listing pages, plus their /page/N/ pages.
+// Must match ITEMS_PER_PAGE in components/blog/BlogCategoryListing.vue.
+const CATEGORY_ITEMS_PER_PAGE = 12
+
+function blogCategoryUrls(entries) {
+  const urls = []
+  const addListing = (basePath, posts) => {
+    if (!posts.length) return
+    const lastmod = posts.map((p) => p.updatedAt || '').sort().pop()
+    urls.push({ url: basePath, lastmod })
+    const pages = Math.ceil(posts.length / CATEGORY_ITEMS_PER_PAGE)
+    for (let i = 2; i <= pages; i++) urls.push({ url: `${basePath}page/${i}/`, lastmod })
+  }
+  for (const category of BLOG_CATEGORIES) {
+    const posts = entries.filter((e) => e.category === category.slug)
+    addListing(blogCategoryPath(category.slug), posts)
+    for (const sub of category.subcategories || []) {
+      addListing(
+        blogCategoryPath(category.slug, sub.slug),
+        posts.filter((e) => e.subcategory === sub.slug)
+      )
+    }
+  }
+  return urls
 }
 
 export const getPageRoutes = async () => {

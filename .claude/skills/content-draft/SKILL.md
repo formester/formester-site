@@ -41,7 +41,8 @@ to be applied) → publish.
 5. **Create the file.** Invoke `blog-content` for frontmatter/file conventions and
    `blog-post` for body block structure (steps, tldr, note, faq, cta blocks). All metadata
    comes from the plan: `title`, `metaTitle` (≤60 chars), `metaDescription` (≤155 chars),
-   `keywords`, `coverImgAlt`, dates. `featured: false` unless told otherwise.
+   `keywords`, `coverImgAlt`, dates, and `category` (plus `subcategory` for
+   `formester-picks`) per the Categories rule in `blog-content`. `featured: false` unless told otherwise.
    The byline defaults to Harsh Shah: `author: "Harsh Shah"`,
    `authorProfile: "https://linkedin.com/in/harshshahseo"`,
    `authorImage: "https://formester-strapi.s3.ap-south-1.amazonaws.com/41fc6df7f8a7952a_harsh-shah.jpg"`.

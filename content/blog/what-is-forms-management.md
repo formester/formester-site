@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "Forms Management System Illustration"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/forms_management_system_1_a7115fb0ca.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

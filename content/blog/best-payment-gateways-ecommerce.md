@@ -9,6 +9,8 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "Illustration of best payment gateway services in 2024"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/aks0510_80887_hyperrealistic_clean_and_minimalistic_modern_imag_fddf3d5b_d4c3_4b02_929f_1887a9ada135_ee15f75793.webp","width":1100,"height":550}
 metaImage: []
 jsonld: []

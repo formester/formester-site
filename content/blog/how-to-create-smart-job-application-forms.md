@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of how to smart job application forms"
 featured: false
+category: "hr-and-hiring"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_how_to_smart_job_application_forms_daa22def39.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

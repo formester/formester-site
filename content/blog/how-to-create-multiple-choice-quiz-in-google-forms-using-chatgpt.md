@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about how to create an mcq quiz in google forms"
 featured: false
+category: "google-forms"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/a_blog_post_cover_about_how_to_create_an_mcq_quiz_in_google_forms_75eb8fa791.png","width":1214,"height":630}
 metaImage: []
 jsonld: []
@@ -736,17 +737,6 @@ transition: transform .15s ease;
 
 
 <!-- BreadcrumbList -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://formester.com/blog/" },
-    { "@type": "ListItem", "position": 3, "name": "Multiple Choice Quiz in Google Forms with ChatGPT", "item": "https://formester.com/blog/how-to-create-multiple-choice-quiz-in-google-forms-using-chatgpt/" }
-  ]
-}
-</script>
 
 
 <!-- VideoObject -->

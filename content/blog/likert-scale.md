@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "Illustration of likert scale"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/Blog_Cover_Pages_d0aa734a4b.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

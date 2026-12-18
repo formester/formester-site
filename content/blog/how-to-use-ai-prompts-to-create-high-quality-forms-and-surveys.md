@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "AI prompts to create survey"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/aks0510_80887_illustration_of_a_robot_handing_out_some_pad_with_1b8a8c50_96a8_486d_b0f7_5d33d71d02aa_ea50c4d098.webp","width":1536,"height":768}
 metaImage: []
 jsonld: []

@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about lead magnet ideas for coaches"
 featured: false
+category: "marketing-and-lead-gen"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/Group_1321320935_0b1416745a.png","width":1280,"height":720}
 metaImage: []
 jsonld: []

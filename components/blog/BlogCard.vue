@@ -11,6 +11,7 @@
       />
     </div>
     <div class="bcard__body">
+      <p v-if="categoryLabel" class="bcard__category">{{ categoryLabel }}</p>
       <h3 class="bcard__title">{{ article.title }}</h3>
       <p class="bcard__desc">{{ article.description }}</p>
       <p class="bcard__meta">
@@ -25,9 +26,13 @@
 </template>
 
 <script setup>
-defineProps({
+import { getBlogCategoryLabel } from '@/constants/blogCategories'
+
+const props = defineProps({
   article: { type: Object, default: null },
 })
+
+const categoryLabel = computed(() => getBlogCategoryLabel(props.article))
 
 const formatDate = (date) => {
   const options = { year: 'numeric', month: 'long', day: 'numeric' }
@@ -55,6 +60,15 @@ const formatDate = (date) => {
 }
 
 .bcard:hover .bcard__title {
+  color: var(--violet-600);
+}
+
+.bcard__category {
+  margin: 0;
+  font-size: 12px;
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
   color: var(--violet-600);
 }
 

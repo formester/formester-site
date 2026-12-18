@@ -9,6 +9,7 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "Contact Forms 101: Lead Generation, User Engagement & More!"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/contact_forms_101_lead_generation_user_engagement_more_08e4172439.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

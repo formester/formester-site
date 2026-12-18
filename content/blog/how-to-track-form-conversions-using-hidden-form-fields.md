@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "a blog post cover about how to track form conversions using hidden fields"
 featured: false
+category: "automation-and-integrations"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/53_ee59adbe17.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "Illustration of Marketing Agency Owner Mistakes"
 featured: false
+category: "marketing-and-lead-gen"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/marketing_agency_tools_3_1_bb8463e9d1.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

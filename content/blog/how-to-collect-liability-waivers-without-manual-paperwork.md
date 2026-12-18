@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "cover of a blog post about How To Collect Liability Waivers Without Manual Paperwork"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_58_84fd55c5b6.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

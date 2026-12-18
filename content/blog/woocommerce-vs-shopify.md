@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of an online ecommerce store"
 featured: false
+category: "formester-picks"
+subcategory: "comparisons"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_an_online_ecommerce_store_cb2f071373.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

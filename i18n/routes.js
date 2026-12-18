@@ -145,6 +145,17 @@ export function suggestedVersion(path, browserLanguages, translations = TRANSLAT
 }
 
 /**
+ * The link to another version of the current page. It keeps the visitor's
+ * query string (utm tags) and #section, so switching language doesn't lose them.
+ * @param {string} path the other version, e.g. "/de/preise/"
+ * @param {string} currentFullPath route.fullPath, e.g. "/pricing/?utm_source=mail#faq"
+ * @returns {string} e.g. "/de/preise/?utm_source=mail#faq"
+ */
+export function versionLink(path, currentFullPath) {
+  return path + (String(currentFullPath).match(/[?#].*$/)?.[0] ?? '')
+}
+
+/**
  * hreflang links for a page: one per language it exists in, itself included,
  * plus x-default pointing at the English page. Empty when the page has no
  * translation.

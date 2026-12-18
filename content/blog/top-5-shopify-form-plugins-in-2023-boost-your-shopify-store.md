@@ -9,6 +9,8 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "illustration of top 5 shopify form plugins"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/top_5_shopify_form_plugins_in_2023_boost_your_shopify_store_551370d906.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

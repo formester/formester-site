@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "illustration of happy marketing team"
 featured: false
+category: "marketing-and-lead-gen"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/blog_cover_pages_1_1_459c7f4289.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

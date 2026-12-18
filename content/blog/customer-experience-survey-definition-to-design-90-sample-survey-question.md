@@ -9,6 +9,7 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "Customer Experience Survey: Definition to Design + 90 Sample Survey Questions"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/customer_experience_survey_definition_to_design_sample_survey_questions_5fce5cad54.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

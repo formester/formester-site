@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "Illustration of Employee Time-Off Request Form"
 featured: false
+category: "hr-and-hiring"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/tips_for_hr_to_manage_employee_leave_requests_priority_1_28f9631384.png","width":1214,"height":630}
 metaImage: []
 jsonld: []
