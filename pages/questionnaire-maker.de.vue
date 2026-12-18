@@ -816,4 +816,4 @@ useJsonld({
 })
 </script>
 
-<style scoped src="../../assets/css/pages/questionnaire-maker.css"></style>
+<style scoped src="../assets/css/pages/questionnaire-maker.css"></style>

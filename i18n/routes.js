@@ -2,10 +2,14 @@
 // language to its path. It drives the hreflang tags in the page head and the
 // alternates in the sitemap, so both always agree.
 //
+// Each translated page is a copy of the English file with the language code
+// before .vue: pages/pricing.de.vue is served at the German path below
+// (utils/translatedPages.js does that).
+//
 // Add a language to an entry in the same PR as its page file, never before:
-// hreflang must only point at pages that exist. tests/localized-routes.test.mjs
-// checks that every path here has a page file and every file under
-// pages/es/ and pages/de/ is listed here.
+// hreflang must only point at pages that exist. The build fails, and so does
+// tests/localized-routes.test.mjs, when a path here has no page file or a
+// translated page file has no path here.
 //
 // Slugs locked from the keyword research, for the pages still to come:
 //   /                     /es/                        /de/

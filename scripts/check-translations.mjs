@@ -7,9 +7,9 @@
 //
 //   node scripts/check-translations.mjs
 //       lists the stale translations, with a command that shows what changed
-//   node scripts/check-translations.mjs --done pages/de/index.vue
+//   node scripts/check-translations.mjs --done pages/index.de.vue
 //       marks a translation as caught up with its English sources
-//   node scripts/check-translations.mjs --done pages/de/preise.vue pages/pricing.vue
+//   node scripts/check-translations.mjs --done pages/pricing.de.vue pages/pricing.vue
 //       records a new translation and the English files it came from
 import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'

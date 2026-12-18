@@ -1216,4 +1216,4 @@ useJsonld({
 })
 </script>
 
-<style scoped src="../../assets/css/pages/ai-survey-generator.css"></style>
+<style scoped src="../assets/css/pages/ai-survey-generator.css"></style>

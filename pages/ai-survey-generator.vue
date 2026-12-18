@@ -2465,5 +2465,5 @@ useJsonld([
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 </style>
 
-<!-- Shared with the German page (pages/de/umfrage-erstellen.vue). -->
+<!-- Shared with the translated copies (pages/ai-survey-generator.<lang>.vue). -->
 <style scoped src="../assets/css/pages/ai-survey-generator.css"></style>

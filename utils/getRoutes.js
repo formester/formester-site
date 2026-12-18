@@ -2,6 +2,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import getTemplatesAndCategories from './getTemplatesAndCategories.js'
+import { DEFAULT_LOCALE, TRANSLATIONS } from '../i18n/routes.js'
+import { isTranslatedFile } from './translatedPages.js'
 import getWorkflowTemplatesAndCategories, { WORKFLOW_TEMPLATES_PATH, workflowCategoryUrl, workflowTemplateUrl } from './getWorkflowTemplates.js'
 
 // import.meta.dirname isn't reliably preserved once Vite/Rollup bundles a
@@ -38,6 +40,9 @@ function listPageSlugsFromDisk() {
         if (isRoot && PAGE_SKIP_DIRS.has(entry.name)) continue
         walk(path.join(dir, entry.name), false)
       } else if (entry.name.endsWith('.vue') && !entry.name.startsWith('[')) {
+        // pages/pricing.de.vue isn't served at its file name; getPageRoutes
+        // adds its path from i18n/routes.js instead.
+        if (isTranslatedFile(entry.name)) continue
         if (!isRoot && entry.name === 'index.vue') {
           // pages/foo/index.vue routes to /foo/, not /foo/index/
           // if (INDEX_SKIP_DIRS.has(path.basename(dir))) continue
@@ -120,9 +125,12 @@ export default async () => {
 }
 
 export const getPageRoutes = async () => {
-  return listPageSlugsFromDisk().map((slug) => ({
-    url: `/${slug}/`,
-  }))
+  const translated = TRANSLATIONS.flatMap((entry) =>
+    Object.entries(entry)
+      .filter(([locale]) => locale !== DEFAULT_LOCALE)
+      .map(([, path]) => ({ url: path })),
+  )
+  return [...listPageSlugsFromDisk().map((slug) => ({ url: `/${slug}/` })), ...translated]
 }
 
 export const getTemplateRoutes = async () => {

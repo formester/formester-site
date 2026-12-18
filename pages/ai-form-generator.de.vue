@@ -916,4 +916,4 @@ useJsonld({
 })
 </script>
 
-<style scoped src="../../assets/css/pages/ai-form-generator.css"></style>
+<style scoped src="../assets/css/pages/ai-form-generator.css"></style>

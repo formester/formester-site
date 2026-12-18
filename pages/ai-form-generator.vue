@@ -1875,5 +1875,5 @@ useJsonld([
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 </style>
 
-<!-- Shared with the German page (pages/de/ki-formular-generator.vue). -->
+<!-- Shared with the translated copies (pages/ai-form-generator.<lang>.vue). -->
 <style scoped src="../assets/css/pages/ai-form-generator.css"></style>

@@ -15,6 +15,7 @@ import {
   pageVersions,
   suggestedVersion,
 } from '../i18n/routes.js'
+import { isTranslatedFile, placeTranslatedPages, translatedFile } from '../utils/translatedPages.js'
 import { verifyHreflang } from '../utils/verifyHreflang.js'
 
 const PAGES_DIR = fileURLToPath(new URL('../pages', import.meta.url))
@@ -96,22 +97,73 @@ test('the language bar suggests the first browser language the page exists in', 
   assert.equal(suggestedVersion('/pricing/', undefined, [page]), null)
 })
 
-test('every translated path has a page file and every localized page file is listed', () => {
-  const listed = TRANSLATIONS.flatMap((entry) => Object.values(entry))
+test('every translated path has a page file and every translated page file is listed', () => {
   for (const entry of TRANSLATIONS) {
     for (const locale of Object.keys(entry)) assert.ok(LOCALES[locale], `unknown locale "${locale}"`)
   }
-  for (const path of listed) {
-    const file = pageFile(path)
-    assert.ok(file, `${path} is in i18n/routes.js but has no page file`)
-    assert.match(readFileSync(file, 'utf8'), /useLocalizedHead\(\)/, `${path} must call useLocalizedHead()`)
-  }
 
-  for (const locale of Object.keys(LOCALES).filter((code) => code !== DEFAULT_LOCALE)) {
-    for (const path of pagePaths(join(PAGES_DIR, locale))) {
-      assert.ok(listed.includes(path), `${path} has a page file but isn't in i18n/routes.js`)
+  const listed = new Set()
+  for (const entry of TRANSLATIONS) {
+    const english = pageFile(entry[DEFAULT_LOCALE])
+    assert.ok(english, `${entry[DEFAULT_LOCALE]} is in i18n/routes.js but has no page file`)
+    for (const [locale, path] of Object.entries(entry)) {
+      const file = locale === DEFAULT_LOCALE ? english : translatedFile(english, locale)
+      assert.ok(existsSync(file), `${path} is in i18n/routes.js but ${relative(PAGES_DIR, file)} doesn't exist`)
+      assert.match(readFileSync(file, 'utf8'), /useLocalizedHead\(\)/, `${path} must call useLocalizedHead()`)
+      listed.add(file)
     }
   }
+
+  for (const file of vueFiles(PAGES_DIR).filter(isTranslatedFile)) {
+    assert.ok(listed.has(file), `${relative(PAGES_DIR, file)} has no path in i18n/routes.js`)
+  }
+})
+
+test('a translated copy is served at its path from i18n/routes.js', () => {
+  const page = (name, path, file) => ({ name, path, file: `/site/pages/${file}` })
+  const translations = [PRICING, { en: '/', de: '/de/' }]
+  const pages = [
+    page('index', '/', 'index.vue'),
+    page('index.de', '/index.de', 'index.de.vue'),
+    page('pricing', '/pricing', 'pricing.vue'),
+    page('pricing.es', '/pricing.es', 'pricing.es.vue'),
+    page('pricing.de', '/pricing.de', 'pricing.de.vue'),
+    page('poll-maker', '/poll-maker', 'poll-maker.vue'),
+  ]
+  placeTranslatedPages(pages, translations)
+  assert.deepEqual(
+    pages.map(({ name, path }) => [name, path]),
+    [
+      ['index', '/'],
+      ['index-de', '/de'],
+      ['pricing', '/pricing'],
+      ['pricing-es', '/es/precios'],
+      ['pricing-de', '/de/preise'],
+      ['poll-maker', '/poll-maker'],
+    ],
+  )
+
+  // pricing.de.vue is listed, but the file is missing.
+  assert.throws(
+    () =>
+      placeTranslatedPages(
+        [page('pricing', '/pricing', 'pricing.vue'), page('pricing.es', '/pricing.es', 'pricing.es.vue')],
+        [PRICING],
+      ),
+    /\/de\/preise\/ is in i18n\/routes.js but \/site\/pages\/pricing\.de\.vue doesn't exist/,
+  )
+  // poll-maker.de.vue exists, but has no path.
+  assert.throws(
+    () =>
+      placeTranslatedPages(
+        [
+          page('poll-maker', '/poll-maker', 'poll-maker.vue'),
+          page('poll-maker.de', '/poll-maker.de', 'poll-maker.de.vue'),
+        ],
+        [],
+      ),
+    /poll-maker\.de\.vue has no path in i18n\/routes.js/,
+  )
 })
 
 test('the build check passes matching pages and names each broken one', async () => {
@@ -160,15 +212,10 @@ function pageFile(path) {
   return [join(base, 'index.vue'), `${base.replace(/\/$/, '')}.vue`].find((file) => existsSync(file))
 }
 
-function pagePaths(dir) {
-  if (!existsSync(dir)) return []
+function vueFiles(dir) {
   return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
     const full = join(dir, entry.name)
-    if (entry.isDirectory()) return pagePaths(full)
-    if (!entry.name.endsWith('.vue')) return []
-    const route = relative(PAGES_DIR, full)
-      .replace(/(^|\/)index\.vue$/, '')
-      .replace(/\.vue$/, '')
-    return [`/${route}/`.replace(/\/+/g, '/')]
+    if (entry.isDirectory()) return vueFiles(full)
+    return entry.name.endsWith('.vue') ? [full] : []
   })
 }
