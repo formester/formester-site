@@ -1,6 +1,6 @@
 # German
 
-Finished pages: `pages/de/`. Shared text: `i18n/messages/de.js`.
+Finished pages: `pages/*.de.vue`. Shared text: `i18n/messages/de.js`.
 
 ## How we write
 

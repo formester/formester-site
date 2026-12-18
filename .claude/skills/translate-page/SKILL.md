@@ -19,21 +19,45 @@ Three rules come before everything else:
 
 Then pick your starting point:
 
-- **New page in a language we have:** read the language file, then steps 1 to 5. German is
-  [references/de.md](references/de.md).
+- **New page in a language we have:** read the language file, then steps 1 to 5:
+  [German](references/de.md), [Spanish](references/es.md), [Portuguese](references/pt.md),
+  [French](references/fr.md).
 - **First page in a new language:** "Adding a language" below, then steps 1 to 5.
 - **The English page changed:** "When an English page changes" below.
+
+A page goes out in every language we have, not one at a time. The translation tracker (linked at
+the top of `i18n/routes.js`) has the list of pages and their order.
 
 ## 1. Look at what exists
 
 - Read the whole English page, its `useHead`, its JSON-LD, and every component it uses.
 - Look at a finished pair as the pattern, for example `pages/questionnaire-maker.vue` and
-  `pages/de/fragebogen-erstellen.vue`. For pricing: `pages/pricing.vue` and `pages/de/preise.vue`.
+  `pages/questionnaire-maker.de.vue`. For pricing: `pages/pricing.vue` and `pages/pricing.de.vue`.
   Copy how they're built. The facts always come from the English page, not from another
   translation.
 - Run `node scripts/check-translations.mjs` to see if anything is already out of date.
-- Check the comment at the top of `i18n/routes.js` for a planned URL and use it. If there isn't
-  one, suggest a URL in step 2 and let the user confirm it.
+- Check the tracker for a planned URL and use it. If there isn't one, suggest a URL in step 2 and
+  let the user confirm it.
+
+### Sections written into the page
+
+Each translation is a full copy of the English page file. Some English pages are mostly shared
+components (`<TemplateSection>`, `<FaqSection>` and the like), so a copy is short. Others have
+whole sections written out as HTML and CSS in the page file, so every copy repeats them, and a
+later design change to one section has to be made in every language's file.
+
+If the English page has sections like that, move them into components before the first
+translation:
+
+1. Move each section's markup and CSS into a component in `components/`, with its text passed in
+   as props. Use a slot when a sentence has a link or formatting inside it.
+2. Use the new components in the English page. It has to look and read exactly the same: check
+   it at the widths in step 5.
+3. Put this in its own PR, before the translations.
+
+Each translated copy then uses the same components with its own text, and can still drop, add or
+reorder sections. Small one-off bits can stay in the page. A page that's already built from
+shared components needs none of this.
 
 ## 2. Keyword research
 
@@ -99,14 +123,14 @@ Work section by section, with the English page open next to it.
 
 | What | Where |
 | --- | --- |
-| Page file | `pages/<language>/<slug>.vue` |
-| Language links, sitemap, switcher | add the path to the page's entry in `TRANSLATIONS`, `i18n/routes.js` |
+| Page file | a copy of the English file with the language before `.vue`: `pages/pricing.de.vue`, `pages/tools/fillable-pdf-creator.es.vue`. Never a language folder |
+| URL, language links, sitemap, switcher | add the path to the page's entry in `TRANSLATIONS`, `i18n/routes.js`. `utils/translatedPages.js` serves the copy there |
 | `lang`, hreflang, `og:locale` | `useLocalizedHead()` on the new page **and** its English page |
 | Internal links | `const lp = useLocalePath()`, then `lp('/pricing/')` with the English path |
 | Text inside shared components | `i18n/messages/<language>.js`, same keys as `en.js`, read with `useMessages()` |
 | Our prices and plans | `constants/plan.<language>.js`, built from `plan.js`. Don't type our prices by hand |
 | User and team counts | `constants/userCount.<language>.js`. Don't type them by hand |
-| Page CSS | one file in `assets/css/pages/`, used by both pages with `<style scoped src>`. A few lines can stay in the page |
+| Page CSS | one file in `assets/css/pages/`, used by the English page and every copy with `<style scoped src>`. A few lines can stay in the page |
 
 - Competitor prices are copied from the English page, same amount and same billing period.
 - If a shared component has English text in it, move the text to `en.js` and add the
@@ -156,18 +180,21 @@ Then:
    say everything is up to date:
 
    ```bash
-   node scripts/check-translations.mjs --done pages/de/fragebogen-erstellen.vue pages/questionnaire-maker.vue
+   node scripts/check-translations.mjs --done pages/questionnaire-maker.de.vue pages/questionnaire-maker.vue
    node scripts/check-translations.mjs
    ```
 
-5. **Run the tests:** `node --test tests/*.test.mjs`. Run Prettier on the files you changed.
+5. **Run the tests:** `npm run test:i18n`, the same tests the Translations check runs on every
+   PR. Run Prettier on the files you changed.
 6. **The full build has to pass** (`npm run generate`). It's heavy, so ask the user to run it. It
-   fails if a translated page is missing, or its language links or canonical are wrong.
+   fails if a path in `i18n/routes.js` has no page file, a translated page file has no path, or a
+   page's language links or canonical are wrong.
 
 ## When an English page changes
 
-The tests don't fail when an English page is edited. So after editing one, or
-`constants/plan.js` or `i18n/messages/en.js`, and after merging master:
+The Translations check on every PR fails when a translation is behind its English source. So
+after editing an English page, `constants/plan.js` or `i18n/messages/en.js`, and after merging
+master:
 
 1. Run `node scripts/check-translations.mjs`. For each file that's behind, it prints a command that
    shows what changed in English.
@@ -176,7 +203,7 @@ The tests don't fail when an English page is edited. So after editing one, or
 3. If the English title, H1 or purpose changed, check that the search terms still fit (step 2).
    Otherwise leave the URL, title and H1 alone.
 4. Do step 5. There, record only the files you updated, for example
-   `--done pages/de/fragebogen-erstellen.vue`. Recording a file you didn't update hides the change
+   `--done pages/questionnaire-maker.de.vue`. Recording a file you didn't update hides the change
    from the next person.
 
 Update the translation in the same PR as the English change if you can.
@@ -193,11 +220,13 @@ Before the first page:
 
 When a page needs them:
 
-- `constants/plan.<language>.js` for prices, with tests like `tests/plan-de.test.mjs`.
+- `constants/plan.<language>.js` for prices. Add the language to `LANGUAGES` in
+  `tests/translated-plans.test.mjs`, with its price format.
 - `constants/userCount.<language>.js` for user and team counts.
-- Home page only: the animated form builder demo. Its text is in its own file, not in the page, and
-  `scripts/translate-motion-demo.mjs` makes the translated copy. It has German so far, so add the
-  new language there.
+- Home page only: the animated form builder demo. Its text is in
+  `i18n/motion-demo/<language>.js`, not in the page. Add that file, import it and add it to
+  `DEMO_WORDS` in `scripts/translate-motion-demo.mjs`, then run the script to make the translated
+  copy.
 
 Record each shared file too, or nobody will notice when its English version changes:
 
