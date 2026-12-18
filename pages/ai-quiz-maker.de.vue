@@ -4,8 +4,11 @@
       :title="heroTitle"
       :description="heroDescription"
       type="Score Quiz"
-      buttonText="Quiz generieren"
-      placeholder="Beschreiben Sie Ihr Quiz, zum Beispiel ein Quiz zur Fotosynthese für die 8. Klasse mit 10 Multiple-Choice-Fragen und Erklärungen …"
+      buttonText="Quiz kostenlos erstellen"
+      placeholder="Beschreiben Sie Ihr Quiz, fügen Sie Fragen ein oder hängen Sie ein PDF oder Bild an …"
+      suggestionsTitle="Probieren Sie einen dieser Quiz-Prompts aus"
+      :templatesUrl="lp('/templates/categories/quizzes/')"
+      templatesText="Lieber mit einer Vorlage starten? Über 50 Quiz-Vorlagen ansehen"
       :suggestions="heroSuggestions"
       :footerItems="heroFooterItems"
       class="page-component-item"
@@ -19,88 +22,12 @@
       class="page-component-item"
     />
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-inputs-question-types" aria-labelledby="fmstr-cmp-inputs-question-types-heading">
-            <div class="fmstr-cmp-inputs-question-types__inner">
-              <header class="fmstr-cmp-inputs-question-types__header">
-                <h2 id="fmstr-cmp-inputs-question-types-heading" class="fmstr-cmp-inputs-question-types__heading">
-                  Eingaben, Fragetypen und wo Ihr Quiz erscheint
-                </h2>
-                <p class="fmstr-cmp-inputs-question-types__sub">
-                  Was Sie eingeben können, was dabei herauskommt und wo Ihr Quiz erscheinen kann.
-                </p>
-              </header>
-              <div class="fmstr-cmp-inputs-question-types__card">
-                <div v-for="row in inputRows" :key="row.name" class="fmstr-cmp-inputs-question-types__row">
-                  <div class="fmstr-cmp-inputs-question-types__label">
-                    <span class="fmstr-cmp-inputs-question-types__icon" aria-hidden="true">
-                      <component :is="row.icon" :size="20" />
-                    </span>
-                    <span class="fmstr-cmp-inputs-question-types__label-text">
-                      <span class="fmstr-cmp-inputs-question-types__label-name">{{ row.name }}</span>
-                      <span class="fmstr-cmp-inputs-question-types__label-meta">{{ row.meta }}</span>
-                    </span>
-                  </div>
-                  <div class="fmstr-cmp-inputs-question-types__body">
-                    <p class="fmstr-cmp-inputs-question-types__desc">{{ row.desc }}</p>
-                    <div class="fmstr-cmp-inputs-question-types__pills">
-                      <span v-for="pill in row.pills" :key="pill" class="fmstr-cmp-inputs-question-types__pill">{{
-                        pill
-                      }}</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-question-quality" aria-labelledby="fmstr-cmp-question-quality-heading">
-            <div class="fmstr-cmp-question-quality__container">
-              <div class="fmstr-cmp-question-quality__inner">
-                <div class="fmstr-cmp-question-quality__text">
-                  <span class="fmstr-cmp-question-quality__eyebrow">Qualität der Fragen</span>
-                  <h2 id="fmstr-cmp-question-quality-heading" class="fmstr-cmp-question-quality__heading">
-                    Die KI schreibt den ersten Entwurf. Die endgültige Fassung bestimmen Sie.
-                  </h2>
-                  <div class="fmstr-cmp-question-quality__body">
-                    <p>
-                      Formester nutzt Google Gemini und stützt jede Frage auf die Inhalte, die Sie hochgeladen haben.
-                      Bei der Prüfung sehen Sie neben jeder Frage die Textstelle aus der Quelle. Markiert wird jede
-                      Antwort, die das Modell als richtig eingestuft hat, obwohl der Quelltext nicht eindeutig ist.
-                      Nichts steht fest, bis Sie auf Veröffentlichen klicken. Ihre hochgeladenen Inhalte werden nicht
-                      zum Training von Modellen Dritter verwendet. Die Prüfung ist nicht optional, und das ist Absicht.
-                    </p>
-                  </div>
-                </div>
-                <aside class="fmstr-cmp-question-quality__card">
-                  <span class="fmstr-cmp-question-quality__pill">Warum die Prüfung wichtig ist</span>
-                  <blockquote class="fmstr-cmp-question-quality__quote">
-                    „Von KI erstellte Testfragen müssen vor dem Einsatz von Menschen geprüft werden.“
-                  </blockquote>
-                  <hr class="fmstr-cmp-question-quality__divider" />
-                  <p class="fmstr-cmp-question-quality__cite">
-                    <IconShield :size="14" />
-                    <span
-                      >Unabhängige Forschung kommt immer wieder zu dem Ergebnis, dass von KI erstellte Fragen von
-                      Menschen geprüft werden müssen, bevor Lernende oder Auszubildende sie bekommen. Bei Formester ist
-                      dieser Schritt der Standard und kein nachträglicher Einfall.</span
-                    >
-                  </p>
-                </aside>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+    <ThreeColBenefits
+      description="Erstellen, teilen und bewerten Sie Quizze, ohne an eine niedrige Antwortgrenze zu stoßen. Hier sehen Sie, was der Free-Tarif enthält und was es erst in den bezahlten Tarifen gibt."
+      :title="freeTitle"
+      :itemList="freeItems"
+      class="page-component-item"
+    />
 
     <section class="page-component-item">
       <div class="raw-html-content">
@@ -109,12 +36,14 @@
             <div class="fmstr-cmp-how-to-build-a-quiz__inner">
               <header class="fmstr-cmp-how-to-build-a-quiz__header">
                 <h2 id="fmstr-cmp-how-to-build-a-quiz-heading" class="fmstr-cmp-how-to-build-a-quiz__heading">
-                  So erstellen Sie ein Quiz in unter einer Minute
+                  So erstellen Sie ein Quiz mit KI in 3 Schritten
                 </h2>
                 <p class="fmstr-cmp-how-to-build-a-quiz__subhead">
-                  Vier Schritte von null bis zu einem Quiz, das Sie verschicken können.
+                  Vom Prompt oder PDF zu einem bewerteten Quiz, das Sie teilen können, ohne jede Frage selbst zu
+                  schreiben.
                 </p>
               </header>
+
               <div class="fmstr-cmp-how-to-build-a-quiz__grid">
                 <article v-for="(step, i) in buildSteps" :key="step.title" class="fmstr-cmp-how-to-build-a-quiz__card">
                   <span class="fmstr-cmp-how-to-build-a-quiz__num" aria-hidden="true">{{ i + 1 }}</span>
@@ -131,117 +60,45 @@
     <section class="page-component-item">
       <div class="raw-html-content">
         <div class="raw-html-embed">
-          <section
-            class="fmstr-cmp-why-teams-pick-formester"
-            aria-labelledby="fmstr-cmp-why-teams-pick-formester-heading"
-          >
-            <div class="fmstr-cmp-why-teams-pick-formester__inner">
-              <header class="fmstr-cmp-why-teams-pick-formester__header">
-                <h2 id="fmstr-cmp-why-teams-pick-formester-heading" class="fmstr-cmp-why-teams-pick-formester__heading">
-                  Warum sich Teams für Formester statt für die zehn anderen KI-Quiz-Maker entscheiden
+          <section class="fmstr-cmp-inputs-question-types" aria-labelledby="fmstr-cmp-inputs-question-types-heading">
+            <div class="fmstr-cmp-inputs-question-types__inner">
+              <header class="fmstr-cmp-inputs-question-types__header">
+                <h2 id="fmstr-cmp-inputs-question-types-heading" class="fmstr-cmp-inputs-question-types__heading">
+                  Eingaben, Fragetypen und Einstellungen des KI-Fragengenerators
                 </h2>
-                <p class="fmstr-cmp-why-teams-pick-formester__subhead">
-                  Das Quiz zu generieren ist der einfache Teil. Was danach kommt, ist der Grund zu bleiben.
+                <p class="fmstr-cmp-inputs-question-types__sub">
+                  Was Sie dem KI-Fragengenerator geben können, wie die Bewertung funktioniert und wohin die Ergebnisse
+                  gehen.
                 </p>
               </header>
-              <div class="fmstr-cmp-why-teams-pick-formester__grid">
-                <article v-for="card in whyCards" :key="card.title" class="fmstr-cmp-why-teams-pick-formester__card">
-                  <span
-                    class="fmstr-cmp-why-teams-pick-formester__icon"
-                    :class="`fmstr-cmp-why-teams-pick-formester__icon--${card.color}`"
-                    aria-hidden="true"
-                  >
-                    <component :is="card.icon" :size="card.size || 22" />
-                  </span>
-                  <h3 class="fmstr-cmp-why-teams-pick-formester__title">{{ card.title }}</h3>
-                  <p class="fmstr-cmp-why-teams-pick-formester__desc">{{ card.desc }}</p>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
 
-    <CardGrid
-      eyebrow="Für wen"
-      description="Für alle, die schnell zuverlässige, professionelle Quizze ohne Handarbeit brauchen."
-      columns="3"
-      background="#ffffff"
-      :title="personasTitle"
-      :cards="personas"
-      class="page-component-item"
-    />
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-start-from-template" aria-labelledby="fmstr-cmp-start-from-template-heading">
-            <div class="fmstr-cmp-start-from-template__inner">
-              <header class="fmstr-cmp-start-from-template__header">
-                <h2 id="fmstr-cmp-start-from-template-heading" class="fmstr-cmp-start-from-template__heading">
-                  Mit einer Quiz-Vorlage starten
-                </h2>
-                <p class="fmstr-cmp-start-from-template__sub">
-                  Jede Vorlage lässt sich vollständig bearbeiten. Tauschen Sie Fragen aus, ändern Sie die Punkte und
-                  passen Sie das Branding mit einem Klick an. Die Vorlagen sind auf Englisch.
-                </p>
-              </header>
-              <div class="fmstr-cmp-start-from-template__grid">
-                <a
-                  v-for="template in templates"
-                  :key="template.path"
-                  class="fmstr-cmp-start-from-template__card"
-                  :href="lp(template.path)"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <component :is="template.icon" :size="20" />
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">{{ template.name }}</span>
-                  <ArrowRight :size="16" class="fmstr-cmp-start-from-template__arrow" aria-hidden="true" />
-                </a>
+              <div class="fmstr-cmp-inputs-question-types__card">
+                <div v-for="row in inputRows" :key="row.name" class="fmstr-cmp-inputs-question-types__row">
+                  <div class="fmstr-cmp-inputs-question-types__label">
+                    <span class="fmstr-cmp-inputs-question-types__icon" aria-hidden="true">
+                      <component :is="row.icon" :size="20" />
+                    </span>
+                    <span class="fmstr-cmp-inputs-question-types__label-text">
+                      <span class="fmstr-cmp-inputs-question-types__label-name">{{ row.name }}</span>
+                      <span class="fmstr-cmp-inputs-question-types__label-meta">{{ row.meta }}</span>
+                    </span>
+                  </div>
+                  <div class="fmstr-cmp-inputs-question-types__body">
+                    <!-- desc is a list of text pieces; a piece with a path is a link. -->
+                    <p class="fmstr-cmp-inputs-question-types__desc">
+                      <template v-for="(piece, i) in row.desc" :key="i"
+                        ><a v-if="piece.path" :href="lp(piece.path)">{{ piece.text }}</a
+                        ><template v-else>{{ piece }}</template></template
+                      >
+                    </p>
+                    <div class="fmstr-cmp-inputs-question-types__pills">
+                      <span v-for="pill in row.pills" :key="pill" class="fmstr-cmp-inputs-question-types__pill">{{
+                        pill
+                      }}</span>
+                    </div>
+                  </div>
+                </div>
               </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-ai-vs-traditional" aria-labelledby="fmstr-cmp-ai-vs-traditional-heading">
-            <div class="fmstr-cmp-ai-vs-traditional__inner">
-              <header class="fmstr-cmp-ai-vs-traditional__header">
-                <h2 id="fmstr-cmp-ai-vs-traditional-heading" class="fmstr-cmp-ai-vs-traditional__heading">
-                  KI-Quiz-Generator oder der klassische Weg?
-                </h2>
-                <p class="fmstr-cmp-ai-vs-traditional__sub">
-                  Wann sich die KI lohnt und wann ein Drag-and-Drop-Editor noch gewinnt.
-                </p>
-              </header>
-              <div class="fmstr-cmp-ai-vs-traditional__table-wrap">
-                <table class="fmstr-cmp-ai-vs-traditional__table">
-                  <thead>
-                    <tr>
-                      <th>Aufgabe</th>
-                      <th class="fmstr-cmp-ai-vs-traditional__th--us">KI-Quiz-Generator von Formester</th>
-                      <th>Klassischer Quiz-Editor</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr v-for="row in comparisonRows" :key="row.label">
-                      <td class="fmstr-cmp-ai-vs-traditional__row-label">{{ row.label }}</td>
-                      <td class="fmstr-cmp-ai-vs-traditional__us-cell">{{ row.ai }}</td>
-                      <td>{{ row.manual }}</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p class="fmstr-cmp-ai-vs-traditional__caption">
-                Beides geht in Formester. Starten Sie ein Quiz mit KI, bearbeiten Sie es von Hand oder bauen Sie es ganz
-                ohne KI auf. Das Dashboard ist in jedem Fall dasselbe.
-              </p>
             </div>
           </section>
         </div>
@@ -250,122 +107,23 @@
 
     <FeatureShowcase :steps="false" :title="extrasTitle" :itemList="extras" class="page-component-item" />
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-api-mcp-developers" aria-labelledby="fmstr-cmp-api-mcp-developers-heading">
-            <div class="fmstr-cmp-api-mcp-developers__inner">
-              <header class="fmstr-cmp-api-mcp-developers__header">
-                <span class="fmstr-cmp-api-mcp-developers__eyebrow">Für Entwickler und KI-Agenten</span>
-                <h2 id="fmstr-cmp-api-mcp-developers-heading" class="fmstr-cmp-api-mcp-developers__heading">
-                  Ihre Quizdaten, bereit für die KI, die Sie schon nutzen
-                </h2>
-                <p class="fmstr-cmp-api-mcp-developers__sub">
-                  Verbinden Sie Claude, ChatGPT oder einen beliebigen KI-Agenten direkt mit Ihren Einreichungen. Oder
-                  rufen Sie über die REST-API ab, was Sie brauchen.
-                </p>
-              </header>
-              <div class="fmstr-cmp-api-mcp-developers__grid">
-                <article class="fmstr-cmp-api-mcp-developers__card">
-                  <span class="fmstr-cmp-api-mcp-developers__badge">Jeden KI-Agenten anbinden</span>
-                  <h3 class="fmstr-cmp-api-mcp-developers__card-title">
-                    MCP-Server für Claude, ChatGPT und jedes MCP-fähige Modell
-                  </h3>
-                  <div class="fmstr-cmp-api-mcp-developers__chips">
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Claude</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">ChatGPT</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Eigene Agenten</span>
-                  </div>
-                  <p class="fmstr-cmp-api-mcp-developers__desc">
-                    Formester bringt einen MCP-Server mit, den jedes MCP-fähige Modell mit einer einzigen Verbindung
-                    lesen kann. Fragen Sie in eigenen Worten: „Zeige mir alle, die im Onboarding-Quiz dieser Woche unter
-                    60&nbsp;% lagen“, „Welche Frage haben die Lernenden am häufigsten falsch beantwortet?“ oder „Fasse
-                    das Feedback aus den gestrigen Schulungseinreichungen zusammen“. Kein CSV-Export, kein Kopieren und
-                    Einfügen, kein Zusatzcode.
-                  </p>
-                  <a
-                    class="fmstr-cmp-api-mcp-developers__cta"
-                    href="https://docs.formester.com/formester-mcp-server.html"
-                  >
-                    MCP-Anleitung lesen (Englisch)
-                    <ArrowRight :size="14" aria-hidden="true" />
-                  </a>
-                </article>
-                <article class="fmstr-cmp-api-mcp-developers__card">
-                  <span class="fmstr-cmp-api-mcp-developers__badge fmstr-cmp-api-mcp-developers__badge--alt"
-                    >REST API v2</span
-                  >
-                  <h3 class="fmstr-cmp-api-mcp-developers__card-title">Oder bauen Sie direkt auf der REST-API auf</h3>
-                  <div class="fmstr-cmp-api-mcp-developers__chips">
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Token per Self-Service</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Zugriff auf Organisationsebene</span>
-                    <span class="fmstr-cmp-api-mcp-developers__chip">Ab Business-Tarif</span>
-                  </div>
-                  <p class="fmstr-cmp-api-mcp-developers__desc">
-                    Zugriff auf Organisationsebene, ein Token, das Sie unter app.formester.com/api mit zwei Klicks
-                    selbst erstellen, und voller Lesezugriff auf Formulare und Einreichungen. Version 1 gibt es
-                    weiterhin für ältere Integrationen einzelner Formulare, neue Projekte sollten mit Version 2 starten.
-                  </p>
-                  <a class="fmstr-cmp-api-mcp-developers__cta" href="https://docs.formester.com/formester-api.html">
-                    API-Dokumentation lesen (Englisch)
-                    <ArrowRight :size="14" aria-hidden="true" />
-                  </a>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+    <CardGrid
+      eyebrow="Für wen"
+      description="So nutzen Lehrkräfte, Marketing-Teams, HR-Teams, Coaches und Lernende den KI-Quiz-Generator von Formester."
+      columns="3"
+      background="#ffffff"
+      :title="personasTitle"
+      :cards="personas"
+      class="page-component-item"
+    />
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-privacy-data-ownership" aria-labelledby="fmstr-cmp-privacy-data-ownership-heading">
-            <div class="fmstr-cmp-privacy-data-ownership__container">
-              <div class="fmstr-cmp-privacy-data-ownership__inner">
-                <div class="fmstr-cmp-privacy-data-ownership__text">
-                  <span class="fmstr-cmp-privacy-data-ownership__eyebrow">Datenschutz und Datenhoheit</span>
-                  <h2 id="fmstr-cmp-privacy-data-ownership-heading" class="fmstr-cmp-privacy-data-ownership__heading">
-                    Ihre Inhalte trainieren keine KI. Nicht Ihre, nicht unsere und keine andere.
-                  </h2>
-                  <div class="fmstr-cmp-privacy-data-ownership__body">
-                    <p>
-                      Wenn Sie ein PDF hochladen, einen Prompt eingeben oder ein Quiz generieren, werden diese Inhalte
-                      nur für Ihr Quiz verwendet und für nichts anderes. Nach Abschnitt 4.4 unseres
-                      Auftragsverarbeitungsvertrags (AVV) verwendet Formester Kundendaten nicht für Analysen, Werbung,
-                      Marketing oder Produkttraining. Für die Anbindung an Google Gemini, mit der wir unsere
-                      KI-Funktionen betreiben, gilt dieselbe Grenze.
-                    </p>
-                    <p>
-                      Verschlüsselt bei der Übertragung und bei der Speicherung, gehostet auf Heroku und AWS, mit
-                      automatischen verschlüsselten Backups, die 90 Tage aufbewahrt werden, und vollständiger Löschung
-                      auf Anfrage. Wir erfüllen DSGVO, UK GDPR und CCPA. Nach SOC 2 oder ISO 27001 sind wir noch nicht
-                      zertifiziert, und das sagen wir Ihnen direkt, statt darum herumzureden.
-                    </p>
-                  </div>
-                </div>
-                <aside class="fmstr-cmp-privacy-data-ownership__card">
-                  <span class="fmstr-cmp-privacy-data-ownership__pill">Was im AVV steht</span>
-                  <blockquote class="fmstr-cmp-privacy-data-ownership__quote">
-                    „Formester verwendet Kundendaten nicht für Analysen, Werbung, Marketing oder Produkttraining.“
-                  </blockquote>
-                  <hr class="fmstr-cmp-privacy-data-ownership__divider" />
-                  <p class="fmstr-cmp-privacy-data-ownership__cite">
-                    Abschnitt 4.4 des Formester Data Processing Agreement (AVV), gültig ab Januar 2026. Aus dem
-                    Englischen übersetzt.
-                  </p>
-                  <div class="fmstr-cmp-privacy-data-ownership__links">
-                    <a :href="lp('/dpa/')">AVV lesen →</a>
-                    <a :href="lp('/security/')">Sicherheit im Überblick →</a>
-                  </div>
-                </aside>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+    <TemplateSection
+      description="Starten Sie mit einer von über 50 fertigen Quiz-Vorlagen und passen Sie dann Fragen, Bewertung oder Design im Editor an. Die Vorlagen sind auf Englisch."
+      :title="templatesTitle"
+      :button="templatesButton"
+      :categories="templateCategories"
+      class="page-component-item"
+    />
 
     <TestimonialsV2
       :heading="testimonialsHeading"
@@ -374,7 +132,7 @@
       class="page-component-item"
     />
 
-    <CallToActionSection :ctaValue="cta" class="page-component-item" />
+    <FaqSection :title="faqTitle" :faqList="faqList" class="page-component-item" />
 
     <section class="page-component-item">
       <div class="raw-html-content">
@@ -382,8 +140,9 @@
           <section class="fmstr-cmp-more-ai-tools-aqm" aria-labelledby="fmstr-cmp-more-ai-tools-aqm-heading">
             <div class="fmstr-cmp-more-ai-tools-aqm__inner">
               <h2 id="fmstr-cmp-more-ai-tools-aqm-heading" class="fmstr-cmp-more-ai-tools-aqm__heading">
-                Weitere KI-Tools von Formester
+                Weitere KI- und Quiz-Tools von Formester
               </h2>
+
               <div class="fmstr-cmp-more-ai-tools-aqm__grid">
                 <a
                   v-for="tool in moreTools"
@@ -404,46 +163,29 @@
       </div>
     </section>
 
-    <FaqSection :title="faqTitle" :faqList="faqList" class="page-component-item" />
+    <CallToActionSection :ctaValue="cta" class="page-component-item" />
   </div>
 </template>
 
 <script setup>
-import { ArrowRight } from '@lucide/vue'
 import AiHero from '@/components/features/AiHero.vue'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import FeatureShowcase from '@/components/features/FeatureShowcase.vue'
+import TemplateSection from '@/components/features/TemplateSection.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
+import ThreeColBenefits from '@/components/features/ThreeColBenefits.vue'
 import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 import IconChartLine from '@/components/icons/IconChartLine.vue'
-import IconChartPieLine from '@/components/icons/IconChartPieLine.vue'
-import IconCheckCircleSolid from '@/components/icons/IconCheckCircleSolid.vue'
+import IconCheckboxTick from '@/components/icons/IconCheckboxTick.vue'
 import IconCircleLines from '@/components/icons/IconCircleLines.vue'
-import IconCursorClick from '@/components/icons/IconCursorClick.vue'
-import IconDocSquare from '@/components/icons/IconDocSquare.vue'
-import IconDollar from '@/components/icons/IconDollar.vue'
 import IconEditSquare from '@/components/icons/IconEditSquare.vue'
 import IconFileFold from '@/components/icons/IconFileFold.vue'
-import IconGlobeLines from '@/components/icons/IconGlobeLines.vue'
-import IconGridRounded from '@/components/icons/IconGridRounded.vue'
-import IconHelpCircle from '@/components/icons/IconHelpCircle.vue'
-import IconHome from '@/components/icons/IconHome.vue'
-import IconIdCard from '@/components/icons/IconIdCard.vue'
-import IconNodesTriangle from '@/components/icons/IconNodesTriangle.vue'
-import IconPalette from '@/components/icons/IconPalette.vue'
-import IconRocket from '@/components/icons/IconRocket.vue'
 import IconShareUp from '@/components/icons/IconShareUp.vue'
-import IconShield from '@/components/icons/IconShield.vue'
-import IconSparkle from '@/components/icons/IconSparkle.vue'
-import IconStarOutline from '@/components/icons/IconStarOutline.vue'
-import IconTableGrid from '@/components/icons/IconTableGrid.vue'
-import IconUserProfile from '@/components/icons/IconUserProfile.vue'
-import IconZap from '@/components/icons/IconZap.vue'
 import { USER_COUNT } from '@/constants/userCount.de'
-import { personalMonthly } from '@/constants/plan.de'
+import { businessMonthly, free, personalMonthly, personalYearly } from '@/constants/plan.de'
 import * as englishPlans from '@/constants/plan'
 
 const lp = useLocalePath()
@@ -451,7 +193,7 @@ const lp = useLocalePath()
 const PAGE_URL = 'https://formester.com/de/quiz-erstellen/'
 const TITLE = 'Quiz erstellen mit KI: kostenlos starten | Formester'
 const DESCRIPTION =
-  'Quiz erstellen mit KI: Thema eingeben, bei Bedarf ein PDF anhängen und Fragen mit Punktevorschlägen erhalten. Kostenlos starten und online teilen.'
+  'Quiz erstellen mit KI, unbegrenzt und kostenlos: Aus einem Prompt, PDF oder Bild wird ein Punkte- oder Ergebnis-Quiz, das Sie per Link oder QR-Code teilen.'
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 const heroTitle = [
@@ -459,242 +201,147 @@ const heroTitle = [
   { text: 'kostenlos und online', highlight: true, color: '#000000' },
 ]
 const heroDescription =
-  'Machen Sie aus einem Prompt oder PDF in 30 Sekunden ein Quiz mit Punkten. Geben Sie einfach ein Thema ein, und der KI-Quiz-Generator erstellt Fragen, Antworten und Punkte für Sie.'
+  'Erstellen Sie Punkte- oder Ergebnis-Quizze mit dem kostenlosen KI-Quiz-Generator von Formester. Geben Sie ein Thema ein, fügen Sie eigene Fragen ein oder laden Sie ein PDF oder Bild hoch. Danach bearbeiten und teilen Sie das Quiz, und die Bewertung läuft automatisch.'
 // The suggestions are prompts the AI receives, so they're written as short briefs.
 const heroSuggestions = [
   {
     label: 'Biologie-Quiz 8. Klasse',
-    text: 'Quiz zur Fotosynthese für die 8. Klasse mit 10 Multiple-Choice-Fragen und Punkten für die richtigen Antworten.',
+    text: 'Quiz zur Fotosynthese für die 8. Klasse mit 10 Multiple-Choice-Fragen und Punktevergabe.',
   },
   {
     label: 'Ergebnis-Quiz',
-    text: 'Ergebnis-Quiz „Welcher Tarif passt zu Ihnen?“ mit 5 Fragen und Abfrage der E-Mail-Adresse.',
+    text: 'Ergebnis-Quiz mit 5 Fragen für Produktempfehlungen und Abfrage der E-Mail-Adresse.',
   },
   {
     label: 'Compliance-Quiz',
-    text: 'Quiz zu Belästigung am Arbeitsplatz mit 10 Fragen, Bestehensgrenze bei 80 % und Zertifikat.',
+    text: 'Quiz zur Arbeitssicherheit mit 10 Multiple-Choice-Fragen und einer Bestehensgrenze von 80 %.',
   },
 ]
 const heroFooterItems = [
-  { text: 'Keine Programmierkenntnisse nötig' },
+  { text: 'Unbegrenzt viele Quizze kostenlos' },
   { text: `Über ${USER_COUNT} aktive Nutzer` },
   { text: 'Keine Kreditkarte nötig' },
 ]
 
 const trustbadgesTitle = [
   {
-    text: `Über ${USER_COUNT} Lehrkräfte, Personalverantwortliche, Marketingfachleute und Trainer vertrauen Formester`,
+    text: `Über ${USER_COUNT} Lehrkräfte, Trainer, HR-Teams und Marketingfachleute vertrauen Formester`,
     highlight: false,
     color: '#475467',
     bold: false,
   },
 ]
 
-const inputRows = [
+const freeTitle = [{ text: 'Was im KI-Quiz-Generator von Formester kostenlos ist', highlight: false }]
+const freeItems = [
   {
-    icon: IconFileFold,
-    name: 'Was die KI liest',
-    meta: 'Eingaben',
-    desc: 'Einen Prompt in eigenen Worten, eine Liste vorhandener Fragen oder ein PDF mit dem Ausgangsmaterial (bis zu 100 MB im Free-Tarif, 1 GB im Personal-Tarif, 50 GB im Business-Tarif). Geben Sie das Thema ein und lassen Sie die KI schreiben, oder laden Sie das Kapitel, die Folien oder den Artikel hoch, zu dem Sie Fragen stellen möchten.',
-    pills: ['Prompt', 'Fragenliste', 'PDF', 'Bis zu 50 GB'],
+    id: 9101,
+    title: 'Unbegrenzte Quizze und Antworten',
+    icon: 'infinity',
+    description:
+      'Erstellen Sie so viele Quizze, wie Sie brauchen, und sammeln Sie im Free-Tarif unbegrenzt viele Einreichungen. Auch die Anzahl der Fragen pro Quiz ist nicht begrenzt.',
   },
   {
-    icon: IconCircleLines,
-    name: 'Was die KI erstellt',
-    meta: 'Fragetypen',
-    desc: 'Mehrfachauswahl, Einfachauswahl, Dropdown und wahr oder falsch (als Einfachauswahl mit den beiden Optionen Wahr und Falsch). Mischen Sie Fragetypen in einem Quiz, gewichten Sie jede Frage anders, vergeben Sie Minuspunkte für falsche Antworten und aktivieren Sie die Antwortprüfung, damit zu jeder falschen Antwort sofort ein Hinweis oder eine Erklärung erscheint.',
-    pills: ['Mehrfachauswahl', 'Einfachauswahl', 'Dropdown', 'Wahr oder falsch', 'Minuspunkte', 'Antwortprüfung'],
+    id: 9102,
+    title: 'KI aus Prompts, PDFs und Bildern',
+    icon: 'scan-text',
+    description:
+      'Erstellen Sie im Free-Tarif bis zu 2 Quizze pro Tag mit KI. Laden Sie PDFs oder Bilder mit bis zu 10 MB im Free-Tarif hoch, in den Tarifen Personal und Business mit bis zu 25 MB.',
   },
   {
-    icon: IconShareUp,
-    name: 'Wo Ihr Quiz erscheint',
-    meta: 'Teilen und Einbetten',
-    desc: 'Öffentlicher Link, QR-Code und Code zum Einbetten sind von Anfang an dabei. Verschicken Sie das Quiz per E-Mail, binden Sie es auf einer Produktseite oder in einem Schulungsportal ein oder drucken Sie den QR-Code auf ein Arbeitsblatt.',
-    pills: ['Link', 'QR-Code', 'Einbettung', 'E-Mail', 'Druck'],
+    id: 9103,
+    title: 'Automatische Bewertung und sofortiges Feedback',
+    icon: 'list-checks',
+    description:
+      'Erstellen Sie Punkte-Quizze, Ergebnis-Quizze oder Mischformen mit gewichteten Punkten, Minuspunkten und sofortigen Erklärungen zu den Antworten. Das alles ist kostenlos.',
   },
   {
-    icon: IconChartLine,
-    name: 'Was Sie zurückbekommen',
-    meta: 'Punkte und Auswertung',
-    desc: 'Punktzahl pro Quiz, Auswertung pro Frage, Bearbeitungszeit, Abschlussrate, Wiederherstellung unvollständiger Einreichungen und Abbrüche pro Frage. Übertragen Sie Ergebnisse an HubSpot, Salesforce, Google Sheets, Slack, Mailchimp, Notion oder eine der über 1.000 Apps, mit denen sich Formester verbindet, oder lösen Sie bei jeder Einreichung einen Webhook aus.',
-    pills: [
-      'Automatische Bewertung',
-      'Bestanden oder nicht',
-      'Weiterleitung je nach Ergebnis',
-      'Unvollständige Einreichungen',
-      'Webhook',
-      'Über 1.000 Integrationen',
-    ],
+    id: 9104,
+    title: 'Teilen, QR-Codes und Auswertungen',
+    icon: 'share-2',
+    description:
+      'Veröffentlichen Sie per öffentlichem Link, QR-Code oder Einbettung auf Ihrer Website. Sehen Sie Gesamtpunktzahlen, die Bearbeitungszeit pro Feld und die Abbrüche pro Seite, und exportieren Sie die Antworten als CSV-Datei.',
+  },
+  {
+    id: 9105,
+    title: 'Integrationen',
+    icon: 'blocks',
+    title_url: lp('/integrations/'),
+    description_markdown: `Verbinden Sie Google Sheets, [Slack](${lp('/integrations/slack/')}), [Notion](${lp('/integrations/notion/')}), Mailchimp, Zapier und Webhooks. HubSpot gibt es ab dem Personal-Tarif, Salesforce und die REST API v2 ab dem Business-Tarif.`,
+  },
+  {
+    id: 9106,
+    title: 'Wofür Sie einen bezahlten Tarif brauchen',
+    icon: 'crown',
+    description_markdown: `Das Entfernen des Formester-Brandings, Countdown-Timer, bedingte Logik und das Branding-Kit gibt es ab dem [Personal-Tarif (${personalMonthly.price} pro Monat oder ${personalYearly.price} pro Monat bei jährlicher Zahlung)](${lp('/pricing/')}). [Unvollständige Einreichungen](${lp('/features/partial-submissions/')}), die Übersetzung in 109 Sprachen und eigene PDF-Zertifikate gibt es ab dem Business-Tarif (${businessMonthly.price} pro Monat).`,
   },
 ]
 
 const buildSteps = [
   {
-    title: 'Inhalte einfügen',
-    desc: 'Geben Sie einen Prompt ein, zum Beispiel „Grundlagen der Algebra für die 9. Klasse, 10 Multiple-Choice-Fragen“, oder laden Sie ein PDF mit dem Kapitel, den Schulungsfolien oder dem Artikel hoch. Formester liest es und zieht die Fakten heraus, die sich abzufragen lohnen.',
+    title: 'Prompt eingeben oder Datei hochladen',
+    desc: 'Beschreiben Sie Ihr Thema und die Anzahl der Fragen, fügen Sie eine Liste vorhandener Fragen ein oder laden Sie ein PDF oder Bild Ihres Kapitels, Ihrer Folien oder Schulungsunterlagen hoch. Die KI des Quiz-Generators entwirft daraus Fragen, Antwortoptionen und einen Lösungsschlüssel.',
   },
   {
-    title: 'Form wählen',
-    desc: 'Legen Sie fest, wie viele Fragen Sie möchten und in welchem Format (Mehrfachauswahl, Einfachauswahl, Dropdown, mit Bild oder Video). Punkte-Quiz oder Ergebnis-Quiz, mit oder ohne Zeitlimit, mit oder ohne Antwortprüfung.',
+    title: 'Prüfen, bearbeiten und Punkte festlegen',
+    desc: 'Öffnen Sie den Entwurf im Quiz-Editor und prüfen Sie jede Frage, bevor Sie veröffentlichen. Formulieren Sie Fragen um, passen Sie die Punkte an, aktivieren Sie Minuspunkte oder sofortiges Feedback zu den Antworten, oder ergänzen Sie Lückentext- und Kurzantwortfelder.',
   },
   {
-    title: 'Prüfen und bearbeiten',
-    desc: 'Der Entwurf landet im Quiz-Editor. Formulieren Sie um, ersetzen Sie eine richtige Antwort, ergänzen Sie eine Frage, die der KI entgangen ist, ändern Sie die Punkte und legen Sie eine Bestehensgrenze fest. Nichts geht online, bevor Sie es sagen.',
-  },
-  {
-    title: 'Teilen und auswerten',
-    desc: 'Veröffentlichen Sie einen öffentlichen Link, erstellen Sie einen QR-Code oder betten Sie das Quiz auf Ihrer Website ein. Jede Einreichung landet im Dashboard, mit Punktzahl, Bearbeitungszeit, Abschlussrate und Wiederherstellung unvollständiger Einreichungen. Übertragen Sie Ergebnisse an HubSpot, Salesforce, Google Sheets, Slack oder eine der über 1.000 Apps, mit denen sich Formester verbindet.',
+    title: 'Teilen und Ergebnisse auswerten',
+    desc: 'Veröffentlichen Sie einen öffentlichen Link, laden Sie einen QR-Code herunter oder betten Sie das Quiz auf Ihrer Website ein. Jede Antwort erscheint in Ihrem Dashboard, mit Gesamtpunktzahl, Bearbeitungszeit pro Feld, Abschlussrate und Abbrüchen pro Seite.',
   },
 ]
 
-const whyCards = [
+const inputRows = [
   {
-    icon: IconSparkle,
-    color: 'purple',
-    title: 'Quizze schneller erstellen',
-    desc: 'Erstellen Sie mit KI unterhaltsame, interaktive Quizze, die Ihre Nutzer bei der Stange halten, ob zum Lernen oder zur Unterhaltung.',
+    icon: IconFileFold,
+    name: 'Was Formester liest',
+    meta: 'Eingaben',
+    desc: [
+      'Starten Sie mit einem Prompt in eigenen Worten, einer eingefügten Fragenliste, einem PDF oder einem Bild (PNG, JPG, GIF oder WebP). In der öffentlichen Vorschau können Sie bis zu 10 Dateien mit je 10 MB anhängen. In Ihrem Konto sind KI-Uploads bis 10 MB im Free-Tarif und bis 25 MB in den Tarifen Personal und Business möglich.',
+    ],
+    pills: ['Prompt', 'Fragenliste', 'PDF', 'Bilder', '10 MB kostenlos / 25 MB bezahlt'],
   },
   {
-    icon: IconNodesTriangle,
-    color: 'orange',
-    title: 'Schnell eingerichtet',
-    desc: 'Mit unserem KI-Generator für Ergebnis-Quizze erstellen Sie schnell ein Quiz, auch ohne Vorkenntnisse.',
+    icon: IconCircleLines,
+    name: 'Fragetypen und Bewertung',
+    meta: 'Punkte, Ergebnis und Mischform',
+    desc: [
+      'Die KI entwirft vier automatisch bewertete Fragetypen: Mehrfachauswahl, Einfachauswahl (auch wahr oder falsch), Dropdown und Bildauswahl. Sie brauchen Lückentexte oder offene Fragen? Fügen Sie Kurzantwort- und Absatzfelder direkt im Editor hinzu. Gewichtete Punkte, Minuspunkte, Weiterleitung je nach Ergebnis und sofortige Erklärungen zu den Antworten gibt es im Free-Tarif.',
+    ],
+    pills: ['Mehrfachauswahl', 'Einfachauswahl', 'Dropdown', 'Bildauswahl', 'Lückentext', 'Minuspunkte'],
   },
   {
-    icon: IconChartPieLine,
-    color: 'blue',
-    title: 'Punkte nach Ihren Regeln',
-    desc: 'Punkte-Quizze mit Bestehensgrenze, Ergebnis-Quizze, die je nach Antworten zu einem Ergebnis führen, oder beides in einem. Gewichtete Punkte pro Frage, Minuspunkte für falsche Antworten, Zeitlimits und eine Antwortprüfung, die bei einer falschen Antwort sofort einen Hinweis oder eine Erklärung zeigt. Alles schon eingebaut.',
+    icon: IconShareUp,
+    name: 'Wo Ihr Quiz erscheint',
+    meta: 'Teilen und Einbetten',
+    desc: [
+      'Zu jedem Quiz gehören ein öffentlicher Link, ein QR-Code zum Herunterladen und ein Code zum Einbetten in Ihre Website, Ihren Blog oder Ihr Lernportal. Teilnehmende können das Quiz am Desktop, Tablet oder Smartphone ausfüllen, ohne eine App zu installieren.',
+    ],
+    pills: ['Öffentlicher Link', 'QR-Code', 'Einbettung in die Website', 'Mobilfreundlich'],
   },
   {
-    icon: IconIdCard,
-    color: 'pink',
-    title: 'Vollständig anpassbare Ergebnisse',
-    desc: 'Richten Sie die Ergebnisse nach den Antworten Ihrer Nutzer aus. So ist jedes Quiz einzigartig und relevant.',
-  },
-  {
-    icon: IconCheckCircleSolid,
-    color: 'violet',
-    size: 24,
-    title: 'Jede Frage vor dem Teilen bearbeiten',
-    desc: 'Die KI schreibt den ersten Entwurf, nicht die endgültige Fassung. Ändern Sie die Reihenfolge, formulieren Sie Antwortoptionen um, ändern Sie die richtige Antwort oder löschen Sie Fragen, die nicht passen. Ihr Quiz, Ihre Worte.',
-  },
-  {
-    icon: IconRocket,
-    color: 'magenta',
-    title: 'Sofortige Ergebnisse und Feedback',
-    desc: 'Teilnehmende erhalten ihr Ergebnis sofort. Direkt nach dem Quiz sehen sie ihre Punktzahl oder ihr Ergebnis.',
-  },
-  {
-    icon: IconGridRounded,
-    color: 'green',
-    title: 'Per Link, QR-Code oder Einbettung teilen',
-    desc: 'Zu jedem Quiz gibt es einen öffentlichen Link und einen QR-Code, und mit einem zweizeiligen Code betten Sie es auf jeder Website ein. Teilen Sie es per E-Mail, in einem Schulungsmodul, in Slack oder auf einer Produktseite. Die Antworten landen immer im selben Dashboard.',
-  },
-  {
-    icon: IconCursorClick,
-    color: 'rose',
-    title: 'Für viele Einsatzzwecke',
-    desc: 'Nutzen Sie Quizze für Unterricht, Kundenfeedback oder Schulungen im Team. So sind Ihre Quizze in vielen Bereichen wertvoll.',
-  },
-]
-
-const personasTitle = [
-  { text: 'Wer Quizze', highlight: false },
-  { text: 'mit KI erstellt', highlight: true },
-]
-const personas = [
-  {
-    tag: 'Lehrkräfte',
-    tagColor: 'violet',
-    title: '',
-    body: 'Laden Sie ein Kapitel als PDF hoch oder fügen Sie Ihre Stundenplanung ein, und Formester entwirft ein bewertetes Quiz zu dem, was Sie wirklich unterrichtet haben. Lassen Sie es automatisch auswerten, aktivieren Sie die Antwortprüfung mit einem Hinweis oder einer Erklärung zu jeder falschen Antwort und sehen Sie im Dashboard schon in Woche vier, wer den Anschluss verliert, nicht erst in Woche vierzehn.',
-  },
-  {
-    tag: 'Marketing',
-    tagColor: 'blue',
-    title: '',
-    body: 'Lead-Magnet-Quizze, die Besuchern Punkte geben, sie zu einer Ergebnisseite mit ihrem Ergebnis leiten und den qualifizierten Lead über die Integrationen von Formester an HubSpot, Salesforce oder Mailchimp übergeben. Wenden Sie Ihr Branding-Kit an, testen Sie verschiedene Texte für die Ergebnisseite im A/B-Test und sehen Sie in der Analyse die Abbrüche pro Frage.',
-  },
-  {
-    tag: 'HR-Teams',
-    tagColor: 'green',
-    title: '',
-    body: 'Wissenschecks beim Onboarding, jährliche Compliance-Auffrischungen und Tests zum Verständnis von Richtlinien, die belegen, dass Ihre Unterlagen gelesen wurden. Formester erfasst Versuche, Bearbeitungszeit und bestandene Punktzahlen pro neuer Person. Bedingte Logik führt Mitarbeitende nach einer falschen Antwort zurück zum passenden Dokument, bevor sie das Quiz wiederholen.',
-  },
-  {
-    tag: 'Coaches und Trainer',
-    tagColor: 'amber',
-    title: '',
-    body: 'Diagnose vor dem Gespräch, Aufnahme-Quizze im Stil eines Persönlichkeitstests und Fortschritts-Checks. Die Ergebnislogik leitet jeden Kunden zu einer eigenen Ergebnisseite mit eigenem Bild, Text und nächstem Schritt. Die Antworten werden mit Ihrem CRM synchronisiert, sodass Sie vor jeder Sitzung wissen, was geantwortet wurde.',
-  },
-  {
-    tag: 'Kursanbieter',
-    tagColor: 'rose',
-    title: '',
-    body: 'Erstellen Sie ein Einstufungsquiz aus einem Prompt mit dem Kursthema, einen Wissenstest aus jedem Kapitel-PDF und ein Abschlussquiz aus dem gesamten Lehrplan. Kombinieren Sie Punkte- und Ergebnislogik, damit dasselbe Quiz Wissen bewertet und Lernende je nach ihren Fehlern zum nächsten Modul leitet.',
-  },
-]
-
-const templates = [
-  { icon: IconTableGrid, name: 'Alle Quiz-Vorlagen (über 50)', path: '/templates/categories/quizzes/' },
-  {
-    icon: IconUserProfile,
-    name: 'Quiz zur Mitarbeiterschulung',
-    path: '/templates/employee-training-quiz-assessing-key-skills-46228/',
-  },
-  {
-    icon: IconHelpCircle,
-    name: 'Allgemeinwissen (Multiple Choice)',
-    path: '/templates/general-knowledge-mcq-quiz-27608/',
-  },
-  { icon: IconHome, name: 'Lead-Magnet-Quiz für Immobilien', path: '/templates/real-estate-lead-magnet-quiz-46232/' },
-  { icon: IconDollar, name: 'Quiz zur finanziellen Gesundheit', path: '/templates/financial-wellness-quiz-46204/' },
-  { icon: IconPalette, name: 'Quiz zum Führungsstil', path: '/templates/leadership-style-quiz/' },
-  { icon: IconStarOutline, name: 'Wortschatz-Quiz', path: '/templates/vocabulary-quiz-27609/' },
-  { icon: IconDocSquare, name: 'Quiz zur Berufsempfehlung', path: '/templates/job-recommendation-quiz-46211/' },
-]
-
-const comparisonRows = [
-  {
-    label: 'Zeit bis zur ersten Frage',
-    ai: 'Unter 20 Sekunden aus einem Prompt oder PDF',
-    manual: '15 bis 45 Minuten, um 10 Fragen von Grund auf zu schreiben',
-  },
-  {
-    label: 'Fragen schreiben',
-    ai: 'Die KI entwirft, Sie bearbeiten',
-    manual: 'Sie schreiben jedes Wort',
-  },
-  {
-    label: 'Bewertungslogik',
-    ai: 'Automatische Auswertung, Bestehensgrenze, Weiterleitung je nach Ergebnis, gewichtete Punkte, Zeitlimits',
-    manual: 'Automatische Auswertung, meist mit Vorlagen',
-  },
-  {
-    label: 'Aus einem PDF generieren',
-    ai: 'Ja. Laden Sie das Kapitel oder die Folien hoch.',
-    manual: 'Nein. Sie lesen die Quelle und tippen dann.',
-  },
-  {
-    label: 'Bearbeiten',
-    ai: 'Jede Frage lässt sich vor dem Veröffentlichen bearbeiten',
-    manual: 'Jede Frage lässt sich bearbeiten',
-  },
-  {
-    label: 'Antwortprüfung (sofortiges Feedback, Hinweise)',
-    ai: 'Eingebaut',
-    manual: 'Meist eine eigene Einstellung',
-  },
-  {
-    label: 'Gut geeignet für',
-    ai: 'Erste Entwürfe, Wissenschecks zu umfangreichem Material, Schulungen in großem Umfang',
-    manual: 'Kleine eigene Quizze, bei denen jedes Wort zählt',
-  },
-  {
-    label: 'Ehrlich gesagt: die Schwäche',
-    ai: '5 bis 10 % der generierten Fragen müssen umformuliert werden',
-    manual: 'Langsam bei viel Ausgangsmaterial',
+    icon: IconChartLine,
+    name: 'Auswertung, Datenschutz und Integrationen',
+    meta: 'Berichte und Workflows',
+    desc: [
+      'Verfolgen Sie Quiz-Punktzahlen, die Bearbeitungszeit pro Feld, die Abschlussrate und die Abbrüche pro Seite in einem Dashboard. Verbinden Sie Google Sheets, Slack, Mailchimp, Notion, Zapier und Webhooks über die ',
+      { text: 'Integrationen von Formester', path: '/integrations/' },
+      ', dazu HubSpot im Personal-Tarif sowie Salesforce, ',
+      { text: 'unvollständige Einreichungen', path: '/features/partial-submissions/' },
+      ', eigene PDF-Zertifikate und die REST API v2 im Business-Tarif. Ihre Quizinhalte werden nicht zum Training von KI-Modellen verwendet. Alle Einzelheiten finden Sie in unserer ',
+      { text: 'Sicherheitsübersicht (Englisch)', path: '/security/' },
+      ' und im ',
+      { text: 'Auftragsverarbeitungsvertrag (Englisch)', path: '/dpa/' },
+      '.',
+    ],
+    pills: [
+      'Automatische Bewertung',
+      'Weiterleitung je nach Ergebnis',
+      'Abbrüche pro Seite',
+      'Webhooks und MCP',
+      'Gehostet bei AWS',
+    ],
   },
 ]
 
@@ -706,37 +353,117 @@ const strapiImage = (file, alt, width, height) => ({
   image: { url: `${S3}${file}`, width, height },
 })
 
-const extrasTitle = [
-  { text: 'Was Lehrkräfte, Trainer und Marketing-Teams an unseren Quizzen schätzen', highlight: false },
-]
+const extrasTitle = [{ text: 'Quizze teilen, übersetzen und offline nutzen', highlight: false }]
 const extras = [
   {
     id: 1,
-    title: 'Einreichungen begrenzen',
-    description_markdown: `Legen Sie eine Höchstzahl an Einreichungen, ein Enddatum oder eine Bestehensgrenze fest, nach deren Erreichen das Quiz ausgeblendet wird. Das hilft bei Tests mit Zeitvorgabe, bei Aktionen für die ersten 100 Teilnehmenden und bei Schulungen, die an einem bestimmten Tag enden müssen. Mehr zum [Formular-Limit](${lp('/features/form-limiter/')}).`,
-    cardImage: strapiImage('Component_937_1232837894.png', 'Screenshot des Formular-Limits in Formester', 1364, 1042),
+    title: 'Antworten begrenzen und Termine festlegen',
+    description_markdown: `Legen Sie ein Startdatum, ein Enddatum oder eine Höchstzahl an Einreichungen fest, damit Ihr Quiz pünktlich schließt. Das hilft bei festen Zeitfenstern im Unterricht, bei Lead-Aktionen für die ersten 100 und bei Schulungsgruppen. Countdown-Timer gibt es ab dem Personal-Tarif. [Mehr zum Formular-Limit →](${lp('/features/form-limiter/')})`,
+    cardImage: strapiImage('Component_937_1232837894.png', 'Das Formular-Limit in Formester', 1364, 1042),
   },
   {
     id: 2,
     title: 'QR-Code für jedes Quiz',
-    description_markdown: `Zu jedem veröffentlichten Quiz gehört ein QR-Code. Drucken Sie ihn auf ein Arbeitsblatt, zeigen Sie ihn auf einer Folie oder setzen Sie ihn in die Fußzeile einer E-Mail. Der QR-Code führt zum selben Quiz wie der Link. Mehr zum [QR-Code-Generator](${lp('/features/qr-code-generator/')}).`,
-    cardImage: strapiImage('Component_936_fbb00ec273.png', 'Screenshot des QR-Code-Generators in Formester', 682, 522),
+    description_markdown: `Zu jedem veröffentlichten Quiz gehört ein QR-Code zum Herunterladen. Drucken Sie ihn auf ein Arbeitsblatt, zeigen Sie ihn auf einer Präsentationsfolie oder setzen Sie ihn in die Fußzeile einer E-Mail, damit Teilnehmende ihn scannen und auf dem Smartphone starten. [Mehr zum QR-Code-Generator →](${lp('/features/qr-code-generator/')})`,
+    cardImage: strapiImage('Component_936_fbb00ec273.png', 'Der QR-Code-Generator in Formester', 682, 522),
   },
   {
     id: 3,
-    title: 'Quiz automatisch übersetzen',
-    description_markdown: `Erstellen Sie ein Quiz in einer Sprache und veröffentlichen Sie es per KI-Übersetzung in weiteren Sprachen, ohne die Logik neu zu schreiben. Punkte, Ergebnisse und Auswertung werden über alle Sprachen zusammengeführt. So werten Sie ein Quiz aus und nicht viele. Mehr zu [mehrsprachigen Übersetzungen](${lp('/features/multi-language-form-translations/')}).`,
-    cardImage: strapiImage('Component_926_2_91ff6d31b7.svg', 'Screenshot der Übersetzungen in Formester', 682, 522),
+    title: 'Quizze in 109 Sprachen übersetzen',
+    description_markdown: `Erstellen Sie ein Quiz in einer Sprache und veröffentlichen Sie im Business-Tarif übersetzte Versionen in 109 unterstützten Sprachen (beworben werden über 80), ohne die Bewertung neu aufzubauen. Punkte, Ergebnisse und Auswertungen aller Sprachen laufen in einem Dashboard zusammen. [Mehr zu mehrsprachigen Übersetzungen →](${lp('/features/multi-language-form-translations/')})`,
+    cardImage: strapiImage(
+      'Component_926_2_91ff6d31b7.svg',
+      'Screenshot der mehrsprachigen Übersetzungen in Formester',
+      682,
+      522,
+    ),
   },
   {
     id: 4,
-    title: 'Quizze auch ohne Internet ausfüllen',
-    description_markdown: `Installieren Sie die Formester-App auf Laptop, Tablet oder Smartphone, und das Quiz funktioniert ohne Verbindung. Antworten werden auf dem Gerät gespeichert. Sobald es wieder online ist, wird jede Einreichung automatisch mit dem Dashboard synchronisiert. Das hilft bei Feldarbeit, Veranstaltungen vor Ort und in Schulungsräumen mit schlechtem WLAN. Mehr zu [Offline-Formularen](${lp('/features/offline-forms/')}).`,
+    title: 'Offline-Quizze für Lehrkräfte und Klassenzimmer',
+    description_markdown: `Nutzen Sie Formester als kostenlosen Offline-Quiz-Generator für Lehrkräfte, für die Feldarbeit oder für Schulungsräume mit unzuverlässigem WLAN. Antworten werden lokal auf dem Gerät gespeichert und automatisch mit Ihrem Dashboard synchronisiert, sobald die Verbindung wieder steht. [Mehr zu Offline-Formularen →](${lp('/features/offline-forms/')})`,
     cardImage: strapiImage('step3_de74c10630.svg', 'Illustration von Offline-Quizzen', 311, 250),
   },
 ]
 
-const testimonialsHeading = [{ text: 'Das sagen unsere Kunden über Formester', highlight: false }]
+const personasTitle = [
+  { text: 'Wer den ', highlight: false, color: '#475467' },
+  { text: 'KI-Quiz-Generator', highlight: true, color: '#475467' },
+  { text: ' von Formester nutzt', highlight: false, color: '#475467' },
+]
+const personas = [
+  {
+    id: 729,
+    tag: 'Lehrkräfte',
+    tagColor: 'violet',
+    title: 'Quizze für Unterricht und offline, aus Ihren Unterrichtsnotizen',
+    body: 'Laden Sie ein Kapitel als PDF hoch oder fügen Sie eine Unterrichtsgliederung ein, um ein bewertetes Quiz zu Ihrem Unterrichtsstoff zu entwerfen. Nutzen Sie Formester als kostenlosen Offline-Quiz-Generator für Lehrkräfte, wenn das WLAN im Klassenzimmer ausfällt, und aktivieren Sie sofortige Erklärungen, damit Lernende sehen, warum eine Antwort richtig ist.',
+  },
+  {
+    id: 727,
+    tag: 'Marketing',
+    tagColor: 'blue',
+    title: 'Quizze zur Lead-Erfassung und Produktempfehlung',
+    body: 'Erstellen Sie Ergebnis-Quizze, die Besucher zu passenden Empfehlungen führen und Leads erfassen, mit unbegrenzt vielen kostenlosen Antworten. Nutzen Sie Ihr Branding-Kit, übertragen Sie Leads ab dem Personal-Tarif an HubSpot oder im Business-Tarif an Salesforce und sehen Sie in der Auswertung die Abbrüche pro Seite.',
+  },
+  {
+    id: 728,
+    tag: 'HR-Teams',
+    tagColor: 'green',
+    title: 'Onboarding und Compliance-Checks zu Richtlinien',
+    body: 'Machen Sie aus Mitarbeiterhandbüchern und Sicherheits-PDFs bewertete Wissenschecks. Verfolgen Sie Abschlussraten, Bearbeitungszeit pro Feld und die erreichten Punkte pro Neueinstellung. Ab dem Personal-Tarif leiten Sie Mitarbeitende mit bedingter Logik zum Lernmaterial, wenn sie eine Frage falsch beantworten.',
+  },
+  {
+    id: 730,
+    tag: 'Coaches und Trainer',
+    tagColor: 'amber',
+    title: 'Einschätzungen vor dem Termin und Check-ins in Schulungen',
+    body: 'Führen Sie vor einem Workshop oder Coaching-Termin kurze Einschätzungen durch. Die Ergebnislogik ordnet Antworten eigenen Ergebnisseiten mit nächsten Schritten zu, und Integrationen übertragen die Antworten vor Beginn der Sitzung in Ihr CRM oder Ihre Tabelle.',
+  },
+  {
+    id: 731,
+    tag: 'Lernende und Kursanbieter',
+    tagColor: 'rose',
+    title: 'Übungstests und Modulprüfungen',
+    body: 'Machen Sie aus Vorlesungsfolien, Lernzetteln oder Lehrplänen als PDF Übungsquizze mit Mehrfachauswahl-, Dropdown- und Lückentextfragen. Kombinieren Sie Punkte- und Ergebnislogik in einem Quiz, um Wissen zu bewerten und Lernende zum nächsten Modul zu führen.',
+  },
+]
+
+const templatesTitle = [{ text: 'Kostenlose Quiz-Vorlagen', highlight: false }]
+const templatesButton = { link: lp('/templates/categories/quizzes/'), text: 'Weitere Vorlagen' }
+const templateCategories = [
+  {
+    id: 'education',
+    label: 'Bildung & Unterricht',
+    slugs: ['general-knowledge-mcq-quiz-27608', 'vocabulary-quiz-27609', 'parts-of-speech-quiz-46205'],
+  },
+  {
+    id: 'marketing',
+    label: 'Marketing & Leadgenerierung',
+    slugs: ['product-recommendation-quiz', 'real-estate-lead-magnet-quiz-46232', 'b2b-product-finder-46217'],
+  },
+  {
+    id: 'training-hr',
+    label: 'Schulung & HR',
+    slugs: ['employee-training-quiz-assessing-key-skills-46228', 'leadership-style-quiz', 'company-value-quiz-2785'],
+  },
+  {
+    id: 'trivia',
+    label: 'Allgemeinwissen & Spaß',
+    slugs: ['funny-trivia-quiz-14818', 'word-quiz-27612', 'earth-day-knowledge-quiz-46184'],
+  },
+  {
+    id: 'industry',
+    label: 'Finanzen & Branchen',
+    slugs: [
+      'financial-wellness-quiz-46204',
+      'real-estate-practice-quiz-46195',
+      'sales-qualified-lead-score-calculator-46230',
+    ],
+  },
+]
+
+const testimonialsHeading = [{ text: 'Das sagen unsere Kunden', highlight: false }]
 // Translated from the English reviews on pages/ai-quiz-maker.vue (same wording as the other German
 // pages); the section says so. Job titles stay as each person wrote them.
 const testimonials = [
@@ -784,108 +511,76 @@ const testimonials = [
   },
 ]
 
-const cta = {
-  title: [{ text: 'Erstellen Sie Ihr erstes Quiz. Kostenlos, ohne Kreditkarte.' }],
-  description: 'Oder probieren Sie zuerst den Generator oben aus, ganz ohne Registrierung.',
-  // Without a link the button opens the German sign-up.
-  buttons: [{ text: 'Jetzt kostenlos generieren' }],
-}
+const faqTitle = [{ text: 'Häufige Fragen zu unserem KI-Quiz-Generator', highlight: false }]
+// FaqSection shows plain text, so the answers carry no links.
+const faqList = [
+  {
+    header:
+      'Welcher KI-Quiz-Generator eignet sich am besten für teilbare Formulare, den Unterricht und die Lead-Erfassung?',
+    body: 'Formester ist für Teams und Lehrkräfte gemacht, die einen kostenlosen KI-Quiz-Generator suchen, der mehr kann als Lernkarten. Sie generieren ein Quiz aus einem Prompt, PDF oder Bild, passen die automatische Bewertung oder die Weiterleitung je nach Ergebnis an, betten das Quiz auf jeder Website ein und sammeln im Free-Tarif unbegrenzt viele Antworten.',
+  },
+  {
+    header: 'Was kann Formester, was ein Quiz von ChatGPT nicht kann?',
+    body: 'ChatGPT schreibt Fragen als reinen Text, den Sie noch in ein anderes Tool kopieren müssen, um ihn zu bewerten und zu teilen. Formester macht aus Ihrem Prompt oder PDF direkt ein fertiges Quiz zum Teilen, mit automatischer Bewertung, sofortigem Feedback zu den Antworten, QR-Codes, Einbettung in Websites und einem Dashboard für die Antworten.',
+  },
+  {
+    header: 'Ist der KI-Quiz-Generator von Formester kostenlos, und wo liegen die Grenzen?',
+    body: `Ja. Der Free-Tarif (${free.price} pro Monat) enthält unbegrenzte Quizze, unbegrenzte Antworten, 2 KI-Quiz-Generierungen pro Tag, KI-Uploads von PDFs oder Bildern bis 10 MB, automatische Bewertung, Ergebnis-Quizze, öffentliche Links, QR-Codes, Einbettungen und CSV-Exporte. Personal (${personalMonthly.price} pro Monat oder ${personalYearly.price} pro Monat bei jährlicher Zahlung) entfernt das Formester-Branding und bringt Countdown-Timer, bedingte Logik, das Branding-Kit und HubSpot. Business (${businessMonthly.price} pro Monat) ergänzt unvollständige Einreichungen, die Übersetzung in 109 Sprachen, Salesforce, eigene PDF-Zertifikate und die REST API v2. Alle Preise in US-Dollar.`,
+  },
+  {
+    header: 'Welche Dateien und Fragetypen unterstützt der KI-Fragengenerator?',
+    body: 'Sie können ein Thema als Prompt eingeben, vorhandene Fragen einfügen oder PDFs und Bilder (PNG, JPG, GIF oder WebP) hochladen, bis 10 MB im Free-Tarif oder 25 MB in den Tarifen Personal und Business. Die KI erstellt vier automatisch bewertete Fragetypen: Mehrfachauswahl, Einfachauswahl (auch wahr oder falsch), Dropdown und Bildauswahl. Lückentext-, Kurzantwort- und offene Fragen fügen Sie zusätzlich im Editor hinzu.',
+  },
+  {
+    header: 'Kann ich die Fragen, Punkte und Erklärungen der KI vor dem Teilen bearbeiten?',
+    body: 'Ja. Jeder Entwurf öffnet sich im Quiz-Editor von Formester. Dort ändern Sie Formulierungen, tauschen richtige Antworten, fügen Fragen hinzu oder entfernen sie, legen gewichtete Punkte oder Minuspunkte fest und aktivieren sofortige Hinweise oder Erklärungen, bevor Sie veröffentlichen.',
+  },
+  {
+    header: 'Was ist der Unterschied zwischen einem Punkte-Quiz und einem Ergebnis-Quiz?',
+    body: 'Ein Punkte-Quiz vergibt Punkte für Antworten und berechnet eine Gesamtpunktzahl oder ein Ergebnis wie bestanden oder nicht bestanden. Das passt zu Tests im Unterricht und Schulungen für Mitarbeitende. Ein Ergebnis-Quiz ordnet Antworten persönlichen Ergebnisseiten zu. Das passt zu Produktempfehlungen und Quizzen zur Lead-Erfassung. In Formester können Sie beides im selben Quiz kombinieren.',
+  },
+  {
+    header: 'Können Teilnehmende Quizze auf dem Smartphone oder offline ausfüllen?',
+    body: 'Ja. Jedes Quiz passt sich automatisch an Smartphones, Tablets und Desktops an. Der Offline-Modus speichert Antworten lokal auf dem Gerät, wenn das WLAN ausfällt, und synchronisiert sie mit Ihrem Dashboard, sobald die Verbindung wieder steht.',
+  },
+  {
+    header: 'Werden meine Quizinhalte zum Training von KI-Modellen verwendet, und wie sind die Daten geschützt?',
+    body: 'Nein. Formester verwendet Ihre hochgeladenen PDFs, Prompts und Quizantworten nicht zum Training von KI-Modellen. Die Daten liegen bei Amazon Web Services (AWS) und sind bei der Übertragung und bei der Speicherung verschlüsselt. Automatische, verschlüsselte Datenbank-Backups werden 14 Tage aufbewahrt, und auf Anfrage werden alle Daten vollständig gelöscht.',
+  },
+]
 
 const moreTools = [
   {
     icon: IconEditSquare,
     name: 'KI-Formular-Generator',
-    desc: 'Generieren Sie jedes Formular aus einem Prompt, einem PDF oder einer Fragenliste.',
-    path: '/ai-form-generator/#ai-form-builder',
+    desc: 'Generieren Sie jedes Formular aus einem Prompt, PDF, Bild oder einer eingefügten Fragenliste.',
+    path: '/ai-form-generator/',
+  },
+  {
+    icon: IconCheckboxTick,
+    name: 'Online-Test-Generator',
+    desc: 'Erstellen Sie längere bewertete Prüfungen mit Timer, Bestehensgrenze und klaren Abschnitten.',
+    path: '/test-creator/',
+  },
+  {
+    icon: IconCircleLines,
+    name: 'Quiz-Funktionen (Englisch)',
+    desc: 'Automatische Bewertung, Weiterleitung je nach Ergebnis, Minuspunkte und sofortiges Feedback im Überblick.',
+    path: '/features/quiz-maker-features/',
   },
   {
     icon: IconChartLine,
     name: 'KI-Umfragegenerator',
-    desc: 'NPS, CSAT oder Mitarbeiterengagement, aus einer Beschreibung in einer Zeile.',
+    desc: 'Erstellen Sie NPS-, CSAT- und Feedback-Umfragen aus einer kurzen Beschreibung.',
     path: '/ai-survey-generator/',
-  },
-  {
-    icon: IconGlobeLines,
-    name: 'Mehrsprachige Formulare mit KI',
-    desc: 'Einmal schreiben, automatisch in über 180 Sprachen veröffentlichen.',
-    path: '/ai-powered-multilingual-forms/',
-  },
-  {
-    icon: IconZap,
-    name: 'Workflow-Automatisierung',
-    desc: 'Logik, Weiterleitung und Benachrichtigungen aus Formularantworten auslösen.',
-    path: '/features/workflows/',
   },
 ]
 
-const faqTitle = [{ text: 'Häufig gestellte Fragen', highlight: false }]
-// FaqSection shows plain text, so the answers carry no links.
-const faqList = [
-  {
-    header: 'Kann ich mit Formester kostenlos ein Quiz erstellen?',
-    body: `Ja. Quizze mit KI generieren und bearbeiten Sie in allen Tarifen, auch im Free-Tarif für 0 $ pro Monat. Der Free-Tarif enthält unbegrenzte Formulare, unbegrenzte Antworten, alle Feldtypen, die automatische Punktevergabe für Quizze, die Abbruchanalyse und Zahlungen. Auf Quizzen im Free-Tarif erscheint das Formester-Branding (ab dem Personal-Tarif für ${personalMonthly.price} pro Monat entfernbar). API-Zugriff gibt es ab dem Business-Tarif. Alle Einzelheiten stehen auf der Preisseite. Alle Preise in US-Dollar.`,
-  },
-  {
-    header: 'Was ist ein Ergebnis-Quiz?',
-    body: 'Ein Ergebnis-Quiz zeigt je nach Antworten ein persönliches Ergebnis. Teilnehmende bekommen passende Empfehlungen oder Erkenntnisse statt nur einer Punktzahl.',
-  },
-  {
-    header: 'Was ist ein Punkte-Quiz?',
-    body: 'Ein Punkte-Quiz vergibt Punkte für die Antworten und zeigt am Ende eine Gesamtpunktzahl. Es eignet sich für Tests, Prüfungen und Wissenschecks.',
-  },
-  {
-    header: 'Wie erstellt Formester Quizfragen aus meinen Inhalten?',
-    body: 'Geben Sie einen Prompt mit dem Thema ein („Grundlagen der Algebra für die 9. Klasse, 10 Fragen“) oder laden Sie ein PDF mit dem Kapitel, den Folien oder dem Artikel hoch. Formester liest die Quelle, zieht die Fakten heraus, die sich abzufragen lohnen, und entwirft Fragen mit Antwortoptionen, der richtigen Antwort und optionalen Erklärungen. Danach prüfen, bearbeiten und veröffentlichen Sie. Ohne Ihre Freigabe geht nichts online.',
-  },
-  {
-    header: 'Kann ich Ergebnisse und Punkte anpassen?',
-    body: 'Ja. Sie legen Bewertungsregeln fest, ändern Punkte und passen die Ergebnisse je nach Antworten an Ihr Ziel an.',
-  },
-  {
-    header: 'Kann ich jede Frage der KI bearbeiten?',
-    body: 'Ja. Jede Frage landet im Editor, mit der Textstelle aus der Quelle daneben. Formulieren Sie um, ersetzen Sie die richtige Antwort, fügen Sie weitere Antwortoptionen hinzu, löschen Sie die Frage oder ergänzen Sie eine, die der KI entgangen ist. Fragen, Antworten, Punkte, Design und Logik ändern Sie jederzeit, vor und nach dem Veröffentlichen. Die Prüfung ist der Standardschritt, Sie müssen nicht danach suchen.',
-  },
-  {
-    header: 'Welche Arten von Quizzen kann ich erstellen?',
-    body: 'Sie können Punkte-Quizze, Ergebnis-Quizze, Persönlichkeitstests, Wissenstests und Feedback-Quizze für jeden Zweck erstellen.',
-  },
-  {
-    header: 'Wie teile ich mein Quiz oder binde es ein?',
-    body: 'Zu jedem Quiz gibt es drei Möglichkeiten: einen öffentlichen Link, den Sie überall verschicken können, einen QR-Code für Arbeitsblätter oder Termine vor Ort und einen Code, mit dem Sie das Quiz in jede Webseite einbetten. Die Antworten landen im selben Dashboard, egal über welchen Weg sie kommen.',
-  },
-  {
-    header: 'Funktionieren die Quizze auf dem Smartphone?',
-    body: 'Ja. Alle Quizze passen sich automatisch an und lassen sich auf Smartphone, Tablet und Desktop ausfüllen. Der Offline-Modus erfasst Antworten auch bei schlechtem WLAN und synchronisiert sie, sobald das Gerät wieder online ist.',
-  },
-  {
-    header: 'Was kann ich dem KI-Quiz-Generator geben?',
-    body: 'Einen kurzen Prompt, eine Liste vorhandener Fragen oder ein PDF mit dem Ausgangsmaterial. Geben Sie das Thema ein und lassen Sie die KI die Fragen schreiben, fügen Sie Ihre eigene Liste ein und lassen Sie sie formatieren und mit Punkten versehen, oder laden Sie das Dokument hoch, aus dem das Quiz entstehen soll.',
-  },
-  {
-    header: 'Welche Fragetypen erstellt die KI?',
-    body: 'Mehrfachauswahl, Einfachauswahl, Dropdown, Fragen mit Bildern und Fragen mit Video. Sie können alle in einem Quiz kombinieren. Jede Frage kann eigene Punkte haben, eine Erklärung zur richtigen Antwort, die über die Antwortprüfung erscheint, und einen Platz in einem Abschnitt mit oder ohne Zeitlimit.',
-  },
-  {
-    header: 'Punkte-Quiz oder Ergebnis-Quiz: Was passt besser?',
-    body: 'Nehmen Sie ein Punkte-Quiz, wenn es um richtig und falsch geht, etwa bei Schulungen, Zertifizierungen von Mitarbeitenden oder Tests im Unterricht. Nehmen Sie ein Ergebnis-Quiz, wenn die Antworten zu einem Ergebnis führen sollen, etwa bei Lead-Magneten, Persönlichkeitstests oder Produktempfehlungen. In Formester können Sie beides in einem Quiz kombinieren. So kann ein Marketing-Quiz den Lead bewerten und ihn gleichzeitig zum passenden Angebot leiten.',
-  },
-  {
-    header: 'Wie flexibel ist die Punktevergabe?',
-    body: 'Punkte pro Frage, gewichtete Kategorien, Bestehensgrenzen, Zeitlimits und Verzweigungen nach Punktzahl oder einzelnen Antworten. Mit der Weiterleitung je nach Ergebnis ordnen Sie jeder Kombination von Antworten eine eigene Ergebnisseite mit eigenem Text, Bild und Button zu. Die Antwortprüfung kann bei einer falschen Antwort sofort einen Hinweis oder eine Erklärung zeigen.',
-  },
-  {
-    header: 'Wie genau sind die Fragen, die die KI erstellt?',
-    body: 'Veröffentlichte Forschung (BMC Medical Education, 2025) zeigt, dass von KI erstellte Multiple-Choice-Fragen im ersten Entwurf in etwa 38 % der Fälle eine ordentliche Trennschärfe erreichen und rund 6 % einen sachlichen Fehler enthalten. Deshalb stützt Formester jede Frage auf die Inhalte, die Sie hochgeladen haben, zeigt bei der Prüfung die Textstelle aus der Quelle neben der Frage und veröffentlicht nichts, bis Sie auf Veröffentlichen klicken.',
-  },
-  {
-    header: 'Werden meine hochgeladenen Inhalte zum Training der KI verwendet?',
-    body: 'Nein. Nach Abschnitt 4.4 unseres AVV verwendet Formester Kundendaten nicht für Analysen, Werbung, Marketing oder Produkttraining. Dieselbe Grenze gilt für die Anbindung an Google Gemini, mit der wir unsere KI-Funktionen betreiben. Ihre PDFs, Prompts und Quizantworten bleiben in Ihrem Konto, sind bei der Übertragung und bei der Speicherung verschlüsselt und werden auf Anfrage vollständig gelöscht. Lesen Sie dazu den AVV und die Sicherheitsübersicht.',
-  },
-  {
-    header: 'Kann ich die Antworten meines Quiz mit Claude oder ChatGPT abfragen?',
-    body: 'Ja. Formester bringt einen MCP-Server (Model Context Protocol) mit, den jeder MCP-fähige KI-Agent (Claude, ChatGPT, eigene Agenten) mit einer einzigen Verbindung lesen kann. Fragen Sie Ihren KI-Assistenten in eigenen Worten: „Welche Lernenden lagen diese Woche unter 60 %?“ oder „Zeige mir alle, die Frage 4 falsch beantwortet haben.“ Außerdem gibt es eine öffentliche REST-API (v2) mit einem Token, das Sie unter app.formester.com/api selbst erstellen. Mehr dazu in der API-Dokumentation und der MCP-Anleitung.',
-  },
-]
+const cta = {
+  title: [{ text: 'Erstellen Sie Ihr erstes Quiz kostenlos' }],
+  // Without a link the button opens the German sign-up.
+  buttons: [{ text: 'Kostenlos starten' }],
+}
 
 // "$13" -> "13", for the structured data.
 const amount = (plan) => plan.price.replace('$', '')
@@ -973,6 +668,7 @@ useJsonld({
       headline: heroTitle.map((segment) => segment.text).join(' '),
       description: DESCRIPTION,
       inLanguage: 'de',
+      dateModified: '2026-12-18',
       isPartOf: { '@id': 'https://formester.com/#website' },
       breadcrumb: { '@id': `${PAGE_URL}#breadcrumb` },
     },
@@ -990,17 +686,16 @@ useJsonld({
       url: PAGE_URL,
       name: 'Formester KI-Quiz-Generator',
       inLanguage: 'de',
-      description:
-        'Machen Sie aus einem Prompt oder PDF in 30 Sekunden ein Punkte-Quiz, Ergebnis-Quiz oder einen Persönlichkeitstest. Jede Frage der KI bearbeiten, per Link, QR-Code oder Einbettung teilen und alle Ergebnisse in einem Dashboard verfolgen.',
+      description: DESCRIPTION,
       publisher: { '@id': 'https://formester.com/#organization' },
-      offers: [englishPlans.free, englishPlans.personalMonthly].map((plan, i) => ({
+      offers: [englishPlans.free, englishPlans.personalMonthly, englishPlans.businessMonthly].map((plan, i) => ({
         '@type': 'Offer',
-        name: ['Free', 'Personal'][i],
+        name: ['Free', 'Personal', 'Business'][i],
         url: 'https://formester.com/de/preise/',
         price: amount(plan),
         priceCurrency: 'USD',
         availability: 'https://schema.org/InStock',
-        // The paid plan is billed monthly.
+        // The paid plans are billed monthly.
         ...(i > 0 && {
           priceSpecification: {
             '@type': 'UnitPriceSpecification',
