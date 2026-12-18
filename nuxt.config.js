@@ -67,6 +67,8 @@ export default defineNuxtConfig({
   },
 
   sitemap: {
+    // No stylesheet: Chrome no longer runs XSLT and shows the sitemap as one block of text
+    xsl: false,
     trailingSlash: true,
     sources: [
       '/api/__sitemap__/urls'
