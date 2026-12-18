@@ -11,7 +11,7 @@ import {
   recordTranslation,
   staleTranslations,
 } from '../scripts/check-translations.mjs'
-import { translateDemo } from '../scripts/translate-motion-demo.mjs'
+import { DEMO_WORDS, translateDemo } from '../scripts/translate-motion-demo.mjs'
 import { translatedFile } from '../utils/translatedPages.js'
 
 const ROOT = new URL('../', import.meta.url).pathname
@@ -152,19 +152,22 @@ test('no translation is behind its English source', () => {
   assert.deepEqual(stale, [], 'update these, then run node scripts/check-translations.mjs --done <file>')
 })
 
-test('the German AI builder demo is built from the current English demo', () => {
-  const built = translateDemo(readFileSync(`${DEMO}index.html`, 'utf8'))
-  assert.ok(
-    built === readFileSync(`${DEMO}index.de.html`, 'utf8'),
-    'index.de.html is out of date: run node scripts/translate-motion-demo.mjs',
-  )
-  assert.match(built, /<html lang="de">/)
+test('the translated AI builder demos are built from the current English demo', () => {
+  for (const locale of Object.keys(DEMO_WORDS)) {
+    const file = `index.${locale}.html`
+    const built = translateDemo(readFileSync(`${DEMO}index.html`, 'utf8'), locale)
+    assert.ok(
+      built === readFileSync(`${DEMO}${file}`, 'utf8'),
+      `${file} is out of date: run node scripts/translate-motion-demo.mjs`,
+    )
+    assert.match(built, new RegExp(`<html lang="${locale}">`))
+  }
 })
 
-test('the demo build stops on English text it has no German for', () => {
+test('the demo build stops on English text it has no translation for', () => {
   const html = readFileSync(`${DEMO}index.html`, 'utf8')
   const untranslated = (changed, text) =>
-    assert.throws(() => translateDemo(changed), new RegExp(`no German version yet:\n {2}${text}`))
+    assert.throws(() => translateDemo(changed, 'de'), new RegExp(`no translation \\(de\\) yet:\n {2}${text}`))
 
   // One of two copies of a label changed, in the markup and in the script.
   untranslated(
@@ -180,6 +183,6 @@ test('the demo build stops on English text it has no German for', () => {
   untranslated(html.replace('</body>', '<button>Close</button></body>'), 'Close')
 
   // Code strings pass: a new CSS size is fine.
-  assert.doesNotThrow(() => translateDemo(html.replace("'transparent'", "'1px 2px'")))
-  assert.throws(() => translateDemo(`${html}<script data-x type="text/x-dc"></script>`), /found 2/)
+  assert.doesNotThrow(() => translateDemo(html.replace("'transparent'", "'1px 2px'"), 'de'))
+  assert.throws(() => translateDemo(`${html}<script data-x type="text/x-dc"></script>`, 'de'), /found 2/)
 })

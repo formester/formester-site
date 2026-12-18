@@ -2,31 +2,121 @@
   "constants/plan.de.js": {
     "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
   },
+  "constants/plan.es.js": {
+    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
+  },
+  "constants/plan.fr.js": {
+    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
+  },
+  "constants/plan.pt.js": {
+    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
+  },
   "i18n/messages/de.js": {
+    "i18n/messages/en.js": "ecfe01332d8b90b9df679138405e46a95551741a"
+  },
+  "i18n/messages/es.js": {
+    "i18n/messages/en.js": "ecfe01332d8b90b9df679138405e46a95551741a"
+  },
+  "i18n/messages/fr.js": {
+    "i18n/messages/en.js": "ecfe01332d8b90b9df679138405e46a95551741a"
+  },
+  "i18n/messages/pt.js": {
     "i18n/messages/en.js": "ecfe01332d8b90b9df679138405e46a95551741a"
   },
   "pages/ai-form-generator.de.vue": {
     "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
   },
+  "pages/ai-form-generator.es.vue": {
+    "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
+  },
+  "pages/ai-form-generator.fr.vue": {
+    "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
+  },
+  "pages/ai-form-generator.pt.vue": {
+    "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
+  },
   "pages/ai-quiz-maker.de.vue": {
+    "pages/ai-quiz-maker.vue": "9e8c1f51f5ef35683c4e24a4acdd8f9c05ca8c9c"
+  },
+  "pages/ai-quiz-maker.es.vue": {
+    "pages/ai-quiz-maker.vue": "9e8c1f51f5ef35683c4e24a4acdd8f9c05ca8c9c"
+  },
+  "pages/ai-quiz-maker.fr.vue": {
+    "pages/ai-quiz-maker.vue": "9e8c1f51f5ef35683c4e24a4acdd8f9c05ca8c9c"
+  },
+  "pages/ai-quiz-maker.pt.vue": {
     "pages/ai-quiz-maker.vue": "9e8c1f51f5ef35683c4e24a4acdd8f9c05ca8c9c"
   },
   "pages/ai-survey-generator.de.vue": {
     "pages/ai-survey-generator.vue": "4a7df25423805d297f795ce3b51265627276c77c"
   },
+  "pages/ai-survey-generator.es.vue": {
+    "pages/ai-survey-generator.vue": "4a7df25423805d297f795ce3b51265627276c77c"
+  },
+  "pages/ai-survey-generator.fr.vue": {
+    "pages/ai-survey-generator.vue": "4a7df25423805d297f795ce3b51265627276c77c"
+  },
+  "pages/ai-survey-generator.pt.vue": {
+    "pages/ai-survey-generator.vue": "4a7df25423805d297f795ce3b51265627276c77c"
+  },
   "pages/index.de.vue": {
+    "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
+  },
+  "pages/index.es.vue": {
+    "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
+  },
+  "pages/index.fr.vue": {
+    "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
+  },
+  "pages/index.pt.vue": {
     "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
   },
   "pages/pricing.de.vue": {
     "pages/pricing.vue": "3cd6dcf6e45e0cc70b45e17661d1193eca285d8a"
   },
+  "pages/pricing.es.vue": {
+    "pages/pricing.vue": "3cd6dcf6e45e0cc70b45e17661d1193eca285d8a"
+  },
+  "pages/pricing.fr.vue": {
+    "pages/pricing.vue": "3cd6dcf6e45e0cc70b45e17661d1193eca285d8a"
+  },
+  "pages/pricing.pt.vue": {
+    "pages/pricing.vue": "3cd6dcf6e45e0cc70b45e17661d1193eca285d8a"
+  },
   "pages/questionnaire-maker.de.vue": {
+    "pages/questionnaire-maker.vue": "9ead879c3ab8cd2239484535671a88e7210ea130"
+  },
+  "pages/questionnaire-maker.es.vue": {
+    "pages/questionnaire-maker.vue": "9ead879c3ab8cd2239484535671a88e7210ea130"
+  },
+  "pages/questionnaire-maker.fr.vue": {
+    "pages/questionnaire-maker.vue": "9ead879c3ab8cd2239484535671a88e7210ea130"
+  },
+  "pages/questionnaire-maker.pt.vue": {
     "pages/questionnaire-maker.vue": "9ead879c3ab8cd2239484535671a88e7210ea130"
   },
   "pages/test-creator.de.vue": {
     "pages/test-creator.vue": "375723bc75f95dca676d63f442757a6171a9a2bf"
   },
+  "pages/test-creator.es.vue": {
+    "pages/test-creator.vue": "375723bc75f95dca676d63f442757a6171a9a2bf"
+  },
+  "pages/test-creator.fr.vue": {
+    "pages/test-creator.vue": "375723bc75f95dca676d63f442757a6171a9a2bf"
+  },
+  "pages/test-creator.pt.vue": {
+    "pages/test-creator.vue": "375723bc75f95dca676d63f442757a6171a9a2bf"
+  },
   "public/ai-form-builder-motion/index.de.html": {
+    "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
+  },
+  "public/ai-form-builder-motion/index.es.html": {
+    "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
+  },
+  "public/ai-form-builder-motion/index.fr.html": {
+    "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
+  },
+  "public/ai-form-builder-motion/index.pt.html": {
     "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
   }
 }
