@@ -265,324 +265,13 @@
       class="page-component-item"
     />
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-start-from-template" aria-labelledby="fmstr-cmp-start-from-template-heading">
-            <div class="fmstr-cmp-start-from-template__inner">
-              <header class="fmstr-cmp-start-from-template__header">
-                <h2 id="fmstr-cmp-start-from-template-heading" class="fmstr-cmp-start-from-template__heading">
-                  Start from 50+ ready-to-use quiz templates
-                </h2>
-                <p class="fmstr-cmp-start-from-template__sub">
-                  Pick a ready-made quiz and adjust the questions, scoring, or design in the editor.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-start-from-template__grid">
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/categories/quizzes/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="3" y="3" width="18" height="18" rx="2"></rect>
-                      <path d="M3 9h18"></path>
-                      <path d="M9 3v18"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">All quiz templates (50+)</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/employee-training-quiz-assessing-key-skills-46228/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M3 21v-2a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v2"></path>
-                      <circle cx="12" cy="7" r="4"></circle>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Employee Training Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/general-knowledge-mcq-quiz-27608/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="12" cy="12" r="9"></circle>
-                      <path d="M9 10a3 3 0 1 1 5 2c-1 1-2 2-2 3"></path>
-                      <path d="M12 17h.01"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">General Knowledge MCQ Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/real-estate-lead-magnet-quiz-46232/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M3 11l9-8 9 8v10a2 2 0 0 1-2 2h-4v-8H9v8H5a2 2 0 0 1-2-2z"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Real Estate Lead Magnet Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/financial-wellness-quiz-46204/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M12 2v20"></path>
-                      <path d="M17 5H9a3 3 0 0 0 0 6h6a3 3 0 0 1 0 6H7"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Financial Wellness Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/leadership-style-quiz/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="13.5" cy="6.5" r="2.5"></circle>
-                      <circle cx="19" cy="13" r="2.5"></circle>
-                      <circle cx="5" cy="13" r="2.5"></circle>
-                      <circle cx="13.5" cy="19" r="2.5"></circle>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Leadership Style Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/vocabulary-quiz-27609/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Vocabulary Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-
-                <a
-                  class="fmstr-cmp-start-from-template__card"
-                  href="https://formester.com/templates/job-recommendation-quiz-46211/"
-                >
-                  <span class="fmstr-cmp-start-from-template__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="4" y="4" width="16" height="16" rx="2"></rect>
-                      <path d="M8 8h8M8 12h8M8 16h5"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-start-from-template__title">Job Recommendation Quiz</span>
-                  <svg
-                    class="fmstr-cmp-start-from-template__arrow"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+    <TemplateSection
+      :description="c8_description"
+      :title="c8_title"
+      :button="c8_button"
+      :specificTemplate="c8_specificTemplate"
+      class="page-component-item"
+    />
 
     <TestimonialsV2
       description="See how teams use Formester for quizzes and forms."
@@ -710,6 +399,7 @@ import CardGrid from '@/components/v2/CardGrid.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import FeatureShowcase from '@/components/features/FeatureShowcase.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
+import TemplateSection from '@/components/features/TemplateSection.vue'
 import ThreeColBenefits from '@/components/features/ThreeColBenefits.vue'
 import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
@@ -1069,6 +759,29 @@ const c7_cards = [
     mockHtml: null,
     icon: null,
   },
+]
+const c8_description =
+  'Start from 50+ ready-to-use quiz templates, then adjust the questions, scoring, or design in the editor.'
+const c8_title = [
+  {
+    id: 9200,
+    text: 'Free Quiz Templates',
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c8_button = {
+  id: 9201,
+  link: '/templates/categories/quizzes/',
+  text: 'More templates',
+  type: 'Primary',
+  showArrow: null,
+}
+const c8_specificTemplate = [
+  { id: 9202, text: 'employee-training-quiz-assessing-key-skills-46228' },
+  { id: 9203, text: 'general-knowledge-mcq-quiz-27608' },
+  { id: 9204, text: 'real-estate-lead-magnet-quiz-46232' },
 ]
 const c10_title = [
   {
@@ -2197,164 +1910,6 @@ useJsonld([
   }
   .fmstr-cmp-how-to-build-a-quiz__grid {
     grid-template-columns: 1fr;
-  }
-}
-
-
-.fmstr-cmp-start-from-template {
-  --fmstr-cmp-start-from-template-bg-section: #ffffff;
-  --fmstr-cmp-start-from-template-bg-card: #ffffff;
-  --fmstr-cmp-start-from-template-bg-violet-25: #f7f3ff;
-  --fmstr-cmp-start-from-template-fg-1: #101828;
-  --fmstr-cmp-start-from-template-fg-3: #697586;
-  --fmstr-cmp-start-from-template-violet-600: #6941c6;
-  --fmstr-cmp-start-from-template-border-light: #eaecf0;
-  --fmstr-cmp-start-from-template-border-violet: #9777e0;
-  --fmstr-cmp-start-from-template-shadow-xs: 0 1px 2px 0 rgba(16, 24, 40, 0.05);
-  --fmstr-cmp-start-from-template-shadow-md: 0 2px 4px 0 rgba(16, 24, 40, 0.06);
-  --fmstr-cmp-start-from-template-fs-md: 16px;
-  --fmstr-cmp-start-from-template-fs-2xl: 24px;
-  --fmstr-cmp-start-from-template-fs-3xl: 36px;
-  --fmstr-cmp-start-from-template-fw-semibold: 600;
-  --fmstr-cmp-start-from-template-fw-bold: 700;
-  --fmstr-cmp-start-from-template-lh-md: 24px;
-  --fmstr-cmp-start-from-template-lh-2xl: 32px;
-  --fmstr-cmp-start-from-template-space-3: 12px;
-  --fmstr-cmp-start-from-template-space-4: 16px;
-  --fmstr-cmp-start-from-template-space-5: 20px;
-  --fmstr-cmp-start-from-template-space-6: 24px;
-  --fmstr-cmp-start-from-template-space-10: 40px;
-  --fmstr-cmp-start-from-template-space-12: 48px;
-  --fmstr-cmp-start-from-template-space-16: 64px;
-  --fmstr-cmp-start-from-template-r-lg: 8px;
-  --fmstr-cmp-start-from-template-r-xl: 12px;
-
-  background: var(--fmstr-cmp-start-from-template-bg-section);
-  padding: var(--fmstr-cmp-start-from-template-space-16) var(--fmstr-cmp-start-from-template-space-6);
-  font-family:
-    'Inter',
-    ui-sans-serif,
-    system-ui,
-    -apple-system,
-    'Segoe UI',
-    Roboto,
-    sans-serif;
-}
-
-.fmstr-cmp-start-from-template *,
-.fmstr-cmp-start-from-template *::before,
-.fmstr-cmp-start-from-template *::after {
-  box-sizing: border-box;
-}
-
-.fmstr-cmp-start-from-template__inner {
-  max-width: 1180px;
-  margin: 0 auto;
-}
-.fmstr-cmp-start-from-template__header {
-  margin: 0 auto var(--fmstr-cmp-start-from-template-space-10);
-  max-width: 760px;
-  text-align: center;
-}
-
-.fmstr-cmp-start-from-template__heading {
-  font-size: var(--fmstr-cmp-start-from-template-fs-3xl);
-  line-height: 44px;
-  font-weight: var(--fmstr-cmp-start-from-template-fw-bold);
-  letter-spacing: -0.02em;
-  color: var(--fmstr-cmp-start-from-template-fg-1);
-  margin: 0 0 var(--fmstr-cmp-start-from-template-space-3);
-}
-
-.fmstr-cmp-start-from-template__sub {
-  font-size: var(--fmstr-cmp-start-from-template-fs-md);
-  line-height: var(--fmstr-cmp-start-from-template-lh-md);
-  color: var(--fmstr-cmp-start-from-template-fg-3);
-  margin: 0;
-}
-
-.fmstr-cmp-start-from-template__grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: var(--fmstr-cmp-start-from-template-space-4);
-}
-
-.fmstr-cmp-start-from-template__card {
-  display: flex;
-  align-items: center;
-  gap: var(--fmstr-cmp-start-from-template-space-4);
-  padding: var(--fmstr-cmp-start-from-template-space-4) var(--fmstr-cmp-start-from-template-space-5);
-  background: var(--fmstr-cmp-start-from-template-bg-card);
-  border: 1px solid var(--fmstr-cmp-start-from-template-border-light);
-  border-radius: var(--fmstr-cmp-start-from-template-r-xl);
-  box-shadow: var(--fmstr-cmp-start-from-template-shadow-xs);
-  text-decoration: none;
-  color: inherit;
-  transition:
-    border-color 160ms ease,
-    box-shadow 160ms ease,
-    transform 160ms ease;
-}
-
-.fmstr-cmp-start-from-template__card:hover {
-  border-color: var(--fmstr-cmp-start-from-template-border-violet);
-  box-shadow: var(--fmstr-cmp-start-from-template-shadow-md);
-  transform: translateY(-1px);
-  text-decoration: none;
-}
-
-.fmstr-cmp-start-from-template__icon {
-  width: 40px;
-  height: 40px;
-  border-radius: var(--fmstr-cmp-start-from-template-r-lg);
-  background: var(--fmstr-cmp-start-from-template-bg-violet-25);
-  color: var(--fmstr-cmp-start-from-template-violet-600);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.fmstr-cmp-start-from-template__title {
-  flex: 1;
-  font-size: 14.5px;
-  line-height: 1.4;
-  font-weight: var(--fmstr-cmp-start-from-template-fw-semibold);
-  color: var(--fmstr-cmp-start-from-template-fg-1);
-}
-
-.fmstr-cmp-start-from-template__arrow {
-  flex-shrink: 0;
-  color: var(--fmstr-cmp-start-from-template-fg-3);
-  transition:
-    transform 160ms ease,
-    color 160ms ease;
-}
-
-.fmstr-cmp-start-from-template__card:hover .fmstr-cmp-start-from-template__arrow {
-  color: var(--fmstr-cmp-start-from-template-violet-600);
-  transform: translateX(2px);
-}
-
-@media (max-width: 1024px) {
-  .fmstr-cmp-start-from-template__grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 760px) {
-  .fmstr-cmp-start-from-template {
-    padding: var(--fmstr-cmp-start-from-template-space-12) var(--fmstr-cmp-start-from-template-space-4);
-  }
-  .fmstr-cmp-start-from-template__heading {
-    font-size: var(--fmstr-cmp-start-from-template-fs-2xl);
-    line-height: var(--fmstr-cmp-start-from-template-lh-2xl);
-  }
-  .fmstr-cmp-start-from-template__grid {
-    grid-template-columns: 1fr;
-  }
-  .fmstr-cmp-start-from-template__card {
-    padding: var(--fmstr-cmp-start-from-template-space-4);
   }
 }
 
