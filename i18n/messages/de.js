@@ -138,6 +138,10 @@ export default {
     useTemplate: 'Vorlage verwenden',
   },
 
+  templateSection: {
+    categories: 'Vorlagenkategorien',
+  },
+
   templatePreview: {
     label: 'Formularvorschau',
     banner: 'Dies ist eine schreibgeschützte Vorschau. Antworten werden nicht gespeichert.',

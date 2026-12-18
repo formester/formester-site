@@ -11,7 +11,7 @@
         v-if="hasCategories"
         class="template-section__categories"
         role="tablist"
-        aria-label="Template categories"
+        :aria-label="m.templateSection.categories"
       >
         <button
           v-for="category in resolvedCategories"
@@ -67,6 +67,8 @@ import FButton from '@/components/UI/FButton.vue'
 import TemplateCard from '@/components/template/TemplateCard.vue'
 import TemplatePreviewModal from '@/components/v2/template/TemplatePreviewModal.vue'
 import getTemplatesAndCategories, { getRandomTemplates } from '@/utils/getTemplatesAndCategories'
+
+const m = useMessages()
 
 const previewUrl = ref(null)
 function openPreview(template) {
