@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/require-writing-style.py\"",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/require-writing-style.js\"",
             "timeout": 10
           }
         ]

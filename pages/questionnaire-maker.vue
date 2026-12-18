@@ -174,6 +174,7 @@
     />
 
     <TemplateSection
+      slug="questionnaire-maker"
       :description="c14_description"
       :title="c14_title"
       :button="c14_button"
@@ -539,7 +540,8 @@
                 <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
                   People often use the three words for the same thing. The difference tells you which template to
                   start from. Read more in
-                  <a href="/blog/survey-vs-questionnaire/">survey vs questionnaire</a>.
+                  <a href="/blog/survey-vs-questionnaire/">survey vs questionnaire</a>, or compare options in our
+                  <a href="/blog/best-questionnaire-software/">best questionnaire software</a> guide.
                 </p>
               </header>
 
@@ -1043,8 +1045,8 @@ const c14_button = {
   showArrow: null,
 }
 const c14_specificTemplate = [
-  { id: 9301, text: 'market-research-survey-701' },
-  { id: 9302, text: 'likert-scale-survey-27591' },
+  { id: 9301, text: 'client-onboarding-questionnaire' },
+  { id: 9302, text: 'interview-questionnaire-form-31420' },
   { id: 9303, text: 'medical-questionnaire-25366' },
 ]
 const c16_heading = [
