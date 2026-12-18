@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of formester training feedback form"
 featured: false
+category: "hr-and-hiring"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/jotform_1_0315442c67.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

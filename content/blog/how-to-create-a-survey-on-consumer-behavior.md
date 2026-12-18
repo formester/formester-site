@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration on how to create a consumer behavior survey"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_on_how_to_create_a_consumer_behavior_survey_21f61f2aa5.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

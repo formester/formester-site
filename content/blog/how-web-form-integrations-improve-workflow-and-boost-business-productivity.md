@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "Web Form Integration to Boost Business Productivity"
 featured: false
+category: "automation-and-integrations"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_web_form_integrations_improve_workflow_and_boost_business_productivity_a1df271caf.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

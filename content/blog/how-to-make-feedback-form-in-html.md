@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of how to make feedback form in html"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_how_to_make_feedback_form_in_html_c6203dc935.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

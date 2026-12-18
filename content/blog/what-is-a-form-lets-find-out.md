@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "Illustration of \"What is a form?\""
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/what_is_a_form_5290c8bba8.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of formester's comparison tool"
 featured: false
+category: "product-updates"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/1_1bc90f5b19.webp","width":1214,"height":630}
 metaImage: []
 jsonld: []

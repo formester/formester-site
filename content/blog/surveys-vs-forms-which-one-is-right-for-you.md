@@ -9,6 +9,7 @@ author: "Mriganka Chandra"
 authorProfile: ""
 coverImgAlt: "Image showing how to create forms and surveys using Formester"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/survey_vs_forms_hero_7e20cfb5f5.png","width":1200,"height":630}
 metaImage: [{"id":138,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/survey_vs_forms_infographic_4bbe8d5888.png"}]
 jsonld: []

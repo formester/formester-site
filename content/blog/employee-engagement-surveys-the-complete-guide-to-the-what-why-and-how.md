@@ -9,6 +9,7 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "Employee Engagement Surveys: The Complete Guide to the What, Why and How! "
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/employee_engagement_surveys_the_complete_guide_to_the_what_why_and_how_67b105f7f5.png","width":1214,"height":630}
 metaImage: [{"id":41,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/employee_engagement_surveys_the_complete_guide_to_the_what_why_and_how_meme_eeebcf3df3.png"},{"id":42,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/employee_engagement_surveys_the_complete_guide_to_the_what_why_and_how_meme_1_a274e4c2ef.png"}]
 jsonld: []

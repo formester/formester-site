@@ -1,5 +1,6 @@
 <template>
   <div class="container upper-margin">
+    <BlogCategoryNav class="blog-cat-nav" />
     <div>
       <h1 class="section__heading">Featured Blog</h1>
       <BlogFeatured v-for="article in heroArticles" :key="article.slug" :article="article" class="my-4" />
@@ -20,29 +21,7 @@
         </ClientOnly>
       </div>
     </div>
-    <nav v-if="totalPages > 1">
-      <div class="custom-pagination-bar">
-        <span class="custom-page-btn prev disabled"> ← Previous </span>
-        <div class="custom-pagination-center">
-          <span v-for="item in paginationPages" :key="item.key">
-            <nuxt-link
-              v-if="item.type === 'page'"
-              class="custom-page-btn"
-              :class="{ active: item.page === currentPage }"
-              :to="item.page === 1 ? '/blog/' : `/blog/page/${item.page}/`"
-              :aria-current="item.page === currentPage ? 'page' : null"
-            >
-              {{ item.page }}
-            </nuxt-link>
-            <span v-else class="custom-ellipsis">...</span>
-          </span>
-        </div>
-        <nuxt-link v-if="currentPage < totalPages" class="custom-page-btn next" :to="`/blog/page/2/`">
-          Next →
-        </nuxt-link>
-        <span v-else class="custom-page-btn next disabled"> Next → </span>
-      </div>
-    </nav>
+    <BlogPagination :current-page="currentPage" :total-pages="totalPages" base-path="/blog/" />
   </div>
 </template>
 
@@ -72,32 +51,6 @@ if (route.query.page) {
     await navigateTo(`/blog/page/${pageNum}/`, { redirectCode: 301 })
   }
 }
-
-const paginationPages = computed(() => {
-  const pages = []
-  const total = totalPages.value
-  const current = currentPage
-
-  if (total <= 5) {
-    for (let i = 1; i <= total; i++) {
-      pages.push({ type: 'page', page: i, key: `page-${i}` })
-    }
-  } else {
-    pages.push({ type: 'page', page: 1, key: 'page-1' })
-    if (current > 3) {
-      pages.push({ type: 'ellipsis', key: 'start-ellipsis' })
-    }
-    for (let i = Math.max(2, current - 1); i <= Math.min(total - 1, current + 1); i++) {
-      if (i === 1 || i === total) continue
-      pages.push({ type: 'page', page: i, key: `page-${i}` })
-    }
-    if (current < total - 2) {
-      pages.push({ type: 'ellipsis', key: 'end-ellipsis' })
-    }
-    pages.push({ type: 'page', page: total, key: `page-${total}` })
-  }
-  return pages
-})
 
 const meta = computed(() => {
   const metaData = {
@@ -175,6 +128,9 @@ useJsonld([
 .upper-margin {
   margin-top: 8em;
 }
+.blog-cat-nav {
+  margin-top: 32px;
+}
 @media only screen and (max-width: 768px) {
   .upper-margin {
     margin-top: 5em;
@@ -208,104 +164,6 @@ useJsonld([
   .section__heading {
     margin-top: 24px;
   }
-}
-.custom-pagination-bar {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  margin: 48px auto 64px;
-  padding: 32px 0px;
-  border-top: 1px solid var(--border-light);
-  flex-wrap: wrap;
-  gap: 12px;
-}
-.custom-pagination-center {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
-}
-
-@media (max-width: 600px) {
-  .custom-pagination-bar {
-    flex-direction: row;
-    padding: 16px 0;
-    gap: 8px;
-  }
-  .custom-pagination-center {
-    display: none;
-  }
-  .custom-page-btn {
-    min-width: 36px;
-    min-height: 32px;
-    font-size: 0.95rem;
-    padding: 0 8px;
-  }
-}
-
-.custom-page-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-  background: #fff;
-  border: 1px solid transparent;
-  border-radius: var(--r-full);
-  min-width: 40px;
-  min-height: 40px;
-  font-weight: var(--fw-semibold);
-  font-size: var(--fs-sm);
-  color: var(--fg-2);
-  cursor: pointer;
-  outline: none;
-  transition:
-    background 140ms ease,
-    color 140ms ease,
-    border-color 140ms ease;
-  padding: 0 14px;
-}
-
-.custom-page-btn:hover {
-  background: var(--bg-violet-25);
-  color: var(--violet-600);
-}
-.custom-page-btn.active {
-  background: var(--violet-500);
-  border-color: var(--violet-500);
-  color: #fff;
-  cursor: default;
-}
-.custom-page-btn.disabled {
-  background: var(--gray-50);
-  color: var(--fg-muted);
-  border: 1px solid var(--border-light);
-  cursor: default;
-}
-.custom-page-btn.prev,
-.custom-page-btn.next {
-  border: 1px solid var(--border-dark);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 18px;
-}
-.custom-page-btn.next:not(.disabled):hover,
-.custom-page-btn.prev:not(.disabled):hover {
-  border-color: var(--violet-300);
-}
-.custom-page-btn.disabled {
-  opacity: 1;
-}
-.custom-ellipsis {
-  display: inline-block;
-  min-width: 32px;
-  text-align: center;
-  color: #888;
-  font-size: 1.2rem;
-  user-select: none;
-  pointer-events: none;
 }
 .blog-container-wrapper {
   position: relative;

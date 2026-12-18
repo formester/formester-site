@@ -9,6 +9,7 @@ author: "Mriganka Chandra"
 authorProfile: ""
 coverImgAlt: "Hero image showing title mobile forms vs desktop forms"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/mobile_form_vs_desktop_form_hero_0eda01920e.png","width":1200,"height":630}
 metaImage: [{"id":125,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/mobile_form_vs_desktop_form_hero_9f21924573.png"}]
 jsonld: []

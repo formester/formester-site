@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about customer satisfaction survey"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/136_8ea1f4869b.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

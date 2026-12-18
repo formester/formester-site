@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "a blog post cover about how to mail merge in google sheets"
 featured: false
+category: "google-forms"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/127_fb73f487dd.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

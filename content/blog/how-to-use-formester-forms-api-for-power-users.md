@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about how to use formester's forms api"
 featured: false
+category: "product-updates"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/a_blog_post_cover_about_how_to_use_formester_s_forms_api_d35434abf9.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

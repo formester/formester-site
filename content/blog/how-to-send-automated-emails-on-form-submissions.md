@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about how to setup automated email notifications using ai "
 featured: false
+category: "automation-and-integrations"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/a_blog_post_cover_about_how_to_setup_automated_email_notifications_using_ai_08db7a1920.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

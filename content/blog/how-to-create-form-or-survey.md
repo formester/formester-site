@@ -9,6 +9,7 @@ author: "Vivek Badani"
 authorProfile: "https://www.linkedin.com/in/vivek--badani/"
 coverImgAlt: "Cover image for the blog, \"How to create a form or survey using form builder\""
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_create_a_form_how_to_create_form_or_survey_e42446041c.png","width":1200,"height":630}
 metaImage: [{"id":85,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_create_a_form_how_to_create_form_or_survey_1e1368c5eb.png"},{"id":86,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_create_a_form_form_details_a6d8e597be.png"},{"id":87,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_create_a_form_choose_form_fields_ff45f94642.png"},{"id":88,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_create_a_form_customise_font_and_heading_c8cd008562.png"},{"id":89,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_create_a_form_publishing_form_after_creation_a14262ff91.png"}]
 jsonld: []

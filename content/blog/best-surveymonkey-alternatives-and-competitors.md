@@ -9,6 +9,8 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "an illustration of 10 best surveymonkey alternatives in 2024 "
 featured: false
+category: "formester-picks"
+subcategory: "alternatives"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/surveymonkey_alternative_cover_eb10feebfa.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

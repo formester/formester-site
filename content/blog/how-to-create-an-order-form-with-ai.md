@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "an illustration of how to make an order form"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_how_to_make_an_order_form_ff2354aed1.png","width":1214,"height":630}
 metaImage: []
 jsonld: [{"@id":"https://formester.com/blog/how-to-create-an-order-form-with-ai/#article","url":"https://formester.com/blog/how-to-create-an-order-form-with-ai/","@type":"BlogPosting","image":"https://formester.com/blog/how-to-create-an-order-form-with-ai/cover.png","author":{"url":"https://formester.com/","name":"Formester","@type":"Organization"},"@context":"https://schema.org","headline":"How to Create an Online Order Form (3 Methods: Template, AI, From Scratch)","publisher":{"logo":{"url":"https://formester.com/assets/logo.png","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Create an online order form in minutes. Pick a template, prompt our AI, or build from scratch. Accept Stripe and PayPal payments, add conditional logic, embed anywhere.","dateModified":"2026-06-09","datePublished":"2024-11-05","mainEntityOfPage":"https://formester.com/blog/how-to-create-an-order-form-with-ai/"}]

@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "a blog post cover about how to pre fill forms with external data using apis"
 featured: false
+category: "automation-and-integrations"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_12_dbbb32dc2c.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

@@ -3,10 +3,14 @@
     <!-- HERO -->
     <section class="art-hero">
       <div class="art-hero__inner">
-        <NuxtLink to="/blog/" class="art-back">
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 4 6 8l4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg>
-          All articles
-        </NuxtLink>
+        <BlogCategoryNav :active="blogData.category" class="art-catnav" />
+        <nav class="art-crumbs" aria-label="Breadcrumb">
+          <NuxtLink to="/blog/">Blog</NuxtLink>
+          <template v-for="crumb in categoryCrumbs" :key="crumb.path">
+            <span aria-hidden="true">›</span>
+            <NuxtLink :to="crumb.path">{{ crumb.name }}</NuxtLink>
+          </template>
+        </nav>
         <h1 class="art-title">{{ blogData.title }}</h1>
         <div class="art-byline">
           <div v-if="blogData.author" class="art-author">
@@ -117,12 +121,25 @@
 import { marked } from 'marked'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import PromoPopup from '@/components/blog/PromoPopup.vue'
+import { getBlogCategory, getBlogSubcategory, blogCategoryPath } from '@/constants/blogCategories'
 
 const props = defineProps({
   blogData: {
     type: Object,
     required: true,
   },
+})
+
+// Blog › Category › Subcategory, matching the BreadcrumbList schema on the page.
+const categoryCrumbs = computed(() => {
+  const { category, subcategory } = props.blogData
+  const cat = getBlogCategory(category)
+  if (!cat) return []
+  const sub = getBlogSubcategory(category, subcategory)
+  return [
+    { name: cat.name, path: blogCategoryPath(cat.slug) },
+    ...(sub ? [{ name: sub.name, path: blogCategoryPath(cat.slug, sub.slug) }] : []),
+  ]
 })
 
 const authorInitials = computed(() =>
@@ -326,28 +343,28 @@ watch(() => props.blogData?.body, () => {
   margin: 0 auto;
 }
 
-.art-back {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
+.art-catnav {
+  margin-bottom: 28px;
+}
+
+.art-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   font-size: 13.5px;
   font-weight: var(--fw-semibold);
+  color: var(--fg-muted);
+  margin-bottom: 18px;
+}
+
+.art-crumbs a {
   color: var(--fg-3);
   text-decoration: none;
-  margin-bottom: 26px;
   transition: color 150ms ease;
 }
 
-.art-back svg {
-  transition: transform 150ms ease;
-}
-
-.art-back:hover {
+.art-crumbs a:hover {
   color: var(--violet-600);
-}
-
-.art-back:hover svg {
-  transform: translateX(-3px);
 }
 
 .art-title {

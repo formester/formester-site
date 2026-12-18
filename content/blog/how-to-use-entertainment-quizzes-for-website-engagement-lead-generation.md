@@ -9,6 +9,7 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "How to Use Entertainment Quizzes for Website Engagement & Lead Generation?"
 featured: false
+category: "quizzes-and-tests"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_use_entertainment_quizzes_for_website_engagement_lead_generation_c619a3bc7f.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

@@ -9,6 +9,7 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "Web Forms: How And Where to Use Them For Your Business"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/web_forms_lead_generation_101_ba9d7405e2.png","width":1200,"height":630}
 metaImage: [{"id":154,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/web_form_1_aa8d1dec53.png"},{"id":155,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/conversion_rates_as_a_result_of_using_web_forms_1_569184d282.png"},{"id":156,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/untitled_design_1_d5abda5e36.png"}]
 jsonld: []

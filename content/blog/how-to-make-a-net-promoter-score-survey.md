@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "how to make an nps survey"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_make_an_nps_survey_f45f71a201.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

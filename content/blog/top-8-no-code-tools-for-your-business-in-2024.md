@@ -9,6 +9,8 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "Illustration with logos of Top 8 No-Code Tools of 2024"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/no_code_tools_f6c11471b4.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

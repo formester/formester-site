@@ -9,6 +9,8 @@ author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
 coverImgAlt: "Google Forms vs Jotform: The Comparison Everyone Asked For!"
 featured: false
+category: "formester-picks"
+subcategory: "comparisons"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/google_forms_vs_jotform_the_comparison_everyone_asked_for_a3729ef6aa.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

@@ -9,6 +9,7 @@ author: "Mriganka Chandra"
 authorProfile: ""
 coverImgAlt: "illustration of five things you can do with a survey form"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/five_things_you_can_do_with_survey_hero_1e0a4e7c7f.png","width":1200,"height":630}
 metaImage: [{"id":4,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/five_things_you_can_do_with_survey_hero_dcb05e37e7.png"}]
 jsonld: []

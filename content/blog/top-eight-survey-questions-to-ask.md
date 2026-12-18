@@ -9,6 +9,7 @@ author: "Mriganka Chandra"
 authorProfile: ""
 coverImgAlt: "illustration of top 8 survey questions to ask to your customer"
 featured: false
+category: "surveys-and-feedback"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/top_eight_survey_question_to_ask_cover_image_944fbf70fa.png","width":1200,"height":630}
 metaImage: [{"id":153,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/top_eight_survey_question_to_ask_cover_image_c7397a607a.png"}]
 jsonld: []

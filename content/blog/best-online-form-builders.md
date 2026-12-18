@@ -9,6 +9,8 @@ author: "Vivek Badani"
 authorProfile: "https://www.linkedin.com/in/vivek--badani/"
 coverImgAlt: "Cover image for the blog, \"Best Online Form Builders 2024\""
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_online_form_builders_2023_how_to_choose_the_ideal_one_db64af0faa.png","width":1200,"height":631}
 metaImage: [{"id":11,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_online_form_builder_best_online_form_builders_d42cde78fb.png"},{"id":12,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_online_form_builder_formester_form_builder_background_3625d4952a.png"},{"id":14,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_online_form_builder_formester_testimonial_868a1d2c54.png"},{"id":16,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_online_form_builder_hubspot_8308860e51.png"},{"id":13,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_online_form_builder_googleform_b0ca21dda7.png"},{"id":15,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_online_form_builder_paperform_2422d72216.png"},{"id":17,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_online_form_builder_typeform_36d8132b22.png"},{"id":18,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_online_form_builder_jotform_5308a5c25f.png"},{"id":19,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_online_form_builder_formsite_dabbd56c79.png"}]
 jsonld: []

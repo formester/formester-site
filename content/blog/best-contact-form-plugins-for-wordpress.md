@@ -9,6 +9,8 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "an illustration of 3 best contact form plugins for wordpress"
 featured: false
+category: "formester-picks"
+subcategory: "best-tools"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_3_best_contact_form_plugins_for_wordpress_cbd628c11f.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

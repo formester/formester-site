@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "cover of a blog post about project staffing strategies"
 featured: false
+category: "hr-and-hiring"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_6_44724739b4.png","width":1214,"height":630}
 metaImage: []
 jsonld: [{"@type":"Article","image":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_6_44724739b4.png","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"@context":"https://schema.org","headline":"Project Staffing: The Process, Models, and Template That Actually Get Used","publisher":{"logo":{"url":"https://formester.com/logo.svg","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"A 7-step project staffing process, four staffing models compared side by side, a 9-field staffing plan template, and the request forms that keep intake out of your inbox.","dateModified":"2026-06-11","datePublished":"2025-04-20","mainEntityOfPage":"https://formester.com/blog/project-staffing/"}]

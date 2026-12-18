@@ -9,6 +9,7 @@ author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
 coverImgAlt: "An illustration of web form builders"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/What_is_a_form_builder_3b5fd6e27b.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

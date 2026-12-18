@@ -9,6 +9,7 @@ author: "Piyush Singhania"
 authorProfile: "https://www.linkedin.com/in/piyushsinghaniya/"
 coverImgAlt: "Cover image for the blog, \"single page form vs multi page form\""
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/single_page_vs_multi_page_forms_6e3ca6eb3f.png","width":1200,"height":631}
 metaImage: [{"id":130,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/single_page_vs_multi_page_forms_9420281900.png"},{"id":131,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/single_page_vs_multi_page_forms_easy_to_edit_0060bc8508.svg"},{"id":132,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/single_page_vs_multi_page_forms_less_loading_time_9e586e073a.svg"},{"id":134,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/single_page_vs_multi_page_forms_less_overwhelming_9f56b0156a.svg"},{"id":137,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/single_page_vs_multi_page_forms_similar_questions_e973fa3f3e.svg"},{"id":136,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/single_page_vs_multi_page_forms_toggle_form_type_a7e2c75ba0.png"},{"id":135,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/single_page_vs_multi_page_forms_multiple_page_form_fb0647918e.png"},{"id":133,"imageURL":"https://formester-strapi.s3.ap-south-1.amazonaws.com/single_page_vs_multi_page_forms_multi_page_form_example_2dbf93d084.png"}]
 jsonld: []

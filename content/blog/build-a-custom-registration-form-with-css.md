@@ -9,6 +9,7 @@ author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "cover of a blog post about building a custom registration form with css"
 featured: false
+category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/cover_of_a_blog_post_about_building_a_custom_registration_form_with_css_f1da1488a1.png","width":1214,"height":630}
 metaImage: []
 jsonld: []

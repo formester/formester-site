@@ -9,6 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "an illustration of how to link squarespace forms to google sheets"
 featured: false
+category: "automation-and-integrations"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_how_to_link_squarespace_forms_to_google_sheets_dbfb0c19c3.png","width":1214,"height":630}
 metaImage: []
 jsonld: [{"@type":"Article","image":"https://formester.com/blog/how-to-link-squarespace-forms-to-google-sheets/preview.png","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"@context":"https://schema.org","headline":"How to Send Squarespace Forms to Google Sheets: 5 Methods That Actually Work in 2026","publisher":{"logo":{"url":"https://formester.com/logo.svg","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Five proven ways to send Squarespace form responses to Google Sheets in 2026: native Drive sync, Zapier, Make, Sheet Monkey, and a no-Zapier Formester embed.","dateModified":"2026-06-10","datePublished":"2025-02-16","mainEntityOfPage":"https://formester.com/blog/how-to-link-squarespace-forms-to-google-sheets/"}]
