@@ -7,7 +7,7 @@
       placeholder="Describe your quiz, paste questions, or add a PDF or image..."
       suggestionsTitle="Try one of these quiz prompts"
       templatesUrl="/templates/categories/quizzes/"
-      templatesText="Prefer a ready-made one? Browse 20 quiz templates"
+      templatesText="Prefer a ready-made one? Browse 50+ quiz templates"
       :title="c0_title"
       :suggestions="c0_suggestions"
       :footerItems="c0_footerItems"
@@ -272,7 +272,7 @@
             <div class="fmstr-cmp-start-from-template__inner">
               <header class="fmstr-cmp-start-from-template__header">
                 <h2 id="fmstr-cmp-start-from-template-heading" class="fmstr-cmp-start-from-template__heading">
-                  Start from 20 ready-to-use quiz templates
+                  Start from 50+ ready-to-use quiz templates
                 </h2>
                 <p class="fmstr-cmp-start-from-template__sub">
                   Pick a ready-made quiz and adjust the questions, scoring, or design in the editor.
@@ -300,7 +300,7 @@
                       <path d="M9 3v18"></path>
                     </svg>
                   </span>
-                  <span class="fmstr-cmp-start-from-template__title">All quiz templates (20)</span>
+                  <span class="fmstr-cmp-start-from-template__title">All quiz templates (50+)</span>
                   <svg
                     class="fmstr-cmp-start-from-template__arrow"
                     width="16"
