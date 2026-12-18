@@ -269,7 +269,7 @@
       :description="c8_description"
       :title="c8_title"
       :button="c8_button"
-      :specificTemplate="c8_specificTemplate"
+      :categories="c8_categories"
       class="page-component-item"
     />
 
@@ -778,10 +778,52 @@ const c8_button = {
   type: 'Primary',
   showArrow: null,
 }
-const c8_specificTemplate = [
-  { id: 9202, text: 'employee-training-quiz-assessing-key-skills-46228' },
-  { id: 9203, text: 'general-knowledge-mcq-quiz-27608' },
-  { id: 9204, text: 'real-estate-lead-magnet-quiz-46232' },
+const c8_categories = [
+  {
+    id: 'education',
+    label: 'Education & Classroom',
+    slugs: [
+      'general-knowledge-mcq-quiz-27608',
+      'vocabulary-quiz-27609',
+      'parts-of-speech-quiz-46205',
+    ],
+  },
+  {
+    id: 'marketing',
+    label: 'Marketing & Lead Gen',
+    slugs: [
+      'product-recommendation-quiz',
+      'real-estate-lead-magnet-quiz-46232',
+      'b2b-product-finder-46217',
+    ],
+  },
+  {
+    id: 'training-hr',
+    label: 'Training & HR',
+    slugs: [
+      'employee-training-quiz-assessing-key-skills-46228',
+      'leadership-style-quiz',
+      'company-value-quiz-2785',
+    ],
+  },
+  {
+    id: 'trivia',
+    label: 'Trivia & Fun',
+    slugs: [
+      'funny-trivia-quiz-14818',
+      'word-quiz-27612',
+      'earth-day-knowledge-quiz-46184',
+    ],
+  },
+  {
+    id: 'industry',
+    label: 'Finance & Industry',
+    slugs: [
+      'financial-wellness-quiz-46204',
+      'real-estate-practice-quiz-46195',
+      'sales-qualified-lead-score-calculator-46230',
+    ],
+  },
 ]
 const c10_title = [
   {
