@@ -512,6 +512,8 @@ const startCards = [
     tagColor: 'rose',
     title: 'Practice test from lecture notes',
     body: 'With explanations students can retake against.',
+    link: '/ai-quiz-maker/',
+    linkText: 'Try our free AI quiz maker',
   },
 ]
 

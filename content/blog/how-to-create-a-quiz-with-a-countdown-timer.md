@@ -117,5 +117,5 @@ After building the quiz, click **“Save”** and then **“Publish”**. Share 
 ## Summary:
 In summary, adding a countdown timer to your quiz can add a sense of urgency and challenge to your audience which will help you assess their ability to work under pressure and be engaged with your quiz. 
 
-You can effortlessly build a really amazing quiz with little to no experience and add a countdown timer to it in just a few simple steps using Formester. **[Sign up to Formester and create your first timed quiz today!--It’s Free!](https://app.formester.com/users/sign_up)**
+You can draft a quiz in minutes with Formester's [free AI quiz generator](/ai-quiz-maker/) and turn on a built-in countdown timer on the Personal plan and up. [Sign up for Formester](https://app.formester.com/users/sign_up) to get started.
 

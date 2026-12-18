@@ -64,7 +64,7 @@ publishedAt: "2026-08-20T05:14:58.494Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_99e2a99609.png" alt="Formester homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>Formester never counts responses, which is an unusual position in a category that mostly prices by leads captured.</p>
+<p>Formester never counts responses, which is an unusual position in a category that mostly prices by leads captured. You can build scored or outcome funnels from a prompt or PDF with Formester's <a href="/ai-quiz-maker/">AI quiz maker</a>.</p>
 
 <p>Quiz auto-scoring is included on the free plan, along with drop-off analytics that show which question loses people. Conditional logic, which is what branches a quiz toward different outcomes, arrives on the Personal plan at $13 a month.</p>
 
