@@ -1,5 +1,5 @@
 import getRoutes, { getPageRoutes, getTemplateRoutes, getWorkflowTemplateRoutes } from '~/utils/getRoutes.js'
-import { TRANSLATIONS, alternateLinks } from '~/i18n/routes.js'
+import { TRANSLATIONS } from '~/i18n/routes.js'
 
 // Cache for sitemap data
 let sitemapCache = null
@@ -29,15 +29,12 @@ export default defineEventHandler(async () => {
       ...workflowTemplates.map(item => ({ loc: item.url, lastmod: item.lastmod }))
     ]
 
-    // Every language version of a translated page lists all of them as
-    // xhtml:link alternates. Home and pricing aren't in the page walk, so
-    // they're added here and merged with the module's own entries by URL.
+    // Every language version of a translated page is listed. Home and pricing
+    // aren't in the page walk, so they're added here and merged with the
+    // module's own entries by URL. The hreflang links are only in each page's
+    // head: xhtml:link entries here make Chrome show the sitemap as plain text.
     for (const path of TRANSLATIONS.flatMap(entry => Object.values(entry))) {
       if (!result.some(item => item.loc === path)) result.push({ loc: path })
-    }
-    for (const item of result) {
-      const alternatives = alternateLinks(item.loc)
-      if (alternatives.length) item.alternatives = alternatives
     }
 
     // Cache the result
