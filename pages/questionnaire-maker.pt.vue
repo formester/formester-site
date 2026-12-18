@@ -206,9 +206,10 @@
                 </h2>
                 <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
                   Muita gente usa as três palavras para a mesma coisa. A diferença mostra por qual modelo começar. Leia
-                  mais em <a :href="lp('/blog/survey-vs-questionnaire/')">pesquisa ou questionário (em inglês)</a> ou compare
-                  opções no nosso guia
-                  <a :href="lp('/blog/best-questionnaire-software/')">melhores softwares de questionário (em inglês)</a>.
+                  mais em <a :href="lp('/blog/survey-vs-questionnaire/')">pesquisa ou questionário (em inglês)</a> ou
+                  compare opções no nosso guia
+                  <a :href="lp('/blog/best-questionnaire-software/')">melhores softwares de questionário (em inglês)</a
+                  >.
                 </p>
               </header>
 

@@ -206,8 +206,8 @@
                 </h2>
                 <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
                   Muchas veces se usan las tres palabras para lo mismo. La diferencia te dice con qué plantilla empezar.
-                  Lee más en <a :href="lp('/blog/survey-vs-questionnaire/')">encuesta o cuestionario (en inglés)</a>, o compara
-                  opciones en nuestra guía
+                  Lee más en <a :href="lp('/blog/survey-vs-questionnaire/')">encuesta o cuestionario (en inglés)</a>, o
+                  compara opciones en nuestra guía
                   <a :href="lp('/blog/best-questionnaire-software/')">mejor software de cuestionarios (en inglés)</a>.
                 </p>
               </header>

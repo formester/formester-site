@@ -208,8 +208,8 @@
                 <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
                   Die drei Begriffe werden oft gleich verwendet. Der Unterschied zeigt Ihnen, mit welcher Vorlage Sie am
                   besten starten. Mehr dazu lesen Sie unter
-                  <a :href="lp('/blog/survey-vs-questionnaire/')">Umfrage oder Fragebogen (Englisch)</a>, oder vergleichen
-                  Sie die Optionen in unserem Ratgeber
+                  <a :href="lp('/blog/survey-vs-questionnaire/')">Umfrage oder Fragebogen (Englisch)</a>, oder
+                  vergleichen Sie die Optionen in unserem Ratgeber
                   <a :href="lp('/blog/best-questionnaire-software/')">beste Fragebogen-Software (Englisch)</a>.
                 </p>
               </header>

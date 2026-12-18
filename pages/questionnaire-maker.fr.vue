@@ -211,7 +211,9 @@
                   commencer. Pour aller plus loin, lisez
                   <a :href="lp('/blog/survey-vs-questionnaire/')">sondage ou questionnaire (en anglais)</a>, ou comparez
                   les options dans notre guide
-                  <a :href="lp('/blog/best-questionnaire-software/')">meilleurs logiciels de questionnaire (en anglais)</a>.
+                  <a :href="lp('/blog/best-questionnaire-software/')"
+                    >meilleurs logiciels de questionnaire (en anglais)</a
+                  >.
                 </p>
               </header>
 
