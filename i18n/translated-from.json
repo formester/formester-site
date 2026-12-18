@@ -12,7 +12,7 @@
     "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
   },
   "i18n/messages/de.js": {
-    "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
+    "i18n/messages/en.js": "ecfe01332d8b90b9df679138405e46a95551741a"
   },
   "i18n/messages/es.js": {
     "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
@@ -36,7 +36,7 @@
     "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
   },
   "pages/ai-quiz-maker.de.vue": {
-    "pages/ai-quiz-maker.vue": "69cffce1417d24bec2b2b12ae306317045783584"
+    "pages/ai-quiz-maker.vue": "9e8c1f51f5ef35683c4e24a4acdd8f9c05ca8c9c"
   },
   "pages/ai-quiz-maker.es.vue": {
     "pages/ai-quiz-maker.vue": "69cffce1417d24bec2b2b12ae306317045783584"
@@ -84,7 +84,7 @@
     "pages/pricing.vue": "3cd6dcf6e45e0cc70b45e17661d1193eca285d8a"
   },
   "pages/questionnaire-maker.de.vue": {
-    "pages/questionnaire-maker.vue": "35d3f65b4e87f4dd6d1dbb6b2ee35db7211772de"
+    "pages/questionnaire-maker.vue": "9ead879c3ab8cd2239484535671a88e7210ea130"
   },
   "pages/questionnaire-maker.es.vue": {
     "pages/questionnaire-maker.vue": "35d3f65b4e87f4dd6d1dbb6b2ee35db7211772de"

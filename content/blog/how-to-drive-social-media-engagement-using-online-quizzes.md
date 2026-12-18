@@ -321,4 +321,4 @@ Incorporating online quizzes into your brand's online presence can be a game-cha
 
 With its user-friendly interface, customization options, and seamless integrations, Formester empowers businesses to create captivating quizzes that engage their audience and drive results. 
 
-So, why wait? [Start creating attention-grabbing quizzes today](/) and witness the power of interactive content to enhance your brand's online presence, increase social media engagement, and build stronger connections with your audience.
+Try Formester's [AI quiz generator](/ai-quiz-maker/) today to create interactive quizzes that grow your brand's online presence and social media engagement.

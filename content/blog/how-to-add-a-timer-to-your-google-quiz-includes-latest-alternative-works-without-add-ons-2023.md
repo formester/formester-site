@@ -204,7 +204,7 @@ Although the installation and setup associated with these add-ons is quite easy 
 
 It is nevertheless time-consuming and still comes with a few limitations.
 
-Formester serves as a one-stop platform for all your form-building needs!
+Formester serves as a one-stop platform for all your form-building needs, including an [online quiz maker](/ai-quiz-maker/) with auto-scoring on Free and built-in countdown timers on the Personal plan and up.
 
 From simple design processes and customizable templates, to setting up [advanced features like conditional logic and the much discussed date and time constraints](/features/);
 

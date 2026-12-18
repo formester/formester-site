@@ -85,7 +85,8 @@
     />
 
     <TemplateSection
-      description="Starten Sie mit einer von mehr als 70 kostenlosen Vorlagen für Umfragen und Fragebögen und passen Sie dann die Fragen an."
+      slug="questionnaire-maker"
+      description="Starten Sie mit einer von mehr als 70 kostenlosen Vorlagen für Umfragen und Fragebögen und passen Sie dann die Fragen an. Die Vorlagen sind auf Englisch."
       :title="templatesTitle"
       :button="templatesButton"
       :specificTemplate="templates"
@@ -207,7 +208,9 @@
                 <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
                   Die drei Begriffe werden oft gleich verwendet. Der Unterschied zeigt Ihnen, mit welcher Vorlage Sie am
                   besten starten. Mehr dazu lesen Sie unter
-                  <a :href="lp('/blog/survey-vs-questionnaire/')">Umfrage oder Fragebogen (Englisch)</a>.
+                  <a :href="lp('/blog/survey-vs-questionnaire/')">Umfrage oder Fragebogen (Englisch)</a>, oder vergleichen
+                  Sie die Optionen in unserem Ratgeber
+                  <a :href="lp('/blog/best-questionnaire-software/')">beste Fragebogen-Software (Englisch)</a>.
                 </p>
               </header>
 
@@ -291,7 +294,7 @@ const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 const heroTitle = [{ text: 'Fragebogen online erstellen: kostenlos und mit KI', highlight: false, color: '#000000' }]
 const heroDescription =
-  'Beschreiben Sie, was Sie fragen möchten, fügen Sie vorhandene Fragen ein oder laden Sie ein PDF oder Bild hoch. Die KI erstellt einen Entwurf, den Sie bearbeiten und dann per Link, QR-Code oder Einbettung teilen. Im Free-Tarif gibt es kein Limit für Fragebögen oder Antworten.'
+  'Beschreiben Sie, was Sie fragen möchten, fügen Sie vorhandene Fragen ein oder laden Sie ein PDF oder Bild hoch. Unser KI-Fragebogen-Generator erstellt einen Entwurf, den Sie bearbeiten und dann per Link, QR-Code oder Einbettung teilen. Im Free-Tarif gibt es kein Limit für Fragebögen oder Antworten.'
 // The suggestions are prompts the AI receives, so they're written as short briefs.
 const heroSuggestions = [
   {
@@ -555,8 +558,8 @@ const teams = [
 const templatesTitle = [{ text: 'Kostenlose Fragebogen-Vorlagen', highlight: false }]
 const templatesButton = { link: lp('/templates/categories/survey-forms/'), text: 'Weitere Vorlagen' }
 const templates = [
-  { text: 'market-research-survey-701' },
-  { text: 'likert-scale-survey-27591' },
+  { text: 'client-onboarding-questionnaire' },
+  { text: 'interview-questionnaire-form-31420' },
   { text: 'medical-questionnaire-25366' },
 ]
 
@@ -631,8 +634,8 @@ const faqList = [
   },
   {
     id: 9403,
-    header: 'Kann KI einen Fragebogen erstellen?',
-    body: 'Ja. Beschreiben Sie das Thema und wer antworten soll. Die KI schreibt die Fragen und wählt für jede einen Typ aus. Sie können auch ein PDF oder ein Foto eines Papierfragebogens hochladen, und die KI macht daraus einen Online-Fragebogen. Lesen und bearbeiten Sie den Entwurf, bevor Sie ihn teilen.',
+    header: 'Kann ein KI-Fragebogen-Generator aus meinem Thema oder PDF einen Fragebogen erstellen?',
+    body: 'Ja. Beschreiben Sie das Thema und wer antworten soll. Der KI-Fragebogen-Generator von Formester schreibt die Fragen und wählt für jede einen Typ aus. Sie können auch ein PDF oder ein Foto eines Papierfragebogens hochladen, und die KI macht daraus einen Online-Fragebogen. Lesen und bearbeiten Sie den Entwurf, bevor Sie ihn teilen.',
   },
   {
     id: 9404,

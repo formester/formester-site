@@ -49,7 +49,7 @@ You do not get full control over how the survey works or how responses are handl
 **Extra costs add up quickly**
 Some helpful features need other tools or paid add ons, which increases the total cost.
 
-If you want something easier to use, more flexible, and better for your budget, tools like Formester offer all the features you need without the complications.
+If you want something easier to use, more flexible, and better for your budget, tools like Formester offer all the features you need without the complications. For a side-by-side breakdown of free response limits across platforms, see our guide to the [best free survey tools](/blog/best-free-survey-tools/).
 
 ## List of Top 10 SurveyMonkey Alternative in 2024 
 Here is a detailed list of all the different tools that effectively act as the best alternative to SurveyMonkey;

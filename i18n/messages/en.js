@@ -146,6 +146,10 @@ export default {
     useTemplate: 'Use template',
   },
 
+  templateSection: {
+    categories: 'Template categories',
+  },
+
   templatePreview: {
     label: 'Form preview',
     banner: "This is a read-only preview — responses won't be saved",

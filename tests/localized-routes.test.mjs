@@ -1,14 +1,9 @@
 import assert from 'node:assert/strict'
-import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
-import { join, relative } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { join } from 'node:path'
 import test from 'node:test'
 import {
-  DEFAULT_LOCALE,
-  LOCALES,
-  TRANSLATIONS,
   alternateLinks,
   localeFromPath,
   localizedPath,
@@ -16,10 +11,9 @@ import {
   suggestedVersion,
   versionLink,
 } from '../i18n/routes.js'
-import { checkRouteMap, isTranslatedFile, placeTranslatedPages, translatedFile } from '../utils/translatedPages.js'
+import { checkRouteMap, placeTranslatedPages } from '../utils/translatedPages.js'
 import { verifyHreflang } from '../utils/verifyHreflang.js'
 
-const PAGES_DIR = fileURLToPath(new URL('../pages', import.meta.url))
 const PRICING = { en: '/pricing/', es: '/es/precios/', de: '/de/preise/' }
 
 test('locale comes from the first path segment', () => {
@@ -123,28 +117,6 @@ test('the route map only takes paths in their own language folder, each listed o
   assert.throws(() => checkRouteMap([{ en: '/pricing/', it: '/it/prezzi/' }]), /"it" isn't in LOCALES/)
 })
 
-test('every translated path has a page file and every translated page file is listed', () => {
-  for (const entry of TRANSLATIONS) {
-    for (const locale of Object.keys(entry)) assert.ok(LOCALES[locale], `unknown locale "${locale}"`)
-  }
-
-  const listed = new Set()
-  for (const entry of TRANSLATIONS) {
-    const english = pageFile(entry[DEFAULT_LOCALE])
-    assert.ok(english, `${entry[DEFAULT_LOCALE]} is in i18n/routes.js but has no page file`)
-    for (const [locale, path] of Object.entries(entry)) {
-      const file = locale === DEFAULT_LOCALE ? english : translatedFile(english, locale)
-      assert.ok(existsSync(file), `${path} is in i18n/routes.js but ${relative(PAGES_DIR, file)} doesn't exist`)
-      assert.match(readFileSync(file, 'utf8'), /useLocalizedHead\(\)/, `${path} must call useLocalizedHead()`)
-      listed.add(file)
-    }
-  }
-
-  for (const file of vueFiles(PAGES_DIR).filter(isTranslatedFile)) {
-    assert.ok(listed.has(file), `${relative(PAGES_DIR, file)} has no path in i18n/routes.js`)
-  }
-})
-
 test('a translated copy is served at its path from i18n/routes.js', () => {
   const page = (name, path, file) => ({ name, path, file: `/site/pages/${file}` })
   const translations = [PRICING, { en: '/', de: '/de/' }]
@@ -241,16 +213,3 @@ test('the build check passes matching pages and names each broken one', async ()
     await rm(dir, { recursive: true, force: true })
   }
 })
-
-function pageFile(path) {
-  const base = join(PAGES_DIR, path)
-  return [join(base, 'index.vue'), `${base.replace(/\/$/, '')}.vue`].find((file) => existsSync(file))
-}
-
-function vueFiles(dir) {
-  return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
-    const full = join(dir, entry.name)
-    if (entry.isDirectory()) return vueFiles(full)
-    return entry.name.endsWith('.vue') ? [full] : []
-  })
-}

@@ -1,0 +1,22 @@
+# Runs the translation tests on every pull request. The check fails when a
+# translated page is behind its English source (see i18n/translated-from.json),
+# so whoever edits an English money page sees which translations need updating.
+name: Translations
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      # --ignore-scripts skips nuxt prepare, which these tests don't need.
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run test:i18n
