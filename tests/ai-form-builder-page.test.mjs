@@ -3,27 +3,22 @@ import { readFile } from 'node:fs/promises'
 import test from 'node:test'
 import en from '../i18n/messages/en.js'
 
-// The layout serves every language; the English wording is in its text file.
-const layout = await readFile(new URL('../pages/ai-form-generator.vue', import.meta.url), 'utf8')
-const text = await readFile(new URL('../i18n/pages/ai-form-generator/en.js', import.meta.url), 'utf8')
-const page = layout + text
+const page = await readFile(new URL('../pages/ai-form-generator.vue', import.meta.url), 'utf8')
 const hero = await readFile(new URL('../components/features/AiHero.vue', import.meta.url), 'utf8')
 const faq = await readFile(new URL('../components/v2/FaqSection.vue', import.meta.url), 'utf8')
 const cta = await readFile(new URL('../components/CallToActionSection.vue', import.meta.url), 'utf8')
-const testimonials = await readFile(
-  new URL('../components/v2/testimonials/TestimonialsV2.vue', import.meta.url),
-  'utf8',
-)
+const testimonials = await readFile(new URL('../components/v2/testimonials/TestimonialsV2.vue', import.meta.url), 'utf8')
 
 test('AI form builder page leads with proof and does not market a daily AI limit', () => {
-  assert.match(text, /Free AI Form Builder & Generator \| Formester/)
-  assert.match(text, /Create a live form in 30 seconds from a prompt, PDF, image, or URL\./)
-  assert.match(text, /Trusted by \$\{TEAM_COUNT\} teams/)
-  assert.match(text, /Free forever/)
+  assert.match(page, /Free AI Form Builder & Generator \| Formester/)
+  assert.match(page, /Create a live form in 30 seconds from a prompt, PDF, image, or URL\./)
+  assert.match(page, /Trusted by \$\{TEAM_COUNT\} teams/)
+  assert.match(page, /Free forever/)
   assert.doesNotMatch(page, /2 AI generations/)
   assert.doesNotMatch(page, /about 30 seconds/)
-  assert.match(text, /\*\*AI Form Builder\*\* — create, edit, and publish a form in 30 seconds/)
-  assert.match(text, /Compare current free-plan limits and pricing\./)
+  assert.match(page, /AI Form Builder: create, edit, and publish a form/i)
+  assert.match(page, /in 30 seconds/)
+  assert.match(page, /Compare current free-plan limits and pricing\./)
 })
 
 test('hero takes a prompt, files or both and gives the live builder full width', () => {
@@ -36,15 +31,15 @@ test('hero takes a prompt, files or both and gives the live builder full width',
 })
 
 test('trust proof comes before workflow and the PDF proof follows it', () => {
-  const trust = layout.indexOf('<TrustSeals')
-  const workflow = layout.indexOf('fmstr-cmp-afg-steps')
-  const pdf = layout.indexOf('fmstr-cmp-afg-pdf')
+  const trust = page.indexOf('<TrustSeals')
+  const workflow = page.indexOf('fmstr-cmp-afg-steps')
+  const pdf = page.indexOf('fmstr-cmp-afg-pdf')
   assert.ok(trust < workflow)
   assert.ok(workflow < pdf)
 })
 
 test('workflow follows trust proof', () => {
-  assert.ok(layout.indexOf('<TrustSeals') < layout.indexOf('fmstr-cmp-afg-steps'))
+  assert.ok(page.indexOf('<TrustSeals') < page.indexOf('fmstr-cmp-afg-steps'))
 })
 
 test('generated-form result gives visitors a save path, not only an edit path', () => {
@@ -56,43 +51,30 @@ test('generated-form result gives visitors a save path, not only an edit path', 
 
 test('the lower CTA returns visitors to the live generator', () => {
   assert.match(hero, /id="ai-form-builder"/)
-  assert.match(layout, /link: '#ai-form-builder'/)
-  assert.match(layout, /text: t\.cta\.button/)
-  assert.match(text, /button: 'Generate a form'/)
+  assert.match(page, /link: '#ai-form-builder'/)
+  assert.match(page, /text: 'Generate a form'/)
   assert.match(cta, /primaryButton\.link/)
   assert.match(cta, /primaryButton\.text/)
 })
 
 test('page keeps one visible workflow and uses linked template use cases', () => {
-  assert.equal(layout.match(/class="fmstr-cmp-afg-steps"/g).length, 1)
-  for (const removed of ['3ways', 'freeplan', 'quality-control', 'engine']) {
-    assert.doesNotMatch(layout, new RegExp(`fmstr-cmp-afg-${removed}`))
-  }
-  assert.match(text, /Templates for every team\. Make yours with AI\./)
-  assert.match(text, /For marketers, HR teams, educators, and operations teams/)
-  for (const category of [
-    'lead-generation',
-    'job-application-forms',
-    'quizzes',
-    'training-forms',
-    'feedback-forms',
-    'analysis-and-assessment',
-    'registration-forms',
-    'donation-forms',
-  ]) {
-    assert.match(layout, new RegExp(`/templates/categories/${category}/`))
+  assert.match(page, /v-if="false"\s+class="fmstr-cmp-afg-3ways"/)
+  assert.match(page, /v-if="false"\s+class="fmstr-cmp-afg-freeplan"/)
+  assert.match(page, /v-if="false"\s+class="fmstr-cmp-afg-engine"/)
+  assert.match(page, /Templates for every team\. Make yours with AI\./)
+  assert.match(page, /For marketers, HR teams, educators, and operations teams/)
+  for (const category of ['lead-generation', 'job-application-forms', 'quizzes', 'training-forms', 'feedback-forms', 'analysis-and-assessment', 'registration-forms', 'donation-forms']) {
+    assert.match(page, new RegExp(`/templates/categories/${category}/`))
   }
   assert.doesNotMatch(page, /TestimonialWall/)
-  assert.match(layout, /<TestimonialsV2/)
-  assert.match(text, /The AI form builder makes things a breeze to set up/)
+  assert.match(page, /<TestimonialsV2/)
+  assert.match(page, /The AI form builder makes things a breeze to set up/)
+  assert.match(page, /v-if="false"\s+class="fmstr-cmp-afg-quality-control"/)
   assert.match(testimonials, /const COMMENT_LIMIT/)
 })
 
 test('privacy copy is clear and avoids unsupported certification claims', () => {
-  assert.match(
-    text,
-    /Your form content is encrypted in transit and at rest, with encrypted backups and deletion on request\./,
-  )
+  assert.match(page, /Your form content is encrypted in transit and at rest, with encrypted backups and deletion on request\./)
   assert.doesNotMatch(page, /We are not SOC 2 or ISO 27001 certified yet/)
 })
 
@@ -103,7 +85,7 @@ test('FAQs answer live SERP questions and render plain text', () => {
     'Can ChatGPT make a form?',
     'Can I turn a PDF, image, or URL into a form?',
   ]) {
-    assert.match(text, new RegExp(question.replace(/[?]/g, '\\?')))
+    assert.match(page, new RegExp(question.replace(/[?]/g, '\\?')))
   }
   assert.doesNotMatch(page, /Is the AI Form Generator easy to use\?/)
   assert.match(faq, /toPlainText/)

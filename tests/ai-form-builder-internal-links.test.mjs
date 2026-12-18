@@ -27,9 +27,7 @@ test('AI form builder has proof anchors for editorial internal links', () => {
 
 test('priority source pages link contextually to the matching AI builder proof', async () => {
   for (const [path, href] of sources) {
-    // Most links are in the page's text file, the rest in its layout.
-    const text = path.replace(/^pages\/(.+)\.vue$/, 'i18n/pages/$1/en.js')
-    const source = (await read(path)) + (await read(text).catch(() => ''))
+    const source = await read(path)
     assert.match(source, new RegExp(href.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')))
   }
 })

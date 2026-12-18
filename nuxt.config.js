@@ -4,8 +4,7 @@ import { NOT_FOUND_PRERENDER_ROUTE, applyNotFoundFallback, verifyNotFoundFallbac
 import { STRAPI_URL, APP_URL } from './constants/urls'
 import { verifyPrerenderedPages } from './utils/verifyPrerenderedPages.js'
 import { verifyHreflang } from './utils/verifyHreflang.js'
-import { addTranslatedPages } from './utils/translatedPages.js'
-import { TRANSLATIONS } from './i18n/routes.js'
+import { placeTranslatedPages } from './utils/translatedPages.js'
 import { verifyNoRateLimitedRequests } from './utils/fetchWithRetry.js'
 
 // Workflow template routes from the API, checked once the build is done.
@@ -75,17 +74,6 @@ export default defineNuxtConfig({
     exclude: ['/status/**', '/design-preview', NOT_FOUND_PRERENDER_ROUTE]
   },
 
-  hooks: {
-    'pages:extend': (pages) => addTranslatedPages(pages),
-
-    // Don't make visitors download a page's text in the languages they aren't reading.
-    'build:manifest'(manifest) {
-      for (const [file, entry] of Object.entries(manifest)) {
-        if (file.startsWith('i18n/pages/')) entry.prefetch = false
-      }
-    },
-  },
-
   // Global CSS: https://go.nuxtjs.dev/config-css
   css: ['~/assets/css/design-tokens.css', '~/assets/css/bootstrap.min.css', '~/assets/css/main.css'],
 
@@ -97,6 +85,11 @@ export default defineNuxtConfig({
     '~/plugins/consent.client.js',
     '~/plugins/bootstrap.client.js'
   ],
+
+  // pages/pricing.de.vue is served at /de/preise/, the path i18n/routes.js gives it.
+  hooks: {
+    'pages:extend': (pages) => placeTranslatedPages(pages),
+  },
 
   // Auto import components
   components: true,
@@ -280,12 +273,8 @@ export default defineNuxtConfig({
         const workflowTemplateUrls = workflowTemplates.map(item => item.url)
         requiredWorkflowTemplateRoutes = workflowTemplateUrls
 
-        // Translated pages share the English page's file, so the walk over pages/ can't see them.
-        const translatedUrls = TRANSLATIONS.flatMap(entry => Object.values(entry))
-
         const allRoutes = [
           ...pageUrls,
-          ...translatedUrls,
           ...blogUrls,
           ...templateUrls,
           ...workflowTemplateUrls

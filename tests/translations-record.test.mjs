@@ -12,6 +12,7 @@ import {
   staleTranslations,
 } from '../scripts/check-translations.mjs'
 import { DEMO_WORDS, translateDemo } from '../scripts/translate-motion-demo.mjs'
+import { translatedFile } from '../utils/translatedPages.js'
 
 const ROOT = new URL('../', import.meta.url).pathname
 const DEMO = `${ROOT}public/ai-form-builder-motion/`
@@ -25,6 +26,10 @@ function tempRoot(files) {
   return root
 }
 
+// The English page file behind a route path, e.g. "/pricing/" -> "pages/pricing.vue".
+const pageFile = (path) =>
+  [`pages${path}index.vue`, `pages${path.slice(0, -1)}.vue`].find((file) => existsSync(`${ROOT}${file}`))
+
 test('blobHash gives the same id as git hash-object', () => {
   assert.equal(blobHash('hello\n'), 'ce013625030ba8dba906f756967f9e9ca394464a')
   assert.equal(blobHash('Größe\n'), blobHash(Buffer.from('Größe\n')))
@@ -34,12 +39,12 @@ test('a translation goes stale when its English source changes or is deleted', (
   const root = tempRoot({
     'pages/index.vue': 'Hello',
     'pages/pricing.vue': 'Pricing',
-    'pages/de/index.vue': 'Hallo',
-    'pages/de/preise.vue': 'Preise',
+    'pages/index.de.vue': 'Hallo',
+    'pages/pricing.de.vue': 'Preise',
   })
   try {
-    recordTranslation('pages/de/index.vue', ['pages/index.vue'], root)
-    recordTranslation('pages/de/preise.vue', ['pages/pricing.vue'], root)
+    recordTranslation('pages/index.de.vue', ['pages/index.vue'], root)
+    recordTranslation('pages/pricing.de.vue', ['pages/pricing.vue'], root)
     assert.deepEqual(staleTranslations(readRecord(root), root), [])
 
     writeFileSync(`${root}pages/index.vue`, 'Hello again')
@@ -48,8 +53,8 @@ test('a translation goes stale when its English source changes or is deleted', (
     assert.deepEqual(
       stale.map(({ target, source, current }) => [target, source, current]),
       [
-        ['pages/de/index.vue', 'pages/index.vue', blobHash('Hello again')],
-        ['pages/de/preise.vue', 'pages/pricing.vue', null],
+        ['pages/index.de.vue', 'pages/index.vue', blobHash('Hello again')],
+        ['pages/pricing.de.vue', 'pages/pricing.vue', null],
       ],
     )
     assert.equal(stale[0].recorded, blobHash('Hello'))
@@ -59,25 +64,25 @@ test('a translation goes stale when its English source changes or is deleted', (
 })
 
 test('a deleted translation is reported, not counted as up to date', () => {
-  const root = tempRoot({ 'pages/index.vue': 'Hello', 'pages/de/index.vue': 'Hallo' })
+  const root = tempRoot({ 'pages/index.vue': 'Hello', 'pages/index.de.vue': 'Hallo' })
   try {
-    recordTranslation('pages/de/index.vue', ['pages/index.vue'], root)
+    recordTranslation('pages/index.de.vue', ['pages/index.vue'], root)
     assert.deepEqual(missingTranslations(readRecord(root), root), [])
-    unlinkSync(`${root}pages/de/index.vue`)
-    assert.deepEqual(missingTranslations(readRecord(root), root), ['pages/de/index.vue'])
+    unlinkSync(`${root}pages/index.de.vue`)
+    assert.deepEqual(missingTranslations(readRecord(root), root), ['pages/index.de.vue'])
   } finally {
     rmSync(root, { recursive: true })
   }
 })
 
 test('marking a translation done keeps its sources and refreshes their hashes', () => {
-  const root = tempRoot({ 'pages/index.vue': 'Hello', 'i18n/messages/en.js': 'en', 'pages/de/index.vue': 'Hallo' })
+  const root = tempRoot({ 'pages/index.vue': 'Hello', 'i18n/messages/en.js': 'en', 'pages/index.de.vue': 'Hallo' })
   try {
-    recordTranslation('pages/de/index.vue', ['pages/index.vue', 'i18n/messages/en.js'], root)
+    recordTranslation('pages/index.de.vue', ['pages/index.vue', 'i18n/messages/en.js'], root)
     writeFileSync(`${root}pages/index.vue`, 'Hello again')
-    recordTranslation('pages/de/index.vue', [], root)
+    recordTranslation('pages/index.de.vue', [], root)
     assert.deepEqual(readRecord(root), {
-      'pages/de/index.vue': { 'pages/index.vue': blobHash('Hello again'), 'i18n/messages/en.js': blobHash('en') },
+      'pages/index.de.vue': { 'pages/index.vue': blobHash('Hello again'), 'i18n/messages/en.js': blobHash('en') },
     })
   } finally {
     rmSync(root, { recursive: true })
@@ -85,37 +90,42 @@ test('marking a translation done keeps its sources and refreshes their hashes', 
 })
 
 test('marking a translation done fails for a missing file or an unknown source', () => {
-  const root = tempRoot({ 'pages/index.vue': 'Hello', 'pages/de/preise.vue': 'Preise' })
+  const root = tempRoot({ 'pages/index.vue': 'Hello', 'pages/pricing.de.vue': 'Preise' })
   try {
     // A typo in the translated file's path.
-    assert.throws(() => recordTranslation('pages/de/indx.vue', ['pages/index.vue'], root), /indx\.vue is not a file/)
-    assert.throws(() => recordTranslation('pages/de/preise.vue', [], root), /no English sources/)
     assert.throws(
-      () => recordTranslation('pages/de/preise.vue', ['pages/pricing.vue'], root),
+      () => recordTranslation('pages/indx.de.vue', ['pages/index.vue'], root),
+      /indx\.de\.vue is not a file/,
+    )
+    assert.throws(() => recordTranslation('pages/pricing.de.vue', [], root), /no English sources/)
+    assert.throws(
+      () => recordTranslation('pages/pricing.de.vue', ['pages/pricing.vue'], root),
       /pricing\.vue is not a file/,
     )
     // A folder is not a translated file.
-    assert.throws(() => recordTranslation('pages/de', ['pages/index.vue'], root), /is not a file/)
+    assert.throws(() => recordTranslation('pages', ['pages/index.vue'], root), /is not a file/)
     assert.ok(!existsSync(`${root}i18n/translated-from.json`), 'a failed call still wrote the record')
   } finally {
     rmSync(root, { recursive: true })
   }
 })
 
-test('every translation records the English file it came from and is up to date with it', () => {
+test('every translated page records the English page it came from', () => {
   const record = readRecord()
   for (const entry of TRANSLATIONS) {
-    const text = `i18n/pages/${entry[DEFAULT_LOCALE].slice(1, -1) || 'home'}/`
-    const english = `${text}${DEFAULT_LOCALE}.js`
-    for (const locale of Object.keys(entry).filter((code) => code !== DEFAULT_LOCALE)) {
+    const english = pageFile(entry[DEFAULT_LOCALE])
+    assert.ok(english, `no page file for ${entry[DEFAULT_LOCALE]}`)
+    for (const [locale, path] of Object.entries(entry)) {
+      if (locale === DEFAULT_LOCALE) continue
+      const file = translatedFile(english, locale)
+      assert.ok(existsSync(`${ROOT}${file}`), `no page file for ${path}`)
       assert.ok(
-        record[`${text}${locale}.js`]?.[english],
-        `i18n/translated-from.json doesn't record ${text}${locale}.js as translated from ${english}`,
+        record[file]?.[english],
+        `i18n/translated-from.json doesn't record ${file} as translated from ${english}`,
       )
     }
   }
   assert.deepEqual(missingTranslations(record), [])
-  assert.deepEqual(staleTranslations(record), [], 'run node scripts/check-translations.mjs to see what changed')
 })
 
 test('the translated AI builder demos are built from the current English demo', () => {

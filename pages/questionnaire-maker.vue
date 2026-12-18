@@ -1,35 +1,37 @@
 <template>
   <div>
     <AiHero
-      :title="heading(t.hero.title, { color: '#000000' })"
-      :description="t.hero.description"
+      :description="c0_description"
       type="Form"
-      :buttonText="t.hero.button"
-      :placeholder="t.hero.placeholder"
-      :suggestionsTitle="t.hero.suggestionsTitle"
-      :templatesUrl="lp('/templates/categories/survey-forms/')"
-      :templatesText="t.hero.templatesLink"
-      :suggestions="suggestions"
-      :footerItems="t.hero.footer.map((text) => ({ text }))"
+      :hideIcons="false"
+      buttonText="Create free questionnaire"
+      placeholder="Describe your questionnaire, paste your questions, or add a PDF or image…"
+      suggestionsTitle="Try one of the most asked for"
+      templatesUrl="/templates/categories/survey-forms/"
+      templatesText="Prefer a ready-made one? Browse questionnaire templates"
+      badgeText="TRY IT NOW. NO SIGN-UP REQUIRED."
+      :title="c0_title"
+      :suggestions="c0_suggestions"
+      :footerItems="c0_footerItems"
       class="page-component-item"
     />
 
-    <TrustSeals class="page-component-item" />
+    <TrustSeals :title="c1_title" :logos="c1_logos" class="page-component-item" />
 
-    <Trustbadges :title="heading(t.trustBadges.title)" class="page-component-item" />
+    <Trustbadges :title="c2_title" :badges="c2_badges" class="page-component-item" />
 
     <FeatureShowcase
-      :description="t.steps.description"
+      :description="c3_description"
       steps
-      :title="heading(t.steps.title)"
-      :itemList="steps"
+      :title="c3_title"
+      :itemList="c3_itemList"
       class="page-component-item"
     />
 
     <ThreeColBenefits
-      :description="t.free.description"
-      :title="heading(t.free.title)"
-      :itemList="freeItems"
+      :description="c4_description"
+      :title="c4_title"
+      :itemList="c4_itemList"
       class="page-component-item"
     />
 
@@ -39,26 +41,116 @@
           <section class="fmstr-cmp-question-types" aria-labelledby="fmstr-cmp-question-types-heading">
             <div class="fmstr-cmp-question-types__inner">
               <header class="fmstr-cmp-question-types__header">
-                <span class="fmstr-cmp-question-types__eyebrow">{{ t.questionTypes.eyebrow }}</span>
+                <span class="fmstr-cmp-question-types__eyebrow">Question types</span>
                 <h2 id="fmstr-cmp-question-types-heading" class="fmstr-cmp-question-types__heading">
-                  {{ t.questionTypes.title }}
+                  Question types, and when to use each
                 </h2>
                 <p class="fmstr-cmp-question-types__sub">
-                  <TextWithLinks :text="t.questionTypes.description" />
+                  Pick the type that fits the answer you need. The AI can use all of them: short and long text,
+                  single and multiple choice, picture choice, dropdown, rating scale, star rating, ranking, matrix
+                  grid, number, date, <a href="/features/file-upload-forms/">file upload</a> and <a href="/features/electronic-signature/">signature</a>.
                 </p>
               </header>
 
               <div class="fmstr-cmp-question-types__grid">
-                <article v-for="type in questionTypes" :key="type.title" class="fmstr-cmp-question-types__card">
+                <article class="fmstr-cmp-question-types__card">
+                  <span class="fmstr-cmp-question-types__icon fmstr-cmp-question-types__icon--blue" aria-hidden="true">
+                    <svg
+                      width="22"
+                      height="22"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <line x1="3" y1="20" x2="21" y2="20"></line>
+                      <rect x="5" y="11" width="3.5" height="9" rx="0.5"></rect>
+                      <rect x="10.25" y="6" width="3.5" height="14" rx="0.5"></rect>
+                      <rect x="15.5" y="13" width="3.5" height="7" rx="0.5"></rect>
+                    </svg>
+                  </span>
+                  <h3 class="fmstr-cmp-question-types__title">Rating scale</h3>
+                  <p class="fmstr-cmp-question-types__desc">
+                    Use it to measure how much someone agrees or how satisfied they are. A 5-point scale is easy to answer. Keep the labels balanced, with as many positive points as negative ones.
+                  </p>
+                </article>
+
+                <article class="fmstr-cmp-question-types__card">
+                  <span class="fmstr-cmp-question-types__icon fmstr-cmp-question-types__icon--green" aria-hidden="true">
+                    <svg
+                      width="22"
+                      height="22"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                      <polyline points="9 12 11 14 15 10"></polyline>
+                    </svg>
+                  </span>
+                  <h3 class="fmstr-cmp-question-types__title">Single and multiple choice</h3>
+                  <p class="fmstr-cmp-question-types__desc">
+                    Use them for facts and fixed categories, like age group or which features someone uses. They are fast to answer and easy to chart. Keep the list short on phones.
+                  </p>
+                </article>
+
+                <article class="fmstr-cmp-question-types__card">
                   <span
-                    class="fmstr-cmp-question-types__icon"
-                    :class="`fmstr-cmp-question-types__icon--${type.color}`"
+                    class="fmstr-cmp-question-types__icon fmstr-cmp-question-types__icon--orange"
                     aria-hidden="true"
                   >
-                    <component :is="type.icon" :size="22" :stroke-width="2" />
+                    <svg
+                      width="22"
+                      height="22"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 20h9"></path>
+                      <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"></path>
+                    </svg>
                   </span>
-                  <h3 class="fmstr-cmp-question-types__title">{{ type.title }}</h3>
-                  <p class="fmstr-cmp-question-types__desc">{{ type.description }}</p>
+                  <h3 class="fmstr-cmp-question-types__title">Open text</h3>
+                  <p class="fmstr-cmp-question-types__desc">
+                    Use it when you want answers in people's own words, or when you don't know the options yet. Each one takes effort to answer, so use only a few per questionnaire.
+                  </p>
+                </article>
+
+                <article class="fmstr-cmp-question-types__card">
+                  <span
+                    class="fmstr-cmp-question-types__icon fmstr-cmp-question-types__icon--violet"
+                    aria-hidden="true"
+                  >
+                    <svg
+                      width="22"
+                      height="22"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <line x1="3" y1="6" x2="21" y2="6"></line>
+                      <line x1="3" y1="12" x2="21" y2="12"></line>
+                      <line x1="3" y1="18" x2="21" y2="18"></line>
+                      <circle cx="6" cy="6" r="1.5" fill="currentColor"></circle>
+                      <circle cx="6" cy="12" r="1.5" fill="currentColor"></circle>
+                      <circle cx="6" cy="18" r="1.5" fill="currentColor"></circle>
+                    </svg>
+                  </span>
+                  <h3 class="fmstr-cmp-question-types__title">Ranking</h3>
+                  <p class="fmstr-cmp-question-types__desc">
+                    Use it when you need to know what matters most, out of several options. People drag the options into order, so keep the list to about five.
+                  </p>
                 </article>
               </div>
             </div>
@@ -68,24 +160,24 @@
     </section>
 
     <ThreeColBenefits
-      :description="t.design.description"
-      :title="heading(t.design.title)"
-      :itemList="designItems"
+      :description="c8_description"
+      :title="c8_title"
+      :itemList="c8_itemList"
       class="page-component-item"
     />
 
     <ThreeColBenefits
-      :description="t.answers.description"
-      :title="heading(t.answers.title)"
-      :itemList="answersItems"
+      :description="c10_description"
+      :title="c10_title"
+      :itemList="c10_itemList"
       class="page-component-item"
     />
 
     <TemplateSection
-      :description="t.templates.description"
-      :title="heading(t.templates.title)"
-      :button="{ link: lp('/templates/categories/survey-forms/'), text: t.templates.button }"
-      :specificTemplate="templates"
+      :description="c14_description"
+      :title="c14_title"
+      :button="c14_button"
+      :specificTemplate="c14_specificTemplate"
       class="page-component-item"
     />
 
@@ -98,26 +190,275 @@
           >
             <div class="fmstr-cmp-who-builds-questionnaires__inner">
               <header class="fmstr-cmp-who-builds-questionnaires__header">
-                <span class="fmstr-cmp-who-builds-questionnaires__eyebrow">{{ t.teams.eyebrow }}</span>
+                <span class="fmstr-cmp-who-builds-questionnaires__eyebrow">Who builds with Formester</span>
                 <h2
                   id="fmstr-cmp-who-builds-questionnaires-heading"
                   class="fmstr-cmp-who-builds-questionnaires__heading"
                 >
-                  {{ t.teams.title }}
+                  Who builds questionnaires with Formester
                 </h2>
-                <p class="fmstr-cmp-who-builds-questionnaires__sub">{{ t.teams.description }}</p>
+                <p class="fmstr-cmp-who-builds-questionnaires__sub">
+                  Each card links to a template you can copy and edit.
+                </p>
               </header>
 
               <div class="fmstr-cmp-who-builds-questionnaires__grid">
-                <article v-for="team in teams" :key="team.title" class="fmstr-cmp-who-builds-questionnaires__card">
+                <article class="fmstr-cmp-who-builds-questionnaires__card">
                   <span class="fmstr-cmp-who-builds-questionnaires__icon" aria-hidden="true">
-                    <component :is="team.icon" :size="20" />
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M9 3v6"></path>
+                      <path d="M15 3v6"></path>
+                      <path d="M7 9h10v8a4 4 0 0 1-4 4h-2a4 4 0 0 1-4-4V9Z"></path>
+                      <path d="M9 3h6"></path>
+                    </svg>
                   </span>
-                  <h3 class="fmstr-cmp-who-builds-questionnaires__title">{{ team.title }}</h3>
-                  <p class="fmstr-cmp-who-builds-questionnaires__desc"><TextWithLinks :text="team.description" /></p>
-                  <a class="fmstr-cmp-who-builds-questionnaires__cta" :href="lp(team.path)">
-                    {{ team.button }}
-                    <ArrowRight :size="14" aria-hidden="true" />
+                  <h3 class="fmstr-cmp-who-builds-questionnaires__title">Market researchers</h3>
+                  <p class="fmstr-cmp-who-builds-questionnaires__desc">
+                    Brand awareness checks, product concept tests and customer segment studies. Use rating scales and matrix grids, then download the answers as a CSV file.
+                  </p>
+                  <a
+                    class="fmstr-cmp-who-builds-questionnaires__cta"
+                    href="https://formester.com/templates/market-research-survey-701/"
+                  >
+                    Market research template
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M5 12h14"></path>
+                      <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                  </a>
+                </article>
+
+                <article class="fmstr-cmp-who-builds-questionnaires__card">
+                  <span class="fmstr-cmp-who-builds-questionnaires__icon" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="9" cy="8" r="3"></circle>
+                      <circle cx="17" cy="9.5" r="2.2"></circle>
+                      <path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"></path>
+                      <path d="M14.5 19c0-2.3 1.6-4 3.5-4s3 1.2 3 3"></path>
+                    </svg>
+                  </span>
+                  <h3 class="fmstr-cmp-who-builds-questionnaires__title">HR and people teams</h3>
+                  <p class="fmstr-cmp-who-builds-questionnaires__desc">
+                    Engagement pulses, onboarding check-ins, exit interviews and training feedback. Read the results for each question as answers come in.
+                  </p>
+                  <a
+                    class="fmstr-cmp-who-builds-questionnaires__cta"
+                    href="https://formester.com/templates/employee-engagement-survey-template-17645/"
+                  >
+                    Engagement template
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M5 12h14"></path>
+                      <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                  </a>
+                </article>
+
+                <article class="fmstr-cmp-who-builds-questionnaires__card">
+                  <span class="fmstr-cmp-who-builds-questionnaires__icon" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"></path>
+                    </svg>
+                  </span>
+                  <h3 class="fmstr-cmp-who-builds-questionnaires__title">Customer success</h3>
+                  <p class="fmstr-cmp-who-builds-questionnaires__desc">
+                    <a href="/blog/how-to-make-a-net-promoter-score-survey/">NPS</a>, CSAT and follow-ups after a support ticket. Send one email to happy customers and another to unhappy ones, based on their score.
+                  </p>
+                  <a
+                    class="fmstr-cmp-who-builds-questionnaires__cta"
+                    href="https://formester.com/templates/customer-satisfaction-survey-696/"
+                  >
+                    CSAT template
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M5 12h14"></path>
+                      <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                  </a>
+                </article>
+
+                <article class="fmstr-cmp-who-builds-questionnaires__card">
+                  <span class="fmstr-cmp-who-builds-questionnaires__icon" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="9"></circle>
+                      <circle cx="12" cy="12" r="5"></circle>
+                      <circle cx="12" cy="12" r="1.5" fill="currentColor"></circle>
+                    </svg>
+                  </span>
+                  <h3 class="fmstr-cmp-who-builds-questionnaires__title">Marketing and lead generation</h3>
+                  <p class="fmstr-cmp-who-builds-questionnaires__desc">
+                    Lead qualification and content preference questionnaires. Add a <a href="/features/calculating-fields/">calculated score</a> to rank leads, and send answers to <a href="/integrations/mailchimp/">Mailchimp</a> or your CRM.
+                  </p>
+                  <a
+                    class="fmstr-cmp-who-builds-questionnaires__cta"
+                    href="https://formester.com/templates/categories/lead-generation/"
+                  >
+                    Lead-gen templates
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M5 12h14"></path>
+                      <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                  </a>
+                </article>
+
+                <article class="fmstr-cmp-who-builds-questionnaires__card">
+                  <span class="fmstr-cmp-who-builds-questionnaires__icon" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="3.5" y="5" width="17" height="15" rx="2"></rect>
+                      <path d="M3.5 10h17"></path>
+                      <path d="M8 3v4"></path>
+                      <path d="M16 3v4"></path>
+                    </svg>
+                  </span>
+                  <h3 class="fmstr-cmp-who-builds-questionnaires__title">Event and operations teams</h3>
+                  <p class="fmstr-cmp-who-builds-questionnaires__desc">
+                    Questions before the event, session feedback and surveys after it. Print a QR code so people can answer from their phones at the venue.
+                  </p>
+                  <a
+                    class="fmstr-cmp-who-builds-questionnaires__cta"
+                    href="https://formester.com/templates/event-feedback-survey-698/"
+                  >
+                    Event feedback template
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M5 12h14"></path>
+                      <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                  </a>
+                </article>
+
+                <article class="fmstr-cmp-who-builds-questionnaires__card">
+                  <span class="fmstr-cmp-who-builds-questionnaires__icon" aria-hidden="true">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 4 2 9l10 5 10-5-10-5Z"></path>
+                      <path d="M6 11v4c0 1.5 2.7 3 6 3s6-1.5 6-3v-4"></path>
+                      <path d="M22 9v5"></path>
+                    </svg>
+                  </span>
+                  <h3 class="fmstr-cmp-who-builds-questionnaires__title">Academic and student researchers</h3>
+                  <p class="fmstr-cmp-who-builds-questionnaires__desc">
+                    Coursework questionnaires, dissertation fieldwork and class feedback. The free plan has no response limit, and answers download as a CSV file for SPSS or R.
+                  </p>
+                  <a
+                    class="fmstr-cmp-who-builds-questionnaires__cta"
+                    href="https://formester.com/templates/categories/analysis-and-assessment/"
+                  >
+                    Assessment templates
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M5 12h14"></path>
+                      <path d="m12 5 7 7-7 7"></path>
+                    </svg>
                   </a>
                 </article>
               </div>
@@ -134,23 +475,35 @@
             <div class="fmstr-cmp-qm-privacy__container">
               <div class="fmstr-cmp-qm-privacy__inner">
                 <div class="fmstr-cmp-qm-privacy__text">
-                  <span class="fmstr-cmp-qm-privacy__eyebrow">{{ t.privacy.eyebrow }}</span>
-                  <h2 id="fmstr-cmp-qm-privacy-heading" class="fmstr-cmp-qm-privacy__heading">{{ t.privacy.title }}</h2>
+                  <span class="fmstr-cmp-qm-privacy__eyebrow">Privacy and data ownership</span>
+                  <h2 id="fmstr-cmp-qm-privacy-heading" class="fmstr-cmp-qm-privacy__heading">
+                    Your questionnaire data is yours. We don't train AI on it.
+                  </h2>
                   <div class="fmstr-cmp-qm-privacy__body">
-                    <p v-for="paragraph in t.privacy.paragraphs" :key="paragraph">
-                      <TextWithLinks :text="paragraph" />
+                    <p>
+                      Your prompts, files, questions and answers are your data. Our Data Processing Addendum says we
+                      don't use them to train AI models, run ads or do marketing.
+                    </p>
+                    <p>
+                      Data is encrypted at rest and sent over TLS. Formester follows GDPR, UK GDPR and CCPA. We are
+                      not SOC 2 or ISO 27001 certified yet. For health data, we sign a HIPAA BAA on the
+                      <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
 
                 <aside class="fmstr-cmp-qm-privacy__card">
-                  <span class="fmstr-cmp-qm-privacy__pill">{{ t.privacy.quoteLabel }}</span>
-                  <blockquote class="fmstr-cmp-qm-privacy__quote">{{ t.privacy.quote }}</blockquote>
+                  <span class="fmstr-cmp-qm-privacy__pill">DPA section 4.4 · January 2026</span>
+                  <blockquote class="fmstr-cmp-qm-privacy__quote">
+                    "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or
+                    training of artificial intelligence or machine learning models, except as strictly necessary to
+                    provide the Services."
+                  </blockquote>
                   <hr class="fmstr-cmp-qm-privacy__divider" />
-                  <p class="fmstr-cmp-qm-privacy__cite">{{ t.privacy.quoteSource }}</p>
+                  <p class="fmstr-cmp-qm-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
                   <div class="fmstr-cmp-qm-privacy__links">
-                    <a :href="lp('/dpa/')">{{ t.privacy.dpaLink }}</a>
-                    <a :href="lp('/security/')">{{ t.privacy.securityLink }}</a>
+                    <a href="https://formester.com/dpa/">Read the DPA →</a>
+                    <a href="https://formester.com/security/">Security overview →</a>
                   </div>
                 </aside>
               </div>
@@ -161,9 +514,9 @@
     </section>
 
     <TestimonialsV2
-      :heading="heading(t.testimonials.title)"
-      :testimonials="testimonials"
-      :note="t.testimonials.note"
+      version="home"
+      :heading="c16_heading"
+      :testimonials="c16_testimonials"
       class="page-component-item"
     />
 
@@ -176,15 +529,17 @@
           >
             <div class="fmstr-cmp-questionnaire-vs-survey-vs-form__inner">
               <header class="fmstr-cmp-questionnaire-vs-survey-vs-form__header">
-                <span class="fmstr-cmp-questionnaire-vs-survey-vs-form__eyebrow">{{ t.compare.eyebrow }}</span>
+                <span class="fmstr-cmp-questionnaire-vs-survey-vs-form__eyebrow">Questionnaire or survey?</span>
                 <h2
                   id="fmstr-cmp-questionnaire-vs-survey-vs-form-heading"
                   class="fmstr-cmp-questionnaire-vs-survey-vs-form__heading"
                 >
-                  {{ t.compare.title }}
+                  Questionnaire, survey or form: what's the difference?
                 </h2>
                 <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
-                  <TextWithLinks :text="t.compare.description" />
+                  People often use the three words for the same thing. The difference tells you which template to
+                  start from. Read more in
+                  <a href="/blog/survey-vs-questionnaire/">survey vs questionnaire</a>.
                 </p>
               </header>
 
@@ -193,269 +548,1087 @@
                   <thead>
                     <tr>
                       <th></th>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__th--us">{{ t.compare.questionnaire }}</th>
-                      <th>{{ t.compare.survey }}</th>
-                      <th>{{ t.compare.form }}</th>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__th--us">Questionnaire</th>
+                      <th>Survey</th>
+                      <th>Form</th>
                     </tr>
                   </thead>
                   <tbody>
-                    <tr v-for="row in [t.compare.whatItIs, t.compare.usedFor]" :key="row.label">
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">{{ row.label }}</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">{{ row.questionnaire }}</td>
-                      <td>{{ row.survey }}</td>
-                      <td>{{ row.form }}</td>
+                    <tr>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">What it is</th>
+                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">The list of questions.</td>
+                      <td>The whole study: who you ask, how many, and what the answers show.</td>
+                      <td>A page that collects details for one task.</td>
                     </tr>
                     <tr>
-                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">
-                        {{ t.compare.startHere.label }}
-                      </th>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Used for</th>
+                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">Finding out opinions, habits and facts from people.</td>
+                      <td>Drawing conclusions about a larger group.</td>
+                      <td>Sign-ups, bookings, applications and payments.</td>
+                    </tr>
+                    <tr>
+                      <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Start here</th>
                       <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
-                        <a :href="lp('/templates/categories/survey-forms/')">{{ t.compare.startHere.questionnaire }}</a>
+                        <a href="https://formester.com/templates/categories/survey-forms/">Questionnaire templates</a>
                       </td>
-                      <td>
-                        <a :href="lp('/ai-survey-generator/')">{{ t.compare.startHere.survey }}</a>
-                      </td>
-                      <td>
-                        <a :href="lp('/ai-form-generator/#ai-form-builder')">{{ t.compare.startHere.form }}</a>
-                      </td>
+                      <td><a href="https://formester.com/ai-survey-generator/">AI Survey Generator</a></td>
+                      <td><a href="/ai-form-generator/#ai-form-builder">AI Form Generator</a></td>
                     </tr>
                   </tbody>
                 </table>
               </div>
 
-              <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__caption">{{ t.compare.example }}</p>
+              <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__caption">
+                For example, a medical history form is a questionnaire. A study that gives it to 400 patients is a
+                survey. A page for booking a doctor's appointment is a form.
+              </p>
             </div>
           </section>
         </div>
       </div>
     </section>
 
-    <FaqSection :title="t.faq.title" :faqList="t.faq.items" class="page-component-item" />
+    <FaqSection :title="c19_title" :faqList="c19_faqList" class="page-component-item" />
 
-    <CallToActionSection :ctaValue="cta" class="page-component-item" />
+    <CallToActionSection :ctaValue="c17_ctaValue" class="page-component-item" />
   </div>
 </template>
 
 <script setup>
-import { ArrowRight } from '@lucide/vue'
+import { USER_COUNT } from '@/constants/userCount'
 import AiHero from '@/components/features/AiHero.vue'
 import CallToActionSection from '@/components/CallToActionSection.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import FeatureShowcase from '@/components/features/FeatureShowcase.vue'
 import TemplateSection from '@/components/features/TemplateSection.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
-import TextWithLinks from '@/components/UI/TextWithLinks.vue'
 import ThreeColBenefits from '@/components/features/ThreeColBenefits.vue'
 import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
-import IconBeaker from '@/components/icons/IconBeaker.vue'
-import IconCalendarBlank from '@/components/icons/IconCalendarBlank.vue'
-import IconChartColumns from '@/components/icons/IconChartColumns.vue'
-import IconListDots from '@/components/icons/IconListDots.vue'
-import IconMessageSquare from '@/components/icons/IconMessageSquare.vue'
-import IconMortarboard from '@/components/icons/IconMortarboard.vue'
-import IconPen from '@/components/icons/IconPen.vue'
-import IconSquareCheck from '@/components/icons/IconSquareCheck.vue'
-import IconTarget from '@/components/icons/IconTarget.vue'
-import IconUsersDuo from '@/components/icons/IconUsersDuo.vue'
-import * as plans from '@/constants/plan'
-import { heading } from '~/i18n/pageText.js'
-import { LOCALES, SITE_URL } from '~/i18n/routes.js'
 
-// One layout for every language. The text is in i18n/pages/questionnaire-maker/,
-// one file per language, so a section added or removed here changes all of them.
-const t = await usePageText(import.meta.glob('~/i18n/pages/questionnaire-maker/*.js', { import: 'default' }))
-const lp = useLocalePath()
-const locale = useLocale()
-
-const suggestions = [
-  { icon: 'graduation-cap', ...t.hero.suggestions.students },
-  { icon: 'stethoscope', ...t.hero.suggestions.patients },
-  { icon: 'flask-conical', ...t.hero.suggestions.research },
-  { icon: 'users', ...t.hero.suggestions.employees },
-  { icon: 'shopping-bag', ...t.hero.suggestions.market },
-  { icon: 'smile', ...t.hero.suggestions.customers },
+const c0_description =
+  'Describe what you want to ask, paste questions you already have, or upload a PDF or image. The AI builds a draft questionnaire that you can edit, then share by link, QR code or embed. The free plan has no limit on questionnaires or responses.'
+const c0_title = [
+  {
+    id: 3953,
+    text: 'Free Online Questionnaire Maker',
+    highlight: false,
+    color: '#000000',
+    bold: true,
+  },
 ]
-
-const S3 = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/'
-const screenshot = (file, imageAlt) => ({ imageUrl: S3 + file, imageAlt, width: 682, height: 521 })
-// Decorative, so the alt text falls back to the card's title.
-const icon = (file) => ({ imageUrl: S3 + file, imageAlt: '' })
-
-const steps = [
-  { id: 1, ...t.steps.start, cardImage: screenshot('Component_934_f8fc4b4797.png', t.steps.start.imageAlt) },
+// Examples built from the most common questionnaire prompts people typed into the AI builder.
+const c0_suggestions = [
+  {
+    id: 9,
+    icon: 'graduation-cap',
+    label: 'Student feedback on this term',
+    text: 'Create a student feedback questionnaire about this term, with rating scales and one open question.',
+  },
+  {
+    id: 10,
+    icon: 'stethoscope',
+    label: 'Patient intake with medical history',
+    text: 'Create a patient intake questionnaire with symptoms, medical history and contact details.',
+  },
+  {
+    id: 8,
+    icon: 'flask-conical',
+    label: 'Anonymous research with consent',
+    text: 'Create an anonymous questionnaire for my research project, with a consent question and Likert-scale items.',
+  },
+  {
+    id: 11,
+    icon: 'users',
+    label: 'Employee workload and support',
+    text: 'Create an anonymous employee survey about workload, team support and growth, with rating scales.',
+  },
+  {
+    id: 12,
+    icon: 'shopping-bag',
+    label: 'Market research for a new product',
+    text: 'Create a market research questionnaire about a new product: who buys it, how often, and what price feels fair.',
+  },
+  {
+    id: 13,
+    icon: 'smile',
+    label: 'Customer satisfaction, 0 to 10',
+    text: 'Create a customer satisfaction survey with a 0 to 10 recommend question and one open comment box.',
+  },
+]
+const c0_footerItems = [
+  {
+    id: 2241,
+    text: 'Free plan, no credit card needed',
+  },
+  {
+    id: 2239,
+    text: 'No coding required',
+  },
+  {
+    id: 2240,
+    text: `✓   Trusted by ${USER_COUNT} users`,
+  },
+]
+const c1_title = []
+const c1_logos = []
+const c2_title = [
+  {
+    id: 3955,
+    text: `Trusted by ${USER_COUNT} businesses worldwide`,
+    highlight: false,
+    color: '#475467',
+    bold: false,
+  },
+]
+const c2_badges = []
+const c3_description =
+  'Start from a prompt, a file, a template or a blank questionnaire. Then follow these four steps.'
+const c3_title = [
+  {
+    id: 324,
+    text: 'How to Make a Free Online Questionnaire',
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c3_itemList = [
+  {
+    id: 493,
+    title: 'Start with AI or a template',
+    description:
+      'Describe your questionnaire, paste questions you already have, or upload a PDF or image. The AI writes a draft with fitting question types, such as rating scales for opinions and choices for facts. You can also pick a template or start blank.',
+    description_markdown: 'Describe your questionnaire, paste questions you already have, or [upload a PDF](/features/convert-pdf-to-fillable-form/) or image. The AI writes a draft with fitting question types, such as rating scales for opinions and choices for facts. You can also pick a template or start blank.',
+    icon: null,
+    cardImage: {
+      id: 669,
+      imageAlt: 'Navigate to “Create with AI” Tab',
+      imageUrl: null,
+      width: null,
+      height: null,
+      image: {
+        id: 2346,
+        name: "a screenshot of formester's ai quiz maker.png",
+        alternativeText: "a screenshot of formester's ai quiz maker",
+        caption: "a screenshot of formester's ai quiz maker",
+        width: 682,
+        height: 521,
+        formats: {
+          small: {
+            ext: '.png',
+            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/small_Component_934_f8fc4b4797.png',
+            hash: 'small_Component_934_f8fc4b4797',
+            mime: 'image/png',
+            name: 'small_Component 934.png',
+            path: null,
+            size: 50.58,
+            width: 500,
+            height: 382,
+          },
+          thumbnail: {
+            ext: '.png',
+            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/thumbnail_Component_934_f8fc4b4797.png',
+            hash: 'thumbnail_Component_934_f8fc4b4797',
+            mime: 'image/png',
+            name: 'thumbnail_Component 934.png',
+            path: null,
+            size: 12.97,
+            width: 204,
+            height: 156,
+          },
+        },
+        hash: 'Component_934_f8fc4b4797',
+        ext: '.png',
+        mime: 'image/png',
+        size: 15.52,
+        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_934_f8fc4b4797.png',
+        previewUrl: null,
+        provider: 'aws-s3',
+        provider_metadata: null,
+        createdAt: '2024-11-06T16:11:33.944Z',
+        updatedAt: '2025-03-04T03:28:47.981Z',
+      },
+    },
+  },
+  {
+    id: 491,
+    title: 'Edit the questions',
+    description:
+      'Reword, reorder or delete any question. Add the types the draft missed, like a ranking question or a matrix grid. Then add your logo and pick a theme so the questionnaire looks like your brand.',
+    description_markdown: 'Reword, reorder or delete any question. Add the types the draft missed, like a ranking question or a matrix grid. Then [add your logo and pick a theme](/features/branding-kit/) so the questionnaire looks like your brand.',
+    icon: null,
+    cardImage: {
+      id: 671,
+      imageAlt: 'Describe your Form',
+      imageUrl: null,
+      width: null,
+      height: null,
+      image: {
+        id: 2382,
+        name: "a screenshot of formester's custom branding.svg",
+        alternativeText: "a screenshot of formester's custom branding",
+        caption: "a screenshot of formester's custom branding",
+        width: 682,
+        height: 521,
+        formats: null,
+        hash: 'a_screenshot_of_formester_s_custom_branding_fa5fdd549d',
+        ext: '.svg',
+        mime: 'image/svg+xml',
+        size: 404.25,
+        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/a_screenshot_of_formester_s_custom_branding_fa5fdd549d.svg',
+        previewUrl: null,
+        provider: 'aws-s3',
+        provider_metadata: null,
+        createdAt: '2024-11-11T03:27:24.259Z',
+        updatedAt: '2024-11-11T03:27:24.259Z',
+      },
+    },
+  },
+  {
+    id: 498,
+    title: 'Preview and test it',
+    description:
+      'Open the preview and answer it yourself, on a phone and a laptop. Mark the questions people must answer. You can also limit the number of responses or set a closing date.',
+    description_markdown: 'Open the preview and answer it yourself, on a phone and a laptop. Mark the questions people must answer. You can also [limit the number of responses or set a closing date](/features/form-limiter/).',
+    icon: null,
+    cardImage: {
+      id: 679,
+      imageAlt: 'Add Your Questions (Optional)',
+      imageUrl: null,
+      width: null,
+      height: null,
+      image: {
+        id: 2336,
+        name: 'Component 942.png',
+        alternativeText: null,
+        caption: null,
+        width: 682,
+        height: 521,
+        formats: {
+          small: {
+            ext: '.png',
+            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/small_Component_942_1cfab7e277.png',
+            hash: 'small_Component_942_1cfab7e277',
+            mime: 'image/png',
+            name: 'small_Component 942.png',
+            path: null,
+            size: 32.92,
+            width: 500,
+            height: 382,
+          },
+          thumbnail: {
+            ext: '.png',
+            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/thumbnail_Component_942_1cfab7e277.png',
+            hash: 'thumbnail_Component_942_1cfab7e277',
+            mime: 'image/png',
+            name: 'thumbnail_Component 942.png',
+            path: null,
+            size: 9.36,
+            width: 204,
+            height: 156,
+          },
+        },
+        hash: 'Component_942_1cfab7e277',
+        ext: '.png',
+        mime: 'image/png',
+        size: 11.22,
+        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_942_1cfab7e277.png',
+        previewUrl: null,
+        provider: 'aws-s3',
+        provider_metadata: null,
+        createdAt: '2024-11-05T19:02:15.599Z',
+        updatedAt: '2024-11-05T19:02:15.599Z',
+      },
+    },
+  },
+  {
+    id: 492,
+    title: 'Share it and read the answers',
+    description:
+      'Publish, then share the link, print the QR code, or embed the questionnaire on your website. Answers show up in your dashboard as people submit them, with a chart for each question.',
+    description_markdown: '',
+    icon: null,
+    cardImage: {
+      id: 672,
+      imageAlt: 'Customize Your Form',
+      imageUrl: null,
+      width: null,
+      height: null,
+      image: {
+        id: 2335,
+        name: 'Component 931.png',
+        alternativeText: 'a screenshot of formester publish ui',
+        caption: 'a screenshot of formester publish ui',
+        width: 682,
+        height: 521,
+        formats: {
+          small: {
+            ext: '.png',
+            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/small_Component_931_6d1d4e253f.png',
+            hash: 'small_Component_931_6d1d4e253f',
+            mime: 'image/png',
+            name: 'small_Component 931.png',
+            path: null,
+            size: 45.05,
+            width: 500,
+            height: 382,
+          },
+          thumbnail: {
+            ext: '.png',
+            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/thumbnail_Component_931_6d1d4e253f.png',
+            hash: 'thumbnail_Component_931_6d1d4e253f',
+            mime: 'image/png',
+            name: 'thumbnail_Component 931.png',
+            path: null,
+            size: 12.17,
+            width: 204,
+            height: 156,
+          },
+        },
+        hash: 'Component_931_6d1d4e253f',
+        ext: '.png',
+        mime: 'image/png',
+        size: 13.69,
+        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_931_6d1d4e253f.png',
+        previewUrl: null,
+        provider: 'aws-s3',
+        provider_metadata: null,
+        createdAt: '2024-11-05T19:02:06.083Z',
+        updatedAt: '2024-12-11T03:44:03.282Z',
+      },
+    },
+  },
+]
+const c4_description =
+  'You can make, share and analyze a questionnaire without paying. Here is what the free plan covers, and what costs extra.'
+const c4_title = [
+  {
+    id: 9000,
+    text: "What's Free in Formester's Questionnaire Maker",
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c4_itemList = [
+  {
+    id: 9001,
+    title: 'Unlimited questionnaires and responses',
+    icon: 'infinity',
+    description: 'Make as many questionnaires as you need and collect as many answers as you get. There is no cap on questions per questionnaire either.',
+    description_markdown: '',
+  },
+  {
+    id: 9002,
+    title: 'AI that reads your files',
+    icon: 'scan-text',
+    description: 'Build 2 questionnaires a day with AI. Upload a PDF or an image (PNG, JPG, GIF or WebP) up to 10 MB, and the AI turns it into questions.',
+    description_markdown: '',
+  },
+  {
+    id: 9003,
+    title: 'Every question type',
+    icon: 'list-checks',
+    description: 'Rating scales, ranking, matrix grids, picture choice, file uploads and signatures are all on the free plan.',
+    description_markdown: '',
+  },
+  {
+    id: 9004,
+    title: 'Sharing and reports',
+    icon: 'share-2',
+    description: 'Share by link, QR code or embed. See a chart for each question, where people drop off, and download the answers as a CSV file.',
+    description_markdown: '',
+  },
+  {
+    id: 9005,
+    title: 'Integrations',
+    icon: 'blocks',
+    title_url: '/integrations/',
+    description: 'Send answers to one Google Sheet, and to Slack, Notion, Mailchimp or Zapier.',
+    description_markdown: 'Send answers to one Google Sheet, and to [Slack](/integrations/slack/), [Notion](/integrations/notion/), Mailchimp or Zapier.',
+  },
+  {
+    id: 9006,
+    title: 'What needs a paid plan',
+    icon: 'crown',
+    description: 'Logic that shows or skips questions, and removing Formester branding, start on the Personal plan. Seeing unfinished answers and PDF exports are on Business.',
+    description_markdown: 'Logic that shows or skips questions, and removing Formester branding, start on the [Personal plan](/pricing/). [Seeing unfinished answers](/features/partial-submissions/) and PDF exports are on Business.',
+  }
+]
+const c8_description =
+  'Make the questionnaire fit the people answering it, then put it where they are.'
+const c8_title = [
+  {
+    id: 9100,
+    text: 'Logic, Design and Sharing',
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c8_itemList = [
+  {
+    id: 9101,
+    title: 'Logic that skips questions',
+    description: 'Show or skip questions based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
+    description_markdown: '[Show or skip questions](/features/conditional-logic/) based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/flexible_289850105c.svg', imageAlt: 'logic icon' },
+  },
+  {
+    id: 9102,
+    title: 'Your brand, on any plan',
+    description: 'Add your logo and pick a theme. Show one question at a time with card-style questionnaires, which are easy to answer on a phone. Removing Formester branding starts on Personal.',
+    description_markdown: '',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/legal_document_signatures_3d7c2e2658.svg', imageAlt: 'brand icon' },
+  },
+  {
+    id: 9103,
+    title: 'Share it where people are',
+    description: 'Share a link, print a QR code for a room or a flyer, or embed the questionnaire on your website. Close it on a set date or after a set number of answers.',
+    description_markdown: 'Share a link, [print a QR code](/features/qr-code-generator/) for a room or a flyer, or [embed the questionnaire](/features/embed-forms/) on your website. Close it on a set date or after a set number of answers.',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/connected_cefd076a47.svg', imageAlt: 'sharing icon' },
+  }
+]
+const c10_description =
+  'Every answer is stored in your Formester account. Read it there, or send it to the tools you already use.'
+const c10_title = [
+  {
+    id: 9200,
+    text: 'See and Use the Answers',
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c10_itemList = [
+  {
+    id: 9201,
+    title: 'A chart for every question',
+    description: 'Each question gets its own chart, so you see how people answered at a glance. Drop-off data shows the question where people stop.',
+    description_markdown: 'Each question gets [its own chart](/features/form-analytics/), so you see how people answered at a glance. Drop-off data shows the question where people stop.',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_cd40e12719.svg', imageAlt: 'chart icon' },
+  },
+  {
+    id: 9202,
+    title: 'Download or sync the answers',
+    description: 'Download every answer as a CSV file for Excel, SPSS or R. Or send new answers to Google Sheets as they come in.',
+    description_markdown: 'Download every answer as a CSV file for Excel, SPSS or R. Or send new answers to [Google Sheets](/integrations/google-sheets/) as they come in.',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/integrations_f083da9aaf.svg', imageAlt: 'download icon' },
+  },
+  {
+    id: 9203,
+    title: 'Act on each answer',
+    description: 'Get an email when someone submits, post answers to Slack, or start a workflow. Zapier and webhooks connect Formester to thousands of other apps.',
+    description_markdown: '[Get an email when someone submits](/features/email-notification-for-form-submission/), post answers to Slack, or [start a workflow](/features/workflows/). [Zapier](/integrations/zapier/) and webhooks connect Formester to thousands of other apps.',
+    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/payment_processing_3f1b353410.svg', imageAlt: 'automation icon' },
+  }
+]
+const c14_description =
+  'Start from one of more than 70 free survey and questionnaire templates, then change the questions to fit.'
+const c14_title = [
+  {
+    id: 325,
+    text: 'Free Questionnaire Templates',
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c14_button = {
+  id: 305,
+  link: '/templates/categories/survey-forms/',
+  text: 'More templates',
+  type: 'Primary',
+  showArrow: null,
+}
+const c14_specificTemplate = [
+  { id: 9301, text: 'market-research-survey-701' },
+  { id: 9302, text: 'likert-scale-survey-27591' },
+  { id: 9303, text: 'medical-questionnaire-25366' },
+]
+const c16_heading = [
+  {
+    id: 323,
+    text: 'What Formester Customers Say',
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c16_testimonials = [
   {
     id: 2,
-    ...t.steps.edit,
-    cardImage: screenshot('a_screenshot_of_formester_s_custom_branding_fa5fdd549d.svg', t.steps.edit.imageAlt),
+    name: 'Jilson',
+    position: 'Organiser',
+    organization: 'Vue Conference',
+    comment:
+      'Formester is really easy to use and an exceptional alternative for Typeform. We use it for call for papers, lead registrations, feedback and surveys and it cannot be simpler.',
+    createdAt: '2024-06-18T03:48:46.610Z',
+    updatedAt: '2025-01-22T02:57:08.760Z',
+    publishedAt: '2024-06-18T03:48:50.595Z',
+    companyLogo: {
+      id: 228,
+      imageAlt: 'photo-of-vue-conference',
+      imageUrl: null,
+      width: null,
+      height: null,
+      image: {
+        id: 1680,
+        name: 'vueconf.webp',
+        alternativeText: 'photo-of-vue-conference',
+        caption: 'photo-of-vue-conference',
+        width: 80,
+        height: 80,
+        formats: null,
+        hash: 'vueconf_1bc3dc0827',
+        ext: '.webp',
+        mime: 'image/webp',
+        size: 1.07,
+        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/vueconf_1bc3dc0827.webp',
+        previewUrl: null,
+        provider: 'aws-s3',
+        provider_metadata: null,
+        createdAt: '2024-08-01T14:38:23.731Z',
+        updatedAt: '2024-12-01T07:47:11.024Z',
+      },
+    },
   },
-  { id: 3, ...t.steps.preview, cardImage: screenshot('Component_942_1cfab7e277.png', t.steps.preview.imageAlt) },
-  { id: 4, ...t.steps.share, cardImage: screenshot('Component_931_6d1d4e253f.png', t.steps.share.imageAlt) },
-]
-
-const freeItems = [
-  { id: 1, icon: 'infinity', ...t.free.unlimited },
-  { id: 2, icon: 'scan-text', ...t.free.ai },
-  { id: 3, icon: 'list-checks', ...t.free.questionTypes },
-  { id: 4, icon: 'share-2', ...t.free.sharing },
-  { id: 5, icon: 'blocks', title_url: lp('/integrations/'), ...t.free.integrations },
-  { id: 6, icon: 'crown', ...t.free.paid },
-]
-
-const questionTypes = [
-  { icon: IconChartColumns, color: 'blue', ...t.questionTypes.rating },
-  { icon: IconSquareCheck, color: 'green', ...t.questionTypes.choice },
-  { icon: IconPen, color: 'orange', ...t.questionTypes.text },
-  { icon: IconListDots, color: 'violet', ...t.questionTypes.ranking },
-]
-
-const designItems = [
-  { id: 1, ...t.design.logic, cardImage: icon('flexible_289850105c.svg') },
-  { id: 2, ...t.design.brand, cardImage: icon('legal_document_signatures_3d7c2e2658.svg') },
-  { id: 3, ...t.design.share, cardImage: icon('connected_cefd076a47.svg') },
-]
-
-const answersItems = [
-  { id: 1, ...t.answers.charts, cardImage: icon('robust_analytics_cd40e12719.svg') },
-  { id: 2, ...t.answers.download, cardImage: icon('integrations_f083da9aaf.svg') },
-  { id: 3, ...t.answers.act, cardImage: icon('payment_processing_3f1b353410.svg') },
-]
-
-const templates = [
-  { text: 'market-research-survey-701' },
-  { text: 'likert-scale-survey-27591' },
-  { text: 'medical-questionnaire-25366' },
-]
-
-const teams = [
-  { icon: IconBeaker, path: '/templates/market-research-survey-701/', ...t.teams.research },
-  { icon: IconUsersDuo, path: '/templates/employee-engagement-survey-template-17645/', ...t.teams.hr },
-  { icon: IconMessageSquare, path: '/templates/customer-satisfaction-survey-696/', ...t.teams.customerSuccess },
-  { icon: IconTarget, path: '/templates/categories/lead-generation/', ...t.teams.marketing },
-  { icon: IconCalendarBlank, path: '/templates/event-feedback-survey-698/', ...t.teams.events },
-  { icon: IconMortarboard, path: '/templates/categories/analysis-and-assessment/', ...t.teams.academic },
-]
-
-// Job titles stay as each person wrote them.
-const testimonials = [
-  { id: 2, name: 'Jilson', position: 'Organiser', comment: t.testimonials.jilson },
-  { id: 4, name: 'Costanza Casullo', position: 'Volunteer', comment: t.testimonials.costanza },
-  { id: 68, name: 'Deepika K', position: 'Business Development Executive', comment: t.testimonials.deepika },
-  { id: 39, name: 'Alex', position: 'Customer Success Manager', comment: t.testimonials.alex },
-  { id: 37, name: 'Chris', position: 'Operations Lead', comment: t.testimonials.chris },
-  { id: 1, name: 'Dr. Michele Ross', position: 'Founder', comment: t.testimonials.michele },
-]
-
-// Without a link the button opens the sign-up page in the page's language.
-const cta = { title: heading(t.cta.title), description: t.cta.description, buttons: [{ text: t.cta.button }] }
-
-const { url } = usePageHead(t.meta)
-
-// "$13" -> "13"
-const amount = (plan) => plan.price.replace('$', '')
-
-useJsonld({
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'Organization',
-      '@id': 'https://formester.com/#organization',
-      url: 'https://formester.com/',
-      logo: 'https://formester.com/logo.svg',
-      name: 'Formester',
-      sameAs: [
-        'https://www.linkedin.com/company/formester-inc/',
-        'https://www.youtube.com/channel/UCVfBesiZINubCEC9Xu5Z6gQ',
-        'https://www.instagram.com/_formester_',
-        'https://www.facebook.com/formester',
-        'https://x.com/_Formester_',
-      ],
-      address: [
-        {
-          '@type': 'PostalAddress',
-          streetAddress: '49D, Jugsalai',
-          addressLocality: 'Jamshedpur',
-          addressCountry: 'India',
-        },
-        {
-          '@type': 'PostalAddress',
-          streetAddress: '2035 Sunset Lake',
-          addressRegion: 'Delaware',
-          addressCountry: 'United States',
-        },
-      ],
-      contactPoint: {
-        '@type': 'ContactPoint',
-        url: 'https://formester.com/contact',
-        email: 'support@formester.com',
-        contactType: 'customer support',
+  {
+    id: 4,
+    name: 'Costanza Casullo',
+    position: 'Volunteer',
+    organization: 'Wato Coding Hub',
+    comment:
+      "Formester is simple enough for non-developers and sophisticated enough for developers. I'd say being able to choose between simplicity and complexity is one of this product's strengths. In addition, the founder is available to answer questions and doubts, which does not happen every day.",
+    createdAt: '2024-06-18T03:51:15.232Z',
+    updatedAt: '2025-01-22T02:58:03.674Z',
+    publishedAt: '2024-06-18T03:51:21.477Z',
+    companyLogo: {
+      id: 225,
+      imageAlt: 'wato-coding-hub-logo',
+      imageUrl: null,
+      width: null,
+      height: null,
+      image: {
+        id: 1681,
+        name: 'wato-coding-hub.webp',
+        alternativeText: 'wato-coding-hub-logo',
+        caption: 'wato-coding-hub-logo',
+        width: 80,
+        height: 81,
+        formats: null,
+        hash: 'wato_coding_hub_e054f0ea9d',
+        ext: '.webp',
+        mime: 'image/webp',
+        size: 1.88,
+        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/wato_coding_hub_e054f0ea9d.webp',
+        previewUrl: null,
+        provider: 'aws-s3',
+        provider_metadata: null,
+        createdAt: '2024-08-01T14:38:23.738Z',
+        updatedAt: '2024-12-01T07:49:13.371Z',
       },
     },
-    {
-      '@type': 'WebPage',
-      '@id': `${url}#webpage`,
-      url,
-      name: t.meta.title,
-      headline: t.hero.title,
-      description: t.meta.description,
-      inLanguage: LOCALES[locale.value].lang,
-      isPartOf: { '@id': 'https://formester.com/#organization' },
-      breadcrumb: { '@id': `${url}#breadcrumb` },
-      datePublished: t.meta.published,
-      dateModified: t.meta.modified,
+  },
+  {
+    id: 68,
+    name: 'Deepika K',
+    position: 'Business Development Executive',
+    organization: null,
+    comment:
+      "Formester AI form builder has lots of customisation options. It's very easy to generate online forms. Forms generated are also very user friendly it supports both mobile and desktop version. It also allows us to build our own custom themes. File upload is also possible in surveys. I love the simplicity with which I can create forms within couple of minutes without any coding knowledge. The UI is very attractive and easy to use. No prior experience is required to use it.",
+    createdAt: '2026-05-03T09:28:05.067Z',
+    updatedAt: '2026-05-03T09:30:18.660Z',
+    publishedAt: '2026-05-03T09:30:06.733Z',
+    companyLogo: null,
+  },
+  {
+    id: 39,
+    name: 'Alex',
+    position: 'Customer Success Manager',
+    organization: 'Orion Growth Partners',
+    comment:
+      "Tried like 4 quiz tools for our lead gen funnel before this and honestly this is the only one I didn't end up hating. AI did most of the work and the customization actually works.",
+    createdAt: '2025-06-29T23:32:05.746Z',
+    updatedAt: '2026-05-11T05:16:55.955Z',
+    publishedAt: '2025-06-29T23:32:07.219Z',
+    companyLogo: {
+      id: 3647,
+      imageAlt: 'logo of orion',
+      imageUrl: null,
+      width: null,
+      height: null,
+      image: {
+        id: 4092,
+        name: 'logo_aa3937fea2ff4aeb3e7d9efd6740d05f_1x.png',
+        alternativeText: null,
+        caption: null,
+        width: 200,
+        height: 86,
+        formats: null,
+        hash: 'logo_aa3937fea2ff4aeb3e7d9efd6740d05f_1x_1cd61284bd',
+        ext: '.png',
+        mime: 'image/png',
+        size: 3,
+        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/logo_aa3937fea2ff4aeb3e7d9efd6740d05f_1x_1cd61284bd.png',
+        previewUrl: null,
+        provider: 'aws-s3',
+        provider_metadata: null,
+        createdAt: '2025-10-29T17:02:25.502Z',
+        updatedAt: '2025-10-29T17:02:25.502Z',
+      },
     },
-    {
-      '@type': 'BreadcrumbList',
-      '@id': `${url}#breadcrumb`,
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: t.meta.home, item: SITE_URL + lp('/') },
-        { '@type': 'ListItem', position: 2, name: t.meta.breadcrumb, item: url },
-      ],
+  },
+  {
+    id: 37,
+    name: 'Chris',
+    position: 'Operations Lead',
+    organization: 'SummitCloud Software',
+    comment:
+      'Very intuitive and the surveys look genuinely professional out of the box. Most importantly, I requested a custom rating scale and they shipped it within hours. Stellar support that is hands-down better than the Jotform.',
+    createdAt: '2025-06-29T23:30:38.521Z',
+    updatedAt: '2026-05-11T05:18:51.458Z',
+    publishedAt: '2025-06-29T23:30:40.007Z',
+    companyLogo: {
+      id: 3650,
+      imageAlt: 'summit-logo',
+      imageUrl: null,
+      width: null,
+      height: null,
+      image: {
+        id: 4096,
+        name: 'summit-logo.png',
+        alternativeText: 'summit-logo',
+        caption: 'summit-logo',
+        width: 200,
+        height: 26,
+        formats: null,
+        hash: 'summit_logo_f5bfb8ce29',
+        ext: '.png',
+        mime: 'image/png',
+        size: 1.42,
+        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/summit_logo_f5bfb8ce29.png',
+        previewUrl: null,
+        provider: 'aws-s3',
+        provider_metadata: null,
+        createdAt: '2025-10-31T04:00:11.826Z',
+        updatedAt: '2025-10-31T04:00:11.826Z',
+      },
     },
-    {
-      '@type': 'SoftwareApplication',
-      '@id': `${url}#software`,
-      url,
-      name: t.meta.appName,
-      description: t.meta.appDescription,
-      publisher: { '@id': 'https://formester.com/#organization' },
-      offers: [plans.free, plans.personalMonthly, plans.businessMonthly].map((plan) => ({
-        '@type': 'Offer',
-        name: plan.name,
-        url: SITE_URL + lp('/pricing/'),
-        price: amount(plan),
-        priceCurrency: 'USD',
-        availability: 'https://schema.org/InStock',
-        ...(plan.id !== 'free' && {
-          priceSpecification: {
-            '@type': 'UnitPriceSpecification',
-            price: amount(plan),
-            priceCurrency: 'USD',
-            billingIncrement: 'P1M',
+  },
+  {
+    id: 1,
+    name: 'Dr. Michele Ross',
+    position: 'Founder',
+    organization: 'Infused Health',
+    comment:
+      "I'm migrating my forms from Paperform, where I've been a user for over 4 years. Loving the software so far! I've already replaced Paperform form embeds & popups on my sites & my husband's websites with Formester forms",
+    createdAt: '2024-06-18T03:47:14.605Z',
+    updatedAt: '2025-01-22T02:57:30.159Z',
+    publishedAt: '2024-06-18T03:47:18.889Z',
+    companyLogo: {
+      id: 227,
+      imageAlt: 'Dr. Michele Ross',
+      imageUrl: null,
+      width: null,
+      height: null,
+      image: {
+        id: 1685,
+        name: 'dr._michelelogo.webp',
+        alternativeText: null,
+        caption: null,
+        width: 300,
+        height: 59,
+        formats: {
+          thumbnail: {
+            ext: '.webp',
+            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/thumbnail_dr_michelelogo_2269ae2211.webp',
+            hash: 'thumbnail_dr_michelelogo_2269ae2211',
+            mime: 'image/webp',
+            name: 'thumbnail_dr._michelelogo.webp',
+            path: null,
+            size: 5.58,
+            width: 245,
+            height: 48,
           },
-        }),
-      })),
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        bestRating: '5',
-        ratingValue: '4.7',
-        reviewCount: '33',
-        worstRating: '1',
+        },
+        hash: 'dr_michelelogo_2269ae2211',
+        ext: '.webp',
+        mime: 'image/webp',
+        size: 5.87,
+        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/dr_michelelogo_2269ae2211.webp',
+        previewUrl: null,
+        provider: 'aws-s3',
+        provider_metadata: null,
+        createdAt: '2024-08-01T14:38:23.944Z',
+        updatedAt: '2024-08-01T14:38:23.944Z',
       },
-      operatingSystem: 'Web-based',
-      applicationCategory: 'BusinessApplication',
+    },
+  },
+]
+const c17_ctaValue = {
+  id: 100,
+  description:
+    'The free plan has unlimited questionnaires and responses, every question type and the AI builder. No credit card needed.',
+  type: 'Questionnaire CTA',
+  createdAt: '2026-04-28T10:47:37.393Z',
+  updatedAt: '2026-05-07T18:23:42.339Z',
+  publishedAt: '2026-04-29T03:25:16.733Z',
+  locale: 'en',
+  title: [
+    {
+      id: 3863,
+      text: 'Make Your Free Questionnaire',
+      highlight: false,
+      color: '#475467',
+      bold: false,
+    },
+  ],
+  buttons: [
+    {
+      id: 1222,
+      link: 'https://app.formester.com/users/sign_up',
+      text: 'Start for free',
+      type: 'Primary',
+      showArrow: null,
     },
     {
-      '@type': 'FAQPage',
-      '@id': `${url}#faq`,
-      mainEntity: t.faq.items.map(({ question, answer }) => ({
-        '@type': 'Question',
-        name: question,
-        acceptedAnswer: { '@type': 'Answer', text: answer },
-      })),
+      id: 1223,
+      link: 'https://formester.com/templates/categories/survey-forms/',
+      text: 'See questionnaire templates',
+      type: 'Secondary',
+      showArrow: null,
+    },
+  ],
+  localizations: [],
+}
+const c19_title = [
+  {
+    id: 326,
+    text: 'FAQs',
+    highlight: false,
+    color: null,
+    bold: null,
+  },
+]
+const c19_faqList = [
+  {
+    id: 9401,
+    header: "How can I create my own questionnaire for free?",
+    body: "Type what you want to ask in the box at the top of this page, or add a PDF or image of questions you already have. The AI builds a draft you can edit, or you can start from a template. Formester's free plan has unlimited questionnaires and responses, and you don't need a credit card. When it's ready, share it as a link, a QR code or an embed.",
+    body_markdown: null,
+    list: [],
+  },
+  {
+    id: 9403,
+    header: "Can AI create a questionnaire?",
+    body: "Yes. Describe the topic and who will answer, and the AI writes the questions and picks a type for each one. You can also upload a PDF or a photo of a paper questionnaire, and the AI turns it into an online one. Read the draft and edit it before you share it.",
+    body_markdown: null,
+    list: [],
+  },
+  {
+    id: 9404,
+    header: "Can ChatGPT create a survey?",
+    body: "ChatGPT can write survey questions as text, but it can't put them online or collect answers. Paste those questions into Formester's AI box and it turns them into a questionnaire people can fill in.",
+    body_markdown: null,
+    list: [],
+  },
+  {
+    id: 9405,
+    header: "What app can I use to create a questionnaire?",
+    body: "You can use Formester in your web browser, so there's nothing to install. People can answer on any phone or computer. Other online form builders work too, such as Google Forms or Typeform.",
+    body_markdown: null,
+    list: [],
+  },
+  {
+    id: 9406,
+    header: "Does Formester have skip logic?",
+    body: "Yes, on the Personal plan and up. Logic shows or skips questions based on earlier answers, so people only see what applies to them.",
+    body_markdown: null,
+    list: [],
+  },
+  {
+    id: 9407,
+    header: "What is the difference between a questionnaire and a survey?",
+    body: "A questionnaire is the list of questions. A survey is the whole study that uses it: who you ask, how many people, and what the answers show. A medical history form is a questionnaire, and a study that gives it to 400 patients is a survey.",
+    body_markdown: null,
+    list: [],
+  },
+  {
+    id: 9408,
+    header: "Is my data used to train AI?",
+    body: "No. Our Data Processing Addendum says we don't use your questions or answers to train AI models, run ads or do marketing.",
+    body_markdown: null,
+    list: [],
+  }
+]
+
+useLocalizedHead()
+
+useHead({
+  title: 'Free Online Questionnaire Maker with AI | Formester',
+  link: [
+    {
+      hid: 'canonical',
+      rel: 'canonical',
+      href: 'https://formester.com/questionnaire-maker/',
+    },
+  ],
+  meta: [
+    {
+      property: 'article:modified_time',
+      content: '2026-07-13T04:48:31.834Z',
+    },
+    {
+      hid: 'description',
+      name: 'description',
+      content:
+        'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
+    },
+    {
+      hid: 'og:site_name',
+      name: 'og:site_name',
+      content: 'Free Online Questionnaire Maker with AI | Formester',
+    },
+    {
+      hid: 'og:type',
+      property: 'og:type',
+      content: 'website',
+    },
+    {
+      hid: 'og:url',
+      property: 'og:url',
+      content: 'https://formester.com/questionnaire-maker/',
+    },
+    {
+      hid: 'og:title',
+      property: 'og:title',
+      content: 'Free Online Questionnaire Maker with AI | Formester',
+    },
+    {
+      hid: 'og:description',
+      property: 'og:description',
+      content:
+        'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
+    },
+    {
+      hid: 'og:image',
+      property: 'og:image',
+      content: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png',
+    },
+    {
+      hid: 'og:image:alt',
+      name: 'og:image:alt',
+      content: 'Formester Logo',
+    },
+    {
+      hid: 'twitter:url',
+      name: 'twitter:url',
+      content: 'https://formester.com/questionnaire-maker/',
+    },
+    {
+      name: 'twitter:site',
+      content: '@_formester_',
+    },
+    {
+      hid: 'twitter:title',
+      name: 'twitter:title',
+      content: 'Free Online Questionnaire Maker with AI | Formester',
+    },
+    {
+      hid: 'twitter:description',
+      name: 'twitter:description',
+      content:
+        'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
+    },
+    {
+      hid: 'twitter:image',
+      name: 'twitter:image',
+      content: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png',
+    },
+    {
+      hid: 'twitter:image:alt',
+      name: 'twitter:image:alt',
+      content: 'Formester Logo',
+    },
+    {
+      hid: 'twitter:card',
+      name: 'twitter:card',
+      content: 'summary_large_image',
+    },
+    {
+      hid: 'apple-mobile-web-app-title',
+      name: 'apple-mobile-web-app-title',
+      content: 'Formester',
+    },
+    {
+      hid: 'image',
+      name: 'image',
+      property: 'og:image',
+      content: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png',
+    },
+    {
+      hid: 'keywords',
+      name: 'keywords',
+      content: [
+        'questionnaire maker',
+        'team building questionnaire',
+        'how make questionnaire',
+        'Online questionnaire ',
+        'free questionnaire builder',
+        'how to make likert scale questionnaire',
+        'ai questionnaire',
+        'online questionnaire maker',
+        'free online questionnaire',
+      ],
     },
   ],
 })
+useJsonld([
+  {
+    '@graph': [
+      {
+        '@id': 'https://formester.com/#organization',
+        url: 'https://formester.com/',
+        logo: 'https://formester.com/logo.svg',
+        name: 'Formester',
+        '@type': 'Organization',
+        sameAs: [
+          'https://www.linkedin.com/company/formester-inc/',
+          'https://www.youtube.com/channel/UCVfBesiZINubCEC9Xu5Z6gQ',
+          'https://www.instagram.com/_formester_',
+          'https://www.facebook.com/formester',
+          'https://x.com/_Formester_',
+        ],
+        address: [
+          {
+            '@type': 'PostalAddress',
+            streetAddress: '49D, Jugsalai',
+            addressCountry: 'India',
+            addressLocality: 'Jamshedpur',
+          },
+          {
+            '@type': 'PostalAddress',
+            addressRegion: 'Delaware',
+            streetAddress: '2035 Sunset Lake',
+            addressCountry: 'United States',
+          },
+        ],
+        contactPoint: {
+          url: 'https://formester.com/contact',
+          '@type': 'ContactPoint',
+          email: 'support@formester.com',
+          contactType: 'customer support',
+        },
+      },
+      {
+        '@id': 'https://formester.com/questionnaire-maker/#webpage',
+        url: 'https://formester.com/questionnaire-maker/',
+        name: 'Free Online Questionnaire Maker with AI | Formester',
+        '@type': 'WebPage',
+        headline: 'Free Online Questionnaire Maker',
+        isPartOf: {
+          '@id': 'https://formester.com/#organization',
+        },
+        breadcrumb: {
+          '@id': 'https://formester.com/questionnaire-maker/#breadcrumb',
+        },
+        inLanguage: 'en-US',
+        description:
+          'Make a questionnaire for free. Describe it or upload a PDF, and the AI writes the questions. Unlimited questionnaires and responses on the free plan.',
+        dateModified: '2026-12-15',
+        datePublished: '2024-06-07',
+      },
+      {
+        '@id': 'https://formester.com/questionnaire-maker/#breadcrumb',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            item: 'https://formester.com/',
+            name: 'Home',
+            '@type': 'ListItem',
+            position: 1,
+          },
+          {
+            item: 'https://formester.com/questionnaire-maker/',
+            name: 'Questionnaire Maker',
+            '@type': 'ListItem',
+            position: 2,
+          },
+        ],
+      },
+      {
+        '@id': 'https://formester.com/questionnaire-maker/#software',
+        url: 'https://formester.com/questionnaire-maker/',
+        name: 'Formester Questionnaire Maker',
+        '@type': 'SoftwareApplication',
+        offers: [
+          {
+            url: 'https://formester.com/pricing/',
+            name: 'Free',
+            '@type': 'Offer',
+            price: '0',
+            availability: 'https://schema.org/InStock',
+            priceCurrency: 'USD',
+          },
+          {
+            url: 'https://formester.com/pricing/',
+            name: 'Personal',
+            '@type': 'Offer',
+            price: '13',
+            availability: 'https://schema.org/InStock',
+            priceCurrency: 'USD',
+            priceSpecification: {
+              '@type': 'UnitPriceSpecification',
+              price: '13',
+              priceCurrency: 'USD',
+              billingIncrement: 'P1M',
+            },
+          },
+          {
+            url: 'https://formester.com/pricing/',
+            name: 'Business',
+            '@type': 'Offer',
+            price: '49',
+            availability: 'https://schema.org/InStock',
+            priceCurrency: 'USD',
+            priceSpecification: {
+              '@type': 'UnitPriceSpecification',
+              price: '49',
+              priceCurrency: 'USD',
+              billingIncrement: 'P1M',
+            },
+          },
+        ],
+        publisher: {
+          '@id': 'https://formester.com/#organization',
+        },
+        description:
+          'Online questionnaire maker with AI, templates and response reports. The free plan has unlimited questionnaires, unlimited responses and every question type. Logic starts on the Personal plan.',
+        aggregateRating: {
+          '@type': 'AggregateRating',
+          bestRating: '5',
+          ratingValue: '4.7',
+          reviewCount: '33',
+          worstRating: '1',
+        },
+        operatingSystem: 'Web-based',
+        applicationCategory: 'BusinessApplication',
+      },
+      {
+        '@id': 'https://formester.com/questionnaire-maker/#faq',
+        '@type': 'FAQPage',
+        mainEntity: c19_faqList.map((faq) => ({
+          name: faq.header,
+          '@type': 'Question',
+          acceptedAnswer: { text: faq.body, '@type': 'Answer' },
+        })),
+      },
+    ],
+    '@context': 'https://schema.org',
+  },
+])
 </script>
 
 <style scoped src="../assets/css/pages/questionnaire-maker.css"></style>

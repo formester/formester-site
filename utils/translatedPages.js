@@ -1,23 +1,58 @@
-import { DEFAULT_LOCALE, TRANSLATIONS, withTrailingSlash } from '../i18n/routes.js'
+import { DEFAULT_LOCALE, LOCALES, TRANSLATIONS, withTrailingSlash } from '../i18n/routes.js'
+
+// A translated page sits next to its English page, with the language code
+// before .vue: pages/pricing.de.vue is the German copy of pages/pricing.vue.
+// Nuxt would serve that file at /pricing.de, so placeTranslatedPages moves it
+// to the path i18n/routes.js gives it (/de/preise/).
+
+const TRANSLATED_FILE = new RegExp(
+  `\\.(${Object.keys(LOCALES)
+    .filter((code) => code !== DEFAULT_LOCALE)
+    .join('|')})\\.vue$`,
+)
 
 /**
- * Adds a route for every translated path in i18n/routes.js, served by the
- * English page's file. The page picks its text with usePageText().
+ * The copy of an English page file in another language.
+ * @param {string} englishFile e.g. pages/pricing.vue
+ * @param {string} locale e.g. de
+ * @returns {string} e.g. pages/pricing.de.vue
+ */
+export function translatedFile(englishFile, locale) {
+  return englishFile.replace(/\.vue$/, `.${locale}.vue`)
+}
+
+/**
+ * True for a translated copy such as pages/pricing.de.vue.
+ * @param {string} file
+ */
+export function isTranslatedFile(file) {
+  return TRANSLATED_FILE.test(file)
+}
+
+/**
+ * Serves each translated copy at its path from i18n/routes.js.
  * @param {Array<{name: string, path: string, file: string}>} pages Nuxt's page list, changed in place
  * @param {Array<Record<string, string>>} [translations]
- * @throws {Error} when an English path has no page file, or a translated one has its own
+ * @throws {Error} when a path in i18n/routes.js has no file, or a translated file isn't in i18n/routes.js
  */
-export function addTranslatedPages(pages, translations = TRANSLATIONS) {
-  const find = (path) => pages.find((page) => withTrailingSlash(page.path) === path)
+export function placeTranslatedPages(pages, translations = TRANSLATIONS) {
+  const placed = new Set()
 
   for (const entry of translations) {
-    const english = find(entry[DEFAULT_LOCALE])
+    const english = pages.find((page) => withTrailingSlash(page.path) === entry[DEFAULT_LOCALE])
     if (!english) throw new Error(`${entry[DEFAULT_LOCALE]} is in i18n/routes.js but has no page file`)
 
     for (const [locale, path] of Object.entries(entry)) {
       if (locale === DEFAULT_LOCALE) continue
-      if (find(path)) throw new Error(`${path} has its own page file, but it should use the English one`)
-      pages.push({ ...english, name: `${english.name}-${locale}`, path: path.replace(/(.)\/$/, '$1') })
+      const file = translatedFile(english.file, locale)
+      const page = pages.find((candidate) => candidate.file === file)
+      if (!page) throw new Error(`${path} is in i18n/routes.js but ${file} doesn't exist`)
+      page.path = path.replace(/(.)\/$/, '$1')
+      page.name = `${english.name}-${locale}`
+      placed.add(page)
     }
   }
+
+  const stray = pages.find((page) => isTranslatedFile(page.file) && !placed.has(page))
+  if (stray) throw new Error(`${stray.file} has no path in i18n/routes.js`)
 }

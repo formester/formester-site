@@ -2,121 +2,94 @@
   "constants/plan.de.js": {
     "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
   },
-  "constants/plan.es.js": {
-    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
-  },
-  "constants/plan.fr.js": {
-    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
-  },
-  "constants/plan.pt.js": {
-    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
-  },
   "i18n/messages/de.js": {
     "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
   },
-  "i18n/messages/es.js": {
-    "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
+  "pages/ai-form-generator.de.vue": {
+    "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
   },
-  "i18n/messages/fr.js": {
-    "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
+  "pages/ai-form-generator.es.vue": {
+    "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
   },
-  "i18n/messages/pt.js": {
-    "i18n/messages/en.js": "2872de7e5b43b1ebcc637c685e3c60f8bce61cd6"
+  "pages/ai-form-generator.fr.vue": {
+    "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
   },
-  "i18n/pages/ai-form-generator/de.js": {
-    "i18n/pages/ai-form-generator/en.js": "6190c4e5018952a8d4ba3a8ced09c869579b46eb"
+  "pages/ai-form-generator.pt.vue": {
+    "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
   },
-  "i18n/pages/ai-form-generator/es.js": {
-    "i18n/pages/ai-form-generator/en.js": "6190c4e5018952a8d4ba3a8ced09c869579b46eb"
+  "pages/ai-quiz-maker.de.vue": {
+    "pages/ai-quiz-maker.vue": "69cffce1417d24bec2b2b12ae306317045783584"
   },
-  "i18n/pages/ai-form-generator/fr.js": {
-    "i18n/pages/ai-form-generator/en.js": "6190c4e5018952a8d4ba3a8ced09c869579b46eb"
+  "pages/ai-quiz-maker.es.vue": {
+    "pages/ai-quiz-maker.vue": "69cffce1417d24bec2b2b12ae306317045783584"
   },
-  "i18n/pages/ai-form-generator/pt.js": {
-    "i18n/pages/ai-form-generator/en.js": "6190c4e5018952a8d4ba3a8ced09c869579b46eb"
+  "pages/ai-quiz-maker.fr.vue": {
+    "pages/ai-quiz-maker.vue": "69cffce1417d24bec2b2b12ae306317045783584"
   },
-  "i18n/pages/ai-quiz-maker/de.js": {
-    "i18n/pages/ai-quiz-maker/en.js": "f5c4f8947e0ada36a4ffd8340d20d6e3ce49e792"
+  "pages/ai-quiz-maker.pt.vue": {
+    "pages/ai-quiz-maker.vue": "69cffce1417d24bec2b2b12ae306317045783584"
   },
-  "i18n/pages/ai-quiz-maker/es.js": {
-    "i18n/pages/ai-quiz-maker/en.js": "f5c4f8947e0ada36a4ffd8340d20d6e3ce49e792"
+  "pages/ai-survey-generator.de.vue": {
+    "pages/ai-survey-generator.vue": "4a7df25423805d297f795ce3b51265627276c77c"
   },
-  "i18n/pages/ai-quiz-maker/fr.js": {
-    "i18n/pages/ai-quiz-maker/en.js": "f5c4f8947e0ada36a4ffd8340d20d6e3ce49e792"
+  "pages/ai-survey-generator.es.vue": {
+    "pages/ai-survey-generator.vue": "4a7df25423805d297f795ce3b51265627276c77c"
   },
-  "i18n/pages/ai-quiz-maker/pt.js": {
-    "i18n/pages/ai-quiz-maker/en.js": "f5c4f8947e0ada36a4ffd8340d20d6e3ce49e792"
+  "pages/ai-survey-generator.fr.vue": {
+    "pages/ai-survey-generator.vue": "4a7df25423805d297f795ce3b51265627276c77c"
   },
-  "i18n/pages/ai-survey-generator/de.js": {
-    "i18n/pages/ai-survey-generator/en.js": "638a70e69584e0e3b01aa931cbf6bec2b8617be0"
+  "pages/ai-survey-generator.pt.vue": {
+    "pages/ai-survey-generator.vue": "4a7df25423805d297f795ce3b51265627276c77c"
   },
-  "i18n/pages/ai-survey-generator/es.js": {
-    "i18n/pages/ai-survey-generator/en.js": "638a70e69584e0e3b01aa931cbf6bec2b8617be0"
+  "pages/index.de.vue": {
+    "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
   },
-  "i18n/pages/ai-survey-generator/fr.js": {
-    "i18n/pages/ai-survey-generator/en.js": "638a70e69584e0e3b01aa931cbf6bec2b8617be0"
+  "pages/index.es.vue": {
+    "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
   },
-  "i18n/pages/ai-survey-generator/pt.js": {
-    "i18n/pages/ai-survey-generator/en.js": "638a70e69584e0e3b01aa931cbf6bec2b8617be0"
+  "pages/index.fr.vue": {
+    "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
   },
-  "i18n/pages/home/de.js": {
-    "i18n/pages/home/en.js": "d61b7362b2293efd18a2eb599edfb73b8dda6326"
+  "pages/index.pt.vue": {
+    "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
   },
-  "i18n/pages/home/es.js": {
-    "i18n/pages/home/en.js": "d61b7362b2293efd18a2eb599edfb73b8dda6326"
+  "pages/pricing.de.vue": {
+    "pages/pricing.vue": "3cd6dcf6e45e0cc70b45e17661d1193eca285d8a"
   },
-  "i18n/pages/home/fr.js": {
-    "i18n/pages/home/en.js": "d61b7362b2293efd18a2eb599edfb73b8dda6326"
+  "pages/pricing.es.vue": {
+    "pages/pricing.vue": "3cd6dcf6e45e0cc70b45e17661d1193eca285d8a"
   },
-  "i18n/pages/home/pt.js": {
-    "i18n/pages/home/en.js": "d61b7362b2293efd18a2eb599edfb73b8dda6326"
+  "pages/pricing.fr.vue": {
+    "pages/pricing.vue": "3cd6dcf6e45e0cc70b45e17661d1193eca285d8a"
   },
-  "i18n/pages/pricing/de.js": {
-    "i18n/pages/pricing/en.js": "69e86ce5f95100324ce8e78a97eed9f041494f02"
+  "pages/pricing.pt.vue": {
+    "pages/pricing.vue": "3cd6dcf6e45e0cc70b45e17661d1193eca285d8a"
   },
-  "i18n/pages/pricing/es.js": {
-    "i18n/pages/pricing/en.js": "69e86ce5f95100324ce8e78a97eed9f041494f02"
+  "pages/questionnaire-maker.de.vue": {
+    "pages/questionnaire-maker.vue": "35d3f65b4e87f4dd6d1dbb6b2ee35db7211772de"
   },
-  "i18n/pages/pricing/fr.js": {
-    "i18n/pages/pricing/en.js": "69e86ce5f95100324ce8e78a97eed9f041494f02"
+  "pages/questionnaire-maker.es.vue": {
+    "pages/questionnaire-maker.vue": "35d3f65b4e87f4dd6d1dbb6b2ee35db7211772de"
   },
-  "i18n/pages/pricing/pt.js": {
-    "i18n/pages/pricing/en.js": "69e86ce5f95100324ce8e78a97eed9f041494f02"
+  "pages/questionnaire-maker.fr.vue": {
+    "pages/questionnaire-maker.vue": "35d3f65b4e87f4dd6d1dbb6b2ee35db7211772de"
   },
-  "i18n/pages/questionnaire-maker/de.js": {
-    "i18n/pages/questionnaire-maker/en.js": "6dda2b12210a0f75eaafc806fa09329d00b8fe4b"
+  "pages/questionnaire-maker.pt.vue": {
+    "pages/questionnaire-maker.vue": "35d3f65b4e87f4dd6d1dbb6b2ee35db7211772de"
   },
-  "i18n/pages/questionnaire-maker/es.js": {
-    "i18n/pages/questionnaire-maker/en.js": "6dda2b12210a0f75eaafc806fa09329d00b8fe4b"
+  "pages/test-creator.de.vue": {
+    "pages/test-creator.vue": "375723bc75f95dca676d63f442757a6171a9a2bf"
   },
-  "i18n/pages/questionnaire-maker/fr.js": {
-    "i18n/pages/questionnaire-maker/en.js": "6dda2b12210a0f75eaafc806fa09329d00b8fe4b"
+  "pages/test-creator.es.vue": {
+    "pages/test-creator.vue": "375723bc75f95dca676d63f442757a6171a9a2bf"
   },
-  "i18n/pages/questionnaire-maker/pt.js": {
-    "i18n/pages/questionnaire-maker/en.js": "6dda2b12210a0f75eaafc806fa09329d00b8fe4b"
+  "pages/test-creator.fr.vue": {
+    "pages/test-creator.vue": "375723bc75f95dca676d63f442757a6171a9a2bf"
   },
-  "i18n/pages/test-creator/de.js": {
-    "i18n/pages/test-creator/en.js": "632c2b0969dee5cdfb2022d2ba5a6636abddc53c"
-  },
-  "i18n/pages/test-creator/es.js": {
-    "i18n/pages/test-creator/en.js": "632c2b0969dee5cdfb2022d2ba5a6636abddc53c"
-  },
-  "i18n/pages/test-creator/fr.js": {
-    "i18n/pages/test-creator/en.js": "632c2b0969dee5cdfb2022d2ba5a6636abddc53c"
-  },
-  "i18n/pages/test-creator/pt.js": {
-    "i18n/pages/test-creator/en.js": "632c2b0969dee5cdfb2022d2ba5a6636abddc53c"
+  "pages/test-creator.pt.vue": {
+    "pages/test-creator.vue": "375723bc75f95dca676d63f442757a6171a9a2bf"
   },
   "public/ai-form-builder-motion/index.de.html": {
-    "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
-  },
-  "public/ai-form-builder-motion/index.es.html": {
-    "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
-  },
-  "public/ai-form-builder-motion/index.fr.html": {
-    "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
-  },
-  "public/ai-form-builder-motion/index.pt.html": {
     "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"
   }
 }

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
-import { join } from 'node:path'
+import { join, relative } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import test from 'node:test'
 import {
@@ -15,10 +15,10 @@ import {
   pageVersions,
   suggestedVersion,
 } from '../i18n/routes.js'
+import { isTranslatedFile, placeTranslatedPages, translatedFile } from '../utils/translatedPages.js'
 import { verifyHreflang } from '../utils/verifyHreflang.js'
 
-const ROOT = fileURLToPath(new URL('../', import.meta.url))
-const PAGES_DIR = join(ROOT, 'pages')
+const PAGES_DIR = fileURLToPath(new URL('../pages', import.meta.url))
 const PRICING = { en: '/pricing/', es: '/es/precios/', de: '/de/preise/' }
 
 test('locale comes from the first path segment', () => {
@@ -97,36 +97,79 @@ test('the language bar suggests the first browser language the page exists in', 
   assert.equal(suggestedVersion('/pricing/', undefined, [page]), null)
 })
 
-test('every translated path has its text file, and the English page reads it', () => {
+test('every translated path has a page file and every translated page file is listed', () => {
+  for (const entry of TRANSLATIONS) {
+    for (const locale of Object.keys(entry)) assert.ok(LOCALES[locale], `unknown locale "${locale}"`)
+  }
+
+  const listed = new Set()
   for (const entry of TRANSLATIONS) {
     const english = pageFile(entry[DEFAULT_LOCALE])
     assert.ok(english, `${entry[DEFAULT_LOCALE]} is in i18n/routes.js but has no page file`)
-
-    const text = `i18n/pages/${textFolder(entry[DEFAULT_LOCALE])}`
-    assert.ok(readFileSync(english, 'utf8').includes(`~/${text}/*.js`), `${english} doesn't read ${text}`)
-
     for (const [locale, path] of Object.entries(entry)) {
-      assert.ok(LOCALES[locale], `unknown locale "${locale}"`)
-      assert.ok(existsSync(join(ROOT, text, `${locale}.js`)), `${path} has no ${text}/${locale}.js`)
+      const file = locale === DEFAULT_LOCALE ? english : translatedFile(english, locale)
+      assert.ok(existsSync(file), `${path} is in i18n/routes.js but ${relative(PAGES_DIR, file)} doesn't exist`)
+      assert.match(readFileSync(file, 'utf8'), /useLocalizedHead\(\)/, `${path} must call useLocalizedHead()`)
+      listed.add(file)
     }
+  }
+
+  for (const file of vueFiles(PAGES_DIR).filter(isTranslatedFile)) {
+    assert.ok(listed.has(file), `${relative(PAGES_DIR, file)} has no path in i18n/routes.js`)
   }
 })
 
-test('every language with a text file is listed, and no page has a file per language', () => {
-  for (const folder of readdirSync(join(ROOT, 'i18n/pages'))) {
-    const entry = TRANSLATIONS.find((item) => textFolder(item[DEFAULT_LOCALE]) === folder)
-    const files = readdirSync(join(ROOT, 'i18n/pages', folder)).map((file) => file.replace('.js', ''))
-    assert.deepEqual(files.sort(), Object.keys(entry ?? {}).sort(), `i18n/pages/${folder} and i18n/routes.js differ`)
-  }
-  for (const locale of Object.keys(LOCALES)) {
-    assert.ok(!existsSync(join(PAGES_DIR, locale)), `pages/${locale}/ would copy the layout: use i18n/pages/ instead`)
-  }
+test('a translated copy is served at its path from i18n/routes.js', () => {
+  const page = (name, path, file) => ({ name, path, file: `/site/pages/${file}` })
+  const translations = [PRICING, { en: '/', de: '/de/' }]
+  const pages = [
+    page('index', '/', 'index.vue'),
+    page('index.de', '/index.de', 'index.de.vue'),
+    page('pricing', '/pricing', 'pricing.vue'),
+    page('pricing.es', '/pricing.es', 'pricing.es.vue'),
+    page('pricing.de', '/pricing.de', 'pricing.de.vue'),
+    page('poll-maker', '/poll-maker', 'poll-maker.vue'),
+  ]
+  placeTranslatedPages(pages, translations)
+  assert.deepEqual(
+    pages.map(({ name, path }) => [name, path]),
+    [
+      ['index', '/'],
+      ['index-de', '/de'],
+      ['pricing', '/pricing'],
+      ['pricing-es', '/es/precios'],
+      ['pricing-de', '/de/preise'],
+      ['poll-maker', '/poll-maker'],
+    ],
+  )
+
+  // pricing.de.vue is listed, but the file is missing.
+  assert.throws(
+    () =>
+      placeTranslatedPages(
+        [page('pricing', '/pricing', 'pricing.vue'), page('pricing.es', '/pricing.es', 'pricing.es.vue')],
+        [PRICING],
+      ),
+    /\/de\/preise\/ is in i18n\/routes.js but \/site\/pages\/pricing\.de\.vue doesn't exist/,
+  )
+  // poll-maker.de.vue exists, but has no path.
+  assert.throws(
+    () =>
+      placeTranslatedPages(
+        [
+          page('poll-maker', '/poll-maker', 'poll-maker.vue'),
+          page('poll-maker.de', '/poll-maker.de', 'poll-maker.de.vue'),
+        ],
+        [],
+      ),
+    /poll-maker\.de\.vue has no path in i18n\/routes.js/,
+  )
 })
 
 test('the build check passes matching pages and names each broken one', async () => {
   const dir = await mkdtemp(join(tmpdir(), 'formester-hreflang-'))
-  const head = (lang, path, hreflangs, title = `Title ${lang}`) =>
-    `<!DOCTYPE html><html lang="${lang}"><head><title>${title}</title>` +
+  const head = (lang, path, hreflangs) =>
+    `<!DOCTYPE html><html lang="${lang}"><head>` +
     `<link rel="canonical" href="https://formester.com${path}">` +
     hreflangs
       .map(([code, href]) => `<link rel="alternate" hreflang="${code}" href="https://formester.com${href}">`)
@@ -156,9 +199,6 @@ test('the build check passes matching pages and names each broken one', async ()
     await write('/es/precios/', head('es', '/pricing/', all))
     await assert.rejects(verifyHreflang(dir, translations), /canonical is https:\/\/formester.com\/pricing\//)
 
-    await write('/es/precios/', head('es', '/es/precios/', all, 'Title en'))
-    await assert.rejects(verifyHreflang(dir, translations), /\/es\/precios\/: has the English title/)
-
     await write('/es/precios/', head('es', '/es/precios/', all))
     await write('/pricing/', head('en', '/pricing/', []))
     await assert.rejects(verifyHreflang(dir, translations), /\/pricing\/: hreflang is \[\]/)
@@ -167,12 +207,15 @@ test('the build check passes matching pages and names each broken one', async ()
   }
 })
 
-// The i18n/pages folder for an English path, e.g. "/questionnaire-maker/" -> "questionnaire-maker".
-function textFolder(path) {
-  return path.slice(1, -1) || 'home'
-}
-
 function pageFile(path) {
   const base = join(PAGES_DIR, path)
   return [join(base, 'index.vue'), `${base.replace(/\/$/, '')}.vue`].find((file) => existsSync(file))
+}
+
+function vueFiles(dir) {
+  return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    const full = join(dir, entry.name)
+    if (entry.isDirectory()) return vueFiles(full)
+    return entry.name.endsWith('.vue') ? [full] : []
+  })
 }

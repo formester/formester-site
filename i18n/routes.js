@@ -2,13 +2,14 @@
 // language to its path. It drives the hreflang tags in the page head and the
 // alternates in the sitemap, so both always agree.
 //
-// One page file serves every language of a page. Its text is in
-// i18n/pages/<page>/<language>.js, and utils/translatedPages.js adds the routes
-// from this list.
+// Each translated page is a copy of the English file with the language code
+// before .vue: pages/pricing.de.vue is served at the German path below
+// (utils/translatedPages.js does that).
 //
-// Add a language to an entry in the same PR as its text file, never before:
-// hreflang must only point at pages that exist. tests/localized-routes.test.mjs
-// checks that every path here has its text.
+// Add a language to an entry in the same PR as its page file, never before:
+// hreflang must only point at pages that exist. The build fails, and so does
+// tests/localized-routes.test.mjs, when a path here has no page file or a
+// translated page file has no path here.
 
 export const SITE_URL = 'https://formester.com'
 
