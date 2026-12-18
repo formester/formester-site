@@ -137,6 +137,10 @@ export default {
     useTemplate: 'Usar modelo',
   },
 
+  templateSection: {
+    categories: 'Categorias de modelos',
+  },
+
   templatePreview: {
     label: 'Pré-visualização do formulário',
     banner: 'Esta é uma pré-visualização somente leitura. As respostas não são salvas.',

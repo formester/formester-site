@@ -136,6 +136,10 @@ export default {
     useTemplate: 'Utiliser le modèle',
   },
 
+  templateSection: {
+    categories: 'Catégories de modèles',
+  },
+
   templatePreview: {
     label: 'Aperçu du formulaire',
     banner: 'Aperçu en lecture seule : les réponses ne seront pas enregistrées',

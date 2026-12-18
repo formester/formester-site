@@ -139,6 +139,10 @@ export default {
     useTemplate: 'Usar plantilla',
   },
 
+  templateSection: {
+    categories: 'Categorías de plantillas',
+  },
+
   templatePreview: {
     label: 'Vista previa del formulario',
     banner: 'Esta es una vista previa de solo lectura. Las respuestas no se guardan.',

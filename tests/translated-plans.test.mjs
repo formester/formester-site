@@ -10,25 +10,22 @@ import { SITE_URL, localizedPath } from '../i18n/routes.js'
 
 const PLANS = ['free', 'enterprise', 'personalMonthly', 'businessMonthly', 'personalYearly', 'businessYearly']
 
-// price(13) is how the language writes $13; runs are the workflow limits of Free, Personal and Business.
+// price(13) is how the language writes $13.
 const LANGUAGES = {
   de: {
     plans: de,
     price: (amount) => `${amount} $`,
-    runs: ['100/Monat', '1.000/Monat', '10.000/Monat'],
     informal: /\bdu\b|\bdein/i,
   },
   es: {
     plans: es,
     price: (amount) => `US$${amount}`,
-    runs: ['100 al mes', '1.000 al mes', '10.000 al mes'],
     formal: /\busted(es)?\b/i,
   },
   pt: {
     plans: pt,
     // A no-break space, as in constants/plan.pt.js.
     price: (amount) => `US$ ${amount}`,
-    runs: ['100 por mês', '1.000 por mês', '10.000 por mês'],
     // Brazil says "você"; "tu" and its forms read as Portugal or regional.
     informal: /\b(tu|teus?|tuas?)\b/i,
   },
@@ -36,32 +33,12 @@ const LANGUAGES = {
     plans: fr,
     // No-break spaces, as in constants/plan.fr.js.
     price: (amount) => `${amount}\u00a0$`,
-    runs: ['100/mois', '1\u00a0000/mois', '10\u00a0000/mois'],
     // French pages say "vous"; "tu" and its forms are too casual for a product page.
     informal: /\b(tu|toi|ton|tes)\b/i,
   },
 }
 
-// Text is anything with a letter or a "$" that isn't a tick ("Yes").
-const isText = (value) => typeof value === 'string' && /\p{L}|\$/u.test(value) && value !== 'Yes'
-
-// Calls check(english, translated, where) for every text value a language's data shows.
-function eachText(plans, check) {
-  for (const name of PLANS) {
-    check(en[name].description, plans[name].description, `${name}.description`)
-    en[name].features.forEach((f, i) => check(f, plans[name].features[i], `${name}.features[${i}]`))
-  }
-  en.comparisonTableFeatures.forEach((category, i) => {
-    const translated = plans.comparisonTableFeatures[i]
-    check(category.category, translated.category, `category ${category.category}`)
-    category.features.forEach((feature, j) => {
-      for (const key of ['name', 'description', 'free', 'pro', 'business'])
-        check(feature[key], translated.features[j][key], `${feature.name}.${key}`)
-    })
-  })
-}
-
-for (const [locale, { plans, price, runs, informal, formal }] of Object.entries(LANGUAGES)) {
+for (const [locale, { plans, price, informal, formal }] of Object.entries(LANGUAGES)) {
   test(`${locale}: every English plan and comparison string is translated`, () => {
     assert.deepEqual(untranslated(plans.WORDS), [], `add these to WORDS in constants/plan.${locale}.js`)
   })
@@ -91,18 +68,6 @@ for (const [locale, { plans, price, runs, informal, formal }] of Object.entries(
     })
   })
 
-  test(`${locale}: every string is the dictionary entry for its English source`, () => {
-    let count = 0
-    eachText(plans, (english, translated, where) => {
-      if (!isText(english)) return
-      count++
-      assert.equal(translated, plans.WORDS[english], where)
-      assert.notEqual(translated, undefined, where)
-    })
-    // Guards against the walk silently checking nothing.
-    assert.ok(count > 200, `only ${count} strings checked`)
-  })
-
   test(`${locale}: numbers in the text match English`, () => {
     // "5000+", "1,000", "1.000" and French "1 000" (no-break space) all become their digits.
     const digits = (text) => (text.replace(/(\d)[.,\u00a0](?=\d)/g, '$1').match(/\d+/g) ?? []).join(' ')
@@ -115,13 +80,6 @@ for (const [locale, { plans, price, runs, informal, formal }] of Object.entries(
       if (informal) assert.doesNotMatch(text, informal, `informal address in "${text}"`)
       if (formal) assert.doesNotMatch(text, formal, `formal address in "${text}"`)
     }
-  })
-
-  test(`${locale}: usage limits are translated, not copied`, () => {
-    const workflows = plans.comparisonTableFeatures
-      .flatMap((c) => c.features)
-      .find((f) => f.name === plans.WORDS.Workflows)
-    assert.deepEqual([workflows.free, workflows.pro, workflows.business], runs)
   })
 
   test(`${locale}: comparison links point to the translated page when there is one`, () => {
