@@ -609,7 +609,7 @@ import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_description =
-  'Describe what you want to ask, paste questions you already have, or upload a PDF or image. The AI builds a draft questionnaire that you can edit, then share by link, QR code or embed. The free plan has no limit on questionnaires or responses.'
+  'Describe what you want to ask, paste questions you already have, or upload a PDF or image. Our AI questionnaire generator builds a draft you can edit, then share by link, QR code or embed. The free plan has no limit on questionnaires or responses.'
 const c0_title = [
   {
     id: 3953,
@@ -1324,8 +1324,8 @@ const c19_faqList = [
   },
   {
     id: 9403,
-    header: "Can AI create a questionnaire?",
-    body: "Yes. Describe the topic and who will answer, and the AI writes the questions and picks a type for each one. You can also upload a PDF or a photo of a paper questionnaire, and the AI turns it into an online one. Read the draft and edit it before you share it.",
+    header: "Can an AI questionnaire generator create a questionnaire from my topic or PDF?",
+    body: "Yes. Describe the topic and who will answer, and Formester's AI questionnaire generator writes the questions and picks a type for each one. You can also upload a PDF or a photo of a paper questionnaire, and the AI turns it into an online one. Read the draft and edit it before you share it.",
     body_markdown: null,
     list: [],
   },
