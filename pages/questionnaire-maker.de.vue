@@ -86,7 +86,7 @@
 
     <TemplateSection
       slug="questionnaire-maker"
-      description="Starten Sie mit einer von mehr als 70 kostenlosen Vorlagen für Umfragen und Fragebögen und passen Sie dann die Fragen an."
+      description="Starten Sie mit einer von mehr als 70 kostenlosen Vorlagen für Umfragen und Fragebögen und passen Sie dann die Fragen an. Die Vorlagen sind auf Englisch."
       :title="templatesTitle"
       :button="templatesButton"
       :specificTemplate="templates"

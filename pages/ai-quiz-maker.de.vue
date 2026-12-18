@@ -370,7 +370,7 @@ const extras = [
   {
     id: 3,
     title: 'Quizze in 109 Sprachen übersetzen',
-    description_markdown: `Erstellen Sie ein Quiz in einer Sprache und veröffentlichen Sie im Business-Tarif übersetzte Versionen in 109 unterstützten Sprachen (beworben werden über 80), ohne die Bewertung neu aufzubauen. Punkte, Ergebnisse und Auswertungen aller Sprachen laufen in einem Dashboard zusammen. [Mehr zu mehrsprachigen Übersetzungen →](${lp('/features/multi-language-form-translations/')})`,
+    description_markdown: `Erstellen Sie ein Quiz auf Englisch und veröffentlichen Sie im Business-Tarif übersetzte Versionen in 109 unterstützten Sprachen (beworben werden über 80), ohne die Bewertung neu aufzubauen. Punkte, Ergebnisse und Auswertungen aller Sprachen laufen in einem Dashboard zusammen. [Mehr zu mehrsprachigen Übersetzungen →](${lp('/features/multi-language-form-translations/')})`,
     cardImage: strapiImage(
       'Component_926_2_91ff6d31b7.svg',
       'Screenshot der mehrsprachigen Übersetzungen in Formester',
@@ -411,7 +411,7 @@ const personas = [
     tag: 'HR-Teams',
     tagColor: 'green',
     title: 'Onboarding und Compliance-Checks zu Richtlinien',
-    body: 'Machen Sie aus Mitarbeiterhandbüchern und Sicherheits-PDFs bewertete Wissenschecks. Verfolgen Sie Abschlussraten, Bearbeitungszeit pro Feld und die erreichten Punkte pro Neueinstellung. Ab dem Personal-Tarif leiten Sie Mitarbeitende mit bedingter Logik zum Lernmaterial, wenn sie eine Frage falsch beantworten.',
+    body: 'Machen Sie aus Mitarbeiterhandbüchern und Sicherheits-PDFs bewertete Wissenschecks. Verfolgen Sie für jede Neueinstellung die Abschlussrate, die Bearbeitungszeit pro Feld und ob der Test bestanden wurde. Ab dem Personal-Tarif leiten Sie Mitarbeitende mit bedingter Logik zum Lernmaterial, wenn sie eine Frage falsch beantworten.',
   },
   {
     id: 730,
@@ -520,8 +520,8 @@ const faqList = [
     body: 'Formester ist für Teams und Lehrkräfte gemacht, die einen kostenlosen KI-Quiz-Generator suchen, der mehr kann als Lernkarten. Sie generieren ein Quiz aus einem Prompt, PDF oder Bild, passen die automatische Bewertung oder die Weiterleitung je nach Ergebnis an, betten das Quiz auf jeder Website ein und sammeln im Free-Tarif unbegrenzt viele Antworten.',
   },
   {
-    header: 'Was kann Formester, was ein Quiz von ChatGPT nicht kann?',
-    body: 'ChatGPT schreibt Fragen als reinen Text, den Sie noch in ein anderes Tool kopieren müssen, um ihn zu bewerten und zu teilen. Formester macht aus Ihrem Prompt oder PDF direkt ein fertiges Quiz zum Teilen, mit automatischer Bewertung, sofortigem Feedback zu den Antworten, QR-Codes, Einbettung in Websites und einem Dashboard für die Antworten.',
+    header: 'Wie unterscheidet sich Formester davon, ein Quiz mit ChatGPT zu erstellen?',
+    body: 'ChatGPT schreibt Fragen als reinen Text. Den müssen Sie noch in ein anderes Tool kopieren, damit das Quiz bewertet und geteilt werden kann. Formester macht aus Ihrem Prompt oder PDF direkt ein fertiges Quiz zum Teilen, mit automatischer Bewertung, sofortigem Feedback zu den Antworten, QR-Codes, Einbettung in Websites und einem Dashboard für die Antworten.',
   },
   {
     header: 'Ist der KI-Quiz-Generator von Formester kostenlos, und wo liegen die Grenzen?',
