@@ -208,7 +208,7 @@ const c3_rows = [
   {
     id: 79,
     feature: 'Over-collection past the limit',
-    us: 'Impossible — counting is exact',
+    us: 'Closes at the limit',
     them: 'Extra entries slip in',
   },
   {
@@ -600,42 +600,42 @@ const c6_title = [
 const c6_faqList = [
   {
     id: 2364,
-    header: 'What is a Form Limiter?',
-    body: "A Form Limiter lets you control how many people can submit your form and when it stays open. With Formester's Form Limiter, you can set a response cap and a start and end date on any online form — once the limit is reached, the form closes automatically.",
+    header: 'What is the Formester Form Limiter?',
+    body: "A Form Limiter lets you control how many people can submit your form and when it stays open. With Formester's Form Limiter, you can set a response cap and a start and end date on any online form. Once the limit is reached, the form closes automatically.",
     body_markdown: null,
     list: [],
   },
   {
     id: 2365,
-    header: 'Can I set a time limit on my form?',
-    body: 'Yes. Choose a start date and time and an end date and time so your form is only available during a specific window. Leave the start blank to open the moment you publish, or leave the end blank to keep collecting until you close it manually.',
+    header: 'Can I set a time limit on a Formester form?',
+    body: 'Yes. Choose a start date and time and an end date and time so the Formester form is only available during a specific window. Leave the start blank to open the moment you publish, or leave the end blank to keep collecting until you close it manually.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2366,
-    header: 'How do I use Form Limiter in Formester?',
-    body: 'Open your form, hit Publish, and choose Set Time and Response Limits. From there you can set a start date and time, an end date and time, and a maximum number of responses — controlling both how long and how many times your form can be submitted.',
+    header: 'How do I limit form submissions in Formester?',
+    body: 'Open your form in Formester, go to Settings, then Access and scheduling. Switch on the form open date, the form close date or the submission limit, then enter the dates or the number. You can use all three together to control both how long and how many times the form can be submitted.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2369,
-    header: 'Is there a way to limit form submissions?',
+    header: 'Can Formester stop accepting submissions after a set number of responses?',
     body: 'Yes. Set a maximum response limit to stop accepting submissions after a specific number of entries. Formester counts every response and closes the form the moment the cap is hit, so you never collect more than you planned for.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2367,
-    header: 'Can forms close automatically after reaching the limit?',
-    body: 'Yes. Once your form reaches the response limit or the end date, it closes automatically without any manual action — and visitors who arrive after that see your closed message instead of the form.',
+    header: 'Does a Formester form close automatically at the response limit?',
+    body: 'Yes. Once your form reaches the response limit or the end date, it closes automatically without any manual action. Visitors who arrive after that see your closed message instead of the form.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2368,
-    header: 'Is Form Limiter free to use?',
+    header: 'Is the Formester Form Limiter free?',
     body: 'Yes. Formester offers Form Limiter as part of its free plan, so you can start capping responses and scheduling open and close times without any cost.',
     body_markdown: null,
     list: [],
@@ -785,31 +785,31 @@ useJsonld([
     '@type': 'FAQPage',
     mainEntity: [
       {
-        name: 'What is a Form Limiter?',
+        name: 'What is the Formester Form Limiter?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: "A Form Limiter lets you control how many people can submit your form and when it stays open. With Formester's Form Limiter, you can set a response cap and a start and end date on any online form — once the limit is reached, the form closes automatically.",
+          text: "A Form Limiter lets you control how many people can submit your form and when it stays open. With Formester's Form Limiter, you can set a response cap and a start and end date on any online form. Once the limit is reached, the form closes automatically.",
           '@type': 'Answer',
         },
       },
       {
-        name: 'Can I set a time limit on my form?',
+        name: 'Can I set a time limit on a Formester form?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Yes. Choose a start date and time and an end date and time so your form is only available during a specific window. Leave the start blank to open the moment you publish, or leave the end blank to keep collecting until you close it manually.',
+          text: 'Yes. Choose a start date and time and an end date and time so the Formester form is only available during a specific window. Leave the start blank to open the moment you publish, or leave the end blank to keep collecting until you close it manually.',
           '@type': 'Answer',
         },
       },
       {
-        name: 'How do I use Form Limiter in Formester?',
+        name: 'How do I limit form submissions in Formester?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Open your form, hit Publish, and choose Set Time and Response Limits. From there you can set a start date and time, an end date and time, and a maximum number of responses — controlling both how long and how many times your form can be submitted.',
+          text: 'Open your form in Formester, go to Settings, then Access and scheduling. Switch on the form open date, the form close date or the submission limit, then enter the dates or the number. You can use all three together to control both how long and how many times the form can be submitted.',
           '@type': 'Answer',
         },
       },
       {
-        name: 'Is there a way to limit form submissions?',
+        name: 'Can Formester stop accepting submissions after a set number of responses?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Yes. Set a maximum response limit to stop accepting submissions after a specific number of entries. Formester counts every response and closes the form the moment the cap is hit, so you never collect more than you planned for.',
@@ -817,15 +817,15 @@ useJsonld([
         },
       },
       {
-        name: 'Can forms close automatically after reaching the limit?',
+        name: 'Does a Formester form close automatically at the response limit?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Yes. Once your form reaches the response limit or the end date, it closes automatically without any manual action — and visitors who arrive after that see your closed message instead of the form.',
+          text: 'Yes. Once your form reaches the response limit or the end date, it closes automatically without any manual action. Visitors who arrive after that see your closed message instead of the form.',
           '@type': 'Answer',
         },
       },
       {
-        name: 'Is Form Limiter free to use?',
+        name: 'Is the Formester Form Limiter free?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Yes. Formester offers Form Limiter as part of its free plan, so you can start capping responses and scheduling open and close times without any cost.',
