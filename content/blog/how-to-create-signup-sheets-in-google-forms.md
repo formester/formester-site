@@ -225,7 +225,7 @@ function updateSlots() {
 
 <ul>
 <li><a href="/blog/how-to-use-google-forms-for-event-registration/">Google Forms for event registration</a>, when the sheet is really a registration with a headcount.</li>
-<li><a href="/blog/form-limiter-add-on-for-google-forms/">The form limiter add-on for Google Forms</a>, for the add-on route in detail.</li>
+<li><a href="/blog/how-to-limit-responses-in-google-forms/">How to limit responses in Google Forms</a>, including when an add-on still helps.</li>
 <li><a href="/blog/how-to-share-google-form/">How to share a Google Form</a>, for every way to get the link out.</li>
 <li><a href="/blog/how-to-make-a-qr-code-for-a-google-form/">Make a QR code for a Google Form</a>, for a sheet on a noticeboard.</li>
 <li><a href="/blog/google-form-send-copy-of-response/">Send respondents a copy of their response</a>, the closest thing Forms has to a confirmation.</li>

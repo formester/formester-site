@@ -103,7 +103,7 @@ publishedAt: "2026-06-22T05:13:58.086Z"
 
 <p>Two things worth knowing. You can still close registration by hand at any point by switching <strong>Accepting responses</strong> off in that dialog. And closing a form is not the same as unpublishing it: a closed form shows your message, while an unpublished form shows a blank page, which looks broken to anyone holding your link.</p>
 
-<p>If you have read elsewhere that Google Forms needs an add-on for this, that was true until recently. Our own write-up of <a href="/blog/form-limiter-add-on-for-google-forms/">the Form Limiter add-on</a> covers that route, and you no longer need it for a straightforward seat cap.</p>
+<p>If you have read elsewhere that Google Forms needs an add-on for this, that was true until recently. Our own guide on <a href="/blog/how-to-limit-responses-in-google-forms/">how to limit responses in Google Forms</a> covers that route, and you no longer need an add-on for a straightforward seat cap.</p>
 
 <h2 id="payment">How do you collect payment for a paid event?</h2>
 

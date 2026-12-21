@@ -135,6 +135,11 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
+    // Add-on post became a how-to guide and moved to the SERP slug (Dec 2026).
+    // Static output only emits a meta-refresh; Amplify holds the real 301.
+    '/blog/form-limiter-add-on-for-google-forms/': {
+      redirect: { to: '/blog/how-to-limit-responses-in-google-forms/', statusCode: 301 },
+    },
     // 2023 listicle refreshed and moved to the SERP slug (Dec 2026).
     // Static output only emits a meta-refresh; Amplify holds the real 301.
     '/blog/top-5-web-forms-with-conditional-logic-to-integrate-with-your-website-in-2023/': {
