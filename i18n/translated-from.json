@@ -12,16 +12,16 @@
     "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
   },
   "i18n/messages/de.js": {
-    "i18n/messages/en.js": "ecfe01332d8b90b9df679138405e46a95551741a"
+    "i18n/messages/en.js": "e6daaa3ce0ec75498af2f89645f180dbe02016a5"
   },
   "i18n/messages/es.js": {
-    "i18n/messages/en.js": "ecfe01332d8b90b9df679138405e46a95551741a"
+    "i18n/messages/en.js": "e6daaa3ce0ec75498af2f89645f180dbe02016a5"
   },
   "i18n/messages/fr.js": {
-    "i18n/messages/en.js": "ecfe01332d8b90b9df679138405e46a95551741a"
+    "i18n/messages/en.js": "e6daaa3ce0ec75498af2f89645f180dbe02016a5"
   },
   "i18n/messages/pt.js": {
-    "i18n/messages/en.js": "ecfe01332d8b90b9df679138405e46a95551741a"
+    "i18n/messages/en.js": "e6daaa3ce0ec75498af2f89645f180dbe02016a5"
   },
   "pages/ai-form-generator.de.vue": {
     "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
@@ -59,6 +59,42 @@
   "pages/ai-survey-generator.pt.vue": {
     "pages/ai-survey-generator.vue": "4a7df25423805d297f795ce3b51265627276c77c"
   },
+  "pages/consent-form-generator.de.vue": {
+    "pages/consent-form-generator.vue": "58460629096fb11d4165c2b14600d839434c1dd9"
+  },
+  "pages/consent-form-generator.es.vue": {
+    "pages/consent-form-generator.vue": "58460629096fb11d4165c2b14600d839434c1dd9"
+  },
+  "pages/consent-form-generator.fr.vue": {
+    "pages/consent-form-generator.vue": "58460629096fb11d4165c2b14600d839434c1dd9"
+  },
+  "pages/consent-form-generator.pt.vue": {
+    "pages/consent-form-generator.vue": "58460629096fb11d4165c2b14600d839434c1dd9"
+  },
+  "pages/free-online-order-form-creator.de.vue": {
+    "pages/free-online-order-form-creator.vue": "849407409ad3c9a16c2e86fb35b6c0a59d2a48a4"
+  },
+  "pages/free-online-order-form-creator.es.vue": {
+    "pages/free-online-order-form-creator.vue": "849407409ad3c9a16c2e86fb35b6c0a59d2a48a4"
+  },
+  "pages/free-online-order-form-creator.fr.vue": {
+    "pages/free-online-order-form-creator.vue": "849407409ad3c9a16c2e86fb35b6c0a59d2a48a4"
+  },
+  "pages/free-online-order-form-creator.pt.vue": {
+    "pages/free-online-order-form-creator.vue": "849407409ad3c9a16c2e86fb35b6c0a59d2a48a4"
+  },
+  "pages/google-forms-alternative.de.vue": {
+    "pages/google-forms-alternative.vue": "7094c0ac762157167a0a77c91dd1f94c70088f1f"
+  },
+  "pages/google-forms-alternative.es.vue": {
+    "pages/google-forms-alternative.vue": "7094c0ac762157167a0a77c91dd1f94c70088f1f"
+  },
+  "pages/google-forms-alternative.fr.vue": {
+    "pages/google-forms-alternative.vue": "7094c0ac762157167a0a77c91dd1f94c70088f1f"
+  },
+  "pages/google-forms-alternative.pt.vue": {
+    "pages/google-forms-alternative.vue": "7094c0ac762157167a0a77c91dd1f94c70088f1f"
+  },
   "pages/index.de.vue": {
     "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
   },
@@ -70,6 +106,18 @@
   },
   "pages/index.pt.vue": {
     "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
+  },
+  "pages/poll-maker.de.vue": {
+    "pages/poll-maker.vue": "34d19b79166754f86f48e0ae542e2aeccc34f239"
+  },
+  "pages/poll-maker.es.vue": {
+    "pages/poll-maker.vue": "34d19b79166754f86f48e0ae542e2aeccc34f239"
+  },
+  "pages/poll-maker.fr.vue": {
+    "pages/poll-maker.vue": "34d19b79166754f86f48e0ae542e2aeccc34f239"
+  },
+  "pages/poll-maker.pt.vue": {
+    "pages/poll-maker.vue": "34d19b79166754f86f48e0ae542e2aeccc34f239"
   },
   "pages/pricing.de.vue": {
     "pages/pricing.vue": "3cd6dcf6e45e0cc70b45e17661d1193eca285d8a"
@@ -106,6 +154,18 @@
   },
   "pages/test-creator.pt.vue": {
     "pages/test-creator.vue": "375723bc75f95dca676d63f442757a6171a9a2bf"
+  },
+  "pages/tools/fillable-pdf-creator.de.vue": {
+    "pages/tools/fillable-pdf-creator.vue": "48b1f095cdd93b1f50b2e0646bdb6dd3e1a06455"
+  },
+  "pages/tools/fillable-pdf-creator.es.vue": {
+    "pages/tools/fillable-pdf-creator.vue": "48b1f095cdd93b1f50b2e0646bdb6dd3e1a06455"
+  },
+  "pages/tools/fillable-pdf-creator.fr.vue": {
+    "pages/tools/fillable-pdf-creator.vue": "48b1f095cdd93b1f50b2e0646bdb6dd3e1a06455"
+  },
+  "pages/tools/fillable-pdf-creator.pt.vue": {
+    "pages/tools/fillable-pdf-creator.vue": "48b1f095cdd93b1f50b2e0646bdb6dd3e1a06455"
   },
   "public/ai-form-builder-motion/index.de.html": {
     "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"

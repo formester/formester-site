@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="cfg-page">
     <AiHero
       :title="heroTitle"
       :description="heroDescription"
@@ -512,6 +512,8 @@ const ctaButtons = [
   { link: '#ai-form-builder', text: 'Try the generator', type: 'White', showArrow: false },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: META_TITLE,
   link: [{ rel: 'canonical', href: PAGE_URL }],
@@ -576,35 +578,6 @@ useJsonld([
 ])
 </script>
 
-<style>
-/* Screenshots are injected as raw HTML into AlternatingRows, so this rule stays unscoped and namespaced. */
-.cfg-shot {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: var(--r-xl, 12px);
-  border: 1px solid var(--gray-200, #eaecf0);
-  background: #fff;
-}
-</style>
+<style src="../assets/css/pages/consent-form-generator.global.css"></style>
 
-<style scoped>
-.cfg-templates.page-component-item {
-  padding-bottom: var(--space-8, 32px);
-}
-.cfg-more {
-  background: var(--gray-25, #fcfcfd);
-  padding: 0 var(--space-6) var(--space-16);
-  text-align: center;
-}
-.cfg-more__link {
-  font-size: 15px;
-  font-weight: 600;
-  color: #6434d0;
-  text-decoration: none;
-}
-.cfg-more__link:hover,
-.cfg-more__link:focus-visible {
-  text-decoration: underline;
-}
-</style>
+<style scoped src="../assets/css/pages/consent-form-generator.css"></style>

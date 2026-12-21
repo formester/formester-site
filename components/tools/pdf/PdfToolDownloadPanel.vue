@@ -1,10 +1,9 @@
 <template>
   <div class="dl">
     <div>
-      <div class="dl__title">Looks right? Choose how to use it.</div>
+      <div class="dl__title">{{ m.pdfTool.download.title }}</div>
       <div class="dl__sub">
-        {{ fieldCount }} {{ fieldCount === 1 ? 'field' : 'fields' }} · opens fillable in Acrobat, Preview, Chrome and
-        Firefox.
+        {{ m.pdfTool.download.sub(m.pdfTool.counts.fields(fieldCount)) }}
       </div>
     </div>
 
@@ -12,8 +11,8 @@
       <div class="dl__card-head">
         <span class="dl__ic dl__ic--grey"><Download :size="16" /></span>
         <div>
-          <div class="dl__card-title">Download the PDF</div>
-          <div class="dl__card-sub">Free. No account.</div>
+          <div class="dl__card-title">{{ m.pdfTool.download.cardTitle }}</div>
+          <div class="dl__card-sub">{{ m.pdfTool.download.cardSub }}</div>
         </div>
       </div>
       <div class="d-flex gap-2">
@@ -23,7 +22,7 @@
           class="flex-grow-1"
           :disabled="busy"
           @click="$emit('download', 'fillable')"
-          >{{ busy === 'fillable' ? 'Preparing…' : 'Fillable PDF' }}</FButton
+          >{{ busy === 'fillable' ? m.pdfTool.download.preparing : m.pdfTool.download.fillable }}</FButton
         >
         <FButton
           variant="secondary"
@@ -31,7 +30,7 @@
           class="flex-grow-1"
           :disabled="busy"
           @click="$emit('download', 'flattened')"
-          >{{ busy === 'flattened' ? 'Preparing…' : 'Flattened copy' }}</FButton
+          >{{ busy === 'flattened' ? m.pdfTool.download.preparing : m.pdfTool.download.flattened }}</FButton
         >
       </div>
     </div>
@@ -42,14 +41,16 @@
           <span class="dl__ic dl__ic--green"><Check :size="16" /></span>
           <div>
             <div class="dl__card-title">
-              Your {{ downloaded === 'flattened' ? 'flattened copy' : 'fillable PDF' }} is downloading.
+              {{
+                downloaded === 'flattened' ? m.pdfTool.download.downloadingFlat : m.pdfTool.download.downloadingFillable
+              }}
             </div>
-            <div class="dl__card-sub">Know someone who still sends non-fillable PDFs? Share this free tool.</div>
+            <div class="dl__card-sub">{{ m.pdfTool.download.shareNote }}</div>
           </div>
         </div>
         <div class="dl__next">
           <div class="dl__next-text">
-            Want people to fill this online and get the answers in one place? Turn it into an online form.
+            {{ m.pdfTool.download.nextText }}
           </div>
           <FButton
             variant="primary"
@@ -58,15 +59,15 @@
             target="_blank"
             rel="noopener"
             @click="$emit('bridge', 'after-download')"
-            >Turn it into an online form</FButton
+            >{{ m.pdfTool.download.nextButton }}</FButton
           >
         </div>
         <div class="dl__share-row">
           <button type="button" class="dl__share-btn" @click="copyLink">
-            <Link2 :size="14" /> {{ copied ? 'Link copied' : 'Copy link' }}
+            <Link2 :size="14" /> {{ copied ? m.pdfTool.download.copied : m.pdfTool.download.copyLink }}
           </button>
           <button v-if="canNativeShare" type="button" class="dl__share-btn" @click="nativeShare">
-            <Share2 :size="14" /> Share…
+            <Share2 :size="14" /> {{ m.pdfTool.download.share }}
           </button>
           <a class="dl__share-btn" :href="shareHref('x')" target="_blank" rel="noopener" @click="$emit('share', 'x')"
             >X</a
@@ -79,27 +80,32 @@
             @click="$emit('share', 'linkedin')"
             >LinkedIn</a
           >
-          <a class="dl__share-btn" :href="shareHref('email')" @click="$emit('share', 'email')">Email</a>
+          <a class="dl__share-btn" :href="shareHref('email')" @click="$emit('share', 'email')">{{
+            m.pdfTool.download.email
+          }}</a>
         </div>
       </div>
     </transition>
 
     <div class="dl__card dl__card--bridge">
-      <span class="dl__badge">Recommended</span>
+      <span class="dl__badge">{{ m.pdfTool.download.recommended }}</span>
       <div class="dl__card-head">
         <span class="dl__ic dl__ic--white"><Link :size="16" /></span>
         <div>
-          <div class="dl__card-title">Get a fill link instead</div>
-          <div class="dl__card-sub dl__card-sub--violet">Send a link, not a file.</div>
+          <div class="dl__card-title">{{ m.pdfTool.download.fillLinkTitle }}</div>
+          <div class="dl__card-sub dl__card-sub--violet">{{ m.pdfTool.download.fillLinkSub }}</div>
         </div>
       </div>
       <p class="dl__copy">
-        People fill it on any device, every answer lands in one place, and you stop chasing attachments.
-        <strong>Free and unlimited.</strong>
+        {{ m.pdfTool.download.fillLinkCopy }}
+        <strong>{{ m.pdfTool.download.fillLinkBold }}</strong>
       </p>
       <div class="dl__note">
         <FileCheck :size="14" class="flex-shrink-0 mt-1" />
-        <span>Want this PDF auto-filled for every response? That is Formester Business, <strong>$49/mo</strong>.</span>
+        <span
+          >{{ m.pdfTool.download.businessBefore }}<strong>{{ m.pdfTool.download.businessPrice }}</strong
+          >{{ m.pdfTool.download.businessAfter }}</span
+        >
       </div>
       <FButton
         variant="primary"
@@ -108,7 +114,7 @@
         target="_blank"
         rel="noopener"
         @click="$emit('bridge', 'fill-link')"
-        >Create fill link</FButton
+        >{{ m.pdfTool.download.createFillLink }}</FButton
       >
     </div>
 
@@ -116,14 +122,16 @@
       <div class="dl__card-head">
         <span class="dl__ic dl__ic--pink"><PenLine :size="16" /></span>
         <div>
-          <div class="dl__card-title">Request signatures</div>
-          <div class="dl__card-sub">Legally binding, with audit trail.</div>
+          <div class="dl__card-title">{{ m.pdfTool.download.signaturesTitle }}</div>
+          <div class="dl__card-sub">{{ m.pdfTool.download.signaturesSub }}</div>
         </div>
       </div>
       <ChevronRight :size="16" class="text-secondary" />
     </a>
 
-    <div class="dl__privacy"><Lock :size="14" /><span>Saved in this browser. Nothing was uploaded.</span></div>
+    <div class="dl__privacy">
+      <Lock :size="14" /><span>{{ m.pdfTool.download.privacy }}</span>
+    </div>
   </div>
 </template>
 
@@ -138,20 +146,19 @@ const props = defineProps({
   downloaded: { type: String, default: '' }, // '' | 'fillable' | 'flattened'
 })
 const emit = defineEmits(['download', 'bridge', 'share'])
+const m = useMessages()
 
 // ---- share -------------------------------------------------------------------
 const TOOL_URL = 'https://formester.com/tools/fillable-pdf-creator/'
-const SHARE_TEXT =
-  'Free fillable PDF creator: add real form fields to any PDF in your browser. No signup, no watermark.'
 const copied = ref(false)
 const canNativeShare = computed(() => typeof navigator !== 'undefined' && typeof navigator.share === 'function')
 const shareUrl = (channel) => `${TOOL_URL}?utm_source=share&utm_medium=${channel}&utm_campaign=pdf_tool`
 function shareHref(channel) {
   const u = encodeURIComponent(shareUrl(channel))
-  const t = encodeURIComponent(SHARE_TEXT)
+  const t = encodeURIComponent(m.value.pdfTool.download.shareText)
   if (channel === 'x') return `https://twitter.com/intent/tweet?text=${t}&url=${u}`
   if (channel === 'linkedin') return `https://www.linkedin.com/sharing/share-offsite/?url=${u}`
-  return `mailto:?subject=${encodeURIComponent('A free fillable PDF creator')}&body=${t}%0A%0A${u}`
+  return `mailto:?subject=${encodeURIComponent(m.value.pdfTool.download.emailSubject)}&body=${t}%0A%0A${u}`
 }
 async function copyLink() {
   try {
@@ -160,12 +167,16 @@ async function copyLink() {
     setTimeout(() => (copied.value = false), 2500)
     emit('share', 'copy')
   } catch {
-    window.prompt('Copy this link', shareUrl('copy'))
+    window.prompt(m.value.pdfTool.download.copyPrompt, shareUrl('copy'))
   }
 }
 async function nativeShare() {
   try {
-    await navigator.share({ title: 'Free fillable PDF creator', text: SHARE_TEXT, url: shareUrl('native') })
+    await navigator.share({
+      title: m.value.pdfTool.download.nativeTitle,
+      text: m.value.pdfTool.download.shareText,
+      url: shareUrl('native'),
+    })
     emit('share', 'native')
   } catch {
     /* user dismissed the sheet */
@@ -175,7 +186,9 @@ async function nativeShare() {
 const config = useRuntimeConfig()
 // Phase 3 replaces these with the fill-link endpoint; until then the CTAs land on signup with attribution.
 const fillLinkHref = computed(() => `${config.public.appUrl}/users/sign_up?utm_source=pdf-tool&utm_medium=fill-link`)
-const onlineFormHref = computed(() => `${config.public.appUrl}/users/sign_up?utm_source=pdf-tool&utm_medium=after-download`)
+const onlineFormHref = computed(
+  () => `${config.public.appUrl}/users/sign_up?utm_source=pdf-tool&utm_medium=after-download`,
+)
 const signatureHref = computed(() => `${config.public.appUrl}/users/sign_up?utm_source=pdf-tool&utm_medium=signature`)
 void props
 </script>

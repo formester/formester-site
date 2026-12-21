@@ -1,0 +1,304 @@
+.gfa-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.gfa-inner--narrow {
+  max-width: 960px;
+}
+
+/* Which one */
+.gfa-pick {
+  background: #fff;
+  padding: var(--space-16) var(--space-6);
+}
+.gfa-pick__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+.gfa-pick__card {
+  border: 1px solid var(--gray-200, #eaecf0);
+  border-radius: 16px;
+  padding: var(--space-8);
+  background: #fff;
+}
+.gfa-pick__card--us {
+  border-color: #d9ccf5;
+  background: #faf7ff;
+}
+.gfa-pick__title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--gray-900, #101828);
+  margin-bottom: var(--space-4);
+}
+.gfa-pick__list {
+  margin: 0;
+  padding-left: 1.2em;
+  color: var(--gray-700, #344054);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.gfa-pick__list li + li {
+  margin-top: var(--space-2);
+}
+
+/* Comparison tables */
+.gfa-compare {
+  background: #fff;
+  padding: var(--space-16) var(--space-6);
+}
+.gfa-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+.gfa-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--gray-200, #eaecf0);
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 15px;
+}
+.gfa-table th,
+.gfa-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--gray-200, #eaecf0);
+  color: var(--gray-700, #344054);
+  vertical-align: top;
+}
+.gfa-table tbody tr:last-child th,
+.gfa-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.gfa-table thead th {
+  background: var(--gray-50, #f9fafb);
+  font-weight: 600;
+  color: var(--gray-900, #101828);
+}
+.gfa-table tbody th {
+  font-weight: 500;
+  color: var(--gray-900, #101828);
+  width: 32%;
+}
+.gfa-table .gfa-us {
+  background: #faf7ff;
+}
+.gfa-table thead .gfa-us {
+  background: #f0ebfa;
+  color: #6434d0;
+}
+.gfa-table .gfa-table__group th {
+  padding: 20px 16px 10px;
+  font-weight: 600;
+  background: var(--gray-50, #f9fafb);
+}
+.gfa-mail {
+  padding: 28px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--gray-900, #101828);
+  border: 1px solid var(--gray-200, #eaecf0);
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(15, 14, 26, 0.1);
+}
+.gfa-mail p {
+  margin: 0;
+}
+.gfa-mail__subject {
+  font-size: 18px;
+  font-weight: 600;
+}
+.gfa-mail .gfa-mail__to {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--gray-500);
+}
+.gfa-mail__answers {
+  margin: 20px 0;
+  border-top: 1px solid var(--gray-200, #eaecf0);
+}
+.gfa-mail__answers div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--gray-200, #eaecf0);
+}
+.gfa-mail__answers dt {
+  font-weight: 400;
+  color: var(--gray-500);
+}
+.gfa-mail__answers dd {
+  margin: 0;
+}
+.gfa-mail__btn {
+  display: inline-block;
+  min-width: 96px;
+  margin-right: 8px;
+  padding: 11px 24px;
+  font-weight: 600;
+  text-align: center;
+  color: #fff;
+  background: #067647;
+  border-radius: 8px;
+}
+.gfa-mail__btn--reject {
+  background: #dc2626;
+}
+.gfa-footnote {
+  margin-top: var(--space-6);
+  text-align: center;
+  color: var(--gray-700, #344054);
+  font-size: 16px;
+}
+.gfa-footnote a,
+.gfa-step a,
+.gfa-after__list a {
+  color: #6434d0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* How to switch */
+.gfa-switch {
+  background: var(--gray-50, #f9fafb);
+  padding: var(--space-16) var(--space-6);
+}
+.gfa-steps {
+  list-style: none;
+  counter-reset: gfa-step;
+  margin: 0;
+  padding: 0;
+}
+.gfa-step {
+  counter-increment: gfa-step;
+  position: relative;
+  padding-left: 56px;
+  margin-bottom: var(--space-10, 40px);
+  color: var(--gray-700, #344054);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.gfa-step::before {
+  content: counter(gfa-step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #6434d0;
+  color: #fff;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gfa-step__title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--gray-900, #101828);
+  margin: 4px 0 var(--space-2);
+}
+.gfa-step p {
+  margin: 0;
+}
+.gfa-switch__cta {
+  display: flex;
+  justify-content: center;
+}
+
+/* After submit */
+.gfa-after {
+  background: #fff;
+  padding: var(--space-16) var(--space-6);
+}
+.gfa-after__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-8);
+  align-items: center;
+}
+@media (min-width: 992px) {
+  .gfa-after__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+.gfa-after__list {
+  margin: 0;
+  padding-left: 1.2em;
+  color: var(--gray-700, #344054);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.gfa-after__list li + li {
+  margin-top: var(--space-3, 12px);
+}
+
+@media (max-width: 720px) {
+  .gfa-pick,
+  .gfa-compare,
+  .gfa-switch,
+  .gfa-after {
+    padding: var(--space-12) var(--space-4);
+  }
+  .gfa-pick__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .gfa-pick__card {
+    padding: var(--space-6);
+  }
+  .gfa-step {
+    padding-left: 48px;
+  }
+  .gfa-table,
+  .gfa-table tbody,
+  .gfa-table tr,
+  .gfa-table th,
+  .gfa-table td {
+    display: block;
+    width: 100%;
+  }
+  .gfa-table {
+    border: 0;
+    border-radius: 0;
+  }
+  .gfa-table thead {
+    display: none;
+  }
+  .gfa-table tbody tr {
+    border: 1px solid var(--gray-200, #eaecf0);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+  .gfa-table tbody th {
+    width: 100%;
+    background: var(--gray-50, #f9fafb);
+    padding: 10px 14px;
+  }
+  .gfa-table td {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 14px;
+    text-align: right;
+  }
+  .gfa-table td::before {
+    content: attr(data-label);
+    color: var(--gray-500, #697586);
+    text-align: left;
+    flex-shrink: 0;
+  }
+  .gfa-table tbody tr:last-child td {
+    border-bottom: 1px solid var(--gray-200, #eaecf0);
+  }
+  .gfa-table tbody tr td:last-child {
+    border-bottom: 0;
+  }
+}

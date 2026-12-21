@@ -218,6 +218,16 @@ const SHORT_COLUMNS = [
     ],
   },
   {
+    key: 'tools',
+    links: [
+      { key: 'polls', path: '/poll-maker/' },
+      { key: 'fillablePdf', path: '/tools/fillable-pdf-creator/' },
+      { key: 'consentForms', path: '/consent-form-generator/' },
+      { key: 'orderForms', path: '/free-online-order-form-creator/' },
+      { key: 'googleFormsAlternative', path: '/google-forms-alternative/' },
+    ],
+  },
+  {
     key: 'company',
     links: [
       { key: 'about', path: '/about-us/' },
@@ -398,7 +408,7 @@ const SOCIAL_ICON_SIZE = 30;
 
 @media (max-width: 1000px) {
   .site-footer__inner {
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
     gap: var(--space-10);
     padding: var(--space-12) var(--space-7) var(--space-8);
   }
@@ -430,8 +440,13 @@ const SOCIAL_ICON_SIZE = 30;
 }
 
 @media (max-width: 640px) {
+  /* Translated labels such as "Alternativa a Google Forms" wrap instead of widening the page. */
+  .site-footer__link {
+    white-space: normal;
+  }
+
   .site-footer__inner {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     padding: var(--space-10) var(--space-5) var(--space-6);
     gap: var(--space-8);
   }

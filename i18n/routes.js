@@ -66,6 +66,41 @@ export const TRANSLATIONS = [
     pt: '/pt/criar-quiz/',
     fr: '/fr/creer-un-quiz/',
   },
+  {
+    en: '/poll-maker/',
+    es: '/es/votacion-online/',
+    de: '/de/online-abstimmung/',
+    pt: '/pt/criar-enquete/',
+    fr: '/fr/vote-en-ligne/',
+  },
+  {
+    en: '/tools/fillable-pdf-creator/',
+    es: '/es/pdf-rellenable/',
+    de: '/de/ausfuellbares-pdf-erstellen/',
+    pt: '/pt/criar-pdf-editavel/',
+    fr: '/fr/pdf-remplissable/',
+  },
+  {
+    en: '/consent-form-generator/',
+    es: '/es/consentimiento-informado/',
+    de: '/de/einverstaendniserklaerung/',
+    pt: '/pt/termo-de-consentimento/',
+    fr: '/fr/formulaire-de-consentement/',
+  },
+  {
+    en: '/free-online-order-form-creator/',
+    es: '/es/formulario-de-pedido/',
+    de: '/de/bestellformular/',
+    pt: '/pt/ficha-de-pedido/',
+    fr: '/fr/bon-de-commande/',
+  },
+  {
+    en: '/google-forms-alternative/',
+    es: '/es/alternativa-a-google-forms/',
+    de: '/de/google-forms-alternative/',
+    pt: '/pt/alternativa-ao-google-forms/',
+    fr: '/fr/alternative-google-forms/',
+  },
 ]
 
 /**
