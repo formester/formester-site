@@ -6,13 +6,13 @@
           <div class="fmstr-cmp-cfg-hero__container">
             <span class="fmstr-cmp-cfg-hero__badge">Grátis para sempre. Sem cartão de crédito</span>
             <h1 class="fmstr-cmp-cfg-hero__h1">
-              Gerador de <span class="fmstr-cmp-cfg-hero__h1-accent">formulário de contato</span> grátis, pronto em dois
+              <span class="fmstr-cmp-cfg-hero__h1-accent">Formulário de contato para site</span> grátis, pronto em dois
               minutos
             </h1>
             <p class="fmstr-cmp-cfg-hero__sub">
-              Crie um formulário de contato, copie uma linha de código de incorporação e cole em qualquer site.
-              Respostas ilimitadas no plano gratuito. Proteção contra spam, resposta automática e roteamento de e-mails
-              incluídos.
+              Crie um formulário de contato para o seu site, copie uma linha de código de incorporação e cole onde
+              quiser. Respostas ilimitadas no plano gratuito. Proteção contra spam, resposta automática e roteamento de
+              e-mails incluídos.
             </p>
             <div class="fmstr-cmp-cfg-hero__ctas">
               <a class="fmstr-cmp-cfg-hero__cta-primary" href="https://app.formester.com/users/sign_up?locale=pt"
@@ -765,7 +765,7 @@
                 </blockquote>
                 <hr class="fmstr-cmp-cfg-privacy-data-ownership__divider" />
                 <p class="fmstr-cmp-cfg-privacy-data-ownership__cite">
-                  Seção 4.4, Formester Data Processing Agreement, em vigor desde janeiro de 2026. Traduzido do inglês.
+                  Seção 4.4, Formester Data Processing Agreement. Traduzido do inglês.
                 </p>
                 <div class="fmstr-cmp-cfg-privacy-data-ownership__links">
                   <a :href="lp('/dpa/')">Ler o DPA →</a>
@@ -1024,11 +1024,11 @@ const c8_badges = []
 
 useLocalizedHead()
 
-const PAGE_URL = 'https://formester.com/pt/formulario-de-contato/'
-const TITLE = 'Formulário de contato grátis: crie em 2 minutos | Formester'
-const SHORT_TITLE = 'Formulário de contato grátis: crie em 2 minutos'
+const PAGE_URL = 'https://formester.com/pt/formulario-de-contato-para-site/'
+const TITLE = 'Formulário de contato para site grátis | Formester'
+const SHORT_TITLE = 'Formulário de contato para site grátis em 2 minutos'
 const DESCRIPTION =
-  'Crie um formulário de contato grátis, com formulários e respostas ilimitados, proteção contra spam e roteamento de e-mails. Sem cartão. Pronto em 2 minutos.'
+  'Crie um formulário de contato para site grátis, com formulários e respostas ilimitados, proteção contra spam e envio por e-mail. Sem cartão.'
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 useHead({

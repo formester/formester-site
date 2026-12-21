@@ -1,7 +1,7 @@
 <template>
   <div>
     <HeroV2
-      description="Adicione um campo de assinatura a qualquer formulário e colete uma assinatura eletrônica com validade legal junto com cada envio. Ideal para contratos, acordos, consentimentos e aprovações."
+      description="Adicione um campo de assinatura a qualquer formulário e colete uma assinatura eletrônica grátis com validade legal junto com cada envio. Ideal para contratos, acordos, consentimentos e aprovações."
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
       blobColorC="#f4efff"
@@ -88,7 +88,7 @@ const c0_mockupHtml =
 const c0_title = [
   {
     id: 4702,
-    text: 'Colete a assinatura eletrônica ',
+    text: 'Assinatura eletrônica grátis ',
     highlight: false,
     color: '#475467',
     bold: false,
@@ -648,7 +648,7 @@ useHead({
     {
       hid: 'canonical',
       rel: 'canonical',
-      href: 'https://formester.com/pt/assinatura-eletronica/',
+      href: 'https://formester.com/pt/assinatura-eletronica-gratis/',
     },
   ],
   meta: [
@@ -660,7 +660,7 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'Adicione um campo de assinatura eletrônica ao formulário e colete assinaturas com validade legal no envio. Criptografado, ideal para contratos e consentimentos.',
+        'Assinatura eletrônica grátis no formulário: adicione o campo e colete assinaturas com validade legal no envio. Criptografado, ideal para contratos.',
     },
     {
       hid: 'og:site_name',
@@ -675,7 +675,7 @@ useHead({
     {
       hid: 'og:url',
       property: 'og:url',
-      content: 'https://formester.com/pt/assinatura-eletronica/',
+      content: 'https://formester.com/pt/assinatura-eletronica-gratis/',
     },
     {
       hid: 'og:title',
@@ -686,7 +686,7 @@ useHead({
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Adicione um campo de assinatura eletrônica ao formulário e colete assinaturas com validade legal no envio. Criptografado, ideal para contratos e consentimentos.',
+        'Assinatura eletrônica grátis no formulário: adicione o campo e colete assinaturas com validade legal no envio. Criptografado, ideal para contratos.',
     },
     {
       hid: 'og:image',
@@ -701,7 +701,7 @@ useHead({
     {
       hid: 'twitter:url',
       name: 'twitter:url',
-      content: 'https://formester.com/pt/assinatura-eletronica/',
+      content: 'https://formester.com/pt/assinatura-eletronica-gratis/',
     },
     {
       name: 'twitter:site',
@@ -716,7 +716,7 @@ useHead({
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Adicione um campo de assinatura eletrônica ao formulário e colete assinaturas com validade legal no envio. Criptografado, ideal para contratos e consentimentos.',
+        'Assinatura eletrônica grátis no formulário: adicione o campo e colete assinaturas com validade legal no envio. Criptografado, ideal para contratos.',
     },
     {
       hid: 'twitter:image',

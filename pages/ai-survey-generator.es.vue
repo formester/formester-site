@@ -356,7 +356,7 @@
                   </div>
                 </div>
                 <aside class="fmstr-cmp-privacy-data-trust__card">
-                  <span class="fmstr-cmp-privacy-data-trust__pill">Sección 4.4 del DPA · enero de 2026</span>
+                  <span class="fmstr-cmp-privacy-data-trust__pill">Sección 4.4 del DPA</span>
                   <blockquote class="fmstr-cmp-privacy-data-trust__quote">
                     “Formester no usará los Datos del Cliente con fines de analítica, publicidad, marketing ni
                     entrenamiento de modelos de inteligencia artificial o aprendizaje automático, salvo en lo
@@ -364,7 +364,7 @@
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-trust__divider" />
                   <p class="fmstr-cmp-privacy-data-trust__cite">
-                    Formester Data Processing Addendum (DPA), vigente desde enero de 2026. Traducido del inglés.
+                    Formester Data Processing Addendum (DPA). Traducido del inglés.
                   </p>
                   <div class="fmstr-cmp-privacy-data-trust__links">
                     <a :href="lp('/dpa/')">Leer el DPA →</a>

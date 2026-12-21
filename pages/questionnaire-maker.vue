@@ -46,9 +46,10 @@
                   Question types, and when to use each
                 </h2>
                 <p class="fmstr-cmp-question-types__sub">
-                  Pick the type that fits the answer you need. The AI can use all of them: short and long text,
-                  single and multiple choice, picture choice, dropdown, rating scale, star rating, ranking, matrix
-                  grid, number, date, <a href="/features/file-upload-forms/">file upload</a> and <a href="/features/electronic-signature/">signature</a>.
+                  Pick the type that fits the answer you need. The AI can use all of them: short and long text, single
+                  and multiple choice, picture choice, dropdown, rating scale, star rating, ranking, matrix grid,
+                  number, date, <a href="/features/file-upload-forms/">file upload</a> and
+                  <a href="/features/electronic-signature/">signature</a>.
                 </p>
               </header>
 
@@ -73,7 +74,8 @@
                   </span>
                   <h3 class="fmstr-cmp-question-types__title">Rating scale</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use it to measure how much someone agrees or how satisfied they are. A 5-point scale is easy to answer. Keep the labels balanced, with as many positive points as negative ones.
+                    Use it to measure how much someone agrees or how satisfied they are. A 5-point scale is easy to
+                    answer. Keep the labels balanced, with as many positive points as negative ones.
                   </p>
                 </article>
 
@@ -95,7 +97,8 @@
                   </span>
                   <h3 class="fmstr-cmp-question-types__title">Single and multiple choice</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use them for facts and fixed categories, like age group or which features someone uses. They are fast to answer and easy to chart. Keep the list short on phones.
+                    Use them for facts and fixed categories, like age group or which features someone uses. They are
+                    fast to answer and easy to chart. Keep the list short on phones.
                   </p>
                 </article>
 
@@ -120,7 +123,8 @@
                   </span>
                   <h3 class="fmstr-cmp-question-types__title">Open text</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use it when you want answers in people's own words, or when you don't know the options yet. Each one takes effort to answer, so use only a few per questionnaire.
+                    Use it when you want answers in people's own words, or when you don't know the options yet. Each one
+                    takes effort to answer, so use only a few per questionnaire.
                   </p>
                 </article>
 
@@ -149,7 +153,8 @@
                   </span>
                   <h3 class="fmstr-cmp-question-types__title">Ranking</h3>
                   <p class="fmstr-cmp-question-types__desc">
-                    Use it when you need to know what matters most, out of several options. People drag the options into order, so keep the list to about five.
+                    Use it when you need to know what matters most, out of several options. People drag the options into
+                    order, so keep the list to about five.
                   </p>
                 </article>
               </div>
@@ -224,7 +229,8 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Market researchers</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Brand awareness checks, product concept tests and customer segment studies. Use rating scales and matrix grids, then download the answers as a CSV file.
+                    Brand awareness checks, product concept tests and customer segment studies. Use rating scales and
+                    matrix grids, then download the answers as a CSV file.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -268,7 +274,8 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">HR and people teams</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Engagement pulses, onboarding check-ins, exit interviews and training feedback. Read the results for each question as answers come in.
+                    Engagement pulses, onboarding check-ins, exit interviews and training feedback. Read the results for
+                    each question as answers come in.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -309,7 +316,8 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Customer success</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    <a href="/blog/how-to-make-a-net-promoter-score-survey/">NPS</a>, CSAT and follow-ups after a support ticket. Send one email to happy customers and another to unhappy ones, based on their score.
+                    <a href="/blog/how-to-make-a-net-promoter-score-survey/">NPS</a>, CSAT and follow-ups after a
+                    support ticket. Send one email to happy customers and another to unhappy ones, based on their score.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -352,7 +360,9 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Marketing and lead generation</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Lead qualification and content preference questionnaires. Add a <a href="/features/calculating-fields/">calculated score</a> to rank leads, and send answers to <a href="/integrations/mailchimp/">Mailchimp</a> or your CRM.
+                    Lead qualification and content preference questionnaires. Add a
+                    <a href="/features/calculating-fields/">calculated score</a> to rank leads, and send answers to
+                    <a href="/integrations/mailchimp/">Mailchimp</a> or your CRM.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -396,7 +406,8 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Event and operations teams</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Questions before the event, session feedback and surveys after it. Print a QR code so people can answer from their phones at the venue.
+                    Questions before the event, session feedback and surveys after it. Print a QR code so people can
+                    answer from their phones at the venue.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -439,7 +450,8 @@
                   </span>
                   <h3 class="fmstr-cmp-who-builds-questionnaires__title">Academic and student researchers</h3>
                   <p class="fmstr-cmp-who-builds-questionnaires__desc">
-                    Coursework questionnaires, dissertation fieldwork and class feedback. The free plan has no response limit, and answers download as a CSV file for SPSS or R.
+                    Coursework questionnaires, dissertation fieldwork and class feedback. The free plan has no response
+                    limit, and answers download as a CSV file for SPSS or R.
                   </p>
                   <a
                     class="fmstr-cmp-who-builds-questionnaires__cta"
@@ -486,22 +498,22 @@
                       don't use them to train AI models, run ads or do marketing.
                     </p>
                     <p>
-                      Data is encrypted at rest and sent over TLS. Formester follows GDPR, UK GDPR and CCPA. We are
-                      not SOC 2 or ISO 27001 certified yet. For health data, we sign a HIPAA BAA on the
+                      Data is encrypted at rest and sent over TLS. Formester follows GDPR, UK GDPR and CCPA. We are not
+                      SOC 2 or ISO 27001 certified yet. For health data, we sign a HIPAA BAA on the
                       <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
 
                 <aside class="fmstr-cmp-qm-privacy__card">
-                  <span class="fmstr-cmp-qm-privacy__pill">DPA section 4.4 · January 2026</span>
+                  <span class="fmstr-cmp-qm-privacy__pill">DPA section 4.4</span>
                   <blockquote class="fmstr-cmp-qm-privacy__quote">
                     "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or
                     training of artificial intelligence or machine learning models, except as strictly necessary to
                     provide the Services."
                   </blockquote>
                   <hr class="fmstr-cmp-qm-privacy__divider" />
-                  <p class="fmstr-cmp-qm-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                  <p class="fmstr-cmp-qm-privacy__cite">Formester Data Processing Addendum.</p>
                   <div class="fmstr-cmp-qm-privacy__links">
                     <a href="https://formester.com/dpa/">Read the DPA →</a>
                     <a href="https://formester.com/security/">Security overview →</a>
@@ -538,8 +550,8 @@
                   Questionnaire, survey or form: what's the difference?
                 </h2>
                 <p class="fmstr-cmp-questionnaire-vs-survey-vs-form__sub">
-                  People often use the three words for the same thing. The difference tells you which template to
-                  start from. Read more in
+                  People often use the three words for the same thing. The difference tells you which template to start
+                  from. Read more in
                   <a href="/blog/survey-vs-questionnaire/">survey vs questionnaire</a>, or compare options in our
                   <a href="/blog/best-questionnaire-software/">best questionnaire software</a> guide.
                 </p>
@@ -564,7 +576,9 @@
                     </tr>
                     <tr>
                       <th class="fmstr-cmp-questionnaire-vs-survey-vs-form__row-label">Used for</th>
-                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">Finding out opinions, habits and facts from people.</td>
+                      <td class="fmstr-cmp-questionnaire-vs-survey-vs-form__us-cell">
+                        Finding out opinions, habits and facts from people.
+                      </td>
                       <td>Drawing conclusions about a larger group.</td>
                       <td>Sign-ups, bookings, applications and payments.</td>
                     </tr>
@@ -684,8 +698,7 @@ const c2_title = [
   },
 ]
 const c2_badges = []
-const c3_description =
-  'Start from a prompt, a file, a template or a blank questionnaire. Then follow these four steps.'
+const c3_description = 'Start from a prompt, a file, a template or a blank questionnaire. Then follow these four steps.'
 const c3_title = [
   {
     id: 324,
@@ -701,7 +714,8 @@ const c3_itemList = [
     title: 'Start with AI or a template',
     description:
       'Describe your questionnaire, paste questions you already have, or upload a PDF or image. The AI writes a draft with fitting question types, such as rating scales for opinions and choices for facts. You can also pick a template or start blank.',
-    description_markdown: 'Describe your questionnaire, paste questions you already have, or [upload a PDF](/features/convert-pdf-to-fillable-form/) or image. The AI writes a draft with fitting question types, such as rating scales for opinions and choices for facts. You can also pick a template or start blank.',
+    description_markdown:
+      'Describe your questionnaire, paste questions you already have, or [upload a PDF](/features/convert-pdf-to-fillable-form/) or image. The AI writes a draft with fitting question types, such as rating scales for opinions and choices for facts. You can also pick a template or start blank.',
     icon: null,
     cardImage: {
       id: 669,
@@ -758,7 +772,8 @@ const c3_itemList = [
     title: 'Edit the questions',
     description:
       'Reword, reorder or delete any question. Add the types the draft missed, like a ranking question or a matrix grid. Then add your logo and pick a theme so the questionnaire looks like your brand.',
-    description_markdown: 'Reword, reorder or delete any question. Add the types the draft missed, like a ranking question or a matrix grid. Then [add your logo and pick a theme](/features/branding-kit/) so the questionnaire looks like your brand.',
+    description_markdown:
+      'Reword, reorder or delete any question. Add the types the draft missed, like a ranking question or a matrix grid. Then [add your logo and pick a theme](/features/branding-kit/) so the questionnaire looks like your brand.',
     icon: null,
     cardImage: {
       id: 671,
@@ -792,7 +807,8 @@ const c3_itemList = [
     title: 'Preview and test it',
     description:
       'Open the preview and answer it yourself, on a phone and a laptop. Mark the questions people must answer. You can also limit the number of responses or set a closing date.',
-    description_markdown: 'Open the preview and answer it yourself, on a phone and a laptop. Mark the questions people must answer. You can also [limit the number of responses or set a closing date](/features/form-limiter/).',
+    description_markdown:
+      'Open the preview and answer it yourself, on a phone and a laptop. Mark the questions people must answer. You can also [limit the number of responses or set a closing date](/features/form-limiter/).',
     icon: null,
     cardImage: {
       id: 679,
@@ -918,28 +934,32 @@ const c4_itemList = [
     id: 9001,
     title: 'Unlimited questionnaires and responses',
     icon: 'infinity',
-    description: 'Make as many questionnaires as you need and collect as many answers as you get. There is no cap on questions per questionnaire either.',
+    description:
+      'Make as many questionnaires as you need and collect as many answers as you get. There is no cap on questions per questionnaire either.',
     description_markdown: '',
   },
   {
     id: 9002,
     title: 'AI that reads your files',
     icon: 'scan-text',
-    description: 'Build 2 questionnaires a day with AI. Upload a PDF or an image (PNG, JPG, GIF or WebP) up to 10 MB, and the AI turns it into questions.',
+    description:
+      'Build 2 questionnaires a day with AI. Upload a PDF or an image (PNG, JPG, GIF or WebP) up to 10 MB, and the AI turns it into questions.',
     description_markdown: '',
   },
   {
     id: 9003,
     title: 'Every question type',
     icon: 'list-checks',
-    description: 'Rating scales, ranking, matrix grids, picture choice, file uploads and signatures are all on the free plan.',
+    description:
+      'Rating scales, ranking, matrix grids, picture choice, file uploads and signatures are all on the free plan.',
     description_markdown: '',
   },
   {
     id: 9004,
     title: 'Sharing and reports',
     icon: 'share-2',
-    description: 'Share by link, QR code or embed. See a chart for each question, where people drop off, and download the answers as a CSV file.',
+    description:
+      'Share by link, QR code or embed. See a chart for each question, where people drop off, and download the answers as a CSV file.',
     description_markdown: '',
   },
   {
@@ -948,18 +968,20 @@ const c4_itemList = [
     icon: 'blocks',
     title_url: '/integrations/',
     description: 'Send answers to one Google Sheet, and to Slack, Notion, Mailchimp or Zapier.',
-    description_markdown: 'Send answers to one Google Sheet, and to [Slack](/integrations/slack/), [Notion](/integrations/notion/), Mailchimp or Zapier.',
+    description_markdown:
+      'Send answers to one Google Sheet, and to [Slack](/integrations/slack/), [Notion](/integrations/notion/), Mailchimp or Zapier.',
   },
   {
     id: 9006,
     title: 'What needs a paid plan',
     icon: 'crown',
-    description: 'Logic that shows or skips questions, and removing Formester branding, start on the Personal plan. Seeing unfinished answers and PDF exports are on Business.',
-    description_markdown: 'Logic that shows or skips questions, and removing Formester branding, start on the [Personal plan](/pricing/). [Seeing unfinished answers](/features/partial-submissions/) and PDF exports are on Business.',
-  }
+    description:
+      'Logic that shows or skips questions, and removing Formester branding, start on the Personal plan. Seeing unfinished answers and PDF exports are on Business.',
+    description_markdown:
+      'Logic that shows or skips questions, and removing Formester branding, start on the [Personal plan](/pricing/). [Seeing unfinished answers](/features/partial-submissions/) and PDF exports are on Business.',
+  },
 ]
-const c8_description =
-  'Make the questionnaire fit the people answering it, then put it where they are.'
+const c8_description = 'Make the questionnaire fit the people answering it, then put it where they are.'
 const c8_title = [
   {
     id: 9100,
@@ -973,24 +995,38 @@ const c8_itemList = [
   {
     id: 9101,
     title: 'Logic that skips questions',
-    description: 'Show or skip questions based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
-    description_markdown: '[Show or skip questions](/features/conditional-logic/) based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
-    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/flexible_289850105c.svg', imageAlt: 'logic icon' },
+    description:
+      'Show or skip questions based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
+    description_markdown:
+      '[Show or skip questions](/features/conditional-logic/) based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
+    cardImage: {
+      imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/flexible_289850105c.svg',
+      imageAlt: 'logic icon',
+    },
   },
   {
     id: 9102,
     title: 'Your brand, on any plan',
-    description: 'Add your logo and pick a theme. Show one question at a time with card-style questionnaires, which are easy to answer on a phone. Removing Formester branding starts on Personal.',
+    description:
+      'Add your logo and pick a theme. Show one question at a time with card-style questionnaires, which are easy to answer on a phone. Removing Formester branding starts on Personal.',
     description_markdown: '',
-    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/legal_document_signatures_3d7c2e2658.svg', imageAlt: 'brand icon' },
+    cardImage: {
+      imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/legal_document_signatures_3d7c2e2658.svg',
+      imageAlt: 'brand icon',
+    },
   },
   {
     id: 9103,
     title: 'Share it where people are',
-    description: 'Share a link, print a QR code for a room or a flyer, or embed the questionnaire on your website. Close it on a set date or after a set number of answers.',
-    description_markdown: 'Share a link, [print a QR code](/features/qr-code-generator/) for a room or a flyer, or [embed the questionnaire](/features/embed-forms/) on your website. Close it on a set date or after a set number of answers.',
-    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/connected_cefd076a47.svg', imageAlt: 'sharing icon' },
-  }
+    description:
+      'Share a link, print a QR code for a room or a flyer, or embed the questionnaire on your website. Close it on a set date or after a set number of answers.',
+    description_markdown:
+      'Share a link, [print a QR code](/features/qr-code-generator/) for a room or a flyer, or [embed the questionnaire](/features/embed-forms/) on your website. Close it on a set date or after a set number of answers.',
+    cardImage: {
+      imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/connected_cefd076a47.svg',
+      imageAlt: 'sharing icon',
+    },
+  },
 ]
 const c10_description =
   'Every answer is stored in your Formester account. Read it there, or send it to the tools you already use.'
@@ -1007,24 +1043,39 @@ const c10_itemList = [
   {
     id: 9201,
     title: 'A chart for every question',
-    description: 'Each question gets its own chart, so you see how people answered at a glance. Drop-off data shows the question where people stop.',
-    description_markdown: 'Each question gets [its own chart](/features/form-analytics/), so you see how people answered at a glance. Drop-off data shows the question where people stop.',
-    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_cd40e12719.svg', imageAlt: 'chart icon' },
+    description:
+      'Each question gets its own chart, so you see how people answered at a glance. Drop-off data shows the question where people stop.',
+    description_markdown:
+      'Each question gets [its own chart](/features/form-analytics/), so you see how people answered at a glance. Drop-off data shows the question where people stop.',
+    cardImage: {
+      imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_cd40e12719.svg',
+      imageAlt: 'chart icon',
+    },
   },
   {
     id: 9202,
     title: 'Download or sync the answers',
-    description: 'Download every answer as a CSV file for Excel, SPSS or R. Or send new answers to Google Sheets as they come in.',
-    description_markdown: 'Download every answer as a CSV file for Excel, SPSS or R. Or send new answers to [Google Sheets](/integrations/google-sheets/) as they come in.',
-    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/integrations_f083da9aaf.svg', imageAlt: 'download icon' },
+    description:
+      'Download every answer as a CSV file for Excel, SPSS or R. Or send new answers to Google Sheets as they come in.',
+    description_markdown:
+      'Download every answer as a CSV file for Excel, SPSS or R. Or send new answers to [Google Sheets](/integrations/google-sheets/) as they come in.',
+    cardImage: {
+      imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/integrations_f083da9aaf.svg',
+      imageAlt: 'download icon',
+    },
   },
   {
     id: 9203,
     title: 'Act on each answer',
-    description: 'Get an email when someone submits, post answers to Slack, or start a workflow. Zapier and webhooks connect Formester to thousands of other apps.',
-    description_markdown: '[Get an email when someone submits](/features/email-notification-for-form-submission/), post answers to Slack, or [start a workflow](/features/workflows/). [Zapier](/integrations/zapier/) and webhooks connect Formester to thousands of other apps.',
-    cardImage: { imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/payment_processing_3f1b353410.svg', imageAlt: 'automation icon' },
-  }
+    description:
+      'Get an email when someone submits, post answers to Slack, or start a workflow. Zapier and webhooks connect Formester to thousands of other apps.',
+    description_markdown:
+      '[Get an email when someone submits](/features/email-notification-for-form-submission/), post answers to Slack, or [start a workflow](/features/workflows/). [Zapier](/integrations/zapier/) and webhooks connect Formester to thousands of other apps.',
+    cardImage: {
+      imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/payment_processing_3f1b353410.svg',
+      imageAlt: 'automation icon',
+    },
+  },
 ]
 const c14_description =
   'Start from one of more than 70 free survey and questionnaire templates, then change the questions to fit.'
@@ -1317,53 +1368,53 @@ const c19_title = [
 const c19_faqList = [
   {
     id: 9401,
-    header: "How can I create my own questionnaire for free?",
+    header: 'How can I create my own questionnaire for free?',
     body: "Type what you want to ask in the box at the top of this page, or add a PDF or image of questions you already have. The AI builds a draft you can edit, or you can start from a template. Formester's free plan has unlimited questionnaires and responses, and you don't need a credit card. When it's ready, share it as a link, a QR code or an embed.",
     body_markdown: null,
     list: [],
   },
   {
     id: 9403,
-    header: "Can an AI questionnaire generator create a questionnaire from my topic or PDF?",
+    header: 'Can an AI questionnaire generator create a questionnaire from my topic or PDF?',
     body: "Yes. Describe the topic and who will answer, and Formester's AI questionnaire generator writes the questions and picks a type for each one. You can also upload a PDF or a photo of a paper questionnaire, and the AI turns it into an online one. Read the draft and edit it before you share it.",
     body_markdown: null,
     list: [],
   },
   {
     id: 9404,
-    header: "Can ChatGPT create a survey?",
+    header: 'Can ChatGPT create a survey?',
     body: "ChatGPT can write survey questions as text, but it can't put them online or collect answers. Paste those questions into Formester's AI box and it turns them into a questionnaire people can fill in.",
     body_markdown: null,
     list: [],
   },
   {
     id: 9405,
-    header: "What app can I use to create a questionnaire?",
+    header: 'What app can I use to create a questionnaire?',
     body: "You can use Formester in your web browser, so there's nothing to install. People can answer on any phone or computer. Other online form builders work too, such as Google Forms or Typeform.",
     body_markdown: null,
     list: [],
   },
   {
     id: 9406,
-    header: "Does Formester have skip logic?",
-    body: "Yes, on the Personal plan and up. Logic shows or skips questions based on earlier answers, so people only see what applies to them.",
+    header: 'Does Formester have skip logic?',
+    body: 'Yes, on the Personal plan and up. Logic shows or skips questions based on earlier answers, so people only see what applies to them.',
     body_markdown: null,
     list: [],
   },
   {
     id: 9407,
-    header: "What is the difference between a questionnaire and a survey?",
-    body: "A questionnaire is the list of questions. A survey is the whole study that uses it: who you ask, how many people, and what the answers show. A medical history form is a questionnaire, and a study that gives it to 400 patients is a survey.",
+    header: 'What is the difference between a questionnaire and a survey?',
+    body: 'A questionnaire is the list of questions. A survey is the whole study that uses it: who you ask, how many people, and what the answers show. A medical history form is a questionnaire, and a study that gives it to 400 patients is a survey.',
     body_markdown: null,
     list: [],
   },
   {
     id: 9408,
-    header: "Is my data used to train AI?",
+    header: 'Is my data used to train AI?',
     body: "No. Our Data Processing Addendum says we don't use your questions or answers to train AI models, run ads or do marketing.",
     body_markdown: null,
     list: [],
-  }
+  },
 ]
 
 useLocalizedHead()

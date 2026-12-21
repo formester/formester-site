@@ -766,8 +766,7 @@
                 </blockquote>
                 <hr class="fmstr-cmp-cfg-privacy-data-ownership__divider" />
                 <p class="fmstr-cmp-cfg-privacy-data-ownership__cite">
-                  Abschnitt 4.4, Formester-Auftragsverarbeitungsvertrag (AVV), gültig ab Januar 2026. Aus dem Englischen
-                  übersetzt.
+                  Abschnitt 4.4, Formester-Auftragsverarbeitungsvertrag (AVV). Aus dem Englischen übersetzt.
                 </p>
                 <div class="fmstr-cmp-cfg-privacy-data-ownership__links">
                   <a :href="lp('/dpa/')">AVV lesen →</a>

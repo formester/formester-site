@@ -118,7 +118,7 @@ export const TRANSLATIONS = [
   {
     en: '/ai-grading-software/',
     es: '/es/corregir-examenes-con-ia/',
-    de: '/de/ki-korrektur/',
+    de: '/de/klassenarbeiten-korrigieren/',
     pt: '/pt/ia-para-corrigir-provas/',
     fr: '/fr/correction-de-copies-ia/',
   },
@@ -138,17 +138,17 @@ export const TRANSLATIONS = [
   },
   {
     en: '/features/electronic-signature/',
-    es: '/es/firma-electronica/',
-    de: '/de/elektronische-unterschrift/',
-    pt: '/pt/assinatura-eletronica/',
-    fr: '/fr/signature-electronique/',
+    es: '/es/firma-electronica-gratis/',
+    de: '/de/elektronische-unterschrift-erstellen/',
+    pt: '/pt/assinatura-eletronica-gratis/',
+    fr: '/fr/signature-electronique-gratuite/',
   },
   {
     en: '/contact-form-generator/',
-    es: '/es/formulario-de-contacto/',
+    es: '/es/crear-formulario-de-contacto/',
     de: '/de/kontaktformular-erstellen/',
-    pt: '/pt/formulario-de-contato/',
-    fr: '/fr/formulaire-de-contact/',
+    pt: '/pt/formulario-de-contato-para-site/',
+    fr: '/fr/creer-un-formulaire-de-contact/',
   },
   {
     en: '/jotform-alternative/',

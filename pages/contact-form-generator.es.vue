@@ -6,12 +6,13 @@
           <div class="fmstr-cmp-cfg-hero__container">
             <span class="fmstr-cmp-cfg-hero__badge">Gratis para siempre. Sin tarjeta de crédito</span>
             <h1 class="fmstr-cmp-cfg-hero__h1">
-              Crea tu <span class="fmstr-cmp-cfg-hero__h1-accent">formulario de contacto</span> gratis en dos minutos
+              Crear un <span class="fmstr-cmp-cfg-hero__h1-accent">formulario de contacto</span> para tu web, gratis y
+              en dos minutos
             </h1>
             <p class="fmstr-cmp-cfg-hero__sub">
-              Crea un formulario de contacto, copia una línea de código para insertarlo y pégala en cualquier sitio.
-              Respuestas ilimitadas en el plan Free. Incluye protección contra spam, respuesta automática y enrutamiento
-              de correos.
+              Crea un formulario de contacto para tu sitio web, copia una línea de código para insertarlo y pégala donde
+              quieras. Respuestas ilimitadas en el plan Free. Incluye protección contra spam, respuesta automática y
+              enrutamiento de correos.
             </p>
             <div class="fmstr-cmp-cfg-hero__ctas">
               <a class="fmstr-cmp-cfg-hero__cta-primary" href="https://app.formester.com/users/sign_up?locale=es"
@@ -763,7 +764,7 @@
                 </blockquote>
                 <hr class="fmstr-cmp-cfg-privacy-data-ownership__divider" />
                 <p class="fmstr-cmp-cfg-privacy-data-ownership__cite">
-                  Sección 4.4, Formester Data Processing Agreement, vigente desde enero de 2026. Traducido del inglés.
+                  Sección 4.4, Formester Data Processing Agreement. Traducido del inglés.
                 </p>
                 <div class="fmstr-cmp-cfg-privacy-data-ownership__links">
                   <a :href="lp('/dpa/')">Leer el DPA →</a>
@@ -1022,7 +1023,7 @@ import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const lp = useLocalePath()
 
-const PAGE_URL = 'https://formester.com/es/formulario-de-contacto/'
+const PAGE_URL = 'https://formester.com/es/crear-formulario-de-contacto/'
 const TITLE = 'Crear formulario de contacto gratis en 2 minutos | Formester'
 const DESCRIPTION =
   'Crea un formulario de contacto gratis con formularios y respuestas ilimitados, protección contra spam y envío a tu correo. Sin tarjeta. Listo en dos minutos.'

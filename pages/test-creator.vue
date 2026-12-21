@@ -1042,7 +1042,9 @@
                   <h3 class="fmstr-cmp-tc-why-pick__title">AI test generator on the free plan</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Generate a complete test from a prompt, a syllabus PDF, or a question list before you decide whether
-                    to pay. You can also <a href="/ai-form-generator/#ai-form-builder">turn that same source into an editable form with AI</a>. No credit card, no trial expiry, no watermark on the printed test.
+                    to pay. You can also
+                    <a href="/ai-form-generator/#ai-form-builder">turn that same source into an editable form with AI</a
+                    >. No credit card, no trial expiry, no watermark on the printed test.
                   </p>
                 </article>
 
@@ -1138,8 +1140,8 @@
                   <h3 class="fmstr-cmp-tc-why-pick__title">Score-based routing with conditional logic</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Send the test-taker to remediation if they score below 60%, to
-                    <a href="/blog/how-to-pre-fill-forms-for-certificates-and-feedback/">a certificate</a> if they pass, and to
-                    the next module if they ace it. Personal plan unlocks the full conditional engine.
+                    <a href="/blog/how-to-pre-fill-forms-for-certificates-and-feedback/">a certificate</a> if they pass,
+                    and to the next module if they ace it. Personal plan unlocks the full conditional engine.
                   </p>
                 </article>
 
@@ -1186,8 +1188,8 @@
                 </h2>
                 <p class="fmstr-cmp-tc-why-pick__sub">
                   A practice quiz can be loose. A midterm or a certification exam can't. When the score counts, you need
-                  a clock, a fair way to score guesses, and a fixed window to take it. Formester gives you all of that in
-                  the same test you just generated. Making a lighter practice quiz instead? Try the
+                  a clock, a fair way to score guesses, and a fixed window to take it. Formester gives you all of that
+                  in the same test you just generated. Making a lighter practice quiz instead? Try the
                   <a href="/ai-quiz-maker/">AI quiz maker</a>.
                 </p>
               </header>
@@ -1207,8 +1209,7 @@
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Give the right option one point and a wrong option minus one. Students who guess lose points, so the
                     score shows what they know.
-                    <a
-                      href="/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/"
+                    <a href="/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/"
                       >See how to set up a timed exam with negative marking</a
                     >.
                   </p>
@@ -1565,7 +1566,7 @@
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-ownership__divider" />
                   <p class="fmstr-cmp-privacy-data-ownership__cite">
-                    Section 4.4, Formester Data Processing Agreement, effective January 2026.
+                    Section 4.4, Formester Data Processing Agreement.
                   </p>
                   <div class="fmstr-cmp-privacy-data-ownership__links">
                     <a href="https://formester.com/dpa/">Read the DPA →</a>

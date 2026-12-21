@@ -650,7 +650,7 @@ useHead({
     {
       hid: 'canonical',
       rel: 'canonical',
-      href: 'https://formester.com/de/elektronische-unterschrift/',
+      href: 'https://formester.com/de/elektronische-unterschrift-erstellen/',
     },
   ],
   meta: [
@@ -677,7 +677,7 @@ useHead({
     {
       hid: 'og:url',
       property: 'og:url',
-      content: 'https://formester.com/de/elektronische-unterschrift/',
+      content: 'https://formester.com/de/elektronische-unterschrift-erstellen/',
     },
     {
       hid: 'og:title',
@@ -703,7 +703,7 @@ useHead({
     {
       hid: 'twitter:url',
       name: 'twitter:url',
-      content: 'https://formester.com/de/elektronische-unterschrift/',
+      content: 'https://formester.com/de/elektronische-unterschrift-erstellen/',
     },
     {
       name: 'twitter:site',

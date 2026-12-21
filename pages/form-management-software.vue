@@ -822,7 +822,7 @@
                 </blockquote>
                 <hr class="fmstr-cmp-fmg-privacy-data-ownership__divider" />
                 <p class="fmstr-cmp-fmg-privacy-data-ownership__cite">
-                  Section 4.4, Formester Data Processing Agreement, effective January 2026.
+                  Section 4.4, Formester Data Processing Agreement.
                 </p>
                 <div class="fmstr-cmp-fmg-privacy-data-ownership__links">
                   <a href="https://formester.com/dpa/">Read the DPA →</a>
@@ -1072,9 +1072,7 @@
                 ></span>
                 <h3 class="fmstr-cmp-fmg-more-tools__title">AI Form Generator</h3>
                 <p class="fmstr-cmp-fmg-more-tools__desc">Type a prompt, get a form in 30 seconds.</p></a
-              ><a
-                class="fmstr-cmp-fmg-more-tools__card"
-                href="https://formester.com/templates/job-application-form/"
+              ><a class="fmstr-cmp-fmg-more-tools__card" href="https://formester.com/templates/job-application-form/"
                 ><span class="fmstr-cmp-fmg-more-tools__icon" aria-hidden="true"
                   ><svg
                     width="20"

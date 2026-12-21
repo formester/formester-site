@@ -361,7 +361,7 @@
                   </div>
                 </div>
                 <aside class="fmstr-cmp-privacy-data-trust__card">
-                  <span class="fmstr-cmp-privacy-data-trust__pill">AVV §4.4 · Januar 2026</span>
+                  <span class="fmstr-cmp-privacy-data-trust__pill">AVV §4.4</span>
                   <blockquote class="fmstr-cmp-privacy-data-trust__quote">
                     „Formester verwendet Kundendaten nicht für Analysen, Werbung, Marketing oder das Training von
                     Modellen der künstlichen Intelligenz oder des maschinellen Lernens, es sei denn, dies ist für die
@@ -369,7 +369,7 @@
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-trust__divider" />
                   <p class="fmstr-cmp-privacy-data-trust__cite">
-                    Formester Data Processing Addendum (AVV), gültig ab Januar 2026. Aus dem Englischen übersetzt.
+                    Formester Data Processing Addendum (AVV). Aus dem Englischen übersetzt.
                   </p>
                   <div class="fmstr-cmp-privacy-data-trust__links">
                     <a :href="lp('/dpa/')">AVV lesen →</a>

@@ -993,7 +993,7 @@
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-ownership__divider" />
                   <p class="fmstr-cmp-privacy-data-ownership__cite">
-                    Section 4.4, Formester Data Processing Agreement, effective January 2026.
+                    Section 4.4, Formester Data Processing Agreement.
                   </p>
                   <div class="fmstr-cmp-privacy-data-ownership__links">
                     <a href="https://formester.com/dpa/">Read the DPA →</a>

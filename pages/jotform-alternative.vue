@@ -15,7 +15,7 @@
               <p class="fmstr-cmp-jot-hero__sub">
                 Formester ships AI form generation, offline PWAs, and payments on the free plan, with unlimited forms
                 and responses. Jotform's free plan stops at 5 forms and 100 responses a month, and its Gold plan is $99
-                a month.
+                a month billed yearly.
               </p>
 
               <div class="fmstr-cmp-jot-hero__cta-row">
@@ -206,10 +206,8 @@
                     <tr>
                       <td class="fmstr-cmp-jot-glance__attr">Native payment collection on free</td>
                       <td class="fmstr-cmp-jot-glance__cell fmstr-cmp-jot-glance__cell--formester">Yes</td>
-                      <td class="fmstr-cmp-jot-glance__cell">No (paid only)</td>
-                      <td class="fmstr-cmp-jot-glance__verdict fmstr-cmp-jot-glance__verdict--wins-formester">
-                        Formester wins
-                      </td>
+                      <td class="fmstr-cmp-jot-glance__cell">Yes (10 payment submissions/mo)</td>
+                      <td class="fmstr-cmp-jot-glance__verdict fmstr-cmp-jot-glance__verdict--wins-tied">Tied</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-glance__attr">REST API + MCP server</td>
@@ -247,8 +245,8 @@
                 <article class="fmstr-cmp-jot-why-leave__card">
                   <h3 class="fmstr-cmp-jot-why-leave__title">Pricing perceived as expensive at scale.</h3>
                   <p class="fmstr-cmp-jot-why-leave__body">
-                    A frequently cited Reddit comparison: ~$9,000 per year for 10 users on Jotform. Formester Business
-                    is $45/month annual ($540/year) for 25 seats and unlimited responses.
+                    Jotform Bronze, Silver, and Gold are single-user; multi-user teams need Enterprise, which is
+                    quote-only. Formester Business is $45/month annual ($540/year) for 25 seats and unlimited responses.
                   </p>
                 </article>
                 <article class="fmstr-cmp-jot-why-leave__card">
@@ -261,18 +259,17 @@
                 <article class="fmstr-cmp-jot-why-leave__card">
                   <h3 class="fmstr-cmp-jot-why-leave__title">Branding and upsell pressure on lower tiers.</h3>
                   <p class="fmstr-cmp-jot-why-leave__body">
-                    Jotform branding shows on the free Starter plan only, with frequent upgrade prompts to remove it.
-                    Brand removal unlocks on Bronze at $34 per month annual, not before. Free users complain the upsell
-                    pattern interrupts the build flow.
+                    Jotform branding shows on the free Starter plan only. Brand removal unlocks on Bronze at $34 per
+                    month billed annually ($39 monthly), not before.
                   </p>
                 </article>
                 <article class="fmstr-cmp-jot-why-leave__card">
                   <h3 class="fmstr-cmp-jot-why-leave__title">
-                    EU vs US data residency confusion on non-Enterprise plans.
+                    Monthly submission caps on every plan below Enterprise.
                   </h3>
                   <p class="fmstr-cmp-jot-why-leave__body">
-                    Jotform offers EU data centers, but the option is documented unevenly across pricing pages and is
-                    fully clear only at Enterprise. EU teams report friction confirming where their data sits.
+                    Jotform allows 1,000 submissions a month on Bronze, 2,500 on Silver, and 10,000 on Gold, with
+                    payment submissions capped at 100, 250, and 1,000. Formester responses are unlimited on every plan.
                   </p>
                 </article>
               </div>
@@ -328,12 +325,12 @@
                     <tr>
                       <td class="fmstr-cmp-jot-free__attr">Conditional logic</td>
                       <td class="fmstr-cmp-jot-free__cell--formester">Limited; full on Personal</td>
-                      <td>Yes (with limits)</td>
+                      <td>Yes</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-free__attr">Native payment collection</td>
                       <td class="fmstr-cmp-jot-free__cell--formester">Yes (Stripe, PayPal, Authorize.Net)</td>
-                      <td>No (paid only)</td>
+                      <td>Yes (10 payment submissions/mo)</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-free__attr">Offline form mode</td>
@@ -491,7 +488,7 @@
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">Conditional logic depth</td>
                       <td class="fmstr-cmp-jot-paid__cell--formester">Full field-level rules (Personal+)</td>
-                      <td>Yes; smart logic on Bronze+</td>
+                      <td>Yes, on every plan including free</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">Calculations and scoring</td>
@@ -505,7 +502,7 @@
                       <td class="fmstr-cmp-jot-paid__cell--formester">
                         Yes; AI translation 180+ languages on Business
                       </td>
-                      <td>Yes; 130+ languages</td>
+                      <td>Yes</td>
                     </tr>
                     <tr class="fmstr-cmp-jot-paid__row-section">
                       <td colspan="3">Branding and distribution</td>
@@ -520,7 +517,7 @@
                       <td class="fmstr-cmp-jot-paid__cell--formester">
                         Custom subdomain on Personal; full domain on Business
                       </td>
-                      <td>Mainly Enterprise</td>
+                      <td>Higher tiers only (Gold / Enterprise)</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">Native iOS / Android apps</td>
@@ -538,7 +535,7 @@
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">REST API</td>
                       <td class="fmstr-cmp-jot-paid__cell--formester">Webhooks free; full REST on Business</td>
-                      <td>Yes (Bronze+)</td>
+                      <td>Yes</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">MCP server (Claude / ChatGPT / agents)</td>
@@ -556,12 +553,12 @@
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">GDPR / UK GDPR / CCPA</td>
                       <td class="fmstr-cmp-jot-paid__cell--formester">Yes</td>
-                      <td>Yes; EU data centers</td>
+                      <td>Yes; EU data storage option (Frankfurt)</td>
                     </tr>
                     <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">SOC 2 Type II</td>
+                      <td class="fmstr-cmp-jot-paid__attr">SOC 2</td>
                       <td class="fmstr-cmp-jot-paid__cell--formester">Not certified yet</td>
-                      <td>Yes (Enterprise)</td>
+                      <td>Dedicated SOC 2 certified environment (Enterprise)</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">HIPAA</td>
@@ -576,7 +573,7 @@
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">Encryption at rest + TLS in transit</td>
                       <td class="fmstr-cmp-jot-paid__cell--formester">Yes; AES-256 via Stripe on payments</td>
-                      <td>Yes; encrypted forms available on Gold+</td>
+                      <td>Yes; encrypted forms available on every plan, including free</td>
                     </tr>
                   </tbody>
                 </table>
@@ -625,7 +622,7 @@
                   <p class="fmstr-cmp-jot-lio__body">
                     Field-level show / hide / require / route rules across multiple inputs, calculations, and
                     route-on-submit. The full engine unlocks on Personal at $12 per month, billed annually. Jotform
-                    offers smart conditions on Bronze and up at $34 per month annual, with deeper logic on higher tiers.
+                    includes conditional logic on every plan, including its free Starter plan.
                   </p>
                   <div class="fmstr-cmp-jot-lio__compare">
                     <div class="fmstr-cmp-jot-lio__row">
@@ -664,9 +661,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-jot-lio__value"
-                        >Smart conditions (Bronze+); deeper logic on Silver / Gold</span
-                      >
+                      <span class="fmstr-cmp-jot-lio__value">Conditional logic on every plan, including free</span>
                     </div>
                   </div>
                 </article>
@@ -694,7 +689,7 @@
                   <p class="fmstr-cmp-jot-lio__body">
                     Native HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4, and GTM.
                     Webhooks fire on every plan. REST API v2 on Business plus an MCP server that plugs into Claude or
-                    ChatGPT. Jotform has 100+ integrations, Jotform Sign, and its own remote MCP server too — the
+                    ChatGPT. Jotform has 150+ integrations, Jotform Sign, and its own remote MCP server too — the
                     difference is scope, not existence.
                   </p>
                   <div class="fmstr-cmp-jot-lio__compare">
@@ -733,7 +728,7 @@
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
                       <span class="fmstr-cmp-jot-lio__value"
-                        >100+ integrations, Jotform Sign, 40+ payment gateways, remote MCP server</span
+                        >150+ integrations, Jotform Sign, 30+ payment integrations, remote MCP server</span
                       >
                     </div>
                   </div>
@@ -762,7 +757,7 @@
                     Formester forms install as a PWA on phones, tablets, and laptops. Field teams collect responses with
                     no connection, submissions queue on the device, and sync the moment the network returns. Free plan,
                     no app store install. Jotform offers offline submission via Jotform Mobile Forms native iOS /
-                    Android apps on paid plans.
+                    Android apps.
                   </p>
                   <div class="fmstr-cmp-jot-lio__compare">
                     <div class="fmstr-cmp-jot-lio__row">
@@ -1187,17 +1182,17 @@
               <div class="fmstr-cmp-jot-when-wins__grid">
                 <article class="fmstr-cmp-jot-when-wins__card">
                   <h3 class="fmstr-cmp-jot-when-wins__title">
-                    You need a 20,000+ template library and 40+ payment gateways.
+                    You need a 20,000+ template library and 30+ payment integrations.
                   </h3>
                   <ul class="fmstr-cmp-jot-when-wins__list">
                     <li>
-                      Jotform's <strong>20,000+ template library</strong> is the largest in the form-builder category.
-                      If you're building a niche form (immigration intake, vet appointment, real-estate disclosure),
-                      there's likely a starting point.
+                      Jotform's <strong>20,000+ template library</strong> is one of the largest in the form-builder
+                      category. If you're building a niche form (immigration intake, vet appointment, real-estate
+                      disclosure), there's likely a starting point.
                     </li>
                     <li>
-                      <strong>40+ payment gateways</strong> covers global teams who need more providers than Formester's
-                      Stripe, PayPal, and Authorize.Net: Mollie, Square in some regions, and more.
+                      <strong>30+ payment integrations</strong> covers global teams who need more providers than
+                      Formester's Stripe, PayPal, and Authorize.Net: Mollie, Square in some regions, and more.
                     </li>
                     <li>
                       Honest tradeoff: that breadth is real. We're a fit when AI generation, MCP for developers, or
@@ -1207,11 +1202,11 @@
                 </article>
                 <article class="fmstr-cmp-jot-when-wins__card">
                   <h3 class="fmstr-cmp-jot-when-wins__title">
-                    You need SOC 2 Type II, HIPAA-friendly plans, or Jotform Sign.
+                    You need a SOC 2 environment, HIPAA-friendly plans, or Jotform Sign.
                   </h3>
                   <ul class="fmstr-cmp-jot-when-wins__list">
                     <li>
-                      Jotform offers <strong>SOC 2 Type II compliance on Enterprise</strong> and
+                      Jotform offers <strong>a dedicated SOC 2 certified environment on Enterprise</strong> and
                       <strong>HIPAA-eligible plans on Gold ($99/mo annual) and Enterprise, with BAAs</strong>. Formester
                       is GDPR / UK GDPR / CCPA compliant and
                       <a href="https://formester.com/hipaa-compliant-form-builder/">signs a BAA for HIPAA</a> on
@@ -1953,7 +1948,7 @@ const c20_faqList = [
   {
     id: 3417,
     header: 'Does Formester collect payments like Jotform?',
-    body: 'Yes. Formester ships native Stripe, PayPal, and Authorize.Net on every plan including Free. There is no per-transaction commission. Jotform charges a 3% commission on Bronze and Silver plans; the commission is removed only on Gold ($99 per month) and above',
+    body: 'Yes. Formester ships native Stripe, PayPal, and Authorize.Net on every plan including Free. There is no per-transaction commission. Jotform does not add its own transaction fee either, but it caps payment submissions per month: 10 on Starter, 100 on Bronze, 250 on Silver, and 1,000 on Gold. Gateway fees from Stripe, PayPal, and the like apply on both',
     body_markdown: '',
     list: [],
   },
@@ -1974,7 +1969,7 @@ const c20_faqList = [
   {
     id: 3423,
     header: 'How secure is Formester compared to Jotform? ',
-    body: 'Formester encrypts data in transit (TLS) and at rest, applies AES-256 to payment data via Stripe, and runs annual third-party penetration tests. The DPA is GDPR, UK GDPR, and CCPA compliant. Customer data is never used for advertising, analytics, or AI training. Jotform additionally holds SOC 2 Type II at the Enterprise tier and HIPAA on Gold and Enterprise; Formester does not currently hold SOC 2, but it signs a BAA for HIPAA workloads on the Enterprise plan.',
+    body: 'Formester encrypts data in transit (TLS) and at rest, applies AES-256 to payment data via Stripe, and runs annual third-party penetration tests. The DPA is GDPR, UK GDPR, and CCPA compliant. Customer data is never used for advertising, analytics, or AI training. Jotform additionally offers a dedicated SOC 2 certified environment on Enterprise and HIPAA on Gold and Enterprise; Formester does not currently hold SOC 2, but it signs a BAA for HIPAA workloads on the Enterprise plan.',
     body_markdown: null,
     list: [],
   },
@@ -2003,7 +1998,7 @@ const c20_faqList = [
   {
     id: 3422,
     header: 'What are the disadvantages of Jotform?',
-    body: 'Three keep coming up in user reviews. First, the free plan caps at 100 submissions across 5 forms and disables the form when you exceed it. Second, paid plans jump from $0 to $39 per month with a 3% payment commission until Gold ($99 per month). Third, custom domains and Single Sign-On are gated behind Enterprise pricing. Teams that hit any of those walls often switch to a Jotform alternative within their first 90 days.',
+    body: 'Three keep coming up in user reviews. First, the free plan caps at 100 submissions a month across 5 forms, with 500 stored submissions in total. Second, paid plans jump from $0 to $39 per month (or $34 billed annually), and Gold is $129 monthly or $99 billed annually. Third, multi-user team accounts are available only on Enterprise, which is quote-based. Teams that hit any of those walls often switch to a Jotform alternative within their first 90 days.',
     body_markdown: null,
     list: [],
   },
@@ -2019,7 +2014,7 @@ const c20_faqList = [
 useLocalizedHead()
 
 useHead({
-  title: 'Free Jotform Alternative with 0% Payment Fees and Free AI',
+  title: 'Free Jotform Alternative with Unlimited Responses and AI',
   link: [
     {
       hid: 'canonical',
@@ -2036,12 +2031,12 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and unlimited responses on the Free plan, with paid plans from $12 per month billed annually. 0% fees on payments. No long contracts.',
+        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and unlimited responses on the Free plan, with paid plans from $12 per month billed annually. No long contracts.',
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Free Jotform Alternative with 0% Payment Fees and Free AI',
+      content: 'Free Jotform Alternative with Unlimited Responses and AI',
     },
     {
       hid: 'og:type',
@@ -2056,13 +2051,13 @@ useHead({
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'Free Jotform Alternative with 0% Payment Fees and Free AI',
+      content: 'Free Jotform Alternative with Unlimited Responses and AI',
     },
     {
       hid: 'og:description',
       property: 'og:description',
       content:
-        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and unlimited responses on the Free plan, with paid plans from $12 per month billed annually. 0% fees on payments. No long contracts.',
+        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and unlimited responses on the Free plan, with paid plans from $12 per month billed annually. No long contracts.',
     },
     {
       hid: 'og:image',
@@ -2086,13 +2081,13 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Free Jotform Alternative with 0% Payment Fees and Free AI',
+      content: 'Free Jotform Alternative with Unlimited Responses and AI',
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and unlimited responses on the Free plan, with paid plans from $12 per month billed annually. 0% fees on payments. No long contracts.',
+        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and unlimited responses on the Free plan, with paid plans from $12 per month billed annually. No long contracts.',
     },
     {
       hid: 'twitter:image',

@@ -494,8 +494,7 @@
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-ownership__divider" />
                   <p class="fmstr-cmp-privacy-data-ownership__cite">
-                    Sección 4.4 del Data Processing Agreement (DPA) de Formester, vigente desde enero de 2026. Traducido
-                    del inglés.
+                    Sección 4.4 del Data Processing Agreement (DPA) de Formester. Traducido del inglés.
                   </p>
                   <div class="fmstr-cmp-privacy-data-ownership__links">
                     <a :href="lp('/dpa/')">Leer el DPA →</a>

@@ -1462,14 +1462,14 @@
               </div>
 
               <aside class="fmstr-cmp-gvm-privacy__card">
-                <span class="fmstr-cmp-gvm-privacy__pill">DPA &sect;4.4 &middot; January 2026</span>
+                <span class="fmstr-cmp-gvm-privacy__pill">DPA &sect;4.4</span>
                 <blockquote class="fmstr-cmp-gvm-privacy__quote">
                   "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or training
                   of artificial intelligence or machine learning models, except as strictly necessary to provide the
                   Services."
                 </blockquote>
                 <hr class="fmstr-cmp-gvm-privacy__divider" />
-                <p class="fmstr-cmp-gvm-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                <p class="fmstr-cmp-gvm-privacy__cite">Formester Data Processing Addendum.</p>
                 <div class="fmstr-cmp-gvm-privacy__links">
                   <a href="https://formester.com/dpa/">Read the DPA &rarr;</a>
                   <a href="https://formester.com/security/">Security overview &rarr;</a>

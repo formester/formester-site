@@ -16,7 +16,7 @@
               <p class="fmstr-cmp-jot-hero__sub">
                 Formester inclut la génération de formulaires par IA, les PWA hors ligne et les paiements dans l’offre
                 gratuite, avec formulaires et réponses illimités. L’offre gratuite de Jotform s’arrête à 5 formulaires
-                et 100 réponses par mois, et son offre Gold coûte 99 $ par mois.
+                et 100 réponses par mois, et son offre Gold coûte 99 $ par mois en facturation annuelle.
               </p>
 
               <div class="fmstr-cmp-jot-hero__cta-row">
@@ -207,10 +207,8 @@
                     <tr>
                       <td class="fmstr-cmp-jot-glance__attr">Encaissement de paiements natif dans l’offre gratuite</td>
                       <td class="fmstr-cmp-jot-glance__cell fmstr-cmp-jot-glance__cell--formester">Oui</td>
-                      <td class="fmstr-cmp-jot-glance__cell">Non (offres payantes uniquement)</td>
-                      <td class="fmstr-cmp-jot-glance__verdict fmstr-cmp-jot-glance__verdict--wins-formester">
-                        Formester l’emporte
-                      </td>
+                      <td class="fmstr-cmp-jot-glance__cell">Oui (10 envois avec paiement/mois)</td>
+                      <td class="fmstr-cmp-jot-glance__verdict fmstr-cmp-jot-glance__verdict--wins-tied">Égalité</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-glance__attr">API REST + serveur MCP</td>
@@ -250,9 +248,9 @@
                 <article class="fmstr-cmp-jot-why-leave__card">
                   <h3 class="fmstr-cmp-jot-why-leave__title">Des tarifs jugés élevés à grande échelle.</h3>
                   <p class="fmstr-cmp-jot-why-leave__body">
-                    Une comparaison souvent citée sur Reddit : environ 9 000 $ par an pour 10 utilisateurs sur Jotform.
-                    Formester Business coûte 45 $ par mois en facturation annuelle (540 $ par an) pour 25 places et des
-                    réponses illimitées.
+                    Jotform Bronze, Silver et Gold sont mono-utilisateur ; les équipes multi-utilisateurs doivent passer
+                    par Enterprise, uniquement sur devis. Formester Business coûte 45 $ par mois en facturation annuelle
+                    (540 $ par an) pour 25 places et des réponses illimitées.
                   </p>
                 </article>
                 <article class="fmstr-cmp-jot-why-leave__card">
@@ -265,24 +263,20 @@
                   </p>
                 </article>
                 <article class="fmstr-cmp-jot-why-leave__card">
-                  <h3 class="fmstr-cmp-jot-why-leave__title">
-                    Marque Jotform et relances commerciales sur les offres d’entrée de gamme.
-                  </h3>
+                  <h3 class="fmstr-cmp-jot-why-leave__title">Marque Jotform sur l’offre gratuite.</h3>
                   <p class="fmstr-cmp-jot-why-leave__body">
-                    La marque Jotform s’affiche uniquement sur l’offre gratuite Starter, avec de fréquentes invitations
-                    à passer à une offre payante pour la retirer. Le retrait de la marque se débloque avec Bronze à 34 $
-                    par mois en facturation annuelle, pas avant. Les utilisateurs gratuits se plaignent que ces relances
-                    interrompent la création du formulaire.
+                    La marque Jotform s’affiche uniquement sur l’offre gratuite Starter. Le retrait de la marque se
+                    débloque avec Bronze à 34 $ par mois en facturation annuelle (39 $ en mensuel), pas avant.
                   </p>
                 </article>
                 <article class="fmstr-cmp-jot-why-leave__card">
                   <h3 class="fmstr-cmp-jot-why-leave__title">
-                    Confusion entre hébergement des données dans l’UE et aux États-Unis hors offre Enterprise.
+                    Plafonds mensuels d’envois sur toutes les offres sous Enterprise.
                   </h3>
                   <p class="fmstr-cmp-jot-why-leave__body">
-                    Jotform propose des centres de données dans l’UE, mais l’option est documentée de façon inégale
-                    selon les pages tarifs et n’est tout à fait claire qu’avec Enterprise. Des équipes européennes
-                    disent avoir du mal à confirmer où se trouvent leurs données.
+                    Jotform autorise 1 000 envois par mois avec Bronze, 2 500 avec Silver et 10 000 avec Gold, avec des
+                    envois avec paiement plafonnés à 100, 250 et 1 000. Les réponses Formester sont illimitées dans
+                    toutes les offres.
                   </p>
                 </article>
               </div>
@@ -338,12 +332,12 @@
                     <tr>
                       <td class="fmstr-cmp-jot-free__attr">Logique conditionnelle</td>
                       <td class="fmstr-cmp-jot-free__cell--formester">Limitée ; complète avec Personal</td>
-                      <td>Oui (avec des limites)</td>
+                      <td>Oui</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-free__attr">Encaissement de paiements natif</td>
                       <td class="fmstr-cmp-jot-free__cell--formester">Oui (Stripe, PayPal, Authorize.Net)</td>
-                      <td>Non (offres payantes uniquement)</td>
+                      <td>Oui (10 envois avec paiement/mois)</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-free__attr">Mode formulaire hors ligne</td>
@@ -509,7 +503,7 @@
                       <td class="fmstr-cmp-jot-paid__cell--formester">
                         Règles complètes au niveau des champs (Personal et au-dessus)
                       </td>
-                      <td>Oui ; conditions intelligentes à partir de Bronze</td>
+                      <td>Oui, dans toutes les offres, y compris gratuite</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">Calculs et notation</td>
@@ -523,7 +517,7 @@
                       <td class="fmstr-cmp-jot-paid__cell--formester">
                         Oui ; traduction par IA dans plus de 180 langues avec Business
                       </td>
-                      <td>Oui ; plus de 130 langues</td>
+                      <td>Oui</td>
                     </tr>
                     <tr class="fmstr-cmp-jot-paid__row-section">
                       <td colspan="3">Image de marque et diffusion</td>
@@ -538,7 +532,7 @@
                       <td class="fmstr-cmp-jot-paid__cell--formester">
                         Sous-domaine personnalisé avec Personal ; domaine complet avec Business
                       </td>
-                      <td>Surtout avec Enterprise</td>
+                      <td>Offres supérieures uniquement (Gold / Enterprise)</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">Applis natives iOS / Android</td>
@@ -558,7 +552,7 @@
                       <td class="fmstr-cmp-jot-paid__cell--formester">
                         Webhooks gratuits ; API REST complète avec Business
                       </td>
-                      <td>Oui (Bronze et au-dessus)</td>
+                      <td>Oui</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">Serveur MCP (Claude / ChatGPT / agents)</td>
@@ -576,12 +570,12 @@
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">RGPD / UK GDPR / CCPA</td>
                       <td class="fmstr-cmp-jot-paid__cell--formester">Oui</td>
-                      <td>Oui ; centres de données dans l’UE</td>
+                      <td>Oui ; option de stockage des données dans l’UE (Francfort)</td>
                     </tr>
                     <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">SOC 2 Type II</td>
+                      <td class="fmstr-cmp-jot-paid__attr">SOC 2</td>
                       <td class="fmstr-cmp-jot-paid__cell--formester">Pas encore certifié</td>
-                      <td>Oui (Enterprise)</td>
+                      <td>Environnement dédié certifié SOC 2 (Enterprise)</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">HIPAA</td>
@@ -596,7 +590,7 @@
                     <tr>
                       <td class="fmstr-cmp-jot-paid__attr">Chiffrement au repos + TLS en transit</td>
                       <td class="fmstr-cmp-jot-paid__cell--formester">Oui ; AES-256 via Stripe pour les paiements</td>
-                      <td>Oui ; formulaires chiffrés disponibles à partir de Gold</td>
+                      <td>Oui ; formulaires chiffrés disponibles dans toutes les offres, y compris gratuite</td>
                     </tr>
                   </tbody>
                 </table>
@@ -645,8 +639,8 @@
                   <p class="fmstr-cmp-jot-lio__body">
                     Des règles d’affichage, de masquage, d’obligation et d’aiguillage au niveau des champs, portant sur
                     plusieurs entrées, avec calculs et aiguillage à l’envoi. Le moteur complet se débloque avec Personal
-                    à 12 $ par mois, facturés annuellement. Jotform propose des conditions intelligentes à partir de
-                    Bronze à 34 $ par mois en annuel, avec une logique plus poussée sur les offres supérieures.
+                    à 12 $ par mois, facturés annuellement. Jotform inclut la logique conditionnelle dans toutes ses
+                    offres, y compris l’offre gratuite Starter.
                   </p>
                   <div class="fmstr-cmp-jot-lio__compare">
                     <div class="fmstr-cmp-jot-lio__row">
@@ -686,7 +680,7 @@
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
                       <span class="fmstr-cmp-jot-lio__value"
-                        >Conditions intelligentes (Bronze et au-dessus) ; logique plus poussée avec Silver / Gold</span
+                        >Logique conditionnelle dans toutes les offres, y compris gratuite</span
                       >
                     </div>
                   </div>
@@ -715,7 +709,7 @@
                   <p class="fmstr-cmp-jot-lio__body">
                     HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4 et GTM en natif.
                     Les webhooks fonctionnent sur toutes les offres. API REST v2 avec Business, plus un serveur MCP qui
-                    se branche sur Claude ou ChatGPT. Jotform propose aussi plus de 100 intégrations, Jotform Sign et
+                    se branche sur Claude ou ChatGPT. Jotform propose aussi plus de 150 intégrations, Jotform Sign et
                     son propre serveur MCP distant : la différence tient à l’étendue, pas à l’existence.
                   </p>
                   <div class="fmstr-cmp-jot-lio__compare">
@@ -756,7 +750,7 @@
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
                       <span class="fmstr-cmp-jot-lio__value"
-                        >Plus de 100 intégrations, Jotform Sign, plus de 40 passerelles de paiement, serveur MCP
+                        >Plus de 150 intégrations, Jotform Sign, plus de 30 intégrations de paiement, serveur MCP
                         distant</span
                       >
                     </div>
@@ -789,7 +783,7 @@
                     équipes de terrain collectent des réponses sans connexion, les envois sont mis en file d’attente sur
                     l’appareil et se synchronisent dès que le réseau revient. Offre gratuite, sans installation depuis
                     un store d’applications. Jotform permet l’envoi hors ligne via les applis natives iOS / Android
-                    Jotform Mobile Forms, dans les offres payantes.
+                    Jotform Mobile Forms.
                   </p>
                   <div class="fmstr-cmp-jot-lio__compare">
                     <div class="fmstr-cmp-jot-lio__row">
@@ -1228,17 +1222,17 @@
               <div class="fmstr-cmp-jot-when-wins__grid">
                 <article class="fmstr-cmp-jot-when-wins__card">
                   <h3 class="fmstr-cmp-jot-when-wins__title">
-                    Il vous faut plus de 20 000 modèles et plus de 40 passerelles de paiement.
+                    Il vous faut plus de 20 000 modèles et plus de 30 intégrations de paiement.
                   </h3>
                   <ul class="fmstr-cmp-jot-when-wins__list">
                     <li>
-                      La <strong>bibliothèque de plus de 20 000 modèles</strong> de Jotform est la plus grande de la
-                      catégorie des créateurs de formulaires. Si vous créez un formulaire de niche (dossier
+                      La <strong>bibliothèque de plus de 20 000 modèles</strong> de Jotform est l’une des plus grandes
+                      de la catégorie des créateurs de formulaires. Si vous créez un formulaire de niche (dossier
                       d’immigration, rendez-vous vétérinaire, déclaration immobilière), il existe probablement un point
                       de départ.
                     </li>
                     <li>
-                      <strong>Plus de 40 passerelles de paiement</strong> : de quoi servir les équipes internationales
+                      <strong>Plus de 30 intégrations de paiement</strong> : de quoi servir les équipes internationales
                       qui ont besoin de plus de prestataires que Stripe, PayPal et Authorize.Net chez Formester :
                       Mollie, Square dans certaines régions, et d’autres.
                     </li>
@@ -1250,11 +1244,11 @@
                 </article>
                 <article class="fmstr-cmp-jot-when-wins__card">
                   <h3 class="fmstr-cmp-jot-when-wins__title">
-                    Il vous faut SOC 2 Type II, des offres compatibles HIPAA ou Jotform Sign.
+                    Il vous faut un environnement SOC 2, des offres compatibles HIPAA ou Jotform Sign.
                   </h3>
                   <ul class="fmstr-cmp-jot-when-wins__list">
                     <li>
-                      Jotform propose la <strong>conformité SOC 2 Type II avec Enterprise</strong> et des
+                      Jotform propose un <strong>environnement dédié certifié SOC 2 avec Enterprise</strong> et des
                       <strong>offres éligibles HIPAA avec Gold (99 $/mois en annuel) et Enterprise, avec BAA</strong>.
                       Formester est conforme au RGPD, au UK GDPR et au CCPA et
                       <a href="https://formester.com/hipaa-compliant-form-builder/"
@@ -2018,7 +2012,7 @@ const c20_faqList = [
   {
     id: 3417,
     header: 'Formester encaisse-t-il des paiements comme Jotform ?',
-    body: 'Oui. Formester inclut Stripe, PayPal et Authorize.Net en natif dans toutes les offres, y compris Free. Il n’y a aucune commission par transaction. Jotform prélève une commission de 3 % avec les offres Bronze et Silver ; elle n’est supprimée qu’à partir de Gold (99 $ par mois).',
+    body: 'Oui. Formester inclut Stripe, PayPal et Authorize.Net en natif dans toutes les offres, y compris Free. Il n’y a aucune commission par transaction. Jotform n’ajoute pas non plus de frais de transaction, mais plafonne les envois avec paiement par mois : 10 avec Starter, 100 avec Bronze, 250 avec Silver et 1 000 avec Gold. Les frais de passerelle de Stripe, PayPal et autres s’appliquent des deux côtés.',
     body_markdown: '',
     list: [],
   },
@@ -2039,7 +2033,7 @@ const c20_faqList = [
   {
     id: 3423,
     header: 'Quel est le niveau de sécurité de Formester par rapport à Jotform ? ',
-    body: 'Formester chiffre les données en transit (TLS) et au repos, applique AES-256 aux données de paiement via Stripe et fait réaliser chaque année des tests d’intrusion par un tiers. Le DPA est conforme au RGPD, au UK GDPR et au CCPA. Les données clients ne sont jamais utilisées pour la publicité, l’analyse ou l’entraînement d’IA. Jotform détient en plus SOC 2 Type II au niveau Enterprise et HIPAA avec Gold et Enterprise ; Formester n’a pas actuellement SOC 2, mais signe un BAA pour les usages HIPAA avec l’offre Enterprise.',
+    body: 'Formester chiffre les données en transit (TLS) et au repos, applique AES-256 aux données de paiement via Stripe et fait réaliser chaque année des tests d’intrusion par un tiers. Le DPA est conforme au RGPD, au UK GDPR et au CCPA. Les données clients ne sont jamais utilisées pour la publicité, l’analyse ou l’entraînement d’IA. Jotform propose en plus un environnement dédié certifié SOC 2 avec Enterprise et HIPAA avec Gold et Enterprise ; Formester n’a pas actuellement SOC 2, mais signe un BAA pour les usages HIPAA avec l’offre Enterprise.',
     body_markdown: null,
     list: [],
   },
@@ -2068,7 +2062,7 @@ const c20_faqList = [
   {
     id: 3422,
     header: 'Quels sont les inconvénients de Jotform ?',
-    body: 'Trois reviennent sans cesse dans les avis d’utilisateurs. Premièrement, l’offre gratuite plafonne à 100 envois pour 5 formulaires et désactive le formulaire dès que vous dépassez la limite. Deuxièmement, les offres payantes passent de 0 $ à 39 $ par mois, avec une commission de 3 % sur les paiements jusqu’à Gold (99 $ par mois). Troisièmement, les domaines personnalisés et l’authentification unique (SSO) sont réservés aux tarifs Enterprise. Les équipes qui se heurtent à l’un de ces obstacles passent souvent à une alternative à Jotform dans leurs 90 premiers jours.',
+    body: 'Trois reviennent sans cesse dans les avis d’utilisateurs. Premièrement, l’offre gratuite plafonne à 100 envois par mois pour 5 formulaires, avec 500 envois stockés au total. Deuxièmement, les offres payantes passent de 0 $ à 39 $ par mois (ou 34 $ en facturation annuelle), et Gold coûte 129 $ en mensuel ou 99 $ en facturation annuelle. Troisièmement, les comptes d’équipe multi-utilisateurs sont réservés à Enterprise, uniquement sur devis. Les équipes qui se heurtent à l’un de ces obstacles passent souvent à une alternative à Jotform dans leurs 90 premiers jours.',
     body_markdown: null,
     list: [],
   },
@@ -2084,7 +2078,7 @@ const c20_faqList = [
 const PAGE_URL = 'https://formester.com/fr/alternative-jotform/'
 const TITLE = 'Alternative Jotform gratuite : 0 % de frais, IA incluse'
 const DESCRIPTION =
-  'Alternative Jotform gratuite : IA, domaine personnalisé, logique conditionnelle, réponses illimitées avec l’offre Free, offres payantes dès 12 $/mois (annuel). 0 % de frais de paiement. Sans engagement.'
+  'Alternative Jotform gratuite : IA, domaine personnalisé, logique conditionnelle, réponses illimitées avec l’offre Free, offres payantes dès 12 $/mois (annuel). Sans engagement.'
 const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
 const PRICING_URL = 'https://formester.com/fr/tarifs/'
 

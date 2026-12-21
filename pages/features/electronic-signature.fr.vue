@@ -649,7 +649,7 @@ useHead({
     {
       hid: 'canonical',
       rel: 'canonical',
-      href: 'https://formester.com/fr/signature-electronique/',
+      href: 'https://formester.com/fr/signature-electronique-gratuite/',
     },
   ],
   meta: [
@@ -676,7 +676,7 @@ useHead({
     {
       hid: 'og:url',
       property: 'og:url',
-      content: 'https://formester.com/fr/signature-electronique/',
+      content: 'https://formester.com/fr/signature-electronique-gratuite/',
     },
     {
       hid: 'og:title',
@@ -702,7 +702,7 @@ useHead({
     {
       hid: 'twitter:url',
       name: 'twitter:url',
-      content: 'https://formester.com/fr/signature-electronique/',
+      content: 'https://formester.com/fr/signature-electronique-gratuite/',
     },
     {
       name: 'twitter:site',

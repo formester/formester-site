@@ -1,7 +1,7 @@
 <template>
   <div>
     <HeroV2
-      description="Agrega un campo de firma a cualquier formulario y recoge una firma electrónica con validez legal junto con cada envío. Ideal para contratos, acuerdos, consentimientos y aprobaciones."
+      description="Agrega un campo de firma a cualquier formulario y recoge una firma electrónica gratis con validez legal junto con cada envío, para firmar documentos online. Ideal para contratos, acuerdos, consentimientos y aprobaciones."
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
       blobColorC="#f4efff"
@@ -85,15 +85,15 @@ import TrustSeals from '@/components/v2/TrustSeals.vue'
 const lp = useLocalePath()
 
 const SIGN_UP_URL = 'https://app.formester.com/users/sign_up?locale=es'
-const PAGE_URL = 'https://formester.com/es/firma-electronica/'
-const META_TITLE = 'Formularios con firma electrónica online | Formester'
+const PAGE_URL = 'https://formester.com/es/firma-electronica-gratis/'
+const META_TITLE = 'Firma electrónica gratis en formularios online | Formester'
 const META_DESCRIPTION =
-  'Agrega firma electrónica a tus formularios y recoge firmas con validez legal en cada envío. Cifrada, apta para celular, ideal para contratos y consentimientos.'
+  'Firma electrónica gratis en tus formularios: recoge firmas con validez legal en cada envío para firmar documentos online. Cifrada, apta para celular.'
 
 const c0_mockupHtml =
   "<div style='max-width:540px;margin:0 auto;background:#fff;border:1px solid #eaecf0;border-radius:16px;box-shadow:0 24px 80px rgba(15,14,26,.12),0 8px 24px rgba(15,14,26,.06);overflow:hidden;'><div style='display:flex;align-items:center;gap:6px;padding:12px 16px;background:#f9fafb;border-bottom:1px solid #eaecf0;'><span style='width:11px;height:11px;border-radius:50%;background:#ff6058;'></span><span style='width:11px;height:11px;border-radius:50%;background:#ffbd2e;'></span><span style='width:11px;height:11px;border-radius:50%;background:#27c93f;'></span><span style='margin-left:10px;font-size:12px;color:#697586;'>forms.formester.com · Contrato de servicios</span></div><div style='padding:18px;text-align:left;display:flex;flex-direction:column;gap:12px;'><div style='border:1px solid #eaecf0;border-radius:10px;padding:11px 13px;'><div style='font-size:12px;color:#475467;margin-bottom:5px;'>Nombre completo</div><div style='font-size:13px;color:#101828;'>Jordan Lee</div></div><div style='border:1px solid #6434d0;border-radius:10px;padding:11px 13px;box-shadow:0 0 0 4px #f0ebfa;'><div style='font-size:12px;color:#475467;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;'><span>Firma</span><span style='font-size:10px;font-weight:700;color:#472594;background:#f0ebfa;border-radius:999px;padding:2px 8px;'>Firma aquí</span></div><div style='background:#fbfaff;border:1px dashed #d6c9f5;border-radius:8px;height:54px;display:flex;align-items:center;justify-content:center;'>\u003Cstyle>@import url('https://fonts.googleapis.com/css2?family=Sacramento&display=swap');\u003C/style><span style='font-family:Sacramento,\"Segoe Script\",\"Brush Script MT\",cursive;font-size:42px;color:#15132b;line-height:1;display:inline-block;transform:rotate(-3deg);'>Jordan Lee</span></div></div><div style='background:#6434d0;color:#fff;font-size:14px;font-weight:600;text-align:center;border-radius:10px;padding:12px;'>Enviar y firmar</div></div></div>"
 const c0_title = [
-  { id: 4702, text: 'Recoge la firma electrónica ', highlight: false, color: '#475467', bold: false },
+  { id: 4702, text: 'Firma electrónica gratis ', highlight: false, color: '#475467', bold: false },
   { id: 4703, text: 'directo en tu formulario', highlight: true, color: '#475467', bold: false },
 ]
 const c0_buttons = [

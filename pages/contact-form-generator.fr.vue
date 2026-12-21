@@ -6,13 +6,13 @@
           <div class="fmstr-cmp-cfg-hero__container">
             <span class="fmstr-cmp-cfg-hero__badge">Gratuit pour toujours. Sans carte bancaire</span>
             <h1 class="fmstr-cmp-cfg-hero__h1">
-              Le <span class="fmstr-cmp-cfg-hero__h1-accent">générateur de formulaire de contact</span> gratuit, prêt en
-              deux minutes
+              Créer un <span class="fmstr-cmp-cfg-hero__h1-accent">formulaire de contact</span> gratuit, prêt en deux
+              minutes
             </h1>
             <p class="fmstr-cmp-cfg-hero__sub">
-              Créez un formulaire de contact, copiez une ligne de code d’intégration et collez-la sur n’importe quel
-              site. Réponses illimitées avec l’offre gratuite. Protection anti-spam, réponse automatique et routage des
-              e-mails inclus.
+              Créez un formulaire de contact pour votre site, copiez une ligne de code d’intégration et collez-la où
+              vous voulez. Réponses illimitées avec l’offre gratuite. Protection anti-spam, réponse automatique et
+              routage des e-mails inclus.
             </p>
             <div class="fmstr-cmp-cfg-hero__ctas">
               <a class="fmstr-cmp-cfg-hero__cta-primary" href="https://app.formester.com/users/sign_up?locale=fr"
@@ -772,8 +772,7 @@
                 </blockquote>
                 <hr class="fmstr-cmp-cfg-privacy-data-ownership__divider" />
                 <p class="fmstr-cmp-cfg-privacy-data-ownership__cite">
-                  Section 4.4 du Data Processing Agreement (DPA) de Formester, en vigueur depuis janvier 2026. Traduit
-                  de l’anglais.
+                  Section 4.4 du Data Processing Agreement (DPA) de Formester. Traduit de l’anglais.
                 </p>
                 <div class="fmstr-cmp-cfg-privacy-data-ownership__links">
                   <a :href="lp('/dpa/')">Lire le DPA →</a>
@@ -1036,11 +1035,11 @@ const c1_logos = []
 const c8_title = []
 const c8_badges = []
 
-const PAGE_URL = 'https://formester.com/fr/formulaire-de-contact/'
-const TITLE = 'Formulaire de contact gratuit en 2 minutes | Formester'
-const HEADLINE = 'Générateur de formulaire de contact gratuit, prêt en 2 minutes'
+const PAGE_URL = 'https://formester.com/fr/creer-un-formulaire-de-contact/'
+const TITLE = 'Créer un formulaire de contact gratuit | Formester'
+const HEADLINE = 'Créer un formulaire de contact gratuit, prêt en 2 minutes'
 const DESCRIPTION =
-  'Créez un formulaire de contact gratuit : formulaires et réponses illimités, anti-spam et routage des e-mails. Sans carte bancaire. Prêt en deux minutes.'
+  'Créer un formulaire de contact gratuit : formulaires et réponses illimités, anti-spam et routage des e-mails. Sans carte bancaire. Prêt en deux minutes.'
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 // "$13" -> "13", for the structured data.

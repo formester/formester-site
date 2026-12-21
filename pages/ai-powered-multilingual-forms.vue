@@ -516,14 +516,14 @@
                 </div>
 
                 <aside class="fmstr-cmp-mlf-privacy__card">
-                  <span class="fmstr-cmp-mlf-privacy__pill">DPA §4.4 · January 2026</span>
+                  <span class="fmstr-cmp-mlf-privacy__pill">DPA §4.4</span>
                   <blockquote class="fmstr-cmp-mlf-privacy__quote">
                     "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or
                     training of artificial intelligence or machine learning models, except as strictly necessary to
                     provide the Services."
                   </blockquote>
                   <hr class="fmstr-cmp-mlf-privacy__divider" />
-                  <p class="fmstr-cmp-mlf-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                  <p class="fmstr-cmp-mlf-privacy__cite">Formester Data Processing Addendum.</p>
                   <div class="fmstr-cmp-mlf-privacy__links">
                     <a href="https://formester.com/dpa/">Read the DPA →</a>
                     <a href="https://formester.com/security/">Security overview →</a>
@@ -625,14 +625,14 @@
                 </div>
 
                 <aside class="fmstr-cmp-mlf-privacy__card">
-                  <span class="fmstr-cmp-mlf-privacy__pill">DPA §4.4 · January 2026</span>
+                  <span class="fmstr-cmp-mlf-privacy__pill">DPA §4.4</span>
                   <blockquote class="fmstr-cmp-mlf-privacy__quote">
                     "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or
                     training of artificial intelligence or machine learning models, except as strictly necessary to
                     provide the Services."
                   </blockquote>
                   <hr class="fmstr-cmp-mlf-privacy__divider" />
-                  <p class="fmstr-cmp-mlf-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                  <p class="fmstr-cmp-mlf-privacy__cite">Formester Data Processing Addendum.</p>
                   <div class="fmstr-cmp-mlf-privacy__links">
                     <a href="https://formester.com/dpa/">Read the DPA →</a>
                     <a href="https://formester.com/security/">Security overview →</a>
