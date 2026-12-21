@@ -1608,7 +1608,7 @@
                       Ainda não temos as certificações SOC 2 e ISO 27001, e dizemos isso na página de segurança em vez
                       de sugerir o contrário. Se a sua análise de compra exige essas certificações hoje, avisamos logo
                       de início. Para dados de saúde (HIPAA), assinamos um BAA no
-                      <a :href="lp('/enterprise/')">plano Enterprise</a>.
+                      <a :href="lp('/enterprise/')">plano Enterprise (em inglês)</a>.
                     </p>
                   </div>
                 </div>
@@ -1622,8 +1622,8 @@
                   </blockquote>
                   <hr class="fmstr-cmp-jot-privacy__divider" />
                   <div class="fmstr-cmp-jot-privacy__links">
-                    <a :href="lp('/dpa/')">Ler o DPA →</a>
-                    <a :href="lp('/security/')">Visão geral de segurança →</a>
+                    <a :href="lp('/dpa/')">Ler o DPA (em inglês) →</a>
+                    <a :href="lp('/security/')">Visão geral de segurança (em inglês) →</a>
                   </div>
                 </aside>
               </div>

@@ -243,8 +243,8 @@
                 <p class="fmstr-cmp-cfg-inputs__body">
                   Lista suspensa, botão de opção, caixa de seleção, escala de avaliação, matriz. Roteie os envios com
                   base em qualquer escolha: suporte para o Slack, vendas para o CRM,
-                  <a :href="lp('/integrations/asana/') + '#capabilities'">pedidos de projeto para o Asana</a>, feedback
-                  para o Notion.
+                  <a :href="lp('/integrations/asana/') + '#capabilities'">pedidos de projeto para o Asana (em inglês)</a
+                  >, feedback para o Notion.
                 </p>
               </article>
 
@@ -768,8 +768,8 @@
                   Seção 4.4, Formester Data Processing Agreement. Traduzido do inglês.
                 </p>
                 <div class="fmstr-cmp-cfg-privacy-data-ownership__links">
-                  <a :href="lp('/dpa/')">Ler o DPA →</a>
-                  <a :href="lp('/security/')">Visão geral de segurança →</a>
+                  <a :href="lp('/dpa/')">Ler o DPA (em inglês) →</a>
+                  <a :href="lp('/security/')">Visão geral de segurança (em inglês) →</a>
                 </div>
               </aside>
             </div>
@@ -859,7 +859,7 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-more-tools__title">Formulários multilíngues (em inglês)</h3>
                 <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Traduza um formulário com IA e deixe quem responde escolher o idioma.
+                  Traduza um formulário com IA e deixe quem responde escolher o idioma (em inglês).
                 </p>
               </a>
 
@@ -879,7 +879,7 @@
                   </svg>
                 </span>
                 <h3 class="fmstr-cmp-cfg-more-tools__title">Automação de fluxo de trabalho (em inglês)</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">Dispare automações a cada envio de formulário.</p>
+                <p class="fmstr-cmp-cfg-more-tools__desc">Dispare automações a cada envio de formulário (em inglês).</p>
               </a>
             </div>
           </div>
@@ -917,7 +917,7 @@
                 Para o e-mail associado à sua conta do Formester, a menos que você os roteie para outro lugar. Você pode
                 adicionar Google Sheets, Slack ou qualquer integração de CRM com um clique. Se você usa o Pipedrive, a
                 <a :href="lp('/integrations/pipedrive/') + '#capabilities'"
-                  >integração nativa pode criar uma pessoa e um negócio vinculado</a
+                  >integração nativa pode criar uma pessoa e um negócio vinculado (em inglês)</a
                 >
                 a partir de envios elegíveis.
               </div>
@@ -963,7 +963,7 @@
               <div class="fmstr-cmp-cfg-faq__a">
                 Todo envio é criptografado em trânsito (TLS 1.3) e em repouso (AES-256). O Formester está em
                 conformidade com o GDPR, o UK GDPR e a CCPA. Para cargas de trabalho sujeitas à HIPAA, assinamos um BAA
-                no <a :href="lp('/enterprise/')">plano Enterprise</a>.
+                no <a :href="lp('/enterprise/')">plano Enterprise (em inglês)</a>.
               </div>
             </details>
           </div>

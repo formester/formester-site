@@ -116,7 +116,7 @@
                   <p>
                     Ajuste layouts, cores e fontes para combinar com o seu site do Canva. Adicione recursos
                     inteligentes, como lógica condicional, formulários de várias etapas e
-                    <a :href="lp('/features/file-upload-forms/')">upload de arquivos</a>.
+                    <a :href="lp('/features/file-upload-forms/')">upload de arquivos (em inglês)</a>.
                   </p>
                 </div>
                 <div class="fpl-fs-media">
@@ -149,9 +149,9 @@
                   <h3>Colete respostas e analise os dados</h3>
                   <p>
                     Comece a receber envios em tempo real! Use a
-                    <a :href="lp('/features/form-analytics/')">análise de formulários integrada</a> do Formester para
-                    acompanhar as respostas. Conecte seus formulários ao Google Sheets para organizar os dados e gerar
-                    relatórios com facilidade.
+                    <a :href="lp('/features/form-analytics/')">análise de formulários integrada (em inglês)</a> do
+                    Formester para acompanhar as respostas. Conecte seus formulários ao Google Sheets para organizar os
+                    dados e gerar relatórios com facilidade.
                   </p>
                 </div>
                 <div class="fpl-fs-media">
@@ -187,8 +187,8 @@
                   <p>
                     Transforme seus formulários do Canva em fichas de pedido, páginas de doação ou formulários de
                     inscrição aceitando
-                    <a :href="lp('/features/online-payments/')">pagamentos seguros via PayPal e Stripe</a>. Não precisa
-                    de configuração extra: basta ativar os pagamentos e começar a receber!
+                    <a :href="lp('/features/online-payments/')">pagamentos seguros via PayPal e Stripe (em inglês)</a>.
+                    Não precisa de configuração extra: basta ativar os pagamentos e começar a receber!
                   </p>
                 </div>
                 <div class="fpl-card">
@@ -200,8 +200,8 @@
                   <h4>Respostas automáticas por e-mail</h4>
                   <p>
                     Envie e-mails de confirmação automáticos para as pessoas depois que enviarem um formulário, com a
-                    <a :href="lp('/features/autoresponder-email/')">resposta automática por e-mail</a>. Você pode
-                    personalizar esses e-mails com mensagens, anexos ou instruções de acompanhamento.
+                    <a :href="lp('/features/autoresponder-email/')">resposta automática por e-mail (em inglês)</a>. Você
+                    pode personalizar esses e-mails com mensagens, anexos ou instruções de acompanhamento.
                   </p>
                 </div>
                 <div class="fpl-card">
@@ -212,8 +212,8 @@
                   <h4>Proteção contra spam e bots</h4>
                   <p>
                     Proteja seus formulários contra spam e envios falsos com reCAPTCHA, Turnstile e
-                    <a :href="lp('/features/spam-protection/')">proteção avançada contra spam</a>. Receba só respostas
-                    genuínas, sem complicação.
+                    <a :href="lp('/features/spam-protection/')">proteção avançada contra spam (em inglês)</a>. Receba só
+                    respostas genuínas, sem complicação.
                   </p>
                 </div>
                 <div class="fpl-card">
@@ -487,26 +487,20 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: c7_faqList.map((faq) => ({
-        '@type': 'Question',
-        name: faq.header,
-        acceptedAnswer: { '@type': 'Answer', text: faq.body },
-      })),
-    }),
+    '@type': 'FAQPage',
+    mainEntity: c7_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Plugins', item: 'https://formester.com/plugins/' },
-        { '@type': 'ListItem', position: 2, name: 'Canva', item: PAGE_URL },
-      ],
-    }),
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Plugins', item: 'https://formester.com/plugins/' },
+      { '@type': 'ListItem', position: 2, name: 'Canva', item: PAGE_URL },
+    ],
   },
 ])
 </script>

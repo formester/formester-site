@@ -10,7 +10,7 @@
               zwei Minuten online
             </h1>
             <p class="fmstr-cmp-cfg-hero__sub">
-              Kontaktformular erstellen, eine Zeile Einbettungscode kopieren und in eine beliebige Website ein. Im
+              Kontaktformular erstellen, eine Zeile Einbettungscode kopieren und in eine beliebige Website einfügen. Im
               Free-Tarif gibt es unbegrenzt viele Antworten. Spam-Schutz, Autoresponder und E-Mail-Weiterleitung sind
               enthalten.
             </p>
@@ -769,8 +769,8 @@
                   Abschnitt 4.4, Formester-Auftragsverarbeitungsvertrag (AVV). Aus dem Englischen übersetzt.
                 </p>
                 <div class="fmstr-cmp-cfg-privacy-data-ownership__links">
-                  <a :href="lp('/dpa/')">AVV lesen →</a>
-                  <a :href="lp('/security/')">Sicherheit im Überblick →</a>
+                  <a :href="lp('/dpa/')">AVV lesen (Englisch) →</a>
+                  <a :href="lp('/security/')">Sicherheit im Überblick (Englisch) →</a>
                 </div>
               </aside>
             </div>
@@ -861,7 +861,7 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-more-tools__title">Mehrsprachige Formulare</h3>
                 <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Übersetzen Sie ein Formular per KI, und Befragte wählen ihre Sprache.
+                  Übersetzen Sie ein Formular per KI, und Befragte wählen ihre Sprache (Englisch).
                 </p>
               </a>
 
@@ -881,7 +881,9 @@
                   </svg>
                 </span>
                 <h3 class="fmstr-cmp-cfg-more-tools__title">Workflow-Automatisierung</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">Lösen Sie Automatisierungen bei jeder Einreichung aus.</p>
+                <p class="fmstr-cmp-cfg-more-tools__desc">
+                  Lösen Sie Automatisierungen bei jeder Einreichung aus (Englisch).
+                </p>
               </a>
             </div>
           </div>
@@ -966,7 +968,7 @@
               <div class="fmstr-cmp-cfg-faq__a">
                 Jede Einreichung ist bei der Übertragung (TLS 1.3) und bei der Speicherung (AES-256) verschlüsselt.
                 Formester erfüllt die DSGVO, UK GDPR und CCPA. Für HIPAA-Anwendungen unterzeichnen wir im
-                <a :href="lp('/enterprise/')">Enterprise-Tarif</a> ein BAA.
+                <a :href="lp('/enterprise/')">Enterprise-Tarif (Englisch)</a> ein BAA.
               </div>
             </details>
           </div>

@@ -1619,7 +1619,7 @@
                       CCPA. Todavía no contamos con las certificaciones SOC 2 ni ISO 27001, y lo decimos en la página de
                       seguridad en lugar de dar a entender lo contrario. Si tu revisión de compra las exige hoy, te lo
                       diremos desde el principio. Para trabajos con HIPAA, firmamos un BAA en el
-                      <a :href="lp('/enterprise/')">plan Enterprise</a>.
+                      <a :href="lp('/enterprise/')">plan Enterprise (en inglés)</a>.
                     </p>
                   </div>
                 </div>
@@ -1633,8 +1633,8 @@
                   </blockquote>
                   <hr class="fmstr-cmp-jot-privacy__divider" />
                   <div class="fmstr-cmp-jot-privacy__links">
-                    <a :href="lp('/dpa/')">Leer el DPA →</a>
-                    <a :href="lp('/security/')">Resumen de seguridad →</a>
+                    <a :href="lp('/dpa/')">Leer el DPA (en inglés) →</a>
+                    <a :href="lp('/security/')">Resumen de seguridad (en inglés) →</a>
                   </div>
                 </aside>
               </div>

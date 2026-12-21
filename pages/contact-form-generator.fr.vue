@@ -775,8 +775,8 @@
                   Section 4.4 du Data Processing Agreement (DPA) de Formester. Traduit de l’anglais.
                 </p>
                 <div class="fmstr-cmp-cfg-privacy-data-ownership__links">
-                  <a :href="lp('/dpa/')">Lire le DPA →</a>
-                  <a :href="lp('/security/')">Présentation de la sécurité →</a>
+                  <a :href="lp('/dpa/')">Lire le DPA (en anglais) →</a>
+                  <a :href="lp('/security/')">Présentation de la sécurité (en anglais) →</a>
                 </div>
               </aside>
             </div>
@@ -976,7 +976,7 @@
               <div class="fmstr-cmp-cfg-faq__a">
                 Chaque envoi est chiffré en transit (TLS 1.3) et au repos (AES-256). Formester est conforme au RGPD, au
                 UK GDPR et au CCPA. Pour les usages soumis à HIPAA, nous signons un BAA avec l’
-                <a :href="lp('/enterprise/')">offre Enterprise</a>.
+                <a :href="lp('/enterprise/')">offre Enterprise (en anglais)</a>.
               </div>
             </details>
           </div>

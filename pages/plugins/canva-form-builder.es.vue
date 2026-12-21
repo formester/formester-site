@@ -467,26 +467,20 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: faqs.map((f) => ({
-        '@type': 'Question',
-        name: f.header,
-        acceptedAnswer: { '@type': 'Answer', text: f.body },
-      })),
-    }),
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.header,
+      acceptedAnswer: { '@type': 'Answer', text: f.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Plugins', item: 'https://formester.com/plugins/' },
-        { '@type': 'ListItem', position: 2, name: 'Canva', item: PAGE_URL },
-      ],
-    }),
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Plugins', item: 'https://formester.com/plugins/' },
+      { '@type': 'ListItem', position: 2, name: 'Canva', item: PAGE_URL },
+    ],
   },
 ])
 </script>

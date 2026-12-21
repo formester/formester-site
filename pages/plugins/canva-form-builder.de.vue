@@ -239,7 +239,6 @@
 
     <TestimonialWall
       description="Echte Bewertungen von Teams, die mit Formester Daten auf ihren Websites und in ihren Apps erfassen."
-      note="Die Kundenstimmen wurden aus dem Englischen übersetzt."
       showG2
       showTrustpilot
       showProductHunt
@@ -275,7 +274,7 @@ import TestimonialWall from '@/components/v2/TestimonialWall.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_mockupHtml =
-  '<img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_formester_s_form_plugin_for_canva_website_201e30c38c.svg" alt="Formester form plugin for a Canva website" style="width:100%;max-width:480px;height:auto;display:block;margin:0 auto"/>'
+  '<img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_formester_s_form_plugin_for_canva_website_201e30c38c.svg" alt="Formester-Formular-Plugin für eine Canva-Website" style="width:100%;max-width:480px;height:auto;display:block;margin:0 auto"/>'
 const c0_title = [
   {
     id: 5278,
@@ -471,8 +470,6 @@ const faqs = [
     a: 'Formester schützt Ihre Canva-Formulare mit integrierten Werkzeugen wie reCAPTCHA und Turnstile, die Bots blockieren und unerwünschte Einreichungen verringern.',
   },
 ]
-
-useLocalizedHead()
 
 useHead({
   title: TITLE,

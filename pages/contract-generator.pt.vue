@@ -501,7 +501,7 @@ const deliveryCards = [
     body: 'Anexe o PDF do contrato à resposta automática, para que seu cliente receba a cópia assinada assim que enviar o formulário.',
     mockHtml: mockBox('Resposta automática', 'Seu contrato assinado está anexado'),
     link: lp('/features/autoresponder-email/'),
-    linkText: 'E-mails de resposta automática',
+    linkText: 'E-mails de resposta automática (em inglês)',
   },
   {
     tag: 'Sua cópia',
@@ -510,7 +510,7 @@ const deliveryCards = [
     body: 'Seu e-mail de notificação leva o mesmo PDF, com o nome tirado das respostas, para você arquivar junto com os dados do cliente.',
     mockHtml: mockBox('Nome do arquivo PDF', 'Contrato - @Nome do cliente'),
     link: lp('/features/email-notification-for-form-submission/'),
-    linkText: 'Notificações por e-mail',
+    linkText: 'Notificações por e-mail (em inglês)',
   },
   {
     tag: 'Página de agradecimento',
@@ -526,7 +526,7 @@ const deliveryCards = [
     body: 'Salve cada contrato assinado em uma pasta do Drive, com uma subpasta por cliente, se quiser.',
     mockHtml: mockBox('Pasta do Drive', 'Contratos / @Empresa'),
     link: lp('/integrations/google-drive/'),
-    linkText: 'Integração com o Google Drive',
+    linkText: 'Integração com o Google Drive (em inglês)',
   },
   {
     tag: 'Fluxos de trabalho',
@@ -535,7 +535,7 @@ const deliveryCards = [
     body: 'Adicione uma etapa de aprovação para alguém da equipe conferir o contrato assinado e, depois, uma etapa de Enviar e-mail que anexa o PDF.',
     mockHtml: `<div style='display:flex;gap:6px;flex-wrap:wrap;'>${pill('Aprovação', BRAND, BRAND_BG)}${pill('Enviar e-mail', '#175cd3', '#eff8ff')}</div>`,
     link: lp('/features/workflows/'),
-    linkText: 'Fluxos de trabalho',
+    linkText: 'Fluxos de trabalho (em inglês)',
   },
   {
     tag: 'Respostas',
@@ -544,7 +544,7 @@ const deliveryCards = [
     body: 'Cada envio assinado fica nas Respostas do seu formulário. Baixe o PDF de um contrato ou selecione vários e baixe todos juntos.',
     mockHtml: mockBox('Baixar PDFs', '12 envios selecionados'),
     link: lp('/features/form-to-pdf/'),
-    linkText: 'Formulário para PDF',
+    linkText: 'Formulário para PDF (em inglês)',
   },
 ]
 
@@ -576,7 +576,7 @@ const aiCards = [
       'Um contrato de freelancer de uma página, com nosso logo, dados do cliente, o valor e uma linha de assinatura.',
     ),
     link: lp('/features/document-generation/'),
-    linkText: 'Conheça o Editor de PDF',
+    linkText: 'Conheça o Editor de PDF (em inglês)',
   },
 ]
 
@@ -593,7 +593,7 @@ const detailCards = [
     body: 'Já combinou valor e datas? Preencha essas respostas antes e compartilhe o link, para que seu cliente só adicione os próprios dados e assine.',
     mockHtml: mockBox('Link pré-preenchido', 'Valor: US$ 4.500 · Início: 3 nov'),
     link: lp('/features/pre-fill-fields/'),
-    linkText: 'Campos pré-preenchidos',
+    linkText: 'Campos pré-preenchidos (em inglês)',
   },
   {
     tag: 'Cálculos',
@@ -602,7 +602,7 @@ const detailCards = [
     body: 'Um campo de cálculo chega ao total, como valor por hora vezes número de horas, e o resultado aparece impresso no contrato.',
     mockHtml: mockBox('Valor total', '@Valor × @Horas'),
     link: lp('/features/calculating-fields/'),
-    linkText: 'Campos de cálculo',
+    linkText: 'Campos de cálculo (em inglês)',
   },
   {
     tag: 'Plano Business',

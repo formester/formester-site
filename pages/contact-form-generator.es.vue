@@ -767,8 +767,8 @@
                   Sección 4.4, Formester Data Processing Agreement. Traducido del inglés.
                 </p>
                 <div class="fmstr-cmp-cfg-privacy-data-ownership__links">
-                  <a :href="lp('/dpa/')">Leer el DPA →</a>
-                  <a :href="lp('/security/')">Resumen de seguridad →</a>
+                  <a :href="lp('/dpa/')">Leer el DPA (en inglés) →</a>
+                  <a :href="lp('/security/')">Resumen de seguridad (en inglés) →</a>
                 </div>
               </aside>
             </div>
@@ -969,7 +969,7 @@
               <div class="fmstr-cmp-cfg-faq__a">
                 Cada envío se cifra en tránsito (TLS 1.3) y en reposo (AES-256). Formester cumple con el RGPD, el RGPD
                 del Reino Unido y la CCPA. Para datos sujetos a HIPAA, firmamos un BAA en el
-                <a :href="lp('/enterprise/')">plan Enterprise</a>.
+                <a :href="lp('/enterprise/')">plan Enterprise (en inglés)</a>.
               </div>
             </details>
           </div>

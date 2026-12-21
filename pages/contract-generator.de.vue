@@ -62,7 +62,7 @@
     />
     <div class="cg-more">
       <NuxtLink :to="lp('/templates/categories/contract/')" class="cg-more__link">
-        Alle Vertragsvorlagen ansehen <span aria-hidden="true">&rarr;</span>
+        Alle Vertragsvorlagen ansehen (Englisch) <span aria-hidden="true">&rarr;</span>
       </NuxtLink>
     </div>
 
@@ -489,7 +489,7 @@ const deliveryCards = [
     body: 'Hängen Sie das Vertrags-PDF an die automatische Antwort an, damit Ihr Kunde seine signierte Kopie erhält, sobald er absendet.',
     mockHtml: mockBox('Automatische Antwort', 'Ihr signierter Vertrag ist angehängt'),
     link: lp('/features/autoresponder-email/'),
-    linkText: 'Automatische Antwort-E-Mails',
+    linkText: 'Automatische Antwort-E-Mails (Englisch)',
   },
   {
     tag: 'Ihre Kopie',
@@ -498,7 +498,7 @@ const deliveryCards = [
     body: 'Ihre Benachrichtigungs-E-Mail enthält dasselbe PDF, benannt nach den Antworten, sodass Sie es bei den Unterlagen des Kunden ablegen können.',
     mockHtml: mockBox('PDF-Dateiname', 'Vertrag - @Kundenname'),
     link: lp('/features/email-notification-for-form-submission/'),
-    linkText: 'E-Mail-Benachrichtigungen',
+    linkText: 'E-Mail-Benachrichtigungen (Englisch)',
   },
   {
     tag: 'Dankeseite',
@@ -514,7 +514,7 @@ const deliveryCards = [
     body: 'Speichern Sie jeden signierten Vertrag in einem Drive-Ordner, auf Wunsch mit einem Unterordner pro Kunde.',
     mockHtml: mockBox('Drive-Ordner', 'Verträge / @Firma'),
     link: lp('/integrations/google-drive/'),
-    linkText: 'Google-Drive-Integration',
+    linkText: 'Google-Drive-Integration (Englisch)',
   },
   {
     tag: 'Workflows',
@@ -523,7 +523,7 @@ const deliveryCards = [
     body: 'Fügen Sie einen Genehmigungsschritt hinzu, damit jemand aus Ihrem Team den signierten Vertrag prüft. Danach hängt ein Schritt „E-Mail senden“ das PDF an.',
     mockHtml: `<div style='display:flex;gap:6px;flex-wrap:wrap;'>${pill('Genehmigung', BRAND, BRAND_BG)}${pill('E-Mail senden', '#175cd3', '#eff8ff')}</div>`,
     link: lp('/features/workflows/'),
-    linkText: 'Workflows',
+    linkText: 'Workflows (Englisch)',
   },
   {
     tag: 'Ergebnisse',
@@ -532,7 +532,7 @@ const deliveryCards = [
     body: 'Jede signierte Einreichung bleibt in den Ergebnissen Ihres Formulars. Laden Sie ein einzelnes Vertrags-PDF herunter oder wählen Sie mehrere aus und laden Sie sie zusammen herunter.',
     mockHtml: mockBox('PDFs herunterladen', '12 Einreichungen ausgewählt'),
     link: lp('/features/form-to-pdf/'),
-    linkText: 'Formular zu PDF',
+    linkText: 'Formular zu PDF (Englisch)',
   },
 ]
 
@@ -564,7 +564,7 @@ const aiCards = [
       'Eine einseitige Freelancer-Vereinbarung mit unserem Logo, Kundendaten, dem Honorar und einer Unterschriftszeile.',
     ),
     link: lp('/features/document-generation/'),
-    linkText: 'PDF-Editor ansehen',
+    linkText: 'PDF-Editor ansehen (Englisch)',
   },
 ]
 
@@ -581,7 +581,7 @@ const detailCards = [
     body: 'Honorar und Termine sind schon abgestimmt? Füllen Sie diese Antworten vor und teilen Sie den Link, sodass Ihr Kunde nur noch seine Angaben ergänzt und unterschreibt.',
     mockHtml: mockBox('Vorausgefüllter Link', 'Honorar: 4.500 $ · Beginn: 3. Nov.'),
     link: lp('/features/pre-fill-fields/'),
-    linkText: 'Felder vorausfüllen',
+    linkText: 'Felder vorausfüllen (Englisch)',
   },
   {
     tag: 'Berechnungen',
@@ -590,7 +590,7 @@ const detailCards = [
     body: 'Ein Berechnungsfeld ermittelt die Summe, zum Beispiel Stundensatz mal Stunden, und das Ergebnis wird im Vertrag gedruckt.',
     mockHtml: mockBox('Gesamthonorar', '@Satz × @Stunden'),
     link: lp('/features/calculating-fields/'),
-    linkText: 'Berechnungsfelder',
+    linkText: 'Berechnungsfelder (Englisch)',
   },
   {
     tag: 'Business-Tarif',
