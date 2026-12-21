@@ -215,7 +215,7 @@ const c3_rows = [
   {
     id: 79,
     feature: 'Réponses au-delà de la limite',
-    us: 'Impossible : le décompte est exact',
+    us: 'Se ferme à la limite',
     them: 'Des réponses en trop passent',
   },
   {
@@ -233,7 +233,7 @@ const c3_rows = [
   {
     id: 82,
     feature: 'Mise en place',
-    us: 'Quelques champs à la publication',
+    us: 'Quelques interrupteurs dans Settings, Access and scheduling',
     them: 'Surveillance manuelle sans fin',
   },
 ]
@@ -607,42 +607,42 @@ const c6_title = [
 const c6_faqList = [
   {
     id: 2364,
-    header: 'Qu’est-ce qu’un limiteur de formulaire ?',
+    header: 'Qu’est-ce que le limiteur de formulaire de Formester ?',
     body: 'Un limiteur de formulaire permet de contrôler combien de personnes peuvent envoyer votre formulaire et pendant combien de temps il reste ouvert. Avec le limiteur de Formester, vous pouvez fixer un plafond de réponses ainsi qu’une date de début et de fin sur n’importe quel formulaire en ligne. Une fois la limite atteinte, le formulaire se ferme automatiquement.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2365,
-    header: 'Puis-je fixer une limite de temps sur mon formulaire ?',
-    body: 'Oui. Choisissez une date et une heure de début, puis une date et une heure de fin, pour que votre formulaire ne soit disponible que sur une période précise. Laissez le début vide pour ouvrir dès la publication, ou la fin vide pour continuer à collecter jusqu’à ce que vous le fermiez vous-même.',
+    header: 'Puis-je fixer une limite de temps sur un formulaire Formester ?',
+    body: 'Oui. Choisissez une date et une heure de début, puis une date et une heure de fin, pour que le formulaire Formester ne soit disponible que sur une période précise. Laissez le début vide pour ouvrir dès la publication, ou la fin vide pour continuer à collecter jusqu’à ce que vous le fermiez vous-même.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2366,
-    header: 'Comment utiliser le limiteur de formulaire dans Formester ?',
-    body: 'Ouvrez votre formulaire, cliquez sur Publier, puis choisissez « Définir la durée et les limites de réponses ». Vous pouvez alors définir une date et une heure de début, une date et une heure de fin, et un nombre maximal de réponses, pour contrôler à la fois la durée et le nombre d’envois possibles.',
+    header: 'Comment limiter les envois d’un formulaire dans Formester ?',
+    body: 'Ouvrez votre formulaire dans Formester, allez dans Settings, puis dans Access and scheduling. Activez la date d’ouverture, la date de fermeture ou la limite d’envois, puis saisissez les dates ou le nombre. Vous pouvez utiliser les trois ensemble pour contrôler à la fois la durée et le nombre d’envois possibles.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2369,
-    header: 'Existe-t-il un moyen de limiter les envois d’un formulaire ?',
+    header: 'Formester peut-il cesser d’accepter les envois après un nombre de réponses ?',
     body: 'Oui. Fixez un nombre maximal de réponses pour ne plus accepter d’envois au-delà d’un certain nombre. Formester compte chaque réponse et ferme le formulaire dès que le plafond est atteint : vous ne collectez jamais plus que prévu.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2367,
-    header: 'Un formulaire peut-il se fermer automatiquement une fois la limite atteinte ?',
+    header: 'Un formulaire Formester se ferme-t-il automatiquement à la limite de réponses ?',
     body: 'Oui. Dès que votre formulaire atteint la limite de réponses ou la date de fin, il se ferme automatiquement, sans aucune action de votre part. Les visiteurs qui arrivent ensuite voient votre message de fermeture au lieu du formulaire.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2368,
-    header: 'Le limiteur de formulaire est-il gratuit ?',
+    header: 'Le limiteur de formulaire de Formester est-il gratuit ?',
     body: 'Oui. Formester propose le limiteur de formulaire dans son offre gratuite : vous pouvez plafonner les réponses et planifier l’ouverture et la fermeture sans rien payer.',
     body_markdown: null,
     list: [],
@@ -789,7 +789,7 @@ useJsonld([
     '@type': 'FAQPage',
     mainEntity: [
       {
-        name: 'Qu’est-ce qu’un limiteur de formulaire ?',
+        name: 'Qu’est-ce que le limiteur de formulaire de Formester ?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Un limiteur de formulaire permet de contrôler combien de personnes peuvent envoyer votre formulaire et pendant combien de temps il reste ouvert. Avec le limiteur de Formester, vous pouvez fixer un plafond de réponses ainsi qu’une date de début et de fin sur n’importe quel formulaire en ligne. Une fois la limite atteinte, le formulaire se ferme automatiquement.',
@@ -797,23 +797,23 @@ useJsonld([
         },
       },
       {
-        name: 'Puis-je fixer une limite de temps sur mon formulaire ?',
+        name: 'Puis-je fixer une limite de temps sur un formulaire Formester ?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Oui. Choisissez une date et une heure de début, puis une date et une heure de fin, pour que votre formulaire ne soit disponible que sur une période précise. Laissez le début vide pour ouvrir dès la publication, ou la fin vide pour continuer à collecter jusqu’à ce que vous le fermiez vous-même.',
+          text: 'Oui. Choisissez une date et une heure de début, puis une date et une heure de fin, pour que le formulaire Formester ne soit disponible que sur une période précise. Laissez le début vide pour ouvrir dès la publication, ou la fin vide pour continuer à collecter jusqu’à ce que vous le fermiez vous-même.',
           '@type': 'Answer',
         },
       },
       {
-        name: 'Comment utiliser le limiteur de formulaire dans Formester ?',
+        name: 'Comment limiter les envois d’un formulaire dans Formester ?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Ouvrez votre formulaire, cliquez sur Publier, puis choisissez « Définir la durée et les limites de réponses ». Vous pouvez alors définir une date et une heure de début, une date et une heure de fin, et un nombre maximal de réponses, pour contrôler à la fois la durée et le nombre d’envois possibles.',
+          text: 'Ouvrez votre formulaire dans Formester, allez dans Settings, puis dans Access and scheduling. Activez la date d’ouverture, la date de fermeture ou la limite d’envois, puis saisissez les dates ou le nombre. Vous pouvez utiliser les trois ensemble pour contrôler à la fois la durée et le nombre d’envois possibles.',
           '@type': 'Answer',
         },
       },
       {
-        name: 'Existe-t-il un moyen de limiter les envois d’un formulaire ?',
+        name: 'Formester peut-il cesser d’accepter les envois après un nombre de réponses ?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Oui. Fixez un nombre maximal de réponses pour ne plus accepter d’envois au-delà d’un certain nombre. Formester compte chaque réponse et ferme le formulaire dès que le plafond est atteint : vous ne collectez jamais plus que prévu.',
@@ -821,7 +821,7 @@ useJsonld([
         },
       },
       {
-        name: 'Un formulaire peut-il se fermer automatiquement une fois la limite atteinte ?',
+        name: 'Un formulaire Formester se ferme-t-il automatiquement à la limite de réponses ?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Oui. Dès que votre formulaire atteint la limite de réponses ou la date de fin, il se ferme automatiquement, sans aucune action de votre part. Les visiteurs qui arrivent ensuite voient votre message de fermeture au lieu du formulaire.',
@@ -829,7 +829,7 @@ useJsonld([
         },
       },
       {
-        name: 'Le limiteur de formulaire est-il gratuit ?',
+        name: 'Le limiteur de formulaire de Formester est-il gratuit ?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Oui. Formester propose le limiteur de formulaire dans son offre gratuite : vous pouvez plafonner les réponses et planifier l’ouverture et la fermeture sans rien payer.',

@@ -210,7 +210,7 @@ const c3_rows = [
   {
     id: 79,
     feature: 'Respuestas de más pasado el límite',
-    us: 'Imposible: la cuenta es exacta',
+    us: 'Se cierra al llegar al límite',
     them: 'Se cuelan envíos de más',
   },
   {
@@ -228,7 +228,7 @@ const c3_rows = [
   {
     id: 82,
     feature: 'Configuración',
-    us: 'Unos pocos campos al publicar',
+    us: 'Unos pocos interruptores en Settings, Access and scheduling',
     them: 'Vigilancia manual para siempre',
   },
 ]
@@ -602,42 +602,42 @@ const c6_title = [
 const c6_faqList = [
   {
     id: 2364,
-    header: '¿Qué es un limitador de formularios?',
+    header: '¿Qué es el limitador de formularios de Formester?',
     body: 'Un limitador de formularios te permite controlar cuántas personas pueden enviar tu formulario y cuándo está abierto. Con el limitador de Formester puedes definir un tope de respuestas y una fecha de inicio y de fin en cualquier formulario online. Cuando se llega al límite, el formulario se cierra solo.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2365,
-    header: '¿Puedo poner un límite de tiempo a mi formulario?',
-    body: 'Sí. Elige una fecha y hora de inicio y una fecha y hora de fin para que tu formulario esté disponible solo durante un plazo concreto. Deja el inicio en blanco para abrirlo en el momento en que lo publicas, o deja el fin en blanco para seguir recibiendo respuestas hasta que lo cierres a mano.',
+    header: '¿Puedo poner un límite de tiempo a un formulario de Formester?',
+    body: 'Sí. Elige una fecha y hora de inicio y una fecha y hora de fin para que el formulario de Formester esté disponible solo durante un plazo concreto. Deja el inicio en blanco para abrirlo en el momento en que lo publicas, o deja el fin en blanco para seguir recibiendo respuestas hasta que lo cierres a mano.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2366,
-    header: '¿Cómo uso el limitador de formularios en Formester?',
-    body: 'Abre tu formulario, haz clic en Publicar y elige Definir tiempo y límite de respuestas. Ahí puedes definir una fecha y hora de inicio, una fecha y hora de fin y un máximo de respuestas, y así controlas por cuánto tiempo y cuántas veces se puede enviar tu formulario.',
+    header: '¿Cómo limito los envíos de un formulario en Formester?',
+    body: 'Abre tu formulario en Formester, ve a Settings y luego a Access and scheduling. Activa la fecha de apertura, la fecha de cierre o el límite de envíos, y escribe las fechas o el número. Puedes usar los tres a la vez para controlar por cuánto tiempo y cuántas veces se puede enviar el formulario.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2369,
-    header: '¿Hay forma de limitar los envíos de un formulario?',
+    header: '¿Puede Formester dejar de recibir envíos al llegar a un número de respuestas?',
     body: 'Sí. Define un máximo de respuestas para dejar de recibir envíos después de cierto número. Formester cuenta cada respuesta y cierra el formulario en cuanto se llega al tope, así nunca recibes más de lo que planeaste.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2367,
-    header: '¿Los formularios pueden cerrarse solos al llegar al límite?',
+    header: '¿Un formulario de Formester se cierra solo al llegar al límite de respuestas?',
     body: 'Sí. Cuando tu formulario llega al límite de respuestas o a la fecha de fin, se cierra automáticamente sin que hagas nada, y quienes lleguen después ven tu mensaje de cierre en lugar del formulario.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2368,
-    header: '¿El limitador de formularios es gratis?',
+    header: '¿El limitador de formularios de Formester es gratis?',
     body: 'Sí. Formester incluye el limitador de formularios en su plan Free, así que puedes empezar a limitar respuestas y a programar la apertura y el cierre sin ningún costo.',
     body_markdown: null,
     list: [],
@@ -792,7 +792,7 @@ useJsonld([
     '@type': 'FAQPage',
     mainEntity: [
       {
-        name: '¿Qué es un limitador de formularios?',
+        name: '¿Qué es el limitador de formularios de Formester?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Un limitador de formularios te permite controlar cuántas personas pueden enviar tu formulario y cuándo está abierto. Con el limitador de Formester puedes definir un tope de respuestas y una fecha de inicio y de fin en cualquier formulario online. Cuando se llega al límite, el formulario se cierra solo.',
@@ -800,23 +800,23 @@ useJsonld([
         },
       },
       {
-        name: '¿Puedo poner un límite de tiempo a mi formulario?',
+        name: '¿Puedo poner un límite de tiempo a un formulario de Formester?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Sí. Elige una fecha y hora de inicio y una fecha y hora de fin para que tu formulario esté disponible solo durante un plazo concreto. Deja el inicio en blanco para abrirlo en el momento en que lo publicas, o deja el fin en blanco para seguir recibiendo respuestas hasta que lo cierres a mano.',
+          text: 'Sí. Elige una fecha y hora de inicio y una fecha y hora de fin para que el formulario de Formester esté disponible solo durante un plazo concreto. Deja el inicio en blanco para abrirlo en el momento en que lo publicas, o deja el fin en blanco para seguir recibiendo respuestas hasta que lo cierres a mano.',
           '@type': 'Answer',
         },
       },
       {
-        name: '¿Cómo uso el limitador de formularios en Formester?',
+        name: '¿Cómo limito los envíos de un formulario en Formester?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Abre tu formulario, haz clic en Publicar y elige Definir tiempo y límite de respuestas. Ahí puedes definir una fecha y hora de inicio, una fecha y hora de fin y un máximo de respuestas, y así controlas por cuánto tiempo y cuántas veces se puede enviar tu formulario.',
+          text: 'Abre tu formulario en Formester, ve a Settings y luego a Access and scheduling. Activa la fecha de apertura, la fecha de cierre o el límite de envíos, y escribe las fechas o el número. Puedes usar los tres a la vez para controlar por cuánto tiempo y cuántas veces se puede enviar el formulario.',
           '@type': 'Answer',
         },
       },
       {
-        name: '¿Hay forma de limitar los envíos de un formulario?',
+        name: '¿Puede Formester dejar de recibir envíos al llegar a un número de respuestas?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Sí. Define un máximo de respuestas para dejar de recibir envíos después de cierto número. Formester cuenta cada respuesta y cierra el formulario en cuanto se llega al tope, así nunca recibes más de lo que planeaste.',
@@ -824,7 +824,7 @@ useJsonld([
         },
       },
       {
-        name: '¿Los formularios pueden cerrarse solos al llegar al límite?',
+        name: '¿Un formulario de Formester se cierra solo al llegar al límite de respuestas?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Sí. Cuando tu formulario llega al límite de respuestas o a la fecha de fin, se cierra automáticamente sin que hagas nada, y quienes lleguen después ven tu mensaje de cierre en lugar del formulario.',
@@ -832,7 +832,7 @@ useJsonld([
         },
       },
       {
-        name: '¿El limitador de formularios es gratis?',
+        name: '¿El limitador de formularios de Formester es gratis?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Sí. Formester incluye el limitador de formularios en su plan Free, así que puedes empezar a limitar respuestas y a programar la apertura y el cierre sin ningún costo.',
