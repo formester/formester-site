@@ -641,6 +641,8 @@ const c7_buttons = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Email Autoresponder for Forms | Automatic Reply Emails',
   link: [

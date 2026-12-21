@@ -603,6 +603,8 @@ const c8_buttons = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Online Forms With Payment Integration | Free Payment Forms',
   link: [

@@ -592,6 +592,8 @@ const c7_buttons = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'File Upload Form Builder – Create Online Forms Easily | Formester',
   link: [

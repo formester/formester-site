@@ -1,0 +1,9 @@
+.features-page {
+  margin-top: 80px;
+}
+
+@media (max-width: 768px) {
+  .features-page {
+    margin-top: 60px;
+  }
+}

@@ -207,6 +207,8 @@ const meta = computed(() => {
 })
 
 // SEO
+useLocalizedHead()
+
 useHead({
   title: 'Exciting Features for your Form Builder | Formester',
   meta: [...meta.value],
@@ -257,14 +259,4 @@ useJsonld([
 ])
 </script>
 
-<style scoped>
-.features-page {
-  margin-top: 80px;
-}
-
-@media (max-width: 768px) {
-  .features-page {
-    margin-top: 60px;
-  }
-}
-</style>
+<style scoped src="../../assets/css/pages/features.css"></style>
