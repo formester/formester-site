@@ -10,13 +10,10 @@
         <div class="ssc-card">
           <span class="ssc-card__num">{{ String(idx + 1).padStart(2, '0') }}</span>
 
-          <div
-            v-if="cardImg(item).src"
-            class="ssc-card__img-wrap"
-          >
+          <div v-if="cardImg(item).src" class="ssc-card__img-wrap">
             <nuxt-img
               :src="cardImg(item).src"
-              :alt="cardImg(item).alt || item?.title || 'Step image'"
+              :alt="cardImg(item).alt || item?.title || m.simpleSteps.imageAlt"
               :width="cardImg(item).width || 400"
               :height="cardImg(item).height || 300"
               class="ssc-card__img"
@@ -48,6 +45,9 @@ import { getStrapiImage } from '@/utils/strapiImage'
 
 export default {
   components: { MarkdownContent },
+  setup() {
+    return { m: useMessages() }
+  },
   props: {
     title: {
       type: Array,
@@ -65,7 +65,7 @@ export default {
   methods: {
     cardImg(item) {
       return getStrapiImage(item.cardImage)
-    }
+    },
   },
   computed: {
     columnClass() {
@@ -114,7 +114,9 @@ export default {
   border-radius: var(--r-2xl);
   box-shadow: var(--shadow-xs);
   padding: 26px;
-  transition: transform 140ms ease, box-shadow 140ms ease;
+  transition:
+    transform 140ms ease,
+    box-shadow 140ms ease;
 }
 
 .ssc-card:hover {

@@ -6,7 +6,12 @@
           v-for="(tab, idx) in tabs"
           :key="tab.label"
           :class="['tab', { active: idx === selectedTab }]"
-          @click="() => { selectedTab = idx; stopAutoSwitch(); }"
+          @click="
+            () => {
+              selectedTab = idx
+              stopAutoSwitch()
+            }
+          "
           :style="tabButtonStyle(idx)"
         >
           {{ tab.label }}
@@ -14,8 +19,8 @@
       </div>
       <div class="tab-content">
         <!-- Render all tabs in DOM for SEO, use CSS to show/hide -->
-        <div 
-          v-for="(tab, idx) in tabs" 
+        <div
+          v-for="(tab, idx) in tabs"
           :key="idx"
           class="tab-panel"
           :class="{ 'tab-panel-active': idx === selectedTab }"
@@ -28,7 +33,7 @@
                 <span class="feature-icon" v-if="feature.icon?.src">
                   <img
                     :src="feature.icon.src"
-                    :alt="feature.text + ' icon'"
+                    :alt="m.heroTabs.iconAlt(feature.text)"
                     class="feature-icon"
                     :width="feature.icon.width || 20"
                     :height="feature.icon.height || 20"
@@ -42,7 +47,7 @@
           <div class="tab-right" v-if="tab.image?.src">
             <img
               :src="tab.image.src"
-              :alt="tab.label + ' screenshot'"
+              :alt="m.heroTabs.screenshotAlt(tab.label)"
               class="tab-image"
               :loading="idx === 0 ? 'eager' : 'lazy'"
               :width="tab.image.width || 480"
@@ -59,12 +64,14 @@
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { getStrapiImage } from '@/utils/strapiImage'
 
+const m = useMessages()
+
 // Define props to receive Strapi data
 const props = defineProps({
   data: {
     type: Object,
-    default: () => ({})
-  }
+    default: () => ({}),
+  },
 })
 
 const borderColors = [
@@ -76,7 +83,6 @@ const borderColors = [
   '#3F2AFF', // Signature (indigo)
 ]
 
-
 // Fallback tab images live under /public; provide their natural dimensions
 // so the static fallback path also gets width/height attributes set.
 const fallbackImageDims = { width: 1200, height: 800 }
@@ -85,7 +91,7 @@ const fallbackIconDims = { width: 20, height: 20 }
 const wrapStaticImage = (src, dims) => ({ src, width: dims.width, height: dims.height })
 
 const fallbackTabs = [
-{
+  {
     label: 'Forms',
     title: 'Launch High-Converting Forms in Seconds',
     features: [
@@ -119,7 +125,7 @@ const fallbackTabs = [
       {
         text: 'Connect Stripe or PayPal, offer discounts or free trials.',
         icon: '/hero-assets/features/payments/3.svg',
-      }
+      },
     ],
     image: '/hero-assets/features/payments/Payments.png',
   },
@@ -197,23 +203,23 @@ const fallbackTabs = [
   },
 ]
 
-
 const tabs = computed(() => {
   if (!props.data?.tabCardContent || props.data.tabCardContent.length === 0) {
-    return fallbackTabs.map(tab => ({
+    return fallbackTabs.map((tab) => ({
       ...tab,
-      features: tab.features.map(f => ({ ...f, icon: wrapStaticImage(f.icon, fallbackIconDims) })),
+      features: tab.features.map((f) => ({ ...f, icon: wrapStaticImage(f.icon, fallbackIconDims) })),
       image: wrapStaticImage(tab.image, fallbackImageDims),
     }))
   }
 
-  return props.data.tabCardContent.map(tab => ({
+  return props.data.tabCardContent.map((tab) => ({
     label: tab.navTitle,
     title: tab.title,
-    features: tab.feature?.map(feature => ({
-      text: feature.featureTitle,
-      icon: getStrapiImage(feature.icon, { width: fallbackIconDims.width, height: fallbackIconDims.height }),
-    })) || [],
+    features:
+      tab.feature?.map((feature) => ({
+        text: feature.featureTitle,
+        icon: getStrapiImage(feature.icon, { width: fallbackIconDims.width, height: fallbackIconDims.height }),
+      })) || [],
     image: getStrapiImage(tab.image, { width: fallbackImageDims.width, height: fallbackImageDims.height }),
   }))
 })
@@ -255,9 +261,7 @@ function tabButtonStyle(idx) {
       borderBottom: 'none',
     }
   }
-  return idx === selectedTab.value
-    ? { borderBottom: `4px solid ${borderColors[idx]}` }
-    : {}
+  return idx === selectedTab.value ? { borderBottom: `4px solid ${borderColors[idx]}` } : {}
 }
 </script>
 
@@ -293,7 +297,10 @@ function tabButtonStyle(idx) {
   padding: 0 0 18px 0;
   cursor: pointer;
   border-bottom: 4px solid transparent;
-  transition: color 0.2s, border-color 0.2s, opacity 0.2s;
+  transition:
+    color 0.2s,
+    border-color 0.2s,
+    opacity 0.2s;
   flex: 1 1 0;
   text-align: center;
 }
@@ -332,8 +339,9 @@ function tabButtonStyle(idx) {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transition: opacity 0.45s cubic-bezier(0.4, 0, 0.2, 1),
-              visibility 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+  transition:
+    opacity 0.45s cubic-bezier(0.4, 0, 0.2, 1),
+    visibility 0.45s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .tab-panel-active {
@@ -401,7 +409,7 @@ function tabButtonStyle(idx) {
 @media (max-width: 900px) {
   .tab-content {
     padding: 32px 16px;
-    min-height: 500px !important; 
+    min-height: 500px !important;
   }
 
   .tab-panel {
@@ -434,7 +442,9 @@ function tabButtonStyle(idx) {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    transition: background 0.2s, color 0.2s;
+    transition:
+      background 0.2s,
+      color 0.2s;
     border-bottom: none !important;
   }
   .tab.active {
@@ -506,5 +516,4 @@ function tabButtonStyle(idx) {
     line-height: 24px;
   }
 }
-
 </style>

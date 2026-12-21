@@ -224,7 +224,18 @@ const SHORT_COLUMNS = [
       { key: 'fillablePdf', path: '/tools/fillable-pdf-creator/' },
       { key: 'consentForms', path: '/consent-form-generator/' },
       { key: 'orderForms', path: '/free-online-order-form-creator/' },
+      { key: 'contactForms', path: '/contact-form-generator/' },
+      { key: 'contracts', path: '/contract-generator/' },
+      { key: 'canvaForms', path: '/plugins/canva-form-builder/' },
+    ],
+  },
+  {
+    key: 'compare',
+    links: [
       { key: 'googleFormsAlternative', path: '/google-forms-alternative/' },
+      { key: 'jotformAlternative', path: '/jotform-alternative/' },
+      { key: 'typeformAlternative', path: '/typeform-alternative/' },
+      { key: 'surveymonkeyAlternative', path: '/surveymonkey-alternative/' },
     ],
   },
   {

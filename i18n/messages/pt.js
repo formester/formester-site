@@ -44,6 +44,13 @@ export default {
       consentForms: 'Termo de consentimento',
       orderForms: 'Ficha de pedido',
       googleFormsAlternative: 'Alternativa ao Google Forms',
+      compare: 'Comparar',
+      contactForms: 'Formulário de contato',
+      contracts: 'Gerador de contratos',
+      canvaForms: 'Formulário no Canva',
+      jotformAlternative: 'Alternativa ao Jotform',
+      typeformAlternative: 'Alternativa ao Typeform',
+      surveymonkeyAlternative: 'Alternativa ao SurveyMonkey',
       product: 'Produto',
       company: 'Empresa',
       aiFormGenerator: 'Formulários com IA',
@@ -543,5 +550,42 @@ export default {
       nativeTitle: 'Criador gratuito de PDF preenchível',
       copyPrompt: 'Copie este link',
     },
+  },
+
+  testimonialWall: {
+    aggregateLabel: 'Avaliações gerais',
+    reviews: (n) => `${n} ${n === 1 ? 'avaliação' : 'avaliações'}`,
+    outOf5: (rating) => `${rating} de 5`,
+    showLess: 'Mostrar menos',
+    readMore: 'Ler mais',
+    verified: 'Verificado',
+  },
+
+  comparisonTable: {
+    alternative: 'Alternativa',
+    negative: 'no|none|not included|n/a|—|-|não|nenhum|nenhuma|não incluído|não incluída',
+  },
+
+  mostUsedFeatures: {
+    tagline: 'Impressione os usuários. Capte mais leads. Faça sua marca crescer.',
+  },
+
+  simpleSteps: {
+    imageAlt: 'Imagem da etapa',
+  },
+
+  usecases: {
+    description: 'Veja como o Formester pode ajudar o seu negócio.',
+    previousSlide: 'Slide anterior',
+    nextSlide: 'Próximo slide',
+    previousAlt: 'Anterior',
+    nextAlt: 'Próximo',
+  },
+
+  heroTabs: {
+    learnMore: 'Saiba mais',
+    tickAlt: 'marca de verificação',
+    iconAlt: (label) => `Ícone de ${label}`,
+    screenshotAlt: (label) => `Captura de tela de ${label}`,
   },
 }

@@ -50,6 +50,13 @@ export default {
       consentForms: 'Consent Form Generator',
       orderForms: 'Order Form Creator',
       googleFormsAlternative: 'Google Forms Alternative',
+      compare: 'Compare',
+      contactForms: 'Contact Form Generator',
+      contracts: 'Contract Generator',
+      canvaForms: 'Canva Form Builder',
+      jotformAlternative: 'Jotform Alternative',
+      typeformAlternative: 'Typeform Alternative',
+      surveymonkeyAlternative: 'SurveyMonkey Alternative',
       product: 'Product',
       company: 'Company',
       aiFormGenerator: 'AI Form Generator',
@@ -543,5 +550,43 @@ export default {
       nativeTitle: 'Free fillable PDF creator',
       copyPrompt: 'Copy this link',
     },
+  },
+
+  testimonialWall: {
+    aggregateLabel: 'Aggregate ratings',
+    reviews: (n) => `${n} review${n === 1 ? '' : 's'}`,
+    outOf5: (rating) => `${rating} out of 5`,
+    showLess: 'Show less',
+    readMore: 'Read more',
+    verified: 'Verified',
+  },
+
+  comparisonTable: {
+    alternative: 'Alternative',
+    // Cell values that count as "no" and get a cross instead of a tick (lower case, split on |).
+    negative: 'no|none|not included|n/a|—|-',
+  },
+
+  mostUsedFeatures: {
+    tagline: 'Impress users. Capture more leads. Grow your brand.',
+  },
+
+  simpleSteps: {
+    imageAlt: 'Step image',
+  },
+
+  usecases: {
+    description: 'Learn how Formester can help your business.',
+    previousSlide: 'Previous slide',
+    nextSlide: 'Next slide',
+    previousAlt: 'Previous',
+    nextAlt: 'Next',
+  },
+
+  heroTabs: {
+    learnMore: 'Learn More',
+    tickAlt: 'tick',
+    iconAlt: (label) => `${label} icon`,
+    screenshotAlt: (label) => `${label} screenshot`,
   },
 }

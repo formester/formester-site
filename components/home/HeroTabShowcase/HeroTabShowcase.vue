@@ -9,7 +9,14 @@
             transform: `translate(${iconPositions[0].x}px, ${iconPositions[0].y}px)`,
           }"
         >
-          <object type="image/svg+xml" data="/hero-assets/floating-icon-1.svg" width="120" height="120" aria-hidden="true" class="svg-object"></object>
+          <object
+            type="image/svg+xml"
+            data="/hero-assets/floating-icon-1.svg"
+            width="120"
+            height="120"
+            aria-hidden="true"
+            class="svg-object"
+          ></object>
         </div>
         <div
           class="floating-icon floating-icon-2"
@@ -17,7 +24,14 @@
             transform: `translate(${iconPositions[1].x}px, ${iconPositions[1].y}px)`,
           }"
         >
-          <object type="image/svg+xml" data="/hero-assets/floating-icon-2.svg" width="120" height="120" aria-hidden="true" class="svg-object"></object>
+          <object
+            type="image/svg+xml"
+            data="/hero-assets/floating-icon-2.svg"
+            width="120"
+            height="120"
+            aria-hidden="true"
+            class="svg-object"
+          ></object>
         </div>
         <div
           class="floating-icon floating-icon-3"
@@ -25,7 +39,14 @@
             transform: `translate(${iconPositions[2].x}px, ${iconPositions[2].y}px)`,
           }"
         >
-          <object type="image/svg+xml" data="/hero-assets/floating-icon-3.svg" width="120" height="120" aria-hidden="true" class="svg-object"></object>
+          <object
+            type="image/svg+xml"
+            data="/hero-assets/floating-icon-3.svg"
+            width="120"
+            height="120"
+            aria-hidden="true"
+            class="svg-object"
+          ></object>
         </div>
         <div
           class="floating-icon floating-icon-4"
@@ -33,13 +54,18 @@
             transform: `translate(${iconPositions[3].x}px, ${iconPositions[3].y}px)`,
           }"
         >
-          <object type="image/svg+xml" data="/hero-assets/floating-icon-4.svg" width="120" height="120" aria-hidden="true" class="svg-object"></object>
+          <object
+            type="image/svg+xml"
+            data="/hero-assets/floating-icon-4.svg"
+            width="120"
+            height="120"
+            aria-hidden="true"
+            class="svg-object"
+          ></object>
         </div>
       </template>
       <div class="container horizontal__padding">
-        <div
-          class="d-flex flex-column align-items-center justify-content-center text-center my-5"
-        >
+        <div class="d-flex flex-column align-items-center justify-content-center text-center my-5">
           <!-- <div class="ai-badge">
             <img src="/hero-assets/bolt.svg" alt="Lightning" />
             <span>Explore our new AI features</span>
@@ -66,22 +92,35 @@
               'hero__button--secondary': button[0]?.type === 'Secondary',
             }"
           >
-            {{ button[0]?.text || 'Learn More' }}
-            <svg v-if="button[0]?.type === 'Primary'" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4l-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            {{ button[0]?.text || m.heroTabs.learnMore }}
+            <svg
+              v-if="button[0]?.type === 'Primary'"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 8h10m0 0L9 4m4 4l-4 4"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
           </a>
 
-          <div
-          class="d-flex flex-column flex-md-row align-items-center justify-content-center"
-        >
-          <div
-            v-for="item in clickTriggers"
-            :key="item"
-            class="d-flex align-items-center justify-content-center mx-4"
-          >
-            <nuxt-img src="/icons/check-icon.svg" alt="tick" />
-            <span class="click-triggers ms-2">{{ item.text }}</span>
+          <div class="d-flex flex-column flex-md-row align-items-center justify-content-center">
+            <div
+              v-for="item in clickTriggers"
+              :key="item"
+              class="d-flex align-items-center justify-content-center mx-4"
+            >
+              <nuxt-img src="/icons/check-icon.svg" :alt="m.heroTabs.tickAlt" />
+              <span class="click-triggers ms-2">{{ item.text }}</span>
+            </div>
           </div>
-        </div>
         </div>
       </div>
     </div>
@@ -94,6 +133,9 @@ import HeroTabs from './HeroTabs.vue'
 export default {
   components: {
     HeroTabs,
+  },
+  setup() {
+    return { m: useMessages() }
   },
   data() {
     return {
@@ -137,7 +179,7 @@ export default {
     },
     hideIcons: {
       type: Boolean,
-      default: false
+      default: false,
     },
     title: {
       type: Array,
@@ -173,7 +215,10 @@ export default {
   padding: 0.75em 2em;
   font-size: 1.125rem;
   box-shadow: 0 2px 8px rgba(100, 52, 208, 0.08);
-  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    box-shadow 0.2s;
   cursor: pointer;
   display: inline-flex;
   align-items: center;

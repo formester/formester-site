@@ -9,7 +9,7 @@
             <tr>
               <th class="cmp-th"></th>
               <th class="cmp-th cmp-th--us">{{ colUs }}</th>
-              <th class="cmp-th">{{ colThem }}</th>
+              <th class="cmp-th">{{ colThem || m.comparisonTable.alternative }}</th>
               <th v-if="colThem2" class="cmp-th">{{ colThem2 }}</th>
             </tr>
           </thead>
@@ -59,14 +59,16 @@ defineProps({
   description: { type: String, default: '' },
   background: { type: String, default: '' },
   colUs: { type: String, default: 'Formester' },
-  colThem: { type: String, default: 'Alternative' },
+  colThem: { type: String, default: '' },
   // Optional second comparison column; rows then read `them2`.
   colThem2: { type: String, default: '' },
   rows: { type: Array, default: () => [] },
   note: { type: String, default: '' },
 })
 
-const isNegative = (v) => !v || /^(no|none|not included|n\/a|—|-)$/i.test(String(v).trim())
+const m = useMessages()
+
+const isNegative = (v) => !v || m.value.comparisonTable.negative.split('|').includes(String(v).trim().toLowerCase())
 </script>
 
 <style scoped>
