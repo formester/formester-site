@@ -6,36 +6,35 @@
           class="col-lg-6 d-flex flex-column justify-content-center align-items-lg-start align-items-center text-center text-lg-start"
         >
           <h1 class="hero__heading">
-            Unleash Your Form <span class="highlight__text">Potential</span> with
-            Formester
+            {{ m.featureHero.headingStart }} <span class="highlight__text">{{ m.featureHero.headingHighlight }}</span>
+            {{ m.featureHero.headingEnd }}
           </h1>
           <p class="hero__subheading mt-3">
-            Experience the perfect blend of simplicity and versatility,
-            empowering you to create engaging and efficient forms effortlessly.
+            {{ m.featureHero.subheading }}
           </p>
-          <a
-            href="https://app.formester.com/users/sign_up"
-            class="btn button hero__button mt-4 mb-4 mb-lg-0"
-            >Create Form for Free</a
-          >
+          <a :href="signUpUrl" class="btn button hero__button mt-4 mb-4 mb-lg-0">{{ m.featureHero.button }}</a>
           <div class="hint">
-            <div>✓ &nbsp; No credit card required</div>
-            <div>✓ &nbsp; Unlimited forms</div>
+            <div>✓ &nbsp; {{ m.featureHero.noCard }}</div>
+            <div>✓ &nbsp; {{ m.featureHero.unlimited }}</div>
           </div>
         </div>
-        <div
-          class="col-lg-6 d-flex align-items-center justify-content-center mt-4 mt-lg-0"
-        >
-          <nuxt-img
-            src="/features/feature-hero.svg"
-            alt="Feature Hero image"
-            class="img-fluid"
-          />
+        <div class="col-lg-6 d-flex align-items-center justify-content-center mt-4 mt-lg-0">
+          <nuxt-img src="/features/feature-hero.svg" :alt="m.featureHero.imageAlt" class="img-fluid" />
         </div>
       </div>
     </div>
   </section>
 </template>
+
+<script setup>
+const m = useMessages()
+const locale = useLocale()
+const signUpUrl = computed(() =>
+  locale.value === 'en'
+    ? 'https://app.formester.com/users/sign_up'
+    : `https://app.formester.com/users/sign_up?locale=${locale.value}`,
+)
+</script>
 
 <style scoped>
 .hero__image {

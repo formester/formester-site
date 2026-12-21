@@ -61,6 +61,21 @@ export default {
       security: 'Sécurité',
       contact: 'Contact',
       help: 'Centre d’aide',
+      features: 'Fonctionnalités',
+      featuresOverview: 'Toutes les fonctionnalités',
+      conditionalLogic: 'Logique conditionnelle',
+      fileUpload: 'Pièces jointes',
+      payments: 'Formulaires de paiement',
+      embedForms: 'Intégrer un formulaire',
+      offlineForms: 'Formulaire hors ligne',
+      autoresponder: 'Réponse automatique',
+      eSignature: 'Signature électronique',
+      qrCodes: 'Générateur de QR code',
+      formLimiter: 'Limiter les réponses',
+      inspection: 'Application d’inspection',
+      grading: 'Correction par IA',
+      tallyAlternative: 'Alternative Tally',
+      formstackAlternative: 'Alternative Formstack',
     },
   },
 
@@ -99,6 +114,7 @@ export default {
 
   testimonials: {
     badge: 'Témoignages',
+    subheading: 'Découvrez ce que nos clients disent de leur expérience avec nous',
     readMore: 'Lire la suite',
     readLess: 'Réduire',
     previous: 'Témoignage précédent',
@@ -151,6 +167,9 @@ export default {
 
   templateSection: {
     categories: 'Catégories de modèles',
+    heading: 'Modèles prêts à l’emploi',
+    subheading: 'Démarrez vite avec des modèles de formulaires prêts à l’emploi',
+    moreTemplates: 'Plus de modèles',
   },
 
   templatePreview: {
@@ -585,5 +604,40 @@ export default {
     tickAlt: 'coche',
     iconAlt: (label) => `Icône : ${label}`,
     screenshotAlt: (label) => `Capture d’écran : ${label}`,
+  },
+
+  threeSteps: {
+    heading: 'Comment créer un formulaire en ligne avec Formester en 3 étapes simples',
+    subheading:
+      'Inutile d’apprendre à créer des formulaires HTML à partir de zéro. Avec Formester, vous vous concentrez sur les questions à poser et créez facilement des formulaires en ligne gratuits. Augmentez votre taux de réponse grâce à notre créateur de formulaires simple à utiliser !',
+    step: (n) => `Étape ${n}`,
+    step1Title: 'Créer un formulaire personnalisé',
+    step1Description:
+      'Ouvrez le créateur de formulaires en ligne de Formester. Choisissez de partir d’une page vierge ou d’un des modèles prêts à l’emploi. Combinez des blocs pour créer une enquête, un quiz, un formulaire d’inscription, un bon de commande en ligne ou tout autre formulaire web sur mesure. Ajoutez des champs standard comme Nom, E-mail, Téléphone, Date, Texte ou Envoi de fichier en glissant simplement les blocs dans votre formulaire. Créez des questions à choix multiples, des listes déroulantes, des notes et des échelles, en quelques clics. Une fois vos questions prêtes, ouvrez le concepteur de formulaires. Choisissez un thème intégré qui vous plaît. Personnalisez les couleurs, les polices et les boutons jusqu’à obtenir un design qui représente vraiment votre marque. Et voilà, votre formulaire est prêt.',
+    step1Alt: 'Créez votre formulaire facilement avec le créateur de formulaires Formester',
+    step2Title: 'Publier et partager',
+    step2Description:
+      'Activez le formulaire dans la section Publier pour que les gens puissent le consulter et le remplir. Donnez ensuite à tout le monde accès à votre formulaire en ligne : ajoutez le lien de la page du formulaire à un bouton de votre site web. Vous pouvez aussi partager un lien direct sur les réseaux sociaux. Si vous avez besoin d’un formulaire pour votre site, utilisez le code d’intégration généré automatiquement par le créateur de formulaires web de Formester. Copiez-le et collez-le dans la page souhaitée, sans aucun code HTML. Quelle que soit la méthode de partage choisie, vous n’avez aucune intégration serveur supplémentaire à configurer. Tout est traité par le logiciel de Formester.',
+    step2Alt: 'Partagez votre formulaire',
+    step3Title: 'Recueillir et analyser les réponses',
+    step3Description:
+      'Vous n’avez pas besoin de consulter sans cesse votre tableau de bord : vous recevez des notifications par e-mail à chaque nouvelle réponse. Installez-vous confortablement et apprenez à connaître vos clients un par un. Exportez les résultats sous forme de documents Excel ou de Google Sheets pour les analyser à votre rythme. Ou consultez les statistiques clés et les données de réponses dans des graphiques clairs, via l’interface web de Formester. Grâce à ces données, vous pouvez planifier les prochaines étapes de votre projet ou de votre activité.',
+    step3Alt: 'Troisième diapositive',
+  },
+
+  featureHero: {
+    headingStart: 'Libérez le',
+    headingHighlight: 'potentiel',
+    headingEnd: 'de vos formulaires avec Formester',
+    subheading:
+      'Découvrez le mélange parfait de simplicité et de polyvalence pour créer sans effort des formulaires engageants et efficaces.',
+    button: 'Créer un formulaire gratuitement',
+    noCard: 'Aucune carte bancaire requise',
+    unlimited: 'Formulaires illimités',
+    imageAlt: 'Image principale des fonctionnalités',
+  },
+
+  featureContainer: {
+    viewMore: 'Voir plus',
   },
 }

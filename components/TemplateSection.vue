@@ -2,23 +2,18 @@
   <div class="container py-5">
     <div class="row px-0">
       <div class="heading d-flex flex-column align-items-center text-center">
-        <h2 class="section__heading">{{ heading }}</h2>
+        <h2 class="section__heading">{{ heading ?? m.templateSection.heading }}</h2>
         <p class="hero__subheading">
-          Get Started Quickly with Ready-Made Form Templates
+          {{ m.templateSection.subheading }}
         </p>
       </div>
       <div v-if="templates && templates.length" class="templates py-3">
-        <TemplateCard
-          v-for="(template, idx) in templates"
-          :key="idx"
-          :template="template"
-          @preview="openPreview"
-        />
+        <TemplateCard v-for="(template, idx) in templates" :key="idx" :template="template" @preview="openPreview" />
       </div>
       <TemplatePreviewModal :is-open="!!previewUrl" :survey-url="previewUrl || ''" @close="closePreview" />
       <div class="d-flex align-items-center justify-content-center mt-4">
         <NuxtLink :to="`/templates/`">
-          <button class="btn-all-templates">More Templates</button>
+          <button class="btn-all-templates">{{ m.templateSection.moreTemplates }}</button>
         </NuxtLink>
       </div>
     </div>
@@ -30,6 +25,7 @@ import TemplateCard from './template/TemplateCard.vue'
 import TemplatePreviewModal from '@/components/v2/template/TemplatePreviewModal.vue'
 import { getRandomTemplates } from '@/utils/getTemplatesAndCategories'
 
+const m = useMessages()
 const previewUrl = ref(null)
 function openPreview(template) {
   previewUrl.value = template.surveyUrl
@@ -44,22 +40,19 @@ const props = defineProps({
   slug: { type: String },
   heading: {
     type: String,
-    default: 'Pre-Designed Templates',
+    default: undefined,
   },
 })
 
 // Get templates from cached data (no API calls)
-const { data: templates } = await useAsyncData(
-  `templates-${props.slug || 'default'}`,
-  async () => {
-    try {
-      return await getRandomTemplates(3, props.slug)
-    } catch (err) {
-      console.error(err)
-      return []
-    }
+const { data: templates } = await useAsyncData(`templates-${props.slug || 'default'}`, async () => {
+  try {
+    return await getRandomTemplates(3, props.slug)
+  } catch (err) {
+    console.error(err)
+    return []
   }
-)
+})
 </script>
 
 <style>

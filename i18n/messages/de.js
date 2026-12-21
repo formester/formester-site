@@ -64,6 +64,21 @@ export default {
       security: 'Sicherheit',
       contact: 'Kontakt',
       help: 'Hilfe-Center',
+      features: 'Funktionen',
+      featuresOverview: 'Alle Funktionen',
+      conditionalLogic: 'Bedingte Logik',
+      fileUpload: 'Datei-Upload',
+      payments: 'Zahlungsformulare',
+      embedForms: 'Formulare einbinden',
+      offlineForms: 'Offline-Formulare',
+      autoresponder: 'Bestätigungsmails',
+      eSignature: 'Elektronische Unterschrift',
+      qrCodes: 'QR-Code-Generator',
+      formLimiter: 'Antworten begrenzen',
+      inspection: 'Prüfprotokoll-App',
+      grading: 'KI-Korrektur',
+      tallyAlternative: 'Tally Alternative',
+      formstackAlternative: 'Formstack Alternative',
     },
   },
 
@@ -101,6 +116,7 @@ export default {
 
   testimonials: {
     badge: 'Kundenstimmen',
+    subheading: 'Erfahren Sie, was unsere Kunden über ihre Erfahrungen mit uns sagen',
     readMore: 'Mehr lesen',
     readLess: 'Weniger anzeigen',
     previous: 'Vorherige Kundenstimme',
@@ -153,6 +169,9 @@ export default {
 
   templateSection: {
     categories: 'Vorlagenkategorien',
+    heading: 'Vorgefertigte Vorlagen',
+    subheading: 'Starten Sie schnell mit fertigen Formularvorlagen',
+    moreTemplates: 'Weitere Vorlagen',
   },
 
   templatePreview: {
@@ -590,5 +609,40 @@ export default {
     tickAlt: 'Häkchen',
     iconAlt: (label) => `Symbol für ${label}`,
     screenshotAlt: (label) => `Screenshot: ${label}`,
+  },
+
+  threeSteps: {
+    heading: 'So erstellen Sie ein Online-Formular mit Formester in 3 einfachen Schritten',
+    subheading:
+      'Sie müssen nicht mehr lernen, HTML-Formulare von Grund auf zu programmieren. Mit Formester konzentrieren Sie sich auf die Fragen, die Sie stellen möchten, und erstellen ganz einfach kostenlose Online-Formulare. Steigern Sie Ihre Antwortquote mit unserem benutzerfreundlichen Formular-Generator!',
+    step: (n) => `Schritt ${n}`,
+    step1Title: 'Eigenes Formular erstellen',
+    step1Description:
+      'Öffnen Sie den Online-Formular-Generator von Formester. Entscheiden Sie, ob Sie mit einer leeren Seite starten oder eine der fertigen Vorlagen verwenden. Kombinieren Sie Blöcke zu einer Umfrage, einem Quiz, einem Anmeldeformular, einem Online-Bestellformular oder jedem anderen individuellen Webformular. Fügen Sie Standardfelder wie Name, E-Mail, Telefon, Datum, Texteingabe oder Datei-Upload hinzu, indem Sie die Blöcke einfach in Ihr Formular ziehen. Erstellen Sie Multiple-Choice-Fragen, Dropdown-Listen, Bewertungen und Skalen, alles mit wenigen Klicks. Sobald Ihre Fragen stehen, öffnen Sie den Formular-Designer. Wählen Sie ein integriertes Design, das Ihnen gefällt. Passen Sie Farben, Schriften und Buttons an, bis das Formular Ihre Marke wirklich widerspiegelt. Das war es schon, Ihr Formular ist fertig.',
+    step1Alt: 'Formular einfach mit dem Formester-Formular-Generator erstellen',
+    step2Title: 'Veröffentlichen und teilen',
+    step2Description:
+      'Aktivieren Sie das Formular im Bereich „Veröffentlichen“, damit andere es ansehen und ausfüllen können. Jetzt können alle auf Ihr Online-Formular zugreifen: Fügen Sie den Link zur Formularseite zu einem Button auf Ihrer Website hinzu. Oder teilen Sie einen direkten Link zu Ihrem Formular in sozialen Netzwerken. Wenn Sie ein Formular für Ihre Website brauchen, nutzen Sie den Einbettungscode, den der Website-Formular-Generator von Formester automatisch erstellt. Kopieren Sie ihn einfach auf die gewünschte Seite, HTML-Kenntnisse sind nicht nötig. Egal für welche Art des Teilens Sie sich entscheiden, Sie müssen keine zusätzlichen Server-Integrationen einrichten. Alles wird über die Software von Formester verarbeitet.',
+    step2Alt: 'Formular teilen',
+    step3Title: 'Antworten sammeln und auswerten',
+    step3Description:
+      'Sie müssen nicht ständig Ihr Dashboard auf neue Antworten prüfen, denn bei neuen Einreichungen erhalten Sie E-Mail-Benachrichtigungen. Lehnen Sie sich zurück und lernen Sie Ihre Kunden einzeln kennen. Exportieren Sie die Ergebnisse als Excel-Dokumente oder Google Sheets, um sie in Ruhe auszuwerten. Oder sehen Sie sich wichtige Kennzahlen und Antwortdaten in übersichtlichen Grafiken in der Weboberfläche von Formester an. Mit diesen Daten planen Sie die nächsten Schritte für Ihr Projekt oder Ihr Unternehmen.',
+    step3Alt: 'Dritte Folie',
+  },
+
+  featureHero: {
+    headingStart: 'Entfalten Sie das',
+    headingHighlight: 'Potenzial',
+    headingEnd: 'Ihrer Formulare mit Formester',
+    subheading:
+      'Erleben Sie die perfekte Mischung aus Einfachheit und Vielseitigkeit und erstellen Sie mühelos ansprechende, effiziente Formulare.',
+    button: 'Formular kostenlos erstellen',
+    noCard: 'Keine Kreditkarte erforderlich',
+    unlimited: 'Unbegrenzte Formulare',
+    imageAlt: 'Hero-Bild der Funktionen',
+  },
+
+  featureContainer: {
+    viewMore: 'Mehr anzeigen',
   },
 }
