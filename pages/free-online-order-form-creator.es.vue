@@ -703,9 +703,7 @@
           <div class="fmstr-cmp-foof-cmp__container">
             <div class="fmstr-cmp-foof-cmp__header">
               <h2 class="fmstr-cmp-foof-cmp__h2">Formularios de pedido gratis: comparativa</h2>
-              <p class="fmstr-cmp-foof-cmp__sub">
-                Las cifras son las del plan gratuito real de cada proveedor, vigentes a junio de 2026.
-              </p>
+              <p class="fmstr-cmp-foof-cmp__sub">Las cifras son las del plan gratuito real de cada proveedor.</p>
             </div>
             <div class="fmstr-cmp-foof-cmp__scroll">
               <table class="fmstr-cmp-foof-cmp__table">
@@ -764,9 +762,6 @@
                 </tbody>
               </table>
             </div>
-            <p class="fmstr-cmp-foof-cmp__src">
-              Fuentes: páginas de precios de cada proveedor; cifras vigentes a junio de 2026.
-            </p>
           </div>
         </section>
       </div>

@@ -280,12 +280,12 @@ const howSteps = [
   {
     title: 'Ajoutez votre contrat PDF',
     description:
-      'Ouvrez le PDF Editor sur le formulaire. Importez le contrat que vous utilisez déjà, créez-en un de zéro, ou décrivez-le et laissez l’IA proposer une première mise en page. Le PDF Editor fait partie de l’offre Business.',
+      'Ouvrez l’éditeur PDF sur le formulaire. Importez le contrat que vous utilisez déjà, créez-en un de zéro, ou décrivez-le et laissez l’IA proposer une première mise en page. L’éditeur PDF fait partie de l’offre Business.',
     rawHtml: shot(
       'pdf-editor-start-options',
       1280,
       545,
-      'Le PDF Editor de Formester demande comment créer le PDF : Start from scratch, Upload PDF ou Create with AI',
+      'L’éditeur PDF de Formester demande comment créer le PDF : Partir de zéro, Importer un PDF ou Créer avec l’IA',
     ),
   },
   {
@@ -296,7 +296,7 @@ const howSteps = [
       'pdf-editor-place-fields',
       1280,
       980,
-      'Des champs de formulaire placés sur un contrat de prestation de services freelance importé dans le PDF Editor de Formester, avec une zone de signature sur la ligne de signature',
+      'Des champs de formulaire placés sur un contrat de prestation de services freelance importé dans l’éditeur PDF de Formester, avec une zone de signature sur la ligne de signature',
     ),
   },
   {
@@ -562,16 +562,16 @@ const aiCards = [
     linkText: 'Essayez-le ci-dessus',
   },
   {
-    tag: 'Create with AI · Business',
+    tag: 'Créer avec l’IA · Business',
     tagColor: 'blue',
     title: 'Décrivez le document, obtenez une première mise en page',
-    body: 'Dans le PDF Editor, l’IA met en page les titres, les blocs de texte et une zone de signature, déjà liés aux champs de votre formulaire. Ajoutez ou vérifiez vous-même le texte du contrat.',
+    body: 'Dans l’éditeur PDF, l’IA met en page les titres, les blocs de texte et une zone de signature, déjà liés aux champs de votre formulaire. Ajoutez ou vérifiez vous-même le texte du contrat.',
     mockHtml: mockBox(
       'Décrivez votre PDF',
       'Un contrat freelance d’une page avec notre logo, les coordonnées du client, les honoraires et une ligne de signature.',
     ),
     link: lp('/features/document-generation/'),
-    linkText: 'Découvrir le PDF Editor (en anglais)',
+    linkText: 'Découvrir l’éditeur PDF (en anglais)',
   },
 ]
 
@@ -603,8 +603,8 @@ const detailCards = [
     tag: 'Offre Business',
     tagColor: 'green',
     title: 'Des PDF signés numériquement',
-    body: 'Le paramètre Sign PDF ajoute un certificat numérique Formester à chaque contrat PDF, pour que les destinataires voient d’où vient le fichier.',
-    mockHtml: mockBox('Sign PDF', 'Activé'),
+    body: 'Le paramètre Signer le PDF ajoute un certificat numérique Formester à chaque contrat PDF, pour que les destinataires voient d’où vient le fichier.',
+    mockHtml: mockBox('Signer le PDF', 'Activé'),
   },
 ]
 
@@ -641,7 +641,7 @@ const faqList = [
   {
     id: 1,
     header: 'Comment faire un contrat en ligne ?',
-    body: 'Créez un formulaire qui demande les informations du contrat et une signature, ou générez-le avec l’IA. Ouvrez ensuite le PDF Editor sur ce formulaire et importez votre contrat PDF, partez d’un modèle ou créez-en un de zéro. Placez chaque réponse sur la page et partagez le lien du formulaire. Chaque fois qu’un client le remplit et le signe, Formester crée le contrat PDF rempli.',
+    body: 'Créez un formulaire qui demande les informations du contrat et une signature, ou générez-le avec l’IA. Ouvrez ensuite l’éditeur PDF sur ce formulaire et importez votre contrat PDF, partez d’un modèle ou créez-en un de zéro. Placez chaque réponse sur la page et partagez le lien du formulaire. Chaque fois qu’un client le remplit et le signe, Formester crée le contrat PDF rempli.',
   },
   {
     id: 2,
@@ -671,12 +671,12 @@ const faqList = [
   {
     id: 7,
     header: 'Puis-je utiliser mon propre contrat ?',
-    body: 'Oui. Choisissez « Upload PDF » dans le PDF Editor et votre contrat devient la base du modèle. Faites ensuite glisser chaque champ du formulaire sur la ligne où sa réponse doit apparaître, y compris la signature.',
+    body: 'Oui. Choisissez « Importer un PDF » dans l’éditeur PDF et votre contrat devient la base du modèle. Faites ensuite glisser chaque champ du formulaire sur la ligne où sa réponse doit apparaître, y compris la signature.',
   },
   {
     id: 8,
     header: 'L’IA peut-elle rédiger un contrat pour moi ?',
-    body: 'L’IA crée le formulaire de contrat pour vous, et dans le PDF Editor, « Create with AI » met en page une première version du document autour des champs de votre formulaire. Elle ne donne pas de conseils juridiques : rédigez ou relisez vous-même le texte du contrat et faites vérifier tout document important par un avocat.',
+    body: 'L’IA crée le formulaire de contrat pour vous, et dans l’éditeur PDF, « Créer avec l’IA » met en page une première version du document autour des champs de votre formulaire. Elle ne donne pas de conseils juridiques : rédigez ou relisez vous-même le texte du contrat et faites vérifier tout document important par un avocat.',
   },
   {
     id: 9,

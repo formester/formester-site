@@ -45,8 +45,7 @@
         </table>
         <p class="fsa-pricing__note">
           Moving from Formstack Suite to Formester Business saves $2,460 a year at list price ($3,000 vs $540, billed
-          yearly). Formstack prices are from formstack.com/pricing as of 15 October 2026. Formester prices are from
-          <NuxtLink to="/pricing/">Formester pricing</NuxtLink>.
+          yearly). See <NuxtLink to="/pricing/">Formester pricing</NuxtLink> for current plans.
         </p>
       </div>
     </section>
@@ -73,7 +72,7 @@
 
     <ComparisonTable
       eyebrow="Formstack Documents vs Formester"
-      description="What it takes to fill a PDF from every form submission on each platform. Formstack figures from its pricing page as of 15 October 2026."
+      description="What it takes to fill a PDF from every form submission on each platform."
       colUs="Formester"
       colThem="Formstack Documents"
       background="var(--gray-25, #fcfcfd)"
@@ -177,7 +176,7 @@ const heroTitle = [
   { text: ' in one plan', highlight: false, color: '#475467', bold: false },
 ]
 const heroDescription =
-  'Formstack has no free plan. Its Forms plan starts at $83/mo for one user, and documents plus approvals need Suite at $250/mo (Formstack pricing as of October 2026). Formester is free for unlimited forms and responses, and Business ($45/mo, 25 team members) adds auto-filled PDFs.'
+  'Formstack has no free plan. Its Forms plan starts at $83/mo for one user, and documents plus approvals need Suite at $250/mo. Formester is free for unlimited forms and responses, and Business ($45/mo, 25 team members) adds auto-filled PDFs.'
 const heroButtons = [
   { link: SIGN_UP_URL, text: 'Start free', type: 'Primary', showArrow: true },
   { link: '#switch', text: 'Import your Formstack forms', type: 'Secondary', showArrow: false },
@@ -346,7 +345,7 @@ const featureCards = [
     tag: 'Free plan',
     tagColor: 'violet',
     title: 'Payments',
-    body: 'Take payments with Stripe or PayPal inside the form.',
+    body: 'Take payments with Stripe, PayPal, or Authorize.Net inside the form.',
     link: '/features/online-payments/',
     linkText: 'Online payments',
   },
@@ -491,7 +490,7 @@ const faqList = [
   {
     id: 1,
     header: 'Does Formstack cost money? Is there a free plan?',
-    body: 'Yes, Formstack is paid and has no free plan. It offers a 14-day free trial of Formstack Forms. Forms costs $83 a month billed yearly ($99 monthly), and Suite costs $250 a month billed yearly ($299 monthly), according to formstack.com/pricing as of 15 October 2026.',
+    body: 'Yes, Formstack is paid and has no free plan. It offers a 14-day free trial of Formstack Forms. Forms costs $83 a month billed yearly ($99 monthly), and Suite costs $250 a month billed yearly ($299 monthly).',
   },
   {
     id: 2,
@@ -501,12 +500,12 @@ const faqList = [
   {
     id: 3,
     header: 'What is the best Formstack alternative?',
-    body: 'It depends on what you use Formstack for. If you need forms, approvals and auto-filled PDF documents in one plan, Formester covers all three, and its Business plan costs $45 a month billed yearly against $250 for Formstack Suite, as of October 2026.',
+    body: 'It depends on what you use Formstack for. If you need forms, approvals and auto-filled PDF documents in one plan, Formester covers all three, and its Business plan costs $45 a month billed yearly against $250 for Formstack Suite.',
   },
   {
     id: 4,
     header: 'Is there a free Formstack alternative?',
-    body: 'Yes. Formester’s Free plan has unlimited forms and responses, payments with Stripe or PayPal, a signature field, the AI form builder and 100 workflow runs a month. PDF documents are on the Business plan.',
+    body: 'Yes. Formester’s Free plan has unlimited forms and responses, payments with Stripe, PayPal, or Authorize.Net, a signature field, the AI form builder and 100 workflow runs a month. PDF documents are on the Business plan.',
   },
   {
     id: 5,

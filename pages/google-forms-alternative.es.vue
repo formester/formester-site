@@ -52,7 +52,7 @@
         <SectionHeader
           eyebrow="Frente a frente"
           :title="compareTitle"
-          description="Revisado en diciembre de 2026. Los precios de Formester son por mes, con facturación anual. Todos los precios están en dólares estadounidenses (USD)."
+          description="Los precios de Formester son por mes, con facturación anual. Todos los precios están en dólares estadounidenses (USD)."
         />
         <table class="gfa-table">
           <thead>
@@ -94,8 +94,8 @@
           <li class="gfa-step">
             <h3 class="gfa-step__title">Abre el importador</h3>
             <p>
-              En tu panel de Formester, haz clic en <strong>Create new</strong>, luego en <strong>Import Form</strong> y
-              elige <strong>Google Forms</strong>. ¿Ya tienes una cuenta?
+              En tu panel de Formester, haz clic en <strong>Crear nuevo</strong>, luego en
+              <strong>Importar formulario</strong> y elige <strong>Google Forms</strong>. ¿Ya tienes una cuenta?
               <a :href="importUrl">Ve directo al importador</a>.
             </p>
           </li>
@@ -573,7 +573,7 @@ const faqList = [
   {
     id: 3,
     header: '¿Puedo importar mis Google Forms a Formester?',
-    body: 'Sí, en todos los planes. Haz clic en Create new, luego en Import Form, elige Google Forms, conecta tu cuenta de Google y selecciona los formularios en el selector de archivos de Google. Formester reconstruye las preguntas, las secciones, los saltos entre secciones, las imágenes, los videos de YouTube y la puntuación de quizzes para las preguntas de opción. Los saltos entre secciones son lógica condicional, así que empiezan a funcionar cuando estás en el plan Personal. Tus respuestas existentes se quedan en Google Forms y en Google Sheets.',
+    body: 'Sí, en todos los planes. Haz clic en Crear nuevo, luego en Importar formulario, elige Google Forms, conecta tu cuenta de Google y selecciona los formularios en el selector de archivos de Google. Formester reconstruye las preguntas, las secciones, los saltos entre secciones, las imágenes, los videos de YouTube y la puntuación de quizzes para las preguntas de opción. Los saltos entre secciones son lógica condicional, así que empiezan a funcionar cuando estás en el plan Personal. Tus respuestas existentes se quedan en Google Forms y en Google Sheets.',
   },
   {
     id: 4,

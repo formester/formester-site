@@ -907,7 +907,7 @@
                       <td>Payment at booking</td>
                       <td><span class="fmstr-cmp-apt-vs__partial">Higher tiers only</span></td>
                       <td><span class="fmstr-cmp-apt-vs__no">Not native</span></td>
-                      <td><span class="fmstr-cmp-apt-vs__yes">Native Stripe + PayPal</span></td>
+                      <td><span class="fmstr-cmp-apt-vs__yes">Native Stripe, PayPal, Authorize.Net</span></td>
                     </tr>
                     <tr>
                       <td>Custom branding (fonts, CSS, domain)</td>

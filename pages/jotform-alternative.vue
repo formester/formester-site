@@ -13,8 +13,9 @@
               </h1>
 
               <p class="fmstr-cmp-jot-hero__sub">
-                Formester ships AI form generation, offline PWAs, and payments on the free plan. Jotform reserves each
-                for paid tiers or its Gold plan at $99 a month.
+                Formester ships AI form generation, offline PWAs, and payments on the free plan, with unlimited forms
+                and responses. Jotform's free plan stops at 5 forms and 100 responses a month, and its Gold plan is $99
+                a month.
               </p>
 
               <div class="fmstr-cmp-jot-hero__cta-row">
@@ -55,7 +56,10 @@
 
     <section class="page-component-item">
       <div class="raw-html-content">
-        <section class="fmstr-cmp-jot-trust" :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Jotform alternative`">
+        <section
+          class="fmstr-cmp-jot-trust"
+          :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Jotform alternative`"
+        >
           <div class="fmstr-cmp-jot-trust__inner">
             <span class="fmstr-cmp-jot-trust__line">Trusted by {{ TEAM_COUNT }} teams</span>
 
@@ -162,8 +166,7 @@
                   Formester vs Jotform, in five attributes.
                 </h2>
                 <p class="fmstr-cmp-jot-glance__sub">
-                  The deciders before you scroll the rest of this Jotform alternative comparison. Verified against
-                  Jotform's pricing page, May 2026.
+                  The deciders before you scroll the rest of this Jotform alternative comparison.
                 </p>
               </header>
 
@@ -221,11 +224,6 @@
                   </tbody>
                 </table>
               </div>
-
-              <p class="fmstr-cmp-jot-glance__note">
-                Pricing and feature data verified May 2026. Always re-check live pricing pages before signing a
-                contract.
-              </p>
             </div>
           </section>
         </div>
@@ -242,10 +240,7 @@
                 <h2 id="fmstr-cmp-jot-why-leave-heading" class="fmstr-cmp-jot-why-leave__heading">
                   Why teams leave Jotform.
                 </h2>
-                <p class="fmstr-cmp-jot-why-leave__sub">
-                  Four reasons teams switching to Formester have given us. Sourced from G2, Capterra, Reddit reviews and
-                  vendor pricing pages, not made up.
-                </p>
+                <p class="fmstr-cmp-jot-why-leave__sub">Four reasons teams switching to Formester have given us.</p>
               </header>
 
               <div class="fmstr-cmp-jot-why-leave__grid">
@@ -297,10 +292,7 @@
                 <h2 id="fmstr-cmp-jot-free-heading" class="fmstr-cmp-jot-free__heading">
                   Free plan: Formester vs Jotform, side by side.
                 </h2>
-                <p class="fmstr-cmp-jot-free__sub">
-                  What each free plan actually lets you do, line by line. Verified against the live pricing pages, May
-                  2026.
-                </p>
+                <p class="fmstr-cmp-jot-free__sub">What each free plan actually lets you do, line by line.</p>
               </header>
 
               <div class="fmstr-cmp-jot-free__table-wrap">
@@ -340,7 +332,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-free__attr">Native payment collection</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Yes (Stripe, PayPal)</td>
+                      <td class="fmstr-cmp-jot-free__cell--formester">Yes (Stripe, PayPal, Authorize.Net)</td>
                       <td>No (paid only)</td>
                     </tr>
                     <tr>
@@ -387,9 +379,7 @@
                 <h2 id="fmstr-cmp-jot-pricing-heading" class="fmstr-cmp-jot-pricing__heading">
                   Jotform vs Formester pricing, plan by plan.
                 </h2>
-                <p class="fmstr-cmp-jot-pricing__sub">
-                  Annual billing displayed where applicable. Re-verified against Jotform's live pricing page, May 2026.
-                </p>
+                <p class="fmstr-cmp-jot-pricing__sub">Annual billing displayed where applicable.</p>
               </header>
 
               <div class="fmstr-cmp-jot-pricing__table-wrap">
@@ -425,7 +415,9 @@
                         Business · $45/mo annual, unlimited responses, 25 seats, REST API + MCP
                       </td>
                       <td>Silver · $39/mo annual, 2,500 responses</td>
-                      <td class="fmstr-cmp-jot-pricing__note">Formester gets 6x responses for ~$6/mo more</td>
+                      <td class="fmstr-cmp-jot-pricing__note">
+                        Formester has no response cap; Silver stops at 2,500 a month
+                      </td>
                     </tr>
                     <tr>
                       <td><span class="fmstr-cmp-jot-pricing__tier">Top tier</span></td>
@@ -454,7 +446,7 @@
                 </h2>
                 <p class="fmstr-cmp-jot-paid__sub">
                   What unlocks on each tool's paid plans, grouped by what teams searching for an alternative actually
-                  upgrade for. Verified against live pricing pages, May 2026.
+                  upgrade for.
                 </p>
               </header>
 
@@ -589,11 +581,6 @@
                   </tbody>
                 </table>
               </div>
-
-              <p class="fmstr-cmp-jot-paid__note">
-                Pricing and feature data verified May 2026 against the live pricing pages. Re-verify before a contract
-                decision.
-              </p>
             </div>
           </section>
         </div>
@@ -707,7 +694,8 @@
                   <p class="fmstr-cmp-jot-lio__body">
                     Native HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4, and GTM.
                     Webhooks fire on every plan. REST API v2 on Business plus an MCP server that plugs into Claude or
-                    ChatGPT. Jotform has 100+ integrations, Jotform Sign, and its own remote MCP server too — the difference is scope, not existence.
+                    ChatGPT. Jotform has 100+ integrations, Jotform Sign, and its own remote MCP server too — the
+                    difference is scope, not existence.
                   </p>
                   <div class="fmstr-cmp-jot-lio__compare">
                     <div class="fmstr-cmp-jot-lio__row">
@@ -837,8 +825,8 @@
                   Your form data, ready for the AI you already use.
                 </h2>
                 <p class="fmstr-cmp-jot-api-mcp__intro">
-                  Every Formester form ships with a REST API and an MCP server. Submissions don't stop at a CSV. The
-                  Jotform alternative built for teams running AI agents on top of their data.
+                  Every Formester plan includes an MCP server, and the Business plan adds REST API access. Submissions
+                  don't stop at a CSV. The Jotform alternative built for teams running AI agents on top of their data.
                 </p>
               </header>
 
@@ -978,8 +966,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-jot-why-pick__title">Native payments included on the free plan</h3>
                   <p class="fmstr-cmp-jot-why-pick__body">
-                    Stripe and PayPal integration on day one. No add-on, no upgrade. Most teams switching from Jotform
-                    cite this as the deciding feature.
+                    Stripe, PayPal, and Authorize.Net integration on day one. No add-on, no upgrade. Most teams
+                    switching from Jotform cite this as the deciding feature.
                   </p>
                 </article>
                 <article class="fmstr-cmp-jot-why-pick__card">
@@ -1208,8 +1196,8 @@
                       there's likely a starting point.
                     </li>
                     <li>
-                      <strong>40+ payment gateways</strong> covers global teams who need providers Formester does not:
-                      Authorize.Net, Mollie, Square in some regions, and more.
+                      <strong>40+ payment gateways</strong> covers global teams who need more providers than Formester's
+                      Stripe, PayPal, and Authorize.Net: Mollie, Square in some regions, and more.
                     </li>
                     <li>
                       Honest tradeoff: that breadth is real. We're a fit when AI generation, MCP for developers, or
@@ -1225,8 +1213,9 @@
                     <li>
                       Jotform offers <strong>SOC 2 Type II compliance on Enterprise</strong> and
                       <strong>HIPAA-eligible plans on Gold ($99/mo annual) and Enterprise, with BAAs</strong>. Formester
-                      is GDPR / UK GDPR / CCPA compliant and <a href="https://formester.com/hipaa-compliant-form-builder/">signs a BAA for HIPAA</a> on Enterprise only, but is not SOC 2
-                      / ISO 27001 yet.
+                      is GDPR / UK GDPR / CCPA compliant and
+                      <a href="https://formester.com/hipaa-compliant-form-builder/">signs a BAA for HIPAA</a> on
+                      Enterprise only, but is not SOC 2 / ISO 27001 yet.
                     </li>
                     <li>
                       <strong>Jotform Sign</strong> is a mature e-signature workflow that includes audit trails,
@@ -1273,6 +1262,30 @@
                   <h3 class="fmstr-cmp-jot-other-alts__name">Zoho Forms alternative</h3>
                   <p class="fmstr-cmp-jot-other-alts__bestfor">
                     Best for Zoho CRM users who want HIPAA, SOC 2, and ISO 27001 on the same product.
+                  </p>
+                  <span class="fmstr-cmp-jot-other-alts__link">Compare →</span>
+                </a>
+                <a class="fmstr-cmp-jot-other-alts__tile" href="https://formester.com/typeform-alternative/">
+                  <h3 class="fmstr-cmp-jot-other-alts__name">Typeform alternative</h3>
+                  <p class="fmstr-cmp-jot-other-alts__bestfor">
+                    Best for teams that want Typeform-style forms without its 100 responses/mo Basic cap ($28/mo billed
+                    yearly).
+                  </p>
+                  <span class="fmstr-cmp-jot-other-alts__link">Compare →</span>
+                </a>
+                <a class="fmstr-cmp-jot-other-alts__tile" href="https://formester.com/surveymonkey-alternative/">
+                  <h3 class="fmstr-cmp-jot-other-alts__name">SurveyMonkey alternative</h3>
+                  <p class="fmstr-cmp-jot-other-alts__bestfor">
+                    Best for teams that need survey-style forms and want to compare SurveyMonkey Advantage ($39/mo) with
+                    Formester Personal ($12/mo).
+                  </p>
+                  <span class="fmstr-cmp-jot-other-alts__link">Compare →</span>
+                </a>
+                <a class="fmstr-cmp-jot-other-alts__tile" href="https://formester.com/tally-forms-alternative/">
+                  <h3 class="fmstr-cmp-jot-other-alts__name">Tally alternative</h3>
+                  <p class="fmstr-cmp-jot-other-alts__bestfor">
+                    Best for teams that like Tally's unlimited free plan but want AI form creation and respondent emails
+                    on Free.
                   </p>
                   <span class="fmstr-cmp-jot-other-alts__link">Compare →</span>
                 </a>
@@ -1549,21 +1562,20 @@
                       Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
                       AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC 2 or ISO
                       27001 certified yet, and we say so on the security page rather than implying otherwise. If your
-                      buying review requires those today, we'll tell you up front. For HIPAA workloads, we sign a BAA
-                      on the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                      buying review requires those today, we'll tell you up front. For HIPAA workloads, we sign a BAA on
+                      the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
 
                 <aside class="fmstr-cmp-jot-privacy__card">
-                  <span class="fmstr-cmp-jot-privacy__pill">DPA §4.4 · January 2026</span>
+                  <span class="fmstr-cmp-jot-privacy__pill">DPA §4.4</span>
                   <blockquote class="fmstr-cmp-jot-privacy__quote">
                     "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or
                     training of artificial intelligence or machine learning models, except as strictly necessary to
                     provide the Services."
                   </blockquote>
                   <hr class="fmstr-cmp-jot-privacy__divider" />
-                  <p class="fmstr-cmp-jot-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
                   <div class="fmstr-cmp-jot-privacy__links">
                     <a href="https://formester.com/dpa/">Read the DPA →</a>
                     <a href="https://formester.com/security/">Security overview →</a>
@@ -1941,7 +1953,7 @@ const c20_faqList = [
   {
     id: 3417,
     header: 'Does Formester collect payments like Jotform?',
-    body: 'Yes. Formester ships native Stripe and PayPal on every plan including Free. There is no per-transaction commission. Jotform charges a 3% commission on Bronze and Silver plans; the commission is removed only on Gold ($99 per month) and above',
+    body: 'Yes. Formester ships native Stripe, PayPal, and Authorize.Net on every plan including Free. There is no per-transaction commission. Jotform charges a 3% commission on Bronze and Silver plans; the commission is removed only on Gold ($99 per month) and above',
     body_markdown: '',
     list: [],
   },
@@ -2024,7 +2036,7 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and 1,000 responses for $12 per month, billed annually. 0% fees on payments. No long contracts.',
+        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and unlimited responses on the Free plan, with paid plans from $12 per month billed annually. 0% fees on payments. No long contracts.',
     },
     {
       hid: 'og:site_name',
@@ -2050,7 +2062,7 @@ useHead({
       hid: 'og:description',
       property: 'og:description',
       content:
-        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and 1,000 responses for $12 per month, billed annually. 0% fees on payments. No long contracts.',
+        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and unlimited responses on the Free plan, with paid plans from $12 per month billed annually. 0% fees on payments. No long contracts.',
     },
     {
       hid: 'og:image',
@@ -2080,7 +2092,7 @@ useHead({
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and 1,000 responses for $12 per month, billed annually. 0% fees on payments. No long contracts.',
+        'A free Jotform alternative with free AI form generation, custom domains, conditional logic, and unlimited responses on the Free plan, with paid plans from $12 per month billed annually. 0% fees on payments. No long contracts.',
     },
     {
       hid: 'twitter:image',
@@ -2213,56 +2225,11 @@ useJsonld([
       {
         '@id': 'https://formester.com/jotform-alternative/#faq',
         '@type': 'FAQPage',
-        mainEntity: [
-          {
-            name: 'How secure is Formester compared to Jotform?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Formester encrypts data in transit (TLS) and at rest, applies AES-256 to payment data via Stripe, and runs annual third-party penetration tests. The DPA is GDPR, UK GDPR, and CCPA compliant. Customer data is never used for advertising, analytics, or AI training. Jotform additionally holds SOC 2 Type II at the Enterprise tier and HIPAA on Gold and Enterprise; Formester does not currently hold SOC 2, but it signs a BAA for HIPAA workloads on the Enterprise plan.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What kind of support does Formester offer?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Email and chat support on every plan including Free. Most replies land in under 10 minutes during business hours. Business and Enterprise add custom form-building help; Enterprise adds priority response and a named account manager.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Is there something better than Jotform?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'It depends on what you build. Formester wins on price, AI form generation, custom domains, and offline-capable PWA forms. Fillout wins for teams that want unlimited seats across every paid plan. Tally wins for unlimited free use with a Notion-style editor. For healthcare, Formester is HIPAA compliant with a signed BAA on Enterprise, and Jotform offers HIPAA on Gold and Enterprise. Jotform itself is hard to beat if you need 20,000+ templates as a starting point.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Is SurveyMonkey or Jotform better?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: "SurveyMonkey is built for surveys: long, statistically structured questionnaires with branching and analysis. Jotform is built for transactional forms: lead capture, payments, registrations, e-signatures. If your job is research, pick SurveyMonkey. If your job is collecting structured data and money, pick Jotform or a Jotform alternative like Formester. We've written a longer breakdown of Jotform vs SurveyMonkey at https://formester.com/blog/jotform-vs-surveymonkey-forms-surveys-or-both/.",
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What are the disadvantages of Jotform?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Three keep coming up in user reviews. First, the free plan caps at 100 submissions across 5 forms and disables the form when you exceed it. Second, paid plans jump from $0 to $39 per month with a 3% payment commission until Gold ($99 per month). Third, custom domains and Single Sign-On are gated behind Enterprise pricing. Teams that hit any of those walls often switch to a Jotform alternative within their first 90 days.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Can I import my existing Jotform forms into Formester?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: "Yes. Formester's AI form generator accepts a PDF export of any existing form, including Jotform, or a paste-list of the field labels. Upload the PDF or paste the field list and Formester rebuilds the form with the right field types, validation, and conditional logic. Most teams migrate three to five forms in under 20 minutes.",
-              '@type': 'Answer',
-            },
-          },
-        ],
+        mainEntity: c20_faqList.map((faq) => ({
+          name: faq.header.trim(),
+          '@type': 'Question',
+          acceptedAnswer: { text: faq.body.trim(), '@type': 'Answer' },
+        })),
       },
     ],
     '@context': 'https://schema.org',

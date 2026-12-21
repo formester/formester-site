@@ -443,8 +443,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Pequenos empresários</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para captação de leads, inscrição em eventos e feedback de clientes. Crie um formulário para
-                  cada campanha no tempo que leva para escrever o briefing.
+                  Coloque um formulário de contato no seu site em dois minutos. Receba as mensagens por e-mail, envie
+                  uma confirmação automática e mantenha o spam fora sem configuração extra.
                 </p>
               </article>
 
@@ -468,7 +468,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Agências</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para candidaturas a vagas, pesquisas de onboarding e formulários de feedback 360&deg;.
+                  Crie um formulário de contato para o site de cada cliente e incorpore em WordPress, Webflow ou Framer.
+                  Encaminhe as mensagens de cada cliente para a própria caixa de entrada, o Google Sheets ou o CRM.
                 </p>
               </article>
 
@@ -491,11 +492,9 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Freelancers</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para quizzes, trabalhos e pesquisas de feedback dos alunos. Gere avaliações alinhadas ao seu
-                  currículo em segundos com nosso criador de quizzes com IA.
+                  Adicione um formulário de contato ao seu portfólio de graça, com formulários e respostas ilimitados.
+                  Receba um sinal pelo mesmo formulário com um campo do Stripe, PayPal ou Razorpay.
                 </p>
-                <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/ai-quiz-maker/')">Gere quizzes em segundos &rarr;</a>
               </article>
 
               <article class="fmstr-cmp-cfg-who-uses__card">
@@ -518,8 +517,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Equipes de suporte</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para levantamento de necessidades de treinamento, diagnóstico de lacunas de habilidades e
-                  feedback pós-sessão. Transforme um programa de curso em uma pré-avaliação com um só prompt.
+                  Dê aos clientes um único lugar para falar com você. Envie cada mensagem para o Slack ou o seu CRM, e a
+                  resposta automática confirma o recebimento na hora do envio.
                 </p>
               </article>
 
@@ -544,12 +543,12 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Equipes de marketing</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para entrevistas com clientes, feedback de produto e pesquisas de cancelamento. Veja como outros
-                  fundadores usam IA para analisar o feedback dos clientes mais rápido.
+                  Capture leads de páginas de destino e envie para o seu CRM ou o Google Sheets. Exporte as respostas em
+                  CSV, XLSX ou PDF para relatórios.
                 </p>
                 <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/ai-survey-generator/')"
-                  >Analise o feedback dos clientes &rarr;</a
+                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/features/workflows/')"
+                  >Automatize o acompanhamento de leads (em inglês) &rarr;</a
                 >
               </article>
 
@@ -572,13 +571,9 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Pesquisadores</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para instrumentos de pesquisa, termos de consentimento e triagem de participantes. Combine com
-                  nosso gerador de pesquisas com IA para elaborar perguntas em nível de pesquisa acadêmica.
+                  Deixe participantes e colaboradores falarem com o seu laboratório ou equipe de estudo em um só
+                  formulário. Exporte cada mensagem em CSV ou XLSX, ou sincronize com o Google Sheets em tempo real.
                 </p>
-                <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/ai-survey-generator/')"
-                  >Gere pesquisas com IA em segundos &rarr;</a
-                >
               </article>
 
               <article class="fmstr-cmp-cfg-who-uses__card">
@@ -601,7 +596,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Organizadores de eventos</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para inscrição em eventos, envio de propostas de palestrantes e feedback pós-evento.
+                  Reúna perguntas de participantes, propostas de palestrantes e pedidos de patrocinadores em um só
+                  formulário. A resposta automática confirma cada mensagem e você encaminha para a pessoa certa.
                 </p>
               </article>
 
@@ -624,8 +620,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Organizações sem fins lucrativos</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para inscrição de voluntários, cadastro de doadores e pedidos de financiamento. Gere formulários
-                  prontos para conformidade a partir de um PDF de requisitos do financiador em segundos.
+                  Permita que voluntários, doadores e parceiros entrem em contato sem custo. O plano gratuito tem
+                  formulários e respostas ilimitados, então um orçamento pequeno nunca limita o seu alcance.
                 </p>
               </article>
             </div>
@@ -645,8 +641,9 @@
               </h2>
               <p class="fmstr-cmp-cfg-api-mcp__intro">
                 Todo formulário do Formester vem com uma API REST e um servidor MCP, então os envios não ficam parados
-                em um CSV. Leve os leads para o seu agente. Envie candidaturas para o seu copiloto de recrutamento.
-                Nenhum outro desta lista oferece MCP.
+                em um CSV. Leve os leads para o seu agente. Envie candidaturas para o seu copiloto de recrutamento. O
+                servidor MCP permite que qualquer modelo de IA compatível com MCP trabalhe com os dados do seu
+                formulário.
               </p>
             </header>
 
@@ -792,7 +789,7 @@
             </h2>
 
             <div class="fmstr-cmp-cfg-more-tools__grid">
-              <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-quiz-maker/')">
+              <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-form-generator/')">
                 <span class="fmstr-cmp-cfg-more-tools__icon" aria-hidden="true">
                   <svg
                     width="20"
@@ -813,7 +810,9 @@
                   </svg>
                 </span>
                 <h3 class="fmstr-cmp-cfg-more-tools__title">Gerador de formulários com IA</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">Gere avaliações com gabarito em segundos.</p>
+                <p class="fmstr-cmp-cfg-more-tools__desc">
+                  Descreva um formulário, cole uma URL ou envie um PDF e receba um formulário editável.
+                </p>
               </a>
 
               <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-survey-generator/')">
@@ -834,9 +833,9 @@
                     <rect x="15.5" y="13" width="3.5" height="7" rx="0.5" />
                   </svg>
                 </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">Criador de quizzes com IA</h3>
+                <h3 class="fmstr-cmp-cfg-more-tools__title">Gerador de pesquisas com IA</h3>
                 <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Instrumentos de pesquisa de nível acadêmico a partir de um briefing.
+                  Redija perguntas, escalas e ramificações de pesquisa a partir de um prompt.
                 </p>
               </a>
 
@@ -858,9 +857,9 @@
                     <path d="M12 3a13.5 13.5 0 0 0 0 18" />
                   </svg>
                 </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">Gerador de pesquisas com IA (em inglês)</h3>
+                <h3 class="fmstr-cmp-cfg-more-tools__title">Formulários multilíngues (em inglês)</h3>
                 <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Traduza qualquer formulário automaticamente para mais de 50 idiomas.
+                  Traduza um formulário com IA e deixe quem responde escolher o idioma.
                 </p>
               </a>
 
@@ -1110,7 +1109,7 @@ useJsonld([
             name: 'Posso incorporar o formulário no WordPress, no Webflow ou no Framer?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Sim, nos três. Copie o código de incorporação no menu de publicação e cole em um bloco de HTML personalizado (WordPress), em um elemento Embed (Webflow) ou em um elemento Embed (Framer).',
+              text: 'Sim, nos três. Copie o código de incorporação no menu de publicação e cole em um bloco de HTML personalizado (WordPress), em um elemento Embed (Webflow) ou em um elemento Embed (Framer). O formulário carrega na própria página e continua responsivo.',
               '@type': 'Answer',
             },
           },
@@ -1126,7 +1125,7 @@ useJsonld([
             name: 'Dá para barrar spam sem usar reCAPTCHA?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Sim. Campo honeypot, limite de taxa, lista de bloqueio de palavras-chave e bloqueio por país vêm ativados por padrão e não exigem configuração.',
+              text: 'Sim. Campo honeypot, limite de taxa, lista de bloqueio de palavras-chave e bloqueio por país vêm ativados por padrão e não exigem configuração. O reCAPTCHA v3 é um complemento opcional para formulários com volume muito alto.',
               '@type': 'Answer',
             },
           },
@@ -1134,7 +1133,39 @@ useJsonld([
             name: 'O formulário pode responder automaticamente a quem enviou?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Sim. Ative o e-mail de resposta automática na aba de notificações.',
+              text: 'Sim. Ative o e-mail de resposta automática na aba de notificações. Quem enviou recebe na hora um e-mail de confirmação personalizável, e você pode anexar um PDF com as respostas.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'O formulário funciona no celular?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Sim. Todo formulário é responsivo por padrão. Os campos se empilham, os botões se ajustam e o layout continua legível a partir de 360 px.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Posso receber pagamentos pelo mesmo formulário?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Sim. Adicione um campo do Stripe, do PayPal ou do Razorpay para pagamentos únicos ou recorrentes. A cobrança de pagamentos está disponível no plano gratuito.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Posso exportar as respostas para CSV?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Sim. Exporte as respostas de qualquer formulário para CSV, XLSX ou PDF pelo painel, ou conecte o Google Sheets para sincronizar em tempo real.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Meus dados estão seguros?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Todo envio é criptografado em trânsito (TLS 1.3) e em repouso (AES-256). O Formester está em conformidade com o GDPR, o UK GDPR e a CCPA. Para cargas de trabalho sujeitas à HIPAA, assinamos um BAA no plano Enterprise.',
               '@type': 'Answer',
             },
           },

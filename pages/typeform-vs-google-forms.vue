@@ -45,8 +45,6 @@
               <span>Free forever</span>
               <span class="fmstr-cmp-tvg-hero__meta-dot" aria-hidden="true"></span>
               <span>No credit card</span>
-              <span class="fmstr-cmp-tvg-hero__meta-dot" aria-hidden="true"></span>
-              <span>Last updated: 15 July 2026</span>
             </div>
           </div>
         </section>
@@ -744,9 +742,6 @@
                 </tbody>
               </table>
             </div>
-            <p class="fmstr-cmp-tvg-glance__note">
-              Prices and feature availability verified against each vendor's live pricing page.
-            </p>
           </div>
         </section>
       </div>
@@ -761,10 +756,7 @@
               <h2 id="fmstr-cmp-tvg-why-leave-heading" class="fmstr-cmp-tvg-why-leave__heading">
                 Why teams leave Google Forms
               </h2>
-              <p class="fmstr-cmp-tvg-why-leave__sub">
-                Four reasons teams switching to Formester have given us. Sourced from G2, Capterra, Reddit reviews and
-                vendor pricing pages, not made up.
-              </p>
+              <p class="fmstr-cmp-tvg-why-leave__sub">Four reasons teams switching to Formester have given us.</p>
             </header>
 
             <div class="fmstr-cmp-tvg-why-leave__grid">
@@ -797,7 +789,6 @@
                   user per month and climbs steeply once eDiscovery, advanced endpoint management, or Enterprise
                   features are needed.
                 </p>
-                <p class="fmstr-cmp-tvg-why-leave__source">Live Google Workspace pricing.</p>
               </article>
             </div>
           </div>
@@ -2754,8 +2745,8 @@
                 ></span>
                 <h3 class="fmstr-cmp-tvg-why-pick__title">Native payments included on the free plan</h3>
                 <p class="fmstr-cmp-tvg-why-pick__body">
-                  Stripe and PayPal integration on day one. No add-on, no upgrade. Most teams switching from Google
-                  Forms cite this as the deciding feature.
+                  Stripe, PayPal, and Authorize.Net integration on day one. No add-on, no upgrade. Most teams switching
+                  from Google Forms cite this as the deciding feature.
                 </p>
               </article>
               <article class="fmstr-cmp-tvg-why-pick__card">

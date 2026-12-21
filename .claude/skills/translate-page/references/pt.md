@@ -23,23 +23,23 @@ Finished pages: `pages/*.pt.vue`. Shared text: `i18n/messages/pt.js`.
 
 Use the same word for the same thing on every page:
 
-| English | Portuguese |
-| --- | --- |
+| English                     | Portuguese                         |
+| --------------------------- | ---------------------------------- |
 | form, survey, questionnaire | formulário, pesquisa, questionário |
-| test or exam, quiz | prova, quiz |
-| form submission | envio |
-| answers to a survey or quiz | respostas |
-| field types, question types | tipos de campo, tipos de pergunta |
-| conditional logic | lógica condicional |
-| file upload | upload de arquivos |
-| template, Use template | modelo, “Usar modelo” |
-| publish, share, embed | publicar, compartilhar, incorporar |
-| plan | plano |
-| workflow | fluxo de trabalho |
-| spreadsheet | planilha |
-| sign up free, Start free | “Comece grátis” |
-| log in | “Entrar” |
-| AI | IA |
+| test or exam, quiz          | prova, quiz                        |
+| form submission             | envio                              |
+| answers to a survey or quiz | respostas                          |
+| field types, question types | tipos de campo, tipos de pergunta  |
+| conditional logic           | lógica condicional                 |
+| file upload                 | upload de arquivos                 |
+| template, Use template      | modelo, “Usar modelo”              |
+| publish, share, embed       | publicar, compartilhar, incorporar |
+| plan                        | plano                              |
+| workflow                    | fluxo de trabalho                  |
+| spreadsheet                 | planilha                           |
+| sign up free, Start free    | “Comece grátis”                    |
+| log in                      | “Entrar”                           |
+| AI                          | IA                                 |
 
 Stay English: Free, Personal, Business and Enterprise, product and integration names, prompt,
 GDPR, UK GDPR, DPA, HIPAA, BAA.
@@ -59,12 +59,34 @@ names it. Don't add a hosting location or a certificate. Link to the DPA for det
 
 ## Pages and their main terms
 
-| English page | Portuguese page | Main term |
-| --- | --- | --- |
-| `/` | `/pt/` | criar formulário |
-| `/pricing/` | `/pt/precos/` | Formester preços |
-| `/ai-form-generator/` | `/pt/formulario-com-ia/` | formulário com IA |
+| English page            | Portuguese page            | Main term           |
+| ----------------------- | -------------------------- | ------------------- |
+| `/`                     | `/pt/`                     | criar formulário    |
+| `/pricing/`             | `/pt/precos/`              | Formester preços    |
+| `/ai-form-generator/`   | `/pt/formulario-com-ia/`   | formulário com IA   |
 | `/questionnaire-maker/` | `/pt/questionario-online/` | questionário online |
-| `/test-creator/` | `/pt/gerador-de-provas/` | gerador de provas |
-| `/ai-survey-generator/` | `/pt/criar-pesquisa/` | criar pesquisa |
-| `/ai-quiz-maker/` | `/pt/criar-quiz/` | criar quiz |
+| `/test-creator/`        | `/pt/gerador-de-provas/`   | gerador de provas   |
+| `/ai-survey-generator/` | `/pt/criar-pesquisa/`      | criar pesquisa      |
+| `/ai-quiz-maker/`       | `/pt/criar-quiz/`          | criar quiz          |
+
+## App labels
+
+Same label, same Portuguese everywhere (the app is localized too):
+
+| English               | Portuguese                  |
+| --------------------- | --------------------------- |
+| Publish               | Publicar                    |
+| Share (tab)           | Compartilhar                |
+| Advanced (tab)        | Avançado                    |
+| Scored Quiz           | Quiz com pontuação          |
+| Outcome Quiz          | Quiz de resultado           |
+| New Form              | Novo formulário             |
+| AI Quiz               | Quiz com IA                 |
+| Generate              | Gerar                       |
+| Create with AI        | Criar com IA                |
+| Upload PDF            | Enviar PDF                  |
+| Start from scratch    | Começar do zero             |
+| Sign PDF              | Assinar PDF                 |
+| Timed Submissions     | Envios com tempo limite     |
+| Form Behavior         | Comportamento do formulário |
+| Add to Design (Canva) | Adicionar ao design         |

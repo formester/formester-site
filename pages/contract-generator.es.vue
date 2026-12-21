@@ -214,7 +214,7 @@ const heroTitle = [
   { text: 'un contrato en PDF firmado', highlight: true, color: '#000000', bold: false },
 ]
 const heroDescription =
-  'Describe tu contrato y la IA crea el formulario que tu cliente completa y firma. Conecta el PDF de tu contrato y cada respuesta firmada se convierte en un contrato completado que llega a ti y a tu cliente.'
+  'Con este generador de contratos, describe tu contrato y la IA crea el formulario que tu cliente completa y firma. Conecta el PDF de tu contrato y cada respuesta firmada se convierte en un contrato completado que llega a ti y a tu cliente.'
 const heroPlaceholder =
   'Describe tu contrato. Ejemplo: Un contrato de diseño web freelance con datos del cliente, alcance del proyecto, honorarios, fecha de inicio, condiciones de pago y una firma.'
 const heroSuggestions = [

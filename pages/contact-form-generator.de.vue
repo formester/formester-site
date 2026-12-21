@@ -10,9 +10,9 @@
               zwei Minuten online
             </h1>
             <p class="fmstr-cmp-cfg-hero__sub">
-              Erstellen Sie ein Kontaktformular, kopieren Sie eine Zeile Einbettungscode und fügen Sie sie in eine
-              beliebige Website ein. Im Free-Tarif gibt es unbegrenzt viele Antworten. Spam-Schutz, Autoresponder und
-              E-Mail-Weiterleitung sind enthalten.
+              Kontaktformular erstellen, eine Zeile Einbettungscode kopieren und in eine beliebige Website ein. Im
+              Free-Tarif gibt es unbegrenzt viele Antworten. Spam-Schutz, Autoresponder und E-Mail-Weiterleitung sind
+              enthalten.
             </p>
             <div class="fmstr-cmp-cfg-hero__ctas">
               <a class="fmstr-cmp-cfg-hero__cta-primary" href="https://app.formester.com/users/sign_up?locale=de"
@@ -442,8 +442,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Inhaber kleiner Unternehmen</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal für Lead-Erfassung, Veranstaltungsanmeldungen und Kundenfeedback. Erstellen Sie ein Formular für
-                  eine Kampagne in der Zeit, die das Briefing braucht.
+                  Setzen Sie in zwei Minuten ein Kontaktformular auf Ihre Website. Anfragen kommen per E-Mail an, eine
+                  automatische Bestätigung geht raus, und Spam bleibt ohne zusätzliche Einrichtung draußen.
                 </p>
               </article>
 
@@ -467,7 +467,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Agenturen</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal für Bewerbungen, Onboarding-Umfragen und 360&deg;-Feedback-Formulare.
+                  Erstellen Sie für jede Kundenwebsite ein Kontaktformular und binden Sie es in WordPress, Webflow oder
+                  Framer ein. Leiten Sie die Anfragen jedes Kunden an dessen Posteingang, Google Sheets oder CRM weiter.
                 </p>
               </article>
 
@@ -490,13 +491,10 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Freiberufler</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal für Quizze, Aufgaben und Feedback-Umfragen von Studierenden. Erstellen Sie mit unserem
-                  KI-Quiz-Generator in Sekunden Tests, die zu Ihrem Lehrplan passen.
+                  Fügen Sie Ihrer Portfolio-Website kostenlos ein Kontaktformular hinzu, mit unbegrenzt vielen
+                  Formularen und Antworten. Nehmen Sie über dasselbe Formular mit einem Stripe-, PayPal- oder
+                  Razorpay-Feld eine Anzahlung entgegen.
                 </p>
-                <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/ai-quiz-maker/')"
-                  >Quizze in Sekunden erstellen &rarr;</a
-                >
               </article>
 
               <article class="fmstr-cmp-cfg-who-uses__card">
@@ -519,8 +517,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Support-Teams</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal für Weiterbildungsbedarfsanalysen, Kompetenzlücken-Diagnosen und Feedback nach Sitzungen. Machen
-                  Sie aus einem Lehrplan mit einem Prompt einen Eingangstest.
+                  Geben Sie Kundinnen und Kunden eine zentrale Anlaufstelle. Leiten Sie jede Einreichung an Slack oder
+                  Ihr CRM weiter, und der Autoresponder bestätigt den Eingang im Moment des Absendens.
                 </p>
               </article>
 
@@ -545,12 +543,12 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Marketing-Teams</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal für Kundeninterviews, Produktfeedback und Umfragen zu Kündigungen. Sehen Sie, wie andere Gründer
-                  mit KI Kundenfeedback schneller auswerten.
+                  Erfassen Sie Leads von Landingpages und senden Sie sie an Ihr CRM oder Google Sheets. Exportieren Sie
+                  Antworten für das Reporting als CSV, XLSX oder PDF.
                 </p>
                 <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/ai-survey-generator/')"
-                  >Kundenfeedback auswerten &rarr;</a
+                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/features/workflows/')"
+                  >Lead-Nachfassen automatisieren (Englisch) &rarr;</a
                 >
               </article>
 
@@ -573,13 +571,10 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Forschende</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal für Erhebungsinstrumente, Einwilligungsformulare und die Vorauswahl von Teilnehmenden.
-                  Kombinieren Sie es mit unserem KI-Umfragegenerator für Fragen auf Forschungsniveau.
+                  Lassen Sie Teilnehmende und Kooperationspartner über ein Formular Ihr Labor oder Studienteam
+                  kontaktieren. Exportieren Sie jede Nachricht als CSV oder XLSX oder synchronisieren Sie sie in
+                  Echtzeit mit Google Sheets.
                 </p>
-                <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/ai-survey-generator/')"
-                  >Umfragen mit KI in Sekunden erstellen &rarr;</a
-                >
               </article>
 
               <article class="fmstr-cmp-cfg-who-uses__card">
@@ -602,8 +597,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Veranstalter</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal für Veranstaltungsanmeldungen, Einreichungen von Referierenden und Feedback nach der
-                  Veranstaltung.
+                  Sammeln Sie Fragen von Teilnehmenden, Anfragen von Speakern und Sponsoring-Wünsche in einem Formular.
+                  Der Autoresponder bestätigt jede Nachricht, und Sie leiten sie an die richtige Person weiter.
                 </p>
               </article>
 
@@ -626,8 +621,9 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Gemeinnützige Organisationen</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal für Anmeldungen von Freiwilligen, die Erfassung von Spenderdaten und Förderanträge. Erstellen
-                  Sie aus einem PDF mit Förderanforderungen in Sekunden konforme Formulare.
+                  Ermöglichen Sie Freiwilligen, Spenderinnen und Spendern und Partnern kostenlos, Kontakt aufzunehmen.
+                  Der Free-Tarif bietet unbegrenzt viele Formulare und Antworten, ein kleines Budget bremst Ihre Arbeit
+                  also nie.
                 </p>
               </article>
             </div>
@@ -648,7 +644,8 @@
               <p class="fmstr-cmp-cfg-api-mcp__intro">
                 Jedes Formester-Formular hat eine REST-API und einen MCP-Server, damit Einreichungen nicht bei einer
                 CSV-Datei enden. Leiten Sie Leads an Ihren Agenten weiter. Übergeben Sie Bewerbungen an Ihren
-                Recruiting-Copilot. Kein anderer Anbieter auf dieser Liste hat MCP.
+                Recruiting-Copilot. Über den MCP-Server kann jedes MCP-kompatible KI-Modell mit Ihren Formulardaten
+                arbeiten.
               </p>
             </header>
 
@@ -794,7 +791,7 @@
             </h2>
 
             <div class="fmstr-cmp-cfg-more-tools__grid">
-              <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-quiz-maker/')">
+              <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-form-generator/')">
                 <span class="fmstr-cmp-cfg-more-tools__icon" aria-hidden="true">
                   <svg
                     width="20"
@@ -815,7 +812,10 @@
                   </svg>
                 </span>
                 <h3 class="fmstr-cmp-cfg-more-tools__title">KI-Formular-Generator</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">Erstellen Sie in Sekunden Tests mit Lösungsschlüssel.</p>
+                <p class="fmstr-cmp-cfg-more-tools__desc">
+                  Beschreiben Sie ein Formular, fügen Sie eine URL ein oder laden Sie ein PDF hoch, und erhalten Sie ein
+                  bearbeitbares Formular.
+                </p>
               </a>
 
               <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-survey-generator/')">
@@ -836,9 +836,9 @@
                     <rect x="15.5" y="13" width="3.5" height="7" rx="0.5" />
                   </svg>
                 </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">KI-Quiz-Generator</h3>
+                <h3 class="fmstr-cmp-cfg-more-tools__title">KI-Umfragegenerator</h3>
                 <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Erhebungsinstrumente auf Forschungsniveau aus einem Briefing.
+                  Entwerfen Sie Umfragefragen, Skalen und Verzweigungen aus einem Prompt.
                 </p>
               </a>
 
@@ -860,9 +860,9 @@
                     <path d="M12 3a13.5 13.5 0 0 0 0 18" />
                   </svg>
                 </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">KI-Umfragegenerator</h3>
+                <h3 class="fmstr-cmp-cfg-more-tools__title">Mehrsprachige Formulare</h3>
                 <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Übersetzen Sie jedes Formular automatisch in über 50 Sprachen.
+                  Übersetzen Sie ein Formular per KI, und Befragte wählen ihre Sprache.
                 </p>
               </a>
 
@@ -1025,7 +1025,7 @@ const PAGE_URL = 'https://formester.com/de/kontaktformular-erstellen/'
 const TITLE = 'Kontaktformular erstellen: kostenlos in 2 Min. | Formester'
 const HEADLINE = 'Kontaktformular erstellen: kostenloser Generator, in zwei Minuten online'
 const DESCRIPTION =
-  'Kontaktformular kostenlos erstellen: unbegrenzte Formulare und Antworten, Spam-Schutz, E-Mail-Weiterleitung. Keine Kreditkarte nötig. In zwei Minuten live.'
+  'Kontaktformular erstellen, kostenlos: unbegrenzte Formulare und Antworten, Spam-Schutz, E-Mail-Weiterleitung. Keine Kreditkarte nötig. In zwei Minuten live.'
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 const c1_title = []
@@ -1121,7 +1121,7 @@ useJsonld([
             name: 'Kann ich das Formular in WordPress, Webflow oder Framer einbetten?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Ja, bei allen dreien. Kopieren Sie den Einbettungscode aus dem Veröffentlichen-Menü und fügen Sie ihn in einen Custom-HTML-Block (WordPress), ein Embed-Element (Webflow) oder ein Embed-Element (Framer) ein.',
+              text: 'Ja, bei allen dreien. Kopieren Sie den Einbettungscode aus dem Veröffentlichen-Menü und fügen Sie ihn in einen Custom-HTML-Block (WordPress), ein Embed-Element (Webflow) oder ein Embed-Element (Framer) ein. Das Formular wird direkt auf der Seite geladen und passt sich jeder Bildschirmgröße an.',
               '@type': 'Answer',
             },
           },
@@ -1129,7 +1129,7 @@ useJsonld([
             name: 'Wohin gehen Einreichungen standardmäßig?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'An die E-Mail-Adresse Ihres Formester-Kontos, sofern Sie sie nicht anderswohin weiterleiten. Google Sheets, Slack oder jede CRM-Integration fügen Sie mit einem Klick hinzu. Wenn Sie Pipedrive nutzen, kann die native Integration aus passenden Einreichungen eine Person und einen verknüpften Deal anlegen.',
+              text: 'An die E-Mail-Adresse Ihres Formester-Kontos, sofern Sie sie nicht anderswohin weiterleiten. Google Sheets, Slack oder jede CRM-Integration fügen Sie mit einem Klick hinzu. Wenn Sie Pipedrive nutzen, kann die native Integration (Englisch) aus passenden Einreichungen eine Person und einen verknüpften Deal anlegen.',
               '@type': 'Answer',
             },
           },
@@ -1137,7 +1137,7 @@ useJsonld([
             name: 'Kann ich Spam stoppen, ohne reCAPTCHA einzubauen?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Ja. Honeypot-Feld, Ratenbegrenzung, Stichwort-Sperrliste und Länder-Sperre sind standardmäßig aktiv und brauchen keine Einrichtung.',
+              text: 'Ja. Honeypot-Feld, Ratenbegrenzung, Stichwort-Sperrliste und Länder-Sperre sind standardmäßig aktiv und brauchen keine Einrichtung. reCAPTCHA v3 gibt es als optionale Ergänzung für Formulare mit sehr hohem Aufkommen.',
               '@type': 'Answer',
             },
           },
@@ -1145,7 +1145,39 @@ useJsonld([
             name: 'Kann das Formular der Person, die es abgeschickt hat, automatisch antworten?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Ja. Aktivieren Sie im Tab „Benachrichtigungen“ die Autoresponder-E-Mail.',
+              text: 'Ja. Aktivieren Sie im Tab „Benachrichtigungen“ die Autoresponder-E-Mail. Die Person erhält im Moment des Absendens eine anpassbare Bestätigungs-E-Mail, und Sie können ein PDF ihrer Antworten anhängen.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Funktioniert das Formular auf dem Smartphone?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Ja. Jedes Formular passt sich standardmäßig jeder Bildschirmgröße an. Felder werden untereinander angeordnet, Schaltflächen passen ihre Größe an, und das Layout bleibt ab 360 px Breite lesbar.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Kann ich über dasselbe Formular Zahlungen einsammeln?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Ja. Fügen Sie ein Stripe-, PayPal- oder Razorpay-Feld für einmalige oder wiederkehrende Zahlungen hinzu. Zahlungen sind im Free-Tarif enthalten.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Kann ich die Antworten als CSV exportieren?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Ja. Exportieren Sie die Antworten jedes Formulars im Dashboard als CSV, XLSX oder PDF, oder verbinden Sie Google Sheets für die Synchronisierung in Echtzeit.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Sind meine Daten sicher?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Jede Einreichung ist bei der Übertragung (TLS 1.3) und bei der Speicherung (AES-256) verschlüsselt. Formester erfüllt die DSGVO, UK GDPR und CCPA. Für HIPAA-Anwendungen unterzeichnen wir im Enterprise-Tarif ein BAA.',
               '@type': 'Answer',
             },
           },

@@ -434,8 +434,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Small business owners</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for lead capture, event registration, and customer feedback. Build a campaign-specific form in
-                  the time it takes to write the brief.
+                  Put a contact form on your site in two minutes. Get enquiries by email, send an automatic
+                  confirmation, and keep spam out without extra setup.
                 </p>
               </article>
 
@@ -459,7 +459,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Agencies</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for job applications, onboarding surveys, and 360&deg; feedback forms.
+                  Build a contact form for each client site and embed it on WordPress, Webflow, or Framer. Route every
+                  client's enquiries to their own inbox, Google Sheets, or CRM.
                 </p>
               </article>
 
@@ -482,13 +483,9 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Freelancers</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for quizzes, assignments, and student feedback surveys. Auto-generate assessments aligned to
-                  your curriculum in seconds with our AI Quiz Maker.
+                  Add a contact form to your portfolio site for free, with unlimited forms and responses. Take a deposit
+                  through the same form with a Stripe, PayPal, or Razorpay field.
                 </p>
-                <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" href="https://formester.com/ai-quiz-maker/"
-                  >Generate Quizzes in Seconds &rarr;</a
-                >
               </article>
 
               <article class="fmstr-cmp-cfg-who-uses__card">
@@ -511,8 +508,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Support teams</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for training needs assessments, skill-gap diagnostics, and post-session feedback. Turn a
-                  syllabus into a pre-assessment in one prompt.
+                  Give customers one place to reach you. Send each submission to Slack or your CRM, and let the
+                  autoresponder confirm receipt the moment someone submits.
                 </p>
               </article>
 
@@ -537,12 +534,12 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Marketing teams</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for customer interviews, product feedback, and churn surveys. See how other founders use AI to
-                  analyze customer feedback faster.
+                  Capture leads from landing pages and send them to your CRM or Google Sheets. Export responses to CSV,
+                  XLSX, or PDF for reporting.
                 </p>
                 <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" href="https://formester.com/ai-survey-generator/"
-                  >Analyze Customer Feedback &rarr;</a
+                <a class="fmstr-cmp-cfg-who-uses__cta" href="https://formester.com/features/workflows/"
+                  >Automate lead follow-up &rarr;</a
                 >
               </article>
 
@@ -565,13 +562,9 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Researchers</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for survey instruments, consent forms, and participant screening. Pair it with our AI Survey
-                  Generator for research-grade question design.
+                  Let participants and collaborators contact your lab or study team from one form. Export every message
+                  to CSV or XLSX, or sync it to Google Sheets in real time.
                 </p>
-                <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" href="https://formester.com/ai-survey-generator/"
-                  >Generate Surveys with AI in Seconds &rarr;</a
-                >
               </article>
 
               <article class="fmstr-cmp-cfg-who-uses__card">
@@ -594,7 +587,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Event organizers</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for event registration, speaker submissions, and post-event feedback.
+                  Collect attendee questions, speaker enquiries, and sponsor requests in one form. The autoresponder
+                  confirms each message and you route it to the right person.
                 </p>
               </article>
 
@@ -617,8 +611,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Nonprofits</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for volunteer signups, donor intake, and grant applications. Generate compliance-ready forms
-                  from a funding-requirement PDF in seconds.
+                  Let volunteers, donors, and partners get in touch at no cost. The free plan has unlimited forms and
+                  responses, so a small budget never limits your outreach.
                 </p>
               </article>
             </div>
@@ -638,7 +632,8 @@
               </h2>
               <p class="fmstr-cmp-cfg-api-mcp__intro">
                 Every Formester form ships with a REST API and an MCP server, so submissions don't stop at a CSV. Pipe
-                leads into your agent. Stream applications into your hiring copilot. Nobody else on this list ships MCP.
+                leads into your agent. Stream applications into your hiring copilot. The MCP server lets any
+                MCP-compatible AI model work with your form data.
               </p>
             </header>
 
@@ -733,7 +728,7 @@
                   id="fmstr-cmp-cfg-privacy-data-ownership-heading"
                   class="fmstr-cmp-cfg-privacy-data-ownership__heading"
                 >
-                  Your submissions are your data. Not ours, not our vendors\'
+                  Your submissions are your data. Not ours, not our vendors'
                 </h2>
                 <div class="fmstr-cmp-cfg-privacy-data-ownership__body">
                   <p>
@@ -782,7 +777,7 @@
             </h2>
 
             <div class="fmstr-cmp-cfg-more-tools__grid">
-              <a class="fmstr-cmp-cfg-more-tools__card" href="https://formester.com/ai-quiz-maker/">
+              <a class="fmstr-cmp-cfg-more-tools__card" href="https://formester.com/ai-form-generator/">
                 <span class="fmstr-cmp-cfg-more-tools__icon" aria-hidden="true">
                   <svg
                     width="20"
@@ -803,7 +798,9 @@
                   </svg>
                 </span>
                 <h3 class="fmstr-cmp-cfg-more-tools__title">AI Form Generator</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">Generate assessments with answer keys in seconds.</p>
+                <p class="fmstr-cmp-cfg-more-tools__desc">
+                  Describe a form, paste a URL, or upload a PDF, and get an editable form.
+                </p>
               </a>
 
               <a class="fmstr-cmp-cfg-more-tools__card" href="https://formester.com/ai-survey-generator/">
@@ -824,8 +821,10 @@
                     <rect x="15.5" y="13" width="3.5" height="7" rx="0.5" />
                   </svg>
                 </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">AI Quiz Maker</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">Research-grade survey instruments from a brief.</p>
+                <h3 class="fmstr-cmp-cfg-more-tools__title">AI Survey Generator</h3>
+                <p class="fmstr-cmp-cfg-more-tools__desc">
+                  Draft survey questions, scales, and branching from a prompt.
+                </p>
               </a>
 
               <a class="fmstr-cmp-cfg-more-tools__card" href="https://formester.com/ai-powered-multilingual-forms/">
@@ -846,8 +845,10 @@
                     <path d="M12 3a13.5 13.5 0 0 0 0 18" />
                   </svg>
                 </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">AI Survey Generator</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">Auto-translate any form into 50+ languages.</p>
+                <h3 class="fmstr-cmp-cfg-more-tools__title">Multilingual Forms</h3>
+                <p class="fmstr-cmp-cfg-more-tools__desc">
+                  Translate a form with AI and let respondents pick their language.
+                </p>
               </a>
 
               <a class="fmstr-cmp-cfg-more-tools__card" href="https://formester.com/features/workflows/">
@@ -901,7 +902,9 @@
               <div class="fmstr-cmp-cfg-faq__a">
                 To the email address associated with your Formester account, unless you route them elsewhere. You can
                 add Google Sheets, Slack, or any CRM integration in one click. If you use Pipedrive, the
-                <a href="/integrations/pipedrive/#capabilities">native integration can create a person and linked deal</a>
+                <a href="/integrations/pipedrive/#capabilities"
+                  >native integration can create a person and linked deal</a
+                >
                 from eligible submissions.
               </div>
             </details>
@@ -1183,7 +1186,7 @@ useJsonld([
             name: 'Can I embed the form on WordPress, Webflow, or Framer?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, on all three. Copy the embed code from the publish menu and paste it into a Custom HTML block (WordPress), Embed element (Webflow), or Embed element (Framer).',
+              text: 'Yes, on all three. Copy the embed code from the publish menu and paste it into a Custom HTML block (WordPress), Embed element (Webflow), or Embed element (Framer). The form loads inline and stays responsive.',
               '@type': 'Answer',
             },
           },
@@ -1199,7 +1202,7 @@ useJsonld([
             name: 'Can I stop spam without adding reCAPTCHA?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Honeypot field, rate limiting, keyword blocklist, and country blocking are all on by default and require no configuration.',
+              text: 'Yes. Honeypot field, rate limiting, keyword blocklist, and country blocking are all on by default and require no configuration. reCAPTCHA v3 is an optional add-on for very high-volume forms.',
               '@type': 'Answer',
             },
           },
@@ -1207,7 +1210,39 @@ useJsonld([
             name: 'Can the form auto-respond to the person who submitted?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Turn on Autoresponder Email in the notifications tab.',
+              text: 'Yes. Turn on Autoresponder Email in the notifications tab. The submitter receives a customizable confirmation email the moment they submit, and you can attach a PDF of their responses.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Does the form work on mobile?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Yes. Every form is responsive by default. Fields stack, buttons resize, and the layout stays legible from 360px up.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Can I collect payments through the same form?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Yes. Add a Stripe, PayPal, or Razorpay field for one-time or recurring payments. Payment collection ships on the free plan.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Can I export the responses to CSV?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: "Yes. Export any form's responses to CSV, XLSX, or PDF from the dashboard, or connect Google Sheets for real-time sync.",
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Is my data secure?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Every submission is encrypted in transit (TLS 1.3) and at rest (AES-256). Formester is GDPR, UK GDPR, and CCPA compliant. For HIPAA workloads, we sign a BAA on the Enterprise plan.',
               '@type': 'Answer',
             },
           },

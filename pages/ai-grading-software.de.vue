@@ -112,9 +112,9 @@ const lp = useLocalePath()
 
 const SIGN_UP_URL = 'https://app.formester.com/users/sign_up?locale=de'
 const PAGE_URL = 'https://formester.com/de/ki-korrektur/'
-const META_TITLE = 'KI-Korrektur: Tests erstellen und auswerten | Formester'
+const META_TITLE = 'KI-Korrektur für Klausuren: Tests erstellen | Formester'
 const META_DESCRIPTION =
-  'KI-Korrektur: Test aus PDF oder Prompt mit Schlüssel erstellen. Objektive Fragen werden sofort bewertet, die KI schlägt Freitext-Punkte vor. Kostenlos starten.'
+  'KI-Korrektur für Klassenarbeiten und Klausuren: Test aus PDF oder Prompt erstellen, Fragen sofort bewerten, KI schlägt Freitext-Punkte vor. Kostenlos.'
 
 // Shared mock styles. Mockups are inline HTML so they render without image assets.
 const CARD = `background:#fff;border:1px solid #eaecf0;border-radius:14px;box-shadow:0 8px 24px rgba(15,14,26,.06);`
@@ -142,11 +142,11 @@ const heroMockupHtml = `<div style='display:flex;align-items:flex-start;justify-
 
 const heroBadge = { text: 'KI-Korrektur', tag: 'Free', link: null }
 const heroTitle = [
-  { text: 'KI-Korrektur, die den Test erstellt ', highlight: false, color: '#475467', bold: false },
+  { text: 'KI-Korrektur für Klassenarbeiten, die den Test erstellt ', highlight: false, color: '#475467', bold: false },
   { text: 'und gleich auswertet', highlight: true, color: '#475467', bold: false },
 ]
 const heroDescription =
-  'Laden Sie das Kapitel, die Richtlinie oder Ihre Notizen hoch. Formester erstellt den Test mit Lösungsschlüssel, bewertet objektive Fragen, sobald die Lernenden abgeben, und schlägt für Freitextantworten Punkte anhand Ihrer Musterantwort vor. Sie prüfen, passen an und geben frei. Das Korrigieren ist nicht mehr die zweite Schicht.'
+  'KI-Korrektur für Klassenarbeiten und Klausuren: Laden Sie das Kapitel, die Richtlinie oder Ihre Notizen hoch. Formester erstellt den Test mit Lösungsschlüssel, bewertet objektive Fragen, sobald die Lernenden abgeben, und schlägt für Freitextantworten Punkte anhand Ihrer Musterantwort vor. Sie prüfen, passen an und geben frei. Das Korrigieren ist nicht mehr die zweite Schicht.'
 const heroButtons = [
   { link: SIGN_UP_URL, text: 'Kostenlos Test erstellen', type: 'Primary', showArrow: true },
   { link: '#how-grading-works', text: 'So funktioniert die Korrektur', type: 'Secondary', showArrow: false },

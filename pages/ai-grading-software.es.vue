@@ -150,7 +150,7 @@ const heroTitle = [
   { text: 'y califícalo también', highlight: true, color: '#475467', bold: false },
 ]
 const heroDescription =
-  'Sube el capítulo, la política o tus apuntes. Formester arma el examen con su clave de respuestas, califica las preguntas objetivas en cuanto los estudiantes envían y sugiere notas para las respuestas escritas según tu respuesta modelo. Tú revisas, ajustas y publicas. Corregir deja de ser tu segundo turno de trabajo.'
+  'Para corregir exámenes con IA, sube el capítulo, la política o tus apuntes. Formester arma el examen con su clave de respuestas, califica las preguntas objetivas en cuanto los estudiantes envían y sugiere notas para las respuestas escritas según tu respuesta modelo. Tú revisas, ajustas y publicas. Corregir deja de ser tu segundo turno de trabajo.'
 const heroButtons = [
   { link: SIGN_UP_URL, text: 'Crear un examen gratis', type: 'Primary', showArrow: true },
   { link: '#how-grading-works', text: 'Ver cómo funciona la corrección', type: 'Secondary', showArrow: false },

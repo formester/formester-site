@@ -115,10 +115,10 @@ import TrustSeals from '@/components/v2/TrustSeals.vue'
 const lp = useLocalePath()
 
 const SIGN_UP_URL = 'https://app.formester.com/users/sign_up?locale=pt'
-const PAGE_URL = 'https://formester.com/pt/corrigir-provas-com-ia/'
-const META_TITLE = 'Corrigir provas com IA: crie e corrija | Formester'
+const PAGE_URL = 'https://formester.com/pt/ia-para-corrigir-provas/'
+const META_TITLE = 'IA para corrigir provas: crie e corrija | Formester'
 const META_DESCRIPTION =
-  'Corrigir provas com IA: gere a prova com gabarito a partir de PDF ou prompt. Objetivas corrigidas no envio, IA sugere notas das escritas. Comece grátis.'
+  'IA para corrigir provas: gere a prova com gabarito a partir de PDF ou prompt. Objetivas corrigidas no envio, IA sugere notas das escritas. Comece grátis.'
 
 // Shared mock styles. Mockups are inline HTML so they render without image assets.
 const CARD = `background:#fff;border:1px solid #eaecf0;border-radius:14px;box-shadow:0 8px 24px rgba(15,14,26,.06);`
@@ -146,11 +146,11 @@ const heroMockupHtml = `<div style='display:flex;align-items:flex-start;justify-
 
 const heroBadge = { text: 'Correção com IA', tag: 'Free', link: null }
 const heroTitle = [
-  { text: 'Corrigir provas com IA: crie a prova ', highlight: false, color: '#475467', bold: false },
+  { text: 'IA para corrigir provas: crie a prova ', highlight: false, color: '#475467', bold: false },
   { text: 'e corrija também', highlight: true, color: '#475467', bold: false },
 ]
 const heroDescription =
-  'Envie o capítulo, a política ou as suas anotações. O Formester monta a prova com o gabarito, corrige as questões objetivas assim que o aluno envia e sugere notas para as respostas escritas com base na sua resposta modelo. Você revisa, ajusta e libera. Corrigir deixa de ser o segundo turno de trabalho.'
+  'Use IA para corrigir provas: envie o capítulo, a política ou as suas anotações. O Formester monta a prova com o gabarito, corrige as questões objetivas assim que o aluno envia e sugere notas para as respostas escritas com base na sua resposta modelo. Você revisa, ajusta e libera. Corrigir deixa de ser o segundo turno de trabalho.'
 const heroButtons = [
   { link: SIGN_UP_URL, text: 'Crie uma prova grátis', type: 'Primary', showArrow: true },
   { link: '#how-grading-works', text: 'Veja como funciona a correção', type: 'Secondary', showArrow: false },

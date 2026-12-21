@@ -1616,7 +1616,7 @@ const c5_itemList = [
       'Use o criador integrado acima, escreva um prompt no gerador com IA ou comece por um modelo de enquete (CSAT, NPS, feedback de evento, clima da equipe, reconhecimento de marca). A IA preenche as opções de resposta, e você pode editá-las, reordená-las ou trocá-las.',
     description_markdown: null,
     icon: null,
-    cardImage: strapiImage(`${S3}Component_925_406e118d52.svg`, 'Abrir a aba “Create with AI”', 682, 521),
+    cardImage: strapiImage(`${S3}Component_925_406e118d52.svg`, 'Abrir a aba “Criar com IA”', 682, 521),
   },
   {
     id: 2505,

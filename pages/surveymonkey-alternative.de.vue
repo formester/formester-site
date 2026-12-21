@@ -575,8 +575,7 @@ const compareTables = [
     id: 'free-plan',
     eyebrow: 'Kostenlose Tarife',
     title: c5_title,
-    description:
-      'Was Sie bei jeder Plattform für 0 $ bekommen. Die Angaben zu SurveyMonkey stammen von den US-Preisseiten, Stand Oktober 2026.',
+    description: 'Was Sie bei jeder Plattform für 0 $ bekommen.',
     cols: [
       { key: 'fm-free', brand: 'Formester', plan: 'Free', us: true },
       { key: 'sm-basic', brand: 'SurveyMonkey', plan: 'Basic (kostenlos)' },
@@ -626,7 +625,7 @@ const compareTables = [
     eyebrow: 'Preise',
     title: c7_title,
     description:
-      'Bezahlte Tarife im Vergleich, in US-Dollar. Die Preise von SurveyMonkey stammen von surveymonkey.com/pricing, Stand Oktober 2026. Formester hat außerdem einen kostenlosen Tarif mit unbegrenzt vielen Antworten.',
+      'Bezahlte Tarife im Vergleich, in US-Dollar. Formester hat außerdem einen kostenlosen Tarif mit unbegrenzt vielen Antworten.',
     cols: [
       { key: 'sm-standard', brand: 'SurveyMonkey', plan: 'Standard' },
       { key: 'sm-advantage', brand: 'SurveyMonkey', plan: 'Advantage' },

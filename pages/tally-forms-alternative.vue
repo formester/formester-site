@@ -770,7 +770,7 @@ const compareTables = [
       { text: 'Free plan ', highlight: false },
       { text: 'comparison', highlight: true },
     ],
-    description: 'Tally features from its pricing and features pages as of October 2026.',
+    description: 'Tally features from its pricing and features pages.',
     cols: [{ label: 'Formester Free', us: true }, { label: 'Tally Free' }],
     rows: [
       { label: 'Forms', values: ['Unlimited', 'Unlimited'] },
@@ -778,7 +778,7 @@ const compareTables = [
       { label: 'AI form creation', values: ['Included, 2 forms a day', 'Included'] },
       { label: 'Conditional logic', values: ['Personal plan, $12/mo', 'Included'] },
       { label: 'Signatures', values: ['Included', 'Included'] },
-      { label: 'Payments', values: ['Stripe and PayPal', 'Stripe'] },
+      { label: 'Payments', values: ['Stripe, PayPal and Authorize.Net', 'Stripe'] },
       { label: 'File uploads', values: ['100 MB storage in total', 'Up to 10 MB per file'] },
       { label: 'Close a form at a response limit or date', values: ['Included', 'Included'] },
       { label: 'Emails to respondents', values: ['Included', 'Pro plan, $24/mo'] },
@@ -794,7 +794,7 @@ const compareTables = [
       { text: 'What about ', highlight: false },
       { text: 'advanced features?', highlight: true },
     ],
-    description: 'Prices in USD per month, billed yearly, as of October 2026.',
+    description: 'Prices in USD per month, billed yearly.',
     cols: [{ label: 'Formester', us: true }, { label: 'Tally' }],
     rows: [
       {

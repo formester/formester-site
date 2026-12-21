@@ -1,7 +1,7 @@
 <template>
   <div>
     <HeroV2
-      description="Crie, personalize e incorpore formulários poderosos no seu site do Canva em minutos. Sem programação. Colete leads, feedback e pagamentos com segurança usando o Formester."
+      description="Crie um formulário no Canva: personalize e incorpore formulários poderosos no seu site do Canva em minutos. Sem programação. Colete leads, feedback e pagamentos com segurança usando o Formester."
       :trustText="`✓ Plano gratuito · ✓ Limites de envios maiores · ✓ Mais de ${USER_COUNT} usuários confiam no Formester`"
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
@@ -133,7 +133,7 @@
                   <p>
                     Com o formulário pronto, abra o <strong>Canva Apps</strong> e procure por
                     <strong>Formester</strong>. Copie o URL do seu formulário no Formester, cole-o no plugin e selecione
-                    <strong>Add to Design</strong>. Seu formulário será incorporado ao seu site do Canva na hora.
+                    <strong>Adicionar ao design</strong>. Seu formulário será incorporado ao seu site do Canva na hora.
                   </p>
                 </div>
                 <div class="fpl-fs-media">

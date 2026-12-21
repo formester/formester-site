@@ -355,7 +355,7 @@ const steps = [
     description_markdown: `Describe tu encuesta, pega preguntas que ya tienes o [sube un PDF](${lp('/features/convert-pdf-to-fillable-form/')}) o una imagen. La IA escribe un borrador con los tipos de preguntas adecuados, como escalas de calificación para las opiniones y opciones para los datos. También puedes elegir una plantilla o empezar en blanco.`,
     cardImage: strapiImage(
       `${S3}Component_934_f8fc4b4797.png`,
-      'Ir a la pestaña “Create with AI” en Formester',
+      'Ir a la pestaña “Crear con IA” en Formester',
       682,
       521,
     ),

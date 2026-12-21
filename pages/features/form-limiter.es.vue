@@ -82,13 +82,13 @@ import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_description =
-  'Limitar las respuestas de formulario es muy simple: define cuántas acepta tu formulario y en qué fechas está abierto. Formester cuenta cada envío y cierra el formulario solo al llegar al límite, sin vigilarlo a mano y sin recibir de más.'
+  'Limitar las respuestas de un formulario es muy simple: define cuántas acepta tu formulario y en qué fechas está abierto. Formester cuenta cada envío y cierra el formulario solo al llegar al límite, sin vigilarlo a mano y sin recibir de más.'
 const c0_mockupHtml =
   "\u003Cstyle>.fl-fill{width:42%;animation:flFill 7s ease-in-out infinite;}.fl-count{animation:flCount 7s ease-in-out infinite;}.fl-c1{animation-delay:0s;}.fl-open{animation:flOpen 7s ease-in-out infinite;}.fl-closed{opacity:0;transform:scale(.94);animation:flClosed 7s ease-in-out infinite;}.fl-bar{animation:flBar 7s ease-in-out infinite;}@keyframes flFill{0%{width:42%;}40%{width:100%;}100%{width:100%;}}@keyframes flBar{0%,38%{background:#6434d0;}48%,100%{background:#d92d20;}}@keyframes flCount{0%,38%{opacity:1;}46%,100%{opacity:0;}}@keyframes flOpen{0%,38%{opacity:1;}46%,100%{opacity:0;}}@keyframes flClosed{0%,42%{opacity:0;transform:scale(.94);}54%,100%{opacity:1;transform:scale(1);}}@media (prefers-reduced-motion:reduce){.fl-fill{width:100%!important;animation:none!important;}.fl-bar{background:#d92d20!important;animation:none!important;}.fl-count,.fl-open{opacity:0!important;animation:none!important;}.fl-closed{opacity:1!important;transform:scale(1)!important;animation:none!important;}}\u003C/style><div style='max-width:430px;margin:0 auto;background:#fff;border:1px solid #eaecf0;border-radius:16px;box-shadow:0 24px 80px rgba(15,14,26,.12),0 8px 24px rgba(15,14,26,.06);overflow:hidden;'><div style='display:flex;align-items:center;gap:6px;padding:12px 16px;background:#f9fafb;border-bottom:1px solid #eaecf0;'><span style='width:11px;height:11px;border-radius:50%;background:#ff6058;'></span><span style='width:11px;height:11px;border-radius:50%;background:#ffbd2e;'></span><span style='width:11px;height:11px;border-radius:50%;background:#27c93f;'></span><span style='margin-left:10px;font-size:12px;color:#697586;line-height:1;'>app.formester.com · Registro al evento</span></div><div style='padding:20px 18px;text-align:left;'><div style='display:flex;align-items:baseline;gap:8px;margin-bottom:5px;'><span style='font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#98a2b3;line-height:1;'>Respuestas</span><span style='margin-left:auto;display:flex;align-items:baseline;gap:3px;line-height:1;'><span class='fl-count fl-c1' style='font-size:24px;font-weight:800;color:#101828;line-height:1;'>100</span><span style='font-size:13px;font-weight:600;color:#98a2b3;line-height:1;'>/ 100</span></span></div><div style='height:12px;border-radius:999px;background:#f2f4f7;overflow:hidden;'><div class='fl-fill fl-bar' style='height:100%;border-radius:999px;'></div></div><div style='position:relative;margin-top:16px;min-height:128px;'><div class='fl-open' style='display:flex;flex-direction:column;gap:11px;'><div><div style='font-size:11px;font-weight:600;color:#475467;margin-bottom:5px;line-height:1.1;'>Tu nombre</div><div style='border:1px solid #eaecf0;border-radius:9px;padding:9px 11px;font-size:12.5px;line-height:1.1;color:#101828;'>Jordan Lee</div></div><div><div style='font-size:11px;font-weight:600;color:#475467;margin-bottom:5px;line-height:1.1;'>Lugares</div><div style='border:1px solid #eaecf0;border-radius:9px;padding:9px 11px;font-size:12.5px;line-height:1.1;color:#101828;'>2</div></div></div><div class='fl-closed' style='position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;border:1px solid #fecdca;background:#fef3f2;border-radius:12px;padding:16px;'><span style='width:38px;height:38px;border-radius:50%;background:#fee4e2;color:#b42318;display:inline-flex;align-items:center;justify-content:center;'><svg width='19' height='19' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.4'><rect x='4' y='10' width='16' height='10' rx='2'/><path d='M8 10V7a4 4 0 0 1 8 0v3'/></svg></span><span style='font-size:13.5px;font-weight:700;color:#b42318;line-height:1.2;text-align:center;'>Formulario cerrado: límite alcanzado</span><span style='font-size:11px;color:#b42318;line-height:1.3;text-align:center;opacity:.85;'>¡Gracias! Se completó el cupo de este evento.</span></div></div></div></div>"
 const c0_title = [
   {
     id: 4767,
-    text: 'Limita las respuestas de formulario ',
+    text: 'Limita las respuestas de un formulario ',
     highlight: false,
     color: '#475467',
     bold: false,
@@ -617,7 +617,7 @@ const c6_faqList = [
   {
     id: 2366,
     header: '¿Cómo uso el limitador de formularios en Formester?',
-    body: 'Abre tu formulario, haz clic en Publicar y elige Set Time and Response Limits. Ahí puedes definir una fecha y hora de inicio, una fecha y hora de fin y un máximo de respuestas, y así controlas por cuánto tiempo y cuántas veces se puede enviar tu formulario.',
+    body: 'Abre tu formulario, haz clic en Publicar y elige Definir tiempo y límite de respuestas. Ahí puedes definir una fecha y hora de inicio, una fecha y hora de fin y un máximo de respuestas, y así controlas por cuánto tiempo y cuántas veces se puede enviar tu formulario.',
     body_markdown: null,
     list: [],
   },
@@ -663,7 +663,7 @@ const c7_buttons = [
 useLocalizedHead()
 
 useHead({
-  title: 'Limitar respuestas de formulario y programar su cierre',
+  title: 'Limitar respuestas de un formulario y programar su cierre',
   link: [
     {
       hid: 'canonical',
@@ -680,12 +680,12 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'Limita las respuestas de tu formulario y programa cuándo se abre y se cierra. Formester lo cierra solo al llegar al límite. Gratis y sin código.',
+        'Limitar las respuestas de un formulario y programar cuándo se abre y se cierra. Formester lo cierra solo al llegar al límite. Gratis y sin código.',
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Limitar respuestas de formulario y programar su cierre',
+      content: 'Limitar respuestas de un formulario y programar su cierre',
     },
     {
       hid: 'og:type',
@@ -700,13 +700,13 @@ useHead({
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'Limitar respuestas de formulario y programar su cierre',
+      content: 'Limitar respuestas de un formulario y programar su cierre',
     },
     {
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Limita las respuestas de tu formulario y programa cuándo se abre y se cierra. Formester lo cierra solo al llegar al límite. Gratis y sin código.',
+        'Limitar las respuestas de un formulario y programar cuándo se abre y se cierra. Formester lo cierra solo al llegar al límite. Gratis y sin código.',
     },
     {
       hid: 'og:image',
@@ -717,7 +717,7 @@ useHead({
     {
       hid: 'og:image:alt',
       name: 'og:image:alt',
-      content: 'Limitar respuestas de formulario y programar su cierre',
+      content: 'Limitar respuestas de un formulario y programar su cierre',
     },
     {
       hid: 'twitter:url',
@@ -731,13 +731,13 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Limitar respuestas de formulario y programar su cierre',
+      content: 'Limitar respuestas de un formulario y programar su cierre',
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Limita las respuestas de tu formulario y programa cuándo se abre y se cierra. Formester lo cierra solo al llegar al límite. Gratis y sin código.',
+        'Limitar las respuestas de un formulario y programar cuándo se abre y se cierra. Formester lo cierra solo al llegar al límite. Gratis y sin código.',
     },
     {
       hid: 'twitter:image',
@@ -748,7 +748,7 @@ useHead({
     {
       hid: 'twitter:image:alt',
       name: 'twitter:image:alt',
-      content: 'Limitar respuestas de formulario y programar su cierre',
+      content: 'Limitar respuestas de un formulario y programar su cierre',
     },
     {
       hid: 'twitter:card',
@@ -811,7 +811,7 @@ useJsonld([
         name: '¿Cómo uso el limitador de formularios en Formester?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Abre tu formulario, haz clic en Publicar y elige Set Time and Response Limits. Ahí puedes definir una fecha y hora de inicio, una fecha y hora de fin y un máximo de respuestas, y así controlas por cuánto tiempo y cuántas veces se puede enviar tu formulario.',
+          text: 'Abre tu formulario, haz clic en Publicar y elige Definir tiempo y límite de respuestas. Ahí puedes definir una fecha y hora de inicio, una fecha y hora de fin y un máximo de respuestas, y así controlas por cuánto tiempo y cuántas veces se puede enviar tu formulario.',
           '@type': 'Answer',
         },
       },

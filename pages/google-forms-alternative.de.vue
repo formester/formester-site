@@ -52,7 +52,7 @@
         <SectionHeader
           eyebrow="Im Vergleich"
           :title="compareTitle"
-          description="Geprüft im Dezember 2026. Die Formester-Preise gelten pro Monat bei jährlicher Abrechnung. Alle Preise sind in US-Dollar."
+          description="Die Formester-Preise gelten pro Monat bei jährlicher Abrechnung. Alle Preise sind in US-Dollar."
         />
         <table class="gfa-table">
           <thead>
@@ -571,7 +571,7 @@ const faqList = [
   {
     id: 2,
     header: 'Gibt es eine kostenlose Google Forms Alternative mit unbegrenzten Antworten?',
-    body: 'Ja. Der Free-Tarif von Formester enthält unbegrenzt viele Formulare und Antworten, dazu Zahlungen über Stripe, PayPal und Authorize.net, Datei-Uploads, die automatische Quiz-Bewertung und die Abbruchanalyse. Kostenlose Formulare zeigen ein kleines Badge „Made with Formester“, das Sie im Personal-Tarif für 12 $/Monat bei jährlicher Abrechnung (13 $ bei monatlicher Zahlung) entfernen können.',
+    body: 'Ja. Der Free-Tarif von Formester enthält unbegrenzt viele Formulare und Antworten, dazu Zahlungen über Stripe, PayPal und Authorize.net, Datei-Uploads, die automatische Quiz-Bewertung und die Abbruchanalyse. Kostenlose Formulare zeigen ein kleines Badge „Erstellt mit Formester“, das Sie im Personal-Tarif für 12 $/Monat bei jährlicher Abrechnung (13 $ bei monatlicher Zahlung) entfernen können.',
   },
   {
     id: 3,

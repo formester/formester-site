@@ -45,8 +45,6 @@
               <span>Free forever</span>
               <span class="fmstr-cmp-tvt-hero__meta-dot" aria-hidden="true"></span>
               <span>No credit card</span>
-              <span class="fmstr-cmp-tvt-hero__meta-dot" aria-hidden="true"></span>
-              <span>Last updated: 26 July 2026</span>
             </div>
           </div>
         </section>
@@ -55,7 +53,10 @@
 
     <section class="page-component-item">
       <div class="raw-html-content">
-        <section class="fmstr-cmp-tvt-trust" :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Typeform alternative`">
+        <section
+          class="fmstr-cmp-tvt-trust"
+          :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Typeform alternative`"
+        >
           <div class="fmstr-cmp-tvt-trust__inner">
             <span class="fmstr-cmp-tvt-trust__line">Trusted by {{ TEAM_COUNT }} teams</span>
 
@@ -713,9 +714,6 @@
                 </tbody>
               </table>
             </div>
-            <p class="fmstr-cmp-tvt-glance__note">
-              Prices and feature availability verified against each vendor's live pricing page on 26 July 2026.
-            </p>
           </div>
         </section>
       </div>
@@ -730,9 +728,6 @@
               <h2 id="fmstr-cmp-tvt-why-leave-heading" class="fmstr-cmp-tvt-why-leave__heading">
                 Why teams leave Tally and Typeform
               </h2>
-              <p class="fmstr-cmp-tvt-why-leave__sub">
-                Sourced from G2, Capterra, Reddit reviews and the live pricing pages, not made up.
-              </p>
             </header>
 
             <div class="fmstr-cmp-tvt-why-leave__grid">
@@ -740,8 +735,8 @@
                 <h3 class="fmstr-cmp-tvt-why-leave__title">Why teams leave Tally</h3>
                 <ul class="fmstr-cmp-tvt-why-leave__body">
                   <li>
-                    <strong>No AI form generator</strong> as of July 2026. Teams that draft with a prompt or a PDF
-                    outgrow Tally the day they try to move faster.
+                    <strong>No AI form generator</strong> today. Teams that draft with a prompt or a PDF outgrow Tally
+                    the day they try to move faster.
                   </li>
                   <li>
                     <strong>No offline mobile app.</strong> Field teams collecting responses without connectivity hit a
@@ -839,7 +834,7 @@
                     </div>
                     <p class="fmstr-cmp-tvt-pricing__tier-body">
                       Everything in Personal, plus API access, PDF exports, 25 users, 50 GB uploads, offline forms,
-                      native Stripe + PayPal. Billed yearly ($49/mo monthly).
+                      native Stripe, PayPal, Authorize.Net. Billed yearly ($49/mo monthly).
                     </p>
                   </div>
                   <div class="fmstr-cmp-tvt-pricing__tier">
@@ -1952,7 +1947,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvt-paid__note-inline">(Stripe + PayPal)</span>
+                      <span class="fmstr-cmp-tvt-paid__note-inline">(Stripe, PayPal, Authorize.Net)</span>
                     </td>
                     <td data-label="Tally" class="fmstr-cmp-tvt-paid__cell">
                       <svg
@@ -2623,8 +2618,8 @@
                 ></span>
                 <h3 class="fmstr-cmp-tvt-why-pick__title">Native payments included on the free plan</h3>
                 <p class="fmstr-cmp-tvt-why-pick__body">
-                  Stripe and PayPal integration on day one. No add-on, no upgrade. Most teams switching from Typeform
-                  cite this as the deciding feature.
+                  Stripe, PayPal, and Authorize.Net integration on day one. No add-on, no upgrade. Most teams switching
+                  from Typeform cite this as the deciding feature.
                 </p>
               </article>
               <article class="fmstr-cmp-tvt-why-pick__card">
@@ -3231,8 +3226,8 @@
                 <div class="fmstr-cmp-tvt-faqs__a">
                   No. Tally does not offer HIPAA on any tier. Typeform ships HIPAA on Enterprise. Formester is GDPR, UK
                   GDPR, and CCPA compliant, and signs a BAA for HIPAA on its
-                  <a href="https://formester.com/enterprise/">Enterprise plan</a>. For patient data today, pick Formester
-                  Enterprise or Typeform Enterprise.
+                  <a href="https://formester.com/enterprise/">Enterprise plan</a>. For patient data today, pick
+                  Formester Enterprise or Typeform Enterprise.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
@@ -3271,8 +3266,8 @@
               <details class="fmstr-cmp-tvt-faqs__item">
                 <summary class="fmstr-cmp-tvt-faqs__q">Does Tally have AI form generation?</summary>
                 <div class="fmstr-cmp-tvt-faqs__a">
-                  No, not as of July 2026. Typeform ships Typeform AI on Basic and above (prompt-based only). Formester
-                  ships an AI form generator on the free plan that accepts a prompt, a question list, or a PDF.
+                  No. Typeform ships Typeform AI on Basic and above (prompt-based only). Formester ships an AI form
+                  generator on the free plan that accepts a prompt, a question list, or a PDF.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
@@ -3563,7 +3558,7 @@ useJsonld([
             name: 'Does Tally have HIPAA compliance?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'No. As of 2026-07-26 Tally does not offer HIPAA compliance on any tier, including Business at $74/mo. Teams collecting patient data can use Formester, which supports HIPAA with a signed BAA on its Enterprise plan, or Typeform Enterprise (custom contract).',
+              text: 'No. Tally does not offer HIPAA compliance on any tier, including Business at $74/mo. Teams collecting patient data can use Formester, which supports HIPAA with a signed BAA on its Enterprise plan, or Typeform Enterprise (custom contract).',
               '@type': 'Answer',
             },
           },
@@ -3603,7 +3598,7 @@ useJsonld([
             name: 'Does Tally have AI form generation?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'No. As of 2026-07-26 Tally has not shipped an AI form generator. Typeform ships Typeform AI on Basic and above. Formester ships an AI generator on the free tier that accepts a prompt, a question list, or a PDF as input.',
+              text: 'No. Tally has not shipped an AI form generator. Typeform ships Typeform AI on Basic and above. Formester ships an AI generator on the free tier that accepts a prompt, a question list, or a PDF as input.',
               '@type': 'Answer',
             },
           },

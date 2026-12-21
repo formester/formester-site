@@ -24,16 +24,16 @@
     "i18n/messages/en.js": "ad60d70cc4f2bfd52be8f521fbe106e5d2ec87bf"
   },
   "pages/ai-form-generator.de.vue": {
-    "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
+    "pages/ai-form-generator.vue": "2cdc832d8dc565220ea888b8091f0b06b28c8402"
   },
   "pages/ai-form-generator.es.vue": {
-    "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
+    "pages/ai-form-generator.vue": "2cdc832d8dc565220ea888b8091f0b06b28c8402"
   },
   "pages/ai-form-generator.fr.vue": {
-    "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
+    "pages/ai-form-generator.vue": "2cdc832d8dc565220ea888b8091f0b06b28c8402"
   },
   "pages/ai-form-generator.pt.vue": {
-    "pages/ai-form-generator.vue": "6b09854d901bb0a91c7260ad1774c193ba63ad3e"
+    "pages/ai-form-generator.vue": "2cdc832d8dc565220ea888b8091f0b06b28c8402"
   },
   "pages/ai-grading-software.de.vue": {
     "pages/ai-grading-software.vue": "c98c5c9d5b2d500dbbf4efd46c6f9118a7574a67"
@@ -84,16 +84,16 @@
     "pages/consent-form-generator.vue": "58460629096fb11d4165c2b14600d839434c1dd9"
   },
   "pages/contact-form-generator.de.vue": {
-    "pages/contact-form-generator.vue": "fb79d6ff0a28e7eb6ce976775523a13f400def98"
+    "pages/contact-form-generator.vue": "d63302e3fa88b219ff312056ee9631e17f2964b4"
   },
   "pages/contact-form-generator.es.vue": {
-    "pages/contact-form-generator.vue": "fb79d6ff0a28e7eb6ce976775523a13f400def98"
+    "pages/contact-form-generator.vue": "d63302e3fa88b219ff312056ee9631e17f2964b4"
   },
   "pages/contact-form-generator.fr.vue": {
-    "pages/contact-form-generator.vue": "fb79d6ff0a28e7eb6ce976775523a13f400def98"
+    "pages/contact-form-generator.vue": "d63302e3fa88b219ff312056ee9631e17f2964b4"
   },
   "pages/contact-form-generator.pt.vue": {
-    "pages/contact-form-generator.vue": "fb79d6ff0a28e7eb6ce976775523a13f400def98"
+    "pages/contact-form-generator.vue": "d63302e3fa88b219ff312056ee9631e17f2964b4"
   },
   "pages/contract-generator.de.vue": {
     "pages/contract-generator.vue": "3cc6352f978d0470156508f5380c018e53525462"
@@ -144,28 +144,28 @@
     "pages/features/qr-code-generator.vue": "00a3456d8928c2849757162a6d786f7047749c24"
   },
   "pages/free-online-order-form-creator.de.vue": {
-    "pages/free-online-order-form-creator.vue": "849407409ad3c9a16c2e86fb35b6c0a59d2a48a4"
+    "pages/free-online-order-form-creator.vue": "3baefec74e7c8c2d99077226371b02ab1ed238d9"
   },
   "pages/free-online-order-form-creator.es.vue": {
-    "pages/free-online-order-form-creator.vue": "849407409ad3c9a16c2e86fb35b6c0a59d2a48a4"
+    "pages/free-online-order-form-creator.vue": "3baefec74e7c8c2d99077226371b02ab1ed238d9"
   },
   "pages/free-online-order-form-creator.fr.vue": {
-    "pages/free-online-order-form-creator.vue": "849407409ad3c9a16c2e86fb35b6c0a59d2a48a4"
+    "pages/free-online-order-form-creator.vue": "3baefec74e7c8c2d99077226371b02ab1ed238d9"
   },
   "pages/free-online-order-form-creator.pt.vue": {
-    "pages/free-online-order-form-creator.vue": "849407409ad3c9a16c2e86fb35b6c0a59d2a48a4"
+    "pages/free-online-order-form-creator.vue": "3baefec74e7c8c2d99077226371b02ab1ed238d9"
   },
   "pages/google-forms-alternative.de.vue": {
-    "pages/google-forms-alternative.vue": "7094c0ac762157167a0a77c91dd1f94c70088f1f"
+    "pages/google-forms-alternative.vue": "1fa511bee37b491a73b53232059aefdaa5c49b99"
   },
   "pages/google-forms-alternative.es.vue": {
-    "pages/google-forms-alternative.vue": "7094c0ac762157167a0a77c91dd1f94c70088f1f"
+    "pages/google-forms-alternative.vue": "1fa511bee37b491a73b53232059aefdaa5c49b99"
   },
   "pages/google-forms-alternative.fr.vue": {
-    "pages/google-forms-alternative.vue": "7094c0ac762157167a0a77c91dd1f94c70088f1f"
+    "pages/google-forms-alternative.vue": "1fa511bee37b491a73b53232059aefdaa5c49b99"
   },
   "pages/google-forms-alternative.pt.vue": {
-    "pages/google-forms-alternative.vue": "7094c0ac762157167a0a77c91dd1f94c70088f1f"
+    "pages/google-forms-alternative.vue": "1fa511bee37b491a73b53232059aefdaa5c49b99"
   },
   "pages/index.de.vue": {
     "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
@@ -180,16 +180,16 @@
     "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
   },
   "pages/jotform-alternative.de.vue": {
-    "pages/jotform-alternative.vue": "f8ee60dbae1a26cec89803a2c678210951381973"
+    "pages/jotform-alternative.vue": "2350dce1f19771f0bc11ae9db71a55987204c83e"
   },
   "pages/jotform-alternative.es.vue": {
-    "pages/jotform-alternative.vue": "f8ee60dbae1a26cec89803a2c678210951381973"
+    "pages/jotform-alternative.vue": "2350dce1f19771f0bc11ae9db71a55987204c83e"
   },
   "pages/jotform-alternative.fr.vue": {
-    "pages/jotform-alternative.vue": "f8ee60dbae1a26cec89803a2c678210951381973"
+    "pages/jotform-alternative.vue": "2350dce1f19771f0bc11ae9db71a55987204c83e"
   },
   "pages/jotform-alternative.pt.vue": {
-    "pages/jotform-alternative.vue": "f8ee60dbae1a26cec89803a2c678210951381973"
+    "pages/jotform-alternative.vue": "2350dce1f19771f0bc11ae9db71a55987204c83e"
   },
   "pages/plugins/canva-form-builder.de.vue": {
     "pages/plugins/canva-form-builder.vue": "1c499604c4f6d65a4888df91e784c68052108b44"
@@ -240,16 +240,16 @@
     "pages/questionnaire-maker.vue": "9ead879c3ab8cd2239484535671a88e7210ea130"
   },
   "pages/surveymonkey-alternative.de.vue": {
-    "pages/surveymonkey-alternative.vue": "a4c5aa95b1eef8d8666480457053282061e09a0c"
+    "pages/surveymonkey-alternative.vue": "7e9cc4f0c38eb495809d0453fbeccbc2256f1430"
   },
   "pages/surveymonkey-alternative.es.vue": {
-    "pages/surveymonkey-alternative.vue": "a4c5aa95b1eef8d8666480457053282061e09a0c"
+    "pages/surveymonkey-alternative.vue": "7e9cc4f0c38eb495809d0453fbeccbc2256f1430"
   },
   "pages/surveymonkey-alternative.fr.vue": {
-    "pages/surveymonkey-alternative.vue": "a4c5aa95b1eef8d8666480457053282061e09a0c"
+    "pages/surveymonkey-alternative.vue": "7e9cc4f0c38eb495809d0453fbeccbc2256f1430"
   },
   "pages/surveymonkey-alternative.pt.vue": {
-    "pages/surveymonkey-alternative.vue": "a4c5aa95b1eef8d8666480457053282061e09a0c"
+    "pages/surveymonkey-alternative.vue": "7e9cc4f0c38eb495809d0453fbeccbc2256f1430"
   },
   "pages/test-creator.de.vue": {
     "pages/test-creator.vue": "375723bc75f95dca676d63f442757a6171a9a2bf"
@@ -276,16 +276,16 @@
     "pages/tools/fillable-pdf-creator.vue": "48b1f095cdd93b1f50b2e0646bdb6dd3e1a06455"
   },
   "pages/typeform-alternative.de.vue": {
-    "pages/typeform-alternative.vue": "feb9fbbe6d1079acb79aa282a18aa62fac4ded66"
+    "pages/typeform-alternative.vue": "788cc8402fc9bea3778c97d68635e2bbe37923b6"
   },
   "pages/typeform-alternative.es.vue": {
-    "pages/typeform-alternative.vue": "feb9fbbe6d1079acb79aa282a18aa62fac4ded66"
+    "pages/typeform-alternative.vue": "788cc8402fc9bea3778c97d68635e2bbe37923b6"
   },
   "pages/typeform-alternative.fr.vue": {
-    "pages/typeform-alternative.vue": "feb9fbbe6d1079acb79aa282a18aa62fac4ded66"
+    "pages/typeform-alternative.vue": "788cc8402fc9bea3778c97d68635e2bbe37923b6"
   },
   "pages/typeform-alternative.pt.vue": {
-    "pages/typeform-alternative.vue": "feb9fbbe6d1079acb79aa282a18aa62fac4ded66"
+    "pages/typeform-alternative.vue": "788cc8402fc9bea3778c97d68635e2bbe37923b6"
   },
   "public/ai-form-builder-motion/index.de.html": {
     "public/ai-form-builder-motion/index.html": "7355cb4760262235d8fb46b18a32dd8b809c1744"

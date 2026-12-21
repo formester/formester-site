@@ -1,7 +1,7 @@
 <template>
   <div>
     <HeroV2
-      description="Erstellen, gestalten und betten Sie leistungsstarke Formulare in Ihre Canva-Website ein, in wenigen Minuten und ohne Programmierkenntnisse. Sammeln Sie mit Formester sicher Leads, Feedback und Zahlungen."
+      description="Erstellen, gestalten und betten Sie ein Canva-Kontaktformular und weitere leistungsstarke Formulare in Ihre Canva-Website ein, in wenigen Minuten und ohne Programmierkenntnisse. Sammeln Sie mit Formester sicher Leads, Feedback und Zahlungen."
       :trustText="`✓ Free-Tarif · ✓ Höhere Einreichungslimits · ✓ Von über ${USER_COUNT} Nutzern verwendet`"
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
@@ -279,7 +279,7 @@ const c0_mockupHtml =
 const c0_title = [
   {
     id: 5278,
-    text: 'Canva Formular erstellen für ',
+    text: 'Canva-Kontaktformular erstellen für ',
     highlight: false,
     color: '#475467',
     bold: false,
@@ -440,10 +440,10 @@ const c8_buttons = [
 
 useLocalizedHead()
 
-const PAGE_URL = 'https://formester.com/de/canva-formular/'
-const TITLE = 'Canva Formular erstellen und einbetten | Formester'
+const PAGE_URL = 'https://formester.com/de/canva-kontaktformular/'
+const TITLE = 'Canva-Kontaktformular erstellen und einbetten | Formester'
 const DESCRIPTION =
-  'Erstellen Sie ein Canva Formular und betten Sie es in Ihre Canva-Website ein. Ohne Code, sicher, DSGVO-konform. Jetzt kostenlos starten.'
+  'Erstellen Sie ein Canva-Kontaktformular und betten Sie es in Ihre Canva-Website ein. Ohne Code, sicher, DSGVO-konform. Jetzt kostenlos starten.'
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 const faqs = [
   {

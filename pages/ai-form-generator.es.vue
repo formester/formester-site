@@ -228,7 +228,7 @@
               <p class="fmstr-cmp-afg-compare__note">
                 Todos los planes de Formester, incluido Free, tienen formularios, respuestas y campos ilimitados. Los
                 planes de pago agregan funciones. En la mayoría de las alternativas, los planes de pago suben los
-                límites de uso. Precios revisados por última vez en agosto de 2026, en dólares estadounidenses.
+                límites de uso. Precios en dólares estadounidenses.
               </p>
             </div>
           </section>

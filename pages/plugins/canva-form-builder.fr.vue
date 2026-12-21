@@ -1,7 +1,7 @@
 <template>
   <div>
     <HeroV2
-      description="Créez, personnalisez et intégrez de puissants formulaires à votre site Canva en quelques minutes. Sans code. Collectez des contacts, des avis et des paiements en toute sécurité avec Formester."
+      description="Créez un formulaire Canva : personnalisez et intégrez de puissants formulaires à votre site Canva en quelques minutes. Sans code. Collectez des contacts, des avis et des paiements en toute sécurité avec Formester."
       :trustText="`✓ Offre gratuite · ✓ Limites d’envois plus élevées · ✓ Plus de ${USER_COUNT} utilisateurs nous font confiance`"
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"

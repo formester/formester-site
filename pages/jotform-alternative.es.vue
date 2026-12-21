@@ -15,8 +15,8 @@
 
               <p class="fmstr-cmp-jot-hero__sub">
                 Si buscas una alternativa a Jotform, Formester incluye en el plan gratis la generación de formularios
-                con IA, las PWA sin conexión y los pagos. Jotform reserva cada una para los planes de pago o para su
-                plan Gold de US$99 al mes.
+                con IA, las PWA sin conexión y los pagos, con formularios y respuestas sin límite. El plan gratis de
+                Jotform se queda en 5 formularios y 100 respuestas al mes, y su plan Gold cuesta US$99 al mes.
               </p>
 
               <div class="fmstr-cmp-jot-hero__cta-row">
@@ -168,7 +168,6 @@
                 </h2>
                 <p class="fmstr-cmp-jot-glance__sub">
                   Lo que más pesa en la decisión, antes de leer el resto de esta comparación de alternativas a Jotform.
-                  Verificado en la página de precios de Jotform, en mayo de 2026.
                 </p>
               </header>
 
@@ -226,11 +225,6 @@
                   </tbody>
                 </table>
               </div>
-
-              <p class="fmstr-cmp-jot-glance__note">
-                Datos de precios y funciones verificados en mayo de 2026. Revisa siempre las páginas de precios vigentes
-                antes de firmar un contrato.
-              </p>
             </div>
           </section>
         </div>
@@ -248,8 +242,7 @@
                   Por qué los equipos dejan Jotform.
                 </h2>
                 <p class="fmstr-cmp-jot-why-leave__sub">
-                  Cuatro motivos que nos han dado los equipos que se pasan a Formester. Salen de reseñas de G2, Capterra
-                  y Reddit y de las páginas de precios de los proveedores, no son inventados.
+                  Cuatro motivos que nos han dado los equipos que se pasan a Formester.
                 </p>
               </header>
 
@@ -308,10 +301,7 @@
                 <h2 id="fmstr-cmp-jot-free-heading" class="fmstr-cmp-jot-free__heading">
                   Plan gratis: Formester frente a Jotform, lado a lado.
                 </h2>
-                <p class="fmstr-cmp-jot-free__sub">
-                  Lo que permite de verdad cada plan gratis, punto por punto. Verificado en las páginas de precios
-                  vigentes, en mayo de 2026.
-                </p>
+                <p class="fmstr-cmp-jot-free__sub">Lo que permite de verdad cada plan gratis, punto por punto.</p>
               </header>
 
               <div class="fmstr-cmp-jot-free__table-wrap">
@@ -351,7 +341,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-free__attr">Cobro de pagos integrado</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Sí (Stripe, PayPal)</td>
+                      <td class="fmstr-cmp-jot-free__cell--formester">Sí (Stripe, PayPal, Authorize.Net)</td>
                       <td>No (solo en planes de pago)</td>
                     </tr>
                     <tr>
@@ -399,8 +389,7 @@
                   Precios de Jotform y Formester, plan por plan.
                 </h2>
                 <p class="fmstr-cmp-jot-pricing__sub">
-                  Se muestra el pago anual donde corresponde. Verificado de nuevo en la página de precios vigente de
-                  Jotform, en mayo de 2026. Todos los precios están en dólares estadounidenses (USD).
+                  Se muestra el pago anual donde corresponde. Todos los precios están en dólares estadounidenses (USD).
                 </p>
               </header>
 
@@ -442,7 +431,7 @@
                       </td>
                       <td>Silver · US$39 al mes con pago anual, 2.500 respuestas</td>
                       <td class="fmstr-cmp-jot-pricing__note">
-                        Formester da 6 veces más respuestas por unos US$6 más al mes
+                        Formester no tiene límite de respuestas; Silver se queda en 2.500 al mes
                       </td>
                     </tr>
                     <tr>
@@ -472,8 +461,7 @@
                 </h2>
                 <p class="fmstr-cmp-jot-paid__sub">
                   Lo que se desbloquea en los planes de pago de cada herramienta, agrupado según el motivo por el que
-                  los equipos que buscan una alternativa mejoran de plan. Verificado en las páginas de precios vigentes,
-                  en mayo de 2026.
+                  los equipos que buscan una alternativa mejoran de plan.
                 </p>
               </header>
 
@@ -612,11 +600,6 @@
                   </tbody>
                 </table>
               </div>
-
-              <p class="fmstr-cmp-jot-paid__note">
-                Datos de precios y funciones verificados en mayo de 2026 en las páginas de precios vigentes. Vuelve a
-                comprobarlos antes de decidir un contrato.
-              </p>
             </div>
           </section>
         </div>
@@ -866,8 +849,9 @@
                   Los datos de tus formularios, listos para la IA que ya usas.
                 </h2>
                 <p class="fmstr-cmp-jot-api-mcp__intro">
-                  Cada formulario de Formester incluye una API REST y un servidor MCP. Los envíos no se quedan en un
-                  CSV. Es la alternativa a Jotform pensada para equipos que usan agentes de IA sobre sus datos.
+                  Todos los planes de Formester incluyen un servidor MCP, y el plan Business añade acceso a la API REST.
+                  Los envíos no se quedan en un CSV. Es la alternativa a Jotform pensada para equipos que usan agentes
+                  de IA sobre sus datos.
                 </p>
               </header>
 
@@ -1009,8 +993,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-jot-why-pick__title">Pagos integrados en el plan gratis</h3>
                   <p class="fmstr-cmp-jot-why-pick__body">
-                    Integración con Stripe y PayPal desde el primer día. Sin complementos ni mejoras de plan. La mayoría
-                    de los equipos que dejan Jotform citan esto como la función decisiva.
+                    Integración con Stripe, PayPal y Authorize.Net desde el primer día. Sin complementos ni mejoras de
+                    plan. La mayoría de los equipos que dejan Jotform citan esto como la función decisiva.
                   </p>
                 </article>
                 <article class="fmstr-cmp-jot-why-pick__card">
@@ -1248,8 +1232,9 @@
                       cita veterinaria, declaración inmobiliaria), es probable que ya haya un punto de partida.
                     </li>
                     <li>
-                      <strong>Más de 40 pasarelas de pago</strong> sirven a equipos de todo el mundo que necesitan
-                      proveedores que Formester no tiene: Authorize.Net, Mollie, Square en algunas regiones y más.
+                      <strong>Más de 40 pasarelas de pago</strong> sirven a equipos de todo el mundo que necesitan más
+                      proveedores que los de Formester (Stripe, PayPal y Authorize.Net): Mollie, Square en algunas
+                      regiones y más.
                     </li>
                     <li>
                       Para ser sinceros: esa amplitud es real. Somos buena opción cuando pesan más la generación con IA,
@@ -1315,6 +1300,30 @@
                   <h3 class="fmstr-cmp-jot-other-alts__name">Alternativa a Zoho Forms (en inglés)</h3>
                   <p class="fmstr-cmp-jot-other-alts__bestfor">
                     Ideal para quienes usan Zoho CRM y quieren HIPAA, SOC 2 e ISO 27001 en el mismo producto.
+                  </p>
+                  <span class="fmstr-cmp-jot-other-alts__link">Comparar →</span>
+                </a>
+                <a class="fmstr-cmp-jot-other-alts__tile" :href="lp('/typeform-alternative/')">
+                  <h3 class="fmstr-cmp-jot-other-alts__name">Alternativa a Typeform</h3>
+                  <p class="fmstr-cmp-jot-other-alts__bestfor">
+                    Ideal para equipos que quieren formularios al estilo Typeform sin el límite de 100 respuestas al mes
+                    del plan Basic (US$28 al mes con pago anual).
+                  </p>
+                  <span class="fmstr-cmp-jot-other-alts__link">Comparar →</span>
+                </a>
+                <a class="fmstr-cmp-jot-other-alts__tile" :href="lp('/surveymonkey-alternative/')">
+                  <h3 class="fmstr-cmp-jot-other-alts__name">Alternativa a SurveyMonkey</h3>
+                  <p class="fmstr-cmp-jot-other-alts__bestfor">
+                    Ideal para equipos que necesitan formularios tipo encuesta y quieren comparar SurveyMonkey Advantage
+                    (US$39 al mes) con Formester Personal (US$12 al mes).
+                  </p>
+                  <span class="fmstr-cmp-jot-other-alts__link">Comparar →</span>
+                </a>
+                <a class="fmstr-cmp-jot-other-alts__tile" :href="lp('/tally-forms-alternative/')">
+                  <h3 class="fmstr-cmp-jot-other-alts__name">Alternativa a Tally (en inglés)</h3>
+                  <p class="fmstr-cmp-jot-other-alts__bestfor">
+                    Ideal para equipos que valoran el plan gratis ilimitado de Tally pero quieren creación de
+                    formularios con IA y correos a quienes responden en el plan Free.
                   </p>
                   <span class="fmstr-cmp-jot-other-alts__link">Comparar →</span>
                 </a>
@@ -1619,16 +1628,13 @@
                 </div>
 
                 <aside class="fmstr-cmp-jot-privacy__card">
-                  <span class="fmstr-cmp-jot-privacy__pill">DPA §4.4 · enero de 2026</span>
+                  <span class="fmstr-cmp-jot-privacy__pill">DPA §4.4</span>
                   <blockquote class="fmstr-cmp-jot-privacy__quote">
                     “Formester no usará los Datos del Cliente con fines de analítica, publicidad, marketing ni
                     entrenamiento de modelos de inteligencia artificial o aprendizaje automático, salvo en lo
                     estrictamente necesario para prestar los Servicios.”
                   </blockquote>
                   <hr class="fmstr-cmp-jot-privacy__divider" />
-                  <p class="fmstr-cmp-jot-privacy__cite">
-                    Formester Data Processing Addendum (DPA), vigente desde enero de 2026. Traducido del inglés.
-                  </p>
                   <div class="fmstr-cmp-jot-privacy__links">
                     <a :href="lp('/dpa/')">Leer el DPA →</a>
                     <a :href="lp('/security/')">Resumen de seguridad →</a>
@@ -1777,7 +1783,7 @@ const lp = useLocalePath()
 const PAGE_URL = 'https://formester.com/es/alternativa-a-jotform/'
 const TITLE = 'Alternativa a Jotform gratis: IA y pagos sin comisión'
 const DESCRIPTION =
-  'Alternativa a Jotform gratis con IA, dominio propio y lógica condicional. 1.000 respuestas por US$12 al mes (pago anual) y 0 % de comisión en pagos.'
+  'Alternativa a Jotform gratis con IA, dominio propio y lógica condicional. respuestas sin límite en el plan Free y planes de pago desde US$12 al mes (pago anual). 0 % de comisión en pagos.'
 const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
 
 const c2_title = [
@@ -2016,7 +2022,7 @@ const c20_faqList = [
   {
     id: 3417,
     header: '¿Formester cobra pagos como Jotform?',
-    body: 'Sí. Formester incluye Stripe y PayPal integrados en todos los planes, también en Free. No hay comisión por transacción. Jotform cobra una comisión del 3 % en los planes Bronze y Silver; la comisión solo se elimina en Gold (US$99 al mes) y superiores.',
+    body: 'Sí. Formester incluye Stripe, PayPal y Authorize.Net integrados en todos los planes, también en Free. No hay comisión por transacción. Jotform cobra una comisión del 3 % en los planes Bronze y Silver; la comisión solo se elimina en Gold (US$99 al mes) y superiores.',
     body_markdown: '',
     list: [],
   },
@@ -2188,6 +2194,9 @@ useJsonld([
         '@type': 'FAQPage',
         inLanguage: 'es',
         mainEntity: [
+          faqEntity(3417),
+          faqEntity(3421),
+          faqEntity(3425),
           faqEntity(3423),
           faqEntity(3419),
           faqEntity(3418),

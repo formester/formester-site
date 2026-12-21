@@ -13,8 +13,9 @@
               </h1>
 
               <p class="fmstr-cmp-jot-hero__sub">
-                Formester bietet KI-Formularerstellung, Offline-PWAs und Zahlungen schon im Free-Tarif. Bei Jotform gibt
-                es jedes davon nur in bezahlten Tarifen oder im Gold-Tarif für 99 $ im Monat.
+                Formester bietet KI-Formularerstellung, Offline-PWAs und Zahlungen schon im Free-Tarif, mit unbegrenzten
+                Formularen und Antworten. Der Free-Tarif von Jotform endet bei 5 Formularen und 100 Antworten im Monat,
+                und der Gold-Tarif kostet 99 $ im Monat.
               </p>
 
               <div class="fmstr-cmp-jot-hero__cta-row">
@@ -165,8 +166,7 @@
                   Formester und Jotform im Vergleich: fünf Merkmale.
                 </h2>
                 <p class="fmstr-cmp-jot-glance__sub">
-                  Das Wichtigste vorab, bevor Sie den Rest dieses Vergleichs der Jotform Alternative lesen. Geprüft
-                  anhand der Preisseite von Jotform, Mai 2026.
+                  Das Wichtigste vorab, bevor Sie den Rest dieses Vergleichs der Jotform Alternative lesen.
                 </p>
               </header>
 
@@ -226,11 +226,6 @@
                   </tbody>
                 </table>
               </div>
-
-              <p class="fmstr-cmp-jot-glance__note">
-                Preise und Funktionen geprüft im Mai 2026. Prüfen Sie die aktuellen Preisseiten, bevor Sie einen Vertrag
-                unterschreiben.
-              </p>
             </div>
           </section>
         </div>
@@ -248,8 +243,7 @@
                   Warum Teams Jotform verlassen.
                 </h2>
                 <p class="fmstr-cmp-jot-why-leave__sub">
-                  Vier Gründe, die uns Teams beim Wechsel zu Formester genannt haben. Sie stammen aus Bewertungen auf
-                  G2, Capterra und Reddit sowie von den Preisseiten der Anbieter und sind nicht erfunden.
+                  Vier Gründe, die uns Teams beim Wechsel zu Formester genannt haben.
                 </p>
               </header>
 
@@ -306,8 +300,7 @@
                   Free-Tarif: Formester und Jotform im direkten Vergleich.
                 </h2>
                 <p class="fmstr-cmp-jot-free__sub">
-                  Was Sie mit dem jeweiligen kostenlosen Tarif tatsächlich tun können, Zeile für Zeile. Geprüft anhand
-                  der aktuellen Preisseiten, Mai 2026.
+                  Was Sie mit dem jeweiligen kostenlosen Tarif tatsächlich tun können, Zeile für Zeile.
                 </p>
               </header>
 
@@ -348,7 +341,7 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-jot-free__attr">Integrierte Zahlungen</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Ja (Stripe, PayPal)</td>
+                      <td class="fmstr-cmp-jot-free__cell--formester">Ja (Stripe, PayPal, Authorize.Net)</td>
                       <td>Nein (nur bezahlt)</td>
                     </tr>
                     <tr>
@@ -398,8 +391,7 @@
                   Jotform und Formester: Preise, Tarif für Tarif.
                 </h2>
                 <p class="fmstr-cmp-jot-pricing__sub">
-                  Falls verfügbar, ist der Preis bei jährlicher Abrechnung angegeben. Erneut geprüft anhand der
-                  aktuellen Preisseite von Jotform, Mai 2026. Alle Preise in US-Dollar.
+                  Falls verfügbar, ist der Preis bei jährlicher Abrechnung angegeben. Alle Preise in US-Dollar.
                 </p>
               </header>
 
@@ -441,7 +433,7 @@
                       </td>
                       <td>Silver · 39 $/Monat bei jährlicher Zahlung, 2.500 Antworten</td>
                       <td class="fmstr-cmp-jot-pricing__note">
-                        Formester bietet 6-mal so viele Antworten für etwa 6 $ im Monat mehr
+                        Formester hat kein Antwortlimit; Silver endet bei 2.500 Antworten im Monat
                       </td>
                     </tr>
                     <tr>
@@ -471,8 +463,7 @@
                 </h2>
                 <p class="fmstr-cmp-jot-paid__sub">
                   Was in den bezahlten Tarifen des jeweiligen Tools freigeschaltet wird, gruppiert nach den Gründen, aus
-                  denen Teams auf der Suche nach einer Alternative tatsächlich upgraden. Geprüft anhand der aktuellen
-                  Preisseiten, Mai 2026.
+                  denen Teams auf der Suche nach einer Alternative tatsächlich upgraden.
                 </p>
               </header>
 
@@ -613,11 +604,6 @@
                   </tbody>
                 </table>
               </div>
-
-              <p class="fmstr-cmp-jot-paid__note">
-                Preise und Funktionen im Mai 2026 anhand der aktuellen Preisseiten geprüft. Prüfen Sie vor einer
-                Vertragsentscheidung erneut.
-              </p>
             </div>
           </section>
         </div>
@@ -866,8 +852,9 @@
                   Ihre Formulardaten, bereit für die KI, die Sie schon nutzen.
                 </h2>
                 <p class="fmstr-cmp-jot-api-mcp__intro">
-                  Jedes Formester-Formular kommt mit einer REST-API und einem MCP-Server. Einreichungen enden nicht in
-                  einer CSV-Datei. Die Jotform Alternative für Teams, die KI-Agenten auf ihren Daten laufen lassen.
+                  Jeder Formester-Tarif enthält einen MCP-Server, und der Business-Tarif bringt zusätzlich den
+                  REST-API-Zugang. Einreichungen enden nicht in einer CSV-Datei. Die Jotform Alternative für Teams, die
+                  KI-Agenten auf ihren Daten laufen lassen.
                 </p>
               </header>
 
@@ -1009,8 +996,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-jot-why-pick__title">Zahlungen im Free-Tarif inklusive</h3>
                   <p class="fmstr-cmp-jot-why-pick__body">
-                    Stripe und PayPal gibt es vom ersten Tag an. Ohne Zusatzmodul, ohne Upgrade. Die meisten Teams, die
-                    von Jotform wechseln, nennen das als ausschlaggebende Funktion.
+                    Stripe, PayPal und Authorize.Net gibt es vom ersten Tag an. Ohne Zusatzmodul, ohne Upgrade. Die
+                    meisten Teams, die von Jotform wechseln, nennen das als ausschlaggebende Funktion.
                   </p>
                 </article>
                 <article class="fmstr-cmp-jot-why-pick__card">
@@ -1250,8 +1237,8 @@
                       Immobilienauskunft), gibt es wahrscheinlich eine Vorlage als Ausgangspunkt.
                     </li>
                     <li>
-                      <strong>Über 40 Zahlungsanbieter</strong> decken globale Teams ab, die Anbieter brauchen, die
-                      Formester nicht hat: Authorize.Net, Mollie, in einigen Regionen Square und mehr.
+                      <strong>Über 40 Zahlungsanbieter</strong> decken globale Teams ab, die mehr Anbieter brauchen als
+                      Formester mit Stripe, PayPal und Authorize.Net: Mollie, in einigen Regionen Square und mehr.
                     </li>
                     <li>
                       Ehrlicher Kompromiss: Diese Breite ist real. Wir passen, wenn KI-Erstellung, MCP für Entwickler
@@ -1319,6 +1306,30 @@
                   <h3 class="fmstr-cmp-jot-other-alts__name">Zoho-Forms-Alternative</h3>
                   <p class="fmstr-cmp-jot-other-alts__bestfor">
                     Am besten für Zoho-CRM-Nutzer, die HIPAA, SOC 2 und ISO 27001 im selben Produkt wollen.
+                  </p>
+                  <span class="fmstr-cmp-jot-other-alts__link">Vergleichen (Englisch) →</span>
+                </a>
+                <a class="fmstr-cmp-jot-other-alts__tile" :href="lp('/typeform-alternative/')">
+                  <h3 class="fmstr-cmp-jot-other-alts__name">Typeform-Alternative</h3>
+                  <p class="fmstr-cmp-jot-other-alts__bestfor">
+                    Am besten für Teams, die Formulare im Typeform-Stil ohne das Limit von 100 Antworten im Monat im
+                    Basic-Tarif (28 $/Monat bei jährlicher Zahlung) wollen.
+                  </p>
+                  <span class="fmstr-cmp-jot-other-alts__link">Vergleichen →</span>
+                </a>
+                <a class="fmstr-cmp-jot-other-alts__tile" :href="lp('/surveymonkey-alternative/')">
+                  <h3 class="fmstr-cmp-jot-other-alts__name">SurveyMonkey-Alternative</h3>
+                  <p class="fmstr-cmp-jot-other-alts__bestfor">
+                    Am besten für Teams, die umfragenahe Formulare brauchen und SurveyMonkey Advantage (39 $/Monat) mit
+                    Formester Personal (12 $/Monat) vergleichen wollen.
+                  </p>
+                  <span class="fmstr-cmp-jot-other-alts__link">Vergleichen →</span>
+                </a>
+                <a class="fmstr-cmp-jot-other-alts__tile" :href="lp('/tally-forms-alternative/')">
+                  <h3 class="fmstr-cmp-jot-other-alts__name">Tally-Alternative</h3>
+                  <p class="fmstr-cmp-jot-other-alts__bestfor">
+                    Am besten für Teams, die den unbegrenzten Free-Tarif von Tally mögen, aber KI-Formularerstellung und
+                    E-Mails an Antwortende im Free-Tarif wollen.
                   </p>
                   <span class="fmstr-cmp-jot-other-alts__link">Vergleichen (Englisch) →</span>
                 </a>
@@ -1615,16 +1626,13 @@
                 </div>
 
                 <aside class="fmstr-cmp-jot-privacy__card">
-                  <span class="fmstr-cmp-jot-privacy__pill">AVV §4.4 · Januar 2026</span>
+                  <span class="fmstr-cmp-jot-privacy__pill">AVV §4.4</span>
                   <blockquote class="fmstr-cmp-jot-privacy__quote">
                     „Formester darf Kundendaten nicht für Analysen, Werbung, Marketing oder das Training von Modellen
                     für künstliche Intelligenz oder maschinelles Lernen verwenden, außer soweit dies zur Erbringung der
                     Dienste unbedingt erforderlich ist.“
                   </blockquote>
                   <hr class="fmstr-cmp-jot-privacy__divider" />
-                  <p class="fmstr-cmp-jot-privacy__cite">
-                    Formester-Auftragsverarbeitungsvertrag (AVV), gültig ab Januar 2026. Aus dem Englischen übersetzt.
-                  </p>
                   <div class="fmstr-cmp-jot-privacy__links">
                     <a :href="lp('/dpa/')">AVV lesen (Englisch) →</a>
                     <a :href="lp('/security/')">Sicherheitsübersicht (Englisch) →</a>
@@ -1773,7 +1781,7 @@ const lp = useLocalePath()
 const PAGE_URL = 'https://formester.com/de/jotform-alternative/'
 const TITLE = 'Jotform Alternative kostenlos: KI und 0 % Zahlungsgebühren'
 const DESCRIPTION =
-  'Jotform Alternative mit kostenloser KI, eigener Domain und bedingter Logik: 1.000 Antworten für 12 $ im Monat, jährlich abgerechnet. 0 % Zahlungsgebühren.'
+  'Jotform Alternative mit kostenloser KI, eigener Domain und bedingter Logik: unbegrenzte Antworten im Free-Tarif, bezahlte Tarife ab 12 $ im Monat bei jährlicher Zahlung. 0 % Zahlungsgebühren.'
 const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
 
 const c2_title = [
@@ -2014,7 +2022,7 @@ const c20_faqList = [
   {
     id: 3417,
     header: 'Kann Formester Zahlungen annehmen wie Jotform?',
-    body: 'Ja. Formester bietet Stripe und PayPal nativ in jedem Tarif, auch im Free-Tarif. Es gibt keine Provision pro Transaktion. Jotform erhebt in den Tarifen Bronze und Silver eine Provision von 3 %. Sie entfällt erst bei Gold (99 $ pro Monat) und darüber.',
+    body: 'Ja. Formester bietet Stripe, PayPal und Authorize.Net nativ in jedem Tarif, auch im Free-Tarif. Es gibt keine Provision pro Transaktion. Jotform erhebt in den Tarifen Bronze und Silver eine Provision von 3 %. Sie entfällt erst bei Gold (99 $ pro Monat) und darüber.',
     body_markdown: '',
     list: [],
   },
@@ -2076,9 +2084,6 @@ const c20_faqList = [
     list: [],
   },
 ]
-// The structured data lists the same six questions as the English page.
-const jsonLdFaqIds = [3423, 3419, 3418, 3420, 3422, 3424]
-
 useLocalizedHead()
 
 useHead({
@@ -2211,16 +2216,14 @@ useJsonld([
         '@id': `${PAGE_URL}#faq`,
         '@type': 'FAQPage',
         inLanguage: 'de',
-        mainEntity: c20_faqList
-          .filter((faq) => jsonLdFaqIds.includes(faq.id))
-          .map(({ header, body }) => ({
-            name: header,
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: body,
-              '@type': 'Answer',
-            },
-          })),
+        mainEntity: c20_faqList.map(({ header, body }) => ({
+          name: header,
+          '@type': 'Question',
+          acceptedAnswer: {
+            text: body,
+            '@type': 'Answer',
+          },
+        })),
       },
     ],
     '@context': 'https://schema.org',

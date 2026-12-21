@@ -1,7 +1,7 @@
 <template>
   <div>
     <HeroV2
-      description="Fügen Sie einem Formular ein Unterschriftsfeld hinzu und holen Sie die elektronische Unterschrift rechtsgültig zusammen mit der Einreichung ein. Ideal für Verträge, Vereinbarungen, Einverständniserklärungen und Freigaben."
+      description="Elektronische Unterschrift erstellen: Fügen Sie einem Formular ein Unterschriftsfeld hinzu und holen Sie die Unterschrift rechtsgültig zusammen mit der Einreichung ein. Ideal für Verträge, Vereinbarungen, Einverständniserklärungen und Freigaben."
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
       blobColorC="#f4efff"
@@ -89,7 +89,7 @@ const c0_mockupHtml =
 const c0_title = [
   {
     id: 4702,
-    text: 'Elektronische Unterschrift ',
+    text: 'Elektronische Unterschrift erstellen ',
     highlight: false,
     color: '#475467',
     bold: false,
@@ -645,7 +645,7 @@ const c8_buttons = [
 useLocalizedHead()
 
 useHead({
-  title: 'Elektronische Unterschrift im Online-Formular | Formester',
+  title: 'Elektronische Unterschrift erstellen im Formular | Formester',
   link: [
     {
       hid: 'canonical',
@@ -662,7 +662,7 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'Elektronische Unterschrift im Formular einholen: Unterschriftsfeld hinzufügen, rechtsgültige Unterschriften mit der Einreichung erhalten. Verschlüsselt, mobil.',
+        'Elektronische Unterschrift erstellen: Unterschriftsfeld hinzufügen, rechtsgültige Unterschriften mit der Einreichung erhalten. Verschlüsselt, mobil.',
     },
     {
       hid: 'og:site_name',
@@ -682,13 +682,13 @@ useHead({
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'Elektronische Unterschrift im Online-Formular | Formester',
+      content: 'Elektronische Unterschrift erstellen im Formular | Formester',
     },
     {
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Elektronische Unterschrift im Formular einholen: Unterschriftsfeld hinzufügen, rechtsgültige Unterschriften mit der Einreichung erhalten. Verschlüsselt, mobil.',
+        'Elektronische Unterschrift erstellen: Unterschriftsfeld hinzufügen, rechtsgültige Unterschriften mit der Einreichung erhalten. Verschlüsselt, mobil.',
     },
     {
       hid: 'og:image',
@@ -712,13 +712,13 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Elektronische Unterschrift im Online-Formular | Formester',
+      content: 'Elektronische Unterschrift erstellen im Formular | Formester',
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Elektronische Unterschrift im Formular einholen: Unterschriftsfeld hinzufügen, rechtsgültige Unterschriften mit der Einreichung erhalten. Verschlüsselt, mobil.',
+        'Elektronische Unterschrift erstellen: Unterschriftsfeld hinzufügen, rechtsgültige Unterschriften mit der Einreichung erhalten. Verschlüsselt, mobil.',
     },
     {
       hid: 'twitter:image',

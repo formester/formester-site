@@ -316,9 +316,9 @@
                 <article class="fmstr-cmp-tc-why-pick__card">
                   <h3 class="fmstr-cmp-tc-why-pick__title">Um cronômetro que começa onde você quiser</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Ative <strong>Timed Submissions</strong> nas configurações do formulário e dê aos alunos duas horas,
-                    40 minutos ou o tempo que precisar. Escolha a página em que o relógio começa, para que a página de
-                    instruções não consuma o tempo da prova.
+                    Ative <strong>Envios com tempo limite</strong> nas configurações do formulário e dê aos alunos duas
+                    horas, 40 minutos ou o tempo que precisar. Escolha a página em que o relógio começa, para que a
+                    página de instruções não consuma o tempo da prova.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -820,7 +820,7 @@ const steps = [
     id: 1,
     title: 'Gere a prova com IA',
     description_markdown:
-      'Entre na sua conta, clique em **New Form** e escolha **AI Quiz**. Digite seu prompt, como “Gere uma prova sobre mudanças climáticas”, e clique em **Generate**.',
+      'Entre na sua conta, clique em **Novo formulário** e escolha **Quiz com IA**. Digite seu prompt, como “Gere uma prova sobre mudanças climáticas”, e clique em **Gerar**.',
     cardImage: strapiImage(
       `${S3}Component_960_490ea62b2d.png`,
       'Captura de tela do criador de quiz com IA do Formester',
@@ -848,13 +848,13 @@ const steps = [
   {
     id: 4,
     title: 'Defina a pontuação ou os resultados',
-    description_markdown: `Para automatizar a pontuação, vá até a aba **“Advanced”**. Use o recurso **“Scored Quiz”** para atribuir pontos a cada resposta de cada pergunta.\n\nSe você quiser mostrar páginas de agradecimento diferentes conforme as respostas, use o recurso **[“Outcome Quiz” (em inglês)](${lp('/blog/how-to-create-an-outcome-quiz/')})**.`,
+    description_markdown: `Para automatizar a pontuação, vá até a aba **“Avançado”**. Use o recurso **“Quiz com pontuação”** para atribuir pontos a cada resposta de cada pergunta.\n\nSe você quiser mostrar páginas de agradecimento diferentes conforme as respostas, use o recurso **[“Quiz de resultado” (em inglês)](${lp('/blog/how-to-create-an-outcome-quiz/')})**.`,
     cardImage: strapiImage(`${S3}Component_964_71104b60cc.png`, 'Tela de pontuação do Formester', 682, 521),
   },
   {
     id: 5,
     title: 'Publique e compartilhe',
-    description_markdown: `Quando estiver satisfeito com o design e o funcionamento da prova, clique em **Publish.** Depois, vá até a aba **Share** para ajustar as configurações de compartilhamento.\n\nNela você pode **[limitar a data, o horário e o número de envios](${lp('/features/form-limiter/')})**. Para compartilhar a prova, é só copiar o link e enviá-lo para quem vai fazer a prova pelas redes sociais.`,
+    description_markdown: `Quando estiver satisfeito com o design e o funcionamento da prova, clique em **Publicar.** Depois, vá até a aba **Compartilhar** para ajustar as configurações de compartilhamento.\n\nNela você pode **[limitar a data, o horário e o número de envios](${lp('/features/form-limiter/')})**. Para compartilhar a prova, é só copiar o link e enviá-lo para quem vai fazer a prova pelas redes sociais.`,
     cardImage: strapiImage(`${S3}Component_965_30b36ae0c5.png`, 'Tela de publicação do Formester', 682, 521),
   },
   {
@@ -915,7 +915,7 @@ const extras = [
   {
     id: 2,
     title: 'Gerador de QR code',
-    description_markdown: `Se você quiser criar um QR code exclusivo para esta prova, use o **[gerador de QR code integrado](${lp('/features/qr-code-generator/')})**. Depois, é só compartilhar. \n\nVocê encontra esse recurso nas configurações de **“Share”**. Basta baixar o QR code gerado e compartilhar com quem vai fazer a prova.`,
+    description_markdown: `Se você quiser criar um QR code exclusivo para esta prova, use o **[gerador de QR code integrado](${lp('/features/qr-code-generator/')})**. Depois, é só compartilhar. \n\nVocê encontra esse recurso nas configurações de **“Compartilhar”**. Basta baixar o QR code gerado e compartilhar com quem vai fazer a prova.`,
     cardImage: {
       imageAlt: 'Captura de tela do gerador de QR code do Formester',
       imageUrl: `${S3}Component_925_3_badbf13f4c.png`,
@@ -1087,8 +1087,8 @@ const faqCategories = [
       },
       {
         header: 'Posso editar as perguntas que a IA gera?',
-        body: 'Sim. Reescreva qualquer enunciado, troque uma alternativa incorreta, mude uma resposta correta, ajuste os pontos ou gere de novo uma única pergunta sem mexer no resto. Nada é publicado até você clicar em Publish.',
-        body_markdown: `Sim. Reescreva qualquer enunciado, troque uma alternativa incorreta, mude uma resposta correta, ajuste os pontos ou gere de novo uma única pergunta sem mexer no resto. Nada é publicado até você clicar em **Publish**.`,
+        body: 'Sim. Reescreva qualquer enunciado, troque uma alternativa incorreta, mude uma resposta correta, ajuste os pontos ou gere de novo uma única pergunta sem mexer no resto. Nada é publicado até você clicar em Publicar.',
+        body_markdown: `Sim. Reescreva qualquer enunciado, troque uma alternativa incorreta, mude uma resposta correta, ajuste os pontos ou gere de novo uma única pergunta sem mexer no resto. Nada é publicado até você clicar em **Publicar**.`,
       },
       {
         header: 'Quais tipos de pergunta são aceitos?',
@@ -1114,8 +1114,8 @@ const faqCategories = [
       },
       {
         header: 'Posso definir um limite de tempo para a prova?',
-        body: 'Sim. Ative Timed Submissions em Form Behavior, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: como criar uma prova com tempo e pontuação negativa (em inglês).',
-        body_markdown: `Sim. Ative **Timed Submissions** em **Form Behavior**, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: [como criar uma prova com tempo e pontuação negativa (em inglês)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
+        body: 'Sim. Ative Envios com tempo limite em Comportamento do formulário, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: como criar uma prova com tempo e pontuação negativa (em inglês).',
+        body_markdown: `Sim. Ative **Envios com tempo limite** em **Comportamento do formulário**, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: [como criar uma prova com tempo e pontuação negativa (em inglês)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
         header: 'A IA também gera as respostas corretas?',

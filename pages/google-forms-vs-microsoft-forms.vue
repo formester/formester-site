@@ -268,9 +268,7 @@
               <h2 id="fmstr-cmp-gvm-glance-heading" class="fmstr-cmp-gvm-glance__heading">
                 Google Forms vs Microsoft Forms: where do they actually differ?
               </h2>
-              <p class="fmstr-cmp-gvm-glance__sub">
-                Head to head on the rows that decide it, verified against both vendors' own documentation.
-              </p>
+              <p class="fmstr-cmp-gvm-glance__sub">Head to head on the rows that decide it.</p>
             </div>
 
             <div class="fmstr-cmp-gvm-glance__table-wrap">

@@ -89,14 +89,14 @@ const c0_mockupHtml =
 const c0_title = [
   {
     id: 4850,
-    text: 'Machen Sie Ihr Formular ',
+    text: 'QR-Code-Generator: Machen Sie Ihr Formular ',
     highlight: false,
     color: '#475467',
     bold: false,
   },
   {
     id: 4851,
-    text: 'zum QR-Code zum Scannen und Öffnen',
+    text: 'zum QR-Code',
     highlight: true,
     color: '#475467',
     bold: false,

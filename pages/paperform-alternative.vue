@@ -580,7 +580,7 @@ const compareTables = [
       { text: 'Formester vs Paperform ', highlight: false },
       { text: 'pricing', highlight: true },
     ],
-    description: 'List prices in USD per month, as of October 2026.',
+    description: 'List prices in USD per month.',
     cols: [{ label: 'Formester', us: true }, { label: 'Paperform' }],
     rows: [
       {
@@ -609,7 +609,7 @@ const compareTables = [
       { text: 'free plan', highlight: true },
       { text: ' includes', highlight: false },
     ],
-    description: 'Paperform features from its pricing page as of October 2026.',
+    description: 'Paperform features from its pricing page.',
     cols: [{ label: 'Formester Free', us: true }, { label: 'Paperform Free' }],
     rows: [
       { label: 'Forms', values: ['Unlimited', 'Unlimited'] },
@@ -617,7 +617,7 @@ const compareTables = [
       { label: 'AI form creation', values: ['Included, 2 forms a day', 'Included'] },
       { label: 'Conditional logic', values: ['Personal plan, $12/mo', 'Included'] },
       { label: 'Signature field', values: ['Included', 'Included'] },
-      { label: 'Payments', values: ['Stripe and PayPal', 'Stripe, PayPal, Square and Braintree'] },
+      { label: 'Payments', values: ['Stripe, PayPal and Authorize.Net', 'Stripe, PayPal, Square and Braintree'] },
       { label: 'File upload storage', values: ['100 MB', '100 MB'] },
       { label: 'Emails to respondents', values: ['Included', 'Pro plan, $49/mo'] },
       { label: 'Quiz scoring', values: ['Included', 'Pro plan, $49/mo'] },
@@ -634,7 +634,7 @@ const compareTables = [
       { text: 'Which plan you need for ', highlight: false },
       { text: 'advanced features', highlight: true },
     ],
-    description: 'Prices per month, billed yearly, as of October 2026.',
+    description: 'Prices per month, billed yearly.',
     cols: [{ label: 'Formester', us: true }, { label: 'Paperform' }],
     rows: [
       { label: 'Remove branding', values: ['Personal, $12/mo', 'Pro, $49/mo'] },

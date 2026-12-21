@@ -358,7 +358,7 @@ const steps = [
     description_markdown: `Décrivez votre questionnaire, collez des questions que vous avez déjà ou [importez un PDF](${lp('/features/convert-pdf-to-fillable-form/')}) ou une image. L’IA rédige un brouillon avec les types de questions adaptés, comme des échelles de notation pour les opinions et des choix pour les faits. Vous pouvez aussi choisir un modèle ou partir d’une page blanche.`,
     cardImage: strapiImage(
       `${S3}Component_934_f8fc4b4797.png`,
-      'Ouvrir l’onglet « Create with AI » dans Formester',
+      'Ouvrir l’onglet « Créer avec l’IA » dans Formester',
       682,
       521,
     ),

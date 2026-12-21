@@ -319,9 +319,9 @@
                 <article class="fmstr-cmp-tc-why-pick__card">
                   <h3 class="fmstr-cmp-tc-why-pick__title">Un temporizador que empieza donde tú quieras</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Activa <strong>Timed Submissions</strong> en la configuración del formulario y da dos horas, 40
-                    minutos o el tiempo que necesites. Elige la página en la que empieza a correr el reloj, para que la
-                    página de instrucciones no consuma tiempo del examen.
+                    Activa <strong>Envíos con tiempo límite</strong> en la configuración del formulario y da dos horas,
+                    40 minutos o el tiempo que necesites. Elige la página en la que empieza a correr el reloj, para que
+                    la página de instrucciones no consuma tiempo del examen.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -824,7 +824,7 @@ const steps = [
     id: 1,
     title: 'Genera el examen con IA',
     description_markdown:
-      'Inicia sesión, haz clic en **New Form** y elige **AI Quiz**. Escribe tu prompt, por ejemplo “Genera un examen sobre el cambio climático”, y haz clic en **Generate**.',
+      'Inicia sesión, haz clic en **Nuevo formulario** y elige **Quiz con IA**. Escribe tu prompt, por ejemplo “Genera un examen sobre el cambio climático”, y haz clic en **Generar**.',
     cardImage: strapiImage(
       `${S3}Component_960_490ea62b2d.png`,
       'Captura del creador de quizzes con IA de Formester',
@@ -857,7 +857,7 @@ const steps = [
   {
     id: 4,
     title: 'Configura la puntuación o los resultados',
-    description_markdown: `Para automatizar la puntuación, ve a la pestaña **“Advanced”**. Usa la función **“Scored Quiz”** para asignar puntos a cada respuesta de cada pregunta.\n\nSi quieres mostrar páginas de agradecimiento distintas según las respuestas, usa la función **[“Outcome Quiz” (en inglés)](${lp('/blog/how-to-create-an-outcome-quiz/')})**.`,
+    description_markdown: `Para automatizar la puntuación, ve a la pestaña **“Avanzado”**. Usa la función **“Quiz con puntuación”** para asignar puntos a cada respuesta de cada pregunta.\n\nSi quieres mostrar páginas de agradecimiento distintas según las respuestas, usa la función **[“Quiz de resultados” (en inglés)](${lp('/blog/how-to-create-an-outcome-quiz/')})**.`,
     cardImage: strapiImage(
       `${S3}Component_964_71104b60cc.png`,
       'Captura de la configuración de puntos de Formester',
@@ -868,7 +868,7 @@ const steps = [
   {
     id: 5,
     title: 'Publica y comparte',
-    description_markdown: `Cuando te guste el diseño y el funcionamiento del examen, haz clic en **Publish**. Después ve a la pestaña **Share** para ajustar las opciones.\n\nAhí puedes **[limitar la fecha, la hora y la cantidad de envíos](${lp('/features/form-limiter/')})**. Para compartir el examen, solo copia el enlace y envíalo a quienes lo van a hacer por redes sociales.`,
+    description_markdown: `Cuando te guste el diseño y el funcionamiento del examen, haz clic en **Publicar**. Después ve a la pestaña **Compartir** para ajustar las opciones.\n\nAhí puedes **[limitar la fecha, la hora y la cantidad de envíos](${lp('/features/form-limiter/')})**. Para compartir el examen, solo copia el enlace y envíalo a quienes lo van a hacer por redes sociales.`,
     cardImage: strapiImage(
       `${S3}Component_965_30b36ae0c5.png`,
       'Captura de la pantalla para publicar en Formester',
@@ -879,7 +879,7 @@ const steps = [
   {
     id: 6,
     title: 'Analiza los resultados',
-    description_markdown: `Para analizar los resultados, ve a la pestaña **Results** y consulta las respuestas de los participantes. Después puedes exportarlas a un archivo CSV o **[conectar Google Sheets](${lp('/integrations/google-sheets/')})**.`,
+    description_markdown: `Para analizar los resultados, ve a la pestaña **Resultados** y consulta las respuestas de los participantes. Después puedes exportarlas a un archivo CSV o **[conectar Google Sheets](${lp('/integrations/google-sheets/')})**.`,
     cardImage: strapiImage(`${S3}Component_966_de4d539da9.png`, 'Captura de la analítica de Formester', 682, 521),
   },
 ]
@@ -934,7 +934,7 @@ const extras = [
   {
     id: 2,
     title: 'Generador de códigos QR',
-    description_markdown: `Si quieres crear un código QR único para este examen, usa el **[generador de códigos QR integrado](${lp('/features/qr-code-generator/')})** y compártelo con los demás.\n\nEncuentras esta función en la configuración de **“Share”**. Solo descarga el código QR generado y compártelo con quienes hacen el examen.`,
+    description_markdown: `Si quieres crear un código QR único para este examen, usa el **[generador de códigos QR integrado](${lp('/features/qr-code-generator/')})** y compártelo con los demás.\n\nEncuentras esta función en la configuración de **“Compartir”**. Solo descarga el código QR generado y compártelo con quienes hacen el examen.`,
     cardImage: {
       imageAlt: 'Captura del generador de códigos QR de Formester',
       imageUrl: `${S3}Component_925_3_badbf13f4c.png`,
@@ -1132,8 +1132,8 @@ const faqCategories = [
       },
       {
         header: '¿Puedo poner un límite de tiempo a mi examen?',
-        body: 'Sí. Activa Timed Submissions en Form Behavior, define el tiempo en horas, minutos o segundos y elige la página en la que empieza a correr el reloj. En los exámenes puedes combinar el temporizador con puntos negativos. Esta guía muestra las dos cosas: cómo crear un examen con tiempo y puntos negativos (en inglés).',
-        body_markdown: `Sí. Activa **Timed Submissions** en **Form Behavior**, define el tiempo en horas, minutos o segundos y elige la página en la que empieza a correr el reloj. En los exámenes puedes combinar el temporizador con puntos negativos. Esta guía muestra las dos cosas: [cómo crear un examen con tiempo y puntos negativos (en inglés)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
+        body: 'Sí. Activa “Envíos con tiempo límite” en “Comportamiento del formulario”, define el tiempo en horas, minutos o segundos y elige la página en la que empieza a correr el reloj. En los exámenes puedes combinar el temporizador con puntos negativos. Esta guía muestra las dos cosas: cómo crear un examen con tiempo y puntos negativos (en inglés).',
+        body_markdown: `Sí. Activa **Envíos con tiempo límite** en **Comportamiento del formulario**, define el tiempo en horas, minutos o segundos y elige la página en la que empieza a correr el reloj. En los exámenes puedes combinar el temporizador con puntos negativos. Esta guía muestra las dos cosas: [cómo crear un examen con tiempo y puntos negativos (en inglés)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
         header: '¿La IA también genera las respuestas correctas?',

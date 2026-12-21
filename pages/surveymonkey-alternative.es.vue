@@ -569,8 +569,7 @@ const compareTables = [
     id: 'free-plan',
     eyebrow: 'Planes gratuitos',
     title: c5_title,
-    description:
-      'Lo que recibes por US$0 en cada plataforma. Los datos de SurveyMonkey vienen de sus páginas de precios de Estados Unidos, a octubre de 2026.',
+    description: 'Lo que recibes por US$0 en cada plataforma.',
     cols: [
       { key: 'fm-free', brand: 'Formester', plan: 'Free', us: true },
       { key: 'sm-basic', brand: 'SurveyMonkey', plan: 'Basic (gratis)' },
@@ -620,7 +619,7 @@ const compareTables = [
     eyebrow: 'Precios',
     title: c7_title,
     description:
-      'Los planes de pago lado a lado, en dólares estadounidenses (USD). Los precios de SurveyMonkey vienen de surveymonkey.com/pricing, a octubre de 2026. Formester también tiene un plan gratuito con respuestas ilimitadas.',
+      'Los planes de pago lado a lado, en dólares estadounidenses (USD). Formester también tiene un plan gratuito con respuestas ilimitadas.',
     cols: [
       { key: 'sm-standard', brand: 'SurveyMonkey', plan: 'Standard' },
       { key: 'sm-advantage', brand: 'SurveyMonkey', plan: 'Advantage' },

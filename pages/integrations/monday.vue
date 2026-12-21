@@ -763,7 +763,7 @@
                       <td><span class="fmstr-cmp-mdy-vs__yes">Yes, configurable per field</span></td>
                     </tr>
                     <tr>
-                      <td>Payments (Stripe, PayPal)</td>
+                      <td>Payments (Stripe, PayPal, Authorize.Net)</td>
                       <td><span class="fmstr-cmp-mdy-vs__no">Not native</span></td>
                       <td>
                         <span class="fmstr-cmp-mdy-vs__yes"

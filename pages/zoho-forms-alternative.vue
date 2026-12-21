@@ -55,7 +55,10 @@
 
     <section class="page-component-item">
       <div class="raw-html-content">
-        <section class="fmstr-cmp-zfa-trust" :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Zoho Forms alternative`">
+        <section
+          class="fmstr-cmp-zfa-trust"
+          :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Zoho Forms alternative`"
+        >
           <div class="fmstr-cmp-zfa-trust__inner">
             <span class="fmstr-cmp-zfa-trust__line">Trusted by {{ TEAM_COUNT }} teams</span>
 
@@ -162,8 +165,7 @@
                   Formester vs Zoho Forms, in five attributes.
                 </h2>
                 <p class="fmstr-cmp-zoh-glance__sub">
-                  The deciders before you scroll the rest of this Zoho Forms alternative comparison. Verified against
-                  Zoho Forms's pricing page, May 2026.
+                  The deciders before you scroll the rest of this Zoho Forms alternative comparison.
                 </p>
               </header>
 
@@ -219,11 +221,6 @@
                   </tbody>
                 </table>
               </div>
-
-              <p class="fmstr-cmp-zoh-glance__note">
-                Pricing and feature data verified May 2026. Always re-check live pricing pages before signing a
-                contract.
-              </p>
             </div>
           </section>
         </div>
@@ -240,10 +237,7 @@
                 <h2 id="fmstr-cmp-zoh-why-leave-heading" class="fmstr-cmp-zoh-why-leave__heading">
                   Why teams leave Zoho Forms.
                 </h2>
-                <p class="fmstr-cmp-zoh-why-leave__sub">
-                  Four reasons teams switching to Formester have given us. Sourced from G2, Capterra, Reddit reviews and
-                  vendor pricing pages, not made up.
-                </p>
+                <p class="fmstr-cmp-zoh-why-leave__sub">Four reasons teams switching to Formester have given us.</p>
               </header>
 
               <div class="fmstr-cmp-zoh-why-leave__grid">
@@ -279,7 +273,6 @@
                     response times and scripted answers. The bundled-with-Zoho-One pricing model means individual Forms
                     users compete for shared support attention.
                   </p>
-                  <p class="fmstr-cmp-zoh-why-leave__source">Capterra and G2 reviews, summarized May 2026.</p>
                 </article>
               </div>
             </div>
@@ -298,10 +291,7 @@
                 <h2 id="fmstr-cmp-zoh-free-heading" class="fmstr-cmp-zoh-free__heading">
                   Free plan: Formester vs Zoho Forms, side by side.
                 </h2>
-                <p class="fmstr-cmp-zoh-free__sub">
-                  What each free plan actually lets you do, line by line. Verified against the live pricing pages, May
-                  2026.
-                </p>
+                <p class="fmstr-cmp-zoh-free__sub">What each free plan actually lets you do, line by line.</p>
               </header>
 
               <div class="fmstr-cmp-zoh-free__table-wrap">
@@ -400,10 +390,7 @@
                 <h2 id="fmstr-cmp-zoh-pricing-heading" class="fmstr-cmp-zoh-pricing__heading">
                   Zoho Forms vs Formester pricing, plan by plan.
                 </h2>
-                <p class="fmstr-cmp-zoh-pricing__sub">
-                  Annual billing displayed where applicable. Re-verified against Zoho Forms's live pricing page, May
-                  2026.
-                </p>
+                <p class="fmstr-cmp-zoh-pricing__sub">Annual billing displayed where applicable.</p>
               </header>
 
               <div class="fmstr-cmp-zoh-pricing__table-wrap">
@@ -468,7 +455,7 @@
                 </h2>
                 <p class="fmstr-cmp-zoh-paid__sub">
                   What unlocks on each tool's paid plans, grouped by what teams searching for an alternative actually
-                  upgrade for. Verified against live pricing pages, May 2026.
+                  upgrade for.
                 </p>
               </header>
 
@@ -613,11 +600,6 @@
                   </tbody>
                 </table>
               </div>
-
-              <p class="fmstr-cmp-zoh-paid__note">
-                Pricing and feature data verified May 2026 against the live pricing pages. Re-verify before a contract
-                decision.
-              </p>
             </div>
           </section>
         </div>
@@ -1003,8 +985,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-zoh-why-pick__title">Native payments included on the free plan</h3>
                   <p class="fmstr-cmp-zoh-why-pick__body">
-                    Stripe and PayPal integration on day one. No add-on, no upgrade. Most teams switching from Zoho
-                    Forms cite this as the deciding feature.
+                    Stripe, PayPal, and Authorize.Net integration on day one. No add-on, no upgrade. Most teams
+                    switching from Zoho Forms cite this as the deciding feature.
                   </p>
                 </article>
                 <article class="fmstr-cmp-zoh-why-pick__card">
@@ -1251,8 +1233,9 @@
                     </li>
                     <li>Strong mobile offline capability through dedicated iOS and Android apps.</li>
                     <li>
-                      Formester is GDPR / UK GDPR / CCPA compliant and offers <a href="https://formester.com/hipaa-compliant-form-builder/">HIPAA compliant forms with a BAA</a> on Enterprise, but does not
-                      hold SOC 2 or ISO 27001 yet.
+                      Formester is GDPR / UK GDPR / CCPA compliant and offers
+                      <a href="https://formester.com/hipaa-compliant-form-builder/">HIPAA compliant forms with a BAA</a>
+                      on Enterprise, but does not hold SOC 2 or ISO 27001 yet.
                     </li>
                     <li>
                       If your buying committee requires all three certifications today, Zoho Forms is the right call.

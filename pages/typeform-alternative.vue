@@ -486,8 +486,7 @@ const compareTables = [
     id: 'free-plan',
     eyebrow: 'Free plans',
     title: c4_title,
-    description:
-      'What you get for $0 on each platform. Typeform details are from its pricing page and help center as of October 2026.',
+    description: 'What you get for $0 on each platform.',
     cols: [
       { key: 'fm-free', brand: 'Formester', plan: 'Free', us: true },
       { key: 'tf-free', brand: 'Typeform', plan: 'Free' },
@@ -511,8 +510,7 @@ const compareTables = [
     id: 'advanced-features',
     eyebrow: 'Advanced features',
     title: c5_title,
-    description:
-      'The cheapest plan that includes each feature. Prices are per month, billed yearly, from each pricing page as of October 2026.',
+    description: 'The cheapest plan that includes each feature. Prices are per month, billed yearly.',
     cols: [
       { key: 'fm', brand: 'Plan you need', plan: 'Formester', label: 'Formester', us: true },
       { key: 'tf', brand: 'Plan you need', plan: 'Typeform', label: 'Typeform' },
@@ -533,8 +531,7 @@ const compareTables = [
     id: 'pricing',
     eyebrow: 'Pricing',
     title: c6_title,
-    description:
-      'Paid plans side by side, in USD. Typeform prices are from typeform.com/pricing as of October 2026. Formester also has a free plan with unlimited responses.',
+    description: 'Paid plans side by side, in USD. Formester also has a free plan with unlimited responses.',
     cols: [
       { key: 'tf-basic', brand: 'Typeform', plan: 'Basic' },
       { key: 'tf-plus', brand: 'Typeform', plan: 'Plus' },

@@ -210,9 +210,7 @@
               <h2 id="fmstr-cmp-alch-glance-heading" class="fmstr-cmp-alch-glance__heading">
                 Formester vs Alchemer: where do they actually differ?
               </h2>
-              <p class="fmstr-cmp-alch-glance__sub">
-                The differences that decide this choice, checked against Alchemer's own plan comparison.
-              </p>
+              <p class="fmstr-cmp-alch-glance__sub">The differences that decide this choice.</p>
             </div>
 
             <div class="fmstr-cmp-alch-glance__table-wrap">

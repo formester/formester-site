@@ -52,7 +52,10 @@
 
     <section class="page-component-item">
       <div class="raw-html-content">
-        <section class="fmstr-cmp-jvf-trust" :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Formstack alternative`">
+        <section
+          class="fmstr-cmp-jvf-trust"
+          :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Formstack alternative`"
+        >
           <div class="fmstr-cmp-jvf-trust__inner">
             <span class="fmstr-cmp-jvf-trust__line">Trusted by {{ TEAM_COUNT }} teams</span>
 
@@ -742,9 +745,6 @@
                 </tbody>
               </table>
             </div>
-            <p class="fmstr-cmp-jvf-glance__note">
-              Prices and feature availability verified against each vendor's live pricing page.
-            </p>
           </div>
         </section>
       </div>
@@ -759,10 +759,7 @@
               <h2 id="fmstr-cmp-jvf-why-leave-heading" class="fmstr-cmp-jvf-why-leave__heading">
                 Why teams leave Formstack
               </h2>
-              <p class="fmstr-cmp-jvf-why-leave__sub">
-                Four reasons teams switching to Formester have given us. Sourced from G2, Capterra, Reddit reviews and
-                vendor pricing pages, not made up.
-              </p>
+              <p class="fmstr-cmp-jvf-why-leave__sub">Four reasons teams switching to Formester have given us.</p>
             </header>
 
             <div class="fmstr-cmp-jvf-why-leave__grid">
@@ -794,7 +791,6 @@
                   The Suite plan jumps to $250/mo billed annually ($299/mo monthly), and Salesforce Solutions and
                   Enterprise are custom-priced.
                 </p>
-                <p class="fmstr-cmp-jvf-why-leave__source">Formstack live pricing page.</p>
               </article>
             </div>
           </div>
@@ -2766,8 +2762,8 @@
                 ></span>
                 <h3 class="fmstr-cmp-jvf-why-pick__title">Native payments included on the free plan</h3>
                 <p class="fmstr-cmp-jvf-why-pick__body">
-                  Stripe and PayPal integration on day one. No add-on, no upgrade. Most teams switching from Formstack
-                  cite this as the deciding feature.
+                  Stripe, PayPal, and Authorize.Net integration on day one. No add-on, no upgrade. Most teams switching
+                  from Formstack cite this as the deciding feature.
                 </p>
               </article>
               <article class="fmstr-cmp-jvf-why-pick__card">
@@ -2924,8 +2920,8 @@
                 How to switch from Formstack to Formester in 3 steps
               </h2>
               <p class="fmstr-cmp-jvf-switch__sub">
-                From "I want to leave Formstack" to "the new form is live" without losing data or missing submissions. Formester
-                can also import the forms themselves: see how to
+                From "I want to leave Formstack" to "the new form is live" without losing data or missing submissions.
+                Formester can also import the forms themselves: see how to
                 <a href="/formstack-alternative/#switch">switch from Formstack to Formester</a>.
               </p>
             </header>
@@ -2995,7 +2991,9 @@
                     <strong>PCI/HIPAA-compliant solutions on the Salesforce Solutions tier</strong>; Enterprise buyers
                     can scope HIPAA into the contract.
                   </li>
-                  <li>Formester is GDPR, UK GDPR, and CCPA compliant. We sign a BAA for HIPAA only on the Enterprise plan.</li>
+                  <li>
+                    Formester is GDPR, UK GDPR, and CCPA compliant. We sign a BAA for HIPAA only on the Enterprise plan.
+                  </li>
                   <li>If PHI is in scope for the forms you plan to build, Formstack is the right pick.</li>
                   <li>
                     Honest tradeoff: Formester's BAA is only on the Enterprise plan. When compliance is non-negotiable
@@ -3018,9 +3016,9 @@
                   </li>
                   <li>
                     Formester turns each submission into a branded PDF with
-                    <a href="/features/document-generation/">Formester Documents</a>, including the signature captured on the
-                    form. Salesforce object binding, or sending a finished document out for e-signature, still means a
-                    third-party workflow.
+                    <a href="/features/document-generation/">Formester Documents</a>, including the signature captured
+                    on the form. Salesforce object binding, or sending a finished document out for e-signature, still
+                    means a third-party workflow.
                   </li>
                   <li>
                     Honest tradeoff: for Salesforce shops or teams needing end-to-end document workflows, Formstack's
@@ -3098,7 +3096,8 @@
                     Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
                     AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We sign a BAA for HIPAA on
                     the <a href="https://formester.com/enterprise/">Enterprise plan</a>, but we are not SOC 2 or ISO
-                    27001 certified. We say so on the security page rather than implying otherwise. If your buying review requires those today, we'll tell you up front.
+                    27001 certified. We say so on the security page rather than implying otherwise. If your buying
+                    review requires those today, we'll tell you up front.
                   </p>
                 </div>
               </div>
@@ -3343,9 +3342,9 @@
                 <div class="fmstr-cmp-jvf-faqs__a">
                   Yes, on the Gold plan ($99/mo yearly) and above with a signed BAA. Silver, Bronze, and Starter tiers
                   do not support HIPAA. Formstack offers HIPAA as an add-on on the Forms and Suite plans, and includes
-                  PCI/HIPAA-compliant solutions on Salesforce Solutions. Formester signs a BAA for HIPAA on its Enterprise
-                  plan. For patient data, use Jotform Gold or Enterprise, a Formstack plan with HIPAA enabled, or
-                  Formester Enterprise.
+                  PCI/HIPAA-compliant solutions on Salesforce Solutions. Formester signs a BAA for HIPAA on its
+                  Enterprise plan. For patient data, use Jotform Gold or Enterprise, a Formstack plan with HIPAA
+                  enabled, or Formester Enterprise.
                 </div>
               </details>
               <details class="fmstr-cmp-jvf-faqs__item">

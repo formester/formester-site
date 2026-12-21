@@ -566,8 +566,7 @@ const compareTables = [
     id: 'free-plan',
     eyebrow: 'Free plans',
     title: c5_title,
-    description:
-      'What you get for $0 on each platform. SurveyMonkey details are from its US pricing pages as of October 2026.',
+    description: 'What you get for $0 on each platform.',
     cols: [
       { key: 'fm-free', brand: 'Formester', plan: 'Free', us: true },
       { key: 'sm-basic', brand: 'SurveyMonkey', plan: 'Basic (free)' },
@@ -616,8 +615,7 @@ const compareTables = [
     id: 'pricing',
     eyebrow: 'Pricing',
     title: c7_title,
-    description:
-      'Paid plans side by side, in USD. SurveyMonkey prices are from surveymonkey.com/pricing as of October 2026. Formester also has a free plan with unlimited responses.',
+    description: 'Paid plans side by side, in USD. Formester also has a free plan with unlimited responses.',
     cols: [
       { key: 'sm-standard', brand: 'SurveyMonkey', plan: 'Standard' },
       { key: 'sm-advantage', brand: 'SurveyMonkey', plan: 'Advantage' },

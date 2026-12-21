@@ -229,7 +229,6 @@
               <p class="fmstr-cmp-afg-compare__note">
                 Todos os planos do Formester, inclusive o Free, têm formulários, respostas e campos ilimitados. Os
                 planos pagos acrescentam recursos. Na maioria dos concorrentes, os planos pagos aumentam o volume.
-                Preços verificados em agosto de 2026.
               </p>
             </div>
           </section>

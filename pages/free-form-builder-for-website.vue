@@ -203,7 +203,8 @@ const platformsTitle = [
   { text: 'Add a form to ', highlight: false, color: '#475467', bold: false },
   { text: 'any website builder', highlight: true, color: '#475467', bold: false },
 ]
-const logo = (src, alt) => `<img src='${src}' alt='${alt}' width='28' height='28' loading='lazy' style='display:block;'>`
+const logo = (src, alt) =>
+  `<img src='${src}' alt='${alt}' width='28' height='28' loading='lazy' style='display:block;'>`
 const letterLogo = (letter, bg = INK) =>
   `<span style='display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:7px;background:${bg};color:#fff;font-size:14px;font-weight:700;'>${letter}</span>`
 const platformCards = [
@@ -319,11 +320,26 @@ const compareTitle = [
 const compareRows = [
   { feature: 'Forms', us: 'Unlimited', them: 'Unlimited', them2: '5' },
   { feature: 'Responses', us: 'Unlimited', them: 'Unlimited', them2: '100 a month' },
-  { feature: 'Ways to embed on your site', us: '6 modes', them: 'Inline frame only', them2: 'Several, including lightbox' },
+  {
+    feature: 'Ways to embed on your site',
+    us: '6 modes',
+    them: 'Inline frame only',
+    them2: 'Several, including lightbox',
+  },
   { feature: 'Match your site’s colors and fonts', us: 'Yes', them: 'Limited themes', them2: 'Yes' },
-  { feature: 'Collect payments', us: 'Stripe and PayPal', them: 'No', them2: '10 payments a month' },
-  { feature: 'File uploads', us: '100 MB storage', them: 'Respondents must sign in to Google', them2: '100 MB storage' },
-  { feature: 'Spam protection', us: 'reCAPTCHA and Cloudflare Turnstile', them: 'No setting to add one', them2: 'CAPTCHA field' },
+  { feature: 'Collect payments', us: 'Stripe, PayPal and Authorize.Net', them: 'No', them2: '10 payments a month' },
+  {
+    feature: 'File uploads',
+    us: '100 MB storage',
+    them: 'Respondents must sign in to Google',
+    them2: '100 MB storage',
+  },
+  {
+    feature: 'Spam protection',
+    us: 'reCAPTCHA and Cloudflare Turnstile',
+    them: 'No setting to add one',
+    them2: 'CAPTCHA field',
+  },
 ]
 
 // ---------- Templates ----------
@@ -331,7 +347,8 @@ const templatesTitle = [
   { text: 'Forms people put ', highlight: false, color: '#475467', bold: false },
   { text: 'on their websites', highlight: true, color: '#475467', bold: false },
 ]
-const fieldsMock = (items) => `<div style='display:flex;flex-wrap:wrap;gap:6px;'>${items.map((i) => pill(i)).join('')}</div>`
+const fieldsMock = (items) =>
+  `<div style='display:flex;flex-wrap:wrap;gap:6px;'>${items.map((i) => pill(i)).join('')}</div>`
 const templateCards = [
   {
     tag: 'Contact',
@@ -425,7 +442,7 @@ const faqList = [
   {
     id: 7,
     header: 'Can I take payments through a form on my website for free?',
-    body: 'Yes. Connect Stripe or PayPal and add a payment field. Payment collection is on the free plan, and the money goes to your own Stripe or PayPal account.',
+    body: 'Yes. Connect Stripe, PayPal, or Authorize.Net and add a payment field. Payment collection is on the free plan, and the money goes to your own processor account.',
   },
   {
     id: 8,

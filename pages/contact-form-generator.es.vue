@@ -442,8 +442,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Pequeños negocios</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para captar clientes potenciales, inscripciones a eventos y opiniones de clientes. Crea un
-                  formulario para cada campaña en lo que tardas en escribir el brief.
+                  Pon un formulario de contacto en tu sitio en dos minutos. Recibe las consultas por correo, envía una
+                  confirmación automática y mantén fuera el spam sin configuración extra.
                 </p>
               </article>
 
@@ -467,7 +467,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Agencias</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para solicitudes de empleo, encuestas de incorporación y formularios de evaluación de 360&deg;.
+                  Crea un formulario de contacto para el sitio de cada cliente e insértalo en WordPress, Webflow o
+                  Framer. Dirige las consultas de cada cliente a su propia bandeja de entrada, Google Sheets o CRM.
                 </p>
               </article>
 
@@ -490,13 +491,9 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Profesionales independientes</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para quizzes, tareas y encuestas de opinión de estudiantes. Genera en segundos evaluaciones
-                  alineadas con tu plan de estudios con nuestro creador de quizzes con IA.
+                  Añade un formulario de contacto a tu sitio de portafolio gratis, con formularios y respuestas
+                  ilimitados. Cobra un anticipo desde el mismo formulario con un campo de Stripe, PayPal o Razorpay.
                 </p>
-                <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/ai-quiz-maker/')"
-                  >Genera quizzes en segundos &rarr;</a
-                >
               </article>
 
               <article class="fmstr-cmp-cfg-who-uses__card">
@@ -519,8 +516,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Equipos de soporte</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para diagnósticos de necesidades de capacitación, brechas de habilidades y opiniones tras una
-                  sesión. Convierte un temario en una evaluación previa con un solo prompt.
+                  Dale a tus clientes un único lugar para contactarte. Envía cada mensaje a Slack o a tu CRM, y deja que
+                  la respuesta automática confirme la recepción en el mismo momento del envío.
                 </p>
               </article>
 
@@ -545,12 +542,12 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Equipos de marketing</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para entrevistas a clientes, opiniones sobre el producto y encuestas de cancelación. Mira cómo
-                  otros fundadores usan la IA para analizar las opiniones de sus clientes más rápido.
+                  Captura leads desde páginas de destino y envíalos a tu CRM o a Google Sheets. Exporta las respuestas a
+                  CSV, XLSX o PDF para tus informes.
                 </p>
                 <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/ai-survey-generator/')"
-                  >Analiza las opiniones de clientes &rarr;</a
+                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/features/workflows/')"
+                  >Automatiza el seguimiento de leads (en inglés) &rarr;</a
                 >
               </article>
 
@@ -573,14 +570,9 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Investigadores</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para instrumentos de encuesta, formularios de consentimiento y selección de participantes.
-                  Combínalo con nuestro generador de encuestas con IA para diseñar preguntas de calidad para
-                  investigación.
+                  Permite que participantes y colaboradores contacten con tu laboratorio o equipo de estudio desde un
+                  solo formulario. Exporta cada mensaje a CSV o XLSX, o sincronízalo con Google Sheets en tiempo real.
                 </p>
-                <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/ai-survey-generator/')"
-                  >Genera encuestas con IA en segundos &rarr;</a
-                >
               </article>
 
               <article class="fmstr-cmp-cfg-who-uses__card">
@@ -603,7 +595,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Organizadores de eventos</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para inscripciones a eventos, propuestas de ponentes y opiniones después del evento.
+                  Reúne preguntas de asistentes, propuestas de ponentes y solicitudes de patrocinadores en un solo
+                  formulario. La respuesta automática confirma cada mensaje y tú lo diriges a la persona adecuada.
                 </p>
               </article>
 
@@ -626,9 +619,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Organizaciones sin fines de lucro</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal para inscripción de voluntarios, registro de donantes y solicitudes de subvenciones. Genera en
-                  segundos formularios listos para cumplir la normativa a partir de un PDF con los requisitos del
-                  financiamiento.
+                  Permite que voluntarios, donantes y aliados te contacten sin costo. El plan Free incluye formularios y
+                  respuestas ilimitados, así que un presupuesto pequeño nunca limita tu alcance.
                 </p>
               </article>
             </div>
@@ -648,8 +640,8 @@
               </h2>
               <p class="fmstr-cmp-cfg-api-mcp__intro">
                 Cada formulario de Formester incluye una API REST y un servidor MCP, así que los envíos no se quedan en
-                un CSV. Pasa los leads a tu agente. Envía las solicitudes a tu copiloto de contratación. Nadie más de
-                esta lista ofrece MCP.
+                un CSV. Pasa los leads a tu agente. Envía las solicitudes a tu copiloto de contratación. El servidor MCP
+                permite que cualquier modelo de IA compatible con MCP trabaje con los datos de tu formulario.
               </p>
             </header>
 
@@ -795,7 +787,7 @@
             </h2>
 
             <div class="fmstr-cmp-cfg-more-tools__grid">
-              <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-quiz-maker/')">
+              <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-form-generator/')">
                 <span class="fmstr-cmp-cfg-more-tools__icon" aria-hidden="true">
                   <svg
                     width="20"
@@ -816,7 +808,9 @@
                   </svg>
                 </span>
                 <h3 class="fmstr-cmp-cfg-more-tools__title">Generador de formularios con IA</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">Genera evaluaciones con clave de respuestas en segundos.</p>
+                <p class="fmstr-cmp-cfg-more-tools__desc">
+                  Describe un formulario, pega una URL o sube un PDF y obtén un formulario editable.
+                </p>
               </a>
 
               <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-survey-generator/')">
@@ -837,9 +831,9 @@
                     <rect x="15.5" y="13" width="3.5" height="7" rx="0.5" />
                   </svg>
                 </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">Creador de quizzes con IA</h3>
+                <h3 class="fmstr-cmp-cfg-more-tools__title">Generador de encuestas con IA</h3>
                 <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Instrumentos de encuesta de calidad para investigación a partir de un brief.
+                  Redacta preguntas, escalas y bifurcaciones de encuesta a partir de un prompt.
                 </p>
               </a>
 
@@ -861,9 +855,9 @@
                     <path d="M12 3a13.5 13.5 0 0 0 0 18" />
                   </svg>
                 </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">Generador de encuestas con IA</h3>
+                <h3 class="fmstr-cmp-cfg-more-tools__title">Formularios multilingües</h3>
                 <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Traduce automáticamente cualquier formulario a más de 50 idiomas (en inglés).
+                  Traduce un formulario con IA y deja que quienes responden elijan su idioma (en inglés).
                 </p>
               </a>
 
@@ -943,7 +937,7 @@
                 ¿El formulario puede responder automáticamente a quien lo envió?
               </summary>
               <div class="fmstr-cmp-cfg-faq__a">
-                Sí. Activa la opción Autoresponder Email en la pestaña de notificaciones. Quien envía el formulario
+                Sí. Activa el correo de respuesta automática en la pestaña de notificaciones. Quien envía el formulario
                 recibe al instante un correo de confirmación personalizable, y puedes adjuntar un PDF con sus
                 respuestas.
               </div>
@@ -1049,19 +1043,35 @@ const faqList = [
   },
   {
     name: '¿Puedo insertar el formulario en WordPress, Webflow o Framer?',
-    text: 'Sí, en las tres. Copia el código para insertar desde el menú de publicación y pégalo en un bloque de HTML personalizado (WordPress), en un elemento Embed (Webflow) o en un elemento Embed (Framer).',
+    text: 'Sí, en las tres. Copia el código para insertar desde el menú de publicación y pégalo en un bloque de HTML personalizado (WordPress), en un elemento Embed (Webflow) o en un elemento Embed (Framer). El formulario se carga dentro de la página y se adapta a cualquier pantalla.',
   },
   {
     name: '¿A dónde van los envíos por defecto?',
-    text: 'Al correo asociado a tu cuenta de Formester, a menos que los dirijas a otro lado. Puedes agregar Google Sheets, Slack o cualquier integración de CRM con un clic. Si usas Pipedrive, la integración nativa puede crear una persona y una negociación vinculada a partir de los envíos que cumplan los requisitos.',
+    text: 'Al correo asociado a tu cuenta de Formester, a menos que los dirijas a otro lado. Puedes agregar Google Sheets, Slack o cualquier integración de CRM con un clic. Si usas Pipedrive, la integración nativa puede crear una persona y una negociación vinculada (en inglés) a partir de los envíos que cumplan los requisitos.',
   },
   {
     name: '¿Puedo frenar el spam sin agregar reCAPTCHA?',
-    text: 'Sí. El campo trampa (honeypot), la limitación de frecuencia, la lista de palabras bloqueadas y el bloqueo por país están activados por defecto y no requieren configuración.',
+    text: 'Sí. El campo trampa (honeypot), la limitación de frecuencia, la lista de palabras bloqueadas y el bloqueo por país están activados por defecto y no requieren configuración. reCAPTCHA v3 es un complemento opcional para formularios con un volumen muy alto.',
   },
   {
     name: '¿El formulario puede responder automáticamente a quien lo envió?',
-    text: 'Sí. Activa la opción Autoresponder Email en la pestaña de notificaciones.',
+    text: 'Sí. Activa el correo de respuesta automática en la pestaña de notificaciones. Quien envía el formulario recibe al instante un correo de confirmación personalizable, y puedes adjuntar un PDF con sus respuestas.',
+  },
+  {
+    name: '¿El formulario funciona en celulares?',
+    text: 'Sí. Todos los formularios se adaptan a cualquier pantalla por defecto. Los campos se apilan, los botones cambian de tamaño y el diseño se mantiene legible desde 360 px.',
+  },
+  {
+    name: '¿Puedo cobrar pagos en el mismo formulario?',
+    text: 'Sí. Agrega un campo de Stripe, PayPal o Razorpay para pagos únicos o recurrentes. El cobro de pagos está incluido en el plan Free.',
+  },
+  {
+    name: '¿Puedo exportar las respuestas a CSV?',
+    text: 'Sí. Exporta las respuestas de cualquier formulario a CSV, XLSX o PDF desde el panel, o conecta Google Sheets para sincronizarlas en tiempo real.',
+  },
+  {
+    name: '¿Mis datos están seguros?',
+    text: 'Cada envío se cifra en tránsito (TLS 1.3) y en reposo (AES-256). Formester cumple con el RGPD, el RGPD del Reino Unido y la CCPA. Para datos sujetos a HIPAA, firmamos un BAA en el plan Enterprise.',
   },
 ]
 

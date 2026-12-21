@@ -1,7 +1,7 @@
 <template>
   <div>
     <HeroV2
-      description="Crea, personaliza e inserta formularios en tu sitio web de Canva en minutos. Sin programar. Recopila contactos, opiniones y pagos de forma segura con Formester."
+      description="Crea tu formulario en Canva: personaliza e inserta formularios en tu sitio web de Canva en minutos. Sin programar. Recopila contactos, opiniones y pagos de forma segura con Formester."
       :trustText="`✓ Plan gratis · ✓ Límites de envíos más altos · ✓ Más de ${USER_COUNT} usuarios confían en nosotros`"
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
@@ -273,7 +273,7 @@ import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const lp = useLocalePath()
 
-const PAGE_URL = 'https://formester.com/es/formulario-en-canva/'
+const PAGE_URL = 'https://formester.com/es/formulario-canva/'
 const TITLE = 'Formulario en Canva: crea e inserta gratis | Formester'
 const DESCRIPTION =
   'Crea un formulario en Canva e insértalo en tu sitio web. Sin programar, seguro y compatible con el RGPD. Empieza gratis hoy.'

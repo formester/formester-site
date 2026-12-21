@@ -215,7 +215,7 @@ const heroTitle = [
   { text: 'um PDF de contrato assinado', highlight: true, color: '#000000', bold: false },
 ]
 const heroDescription =
-  'Descreva seu contrato e a IA monta o formulário que seu cliente preenche e assina. Conecte o PDF do seu contrato e cada resposta assinada vira um contrato preenchido, enviado para você e para seu cliente.'
+  'Com este gerador de contratos, descreva seu contrato e a IA monta o formulário que seu cliente preenche e assina. Conecte o PDF do seu contrato e cada resposta assinada vira um contrato preenchido, enviado para você e para seu cliente.'
 const heroPlaceholder =
   'Descreva seu contrato. Por exemplo: um contrato de design de sites para freelancer, com dados do cliente, escopo do projeto, valor, data de início, condições de pagamento e uma assinatura.'
 const heroSuggestions = [
@@ -290,7 +290,7 @@ const howSteps = [
       'pdf-editor-start-options',
       1280,
       545,
-      'O Editor de PDF do Formester perguntando como criar o PDF: Start from scratch, Upload PDF ou Create with AI',
+      'O Editor de PDF do Formester perguntando como criar o PDF: Começar do zero, Enviar PDF ou Criar com IA',
     ),
   },
   {
@@ -567,7 +567,7 @@ const aiCards = [
     linkText: 'Experimente aqui em cima',
   },
   {
-    tag: 'Create with AI · Business',
+    tag: 'Criar com IA · Business',
     tagColor: 'blue',
     title: 'Descreva o documento, receba um primeiro layout',
     body: 'No Editor de PDF, a IA monta títulos, blocos de texto e uma caixa de assinatura, já ligados aos campos do seu formulário. Escreva ou confira você mesmo o texto do contrato.',
@@ -608,8 +608,8 @@ const detailCards = [
     tag: 'Plano Business',
     tagColor: 'green',
     title: 'PDFs com assinatura digital',
-    body: 'A configuração Sign PDF adiciona um certificado digital do Formester a cada PDF de contrato, para que quem o receber veja de onde o arquivo veio.',
-    mockHtml: mockBox('Sign PDF', 'Ativado'),
+    body: 'A configuração Assinar PDF adiciona um certificado digital do Formester a cada PDF de contrato, para que quem o receber veja de onde o arquivo veio.',
+    mockHtml: mockBox('Assinar PDF', 'Ativado'),
   },
 ]
 
@@ -675,12 +675,12 @@ const faqList = [
   {
     id: 7,
     header: 'Posso usar meu próprio contrato?',
-    body: 'Sim. Escolha “Upload PDF” no Editor de PDF e seu contrato vira a base do modelo. Depois, arraste cada campo do formulário até a linha onde a resposta deve aparecer, inclusive a assinatura.',
+    body: 'Sim. Escolha “Enviar PDF” no Editor de PDF e seu contrato vira a base do modelo. Depois, arraste cada campo do formulário até a linha onde a resposta deve aparecer, inclusive a assinatura.',
   },
   {
     id: 8,
     header: 'A IA pode escrever um contrato para mim?',
-    body: 'A IA monta o formulário do contrato para você e, no Editor de PDF, o “Create with AI” cria um primeiro rascunho do documento em volta dos campos do seu formulário. Ela não dá aconselhamento jurídico, então escreva ou revise você mesmo o texto do contrato e peça a um advogado que confira o que for importante.',
+    body: 'A IA monta o formulário do contrato para você e, no Editor de PDF, o “Criar com IA” cria um primeiro rascunho do documento em volta dos campos do seu formulário. Ela não dá aconselhamento jurídico, então escreva ou revise você mesmo o texto do contrato e peça a um advogado que confira o que for importante.',
   },
   {
     id: 9,

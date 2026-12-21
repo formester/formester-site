@@ -232,8 +232,8 @@
               </div>
               <p class="fmstr-cmp-afg-compare__note">
                 Jeder Formester-Tarif, auch Free, enthält unbegrenzte Formulare, Antworten und Felder. Bezahlte Tarife
-                bringen zusätzliche Funktionen, bei den meisten Wettbewerbern dagegen mehr Volumen. Preise zuletzt
-                geprüft im August 2026, alle Angaben in US-Dollar.
+                bringen zusätzliche Funktionen, bei den meisten Wettbewerbern dagegen mehr Volumen. Alle Angaben in
+                US-Dollar.
               </p>
             </div>
           </section>

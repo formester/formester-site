@@ -489,8 +489,7 @@ const compareTables = [
     id: 'free-plan',
     eyebrow: 'Planos gratuitos',
     title: c4_title,
-    description:
-      'O que você recebe por US$ 0 em cada plataforma. Os dados do Typeform vêm da página de preços e da central de ajuda dele, em outubro de 2026.',
+    description: 'O que você recebe por US$ 0 em cada plataforma.',
     cols: [
       { key: 'fm-free', brand: 'Formester', plan: 'Free', us: true },
       { key: 'tf-free', brand: 'Typeform', plan: 'Free' },
@@ -514,8 +513,7 @@ const compareTables = [
     id: 'advanced-features',
     eyebrow: 'Recursos avançados',
     title: c5_title,
-    description:
-      'O plano mais barato que inclui cada recurso. Os preços são por mês, cobrados anualmente, e vêm da página de preços de cada ferramenta em outubro de 2026.',
+    description: 'O plano mais barato que inclui cada recurso. Os preços são por mês, cobrados anualmente.',
     cols: [
       { key: 'fm', brand: 'Plano necessário', plan: 'Formester', label: 'Formester', us: true },
       { key: 'tf', brand: 'Plano necessário', plan: 'Typeform', label: 'Typeform' },
@@ -537,7 +535,7 @@ const compareTables = [
     eyebrow: 'Preços',
     title: c6_title,
     description:
-      'Planos pagos lado a lado, em dólares americanos (USD). Os preços do Typeform vêm de typeform.com/pricing, em outubro de 2026. O Formester também tem um plano gratuito com respostas ilimitadas.',
+      'Planos pagos lado a lado, em dólares americanos (USD). O Formester também tem um plano gratuito com respostas ilimitadas.',
     cols: [
       { key: 'tf-basic', brand: 'Typeform', plan: 'Basic' },
       { key: 'tf-plus', brand: 'Typeform', plan: 'Plus' },

@@ -354,7 +354,7 @@ const steps = [
     id: 493,
     title: 'Comece com IA ou com um modelo',
     description_markdown: `Descreva seu questionário, cole perguntas que você já tem ou [envie um PDF](${lp('/features/convert-pdf-to-fillable-form/')}) ou uma imagem. A IA escreve um rascunho com os tipos de pergunta adequados, como escalas de avaliação para opiniões e opções para fatos. Você também pode escolher um modelo ou começar do zero.`,
-    cardImage: strapiImage(`${S3}Component_934_f8fc4b4797.png`, 'Abrir a aba “Create with AI” no Formester', 682, 521),
+    cardImage: strapiImage(`${S3}Component_934_f8fc4b4797.png`, 'Abrir a aba “Criar com IA” no Formester', 682, 521),
   },
   {
     id: 491,

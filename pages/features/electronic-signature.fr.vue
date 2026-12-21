@@ -1,7 +1,7 @@
 <template>
   <div>
     <HeroV2
-      description="Ajoutez un champ de signature à n’importe quel formulaire et recueillez une signature électronique juridiquement valable avec chaque envoi. Idéal pour les contrats, les accords, les consentements et les validations."
+      description="Ajoutez un champ de signature à n’importe quel formulaire et recueillez une signature électronique gratuite juridiquement valable avec chaque envoi. Idéal pour les contrats, les accords, les consentements et les validations."
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
       blobColorC="#f4efff"
@@ -89,7 +89,7 @@ const c0_mockupHtml =
 const c0_title = [
   {
     id: 4702,
-    text: 'Recueillez des signatures ',
+    text: 'Signature électronique gratuite ',
     highlight: false,
     color: '#475467',
     bold: false,
@@ -644,7 +644,7 @@ const c8_buttons = [
 useLocalizedHead()
 
 useHead({
-  title: 'Signature électronique en ligne sur formulaire | Formester',
+  title: 'Signature électronique gratuite sur formulaire | Formester',
   link: [
     {
       hid: 'canonical',
@@ -661,12 +661,12 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'Ajoutez une signature électronique à vos formulaires et recueillez des signatures juridiquement valables. Chiffré, mobile, idéal pour contrats et consentements.',
+        'Ajoutez une signature électronique gratuite à vos formulaires et recueillez des signatures juridiquement valables. Chiffré, mobile, idéal pour les contrats.',
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Signature électronique en ligne sur formulaire | Formester',
+      content: 'Signature électronique gratuite sur formulaire | Formester',
     },
     {
       hid: 'og:type',
@@ -681,13 +681,13 @@ useHead({
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'Signature électronique en ligne sur formulaire | Formester',
+      content: 'Signature électronique gratuite sur formulaire | Formester',
     },
     {
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Ajoutez une signature électronique à vos formulaires et recueillez des signatures juridiquement valables. Chiffré, mobile, idéal pour contrats et consentements.',
+        'Ajoutez une signature électronique gratuite à vos formulaires et recueillez des signatures juridiquement valables. Chiffré, mobile, idéal pour les contrats.',
     },
     {
       hid: 'og:image',
@@ -711,13 +711,13 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Signature électronique en ligne sur formulaire | Formester',
+      content: 'Signature électronique gratuite sur formulaire | Formester',
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Ajoutez une signature électronique à vos formulaires et recueillez des signatures juridiquement valables. Chiffré, mobile, idéal pour contrats et consentements.',
+        'Ajoutez une signature électronique gratuite à vos formulaires et recueillez des signatures juridiquement valables. Chiffré, mobile, idéal pour les contrats.',
     },
     {
       hid: 'twitter:image',

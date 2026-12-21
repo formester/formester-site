@@ -115,9 +115,9 @@ import TrustSeals from '@/components/v2/TrustSeals.vue'
 const lp = useLocalePath()
 const SIGN_UP_URL = 'https://app.formester.com/users/sign_up?locale=fr'
 const PAGE_URL = 'https://formester.com/fr/correction-de-copies-ia/'
-const META_TITLE = 'Correction de copies IA : créez et corrigez | Formester'
+const META_TITLE = 'Correction de copies par IA : créez et corrigez | Formester'
 const META_DESCRIPTION =
-  'Correction de copies IA : générez un test et son corrigé depuis un PDF. Notation auto à l’envoi, notes suggérées pour les réponses rédigées. Gratuit.'
+  'Correction de copies par IA : générez un test et son corrigé depuis un PDF. Notation auto à l’envoi, notes suggérées pour les réponses rédigées. Gratuit.'
 
 // Shared mock styles. Mockups are inline HTML so they render without image assets.
 const CARD = `background:#fff;border:1px solid #eaecf0;border-radius:14px;box-shadow:0 8px 24px rgba(15,14,26,.06);`
@@ -145,11 +145,11 @@ const heroMockupHtml = `<div style='display:flex;align-items:flex-start;justify-
 
 const heroBadge = { text: 'Correction de copies IA', tag: 'Gratuit', link: null }
 const heroTitle = [
-  { text: 'La correction de copies IA qui crée le test ', highlight: false, color: '#475467', bold: false },
+  { text: 'La correction de copies par IA qui crée le test ', highlight: false, color: '#475467', bold: false },
   { text: 'et le note aussi', highlight: true, color: '#475467', bold: false },
 ]
 const heroDescription =
-  'Importez le chapitre, la politique interne ou vos notes. Formester construit le test avec son corrigé, note les questions fermées dès l’envoi et suggère une note pour les réponses rédigées, par rapport à votre réponse type. Vous relisez, ajustez et publiez. Corriger n’est plus votre deuxième journée de travail.'
+  'Avec la correction de copies par IA, importez le chapitre, la politique interne ou vos notes. Formester construit le test avec son corrigé, note les questions fermées dès l’envoi et suggère une note pour les réponses rédigées, par rapport à votre réponse type. Vous relisez, ajustez et publiez. Corriger n’est plus votre deuxième journée de travail.'
 const heroButtons = [
   { link: SIGN_UP_URL, text: 'Créer un test gratuitement', type: 'Primary', showArrow: true },
   { link: '#how-grading-works', text: 'Voir comment fonctionne la correction', type: 'Secondary', showArrow: false },

@@ -236,7 +236,7 @@
               <p class="fmstr-cmp-afg-compare__note">
                 Toutes les offres Formester, y compris Free, incluent des formulaires, des réponses et des champs
                 illimités. Les offres payantes ajoutent des fonctionnalités. Chez la plupart des concurrents, les offres
-                payantes ajoutent du volume. Tarifs vérifiés en août 2026.
+                payantes ajoutent du volume.
               </p>
             </div>
           </section>

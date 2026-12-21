@@ -37,9 +37,6 @@
                     behave the same way: when field labels read in the respondent's first language, abandonment drops at
                     the field that previously confused them.
                   </p>
-                  <cite class="fmstr-cmp-mlf-stats__cite"
-                    >Source: Articulate, "How Does Localization Impact Training Outcomes? A 90-Day Study"</cite
-                  >
                 </div>
 
                 <div class="fmstr-cmp-mlf-stats__card">
@@ -51,7 +48,6 @@
                     against 310M speakers. Every form you ship in English alone is a form half your audience is
                     rage-translating in their browser.
                   </p>
-                  <cite class="fmstr-cmp-mlf-stats__cite">Source: LingoBright, Statista, 2026.</cite>
                 </div>
               </div>
             </div>
@@ -512,9 +508,9 @@
                     <p>
                       Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
                       AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant, with EU-resident
-                      processing available on the Business plan. We are not SOC 2 or ISO 27001 certified yet, and we
-                      say so on the security page rather than implying otherwise. For HIPAA workloads, we sign a BAA on
-                      the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                      processing available on the Business plan. We are not SOC 2 or ISO 27001 certified yet, and we say
+                      so on the security page rather than implying otherwise. For HIPAA workloads, we sign a BAA on the
+                      <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
@@ -621,9 +617,9 @@
                     <p>
                       Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
                       AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant, with EU-resident
-                      processing available on the Business plan. We are not SOC 2 or ISO 27001 certified yet, and we
-                      say so on the security page rather than implying otherwise. For HIPAA workloads, we sign a BAA on
-                      the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                      processing available on the Business plan. We are not SOC 2 or ISO 27001 certified yet, and we say
+                      so on the security page rather than implying otherwise. For HIPAA workloads, we sign a BAA on the
+                      <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
