@@ -29,7 +29,9 @@
           <span class="fpc-strip__text"
             >Want people to fill this online and get every answer in one place? Send a link instead of a file.</span
           >
-          <FButton variant="primary" size="sm" :href="stripHref" @click="stripClick">Turn it into an online form</FButton>
+          <FButton variant="primary" size="sm" :href="stripHref" @click="stripClick"
+            >Turn it into an online form</FButton
+          >
         </div>
 
         <ul class="fpc-trust">

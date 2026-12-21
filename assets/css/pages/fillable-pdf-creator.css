@@ -266,7 +266,7 @@
 }
 @media (max-width: 900px) {
   .fpc-bridge__inner {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -351,5 +351,12 @@
 @media (max-width: 800px) {
   .fpc-related__list {
     grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 900px) {
+  /* Longer translated labels wrap instead of pushing the page sideways. */
+  .fpc-bridge__copy .fbt {
+    white-space: normal;
+    text-align: center;
   }
 }

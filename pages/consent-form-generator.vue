@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="cfg-page">
     <AiHero
       :title="heroTitle"
       :description="heroDescription"

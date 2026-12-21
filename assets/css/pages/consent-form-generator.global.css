@@ -7,3 +7,8 @@
   border: 1px solid var(--gray-200, #eaecf0);
   background: #fff;
 }
+
+/* German compounds such as "Einverständniserklärung" are wider than a phone screen in headings. */
+html[lang='de'] .cfg-page :is(h1, h2, h3, h4) {
+  hyphens: auto;
+}
