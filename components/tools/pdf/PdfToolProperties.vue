@@ -6,15 +6,20 @@
         <div>
           <div class="props__type">{{ typeLabel }}</div>
           <div class="props__geo">
-            Page {{ pageIndex + 1 }} · {{ Math.round(element.w) }} × {{ Math.round(element.h) }} pt
+            {{ m.pdfTool.props.page(pageIndex + 1, Math.round(element.w), Math.round(element.h)) }}
           </div>
         </div>
       </div>
       <div class="d-flex gap-1">
-        <button type="button" class="props__icon-btn" title="Duplicate (⌘D)" @click="$emit('clone')">
+        <button type="button" class="props__icon-btn" :title="m.pdfTool.props.duplicate" @click="$emit('clone')">
           <Copy :size="14" />
         </button>
-        <button type="button" class="props__icon-btn props__icon-btn--danger" title="Delete" @click="$emit('delete')">
+        <button
+          type="button"
+          class="props__icon-btn props__icon-btn--danger"
+          :title="m.pdfTool.props.delete"
+          @click="$emit('delete')"
+        >
           <Trash2 :size="14" />
         </button>
       </div>
@@ -24,41 +29,41 @@
       <!-- Fillable field -->
       <template v-if="isFillable">
         <label class="props__field">
-          <span class="props__label">Field type</span>
+          <span class="props__label">{{ m.pdfTool.props.fieldType }}</span>
           <select
             class="form-select form-select-sm"
             :value="c.fieldType"
             @change="setContent({ fieldType: $event.target.value })"
           >
-            <option v-for="t in FIELD_TYPES" :key="t.value" :value="t.value">{{ t.label }}</option>
+            <option v-for="t in FIELD_TYPES" :key="t.value" :value="t.value">
+              {{ m.pdfTool.fieldTypes[t.value] }}
+            </option>
           </select>
         </label>
 
         <label class="props__field">
-          <span class="props__label">Field name</span>
+          <span class="props__label">{{ m.pdfTool.props.fieldName }}</span>
           <input
             class="form-control form-control-sm props__mono"
             :value="c.name"
             @input="setContent({ name: $event.target.value })"
           />
-          <span v-if="nameClash" class="props__warn"
-            >Another field uses this name. It will be exported as {{ c.name }}_2.</span
-          >
-          <span v-else class="props__help">Shown to tools that read the PDF. Keep it unique.</span>
+          <span v-if="nameClash" class="props__warn">{{ m.pdfTool.props.nameClash(c.name) }}</span>
+          <span v-else class="props__help">{{ m.pdfTool.props.nameHelp }}</span>
         </label>
 
         <label v-if="c.fieldType === 'radio'" class="props__field">
-          <span class="props__label">This option's value</span>
+          <span class="props__label">{{ m.pdfTool.props.optionValue }}</span>
           <input
             class="form-control form-control-sm"
             :value="c.optionValue"
             @input="setContent({ optionValue: $event.target.value })"
           />
-          <span class="props__help">Radios with the same field name form one group.</span>
+          <span class="props__help">{{ m.pdfTool.props.optionHelp }}</span>
         </label>
 
         <label v-if="c.fieldType === 'dropdown'" class="props__field">
-          <span class="props__label">Options (one per line)</span>
+          <span class="props__label">{{ m.pdfTool.props.options }}</span>
           <textarea
             class="form-control form-control-sm"
             rows="4"
@@ -68,28 +73,28 @@
         </label>
 
         <label v-if="c.fieldType !== 'signature' && c.fieldType !== 'checkbox'" class="props__field">
-          <span class="props__label">Tooltip</span>
+          <span class="props__label">{{ m.pdfTool.props.tooltip }}</span>
           <input
             class="form-control form-control-sm"
             :value="c.tooltip"
-            :placeholder="c.fieldType === 'date' ? 'MM/DD/YYYY' : 'Shown on hover'"
+            :placeholder="c.fieldType === 'date' ? m.pdfTool.props.tooltipDate : m.pdfTool.props.tooltipText"
             @input="setContent({ tooltip: $event.target.value })"
           />
         </label>
 
         <label v-if="['text', 'multiline', 'date', 'dropdown'].includes(c.fieldType)" class="props__field">
-          <span class="props__label">Default value</span>
+          <span class="props__label">{{ m.pdfTool.props.defaultValue }}</span>
           <input
             class="form-control form-control-sm"
             :value="c.defaultValue"
-            placeholder="None"
+            :placeholder="m.pdfTool.props.none"
             @input="setContent({ defaultValue: $event.target.value })"
           />
         </label>
 
         <div class="props__toggles">
           <label class="props__toggle">
-            <span>Required</span>
+            <span>{{ m.pdfTool.props.required }}</span>
             <input
               type="checkbox"
               class="form-check-input"
@@ -98,7 +103,7 @@
             />
           </label>
           <label v-if="c.fieldType === 'checkbox'" class="props__toggle">
-            <span>Checked by default</span>
+            <span>{{ m.pdfTool.props.checkedByDefault }}</span>
             <input
               type="checkbox"
               class="form-check-input"
@@ -107,7 +112,7 @@
             />
           </label>
           <label v-if="c.fieldType === 'dropdown'" class="props__toggle">
-            <span>Allow custom text</span>
+            <span>{{ m.pdfTool.props.allowCustom }}</span>
             <input
               type="checkbox"
               class="form-check-input"
@@ -116,7 +121,7 @@
             />
           </label>
           <label v-if="c.fieldType !== 'signature'" class="props__toggle">
-            <span>Read only</span>
+            <span>{{ m.pdfTool.props.readOnly }}</span>
             <input
               type="checkbox"
               class="form-check-input"
@@ -130,7 +135,7 @@
           <div class="props__divider"></div>
           <div class="props__row">
             <label class="props__field">
-              <span class="props__label">Font size</span>
+              <span class="props__label">{{ m.pdfTool.props.fontSize }}</span>
               <input
                 type="number"
                 min="4"
@@ -141,19 +146,19 @@
               />
             </label>
             <label v-if="c.fieldType !== 'dropdown'" class="props__field">
-              <span class="props__label">Max length</span>
+              <span class="props__label">{{ m.pdfTool.props.maxLength }}</span>
               <input
                 type="number"
                 min="1"
                 class="form-control form-control-sm"
                 :value="c.maxLength ?? ''"
-                placeholder="None"
+                :placeholder="m.pdfTool.props.none"
                 @input="setContent({ maxLength: $event.target.value ? num($event.target.value, null) : null })"
               />
             </label>
           </div>
           <label v-if="c.fieldType === 'text' || c.fieldType === 'date'" class="props__toggle">
-            <span>Comb cells (one character per box)</span>
+            <span>{{ m.pdfTool.props.comb }}</span>
             <input
               type="checkbox"
               class="form-check-input"
@@ -163,7 +168,7 @@
             />
           </label>
           <label class="props__field">
-            <span class="props__label">Align</span>
+            <span class="props__label">{{ m.pdfTool.props.align }}</span>
             <div class="props__seg">
               <button
                 v-for="a in ALIGNS"
@@ -183,7 +188,7 @@
         <div class="props__divider"></div>
         <div class="props__row">
           <label class="props__field">
-            <span class="props__label">Border</span>
+            <span class="props__label">{{ m.pdfTool.props.border }}</span>
             <div class="props__color">
               <input
                 type="color"
@@ -202,7 +207,7 @@
             </div>
           </label>
           <label v-if="c.fieldType !== 'signature'" class="props__field">
-            <span class="props__label">Text colour</span>
+            <span class="props__label">{{ m.pdfTool.props.textColour }}</span>
             <div class="props__color">
               <input
                 type="color"
@@ -213,7 +218,7 @@
           </label>
         </div>
         <label v-if="c.fieldType !== 'signature'" class="props__toggle">
-          <span>White fill behind the field</span>
+          <span>{{ m.pdfTool.props.whiteFill }}</span>
           <input
             type="checkbox"
             class="form-check-input"
@@ -226,7 +231,7 @@
       <!-- Heading / text -->
       <template v-else-if="element.type === 'header' || element.type === 'text'">
         <label class="props__field">
-          <span class="props__label">Text</span>
+          <span class="props__label">{{ m.pdfTool.props.text }}</span>
           <textarea
             class="form-control form-control-sm"
             rows="3"
@@ -236,7 +241,7 @@
         </label>
         <div class="props__row">
           <label class="props__field">
-            <span class="props__label">Font size</span>
+            <span class="props__label">{{ m.pdfTool.props.fontSize }}</span>
             <input
               type="number"
               min="6"
@@ -247,14 +252,14 @@
             />
           </label>
           <label class="props__field">
-            <span class="props__label">Colour</span>
+            <span class="props__label">{{ m.pdfTool.props.colour }}</span>
             <div class="props__color">
               <input type="color" :value="st.color || '#101828'" @input="setStyle({ color: $event.target.value })" />
             </div>
           </label>
         </div>
         <label class="props__field">
-          <span class="props__label">Align</span>
+          <span class="props__label">{{ m.pdfTool.props.align }}</span>
           <div class="props__seg">
             <button
               v-for="a in ALIGNS"
@@ -270,7 +275,7 @@
           </div>
         </label>
         <label class="props__toggle">
-          <span>Bold</span>
+          <span>{{ m.pdfTool.props.bold }}</span>
           <input
             type="checkbox"
             class="form-check-input"
@@ -284,7 +289,9 @@
       <template v-else-if="element.type === 'line' || element.type === 'rectangle'">
         <div class="props__row">
           <label class="props__field">
-            <span class="props__label">{{ element.type === 'line' ? 'Colour' : 'Border colour' }}</span>
+            <span class="props__label">{{
+              element.type === 'line' ? m.pdfTool.props.colour : m.pdfTool.props.borderColour
+            }}</span>
             <div class="props__color">
               <input
                 type="color"
@@ -298,7 +305,7 @@
             </div>
           </label>
           <label class="props__field">
-            <span class="props__label">Thickness</span>
+            <span class="props__label">{{ m.pdfTool.props.thickness }}</span>
             <input
               type="number"
               min="0.5"
@@ -319,10 +326,10 @@
       </template>
 
       <div class="props__divider"></div>
-      <div class="props__label">Position and size (pt)</div>
+      <div class="props__label">{{ m.pdfTool.props.position }}</div>
       <div class="props__geo-grid">
         <label
-          ><span>X</span
+          ><span>{{ m.pdfTool.props.geoX }}</span
           ><input
             type="number"
             class="form-control form-control-sm"
@@ -330,7 +337,7 @@
             @change="setGeo('x', $event.target.value)"
         /></label>
         <label
-          ><span>Y</span
+          ><span>{{ m.pdfTool.props.geoY }}</span
           ><input
             type="number"
             class="form-control form-control-sm"
@@ -338,7 +345,7 @@
             @change="setGeo('y', $event.target.value)"
         /></label>
         <label
-          ><span>W</span
+          ><span>{{ m.pdfTool.props.geoW }}</span
           ><input
             type="number"
             class="form-control form-control-sm"
@@ -346,7 +353,7 @@
             @change="setGeo('w', $event.target.value)"
         /></label>
         <label
-          ><span>H</span
+          ><span>{{ m.pdfTool.props.geoH }}</span
           ><input
             type="number"
             class="form-control form-control-sm"
@@ -356,7 +363,9 @@
       </div>
     </div>
 
-    <div class="props__foot"><strong>Shortcuts</strong> ⌘D duplicate · ⌫ delete · arrows nudge · ⌘Z undo</div>
+    <div class="props__foot">
+      <strong>{{ m.pdfTool.props.shortcutsTitle }}</strong> {{ m.pdfTool.props.shortcuts }}
+    </div>
   </div>
 </template>
 
@@ -387,20 +396,16 @@ const props = defineProps({
 })
 const emit = defineEmits(['patch', 'clone', 'delete'])
 
-const FIELD_TYPES = [
-  { value: 'text', label: 'Text' },
-  { value: 'multiline', label: 'Paragraph' },
-  { value: 'checkbox', label: 'Checkbox' },
-  { value: 'radio', label: 'Radio' },
-  { value: 'dropdown', label: 'Dropdown' },
-  { value: 'date', label: 'Date' },
-  { value: 'signature', label: 'Signature' },
-]
-const ALIGNS = [
-  { value: 'left', label: 'Left', icon: AlignLeft },
-  { value: 'center', label: 'Center', icon: AlignCenter },
-  { value: 'right', label: 'Right', icon: AlignRight },
-]
+const m = useMessages()
+
+const FIELD_TYPES = ['text', 'multiline', 'checkbox', 'radio', 'dropdown', 'date', 'signature'].map((value) => ({
+  value,
+}))
+const ALIGNS = computed(() => [
+  { value: 'left', label: m.value.pdfTool.props.alignLeft, icon: AlignLeft },
+  { value: 'center', label: m.value.pdfTool.props.alignCenter, icon: AlignCenter },
+  { value: 'right', label: m.value.pdfTool.props.alignRight, icon: AlignRight },
+])
 const ICONS = {
   text: RectangleHorizontal,
   multiline: AlignLeft,
@@ -419,11 +424,9 @@ const c = computed(() => props.element.content ?? {})
 const st = computed(() => props.element.style ?? {})
 const isFillable = computed(() => props.element.type === 'fillable')
 const typeLabel = computed(() => {
-  if (isFillable.value) return `${FIELD_TYPES.find((t) => t.value === c.value.fieldType)?.label ?? 'Text'} field`
-  return (
-    { header: 'Heading', text: 'Text', line: 'Line', rectangle: 'Box', image: 'Image' }[props.element.type] ??
-    props.element.type
-  )
+  const t = m.value.pdfTool
+  if (isFillable.value) return t.fieldTitles[c.value.fieldType] ?? t.fieldTitles.text
+  return t.layoutTypes[props.element.type] ?? props.element.type
 })
 const typeIcon = computed(() =>
   isFillable.value

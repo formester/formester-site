@@ -4,16 +4,15 @@
     <div v-if="doc.ready.value && !editorOpen" class="resume">
       <div class="resume__icon"><FileText :size="22" /></div>
       <div class="resume__text">
-        <div class="resume__title">Continue where you left off</div>
+        <div class="resume__title">{{ m.pdfTool.editor.resumeTitle }}</div>
         <div class="resume__sub">
-          {{ doc.source.value?.fileName }} · {{ doc.pages.value.length }}
-          {{ doc.pages.value.length === 1 ? 'page' : 'pages' }} · {{ doc.fieldCount.value }}
-          {{ doc.fieldCount.value === 1 ? 'field' : 'fields' }} · saved in this browser
+          {{ doc.source.value?.fileName }} · {{ m.pdfTool.counts.pages(doc.pages.value.length) }} ·
+          {{ m.pdfTool.counts.fields(doc.fieldCount.value) }} · {{ m.pdfTool.editor.savedInBrowser }}
         </div>
       </div>
       <div class="resume__actions">
-        <FButton variant="primary" size="md" @click="openEditor">Resume editing</FButton>
-        <FButton variant="ghost" size="md" @click="startOver">Start over</FButton>
+        <FButton variant="primary" size="md" @click="openEditor">{{ m.pdfTool.editor.resume }}</FButton>
+        <FButton variant="ghost" size="md" @click="startOver">{{ m.pdfTool.editor.startOver }}</FButton>
       </div>
     </div>
 
@@ -24,7 +23,7 @@
         :class="{ 'is-over': dragOver, 'is-loading': doc.loading.value }"
         role="button"
         tabindex="0"
-        aria-label="Drop a PDF here or click to choose one"
+        :aria-label="m.pdfTool.editor.dropAria"
         @dragover.prevent="dragOver = true"
         @dragleave="dragOver = false"
         @drop.prevent="onDropFile"
@@ -33,17 +32,17 @@
       >
         <span class="start__drop-icon"><FileUp :size="28" /></span>
         <div class="start__drop-title">
-          {{ doc.loading.value ? 'Reading your PDF…' : 'Drop a PDF to make it fillable' }}
+          {{ doc.loading.value ? m.pdfTool.editor.reading : m.pdfTool.editor.dropTitle }}
         </div>
-        <div class="start__drop-sub">Up to 10 MB · 50 pages · existing fields are kept</div>
-        <FButton variant="primary" size="lg" tag="span">Choose a PDF</FButton>
+        <div class="start__drop-sub">{{ m.pdfTool.editor.dropSub }}</div>
+        <FButton variant="primary" size="lg" tag="span">{{ m.pdfTool.editor.choose }}</FButton>
         <input ref="fileInput" type="file" accept="application/pdf,.pdf" class="d-none" @change="onPickFile" />
       </div>
 
       <div class="start__blank">
         <div>
-          <div class="start__blank-title">Start from a blank page</div>
-          <div class="start__blank-sub">Lay out headings, text and fields yourself.</div>
+          <div class="start__blank-title">{{ m.pdfTool.editor.blankTitle }}</div>
+          <div class="start__blank-sub">{{ m.pdfTool.editor.blankSub }}</div>
         </div>
         <div class="start__sizes">
           <button
@@ -66,7 +65,7 @@
             :class="{ 'is-active': blankOrientation === 'portrait' }"
             @click="blankOrientation = 'portrait'"
           >
-            Portrait
+            {{ m.pdfTool.editor.portrait }}
           </button>
           <button
             type="button"
@@ -74,10 +73,12 @@
             :class="{ 'is-active': blankOrientation === 'landscape' }"
             @click="blankOrientation = 'landscape'"
           >
-            Landscape
+            {{ m.pdfTool.editor.landscape }}
           </button>
         </div>
-        <FButton variant="secondary" size="md" class="align-self-start" @click="startBlank">Open blank editor</FButton>
+        <FButton variant="secondary" size="md" class="align-self-start" @click="startBlank">{{
+          m.pdfTool.editor.openBlank
+        }}</FButton>
       </div>
 
       <div v-if="doc.error.value" class="start__error" role="alert">
@@ -91,14 +92,13 @@
         <!-- Top bar -->
         <div class="ed__bar">
           <div class="ed__bar-left">
-            <span class="ed__brand">Fillable PDF creator</span>
+            <span class="ed__brand">{{ m.pdfTool.editor.brand }}</span>
             <span class="ed__sep"></span>
             <FileText :size="16" class="text-secondary" />
             <span class="ed__file" :title="doc.source.value?.fileName">{{ displayName }}</span>
             <span class="ed__meta"
-              >{{ doc.pages.value.length }} {{ doc.pages.value.length === 1 ? 'page' : 'pages' }} ·
-              {{ doc.fieldCount.value }} {{ doc.fieldCount.value === 1 ? 'field' : 'fields' }} · saved in this
-              browser</span
+              >{{ m.pdfTool.counts.pages(doc.pages.value.length) }} ·
+              {{ m.pdfTool.counts.fields(doc.fieldCount.value) }} · {{ m.pdfTool.editor.savedInBrowser }}</span
             >
           </div>
           <div class="ed__bar-right">
@@ -106,7 +106,7 @@
               <button
                 type="button"
                 class="ed__ibtn"
-                title="Undo (⌘Z)"
+                :title="m.pdfTool.editor.undo"
                 :disabled="!doc.canUndo.value"
                 @click="doc.undo()"
               >
@@ -115,7 +115,7 @@
               <button
                 type="button"
                 class="ed__ibtn"
-                title="Redo (⇧⌘Z)"
+                :title="m.pdfTool.editor.redo"
                 :disabled="!doc.canRedo.value"
                 @click="doc.redo()"
               >
@@ -123,11 +123,11 @@
               </button>
             </div>
             <div class="ed__group">
-              <button type="button" class="ed__ibtn" title="Zoom out" @click="setZoom(zoom - 10)">
+              <button type="button" class="ed__ibtn" :title="m.pdfTool.editor.zoomOut" @click="setZoom(zoom - 10)">
                 <Minus :size="16" />
               </button>
               <span class="ed__zoom">{{ zoom }}%</span>
-              <button type="button" class="ed__ibtn" title="Zoom in" @click="setZoom(zoom + 10)">
+              <button type="button" class="ed__ibtn" :title="m.pdfTool.editor.zoomIn" @click="setZoom(zoom + 10)">
                 <Plus :size="16" />
               </button>
             </div>
@@ -138,7 +138,7 @@
                 :class="{ 'is-active': mode === 'edit' }"
                 @click="setMode('edit')"
               >
-                Edit
+                {{ m.pdfTool.editor.edit }}
               </button>
               <button
                 type="button"
@@ -146,25 +146,20 @@
                 :class="{ 'is-active': mode === 'test' }"
                 @click="setMode('test')"
               >
-                Test fill
+                {{ m.pdfTool.editor.testFill }}
               </button>
             </div>
             <FButton variant="primary" size="md" :disabled="busy" @click="setMode('test')"
-              ><Download :size="16" class="me-1" /> Download</FButton
+              ><Download :size="16" class="me-1" /> {{ m.pdfTool.editor.download }}</FButton
             >
-            <button type="button" class="ed__ibtn" title="Bookmark this tool" @click="bookmarkHint">
+            <button type="button" class="ed__ibtn" :title="m.pdfTool.editor.bookmark" @click="bookmarkHint">
               <Bookmark :size="16" />
             </button>
-            <button type="button" class="ed__ibtn" title="Start over" @click="startOver">
+            <button type="button" class="ed__ibtn" :title="m.pdfTool.editor.startOver" @click="startOver">
               <RotateCcw :size="16" />
             </button>
             <span class="ed__sep"></span>
-            <button
-              type="button"
-              class="ed__ibtn ed__close"
-              title="Close editor (your work is saved)"
-              @click="closeEditor"
-            >
+            <button type="button" class="ed__ibtn ed__close" :title="m.pdfTool.editor.close" @click="closeEditor">
               <X :size="18" />
             </button>
           </div>
@@ -173,8 +168,7 @@
         <div v-if="mode === 'test'" class="ed__banner">
           <Eye :size="16" />
           <span
-            ><strong>Test-fill mode.</strong> This is exactly what recipients get. Type into the fields to check sizes
-            and tab order. Nothing you type here is saved into the download.</span
+            ><strong>{{ m.pdfTool.editor.testBannerTitle }}</strong> {{ m.pdfTool.editor.testBannerText }}</span
           >
         </div>
 
@@ -183,7 +177,7 @@
           <aside v-if="mode === 'edit'" class="ed__rail">
             <PdfToolPalette @add="addFromPalette" />
             <div class="ed__pages">
-              <div class="ed__pages-title">Pages</div>
+              <div class="ed__pages-title">{{ m.pdfTool.editor.pages }}</div>
               <div class="ed__pages-list">
                 <button
                   v-for="(p, idx) in doc.pages.value"
@@ -199,7 +193,7 @@
                   v-if="!doc.isUpload.value"
                   type="button"
                   class="ed__page-chip ed__page-chip--add"
-                  title="Add page"
+                  :title="m.pdfTool.editor.addPage"
                   @click="doc.addPage()"
                 >
                   <Plus :size="14" />
@@ -211,7 +205,7 @@
                 class="ed__link-btn"
                 @click="removeActivePage"
               >
-                Remove page {{ activePage + 1 }}
+                {{ m.pdfTool.editor.removePage(activePage + 1) }}
               </button>
             </div>
           </aside>
@@ -248,14 +242,19 @@
                   @delete="onDelete($event, idx)"
                   @transfer="doc.transferElement(idx, $event)"
                 />
-                <div class="ed__page-label">Page {{ idx + 1 }} of {{ doc.pages.value.length }}</div>
+                <div class="ed__page-label">{{ m.pdfTool.editor.pageLabel(idx + 1, doc.pages.value.length) }}</div>
               </div>
             </template>
             <template v-else>
               <div v-if="busy === 'test'" class="ed__loading">
-                <span class="spinner-border spinner-border-sm" role="status"></span> Generating your PDF…
+                <span class="spinner-border spinner-border-sm" role="status"></span> {{ m.pdfTool.editor.generating }}
               </div>
-              <iframe v-else-if="testUrl" :src="testUrl" class="ed__frame" title="Test-fill preview"></iframe>
+              <iframe
+                v-else-if="testUrl"
+                :src="testUrl"
+                class="ed__frame"
+                :title="m.pdfTool.editor.previewTitle"
+              ></iframe>
             </template>
           </main>
 
@@ -280,12 +279,15 @@
               @delete="onDelete(selectedElement.id, activePage)"
             />
             <div v-else class="ed__tips">
-              <div class="ed__tips-title">Nothing selected</div>
-              <p>Click a field on the page to edit its name, options and look.</p>
+              <div class="ed__tips-title">{{ m.pdfTool.editor.tipsTitle }}</div>
+              <p>{{ m.pdfTool.editor.tipsIntro }}</p>
               <ul>
-                <li>Drag from the palette, or click a palette item to place it.</li>
-                <li>Radios with the same field name become one group.</li>
-                <li>Switch to <strong>Test fill</strong> to try the form before downloading.</li>
+                <li>{{ m.pdfTool.editor.tipsDrag }}</li>
+                <li>{{ m.pdfTool.editor.tipsRadios }}</li>
+                <li>
+                  {{ m.pdfTool.editor.tipsSwitchBefore }}<strong>{{ m.pdfTool.editor.testFill }}</strong
+                  >{{ m.pdfTool.editor.tipsSwitchAfter }}
+                </li>
               </ul>
             </div>
           </aside>
@@ -325,10 +327,12 @@ import { useToolAnalytics } from '@/composables/useToolAnalytics'
 
 const emit = defineEmits(['started', 'closed'])
 
-const SIZES = [
-  { value: 'Letter', label: 'Letter', dims: '8.5 × 11 in', w: 34, h: 44 },
-  { value: 'A4', label: 'A4', dims: '210 × 297 mm', w: 32, h: 45 },
-]
+const m = useMessages()
+
+const SIZES = computed(() => [
+  { value: 'Letter', label: 'Letter', dims: m.value.pdfTool.editor.letterDims, w: 34, h: 44 },
+  { value: 'A4', label: 'A4', dims: m.value.pdfTool.editor.a4Dims, w: 32, h: 45 },
+])
 
 const doc = usePdfToolDocument()
 const { downloadPdf } = usePdfDownload({ notify: (m) => showToast(m) })
@@ -352,7 +356,7 @@ const toast = ref('')
 let toastTimer = null
 
 const displayName = computed(() => {
-  const n = doc.source.value?.fileName || 'untitled'
+  const n = doc.source.value?.fileName || m.value.pdfTool.editor.untitled
   return n.length > 42 ? `${n.slice(0, 39)}…` : n
 })
 const allElements = computed(() => doc.pages.value.flatMap((p) => p.elements))
@@ -392,10 +396,10 @@ function afterStart(door) {
   track('pdf_tool_start', { door })
   openEditor()
   nextTick(fitZoom)
-  if (door === 'upload' && doc.fieldCount.value) showToast(`Found ${doc.fieldCount.value} existing fields in this PDF.`)
+  if (door === 'upload' && doc.fieldCount.value) showToast(m.value.pdfTool.editor.foundFields(doc.fieldCount.value))
 }
 async function startOver() {
-  if (doc.fieldCount.value && !window.confirm('Start over? This clears the current document from this browser.')) return
+  if (doc.fieldCount.value && !window.confirm(m.value.pdfTool.editor.startOverConfirm)) return
   revokeTest()
   await doc.reset()
   selectedIds.value = []
@@ -427,7 +431,7 @@ function closeEditor() {
 /** Browsers do not allow adding bookmarks from a page; the closest thing is telling people the shortcut. */
 function bookmarkHint() {
   const mac = typeof navigator !== 'undefined' && /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent)
-  showToast(`Press ${mac ? '⌘' : 'Ctrl'} + D to bookmark this tool.`)
+  showToast(m.value.pdfTool.editor.bookmarkHint(mac ? '⌘' : 'Ctrl'))
   track('pdf_tool_bookmark_hint')
 }
 defineExpose({ bookmarkHint })
@@ -586,7 +590,7 @@ async function setMode(next) {
       track('pdf_tool_test_fill', { fields: doc.fieldCount.value, pages: doc.pages.value.length })
     } catch (e) {
       console.error(e)
-      showToast('Could not build the preview. Try again.')
+      showToast(m.value.pdfTool.editor.previewFailed)
       mode.value = 'edit'
     } finally {
       busy.value = false
@@ -622,10 +626,10 @@ async function download(kind) {
       fields: doc.fieldCount.value,
       pages: doc.pages.value.length,
     })
-    showToast(kind === 'flattened' ? 'Downloaded a flattened copy.' : 'Downloaded your fillable PDF.')
+    showToast(kind === 'flattened' ? m.value.pdfTool.editor.downloadedFlat : m.value.pdfTool.editor.downloadedFillable)
   } catch (e) {
     console.error(e)
-    showToast('Download failed. Try again.')
+    showToast(m.value.pdfTool.editor.downloadFailed)
   } finally {
     busy.value = false
   }

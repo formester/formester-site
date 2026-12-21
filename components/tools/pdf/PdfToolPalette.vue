@@ -1,6 +1,6 @@
 <template>
   <div class="pal">
-    <div class="pal__title">Fields</div>
+    <div class="pal__title">{{ m.pdfTool.palette.fields }}</div>
     <div class="pal__grid">
       <button
         v-for="f in FIELD_ITEMS"
@@ -9,7 +9,7 @@
         class="pal__item"
         :class="{ 'pal__item--wide': f.wide }"
         draggable="true"
-        :title="`Add ${f.label}`"
+        :title="m.pdfTool.palette.add(f.label)"
         @dragstart="onDragStart($event, { type: 'fillable', presetContent: { fieldType: f.fieldType } })"
         @click="$emit('add', { type: 'fillable', presetContent: { fieldType: f.fieldType } })"
       >
@@ -18,7 +18,7 @@
       </button>
     </div>
 
-    <div class="pal__title pal__title--gap">Layout</div>
+    <div class="pal__title pal__title--gap">{{ m.pdfTool.palette.layout }}</div>
     <div class="pal__grid">
       <button
         v-for="s in STATIC_ITEMS"
@@ -26,7 +26,7 @@
         type="button"
         class="pal__item"
         draggable="true"
-        :title="`Add ${s.label}`"
+        :title="m.pdfTool.palette.add(s.label)"
         @dragstart="onDragStart($event, { type: s.type })"
         @click="$emit('add', { type: s.type })"
       >
@@ -35,11 +35,12 @@
       </button>
     </div>
 
-    <p class="pal__hint">Drag a field onto the page, or click one to place it below the last field.</p>
+    <p class="pal__hint">{{ m.pdfTool.palette.hint }}</p>
   </div>
 </template>
 
 <script setup>
+import { computed } from 'vue'
 import {
   RectangleHorizontal,
   AlignLeft,
@@ -56,22 +57,31 @@ import {
 
 defineEmits(['add'])
 
-const FIELD_ITEMS = [
-  { fieldType: 'text', label: 'Text', icon: RectangleHorizontal, bg: '#f0ebfa', fg: '#6434d0' },
-  { fieldType: 'multiline', label: 'Paragraph', icon: AlignLeft, bg: '#f0ebfa', fg: '#6434d0' },
-  { fieldType: 'checkbox', label: 'Checkbox', icon: SquareCheck, bg: '#e6faef', fg: '#027a48' },
-  { fieldType: 'radio', label: 'Radio', icon: CircleDot, bg: '#fef3e2', fg: '#dc6803' },
-  { fieldType: 'dropdown', label: 'Dropdown', icon: ChevronDown, bg: '#e8f1fd', fg: '#175cd3' },
-  { fieldType: 'date', label: 'Date', icon: Calendar, bg: '#e4f7f5', fg: '#0e9384' },
-  { fieldType: 'signature', label: 'Signature', icon: PenLine, bg: '#fdf2fa', fg: '#c11574', wide: true },
+const m = useMessages()
+
+const FIELD_ITEMS_BASE = [
+  { fieldType: 'text', icon: RectangleHorizontal, bg: '#f0ebfa', fg: '#6434d0' },
+  { fieldType: 'multiline', icon: AlignLeft, bg: '#f0ebfa', fg: '#6434d0' },
+  { fieldType: 'checkbox', icon: SquareCheck, bg: '#e6faef', fg: '#027a48' },
+  { fieldType: 'radio', icon: CircleDot, bg: '#fef3e2', fg: '#dc6803' },
+  { fieldType: 'dropdown', icon: ChevronDown, bg: '#e8f1fd', fg: '#175cd3' },
+  { fieldType: 'date', icon: Calendar, bg: '#e4f7f5', fg: '#0e9384' },
+  { fieldType: 'signature', icon: PenLine, bg: '#fdf2fa', fg: '#c11574', wide: true },
 ]
 
-const STATIC_ITEMS = [
-  { type: 'header', label: 'Heading', icon: Heading },
-  { type: 'text', label: 'Text', icon: Type },
-  { type: 'line', label: 'Line', icon: Minus },
-  { type: 'rectangle', label: 'Box', icon: Square },
+const STATIC_ITEMS_BASE = [
+  { type: 'header', icon: Heading },
+  { type: 'text', icon: Type },
+  { type: 'line', icon: Minus },
+  { type: 'rectangle', icon: Square },
 ]
+
+const FIELD_ITEMS = computed(() =>
+  FIELD_ITEMS_BASE.map((f) => ({ ...f, label: m.value.pdfTool.fieldTypes[f.fieldType] })),
+)
+const STATIC_ITEMS = computed(() =>
+  STATIC_ITEMS_BASE.map((s) => ({ ...s, label: m.value.pdfTool.layoutTypes[s.type] })),
+)
 
 // CanvasPage reads application/json from the drop and builds the element itself.
 const onDragStart = (e, item) => {
