@@ -1,0 +1,195 @@
+/* HeroV2 renders the mockup with v-html, so scoped styles can't reach it. */
+.hero-v2__media:has(.gfa-hero) {
+  min-width: 0;
+}
+.gfa-hero {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  text-align: left;
+}
+.gfa-hero p {
+  margin: 0;
+}
+.gfa-hero i {
+  font-style: normal;
+  color: #d93025;
+}
+.gfa-hero__col {
+  grid-row: 1;
+  min-width: 0;
+}
+.gfa-hero__col--google {
+  grid-column: 1 / 8;
+}
+.gfa-hero__col--formester {
+  grid-column: 6 / 13;
+  margin-top: 64px;
+  z-index: 1;
+}
+.gfa-hero__tag {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-500);
+}
+.gfa-hero__tag--us {
+  display: block;
+  margin-bottom: 0;
+  padding: 10px 20px;
+  color: #fff;
+  background: var(--violet-500);
+  border-radius: 14px 14px 0 0;
+}
+
+.gfa-g {
+  padding: 12px;
+  font-family: Roboto, Arial, sans-serif;
+  color: #202124;
+  background: #ededfb;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(15, 14, 26, 0.1);
+}
+.gfa-g__card {
+  margin-bottom: 10px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+}
+.gfa-g__card--head {
+  border-top: 8px solid #5747e0;
+}
+.gfa-g__title {
+  font-size: 20px;
+  line-height: 1.3;
+}
+.gfa-hero .gfa-g__note {
+  margin-top: 8px;
+  font-size: 11px;
+  color: #d93025;
+}
+.gfa-g__q {
+  font-size: 14px;
+}
+.gfa-hero .gfa-g__line {
+  width: 60%;
+  margin-top: 16px;
+  padding-bottom: 5px;
+  font-size: 13px;
+  color: #70757a;
+  border-bottom: 1px solid #dadce0;
+}
+.gfa-hero .gfa-g__radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  font-size: 13px;
+}
+.gfa-g__radio::before {
+  content: '';
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #5f6368;
+  border-radius: 50%;
+}
+.gfa-g__foot {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 4px 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+.gfa-g__submit {
+  padding: 8px 20px;
+  color: #fff;
+  background: #5747e0;
+  border-radius: 4px;
+}
+.gfa-g__clear {
+  color: #5747e0;
+}
+
+.gfa-f {
+  padding: 20px;
+  color: #101828;
+  background: #fff;
+  border-radius: 0 0 14px 14px;
+  box-shadow:
+    0 24px 80px rgba(15, 14, 26, 0.18),
+    0 8px 24px rgba(15, 14, 26, 0.08);
+}
+.gfa-f__title {
+  font-size: 20px;
+  font-weight: 700;
+}
+.gfa-hero .gfa-f__label {
+  margin: 14px 0 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.gfa-f__input,
+.gfa-f__radio,
+.gfa-f__sign {
+  font-size: 14px;
+  border: 1px solid #d0d5dd;
+  border-radius: 4px;
+}
+.gfa-f__input {
+  padding: 8px 12px;
+}
+.gfa-f__radio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  color: #344054;
+}
+.gfa-hero .gfa-f__radio + .gfa-f__radio {
+  margin-top: 6px;
+}
+.gfa-f__radio::before {
+  content: '';
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #d0d5dd;
+  border-radius: 50%;
+}
+.gfa-f__radio--on::before {
+  border: 5px solid var(--violet-500);
+}
+.gfa-f__sign {
+  height: 72px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 190 60' fill='none' stroke='%23101828' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 46C18 30 23 16 28 13c4-2 2 14 3 25 5-12 11-24 16-25 4 0-1 19 0 29 1 4 5 1 8-4 3-6 9-9 12-6-5-2-12 4-11 9 2 4 9-2 11-8-1 5 0 9 3 8 4-1 7-7 9-10-1 5 0 9 4 8 4-2 8-8 9-11-1 8-5 22-11 22-5-1 4-12 13-16 5-2 8-6 11-6-4-1-10 4-9 9 2 4 9-2 11-8-1 5 0 9 4 8 7-2 12-12 16-27m-10 9c8-2 18-3 27-3'/%3E%3Cpath d='M20 54c45-5 95-7 150-5' stroke-width='1.4'/%3E%3C/svg%3E")
+    12px center / auto 54px no-repeat;
+}
+.gfa-f__pay {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 8px;
+}
+.gfa-f__submit {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 9px 17px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--violet-500);
+  border-radius: 3px;
+}
+
+@media (max-width: 480px) {
+  .gfa-hero__col--google {
+    grid-column: 1 / 11;
+  }
+  .gfa-hero__col--formester {
+    grid-row: 2;
+    grid-column: 2 / 13;
+    margin-top: -150px;
+  }
+}

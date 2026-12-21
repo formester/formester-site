@@ -1,0 +1,9 @@
+/* Screenshots are injected as raw HTML into AlternatingRows, so this rule stays unscoped and namespaced. */
+.cfg-shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--r-xl, 12px);
+  border: 1px solid var(--gray-200, #eaecf0);
+  background: #fff;
+}

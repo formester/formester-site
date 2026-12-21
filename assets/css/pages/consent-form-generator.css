@@ -1,0 +1,18 @@
+.cfg-templates.page-component-item {
+  padding-bottom: var(--space-8, 32px);
+}
+.cfg-more {
+  background: var(--gray-25, #fcfcfd);
+  padding: 0 var(--space-6) var(--space-16);
+  text-align: center;
+}
+.cfg-more__link {
+  font-size: 15px;
+  font-weight: 600;
+  color: #6434d0;
+  text-decoration: none;
+}
+.cfg-more__link:hover,
+.cfg-more__link:focus-visible {
+  text-decoration: underline;
+}
