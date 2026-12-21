@@ -226,7 +226,7 @@ const c3_rows = [
   {
     id: 82,
     feature: 'Setup',
-    us: 'A few fields at Publish',
+    us: 'A few switches under Settings, Access and scheduling',
     them: 'Manual monitoring forever',
   },
 ]
