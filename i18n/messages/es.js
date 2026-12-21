@@ -39,6 +39,12 @@ export default {
       security: 'Seguridad',
     },
     short: {
+      tools: 'Herramientas',
+      polls: 'Votación online',
+      fillablePdf: 'PDF rellenable',
+      consentForms: 'Consentimiento informado',
+      orderForms: 'Formulario de pedido',
+      googleFormsAlternative: 'Alternativa a Google Forms',
       product: 'Producto',
       company: 'Empresa',
       aiFormGenerator: 'Formularios con IA',

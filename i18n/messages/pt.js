@@ -38,6 +38,12 @@ export default {
       security: 'Segurança',
     },
     short: {
+      tools: 'Ferramentas',
+      polls: 'Criar enquete',
+      fillablePdf: 'PDF editável',
+      consentForms: 'Termo de consentimento',
+      orderForms: 'Ficha de pedido',
+      googleFormsAlternative: 'Alternativa ao Google Forms',
       product: 'Produto',
       company: 'Empresa',
       aiFormGenerator: 'Formulários com IA',

@@ -44,6 +44,12 @@ export default {
       security: 'Security',
     },
     short: {
+      tools: 'Tools',
+      polls: 'Poll Maker',
+      fillablePdf: 'Fillable PDF Creator',
+      consentForms: 'Consent Form Generator',
+      orderForms: 'Order Form Creator',
+      googleFormsAlternative: 'Google Forms Alternative',
       product: 'Product',
       company: 'Company',
       aiFormGenerator: 'AI Form Generator',
