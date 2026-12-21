@@ -658,6 +658,8 @@ const c7_buttons = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Form Limiter | Control Form Submissions & Responses',
   link: [

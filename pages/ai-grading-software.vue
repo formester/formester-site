@@ -578,6 +578,8 @@ const ctaButtons = [
   { link: '/pricing/', text: 'See pricing', type: 'White', showArrow: false },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: META_TITLE,
   link: [{ rel: 'canonical', href: PAGE_URL }],

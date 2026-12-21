@@ -637,6 +637,8 @@ const c8_buttons = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Online Form Builder With E-Signature Field | Formester',
   link: [
