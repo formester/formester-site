@@ -146,7 +146,7 @@ const blogPostViewData = computed(() => {
     updatedAt: blogData.value.updatedAt,
     readingStats: blogData.value.readingStats,
     promoPopup: blogData.value.promoPopup,
-    faqColumns: blogData.value.faqColumns,
+    faqSplit: blogData.value.faqSplit,
   }
 })
 

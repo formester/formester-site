@@ -9,7 +9,7 @@ author: "Harsh Shah"
 authorProfile: "https://linkedin.com/in/harshshahseo"
 coverImgAlt: "Blog cover showing a laptop with a form counter reading 100 of 100 above a form closed banner, beside a calendar with a circled date and a padlock"
 featured: false
-faqColumns: 2
+faqSplit: true
 category: "google-forms"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/form_limiter_add_on_google_forms_cover_3326b0ca69.png","width":2400,"height":1350}
 metaImage: []
