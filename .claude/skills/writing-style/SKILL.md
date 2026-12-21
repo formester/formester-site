@@ -159,6 +159,18 @@ sentence so no marker is needed.
 - Code/HTML attributes (`alt="..."`), YAML frontmatter strings, and JSON syntax in
   `jsonld` keep their syntactic quotes.
 
+## Self-contained sections (Abhay's rule, Dec 2026)
+
+Write every section so it still makes sense when lifted out alone. AI answers quote one section at a time. This applies to blogs, feature pages, landing pages and every FAQ, not only FAQs.
+
+- **Name the subject in every heading, question and step title.** Bad: "Why did my form close early?" Good: "Why did my Google Form close early?" Bad: "The catch: it's a choice, not a combination". Good: "Google Forms lets you set a close date or a response limit, not both".
+- **Answer in the first sentence, with the subject named.**
+- **No back-references.** Do not write "as above", "this setting" or "the previous step" when the section needs them.
+- **Define a term where it first appears in that section.**
+- **Put the facts the section needs inside it:** the number, the unit, the plan, the menu path.
+- Numbered steps may say "the form" once the heading has named it.
+- This pairs with the pronoun-punch and redundant-restatement bans above.
+
 ## Structure patterns (from Vivek's posts — the parts that worked)
 
 - **Hook: the reader's problem in the first two sentences**, stated plainly. Skip the
@@ -195,4 +207,5 @@ sentence so no marker is needed.
 2. Read the intro out loud. Does it state the reader's problem in plain words by sentence two?
 3. Find your three fanciest sentences. Rewrite each so a seventh grader gets it in one read.
 4. Every section: does it say why before how?
+4a. Lift each heading and its first paragraph out of the page. Does it still name the product or tool, and answer on its own? Fix every 'my form', 'it', 'this' and 'as above'.
 5. Every claim about Formester: verified against a feature page?
