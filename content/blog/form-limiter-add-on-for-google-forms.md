@@ -180,9 +180,8 @@ publishedAt: "2026-08-26T05:25:39.442Z"
 
 <p>Google Forms is still the right answer for one constraint. Once you need two at once, you pay for an add-on or move the form to a builder where the settings stack. We compare the options in <a href="https://formester.com/blog/top-google-forms-alternatives/">the top Google Forms alternatives</a>.</p>
 
-<h2>Frequently asked questions about limiting responses in Google Forms</h2>
-
 <section class="faq">
+<h2>Frequently asked questions about limiting responses in Google Forms</h2>
 <details><summary>Can I use a form limiter in Google Forms?</summary><p>You do not need one for the basics. In Google Forms, click the sliders icon next to Publish, then Set close date or response limit. You can close the form after a set number of responses, or on a date.</p><p>A form limiter add-on is only worth paying for if you need recurring schedules, per-question caps, or a cap and a deadline together.</p></details>
 <details><summary>How do I limit responses in Google Forms?</summary><p>Open the sliders icon next to Publish in Google Forms and click Set close date or response limit. Choose After a number of responses, type your number, then save. Google Forms closes the form once it reaches that number.</p></details>
 <details><summary>How do I limit a Google Form to 20 responses?</summary><p>In Google Forms, open Published options, click Set close date or response limit, choose After a number of responses, type 20, then save. The same steps work for 50, 100 or any other number.</p></details>
