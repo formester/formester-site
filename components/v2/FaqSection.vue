@@ -10,7 +10,7 @@
             <span v-if="centered" class="faq-badge-line"></span>
           </div>
 
-          <h2 class="faq-heading" style="font-size: clamp(28px, 3.5vw, 44px)">
+          <h2 class="faq-heading" :style="{ fontSize: columns > 1 ? 'clamp(24px, 2.6vw, 32px)' : 'clamp(28px, 3.5vw, 44px)' }">
             {{ resolvedHeading }}
           </h2>
 
@@ -25,8 +25,9 @@
         </div>
 
         <!-- Right: accordion -->
-        <div class="faq-right">
-          <div v-for="item in resolvedFaqs" :key="item.id" class="faq-item">
+        <div class="faq-right" :class="{ 'faq-right--columns': columns > 1 }">
+          <div v-for="(group, g) in faqGroups" :key="g" class="faq-col">
+          <div v-for="item in group" :key="item.id" class="faq-item">
             <button @click="toggle(item.id)" class="faq-trigger">
               <span class="faq-question">{{ item.question }}</span>
 
@@ -39,6 +40,7 @@
             <div v-show="openId === item.id" class="faq-answer">
               {{ item.answer }}
             </div>
+          </div>
           </div>
         </div>
       </div>
@@ -64,6 +66,8 @@ const props = defineProps({
   descriptionFallback: { type: Boolean, default: true },
   // Tighter spacing for a FAQ inside a tab panel, e.g. on workflow template pages.
   compact: { type: Boolean, default: false },
+  // 2 splits the accordion into two side-by-side columns on wide screens.
+  columns: { type: Number, default: 1 },
 })
 
 const m = useMessages()
@@ -97,6 +101,13 @@ const resolvedFaqs = computed(() =>
     answer: toPlainText(faq.answer || faq.body),
   })),
 )
+
+// One group per column; the first half of the questions goes in the first column.
+const faqGroups = computed(() => {
+  if (props.columns < 2) return [resolvedFaqs.value]
+  const half = Math.ceil(resolvedFaqs.value.length / 2)
+  return [resolvedFaqs.value.slice(0, half), resolvedFaqs.value.slice(half)]
+})
 
 const openId = ref(null)
 const toggle = (id) => {
@@ -242,6 +253,28 @@ const toggle = (id) => {
   flex: 1;
   min-width: 0;
   border-top: 1px solid var(--gray-200);
+}
+
+.faq-right--columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0 3rem;
+  align-items: start;
+  border-top: 0;
+}
+
+.faq-layout--centered .faq-right.faq-right--columns {
+  max-width: 1100px;
+}
+
+.faq-right--columns .faq-col {
+  border-top: 1px solid var(--gray-200);
+}
+
+@media (min-width: 1024px) {
+  .faq-right--columns {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 .faq-item {

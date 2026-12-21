@@ -109,6 +109,7 @@
       :description="faq.description"
       :descriptionFallback="false"
       :faqList="faq.list"
+      :columns="blogData.faqColumns || 1"
       centered
     />
 
