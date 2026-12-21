@@ -1307,7 +1307,7 @@
 
 .fmstr-cmp-cfg-more-tools__grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--fmstr-cmp-cfg-more-tools-space-4);
 }
 
@@ -1609,4 +1609,9 @@
   .fmstr-cmp-cfg-final-cta {
     padding: 72px 16px;
   }
+}
+
+/* Translated card titles such as "Workflow-Automatisierung" are long single words. */
+.fmstr-cmp-cfg-more-tools__card {
+  hyphens: auto;
 }

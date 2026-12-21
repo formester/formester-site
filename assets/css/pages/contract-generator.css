@@ -152,3 +152,8 @@
   color: var(--gray-500, #667085);
   text-align: center;
 }
+
+/* Long German compounds such as "Dienstleistungsangebot" are wider than a phone card. */
+:global(html[lang='de']) .cg-templates :deep(.fcg-card__title) {
+  hyphens: auto;
+}

@@ -112,3 +112,9 @@
     border-bottom: 0;
   }
 }
+
+/* Translated column headers and cells have longer words, so the table can't shrink to fit a tablet. */
+.alt-cmp__table th,
+.alt-cmp__table td {
+  hyphens: auto;
+}
