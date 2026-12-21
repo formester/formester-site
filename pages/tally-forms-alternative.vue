@@ -770,7 +770,7 @@ const compareTables = [
       { text: 'Free plan ', highlight: false },
       { text: 'comparison', highlight: true },
     ],
-    description: 'Tally features from its pricing and features pages.',
+    description: '',
     cols: [{ label: 'Formester Free', us: true }, { label: 'Tally Free' }],
     rows: [
       { label: 'Forms', values: ['Unlimited', 'Unlimited'] },

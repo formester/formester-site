@@ -2046,7 +2046,7 @@ useJsonld([
             url: 'https://formester.com/pricing/',
             name: 'Personal',
             '@type': 'Offer',
-            price: '12',
+            price: '13',
             availability: 'https://schema.org/InStock',
             priceCurrency: 'USD',
           },

@@ -134,7 +134,7 @@ const features2 = [
   {
     heading: 'Conditional Logic',
     description:
-      'Creating a form has never been simpler. Just point your form to our endpoint and start getting submissions in a matter of minutes. If you are a power user you get complete control over how the form looks.',
+      'Show or hide questions and skip whole pages based on earlier answers, so each person only sees what applies to them. Set the rules in a few clicks, no code needed.',
     img: 'conditional-logic',
     contents: [
       {
