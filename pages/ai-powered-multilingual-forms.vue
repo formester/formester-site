@@ -37,9 +37,6 @@
                     behave the same way: when field labels read in the respondent's first language, abandonment drops at
                     the field that previously confused them.
                   </p>
-                  <cite class="fmstr-cmp-mlf-stats__cite"
-                    >Source: Articulate, "How Does Localization Impact Training Outcomes? A 90-Day Study"</cite
-                  >
                 </div>
 
                 <div class="fmstr-cmp-mlf-stats__card">
@@ -51,7 +48,6 @@
                     against 310M speakers. Every form you ship in English alone is a form half your audience is
                     rage-translating in their browser.
                   </p>
-                  <cite class="fmstr-cmp-mlf-stats__cite">Source: LingoBright, Statista, 2026.</cite>
                 </div>
               </div>
             </div>
@@ -512,22 +508,22 @@
                     <p>
                       Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
                       AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant, with EU-resident
-                      processing available on the Business plan. We are not SOC 2 or ISO 27001 certified yet, and we
-                      say so on the security page rather than implying otherwise. For HIPAA workloads, we sign a BAA on
-                      the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                      processing available on the Business plan. We are not SOC 2 or ISO 27001 certified yet, and we say
+                      so on the security page rather than implying otherwise. For HIPAA workloads, we sign a BAA on the
+                      <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
 
                 <aside class="fmstr-cmp-mlf-privacy__card">
-                  <span class="fmstr-cmp-mlf-privacy__pill">DPA §4.4 · January 2026</span>
+                  <span class="fmstr-cmp-mlf-privacy__pill">DPA §4.4</span>
                   <blockquote class="fmstr-cmp-mlf-privacy__quote">
                     "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or
                     training of artificial intelligence or machine learning models, except as strictly necessary to
                     provide the Services."
                   </blockquote>
                   <hr class="fmstr-cmp-mlf-privacy__divider" />
-                  <p class="fmstr-cmp-mlf-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                  <p class="fmstr-cmp-mlf-privacy__cite">Formester Data Processing Addendum.</p>
                   <div class="fmstr-cmp-mlf-privacy__links">
                     <a href="https://formester.com/dpa/">Read the DPA →</a>
                     <a href="https://formester.com/security/">Security overview →</a>
@@ -621,22 +617,22 @@
                     <p>
                       Your account is encrypted at rest, responses move over TLS, and payment data carries an additional
                       AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant, with EU-resident
-                      processing available on the Business plan. We are not SOC 2 or ISO 27001 certified yet, and we
-                      say so on the security page rather than implying otherwise. For HIPAA workloads, we sign a BAA on
-                      the <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                      processing available on the Business plan. We are not SOC 2 or ISO 27001 certified yet, and we say
+                      so on the security page rather than implying otherwise. For HIPAA workloads, we sign a BAA on the
+                      <a href="https://formester.com/enterprise/">Enterprise plan</a>.
                     </p>
                   </div>
                 </div>
 
                 <aside class="fmstr-cmp-mlf-privacy__card">
-                  <span class="fmstr-cmp-mlf-privacy__pill">DPA §4.4 · January 2026</span>
+                  <span class="fmstr-cmp-mlf-privacy__pill">DPA §4.4</span>
                   <blockquote class="fmstr-cmp-mlf-privacy__quote">
                     "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or
                     training of artificial intelligence or machine learning models, except as strictly necessary to
                     provide the Services."
                   </blockquote>
                   <hr class="fmstr-cmp-mlf-privacy__divider" />
-                  <p class="fmstr-cmp-mlf-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                  <p class="fmstr-cmp-mlf-privacy__cite">Formester Data Processing Addendum.</p>
                   <div class="fmstr-cmp-mlf-privacy__links">
                     <a href="https://formester.com/dpa/">Read the DPA →</a>
                     <a href="https://formester.com/security/">Security overview →</a>

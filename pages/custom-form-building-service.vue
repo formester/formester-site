@@ -662,9 +662,9 @@ const c7_faqList = [
   {
     id: 668,
     header: 'Can my form accept payments?',
-    body: 'Yes! We can integrate payment gateways like Stripe, PayPal, or your preferred provider for seamless transactions.',
+    body: 'Yes! We can integrate payment gateways like Stripe, PayPal, Authorize.Net, or your preferred provider for seamless transactions.',
     body_markdown:
-      'Yes! We can integrate payment gateways like Stripe, PayPal, or your preferred provider for seamless transactions.',
+      'Yes! We can integrate payment gateways like Stripe, PayPal, Authorize.Net, or your preferred provider for seamless transactions.',
     list: [],
   },
   {

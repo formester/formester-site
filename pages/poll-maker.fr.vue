@@ -1818,7 +1818,7 @@ const c5_itemList = [
     icon: null,
     cardImage: {
       id: 4114,
-      imageAlt: 'Ouvrir l’onglet « Create with AI »',
+      imageAlt: 'Ouvrir l’onglet « Créer avec l’IA »',
       imageUrl: null,
       width: null,
       height: null,

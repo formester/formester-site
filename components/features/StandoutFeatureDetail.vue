@@ -10,7 +10,7 @@
           <nuxt-img
             v-if="cardImg(item).src"
             :src="cardImg(item).src"
-            :alt="cardImg(item).alt || item.title || 'Feature image'"
+            :alt="cardImg(item).alt || item.title || m.featureShowcase.imageAlt"
             :width="cardImg(item).width || 400"
             :height="cardImg(item).height || 300"
             class="sfd-card__img"
@@ -35,6 +35,9 @@ import { getStrapiImage } from '@/utils/strapiImage'
 
 export default {
   components: { MarkdownContent },
+  setup() {
+    return { m: useMessages() }
+  },
   props: {
     title: {
       type: Array,

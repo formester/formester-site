@@ -232,8 +232,8 @@
               </div>
               <p class="fmstr-cmp-afg-compare__note">
                 Jeder Formester-Tarif, auch Free, enthält unbegrenzte Formulare, Antworten und Felder. Bezahlte Tarife
-                bringen zusätzliche Funktionen, bei den meisten Wettbewerbern dagegen mehr Volumen. Preise zuletzt
-                geprüft im August 2026, alle Angaben in US-Dollar.
+                bringen zusätzliche Funktionen, bei den meisten Wettbewerbern dagegen mehr Volumen. Alle Angaben in
+                US-Dollar.
               </p>
             </div>
           </section>
@@ -391,8 +391,7 @@
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-ownership__divider" />
                   <p class="fmstr-cmp-privacy-data-ownership__cite">
-                    Abschnitt 4.4 des Formester Data Processing Agreement (AVV), gültig ab Januar 2026. Aus dem
-                    Englischen übersetzt.
+                    Abschnitt 4.4 des Formester Data Processing Agreement (AVV). Aus dem Englischen übersetzt.
                   </p>
                   <div class="fmstr-cmp-privacy-data-ownership__links">
                     <a :href="lp('/dpa/')">AVV lesen →</a>

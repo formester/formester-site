@@ -211,9 +211,7 @@
               <h2 id="fmstr-cmp-cf7-glance-heading" class="fmstr-cmp-cf7-glance__heading">
                 Formester vs Contact Form 7: where do they actually differ?
               </h2>
-              <p class="fmstr-cmp-cf7-glance__sub">
-                The differences that decide this choice, checked against the plugin's own documentation.
-              </p>
+              <p class="fmstr-cmp-cf7-glance__sub">The differences that decide this choice.</p>
             </div>
 
             <div class="fmstr-cmp-cf7-glance__table-wrap">
@@ -1479,14 +1477,14 @@
               </div>
 
               <aside class="fmstr-cmp-cf7-privacy__card">
-                <span class="fmstr-cmp-cf7-privacy__pill">DPA &sect;4.4 &middot; January 2026</span>
+                <span class="fmstr-cmp-cf7-privacy__pill">DPA &sect;4.4</span>
                 <blockquote class="fmstr-cmp-cf7-privacy__quote">
                   "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or training
                   of artificial intelligence or machine learning models, except as strictly necessary to provide the
                   Services."
                 </blockquote>
                 <hr class="fmstr-cmp-cf7-privacy__divider" />
-                <p class="fmstr-cmp-cf7-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                <p class="fmstr-cmp-cf7-privacy__cite">Formester Data Processing Addendum.</p>
                 <div class="fmstr-cmp-cf7-privacy__links">
                   <a href="https://formester.com/dpa/">Read the DPA &rarr;</a>
                   <a href="https://formester.com/security/">Security overview &rarr;</a>
@@ -1722,7 +1720,8 @@
                   and our HIPAA compliance program is verified by Accountable (see our
                   <a href="https://app.accountablehq.com/trust/formester">Trust Center</a>). Formester is also GDPR, UK
                   GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA,
-                  <a href="https://formester.com/enterprise/">contact us about Enterprise</a>. Jotform's Gold and Enterprise plans also offer a BAA.
+                  <a href="https://formester.com/enterprise/">contact us about Enterprise</a>. Jotform's Gold and
+                  Enterprise plans also offer a BAA.
                 </div>
               </details>
             </div>
@@ -2137,7 +2136,7 @@ useJsonld([
             name: 'Can I use Formester for HIPAA workloads?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, on the Enterprise plan. Formester signs a Business Associate Agreement (BAA) for HIPAA workloads, and our HIPAA compliance program is verified by Accountable (see our Trust Center). Formester is also GDPR, UK GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA, contact us about Enterprise. Jotform\'s Gold and Enterprise plans also offer a BAA.',
+              text: "Yes, on the Enterprise plan. Formester signs a Business Associate Agreement (BAA) for HIPAA workloads, and our HIPAA compliance program is verified by Accountable (see our Trust Center). Formester is also GDPR, UK GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA, contact us about Enterprise. Jotform's Gold and Enterprise plans also offer a BAA.",
               '@type': 'Answer',
             },
           },

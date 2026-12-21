@@ -52,7 +52,7 @@
         <SectionHeader
           eyebrow="Côte à côte"
           :title="compareTitle"
-          description="Vérifié en décembre 2026. Les prix de Formester sont par mois, facturés annuellement. Tous les prix sont en dollars américains (USD)."
+          description="Les prix de Formester sont par mois, facturés annuellement. Tous les prix sont en dollars américains (USD)."
         />
         <table class="gfa-table">
           <thead>
@@ -94,9 +94,9 @@
           <li class="gfa-step">
             <h3 class="gfa-step__title">Ouvrez l’outil d’import</h3>
             <p>
-              Dans votre tableau de bord Formester, cliquez sur <strong>Create new</strong>, puis sur
-              <strong>Import Form</strong>, et choisissez <strong>Google Forms</strong>. Vous avez déjà un compte ?
-              <a :href="importUrl">Accédez directement à l’outil d’import</a>.
+              Dans votre tableau de bord Formester, cliquez sur <strong>Créer</strong>, puis sur
+              <strong>Importer un formulaire</strong>, et choisissez <strong>Google Forms</strong>. Vous avez déjà un
+              compte ? <a :href="importUrl">Accédez directement à l’outil d’import</a>.
             </p>
           </li>
           <li class="gfa-step">
@@ -577,7 +577,7 @@ const faqList = [
   {
     id: 3,
     header: 'Puis-je importer mes Google Forms dans Formester ?',
-    body: 'Oui, avec toutes les offres. Cliquez sur Create new, puis sur Import Form, choisissez Google Forms, connectez votre compte Google et sélectionnez les formulaires dans le sélecteur de fichiers de Google. Formester reconstruit les questions, les sections, les sauts entre sections, les images, les vidéos YouTube et la notation des quiz pour les questions à choix. Les sauts entre sections relèvent de la logique conditionnelle : ils fonctionnent dès que vous passez à l’offre Personal. Vos réponses existantes restent dans Google Forms et Google Sheets.',
+    body: 'Oui, avec toutes les offres. Cliquez sur Créer, puis sur Importer un formulaire, choisissez Google Forms, connectez votre compte Google et sélectionnez les formulaires dans le sélecteur de fichiers de Google. Formester reconstruit les questions, les sections, les sauts entre sections, les images, les vidéos YouTube et la notation des quiz pour les questions à choix. Les sauts entre sections relèvent de la logique conditionnelle : ils fonctionnent dès que vous passez à l’offre Personal. Vos réponses existantes restent dans Google Forms et Google Sheets.',
   },
   {
     id: 4,

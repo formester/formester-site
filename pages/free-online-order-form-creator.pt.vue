@@ -699,9 +699,7 @@
           <div class="fmstr-cmp-foof-cmp__container">
             <div class="fmstr-cmp-foof-cmp__header">
               <h2 class="fmstr-cmp-foof-cmp__h2">Opções gratuitas de ficha de pedido comparadas</h2>
-              <p class="fmstr-cmp-foof-cmp__sub">
-                Os números são os do plano gratuito de cada fornecedor, atuais em junho de 2026.
-              </p>
+              <p class="fmstr-cmp-foof-cmp__sub">Os números são os do plano gratuito de cada fornecedor.</p>
             </div>
             <div class="fmstr-cmp-foof-cmp__scroll">
               <table class="fmstr-cmp-foof-cmp__table">
@@ -760,9 +758,6 @@
                 </tbody>
               </table>
             </div>
-            <p class="fmstr-cmp-foof-cmp__src">
-              Fontes: páginas de preços dos fornecedores; números atuais em junho de 2026.
-            </p>
           </div>
         </section>
       </div>

@@ -584,6 +584,8 @@ const c7_buttons = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Free QR Code Generator for Forms, Surveys & RSVPs | Formester',
   link: [

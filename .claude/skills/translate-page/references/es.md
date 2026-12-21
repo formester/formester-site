@@ -25,24 +25,24 @@ Finished pages: `pages/*.es.vue`. Shared text: `i18n/messages/es.js`.
 
 Use the same word for the same thing on every page:
 
-| English | Spanish |
-| --- | --- |
-| form, survey, questionnaire | formulario, encuesta, cuestionario |
-| test or exam, quiz | examen (Spain searches "test", so use both on test pages), quiz |
-| form submission | envío |
-| answers to a survey or quiz | respuestas |
-| field types, question types | tipos de campo, tipos de pregunta |
-| conditional logic | lógica condicional |
-| file upload | carga de archivos |
-| template, Use template | plantilla, “Usar plantilla” |
-| publish, share, embed | publicar, compartir, insertar |
-| plan | plan |
-| workflow | flujo de trabajo |
-| sign up free, Start free | “Empezar gratis” |
-| log in | “Ingresar” |
-| email | correo |
-| AI | IA |
-| GDPR, UK GDPR | RGPD, RGPD del Reino Unido |
+| English                     | Spanish                                                         |
+| --------------------------- | --------------------------------------------------------------- |
+| form, survey, questionnaire | formulario, encuesta, cuestionario                              |
+| test or exam, quiz          | examen (Spain searches "test", so use both on test pages), quiz |
+| form submission             | envío                                                           |
+| answers to a survey or quiz | respuestas                                                      |
+| field types, question types | tipos de campo, tipos de pregunta                               |
+| conditional logic           | lógica condicional                                              |
+| file upload                 | carga de archivos                                               |
+| template, Use template      | plantilla, “Usar plantilla”                                     |
+| publish, share, embed       | publicar, compartir, insertar                                   |
+| plan                        | plan                                                            |
+| workflow                    | flujo de trabajo                                                |
+| sign up free, Start free    | “Empezar gratis”                                                |
+| log in                      | “Ingresar”                                                      |
+| email                       | correo                                                          |
+| AI                          | IA                                                              |
+| GDPR, UK GDPR               | RGPD, RGPD del Reino Unido                                      |
 
 Stay English: Free, Personal, Business and Enterprise, product and integration names, prompt,
 DPA, HIPAA, BAA.
@@ -65,12 +65,38 @@ DPA for details.
 
 ## Pages and their main terms
 
-| English page | Spanish page | Main term |
-| --- | --- | --- |
-| `/` | `/es/` | crear formularios |
-| `/pricing/` | `/es/precios/` | Formester precios |
-| `/ai-form-generator/` | `/es/formularios-con-ia/` | formularios con IA |
-| `/questionnaire-maker/` | `/es/crear-encuestas/` | crear encuesta |
-| `/test-creator/` | `/es/generador-de-examenes/` | generador de exámenes, crear test |
-| `/ai-survey-generator/` | `/es/encuestas-con-ia/` | encuestas con IA |
-| `/ai-quiz-maker/` | `/es/crear-quiz/` | crear quiz |
+| English page            | Spanish page                 | Main term                         |
+| ----------------------- | ---------------------------- | --------------------------------- |
+| `/`                     | `/es/`                       | crear formularios                 |
+| `/pricing/`             | `/es/precios/`               | Formester precios                 |
+| `/ai-form-generator/`   | `/es/formularios-con-ia/`    | formularios con IA                |
+| `/questionnaire-maker/` | `/es/crear-encuestas/`       | crear encuesta                    |
+| `/test-creator/`        | `/es/generador-de-examenes/` | generador de exámenes, crear test |
+| `/ai-survey-generator/` | `/es/encuestas-con-ia/`      | encuestas con IA                  |
+| `/ai-quiz-maker/`       | `/es/crear-quiz/`            | crear quiz                        |
+
+## App labels
+
+Quote the localized app label, not the English one. English → Spanish:
+
+| English                      | Spanish                               |
+| ---------------------------- | ------------------------------------- |
+| Create with AI               | Crear con IA                          |
+| New Form                     | Nuevo formulario                      |
+| AI Quiz                      | Quiz con IA                           |
+| Generate                     | Generar                               |
+| Publish                      | Publicar                              |
+| Share (tab)                  | Compartir                             |
+| Results (tab)                | Resultados                            |
+| Advanced (tab)               | Avanzado                              |
+| Scored Quiz                  | Quiz con puntuación                   |
+| Outcome Quiz                 | Quiz de resultados                    |
+| Timed Submissions            | Envíos con tiempo límite              |
+| Form Behavior                | Comportamiento del formulario         |
+| Set Time and Response Limits | Definir tiempo y límite de respuestas |
+| Create new                   | Crear nuevo                           |
+| Import Form                  | Importar formulario                   |
+| Upload PDF                   | Subir PDF                             |
+| Use template                 | Usar plantilla                        |
+
+Third-party labels stay English unless the official localized label is certain (Canva "Add to Design" stays).

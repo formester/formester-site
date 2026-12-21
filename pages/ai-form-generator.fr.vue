@@ -236,7 +236,7 @@
               <p class="fmstr-cmp-afg-compare__note">
                 Toutes les offres Formester, y compris Free, incluent des formulaires, des réponses et des champs
                 illimités. Les offres payantes ajoutent des fonctionnalités. Chez la plupart des concurrents, les offres
-                payantes ajoutent du volume. Tarifs vérifiés en août 2026.
+                payantes ajoutent du volume.
               </p>
             </div>
           </section>
@@ -396,8 +396,7 @@
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-ownership__divider" />
                   <p class="fmstr-cmp-privacy-data-ownership__cite">
-                    Section 4.4 du Data Processing Agreement (DPA) de Formester, en vigueur depuis janvier 2026. Traduit
-                    de l’anglais.
+                    Section 4.4 du Data Processing Agreement (DPA) de Formester. Traduit de l’anglais.
                   </p>
                   <div class="fmstr-cmp-privacy-data-ownership__links">
                     <a :href="lp('/dpa/')">Lire le DPA →</a>

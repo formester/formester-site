@@ -70,14 +70,14 @@ defineProps({
 
 .steps-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 2.5rem;
   align-items: start;
 }
 
 @media (min-width: 768px) {
   .steps-grid {
-    grid-template-columns: 1fr 1.15fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
     gap: 5rem;
   }
 
@@ -126,7 +126,7 @@ defineProps({
 
 .step-card {
   display: grid;
-  grid-template-columns: 52px 1fr;
+  grid-template-columns: 52px minmax(0, 1fr);
   gap: var(--space-4);
   border: 1px solid var(--gray-200);
   border-radius: var(--r-2xl);

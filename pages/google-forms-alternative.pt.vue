@@ -52,7 +52,7 @@
         <SectionHeader
           eyebrow="Lado a lado"
           :title="compareTitle"
-          description="Conferido em dezembro de 2026. Os preços do Formester são por mês, cobrados anualmente. Todos os preços estão em dólares americanos (USD)."
+          description="Os preços do Formester são por mês, cobrados anualmente. Todos os preços estão em dólares americanos (USD)."
         />
         <table class="gfa-table">
           <thead>

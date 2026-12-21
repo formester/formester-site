@@ -3,7 +3,7 @@
     <div class="container">
       <div class="section-header">
         <SectionTitle :heading="title" />
-        <p class="section-description">Learn how Formester can help your business.</p>
+        <p class="section-description">{{ m.usecases.description }}</p>
       </div>
 
       <div class="carousel-wrapper">
@@ -33,20 +33,16 @@
           class="usecases-swiper"
         >
           <SwiperSlide v-for="(uc, idx) in usecase" :key="uc.id + '-' + idx">
-            <UsecaseCard
-              :title="uc.title"
-              :description="uc.description"
-              :image="uc.image"
-            />
+            <UsecaseCard :title="uc.title" :description="uc.description" :image="uc.image" />
           </SwiperSlide>
         </Swiper>
 
         <!-- Custom Navigation Buttons -->
-        <button class="swiper-button-prev custom-nav" aria-label="Previous slide">
-          <img src="/arrow-left.svg" alt="Previous" />
+        <button class="swiper-button-prev custom-nav" :aria-label="m.usecases.previousSlide">
+          <img src="/arrow-left.svg" :alt="m.usecases.previousAlt" />
         </button>
-        <button class="swiper-button-next custom-nav" aria-label="Next slide">
-          <img src="/arrow-right.svg" alt="Next" />
+        <button class="swiper-button-next custom-nav" :aria-label="m.usecases.nextSlide">
+          <img src="/arrow-right.svg" :alt="m.usecases.nextAlt" />
         </button>
       </div>
     </div>
@@ -65,6 +61,9 @@ import 'swiper/css/pagination'
 export default {
   name: 'Usecases',
   components: { Swiper, SwiperSlide, UsecaseCard, SectionTitle },
+  setup() {
+    return { m: useMessages() }
+  },
   props: {
     title: {
       type: Array,
@@ -73,13 +72,13 @@ export default {
     usecase: {
       type: Array,
       default: () => [],
-    }
+    },
   },
   data() {
     return {
-      modules: [Navigation, Pagination, Autoplay]
+      modules: [Navigation, Pagination, Autoplay],
     }
-  }
+  },
 }
 </script>
 
@@ -156,11 +155,11 @@ export default {
   .usecases-swiper {
     padding: 16px 0 56px;
   }
-  
+
   :deep(.swiper-wrapper) {
     align-items: center;
   }
-  
+
   :deep(.swiper-slide) {
     display: flex;
     justify-content: center;

@@ -676,9 +676,7 @@
           <div class="fmstr-cmp-foof-cmp__container">
             <div class="fmstr-cmp-foof-cmp__header">
               <h2 class="fmstr-cmp-foof-cmp__h2">Free order form options compared</h2>
-              <p class="fmstr-cmp-foof-cmp__sub">
-                Counts are the actual free tier of each vendor, current as of June 2026.
-              </p>
+              <p class="fmstr-cmp-foof-cmp__sub">Counts are the actual free tier of each vendor.</p>
             </div>
             <div class="fmstr-cmp-foof-cmp__scroll">
               <table class="fmstr-cmp-foof-cmp__table">
@@ -737,7 +735,6 @@
                 </tbody>
               </table>
             </div>
-            <p class="fmstr-cmp-foof-cmp__src">Sources: vendor pricing pages; counts current as of June 2026.</p>
           </div>
         </section>
       </div>
@@ -897,9 +894,7 @@
                 </div></a
               >
 
-              <a
-                href="https://formester.com/templates/photo-order-form-33236/"
-                class="fmstr-cmp-foof-tpl__card"
+              <a href="https://formester.com/templates/photo-order-form-33236/" class="fmstr-cmp-foof-tpl__card"
                 ><div class="fmstr-cmp-foof-tpl__visual fmstr-cmp-foof-tpl__visual--school">
                   <span class="fmstr-cmp-foof-tpl__emoji">📸</span>
                   <div>

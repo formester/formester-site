@@ -161,7 +161,7 @@
                 </div>
 
                 <aside class="fmstr-cmp-qm-privacy__card">
-                  <span class="fmstr-cmp-qm-privacy__pill">Section 4.4 du DPA · janvier 2026</span>
+                  <span class="fmstr-cmp-qm-privacy__pill">Section 4.4 du DPA</span>
                   <blockquote class="fmstr-cmp-qm-privacy__quote">
                     « Formester n’utilisera pas les Données Client à des fins d’analyse, de publicité, de marketing ou
                     d’entraînement de modèles d’intelligence artificielle ou d’apprentissage automatique, sauf si cela
@@ -169,7 +169,7 @@
                   </blockquote>
                   <hr class="fmstr-cmp-qm-privacy__divider" />
                   <p class="fmstr-cmp-qm-privacy__cite">
-                    Data Processing Addendum (DPA) de Formester, en vigueur depuis janvier 2026. Traduit de l’anglais.
+                    Data Processing Addendum (DPA) de Formester. Traduit de l’anglais.
                   </p>
                   <div class="fmstr-cmp-qm-privacy__links">
                     <a :href="lp('/dpa/')">Lire le DPA →</a>
@@ -358,7 +358,7 @@ const steps = [
     description_markdown: `Décrivez votre questionnaire, collez des questions que vous avez déjà ou [importez un PDF](${lp('/features/convert-pdf-to-fillable-form/')}) ou une image. L’IA rédige un brouillon avec les types de questions adaptés, comme des échelles de notation pour les opinions et des choix pour les faits. Vous pouvez aussi choisir un modèle ou partir d’une page blanche.`,
     cardImage: strapiImage(
       `${S3}Component_934_f8fc4b4797.png`,
-      'Ouvrir l’onglet « Create with AI » dans Formester',
+      'Ouvrir l’onglet « Créer avec l’IA » dans Formester',
       682,
       521,
     ),

@@ -45,6 +45,13 @@ export default {
       consentForms: 'Einverständniserklärung',
       orderForms: 'Bestellformular',
       googleFormsAlternative: 'Google Forms Alternative',
+      compare: 'Vergleiche',
+      contactForms: 'Kontaktformular',
+      contracts: 'Vertrag erstellen',
+      canvaForms: 'Canva Formular',
+      jotformAlternative: 'Jotform Alternative',
+      typeformAlternative: 'Typeform Alternative',
+      surveymonkeyAlternative: 'SurveyMonkey Alternative',
       product: 'Produkt',
       company: 'Unternehmen',
       aiFormGenerator: 'KI-Formular-Generator',
@@ -546,5 +553,42 @@ export default {
       nativeTitle: 'Kostenloses Tool für ausfüllbare PDFs',
       copyPrompt: 'Diesen Link kopieren',
     },
+  },
+
+  testimonialWall: {
+    aggregateLabel: 'Gesamtbewertungen',
+    reviews: (n) => `${n} ${n === 1 ? 'Bewertung' : 'Bewertungen'}`,
+    outOf5: (rating) => `${rating} von 5`,
+    showLess: 'Weniger anzeigen',
+    readMore: 'Mehr lesen',
+    verified: 'Verifiziert',
+  },
+
+  comparisonTable: {
+    alternative: 'Alternative',
+    negative: 'no|none|not included|n/a|—|-|nein|keine|keiner|nicht enthalten',
+  },
+
+  mostUsedFeatures: {
+    tagline: 'Begeistern Sie Nutzer. Gewinnen Sie mehr Leads. Bauen Sie Ihre Marke aus.',
+  },
+
+  simpleSteps: {
+    imageAlt: 'Schrittabbildung',
+  },
+
+  usecases: {
+    description: 'So kann Formester Ihr Unternehmen unterstützen.',
+    previousSlide: 'Vorherige Folie',
+    nextSlide: 'Nächste Folie',
+    previousAlt: 'Zurück',
+    nextAlt: 'Weiter',
+  },
+
+  heroTabs: {
+    learnMore: 'Mehr erfahren',
+    tickAlt: 'Häkchen',
+    iconAlt: (label) => `Symbol für ${label}`,
+    screenshotAlt: (label) => `Screenshot: ${label}`,
   },
 }

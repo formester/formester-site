@@ -1,0 +1,25 @@
+/* Images injected through v-html (steps and template cards), so these rules stay unscoped and namespaced. */
+.cg-step-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  margin-top: 16px;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid #eaecf0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+}
+.cg-pdf-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 260px;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid #eaecf0;
+  border-radius: 6px;
+  background: #fff;
+}

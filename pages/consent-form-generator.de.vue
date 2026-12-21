@@ -267,7 +267,7 @@ const pdfRows = [
       'https://formester-strapi.s3.ap-south-1.amazonaws.com/64abf4909be9a42e_pdf-settings.webp',
       1280,
       794,
-      'Formester-PDF-Einstellungen mit aktivierter Option, dass Befragte ein PDF herunterladen können, und dem Standard-PDF-Typ „Connected PDF“',
+      'Formester-PDF-Einstellungen mit aktivierter Option, dass Befragte ein PDF herunterladen können, und dem Standard-PDF-Typ „Verbundenes PDF“',
     ),
     kicker: 'Zustellung',
     title: 'Schicken Sie es dorthin, wo es hin muss',

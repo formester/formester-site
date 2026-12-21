@@ -210,9 +210,7 @@
               <h2 id="fmstr-cmp-alch-glance-heading" class="fmstr-cmp-alch-glance__heading">
                 Formester vs Alchemer: where do they actually differ?
               </h2>
-              <p class="fmstr-cmp-alch-glance__sub">
-                The differences that decide this choice, checked against Alchemer's own plan comparison.
-              </p>
+              <p class="fmstr-cmp-alch-glance__sub">The differences that decide this choice.</p>
             </div>
 
             <div class="fmstr-cmp-alch-glance__table-wrap">
@@ -1454,14 +1452,14 @@
               </div>
 
               <aside class="fmstr-cmp-alch-privacy__card">
-                <span class="fmstr-cmp-alch-privacy__pill">DPA &sect;4.4 &middot; January 2026</span>
+                <span class="fmstr-cmp-alch-privacy__pill">DPA &sect;4.4</span>
                 <blockquote class="fmstr-cmp-alch-privacy__quote">
                   "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or training
                   of artificial intelligence or machine learning models, except as strictly necessary to provide the
                   Services."
                 </blockquote>
                 <hr class="fmstr-cmp-alch-privacy__divider" />
-                <p class="fmstr-cmp-alch-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                <p class="fmstr-cmp-alch-privacy__cite">Formester Data Processing Addendum.</p>
                 <div class="fmstr-cmp-alch-privacy__links">
                   <a href="https://formester.com/dpa/">Read the DPA &rarr;</a>
                   <a href="https://formester.com/security/">Security overview &rarr;</a>

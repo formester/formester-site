@@ -154,8 +154,6 @@
                   </tbody>
                 </table>
               </div>
-
-              <p class="fmstr-cmp-fil-glance__note">Always re-check live pricing pages before signing a contract.</p>
             </div>
           </section>
         </div>
@@ -172,10 +170,7 @@
                 <h2 id="fmstr-cmp-fil-why-leave-heading" class="fmstr-cmp-fil-why-leave__heading">
                   Why teams leave Fillout.
                 </h2>
-                <p class="fmstr-cmp-fil-why-leave__sub">
-                  Four reasons teams switching to Formester have given us. Sourced from G2, Capterra, Reddit reviews and
-                  vendor pricing pages, not made up.
-                </p>
+                <p class="fmstr-cmp-fil-why-leave__sub">Four reasons teams switching to Formester have given us.</p>
               </header>
 
               <div class="fmstr-cmp-fil-why-leave__grid">
@@ -326,9 +321,6 @@
                     yearly. The $480 to $900 jump from annual Pro ($480/yr) to annual Business ($900/yr) surprises teams
                     who expected a smoother ramp.
                   </p>
-                  <p class="fmstr-cmp-fil-why-leave__source">
-                    Numbers taken from the live fillout.com/pricing page; always re-verify before contract.
-                  </p>
                 </article>
               </div>
             </div>
@@ -347,10 +339,7 @@
                 <h2 id="fmstr-cmp-fil-pricing-heading" class="fmstr-cmp-fil-pricing__heading">
                   Fillout vs Formester pricing, plan by plan.
                 </h2>
-                <p class="fmstr-cmp-fil-pricing__sub">
-                  Annual billing displayed where applicable. Numbers reflect live pricing pages; always re-verify before
-                  contract.
-                </p>
+                <p class="fmstr-cmp-fil-pricing__sub">Annual billing displayed where applicable.</p>
               </header>
 
               <div class="fmstr-cmp-fil-pricing__table-wrap">
@@ -583,8 +572,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-fil-why-pick__title">Native payments included on the free plan</h3>
                   <p class="fmstr-cmp-fil-why-pick__body">
-                    Stripe and PayPal integration on day one. No add-on, no upgrade. Most teams switching from Fillout
-                    cite this as the deciding feature.
+                    Stripe, PayPal, and Authorize.Net integration on day one. No add-on, no upgrade. Most teams
+                    switching from Fillout cite this as the deciding feature.
                   </p>
                 </article>
                 <article class="fmstr-cmp-fil-why-pick__card">
@@ -1195,14 +1184,14 @@
                 </div>
 
                 <aside class="fmstr-cmp-fil-privacy__card">
-                  <span class="fmstr-cmp-fil-privacy__pill">DPA §4.4 · January 2026</span>
+                  <span class="fmstr-cmp-fil-privacy__pill">DPA §4.4</span>
                   <blockquote class="fmstr-cmp-fil-privacy__quote">
                     "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or
                     training of artificial intelligence or machine learning models, except as strictly necessary to
                     provide the Services."
                   </blockquote>
                   <hr class="fmstr-cmp-fil-privacy__divider" />
-                  <p class="fmstr-cmp-fil-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                  <p class="fmstr-cmp-fil-privacy__cite">Formester Data Processing Addendum.</p>
                   <div class="fmstr-cmp-fil-privacy__links">
                     <a href="https://formester.com/dpa/">Read the DPA →</a>
                     <a href="https://formester.com/security/">Security overview →</a>

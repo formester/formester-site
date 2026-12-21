@@ -434,8 +434,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Small business owners</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for lead capture, event registration, and customer feedback. Build a campaign-specific form in
-                  the time it takes to write the brief.
+                  Put a contact form on your site in two minutes. Get enquiries by email, send an automatic
+                  confirmation, and keep spam out without extra setup.
                 </p>
               </article>
 
@@ -459,7 +459,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Agencies</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for job applications, onboarding surveys, and 360&deg; feedback forms.
+                  Build a contact form for each client site and embed it on WordPress, Webflow, or Framer. Route every
+                  client's enquiries to their own inbox, Google Sheets, or CRM.
                 </p>
               </article>
 
@@ -482,13 +483,9 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Freelancers</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for quizzes, assignments, and student feedback surveys. Auto-generate assessments aligned to
-                  your curriculum in seconds with our AI Quiz Maker.
+                  Add a contact form to your portfolio site for free, with unlimited forms and responses. Take a deposit
+                  through the same form with a Stripe, PayPal, or Razorpay field.
                 </p>
-                <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" href="https://formester.com/ai-quiz-maker/"
-                  >Generate Quizzes in Seconds &rarr;</a
-                >
               </article>
 
               <article class="fmstr-cmp-cfg-who-uses__card">
@@ -511,8 +508,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Support teams</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for training needs assessments, skill-gap diagnostics, and post-session feedback. Turn a
-                  syllabus into a pre-assessment in one prompt.
+                  Give customers one place to reach you. Send each submission to Slack or your CRM, and let the
+                  autoresponder confirm receipt the moment someone submits.
                 </p>
               </article>
 
@@ -537,12 +534,12 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Marketing teams</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for customer interviews, product feedback, and churn surveys. See how other founders use AI to
-                  analyze customer feedback faster.
+                  Capture leads from landing pages and send them to your CRM or Google Sheets. Export responses to CSV,
+                  XLSX, or PDF for reporting.
                 </p>
                 <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" href="https://formester.com/ai-survey-generator/"
-                  >Analyze Customer Feedback &rarr;</a
+                <a class="fmstr-cmp-cfg-who-uses__cta" href="https://formester.com/features/workflows/"
+                  >Automate lead follow-up &rarr;</a
                 >
               </article>
 
@@ -565,13 +562,9 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Researchers</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for survey instruments, consent forms, and participant screening. Pair it with our AI Survey
-                  Generator for research-grade question design.
+                  Let participants and collaborators contact your lab or study team from one form. Export every message
+                  to CSV or XLSX, or sync it to Google Sheets in real time.
                 </p>
-                <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" href="https://formester.com/ai-survey-generator/"
-                  >Generate Surveys with AI in Seconds &rarr;</a
-                >
               </article>
 
               <article class="fmstr-cmp-cfg-who-uses__card">
@@ -594,7 +587,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Event organizers</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for event registration, speaker submissions, and post-event feedback.
+                  Collect attendee questions, speaker enquiries, and sponsor requests in one form. The autoresponder
+                  confirms each message and you route it to the right person.
                 </p>
               </article>
 
@@ -617,8 +611,8 @@
                 </span>
                 <h3 class="fmstr-cmp-cfg-who-uses__title">Nonprofits</h3>
                 <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ideal for volunteer signups, donor intake, and grant applications. Generate compliance-ready forms
-                  from a funding-requirement PDF in seconds.
+                  Let volunteers, donors, and partners get in touch at no cost. The free plan has unlimited forms and
+                  responses, so a small budget never limits your outreach.
                 </p>
               </article>
             </div>
@@ -638,7 +632,8 @@
               </h2>
               <p class="fmstr-cmp-cfg-api-mcp__intro">
                 Every Formester form ships with a REST API and an MCP server, so submissions don't stop at a CSV. Pipe
-                leads into your agent. Stream applications into your hiring copilot. Nobody else on this list ships MCP.
+                leads into your agent. Stream applications into your hiring copilot. The MCP server lets any
+                MCP-compatible AI model work with your form data.
               </p>
             </header>
 
@@ -733,7 +728,7 @@
                   id="fmstr-cmp-cfg-privacy-data-ownership-heading"
                   class="fmstr-cmp-cfg-privacy-data-ownership__heading"
                 >
-                  Your submissions are your data. Not ours, not our vendors\'
+                  Your submissions are your data. Not ours, not our vendors'
                 </h2>
                 <div class="fmstr-cmp-cfg-privacy-data-ownership__body">
                   <p>
@@ -758,7 +753,7 @@
                 </blockquote>
                 <hr class="fmstr-cmp-cfg-privacy-data-ownership__divider" />
                 <p class="fmstr-cmp-cfg-privacy-data-ownership__cite">
-                  Section 4.4, Formester Data Processing Agreement, effective January 2026.
+                  Section 4.4, Formester Data Processing Agreement.
                 </p>
                 <div class="fmstr-cmp-cfg-privacy-data-ownership__links">
                   <a href="https://formester.com/dpa/">Read the DPA →</a>
@@ -782,7 +777,7 @@
             </h2>
 
             <div class="fmstr-cmp-cfg-more-tools__grid">
-              <a class="fmstr-cmp-cfg-more-tools__card" href="https://formester.com/ai-quiz-maker/">
+              <a class="fmstr-cmp-cfg-more-tools__card" href="https://formester.com/ai-form-generator/">
                 <span class="fmstr-cmp-cfg-more-tools__icon" aria-hidden="true">
                   <svg
                     width="20"
@@ -803,7 +798,9 @@
                   </svg>
                 </span>
                 <h3 class="fmstr-cmp-cfg-more-tools__title">AI Form Generator</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">Generate assessments with answer keys in seconds.</p>
+                <p class="fmstr-cmp-cfg-more-tools__desc">
+                  Describe a form, paste a URL, or upload a PDF, and get an editable form.
+                </p>
               </a>
 
               <a class="fmstr-cmp-cfg-more-tools__card" href="https://formester.com/ai-survey-generator/">
@@ -824,8 +821,10 @@
                     <rect x="15.5" y="13" width="3.5" height="7" rx="0.5" />
                   </svg>
                 </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">AI Quiz Maker</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">Research-grade survey instruments from a brief.</p>
+                <h3 class="fmstr-cmp-cfg-more-tools__title">AI Survey Generator</h3>
+                <p class="fmstr-cmp-cfg-more-tools__desc">
+                  Draft survey questions, scales, and branching from a prompt.
+                </p>
               </a>
 
               <a class="fmstr-cmp-cfg-more-tools__card" href="https://formester.com/ai-powered-multilingual-forms/">
@@ -846,8 +845,10 @@
                     <path d="M12 3a13.5 13.5 0 0 0 0 18" />
                   </svg>
                 </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">AI Survey Generator</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">Auto-translate any form into 50+ languages.</p>
+                <h3 class="fmstr-cmp-cfg-more-tools__title">Multilingual Forms</h3>
+                <p class="fmstr-cmp-cfg-more-tools__desc">
+                  Translate a form with AI and let respondents pick their language.
+                </p>
               </a>
 
               <a class="fmstr-cmp-cfg-more-tools__card" href="https://formester.com/features/workflows/">
@@ -901,7 +902,9 @@
               <div class="fmstr-cmp-cfg-faq__a">
                 To the email address associated with your Formester account, unless you route them elsewhere. You can
                 add Google Sheets, Slack, or any CRM integration in one click. If you use Pipedrive, the
-                <a href="/integrations/pipedrive/#capabilities">native integration can create a person and linked deal</a>
+                <a href="/integrations/pipedrive/#capabilities"
+                  >native integration can create a person and linked deal</a
+                >
                 from eligible submissions.
               </div>
             </details>
@@ -1000,6 +1003,8 @@ const c1_title = []
 const c1_logos = []
 const c8_title = []
 const c8_badges = []
+
+useLocalizedHead()
 
 useHead({
   title: 'Free Contact Form Generator, Build in 2 Minutes | Formester',
@@ -1181,7 +1186,7 @@ useJsonld([
             name: 'Can I embed the form on WordPress, Webflow, or Framer?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, on all three. Copy the embed code from the publish menu and paste it into a Custom HTML block (WordPress), Embed element (Webflow), or Embed element (Framer).',
+              text: 'Yes, on all three. Copy the embed code from the publish menu and paste it into a Custom HTML block (WordPress), Embed element (Webflow), or Embed element (Framer). The form loads inline and stays responsive.',
               '@type': 'Answer',
             },
           },
@@ -1197,7 +1202,7 @@ useJsonld([
             name: 'Can I stop spam without adding reCAPTCHA?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Honeypot field, rate limiting, keyword blocklist, and country blocking are all on by default and require no configuration.',
+              text: 'Yes. Honeypot field, rate limiting, keyword blocklist, and country blocking are all on by default and require no configuration. reCAPTCHA v3 is an optional add-on for very high-volume forms.',
               '@type': 'Answer',
             },
           },
@@ -1205,7 +1210,39 @@ useJsonld([
             name: 'Can the form auto-respond to the person who submitted?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Turn on Autoresponder Email in the notifications tab.',
+              text: 'Yes. Turn on Autoresponder Email in the notifications tab. The submitter receives a customizable confirmation email the moment they submit, and you can attach a PDF of their responses.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Does the form work on mobile?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Yes. Every form is responsive by default. Fields stack, buttons resize, and the layout stays legible from 360px up.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Can I collect payments through the same form?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Yes. Add a Stripe, PayPal, or Razorpay field for one-time or recurring payments. Payment collection ships on the free plan.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Can I export the responses to CSV?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: "Yes. Export any form's responses to CSV, XLSX, or PDF from the dashboard, or connect Google Sheets for real-time sync.",
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Is my data secure?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Every submission is encrypted in transit (TLS 1.3) and at rest (AES-256). Formester is GDPR, UK GDPR, and CCPA compliant. For HIPAA workloads, we sign a BAA on the Enterprise plan.',
               '@type': 'Answer',
             },
           },
@@ -1254,1617 +1291,4 @@ useJsonld([
 ])
 </script>
 
-<style scoped>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-.fmstr-cmp-cfg-hero a {
-  text-decoration: none !important;
-}
-.fmstr-cmp-cfg-hero {
-  --c-bg: #ffffff;
-  --c-tint: #f7f3ff;
-  --c-edge: #e4d7ff;
-  --c-fg-1: #101828;
-  --c-fg-2: #475467;
-  --c-fg-3: #697586;
-  --c-violet-100: #ede4ff;
-  --c-violet-500: #7f56d9;
-  --c-violet-600: #6941c6;
-  --c-violet-700: #5b34b1;
-  --c-success: #12b76a;
-  --c-border: #eaecf0;
-  --c-shadow-lg: 0 20px 50px -12px rgba(16, 24, 40, 0.18), 0 8px 20px -8px rgba(16, 24, 40, 0.08);
-  background: radial-gradient(ellipse at top, var(--c-tint) 0%, #ffffff 60%);
-  padding: 88px 24px 64px;
-  font-family: inherit;
-  overflow: hidden;
-  color: var(--c-fg-1);
-  position: relative;
-}
-.fmstr-cmp-cfg-hero *,
-.fmstr-cmp-cfg-hero *::before,
-.fmstr-cmp-cfg-hero *::after {
-  box-sizing: border-box;
-}
-.fmstr-cmp-cfg-hero__container {
-  max-width: 1000px;
-  margin: 0 auto;
-  text-align: center;
-}
-.fmstr-cmp-cfg-hero__badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: #fff;
-  border: 1px solid var(--c-edge);
-  color: var(--c-violet-700);
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin: 0 0 24px;
-  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.05);
-}
-.fmstr-cmp-cfg-hero__badge::before {
-  content: '';
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--c-success);
-  box-shadow: 0 0 0 3px rgba(18, 183, 106, 0.18);
-}
-.fmstr-cmp-cfg-hero__h1 {
-  margin: 0 0 20px;
-  font-size: clamp(36px, 5vw, 60px);
-  line-height: 1.07;
-  letter-spacing: -0.03em;
-  font-weight: 700;
-  color: var(--c-fg-1);
-}
-.fmstr-cmp-cfg-hero__h1-accent {
-  color: var(--c-violet-600);
-}
-.fmstr-cmp-cfg-hero__sub {
-  margin: 0 auto 34px;
-  max-width: 680px;
-  font-size: clamp(16px, 1.8vw, 19px);
-  line-height: 1.6;
-  color: var(--c-fg-2);
-}
-.fmstr-cmp-cfg-hero__ctas {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-bottom: 26px;
-  justify-content: center;
-}
-.fmstr-cmp-cfg-hero__cta-primary {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 14px 26px;
-  border-radius: 10px;
-  background: var(--c-violet-500) !important;
-  color: #fff !important;
-  font-weight: 600;
-  font-size: 15.5px;
-  border: 1px solid var(--c-violet-500);
-  box-shadow: 0 6px 16px rgba(127, 86, 217, 0.25);
-}
-.fmstr-cmp-cfg-hero__cta-primary:hover {
-  background: var(--c-violet-600) !important;
-}
-.fmstr-cmp-cfg-hero__cta-secondary {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 14px 22px;
-  border-radius: 10px;
-  background: #fff !important;
-  color: var(--c-fg-1) !important;
-  font-weight: 600;
-  font-size: 15.5px;
-  border: 1px solid var(--c-border);
-}
-.fmstr-cmp-cfg-hero__cta-secondary:hover {
-  border-color: var(--c-violet-500);
-  color: var(--c-violet-600) !important;
-}
-.fmstr-cmp-cfg-hero__footer {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px 28px;
-  font-size: 13px;
-  color: var(--c-fg-3);
-  justify-content: center;
-}
-.fmstr-cmp-cfg-hero__footer-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-.fmstr-cmp-cfg-hero__check {
-  color: var(--c-success);
-  flex-shrink: 0;
-}
-
-@media (max-width: 760px) {
-  .fmstr-cmp-cfg-hero {
-    padding: 72px 16px 56px;
-  }
-  .fmstr-cmp-cfg-hero__footer {
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-  }
-}
-
-.fmstr-cmp-cfg-3ways a {
-  text-decoration: none !important;
-}
-.fmstr-cmp-cfg-3ways {
-  --c-card: #ffffff;
-  --c-fg-1: #101828;
-  --c-fg-2: #475467;
-  --c-fg-3: #697586;
-  --c-violet-500: #7f56d9;
-  --c-violet-600: #6941c6;
-  --c-tint: #f7f3ff;
-  --c-edge: #e4d7ff;
-  --c-border: #eaecf0;
-  --c-shadow: 0 1px 3px rgba(16, 24, 40, 0.05);
-  background: transparent;
-  padding: 56px 24px;
-  font-family: inherit;
-  color: var(--c-fg-1);
-  text-align: left !important;
-  overflow-x: hidden;
-}
-.fmstr-cmp-cfg-3ways *,
-.fmstr-cmp-cfg-3ways *::before,
-.fmstr-cmp-cfg-3ways *::after {
-  box-sizing: border-box;
-}
-.fmstr-cmp-cfg-3ways__container {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 0 24px;
-  min-width: 0;
-}
-.fmstr-cmp-cfg-3ways__header {
-  margin: 0 auto 40px;
-  max-width: 760px;
-  text-align: center;
-}
-.fmstr-cmp-cfg-3ways__eyebrow {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--c-violet-600);
-  background: #f4ebff;
-  display: inline-block;
-  padding: 4px 12px;
-  border-radius: 9999px;
-  margin: 0 0 16px;
-}
-.fmstr-cmp-cfg-3ways__h2 {
-  font-size: clamp(26px, 3vw, 36px);
-  font-weight: 600;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  margin: 0 0 14px;
-  color: var(--c-fg-1);
-}
-.fmstr-cmp-cfg-3ways__sub {
-  color: var(--c-fg-2);
-  font-size: 17px;
-  line-height: 1.6;
-  margin: 0;
-}
-.fmstr-cmp-cfg-3ways__grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-  min-width: 0;
-}
-.fmstr-cmp-cfg-3ways__card {
-  min-width: 0;
-  background: var(--c-card);
-  border: 1px solid var(--c-border);
-  border-radius: 16px;
-  padding: 24px;
-  box-shadow: var(--c-shadow);
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  transition:
-    border-color 0.15s ease,
-    box-shadow 0.15s ease;
-}
-.fmstr-cmp-cfg-3ways__card:hover {
-  border-color: #9777e0;
-  box-shadow: 0 2px 4px 0 rgba(16, 24, 40, 0.06);
-}
-.fmstr-cmp-cfg-3ways__icon {
-  width: 40px;
-  height: 40px;
-  border-radius: 8px;
-  background: var(--c-tint);
-  border: 1px solid var(--c-edge);
-  display: grid;
-  place-items: center;
-  color: var(--c-violet-600);
-}
-.fmstr-cmp-cfg-3ways__icon svg {
-  width: 22px;
-  height: 22px;
-}
-.fmstr-cmp-cfg-3ways__title {
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.3;
-  margin: 0;
-  color: var(--c-fg-1);
-}
-.fmstr-cmp-cfg-3ways__body {
-  color: var(--c-fg-2);
-  font-size: 15px;
-  line-height: 1.55;
-  margin: 0;
-}
-.fmstr-cmp-cfg-3ways__example {
-  background: var(--c-tint);
-  border-left: 3px solid var(--c-violet-500);
-  padding: 10px 14px;
-  border-radius: 6px;
-  font-size: 14px;
-  line-height: 1.5;
-  color: var(--c-fg-1);
-  font-style: italic;
-}
-@media (max-width: 760px) {
-  .fmstr-cmp-cfg-3ways {
-    padding: 48px 16px;
-  }
-  .fmstr-cmp-cfg-3ways__grid {
-    grid-template-columns: 1fr;
-    gap: 14px;
-  }
-  .fmstr-cmp-cfg-3ways__h2 {
-    font-size: 24px;
-  }
-}
-
-.fmstr-cmp-cfg-inputs {
-  --fmstr-cmp-cfg-inputs-bg-card: #ffffff;
-  --fmstr-cmp-cfg-inputs-bg-violet-25: #f7f3ff;
-  --fmstr-cmp-cfg-inputs-fg-1: #101828;
-  --fmstr-cmp-cfg-inputs-fg-2: #475467;
-  --fmstr-cmp-cfg-inputs-fg-3: #697586;
-  --fmstr-cmp-cfg-inputs-violet-600: #6941c6;
-  --fmstr-cmp-cfg-inputs-border-light: #eaecf0;
-  --fmstr-cmp-cfg-inputs-border-violet: #9777e0;
-  --fmstr-cmp-cfg-inputs-shadow-xs: 0 1px 2px 0 rgba(16, 24, 40, 0.05);
-  --fmstr-cmp-cfg-inputs-shadow-md: 0 2px 4px 0 rgba(16, 24, 40, 0.06);
-  --fmstr-cmp-cfg-inputs-fs-xs: 12px;
-  --fmstr-cmp-cfg-inputs-fs-sm: 14px;
-  --fmstr-cmp-cfg-inputs-fs-md: 16px;
-  --fmstr-cmp-cfg-inputs-fs-lg: 18px;
-  --fmstr-cmp-cfg-inputs-fs-2xl: 24px;
-  --fmstr-cmp-cfg-inputs-fs-3xl: 36px;
-  --fmstr-cmp-cfg-inputs-fw-semibold: 600;
-  --fmstr-cmp-cfg-inputs-fw-bold: 700;
-  --fmstr-cmp-cfg-inputs-lh-md: 24px;
-  --fmstr-cmp-cfg-inputs-lh-lg: 28px;
-  --fmstr-cmp-cfg-inputs-lh-2xl: 32px;
-  --fmstr-cmp-cfg-inputs-space-1: 4px;
-  --fmstr-cmp-cfg-inputs-space-2: 8px;
-  --fmstr-cmp-cfg-inputs-space-3: 12px;
-  --fmstr-cmp-cfg-inputs-space-4: 16px;
-  --fmstr-cmp-cfg-inputs-space-5: 20px;
-  --fmstr-cmp-cfg-inputs-space-6: 24px;
-  --fmstr-cmp-cfg-inputs-space-7: 28px;
-  --fmstr-cmp-cfg-inputs-space-8: 32px;
-  --fmstr-cmp-cfg-inputs-space-10: 40px;
-  --fmstr-cmp-cfg-inputs-space-12: 48px;
-  --fmstr-cmp-cfg-inputs-space-16: 64px;
-  --fmstr-cmp-cfg-inputs-r-md: 8px;
-  --fmstr-cmp-cfg-inputs-r-lg: 12px;
-  --fmstr-cmp-cfg-inputs-r-2xl: 16px;
-
-  padding: var(--fmstr-cmp-cfg-inputs-space-16) var(--fmstr-cmp-cfg-inputs-space-6);
-  font-family:
-    'Inter',
-    ui-sans-serif,
-    system-ui,
-    -apple-system,
-    'Segoe UI',
-    Roboto,
-    sans-serif;
-  color: var(--fmstr-cmp-cfg-inputs-fg-1);
-}
-
-.fmstr-cmp-cfg-inputs *,
-.fmstr-cmp-cfg-inputs *::before,
-.fmstr-cmp-cfg-inputs *::after {
-  box-sizing: border-box;
-}
-
-.fmstr-cmp-cfg-inputs__container {
-  max-width: 1180px;
-  margin: 0 auto;
-}
-
-.fmstr-cmp-cfg-inputs__header {
-  max-width: 760px;
-  margin: 0 auto var(--fmstr-cmp-cfg-inputs-space-10);
-  text-align: center;
-}
-
-.fmstr-cmp-cfg-inputs__heading {
-  font-size: var(--fmstr-cmp-cfg-inputs-fs-3xl);
-  line-height: 44px;
-  font-weight: var(--fmstr-cmp-cfg-inputs-fw-bold);
-  letter-spacing: -0.02em;
-  color: var(--fmstr-cmp-cfg-inputs-fg-1);
-  margin: 0 0 var(--fmstr-cmp-cfg-inputs-space-3);
-}
-
-.fmstr-cmp-cfg-inputs__sub {
-  font-size: var(--fmstr-cmp-cfg-inputs-fs-md);
-  line-height: var(--fmstr-cmp-cfg-inputs-lh-md);
-  color: var(--fmstr-cmp-cfg-inputs-fg-3);
-  margin: 0;
-}
-
-.fmstr-cmp-cfg-inputs__grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  align-items: stretch;
-  gap: var(--fmstr-cmp-cfg-inputs-space-5);
-}
-
-.fmstr-cmp-cfg-inputs__card {
-  display: flex;
-  flex-direction: column;
-  gap: var(--fmstr-cmp-cfg-inputs-space-4);
-  padding: var(--fmstr-cmp-cfg-inputs-space-8);
-  background: var(--fmstr-cmp-cfg-inputs-bg-card);
-  border: 1px solid var(--fmstr-cmp-cfg-inputs-border-light);
-  border-radius: var(--fmstr-cmp-cfg-inputs-r-2xl);
-  box-shadow: var(--fmstr-cmp-cfg-inputs-shadow-xs);
-  transition:
-    border-color 200ms ease,
-    box-shadow 200ms ease,
-    transform 200ms ease;
-}
-.fmstr-cmp-cfg-inputs__card:hover {
-  border-color: var(--fmstr-cmp-cfg-inputs-border-violet);
-  box-shadow: var(--fmstr-cmp-cfg-inputs-shadow-md);
-  transform: translateY(-2px);
-}
-
-.fmstr-cmp-cfg-inputs__icon {
-  width: 52px;
-  height: 52px;
-  border-radius: var(--fmstr-cmp-cfg-inputs-r-lg);
-  background: var(--fmstr-cmp-cfg-inputs-bg-violet-25);
-  color: var(--fmstr-cmp-cfg-inputs-violet-600);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  margin-bottom: var(--fmstr-cmp-cfg-inputs-space-2);
-}
-
-.fmstr-cmp-cfg-inputs__title {
-  margin: 0;
-  font-size: var(--fmstr-cmp-cfg-inputs-fs-lg);
-  line-height: var(--fmstr-cmp-cfg-inputs-lh-lg);
-  font-weight: var(--fmstr-cmp-cfg-inputs-fw-bold);
-  color: var(--fmstr-cmp-cfg-inputs-fg-1);
-}
-
-.fmstr-cmp-cfg-inputs__body {
-  margin: 0;
-  font-size: var(--fmstr-cmp-cfg-inputs-fs-md);
-  line-height: var(--fmstr-cmp-cfg-inputs-lh-md);
-  color: var(--fmstr-cmp-cfg-inputs-fg-2);
-}
-
-.fmstr-cmp-cfg-inputs__body a {
-  color: var(--fmstr-cmp-cfg-inputs-violet-600);
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-@media (max-width: 1024px) {
-  .fmstr-cmp-cfg-inputs__grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 760px) {
-  .fmstr-cmp-cfg-inputs {
-    padding: var(--fmstr-cmp-cfg-inputs-space-12) var(--fmstr-cmp-cfg-inputs-space-4);
-  }
-  .fmstr-cmp-cfg-inputs__heading {
-    font-size: var(--fmstr-cmp-cfg-inputs-fs-2xl);
-    line-height: var(--fmstr-cmp-cfg-inputs-lh-2xl);
-  }
-  .fmstr-cmp-cfg-inputs__grid {
-    grid-template-columns: 1fr;
-  }
-  .fmstr-cmp-cfg-inputs__card {
-    padding: var(--fmstr-cmp-cfg-inputs-space-6);
-  }
-}
-
-.fmstr-cmp-cfg-quality-control {
-  --fmstr-cmp-cfg-quality-control-bg-section: #0f0921;
-  --fmstr-cmp-cfg-quality-control-bg-glow: radial-gradient(
-    ellipse 900px 600px at 95% 0%,
-    rgba(127, 86, 217, 0.45) 0%,
-    rgba(100, 52, 208, 0.15) 30%,
-    transparent 65%
-  );
-  --fmstr-cmp-cfg-quality-control-bg-card: rgba(255, 255, 255, 0.04);
-  --fmstr-cmp-cfg-quality-control-bg-card-glow: radial-gradient(
-    ellipse 500px 400px at 90% 5%,
-    rgba(127, 86, 217, 0.3) 0%,
-    transparent 60%
-  );
-  --fmstr-cmp-cfg-quality-control-bg-pill: rgba(255, 255, 255, 0.08);
-  --fmstr-cmp-cfg-quality-control-bg-row: rgba(255, 255, 255, 0.04);
-  --fmstr-cmp-cfg-quality-control-fg-eyebrow: #bda6ff;
-  --fmstr-cmp-cfg-quality-control-fg-row: rgba(255, 255, 255, 0.85);
-  --fmstr-cmp-cfg-quality-control-fg-row-tag: #bda6ff;
-  --fmstr-cmp-cfg-quality-control-fg-link: #d9c7ff;
-  --fmstr-cmp-cfg-quality-control-fg-link-hover: #ffffff;
-  --fmstr-cmp-cfg-quality-control-fs-xs: 12px;
-  --fmstr-cmp-cfg-quality-control-fs-sm: 14px;
-  --fmstr-cmp-cfg-quality-control-fs-md: 16px;
-  --fmstr-cmp-cfg-quality-control-fs-lg: 18px;
-  --fmstr-cmp-cfg-quality-control-fs-2xl: 24px;
-  --fmstr-cmp-cfg-quality-control-fs-3xl: 32px;
-  --fmstr-cmp-cfg-quality-control-fw-semibold: 600;
-  --fmstr-cmp-cfg-quality-control-fw-bold: 700;
-  --fmstr-cmp-cfg-quality-control-lh-md: 24px;
-  --fmstr-cmp-cfg-quality-control-lh-lg: 28px;
-  --fmstr-cmp-cfg-quality-control-lh-2xl: 32px;
-  --fmstr-cmp-cfg-quality-control-space-1: 4px;
-  --fmstr-cmp-cfg-quality-control-space-2: 8px;
-  --fmstr-cmp-cfg-quality-control-space-3: 12px;
-  --fmstr-cmp-cfg-quality-control-space-4: 16px;
-  --fmstr-cmp-cfg-quality-control-space-5: 20px;
-  --fmstr-cmp-cfg-quality-control-space-6: 24px;
-  --fmstr-cmp-cfg-quality-control-space-7: 28px;
-  --fmstr-cmp-cfg-quality-control-space-8: 32px;
-  --fmstr-cmp-cfg-quality-control-space-12: 48px;
-  --fmstr-cmp-cfg-quality-control-r-md: 8px;
-  --fmstr-cmp-cfg-quality-control-r-2xl: 16px;
-  --fmstr-cmp-cfg-quality-control-r-full: 9999px;
-
-  background: transparent;
-  padding: var(--fmstr-cmp-cfg-quality-control-space-12) var(--fmstr-cmp-cfg-quality-control-space-6);
-  font-family:
-    'Inter',
-    ui-sans-serif,
-    system-ui,
-    -apple-system,
-    'Segoe UI',
-    Roboto,
-    sans-serif;
-}
-
-.fmstr-cmp-cfg-quality-control *,
-.fmstr-cmp-cfg-quality-control *::before,
-.fmstr-cmp-cfg-quality-control *::after {
-  box-sizing: border-box;
-}
-
-.fmstr-cmp-cfg-quality-control__container {
-  position: relative;
-  max-width: 1180px;
-  margin: 0 auto;
-  background-color: var(--fmstr-cmp-cfg-quality-control-bg-section);
-  background-image: var(--fmstr-cmp-cfg-quality-control-bg-glow);
-  border-radius: 28px;
-  padding: var(--fmstr-cmp-cfg-quality-control-space-12);
-  overflow: hidden;
-}
-
-.fmstr-cmp-cfg-quality-control__inner {
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: var(--fmstr-cmp-cfg-quality-control-space-12);
-  align-items: center;
-}
-
-.fmstr-cmp-cfg-quality-control__eyebrow {
-  display: inline-block;
-  padding: var(--fmstr-cmp-cfg-quality-control-space-2) var(--fmstr-cmp-cfg-quality-control-space-4);
-  background: var(--fmstr-cmp-cfg-quality-control-bg-pill);
-  color: var(--fmstr-cmp-cfg-quality-control-fg-eyebrow);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: var(--fmstr-cmp-cfg-quality-control-r-full);
-  font-size: var(--fmstr-cmp-cfg-quality-control-fs-xs);
-  font-weight: var(--fmstr-cmp-cfg-quality-control-fw-bold);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-bottom: var(--fmstr-cmp-cfg-quality-control-space-5);
-}
-
-.fmstr-cmp-cfg-quality-control__heading {
-  font-size: var(--fmstr-cmp-cfg-quality-control-fs-3xl);
-  line-height: 40px;
-  font-weight: var(--fmstr-cmp-cfg-quality-control-fw-bold);
-  letter-spacing: -0.02em;
-  color: #ffffff;
-  margin: 0 0 var(--fmstr-cmp-cfg-quality-control-space-6);
-}
-
-.fmstr-cmp-cfg-quality-control__body p {
-  font-size: var(--fmstr-cmp-cfg-quality-control-fs-md);
-  line-height: var(--fmstr-cmp-cfg-quality-control-lh-md);
-  color: rgba(255, 255, 255, 0.78);
-  margin: 0 0 var(--fmstr-cmp-cfg-quality-control-space-4);
-}
-.fmstr-cmp-cfg-quality-control__body p:last-child {
-  margin-bottom: 0;
-}
-
-.fmstr-cmp-cfg-quality-control__card {
-  background-color: var(--fmstr-cmp-cfg-quality-control-bg-card);
-  background-image: var(--fmstr-cmp-cfg-quality-control-bg-card-glow);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: var(--fmstr-cmp-cfg-quality-control-r-2xl);
-  padding: var(--fmstr-cmp-cfg-quality-control-space-7);
-  backdrop-filter: blur(8px);
-}
-
-.fmstr-cmp-cfg-quality-control__pill {
-  display: inline-block;
-  padding: var(--fmstr-cmp-cfg-quality-control-space-2) var(--fmstr-cmp-cfg-quality-control-space-4);
-  background: var(--fmstr-cmp-cfg-quality-control-bg-pill);
-  color: var(--fmstr-cmp-cfg-quality-control-fg-eyebrow);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: var(--fmstr-cmp-cfg-quality-control-r-full);
-  font-size: var(--fmstr-cmp-cfg-quality-control-fs-xs);
-  font-weight: var(--fmstr-cmp-cfg-quality-control-fw-bold);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-bottom: var(--fmstr-cmp-cfg-quality-control-space-5);
-}
-
-.fmstr-cmp-cfg-quality-control__card-title {
-  font-size: var(--fmstr-cmp-cfg-quality-control-fs-lg);
-  line-height: var(--fmstr-cmp-cfg-quality-control-lh-lg);
-  font-weight: var(--fmstr-cmp-cfg-quality-control-fw-bold);
-  color: #ffffff;
-  margin: 0 0 var(--fmstr-cmp-cfg-quality-control-space-5);
-}
-
-.fmstr-cmp-cfg-quality-control__list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: var(--fmstr-cmp-cfg-quality-control-space-2);
-}
-
-.fmstr-cmp-cfg-quality-control__item {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--fmstr-cmp-cfg-quality-control-space-3);
-  padding: var(--fmstr-cmp-cfg-quality-control-space-3) var(--fmstr-cmp-cfg-quality-control-space-4);
-  background: var(--fmstr-cmp-cfg-quality-control-bg-row);
-  border: 1px solid rgba(255, 255, 255, 0.06);
-  border-radius: var(--fmstr-cmp-cfg-quality-control-r-md);
-}
-
-.fmstr-cmp-cfg-quality-control__check {
-  flex-shrink: 0;
-  width: 20px;
-  height: 20px;
-  color: var(--fmstr-cmp-cfg-quality-control-fg-row-tag);
-  margin-top: 2px;
-}
-
-.fmstr-cmp-cfg-quality-control__item-text {
-  font-size: var(--fmstr-cmp-cfg-quality-control-fs-sm);
-  line-height: 22px;
-  color: var(--fmstr-cmp-cfg-quality-control-fg-row);
-}
-.fmstr-cmp-cfg-quality-control__item-text strong {
-  color: #ffffff;
-  font-weight: var(--fmstr-cmp-cfg-quality-control-fw-bold);
-}
-
-@media (max-width: 760px) {
-  .fmstr-cmp-cfg-quality-control {
-    padding: var(--fmstr-cmp-cfg-quality-control-space-8) var(--fmstr-cmp-cfg-quality-control-space-4);
-  }
-  .fmstr-cmp-cfg-quality-control__container {
-    padding: var(--fmstr-cmp-cfg-quality-control-space-7);
-    border-radius: 20px;
-  }
-  .fmstr-cmp-cfg-quality-control__inner {
-    grid-template-columns: 1fr;
-    gap: var(--fmstr-cmp-cfg-quality-control-space-8);
-  }
-  .fmstr-cmp-cfg-quality-control__heading {
-    font-size: var(--fmstr-cmp-cfg-quality-control-fs-2xl);
-    line-height: var(--fmstr-cmp-cfg-quality-control-lh-2xl);
-  }
-  .fmstr-cmp-cfg-quality-control__card {
-    padding: var(--fmstr-cmp-cfg-quality-control-space-6);
-  }
-}
-
-.fmstr-cmp-cfg-who-uses {
-  --fmstr-cmp-cfg-who-uses-bg-card: #ffffff;
-  --fmstr-cmp-cfg-who-uses-bg-violet-25: #f7f3ff;
-  --fmstr-cmp-cfg-who-uses-fg-1: #101828;
-  --fmstr-cmp-cfg-who-uses-fg-2: #475467;
-  --fmstr-cmp-cfg-who-uses-fg-3: #697586;
-  --fmstr-cmp-cfg-who-uses-violet-600: #6941c6;
-  --fmstr-cmp-cfg-who-uses-violet-700: #53389e;
-  --fmstr-cmp-cfg-who-uses-border-light: #eaecf0;
-  --fmstr-cmp-cfg-who-uses-border-violet: #9777e0;
-  --fmstr-cmp-cfg-who-uses-shadow-xs: 0 1px 2px 0 rgba(16, 24, 40, 0.05);
-  --fmstr-cmp-cfg-who-uses-shadow-md: 0 2px 4px 0 rgba(16, 24, 40, 0.06);
-  --fmstr-cmp-cfg-who-uses-fs-xs: 12px;
-  --fmstr-cmp-cfg-who-uses-fs-sm: 14px;
-  --fmstr-cmp-cfg-who-uses-fs-md: 16px;
-  --fmstr-cmp-cfg-who-uses-fs-lg: 18px;
-  --fmstr-cmp-cfg-who-uses-fs-2xl: 24px;
-  --fmstr-cmp-cfg-who-uses-fs-3xl: 36px;
-  --fmstr-cmp-cfg-who-uses-fw-semibold: 600;
-  --fmstr-cmp-cfg-who-uses-fw-bold: 700;
-  --fmstr-cmp-cfg-who-uses-lh-md: 24px;
-  --fmstr-cmp-cfg-who-uses-lh-lg: 28px;
-  --fmstr-cmp-cfg-who-uses-lh-2xl: 32px;
-  --fmstr-cmp-cfg-who-uses-space-1: 4px;
-  --fmstr-cmp-cfg-who-uses-space-2: 8px;
-  --fmstr-cmp-cfg-who-uses-space-3: 12px;
-  --fmstr-cmp-cfg-who-uses-space-4: 16px;
-  --fmstr-cmp-cfg-who-uses-space-5: 20px;
-  --fmstr-cmp-cfg-who-uses-space-6: 24px;
-  --fmstr-cmp-cfg-who-uses-space-7: 28px;
-  --fmstr-cmp-cfg-who-uses-space-8: 32px;
-  --fmstr-cmp-cfg-who-uses-space-10: 40px;
-  --fmstr-cmp-cfg-who-uses-space-12: 48px;
-  --fmstr-cmp-cfg-who-uses-space-16: 64px;
-  --fmstr-cmp-cfg-who-uses-r-md: 8px;
-  --fmstr-cmp-cfg-who-uses-r-lg: 12px;
-  --fmstr-cmp-cfg-who-uses-r-2xl: 16px;
-
-  padding: var(--fmstr-cmp-cfg-who-uses-space-16) var(--fmstr-cmp-cfg-who-uses-space-6);
-  font-family:
-    'Inter',
-    ui-sans-serif,
-    system-ui,
-    -apple-system,
-    'Segoe UI',
-    Roboto,
-    sans-serif;
-  color: var(--fmstr-cmp-cfg-who-uses-fg-1);
-}
-
-.fmstr-cmp-cfg-who-uses *,
-.fmstr-cmp-cfg-who-uses *::before,
-.fmstr-cmp-cfg-who-uses *::after {
-  box-sizing: border-box;
-}
-
-.fmstr-cmp-cfg-who-uses__container {
-  max-width: 1180px;
-  margin: 0 auto;
-}
-
-.fmstr-cmp-cfg-who-uses__header {
-  max-width: 760px;
-  margin: 0 auto var(--fmstr-cmp-cfg-who-uses-space-10);
-  text-align: center;
-}
-
-.fmstr-cmp-cfg-who-uses__heading {
-  font-size: var(--fmstr-cmp-cfg-who-uses-fs-3xl);
-  line-height: 44px;
-  font-weight: var(--fmstr-cmp-cfg-who-uses-fw-bold);
-  letter-spacing: -0.02em;
-  color: var(--fmstr-cmp-cfg-who-uses-fg-1);
-  margin: 0 0 var(--fmstr-cmp-cfg-who-uses-space-3);
-}
-
-.fmstr-cmp-cfg-who-uses__sub {
-  font-size: var(--fmstr-cmp-cfg-who-uses-fs-md);
-  line-height: var(--fmstr-cmp-cfg-who-uses-lh-md);
-  color: var(--fmstr-cmp-cfg-who-uses-fg-3);
-  margin: 0;
-}
-
-.fmstr-cmp-cfg-who-uses__grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  align-items: stretch;
-  gap: var(--fmstr-cmp-cfg-who-uses-space-5);
-}
-
-.fmstr-cmp-cfg-who-uses__card {
-  display: flex;
-  flex-direction: column;
-  gap: var(--fmstr-cmp-cfg-who-uses-space-4);
-  padding: var(--fmstr-cmp-cfg-who-uses-space-7);
-  background: var(--fmstr-cmp-cfg-who-uses-bg-card);
-  border: 1px solid var(--fmstr-cmp-cfg-who-uses-border-light);
-  border-radius: var(--fmstr-cmp-cfg-who-uses-r-2xl);
-  box-shadow: var(--fmstr-cmp-cfg-who-uses-shadow-xs);
-  transition:
-    border-color 200ms ease,
-    box-shadow 200ms ease,
-    transform 200ms ease;
-}
-.fmstr-cmp-cfg-who-uses__card:hover {
-  border-color: var(--fmstr-cmp-cfg-who-uses-border-violet);
-  box-shadow: var(--fmstr-cmp-cfg-who-uses-shadow-md);
-  transform: translateY(-2px);
-}
-
-.fmstr-cmp-cfg-who-uses__icon {
-  width: 44px;
-  height: 44px;
-  border-radius: var(--fmstr-cmp-cfg-who-uses-r-md);
-  background: var(--fmstr-cmp-cfg-who-uses-bg-violet-25);
-  color: var(--fmstr-cmp-cfg-who-uses-violet-600);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.fmstr-cmp-cfg-who-uses__title {
-  margin: 0;
-  font-size: var(--fmstr-cmp-cfg-who-uses-fs-lg);
-  line-height: var(--fmstr-cmp-cfg-who-uses-lh-lg);
-  font-weight: var(--fmstr-cmp-cfg-who-uses-fw-bold);
-  color: var(--fmstr-cmp-cfg-who-uses-fg-1);
-}
-
-.fmstr-cmp-cfg-who-uses__body {
-  margin: 0;
-  font-size: var(--fmstr-cmp-cfg-who-uses-fs-sm);
-  line-height: 22px;
-  color: var(--fmstr-cmp-cfg-who-uses-fg-2);
-}
-
-.fmstr-cmp-cfg-who-uses__divider {
-  margin-top: auto;
-  border: none;
-  border-top: 1px solid var(--fmstr-cmp-cfg-who-uses-border-light);
-}
-
-.fmstr-cmp-cfg-who-uses__cta {
-  color: var(--fmstr-cmp-cfg-who-uses-violet-600);
-  font-size: var(--fmstr-cmp-cfg-who-uses-fs-sm);
-  font-weight: var(--fmstr-cmp-cfg-who-uses-fw-bold);
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  gap: var(--fmstr-cmp-cfg-who-uses-space-1);
-  transition: color 150ms ease;
-}
-.fmstr-cmp-cfg-who-uses__cta:hover {
-  color: var(--fmstr-cmp-cfg-who-uses-violet-700);
-  text-decoration: underline;
-}
-
-@media (max-width: 1024px) {
-  .fmstr-cmp-cfg-who-uses__grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 760px) {
-  .fmstr-cmp-cfg-who-uses {
-    padding: var(--fmstr-cmp-cfg-who-uses-space-12) var(--fmstr-cmp-cfg-who-uses-space-4);
-  }
-  .fmstr-cmp-cfg-who-uses__heading {
-    font-size: var(--fmstr-cmp-cfg-who-uses-fs-2xl);
-    line-height: var(--fmstr-cmp-cfg-who-uses-lh-2xl);
-  }
-  .fmstr-cmp-cfg-who-uses__grid {
-    grid-template-columns: 1fr;
-  }
-  .fmstr-cmp-cfg-who-uses__card {
-    padding: var(--fmstr-cmp-cfg-who-uses-space-6);
-  }
-}
-
-.fmstr-cmp-cfg-api-mcp {
-  --fmstr-cmp-cfg-api-mcp-bg-card: #ffffff;
-  --fmstr-cmp-cfg-api-mcp-bg-tint: #f7f3ff;
-  --fmstr-cmp-cfg-api-mcp-bg-pill: #f4ebff;
-  --fmstr-cmp-cfg-api-mcp-bg-chip: #f2f4f7;
-  --fmstr-cmp-cfg-api-mcp-fg-1: #101828;
-  --fmstr-cmp-cfg-api-mcp-fg-2: #475467;
-  --fmstr-cmp-cfg-api-mcp-fg-strong: #344054;
-  --fmstr-cmp-cfg-api-mcp-violet-500: #7f56d9;
-  --fmstr-cmp-cfg-api-mcp-violet-600: #6941c6;
-  --fmstr-cmp-cfg-api-mcp-violet-300: #9777e0;
-  --fmstr-cmp-cfg-api-mcp-border: #eaecf0;
-  --fmstr-cmp-cfg-api-mcp-fs-xs: 12px;
-  --fmstr-cmp-cfg-api-mcp-fs-sm: 14px;
-  --fmstr-cmp-cfg-api-mcp-fs-md: 16px;
-  --fmstr-cmp-cfg-api-mcp-fs-lg: 18px;
-  --fmstr-cmp-cfg-api-mcp-fs-xl: 20px;
-  --fmstr-cmp-cfg-api-mcp-fs-2xl: 24px;
-  --fmstr-cmp-cfg-api-mcp-fs-3xl: 36px;
-  --fmstr-cmp-cfg-api-mcp-lh-md: 24px;
-  --fmstr-cmp-cfg-api-mcp-lh-lg: 28px;
-  --fmstr-cmp-cfg-api-mcp-lh-xl: 30px;
-  --fmstr-cmp-cfg-api-mcp-fw-semibold: 600;
-  --fmstr-cmp-cfg-api-mcp-fw-bold: 700;
-  --fmstr-cmp-cfg-api-mcp-space-2: 8px;
-  --fmstr-cmp-cfg-api-mcp-space-3: 12px;
-  --fmstr-cmp-cfg-api-mcp-space-4: 16px;
-  --fmstr-cmp-cfg-api-mcp-space-5: 20px;
-  --fmstr-cmp-cfg-api-mcp-space-6: 24px;
-  --fmstr-cmp-cfg-api-mcp-space-7: 28px;
-  --fmstr-cmp-cfg-api-mcp-space-8: 32px;
-  --fmstr-cmp-cfg-api-mcp-space-10: 40px;
-  --fmstr-cmp-cfg-api-mcp-space-12: 48px;
-  --fmstr-cmp-cfg-api-mcp-space-16: 64px;
-  --fmstr-cmp-cfg-api-mcp-r-md: 6px;
-  --fmstr-cmp-cfg-api-mcp-r-lg: 12px;
-  --fmstr-cmp-cfg-api-mcp-r-2xl: 16px;
-  --fmstr-cmp-cfg-api-mcp-r-full: 9999px;
-  --fmstr-cmp-cfg-api-mcp-shadow-md: 0 2px 4px 0 rgba(16, 24, 40, 0.06);
-
-  padding: var(--fmstr-cmp-cfg-api-mcp-space-16) var(--fmstr-cmp-cfg-api-mcp-space-6);
-  font-family:
-    'Inter',
-    ui-sans-serif,
-    system-ui,
-    -apple-system,
-    'Segoe UI',
-    Roboto,
-    sans-serif;
-}
-
-.fmstr-cmp-cfg-api-mcp *,
-.fmstr-cmp-cfg-api-mcp *::before,
-.fmstr-cmp-cfg-api-mcp *::after {
-  box-sizing: border-box;
-}
-
-.fmstr-cmp-cfg-api-mcp__container {
-  max-width: 1180px;
-  margin: 0 auto;
-}
-
-.fmstr-cmp-cfg-api-mcp__header {
-  margin: 0 auto var(--fmstr-cmp-cfg-api-mcp-space-10);
-  max-width: 760px;
-  text-align: center;
-}
-
-.fmstr-cmp-cfg-api-mcp__eyebrow {
-  display: inline-block;
-  padding: var(--fmstr-cmp-cfg-api-mcp-space-2) var(--fmstr-cmp-cfg-api-mcp-space-4);
-  background: var(--fmstr-cmp-cfg-api-mcp-bg-pill);
-  color: var(--fmstr-cmp-cfg-api-mcp-violet-600);
-  border-radius: var(--fmstr-cmp-cfg-api-mcp-r-full);
-  font-size: var(--fmstr-cmp-cfg-api-mcp-fs-xs);
-  font-weight: var(--fmstr-cmp-cfg-api-mcp-fw-bold);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-bottom: var(--fmstr-cmp-cfg-api-mcp-space-4);
-}
-
-.fmstr-cmp-cfg-api-mcp__title {
-  font-size: var(--fmstr-cmp-cfg-api-mcp-fs-3xl);
-  line-height: 44px;
-  font-weight: var(--fmstr-cmp-cfg-api-mcp-fw-bold);
-  letter-spacing: -0.02em;
-  color: var(--fmstr-cmp-cfg-api-mcp-fg-1);
-  margin: 0 0 var(--fmstr-cmp-cfg-api-mcp-space-3);
-}
-
-.fmstr-cmp-cfg-api-mcp__intro {
-  font-size: var(--fmstr-cmp-cfg-api-mcp-fs-lg);
-  line-height: var(--fmstr-cmp-cfg-api-mcp-lh-lg);
-  color: var(--fmstr-cmp-cfg-api-mcp-fg-2);
-  margin: 0;
-}
-
-.fmstr-cmp-cfg-api-mcp__grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: var(--fmstr-cmp-cfg-api-mcp-space-5);
-  align-items: stretch;
-}
-
-.fmstr-cmp-cfg-api-mcp__card {
-  background: var(--fmstr-cmp-cfg-api-mcp-bg-card);
-  border: 1px solid var(--fmstr-cmp-cfg-api-mcp-border);
-  border-radius: var(--fmstr-cmp-cfg-api-mcp-r-2xl);
-  padding: var(--fmstr-cmp-cfg-api-mcp-space-8);
-  display: flex;
-  flex-direction: column;
-  transition:
-    border-color 150ms ease,
-    box-shadow 150ms ease;
-}
-.fmstr-cmp-cfg-api-mcp__card:hover {
-  border-color: var(--fmstr-cmp-cfg-api-mcp-violet-300);
-  box-shadow: var(--fmstr-cmp-cfg-api-mcp-shadow-md);
-}
-
-.fmstr-cmp-cfg-api-mcp__icon {
-  width: 52px;
-  height: 52px;
-  border-radius: var(--fmstr-cmp-cfg-api-mcp-r-lg);
-  background: var(--fmstr-cmp-cfg-api-mcp-bg-tint);
-  color: var(--fmstr-cmp-cfg-api-mcp-violet-600);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: var(--fmstr-cmp-cfg-api-mcp-space-5);
-  flex-shrink: 0;
-}
-
-.fmstr-cmp-cfg-api-mcp__badge {
-  display: inline-block;
-  padding: 4px 10px;
-  background: var(--fmstr-cmp-cfg-api-mcp-violet-500);
-  color: #ffffff;
-  border-radius: var(--fmstr-cmp-cfg-api-mcp-r-md);
-  font-size: var(--fmstr-cmp-cfg-api-mcp-fs-xs);
-  font-weight: var(--fmstr-cmp-cfg-api-mcp-fw-bold);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  margin-bottom: var(--fmstr-cmp-cfg-api-mcp-space-3);
-  align-self: flex-start;
-}
-.fmstr-cmp-cfg-api-mcp__badge--alt {
-  background: var(--fmstr-cmp-cfg-api-mcp-bg-tint);
-  color: var(--fmstr-cmp-cfg-api-mcp-violet-600);
-}
-
-.fmstr-cmp-cfg-api-mcp__card-title {
-  font-size: var(--fmstr-cmp-cfg-api-mcp-fs-xl);
-  line-height: var(--fmstr-cmp-cfg-api-mcp-lh-xl);
-  font-weight: var(--fmstr-cmp-cfg-api-mcp-fw-semibold);
-  letter-spacing: -0.01em;
-  color: var(--fmstr-cmp-cfg-api-mcp-fg-1);
-  margin: 0 0 var(--fmstr-cmp-cfg-api-mcp-space-4);
-}
-
-.fmstr-cmp-cfg-api-mcp__chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--fmstr-cmp-cfg-api-mcp-space-2);
-  margin-bottom: var(--fmstr-cmp-cfg-api-mcp-space-4);
-}
-
-.fmstr-cmp-cfg-api-mcp__chip {
-  display: inline-block;
-  padding: 4px 10px;
-  background: var(--fmstr-cmp-cfg-api-mcp-bg-chip);
-  color: var(--fmstr-cmp-cfg-api-mcp-fg-strong);
-  border-radius: var(--fmstr-cmp-cfg-api-mcp-r-md);
-  font-size: var(--fmstr-cmp-cfg-api-mcp-fs-sm);
-  font-weight: var(--fmstr-cmp-cfg-api-mcp-fw-semibold);
-  line-height: 20px;
-}
-
-.fmstr-cmp-cfg-api-mcp__body {
-  font-size: var(--fmstr-cmp-cfg-api-mcp-fs-md);
-  line-height: var(--fmstr-cmp-cfg-api-mcp-lh-md);
-  color: var(--fmstr-cmp-cfg-api-mcp-fg-2);
-  margin: 0 0 var(--fmstr-cmp-cfg-api-mcp-space-5);
-  flex: 1 1 auto;
-}
-
-.fmstr-cmp-cfg-api-mcp__cta {
-  color: var(--fmstr-cmp-cfg-api-mcp-violet-600);
-  font-weight: var(--fmstr-cmp-cfg-api-mcp-fw-semibold);
-  font-size: var(--fmstr-cmp-cfg-api-mcp-fs-sm);
-  text-decoration: none;
-  align-self: flex-start;
-}
-.fmstr-cmp-cfg-api-mcp__cta:hover {
-  text-decoration: underline;
-}
-
-@media (max-width: 760px) {
-  .fmstr-cmp-cfg-api-mcp {
-    padding: var(--fmstr-cmp-cfg-api-mcp-space-12) var(--fmstr-cmp-cfg-api-mcp-space-4);
-  }
-  .fmstr-cmp-cfg-api-mcp__title {
-    font-size: var(--fmstr-cmp-cfg-api-mcp-fs-2xl);
-    line-height: 32px;
-  }
-  .fmstr-cmp-cfg-api-mcp__intro {
-    font-size: var(--fmstr-cmp-cfg-api-mcp-fs-md);
-    line-height: var(--fmstr-cmp-cfg-api-mcp-lh-md);
-  }
-  .fmstr-cmp-cfg-api-mcp__grid {
-    grid-template-columns: 1fr;
-  }
-  .fmstr-cmp-cfg-api-mcp__card {
-    padding: var(--fmstr-cmp-cfg-api-mcp-space-6);
-  }
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership {
-  --fmstr-cmp-cfg-privacy-data-ownership-bg-section: #0f0921;
-  --fmstr-cmp-cfg-privacy-data-ownership-bg-glow: radial-gradient(
-    ellipse 900px 600px at 95% 0%,
-    rgba(127, 86, 217, 0.45) 0%,
-    rgba(100, 52, 208, 0.15) 30%,
-    transparent 65%
-  );
-  --fmstr-cmp-cfg-privacy-data-ownership-bg-card: rgba(255, 255, 255, 0.04);
-  --fmstr-cmp-cfg-privacy-data-ownership-bg-card-glow: radial-gradient(
-    ellipse 500px 400px at 90% 5%,
-    rgba(127, 86, 217, 0.3) 0%,
-    transparent 60%
-  );
-  --fmstr-cmp-cfg-privacy-data-ownership-bg-pill: rgba(255, 255, 255, 0.08);
-  --fmstr-cmp-cfg-privacy-data-ownership-fg-eyebrow: #bda6ff;
-  --fmstr-cmp-cfg-privacy-data-ownership-fg-link: #bda6ff;
-  --fmstr-cmp-cfg-privacy-data-ownership-fg-link-hover: #ffffff;
-  --fmstr-cmp-cfg-privacy-data-ownership-fs-xs: 12px;
-  --fmstr-cmp-cfg-privacy-data-ownership-fs-sm: 14px;
-  --fmstr-cmp-cfg-privacy-data-ownership-fs-md: 16px;
-  --fmstr-cmp-cfg-privacy-data-ownership-fs-lg: 18px;
-  --fmstr-cmp-cfg-privacy-data-ownership-fs-2xl: 24px;
-  --fmstr-cmp-cfg-privacy-data-ownership-fs-3xl: 32px;
-  --fmstr-cmp-cfg-privacy-data-ownership-fw-semibold: 600;
-  --fmstr-cmp-cfg-privacy-data-ownership-fw-bold: 700;
-  --fmstr-cmp-cfg-privacy-data-ownership-lh-md: 24px;
-  --fmstr-cmp-cfg-privacy-data-ownership-lh-lg: 28px;
-  --fmstr-cmp-cfg-privacy-data-ownership-lh-2xl: 32px;
-  --fmstr-cmp-cfg-privacy-data-ownership-space-1: 4px;
-  --fmstr-cmp-cfg-privacy-data-ownership-space-2: 8px;
-  --fmstr-cmp-cfg-privacy-data-ownership-space-3: 12px;
-  --fmstr-cmp-cfg-privacy-data-ownership-space-4: 16px;
-  --fmstr-cmp-cfg-privacy-data-ownership-space-5: 20px;
-  --fmstr-cmp-cfg-privacy-data-ownership-space-6: 24px;
-  --fmstr-cmp-cfg-privacy-data-ownership-space-7: 28px;
-  --fmstr-cmp-cfg-privacy-data-ownership-space-8: 32px;
-  --fmstr-cmp-cfg-privacy-data-ownership-space-12: 48px;
-  --fmstr-cmp-cfg-privacy-data-ownership-space-16: 64px;
-  --fmstr-cmp-cfg-privacy-data-ownership-r-2xl: 16px;
-  --fmstr-cmp-cfg-privacy-data-ownership-r-full: 9999px;
-
-  background: transparent;
-  padding: var(--fmstr-cmp-cfg-privacy-data-ownership-space-12) var(--fmstr-cmp-cfg-privacy-data-ownership-space-6);
-  font-family:
-    'Inter',
-    ui-sans-serif,
-    system-ui,
-    -apple-system,
-    'Segoe UI',
-    Roboto,
-    sans-serif;
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership *,
-.fmstr-cmp-cfg-privacy-data-ownership *::before,
-.fmstr-cmp-cfg-privacy-data-ownership *::after {
-  box-sizing: border-box;
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__container {
-  position: relative;
-  max-width: 1180px;
-  margin: 0 auto;
-  background-color: var(--fmstr-cmp-cfg-privacy-data-ownership-bg-section);
-  background-image: var(--fmstr-cmp-cfg-privacy-data-ownership-bg-glow);
-  border-radius: 28px;
-  padding: var(--fmstr-cmp-cfg-privacy-data-ownership-space-12);
-  overflow: hidden;
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__inner {
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: var(--fmstr-cmp-cfg-privacy-data-ownership-space-12);
-  align-items: center;
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__eyebrow {
-  display: inline-block;
-  padding: var(--fmstr-cmp-cfg-privacy-data-ownership-space-2) var(--fmstr-cmp-cfg-privacy-data-ownership-space-4);
-  background: var(--fmstr-cmp-cfg-privacy-data-ownership-bg-pill);
-  color: var(--fmstr-cmp-cfg-privacy-data-ownership-fg-eyebrow);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: var(--fmstr-cmp-cfg-privacy-data-ownership-r-full);
-  font-size: var(--fmstr-cmp-cfg-privacy-data-ownership-fs-xs);
-  font-weight: var(--fmstr-cmp-cfg-privacy-data-ownership-fw-bold);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-bottom: var(--fmstr-cmp-cfg-privacy-data-ownership-space-5);
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__heading {
-  font-size: var(--fmstr-cmp-cfg-privacy-data-ownership-fs-3xl);
-  line-height: 40px;
-  font-weight: var(--fmstr-cmp-cfg-privacy-data-ownership-fw-bold);
-  letter-spacing: -0.02em;
-  color: #ffffff;
-  margin: 0 0 var(--fmstr-cmp-cfg-privacy-data-ownership-space-6);
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__body p {
-  font-size: var(--fmstr-cmp-cfg-privacy-data-ownership-fs-md);
-  line-height: var(--fmstr-cmp-cfg-privacy-data-ownership-lh-md);
-  color: rgba(255, 255, 255, 0.78);
-  margin: 0 0 var(--fmstr-cmp-cfg-privacy-data-ownership-space-4);
-}
-.fmstr-cmp-cfg-privacy-data-ownership__body p:last-child {
-  margin-bottom: 0;
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__card {
-  background-color: var(--fmstr-cmp-cfg-privacy-data-ownership-bg-card);
-  background-image: var(--fmstr-cmp-cfg-privacy-data-ownership-bg-card-glow);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: var(--fmstr-cmp-cfg-privacy-data-ownership-r-2xl);
-  padding: var(--fmstr-cmp-cfg-privacy-data-ownership-space-7);
-  backdrop-filter: blur(8px);
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__pill {
-  display: inline-block;
-  padding: var(--fmstr-cmp-cfg-privacy-data-ownership-space-2) var(--fmstr-cmp-cfg-privacy-data-ownership-space-4);
-  background: var(--fmstr-cmp-cfg-privacy-data-ownership-bg-pill);
-  color: var(--fmstr-cmp-cfg-privacy-data-ownership-fg-eyebrow);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: var(--fmstr-cmp-cfg-privacy-data-ownership-r-full);
-  font-size: var(--fmstr-cmp-cfg-privacy-data-ownership-fs-xs);
-  font-weight: var(--fmstr-cmp-cfg-privacy-data-ownership-fw-bold);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-bottom: var(--fmstr-cmp-cfg-privacy-data-ownership-space-5);
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__quote {
-  font-size: var(--fmstr-cmp-cfg-privacy-data-ownership-fs-lg);
-  line-height: var(--fmstr-cmp-cfg-privacy-data-ownership-lh-lg);
-  font-weight: var(--fmstr-cmp-cfg-privacy-data-ownership-fw-semibold);
-  font-style: italic;
-  color: #ffffff;
-  margin: 0 0 var(--fmstr-cmp-cfg-privacy-data-ownership-space-5);
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__divider {
-  border: none;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  margin: 0 0 var(--fmstr-cmp-cfg-privacy-data-ownership-space-5);
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__cite {
-  font-size: var(--fmstr-cmp-cfg-privacy-data-ownership-fs-sm);
-  line-height: var(--fmstr-cmp-cfg-privacy-data-ownership-lh-md);
-  color: rgba(255, 255, 255, 0.7);
-  margin: 0 0 var(--fmstr-cmp-cfg-privacy-data-ownership-space-3);
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__links {
-  display: flex;
-  gap: var(--fmstr-cmp-cfg-privacy-data-ownership-space-4);
-  flex-wrap: wrap;
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__links a {
-  color: var(--fmstr-cmp-cfg-privacy-data-ownership-fg-link);
-  font-weight: var(--fmstr-cmp-cfg-privacy-data-ownership-fw-semibold);
-  font-size: var(--fmstr-cmp-cfg-privacy-data-ownership-fs-sm);
-  text-decoration: none;
-}
-
-.fmstr-cmp-cfg-privacy-data-ownership__links a:hover {
-  color: var(--fmstr-cmp-cfg-privacy-data-ownership-fg-link-hover);
-  text-decoration: underline;
-}
-
-@media (max-width: 760px) {
-  .fmstr-cmp-cfg-privacy-data-ownership {
-    padding: var(--fmstr-cmp-cfg-privacy-data-ownership-space-8) var(--fmstr-cmp-cfg-privacy-data-ownership-space-4);
-  }
-  .fmstr-cmp-cfg-privacy-data-ownership__container {
-    padding: var(--fmstr-cmp-cfg-privacy-data-ownership-space-7);
-    border-radius: 20px;
-  }
-  .fmstr-cmp-cfg-privacy-data-ownership__inner {
-    grid-template-columns: 1fr;
-    gap: var(--fmstr-cmp-cfg-privacy-data-ownership-space-8);
-  }
-  .fmstr-cmp-cfg-privacy-data-ownership__heading {
-    font-size: var(--fmstr-cmp-cfg-privacy-data-ownership-fs-2xl);
-    line-height: var(--fmstr-cmp-cfg-privacy-data-ownership-lh-2xl);
-  }
-  .fmstr-cmp-cfg-privacy-data-ownership__quote {
-    font-size: var(--fmstr-cmp-cfg-privacy-data-ownership-fs-md);
-    line-height: var(--fmstr-cmp-cfg-privacy-data-ownership-lh-md);
-  }
-  .fmstr-cmp-cfg-privacy-data-ownership__card {
-    padding: var(--fmstr-cmp-cfg-privacy-data-ownership-space-6);
-  }
-}
-
-.fmstr-cmp-cfg-more-tools {
-  --fmstr-cmp-cfg-more-tools-bg-card: #ffffff;
-  --fmstr-cmp-cfg-more-tools-bg-violet-25: #f7f3ff;
-  --fmstr-cmp-cfg-more-tools-fg-1: #101828;
-  --fmstr-cmp-cfg-more-tools-fg-2: #475467;
-  --fmstr-cmp-cfg-more-tools-violet-600: #6941c6;
-  --fmstr-cmp-cfg-more-tools-violet-700: #53389e;
-  --fmstr-cmp-cfg-more-tools-border-light: #eaecf0;
-  --fmstr-cmp-cfg-more-tools-border-violet: #9777e0;
-  --fmstr-cmp-cfg-more-tools-shadow-md: 0 2px 4px 0 rgba(16, 24, 40, 0.06);
-  --fmstr-cmp-cfg-more-tools-fs-sm: 14px;
-  --fmstr-cmp-cfg-more-tools-fs-md: 16px;
-  --fmstr-cmp-cfg-more-tools-fs-2xl: 24px;
-  --fmstr-cmp-cfg-more-tools-fs-3xl: 36px;
-  --fmstr-cmp-cfg-more-tools-fw-regular: 400;
-  --fmstr-cmp-cfg-more-tools-fw-semibold: 600;
-  --fmstr-cmp-cfg-more-tools-lh-sm: 20px;
-  --fmstr-cmp-cfg-more-tools-lh-md: 24px;
-  --fmstr-cmp-cfg-more-tools-lh-2xl: 32px;
-  --fmstr-cmp-cfg-more-tools-space-1: 4px;
-  --fmstr-cmp-cfg-more-tools-space-3: 12px;
-  --fmstr-cmp-cfg-more-tools-space-4: 16px;
-  --fmstr-cmp-cfg-more-tools-space-6: 24px;
-  --fmstr-cmp-cfg-more-tools-space-8: 32px;
-  --fmstr-cmp-cfg-more-tools-space-12: 48px;
-  --fmstr-cmp-cfg-more-tools-space-16: 64px;
-  --fmstr-cmp-cfg-more-tools-r-lg: 8px;
-  --fmstr-cmp-cfg-more-tools-r-2xl: 16px;
-  padding: var(--fmstr-cmp-cfg-more-tools-space-16) var(--fmstr-cmp-cfg-more-tools-space-6);
-  font-family:
-    'Inter',
-    ui-sans-serif,
-    system-ui,
-    -apple-system,
-    'Segoe UI',
-    Roboto,
-    sans-serif;
-}
-
-.fmstr-cmp-cfg-more-tools *,
-.fmstr-cmp-cfg-more-tools *::before,
-.fmstr-cmp-cfg-more-tools *::after {
-  box-sizing: border-box;
-}
-
-.fmstr-cmp-cfg-more-tools__inner {
-  max-width: 1180px;
-  margin: 0 auto;
-}
-
-.fmstr-cmp-cfg-more-tools__heading {
-  font-size: var(--fmstr-cmp-cfg-more-tools-fs-3xl);
-  line-height: 44px;
-  font-weight: var(--fmstr-cmp-cfg-more-tools-fw-semibold);
-  letter-spacing: -0.02em;
-  color: var(--fmstr-cmp-cfg-more-tools-fg-1);
-  text-align: center;
-  margin: 0 0 var(--fmstr-cmp-cfg-more-tools-space-12);
-}
-
-.fmstr-cmp-cfg-more-tools__grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: var(--fmstr-cmp-cfg-more-tools-space-4);
-}
-
-.fmstr-cmp-cfg-more-tools__card {
-  display: flex;
-  flex-direction: column;
-  gap: var(--fmstr-cmp-cfg-more-tools-space-3);
-  padding: var(--fmstr-cmp-cfg-more-tools-space-6);
-  background: var(--fmstr-cmp-cfg-more-tools-bg-card);
-  border: 1px solid var(--fmstr-cmp-cfg-more-tools-border-light);
-  border-radius: var(--fmstr-cmp-cfg-more-tools-r-2xl);
-  text-decoration: none;
-  color: inherit;
-  transition:
-    border-color 160ms ease,
-    box-shadow 160ms ease,
-    transform 160ms ease;
-}
-
-.fmstr-cmp-cfg-more-tools__card:hover {
-  border-color: var(--fmstr-cmp-cfg-more-tools-border-violet);
-  box-shadow: var(--fmstr-cmp-cfg-more-tools-shadow-md);
-  transform: translateY(-2px);
-  text-decoration: none;
-}
-
-.fmstr-cmp-cfg-more-tools__icon {
-  width: 40px;
-  height: 40px;
-  border-radius: var(--fmstr-cmp-cfg-more-tools-r-lg);
-  background: var(--fmstr-cmp-cfg-more-tools-bg-violet-25);
-  color: var(--fmstr-cmp-cfg-more-tools-violet-600);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.fmstr-cmp-cfg-more-tools__title {
-  font-size: var(--fmstr-cmp-cfg-more-tools-fs-md);
-  line-height: var(--fmstr-cmp-cfg-more-tools-lh-md);
-  font-weight: var(--fmstr-cmp-cfg-more-tools-fw-semibold);
-  color: var(--fmstr-cmp-cfg-more-tools-fg-1);
-  margin: var(--fmstr-cmp-cfg-more-tools-space-1) 0 0;
-}
-
-.fmstr-cmp-cfg-more-tools__desc {
-  font-size: var(--fmstr-cmp-cfg-more-tools-fs-sm);
-  line-height: var(--fmstr-cmp-cfg-more-tools-lh-sm);
-  font-weight: var(--fmstr-cmp-cfg-more-tools-fw-regular);
-  color: var(--fmstr-cmp-cfg-more-tools-fg-2);
-  margin: 0;
-}
-
-@media (max-width: 760px) {
-  .fmstr-cmp-cfg-more-tools {
-    padding: var(--fmstr-cmp-cfg-more-tools-space-12) var(--fmstr-cmp-cfg-more-tools-space-4);
-  }
-  .fmstr-cmp-cfg-more-tools__heading {
-    font-size: var(--fmstr-cmp-cfg-more-tools-fs-2xl);
-    line-height: var(--fmstr-cmp-cfg-more-tools-lh-2xl);
-    margin-bottom: var(--fmstr-cmp-cfg-more-tools-space-8);
-  }
-  .fmstr-cmp-cfg-more-tools__grid {
-    grid-template-columns: 1fr;
-    gap: var(--fmstr-cmp-cfg-more-tools-space-3);
-  }
-}
-
-.fmstr-cmp-cfg-faq a {
-  text-decoration: none !important;
-  color: #6941c6 !important;
-}
-.fmstr-cmp-cfg-faq a:hover {
-  text-decoration: underline !important;
-}
-.fmstr-cmp-cfg-faq {
-  --c-fg-1: #101828;
-  --c-fg-2: #475467;
-  --c-fg-3: #697586;
-  --c-violet-500: #7f56d9;
-  --c-violet-600: #6941c6;
-  --c-tint: #f7f3ff;
-  --c-edge: #e4d7ff;
-  --c-border: #eaecf0;
-  background: transparent;
-  padding: 96px 24px;
-  font-family: inherit;
-  color: var(--c-fg-1);
-}
-.fmstr-cmp-cfg-faq *,
-.fmstr-cmp-cfg-faq *::before,
-.fmstr-cmp-cfg-faq *::after {
-  box-sizing: border-box;
-}
-.fmstr-cmp-cfg-faq__container {
-  max-width: 820px;
-  margin: 0 auto;
-}
-.fmstr-cmp-cfg-faq__header {
-  text-align: center;
-  margin: 0 0 40px;
-}
-.fmstr-cmp-cfg-faq__h2 {
-  font-size: clamp(28px, 3.5vw, 40px);
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-  font-weight: 700;
-  margin: 0;
-}
-.fmstr-cmp-cfg-faq__item {
-  background: #fff;
-  border: 1px solid var(--c-border);
-  border-radius: 12px;
-  padding: 4px 6px;
-  margin: 0 0 12px;
-  transition: border-color 0.15s ease;
-}
-.fmstr-cmp-cfg-faq__item:hover {
-  border-color: var(--c-edge);
-}
-.fmstr-cmp-cfg-faq__item[open] {
-  border-color: var(--c-edge);
-  background: var(--c-tint);
-}
-.fmstr-cmp-cfg-faq__q {
-  cursor: pointer;
-  list-style: none;
-  padding: 16px 44px 16px 20px;
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 1.45;
-  color: var(--c-fg-1);
-  position: relative;
-}
-.fmstr-cmp-cfg-faq__q::-webkit-details-marker {
-  display: none;
-}
-.fmstr-cmp-cfg-faq__q::after {
-  content: '+';
-  position: absolute;
-  right: 20px;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 22px;
-  color: var(--c-violet-600);
-  font-weight: 400;
-  line-height: 1;
-}
-.fmstr-cmp-cfg-faq__item[open] .fmstr-cmp-cfg-faq__q::after {
-  content: '–';
-}
-.fmstr-cmp-cfg-faq__a {
-  padding: 0 20px 20px;
-  font-size: 15.5px;
-  line-height: 1.65;
-  color: var(--c-fg-2);
-}
-@media (max-width: 600px) {
-  .fmstr-cmp-cfg-faq {
-    padding: 64px 16px;
-  }
-  .fmstr-cmp-cfg-faq__q {
-    padding: 14px 40px 14px 16px;
-    font-size: 15px;
-  }
-}
-
-.fmstr-cmp-cfg-final-cta a {
-  text-decoration: none !important;
-}
-.fmstr-cmp-cfg-final-cta {
-  --c-violet-500: #7f56d9;
-  --c-violet-600: #6941c6;
-  --c-violet-700: #5b34b1;
-  background: linear-gradient(135deg, #2a1568 0%, #5b34b1 100%);
-  padding: 96px 24px;
-  font-family: inherit;
-  color: #fff;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-.fmstr-cmp-cfg-final-cta::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 40px 40px;
-  pointer-events: none;
-}
-.fmstr-cmp-cfg-final-cta *,
-.fmstr-cmp-cfg-final-cta *::before,
-.fmstr-cmp-cfg-final-cta *::after {
-  box-sizing: border-box;
-}
-.fmstr-cmp-cfg-final-cta__container {
-  max-width: 720px;
-  margin: 0 auto;
-  position: relative;
-  z-index: 1;
-}
-.fmstr-cmp-cfg-final-cta__eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 14px;
-  border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  color: #fff;
-  font-size: 11.5px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin: 0 0 22px;
-}
-.fmstr-cmp-cfg-final-cta__eyebrow::before {
-  content: '';
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #12b76a;
-  box-shadow: 0 0 0 3px rgba(18, 183, 106, 0.35);
-  animation: fmstr-cmp-cfg-final-cta-pulse 2s infinite;
-}
-@keyframes fmstr-cmp-cfg-final-cta-pulse {
-  0%,
-  100% {
-    box-shadow: 0 0 0 3px rgba(18, 183, 106, 0.35);
-  }
-  50% {
-    box-shadow: 0 0 0 6px rgba(18, 183, 106, 0.15);
-  }
-}
-.fmstr-cmp-cfg-final-cta__h2 {
-  font-size: clamp(30px, 4vw, 46px);
-  line-height: 1.1;
-  letter-spacing: -0.03em;
-  font-weight: 700;
-  margin: 0 0 18px;
-  color: #fff;
-}
-.fmstr-cmp-cfg-final-cta__sub {
-  font-size: clamp(16px, 1.6vw, 18px);
-  line-height: 1.6;
-  color: rgba(255, 255, 255, 0.75);
-  margin: 0 auto 32px;
-  max-width: 560px;
-}
-.fmstr-cmp-cfg-final-cta__ctas {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  justify-content: center;
-  margin-bottom: 24px;
-}
-.fmstr-cmp-cfg-final-cta__cta-primary {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 14px 28px;
-  border-radius: 10px;
-  background: #fff !important;
-  color: #2a1568 !important;
-  font-weight: 700;
-  font-size: 15.5px;
-  border: 1px solid #fff;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-}
-.fmstr-cmp-cfg-final-cta__cta-primary:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
-}
-.fmstr-cmp-cfg-final-cta__cta-secondary {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 14px 22px;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.08) !important;
-  backdrop-filter: blur(10px);
-  color: #fff !important;
-  font-weight: 600;
-  font-size: 15.5px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-.fmstr-cmp-cfg-final-cta__cta-secondary:hover {
-  background: rgba(255, 255, 255, 0.14) !important;
-}
-.fmstr-cmp-cfg-final-cta__meta {
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.55);
-}
-@media (max-width: 600px) {
-  .fmstr-cmp-cfg-final-cta {
-    padding: 72px 16px;
-  }
-}
-</style>
+<style scoped src="../assets/css/pages/contact-form-generator.css"></style>

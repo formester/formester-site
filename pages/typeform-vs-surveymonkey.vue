@@ -53,7 +53,10 @@
 
     <section class="page-component-item">
       <div class="raw-html-content">
-        <section class="fmstr-cmp-tvs-trust" :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Typeform alternative`">
+        <section
+          class="fmstr-cmp-tvs-trust"
+          :aria-label="`Trusted by ${TEAM_COUNT} teams who chose the Typeform alternative`"
+        >
           <div class="fmstr-cmp-tvs-trust__inner">
             <span class="fmstr-cmp-tvs-trust__line">Trusted by {{ TEAM_COUNT }} teams</span>
 
@@ -745,9 +748,6 @@
                 </tbody>
               </table>
             </div>
-            <p class="fmstr-cmp-tvs-glance__note">
-              Prices and feature availability verified against each vendor's live pricing page.
-            </p>
           </div>
         </section>
       </div>
@@ -762,10 +762,7 @@
               <h2 id="fmstr-cmp-tvs-why-leave-heading" class="fmstr-cmp-tvs-why-leave__heading">
                 Why teams leave Typeform
               </h2>
-              <p class="fmstr-cmp-tvs-why-leave__sub">
-                Four reasons teams switching to Formester have given us. Sourced from G2, Capterra, Reddit reviews and
-                vendor pricing pages, not made up.
-              </p>
+              <p class="fmstr-cmp-tvs-why-leave__sub">Four reasons teams switching to Formester have given us.</p>
             </header>
 
             <div class="fmstr-cmp-tvs-why-leave__grid">
@@ -796,7 +793,6 @@
                   Free covers only 10 responses per month. Basic starts at $28/mo billed annually, and Plus / Business
                   climb from there before Enterprise goes quote-only. Teams outgrow the free tier within a week.
                 </p>
-                <p class="fmstr-cmp-tvs-why-leave__source">Typeform live pricing page.</p>
               </article>
             </div>
           </div>
@@ -2749,8 +2745,8 @@
                 ></span>
                 <h3 class="fmstr-cmp-tvs-why-pick__title">Native payments included on the free plan</h3>
                 <p class="fmstr-cmp-tvs-why-pick__body">
-                  Stripe and PayPal integration on day one. No add-on, no upgrade. Most teams switching from Typeform
-                  cite this as the deciding feature.
+                  Stripe, PayPal, and Authorize.Net integration on day one. No add-on, no upgrade. Most teams switching
+                  from Typeform cite this as the deciding feature.
                 </p>
               </article>
               <article class="fmstr-cmp-tvs-why-pick__card">
@@ -3078,14 +3074,14 @@
               </div>
 
               <aside class="fmstr-cmp-tvs-privacy__card">
-                <span class="fmstr-cmp-tvs-privacy__pill">DPA &sect;4.4 &middot; January 2026</span>
+                <span class="fmstr-cmp-tvs-privacy__pill">DPA &sect;4.4</span>
                 <blockquote class="fmstr-cmp-tvs-privacy__quote">
                   "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or training
                   of artificial intelligence or machine learning models, except as strictly necessary to provide the
                   Services."
                 </blockquote>
                 <hr class="fmstr-cmp-tvs-privacy__divider" />
-                <p class="fmstr-cmp-tvs-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                <p class="fmstr-cmp-tvs-privacy__cite">Formester Data Processing Addendum.</p>
                 <div class="fmstr-cmp-tvs-privacy__links">
                   <a href="https://formester.com/dpa/">Read the DPA &rarr;</a>
                   <a href="https://formester.com/security/">Security overview &rarr;</a>

@@ -566,8 +566,7 @@ const compareTables = [
     id: 'free-plan',
     eyebrow: 'Free plans',
     title: c5_title,
-    description:
-      'What you get for $0 on each platform. SurveyMonkey details are from its US pricing pages as of October 2026.',
+    description: 'What you get for $0 on each platform.',
     cols: [
       { key: 'fm-free', brand: 'Formester', plan: 'Free', us: true },
       { key: 'sm-basic', brand: 'SurveyMonkey', plan: 'Basic (free)' },
@@ -616,8 +615,7 @@ const compareTables = [
     id: 'pricing',
     eyebrow: 'Pricing',
     title: c7_title,
-    description:
-      'Paid plans side by side, in USD. SurveyMonkey prices are from surveymonkey.com/pricing as of October 2026. Formester also has a free plan with unlimited responses.',
+    description: 'Paid plans side by side, in USD. Formester also has a free plan with unlimited responses.',
     cols: [
       { key: 'sm-standard', brand: 'SurveyMonkey', plan: 'Standard' },
       { key: 'sm-advantage', brand: 'SurveyMonkey', plan: 'Advantage' },
@@ -1678,6 +1676,8 @@ const c14_ctaValue = {
   localizations: [],
 }
 
+useLocalizedHead()
+
 useHead({
   title: 'Formester: a free alternative to SurveyMonkey',
   link: [
@@ -1789,119 +1789,4 @@ useHead({
 })
 </script>
 
-<style scoped>
-.alt-cmp {
-  background: #fff;
-  padding: var(--space-16) var(--space-6);
-}
-.alt-cmp__inner {
-  max-width: 1040px;
-  margin: 0 auto;
-}
-.alt-cmp__sr {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-}
-.alt-cmp__table {
-  width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
-  border: 1px solid var(--gray-200, #eaecf0);
-  border-radius: 12px;
-  overflow: hidden;
-  font-size: 15px;
-}
-.alt-cmp__table--2 {
-  max-width: 880px;
-  margin: 0 auto;
-}
-.alt-cmp__table th,
-.alt-cmp__table td {
-  padding: 14px 16px;
-  text-align: left;
-  border-bottom: 1px solid var(--gray-200, #eaecf0);
-  color: var(--gray-700, #344054);
-  vertical-align: top;
-}
-.alt-cmp__table tbody tr:last-child th,
-.alt-cmp__table tbody tr:last-child td {
-  border-bottom: 0;
-}
-.alt-cmp__table thead th {
-  background: var(--gray-50, #f9fafb);
-  font-weight: 600;
-  color: var(--gray-900, #101828);
-}
-.alt-cmp__table tbody th {
-  font-weight: 500;
-  color: var(--gray-900, #101828);
-  width: 28%;
-}
-.alt-cmp__brand {
-  display: block;
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--gray-500, #697586);
-}
-.alt-cmp__table .alt-cmp__us {
-  background: #faf7ff;
-}
-.alt-cmp__table thead .alt-cmp__us {
-  background: #f0ebfa;
-  color: #6434d0;
-}
-
-@media (max-width: 720px) {
-  .alt-cmp {
-    padding: var(--space-12) var(--space-4);
-  }
-  .alt-cmp__table,
-  .alt-cmp__table tbody,
-  .alt-cmp__table tr,
-  .alt-cmp__table th,
-  .alt-cmp__table td {
-    display: block;
-    width: 100%;
-  }
-  .alt-cmp__table {
-    border: 0;
-    border-radius: 0;
-  }
-  .alt-cmp__table thead {
-    display: none;
-  }
-  .alt-cmp__table tbody tr {
-    border: 1px solid var(--gray-200, #eaecf0);
-    border-radius: 12px;
-    margin-bottom: 12px;
-    overflow: hidden;
-  }
-  .alt-cmp__table tbody th {
-    width: 100%;
-    background: var(--gray-50, #f9fafb);
-    padding: 10px 14px;
-  }
-  .alt-cmp__table td {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 8px 14px;
-    text-align: right;
-  }
-  .alt-cmp__table td::before {
-    content: attr(data-label);
-    color: var(--gray-500, #697586);
-    text-align: left;
-    flex-shrink: 0;
-  }
-  .alt-cmp__table tbody tr:last-child td {
-    border-bottom: 1px solid var(--gray-200, #eaecf0);
-  }
-  .alt-cmp__table tbody tr td:last-child {
-    border-bottom: 0;
-  }
-}
-</style>
+<style scoped src="../assets/css/pages/surveymonkey-alternative.css"></style>

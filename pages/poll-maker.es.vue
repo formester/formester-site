@@ -1813,7 +1813,7 @@ const c5_itemList = [
     icon: null,
     cardImage: {
       id: 4114,
-      imageAlt: 'Ir a la pestaña “Create with AI” en Formester',
+      imageAlt: 'Ir a la pestaña “Crear con IA” en Formester',
       imageUrl: null,
       width: null,
       height: null,

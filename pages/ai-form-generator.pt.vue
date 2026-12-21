@@ -229,7 +229,6 @@
               <p class="fmstr-cmp-afg-compare__note">
                 Todos os planos do Formester, inclusive o Free, têm formulários, respostas e campos ilimitados. Os
                 planos pagos acrescentam recursos. Na maioria dos concorrentes, os planos pagos aumentam o volume.
-                Preços verificados em agosto de 2026.
               </p>
             </div>
           </section>
@@ -386,8 +385,7 @@
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-ownership__divider" />
                   <p class="fmstr-cmp-privacy-data-ownership__cite">
-                    Seção 4.4 do Data Processing Agreement (DPA) do Formester, em vigor desde janeiro de 2026. Traduzido
-                    do inglês.
+                    Seção 4.4 do Data Processing Agreement (DPA) do Formester. Traduzido do inglês.
                   </p>
                   <div class="fmstr-cmp-privacy-data-ownership__links">
                     <a :href="lp('/dpa/')">Ler o DPA →</a>

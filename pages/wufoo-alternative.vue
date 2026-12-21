@@ -198,9 +198,7 @@
               <h2 id="fmstr-cmp-wuf-glance-heading" class="fmstr-cmp-wuf-glance__heading">
                 Formester vs Wufoo: where do they actually differ?
               </h2>
-              <p class="fmstr-cmp-wuf-glance__sub">
-                The differences that decide this choice, checked against both pricing pages.
-              </p>
+              <p class="fmstr-cmp-wuf-glance__sub">The differences that decide this choice.</p>
             </div>
 
             <div class="fmstr-cmp-wuf-glance__table-wrap">
@@ -1289,15 +1287,15 @@
                     <path d="M12 2v20" />
                     <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" /></svg
                 ></span>
-                <h3 class="fmstr-cmp-wuf-when-wins__title">You need more than two payment gateways</h3>
+                <h3 class="fmstr-cmp-wuf-when-wins__title">You need more than three payment gateways</h3>
                 <p class="fmstr-cmp-wuf-when-wins__desc">Wufoo supports eight processors on Professional and above.</p>
                 <ul class="fmstr-cmp-wuf-when-wins__list">
                   <li>Stripe, Square, Authorize.Net, PayPal, USAePay, Braintree, FreshBooks, and Chargify</li>
                   <li>Bring your own merchant account on any of them</li>
-                  <li>Formester supports Stripe and PayPal</li>
+                  <li>Formester supports Stripe, PayPal, and Authorize.Net</li>
                 </ul>
                 <p class="fmstr-cmp-wuf-when-wins__tradeoff">
-                  Choose Wufoo when your processor is not Stripe or PayPal
+                  Choose Wufoo when your processor is not Stripe, PayPal, or Authorize.Net
                 </p>
               </article>
               <article class="fmstr-cmp-wuf-when-wins__card">
@@ -1390,14 +1388,14 @@
               </div>
 
               <aside class="fmstr-cmp-wuf-privacy__card">
-                <span class="fmstr-cmp-wuf-privacy__pill">DPA &sect;4.4 &middot; January 2026</span>
+                <span class="fmstr-cmp-wuf-privacy__pill">DPA &sect;4.4</span>
                 <blockquote class="fmstr-cmp-wuf-privacy__quote">
                   "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or training
                   of artificial intelligence or machine learning models, except as strictly necessary to provide the
                   Services."
                 </blockquote>
                 <hr class="fmstr-cmp-wuf-privacy__divider" />
-                <p class="fmstr-cmp-wuf-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                <p class="fmstr-cmp-wuf-privacy__cite">Formester Data Processing Addendum.</p>
                 <div class="fmstr-cmp-wuf-privacy__links">
                   <a href="https://formester.com/dpa/">Read the DPA &rarr;</a>
                   <a href="https://formester.com/security/">Security overview &rarr;</a>

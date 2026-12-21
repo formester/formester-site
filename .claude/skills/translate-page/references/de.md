@@ -25,23 +25,23 @@ Finished pages: `pages/*.de.vue`. Shared text: `i18n/messages/de.js`.
 
 Use the same word for the same thing on every page:
 
-| English | German |
-| --- | --- |
-| form, survey, questionnaire | Formular, Umfrage, Fragebogen |
-| test or exam, quiz | Test, Quiz |
-| form submission | Einreichung |
-| answers to a survey or quiz | Antworten |
-| field types, question types | Feldtypen, Fragetypen |
-| conditional logic | bedingte Logik |
-| file upload | Datei-Upload |
-| template, Use template | Vorlage, „Vorlage verwenden“ |
-| publish, share, embed | veröffentlichen, teilen, einbetten |
-| plan | Tarif |
-| sign up free, Start free | „Kostenlos starten“ |
-| log in | „Anmelden“ |
-| AI | KI |
-| DPA | AVV (Auftragsverarbeitungsvertrag) |
-| GDPR | DSGVO |
+| English                     | German                             |
+| --------------------------- | ---------------------------------- |
+| form, survey, questionnaire | Formular, Umfrage, Fragebogen      |
+| test or exam, quiz          | Test, Quiz                         |
+| form submission             | Einreichung                        |
+| answers to a survey or quiz | Antworten                          |
+| field types, question types | Feldtypen, Fragetypen              |
+| conditional logic           | bedingte Logik                     |
+| file upload                 | Datei-Upload                       |
+| template, Use template      | Vorlage, „Vorlage verwenden“       |
+| publish, share, embed       | veröffentlichen, teilen, einbetten |
+| plan                        | Tarif                              |
+| sign up free, Start free    | „Kostenlos starten“                |
+| log in                      | „Anmelden“                         |
+| AI                          | KI                                 |
+| DPA                         | AVV (Auftragsverarbeitungsvertrag) |
+| GDPR                        | DSGVO                              |
 
 Stay English: Free, Personal, Business and Enterprise, product and integration names, Workflow,
 Dashboard, Branding, HIPAA, BAA.
@@ -62,12 +62,31 @@ details.
 
 ## Pages and their main terms
 
-| English page | German page | Main term |
-| --- | --- | --- |
-| `/` | `/de/` | Online-Formulare erstellen |
-| `/pricing/` | `/de/preise/` | Formester Preise |
-| `/ai-form-generator/` | `/de/ki-formular-generator/` | KI-Formular-Generator |
-| `/questionnaire-maker/` | `/de/fragebogen-erstellen/` | Fragebogen erstellen |
-| `/test-creator/` | `/de/test-erstellen/` | Test erstellen |
-| `/ai-survey-generator/` | `/de/umfrage-erstellen/` | Umfrage erstellen |
-| `/ai-quiz-maker/` | `/de/quiz-erstellen/` | Quiz erstellen |
+| English page            | German page                  | Main term                  |
+| ----------------------- | ---------------------------- | -------------------------- |
+| `/`                     | `/de/`                       | Online-Formulare erstellen |
+| `/pricing/`             | `/de/preise/`                | Formester Preise           |
+| `/ai-form-generator/`   | `/de/ki-formular-generator/` | KI-Formular-Generator      |
+| `/questionnaire-maker/` | `/de/fragebogen-erstellen/`  | Fragebogen erstellen       |
+| `/test-creator/`        | `/de/test-erstellen/`        | Test erstellen             |
+| `/ai-survey-generator/` | `/de/umfrage-erstellen/`     | Umfrage erstellen          |
+| `/ai-quiz-maker/`       | `/de/quiz-erstellen/`        | Quiz erstellen             |
+
+## App labels (English → German)
+
+The app is being localized, so quote these in German:
+
+| English                      | German                            |
+| ---------------------------- | --------------------------------- |
+| Publish                      | Veröffentlichen                   |
+| Set Time and Response Limits | Zeit- und Antwortlimits festlegen |
+| Create with AI               | Mit KI erstellen                  |
+| Upload PDF                   | PDF hochladen                     |
+| Sign PDF                     | PDF signieren                     |
+| Send Email                   | E-Mail senden                     |
+| Add Elements                 | Elemente hinzufügen               |
+| Save                         | Speichern                         |
+| Generate QR code             | QR-Code generieren                |
+| Connected PDF                | Verbundenes PDF                   |
+| Made with Formester (badge)  | Erstellt mit Formester            |
+| Use template                 | Vorlage verwenden                 |

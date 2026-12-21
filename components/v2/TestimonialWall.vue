@@ -3,63 +3,55 @@
     <div class="tw-inner">
       <SectionHeader :title="title" :description="description" />
 
-      <div v-if="platformStats.length > 1" class="tw-agg" aria-label="Aggregate ratings">
+      <div v-if="platformStats.length > 1" class="tw-agg" :aria-label="m.testimonialWall.aggregateLabel">
         <template v-for="(p, i) in platformStats" :key="p.name">
           <span v-if="i > 0" class="tw-agg__divider"></span>
           <span class="tw-agg__item">
             <span class="tw-badge" :class="`tw-badge--${p.key}`">{{ p.initial }}</span>
             <span class="tw-agg__rating">{{ p.avg }}</span>
-            <span class="tw-agg__src">{{ p.name }} ({{ p.count }} review{{ p.count === 1 ? '' : 's' }})</span>
+            <span class="tw-agg__src">{{ p.name }} ({{ m.testimonialWall.reviews(p.count) }})</span>
           </span>
         </template>
       </div>
-
     </div>
 
     <div class="tw-tracks" @mouseleave="collapseAll">
-        <div
-          v-for="(row, ri) in rows"
-          :key="ri"
-          class="tw-track"
-        >
-          <div class="tw-row" :class="{ 'tw-row--reverse': ri % 2 === 1 }">
-            <template v-for="copy in 2" :key="copy">
-              <article
-                v-for="r in row"
-                :key="`${copy}-${r.id}`"
-                class="tw-card"
-                :class="{ 'tw-card--open': isOpen(copy, r) }"
-                :aria-hidden="copy === 2 ? 'true' : null"
-              >
-                <div class="tw-card__top">
-                  <span class="tw-stars" :aria-label="`${r.rating} out of 5`">
-                    <StarRatingIcons :rating="r.rating" />
-                  </span>
-                  <span class="tw-source">
-                    <span class="tw-badge" :class="`tw-badge--${platformKey(r.platform)}`">{{ r.platform[0] }}</span>
-                    {{ r.platform }}
-                  </span>
+      <div v-for="(row, ri) in rows" :key="ri" class="tw-track">
+        <div class="tw-row" :class="{ 'tw-row--reverse': ri % 2 === 1 }">
+          <template v-for="copy in 2" :key="copy">
+            <article
+              v-for="r in row"
+              :key="`${copy}-${r.id}`"
+              class="tw-card"
+              :class="{ 'tw-card--open': isOpen(copy, r) }"
+              :aria-hidden="copy === 2 ? 'true' : null"
+            >
+              <div class="tw-card__top">
+                <span class="tw-stars" :aria-label="m.testimonialWall.outOf5(r.rating)">
+                  <StarRatingIcons :rating="r.rating" />
+                </span>
+                <span class="tw-source">
+                  <span class="tw-badge" :class="`tw-badge--${platformKey(r.platform)}`">{{ r.platform[0] }}</span>
+                  {{ r.platform }}
+                </span>
+              </div>
+              <p class="tw-quote">“{{ r.text }}”</p>
+              <button v-if="isLong(r)" type="button" class="tw-more" @click="toggle(copy, r)">
+                {{ isOpen(copy, r) ? m.testimonialWall.showLess : m.testimonialWall.readMore }}
+              </button>
+              <div class="tw-foot">
+                <span class="tw-avatar" :class="`tw-avatar--${avatarTone(r)}`">{{ (r.authorName || '?')[0] }}</span>
+                <div class="tw-foot__who">
+                  <div class="tw-name">{{ r.authorName }}</div>
+                  <div v-if="r.authorRole || r.reviewDate" class="tw-role">{{ r.authorRole || r.reviewDate }}</div>
                 </div>
-                <p class="tw-quote">“{{ r.text }}”</p>
-                <button
-                  v-if="isLong(r)"
-                  type="button"
-                  class="tw-more"
-                  @click="toggle(copy, r)"
-                >{{ isOpen(copy, r) ? 'Show less' : 'Read more' }}</button>
-                <div class="tw-foot">
-                  <span class="tw-avatar" :class="`tw-avatar--${avatarTone(r)}`">{{ (r.authorName || '?')[0] }}</span>
-                  <div class="tw-foot__who">
-                    <div class="tw-name">{{ r.authorName }}</div>
-                    <div v-if="r.authorRole || r.reviewDate" class="tw-role">{{ r.authorRole || r.reviewDate }}</div>
-                  </div>
-                  <span v-if="r.verified" class="tw-verified">Verified</span>
-                </div>
-              </article>
-            </template>
-          </div>
+                <span v-if="r.verified" class="tw-verified">{{ m.testimonialWall.verified }}</span>
+              </div>
+            </article>
+          </template>
         </div>
       </div>
+    </div>
   </section>
 </template>
 
@@ -68,6 +60,8 @@ import { computed } from 'vue'
 import SectionHeader from '@/components/v2/SectionHeader.vue'
 import StarRatingIcons from '@/components/icons/StarRatingIcons.vue'
 import { platformTestimonials } from '@/constants/platform-testimonials'
+
+const m = useMessages()
 
 const props = defineProps({
   title: { type: Array, default: () => [] },
@@ -94,7 +88,7 @@ const allReviews = computed(() =>
         reviewDate: item.reviewDate,
         verified: item.verified,
         hidden: item.hidden,
-      }))
+      })),
 )
 
 const platformOn = computed(() => ({
@@ -107,9 +101,7 @@ const platformOn = computed(() => ({
 const shownReviews = computed(() => {
   const excluded = new Set((props.excludedReviews || []).map((r) => r.id))
   const pool = props.pickedReviews?.length ? props.pickedReviews : allReviews.value || []
-  return pool.filter(
-    (r) => r && !r.hidden && platformOn.value[r.platform] && !excluded.has(r.id)
-  )
+  return pool.filter((r) => r && !r.hidden && platformOn.value[r.platform] && !excluded.has(r.id))
 })
 
 const AVATAR_TONES = ['violet', 'blue', 'green', 'amber', 'rose', 'teal']
@@ -134,8 +126,7 @@ const collapseAll = () => {
   if (openKeys.value.size) openKeys.value = new Set()
 }
 
-const platformKey = (name) =>
-  ({ G2: 'g2', Trustpilot: 'tp', 'Product Hunt': 'ph', Capterra: 'cap' }[name] || 'g2')
+const platformKey = (name) => ({ G2: 'g2', Trustpilot: 'tp', 'Product Hunt': 'ph', Capterra: 'cap' })[name] || 'g2'
 
 const rows = computed(() => {
   const list = shownReviews.value
@@ -269,13 +260,21 @@ const platformStats = computed(() => {
 }
 
 @keyframes tw-marquee {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 @keyframes tw-marquee-reverse {
-  0% { transform: translateX(-50%); }
-  100% { transform: translateX(0); }
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -395,12 +394,30 @@ const platformStats = computed(() => {
   flex-shrink: 0;
 }
 
-.tw-avatar--violet { background: var(--violet-500); color: #fff; }
-.tw-avatar--blue { background: #2970ff; color: #fff; }
-.tw-avatar--green { background: #12b76a; color: #fff; }
-.tw-avatar--amber { background: #f79009; color: #fff; }
-.tw-avatar--rose { background: #f04438; color: #fff; }
-.tw-avatar--teal { background: #0e9384; color: #fff; }
+.tw-avatar--violet {
+  background: var(--violet-500);
+  color: #fff;
+}
+.tw-avatar--blue {
+  background: #2970ff;
+  color: #fff;
+}
+.tw-avatar--green {
+  background: #12b76a;
+  color: #fff;
+}
+.tw-avatar--amber {
+  background: #f79009;
+  color: #fff;
+}
+.tw-avatar--rose {
+  background: #f04438;
+  color: #fff;
+}
+.tw-avatar--teal {
+  background: #0e9384;
+  color: #fff;
+}
 
 .tw-foot__who {
   min-width: 0;

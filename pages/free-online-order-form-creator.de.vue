@@ -707,7 +707,7 @@
             <div class="fmstr-cmp-foof-cmp__header">
               <h2 class="fmstr-cmp-foof-cmp__h2">Kostenlose Bestellformulare im Vergleich</h2>
               <p class="fmstr-cmp-foof-cmp__sub">
-                Die Angaben entsprechen dem tatsächlichen Free-Tarif des jeweiligen Anbieters, Stand Juni 2026.
+                Die Angaben entsprechen dem tatsächlichen Free-Tarif des jeweiligen Anbieters.
               </p>
             </div>
             <div class="fmstr-cmp-foof-cmp__scroll">
@@ -767,7 +767,6 @@
                 </tbody>
               </table>
             </div>
-            <p class="fmstr-cmp-foof-cmp__src">Quellen: Preisseiten der Anbieter; Angaben mit Stand Juni 2026.</p>
           </div>
         </section>
       </div>

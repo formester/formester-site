@@ -710,7 +710,7 @@
             <div class="fmstr-cmp-foof-cmp__header">
               <h2 class="fmstr-cmp-foof-cmp__h2">Comparatif des bons de commande gratuits</h2>
               <p class="fmstr-cmp-foof-cmp__sub">
-                Les chiffres sont ceux de l’offre gratuite réelle de chaque éditeur, à jour en juin 2026.
+                Les chiffres sont ceux de l’offre gratuite réelle de chaque éditeur.
               </p>
             </div>
             <div class="fmstr-cmp-foof-cmp__scroll">
@@ -770,9 +770,6 @@
                 </tbody>
               </table>
             </div>
-            <p class="fmstr-cmp-foof-cmp__src">
-              Sources : pages tarifaires des éditeurs ; chiffres à jour en juin 2026.
-            </p>
           </div>
         </section>
       </div>

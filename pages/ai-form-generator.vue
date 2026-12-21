@@ -24,21 +24,43 @@
                 <h2 class="fmstr-cmp-afg-steps__h2" id="fmstr-cmp-afg-steps-h2">
                   Your form is real — and fully editable
                 </h2>
-                <p class="fmstr-cmp-afg-steps__sub">Start with a prompt, PDF, image, or URL. Formester builds a live form you can edit and publish.</p>
+                <p class="fmstr-cmp-afg-steps__sub">
+                  Start with a prompt, PDF, image, or URL. Formester builds a live form you can edit and publish.
+                </p>
               </div>
               <div class="fmstr-cmp-afg-steps__grid">
                 <div class="fmstr-cmp-afg-steps__list">
-                  <div class="fmstr-cmp-afg-steps__step"><div class="fmstr-cmp-afg-steps__num">1</div><div><h3>Get editable fields, not a text draft</h3><p>Review field types, validation, and conditional logic in the Formester editor.</p></div></div>
-                  <div class="fmstr-cmp-afg-steps__step"><div class="fmstr-cmp-afg-steps__num">2</div><div><h3>Publish wherever your work happens</h3><p>Share a link, embed the form, collect payments, or send responses to your CRM.</p></div></div>
+                  <div class="fmstr-cmp-afg-steps__step">
+                    <div class="fmstr-cmp-afg-steps__num">1</div>
+                    <div>
+                      <h3>Get editable fields, not a text draft</h3>
+                      <p>Review field types, validation, and conditional logic in the Formester editor.</p>
+                    </div>
+                  </div>
+                  <div class="fmstr-cmp-afg-steps__step">
+                    <div class="fmstr-cmp-afg-steps__num">2</div>
+                    <div>
+                      <h3>Publish wherever your work happens</h3>
+                      <p>Share a link, embed the form, collect payments, or send responses to your CRM.</p>
+                    </div>
+                  </div>
                 </div>
-                <div class="fmstr-cmp-afg-steps__panel"><div class="fmstr-cmp-afg-steps__frame"><img class="fmstr-cmp-afg-steps__media" src="https://formester-strapi.s3.ap-south-1.amazonaws.com/ai_generate_v2_a9ab64f591.gif" alt="Formester AI creating a real editable form from a typed prompt" loading="eager" /></div></div>
+                <div class="fmstr-cmp-afg-steps__panel">
+                  <div class="fmstr-cmp-afg-steps__frame">
+                    <img
+                      class="fmstr-cmp-afg-steps__media"
+                      src="https://formester-strapi.s3.ap-south-1.amazonaws.com/ai_generate_v2_a9ab64f591.gif"
+                      alt="Formester AI creating a real editable form from a typed prompt"
+                      loading="eager"
+                    />
+                  </div>
+                </div>
               </div>
             </div>
           </section>
         </div>
       </div>
     </section>
-
 
     <section class="page-component-item">
       <div class="raw-html-content">
@@ -116,8 +138,8 @@
                   An AI Form Builder that takes you from idea to live form
                 </h2>
                 <p class="fmstr-cmp-afg-3ways__sub">
-                  Start with a prompt, PDF, image, URL, or your existing questions. Formester generates an editable
-                  form you can publish as a link, embed, payment form, CRM workflow, or dashboard source.
+                  Start with a prompt, PDF, image, URL, or your existing questions. Formester generates an editable form
+                  you can publish as a link, embed, payment form, CRM workflow, or dashboard source.
                 </p>
               </div>
 
@@ -203,9 +225,7 @@
               <div class="fmstr-cmp-afg-compare__header">
                 <div class="fmstr-cmp-afg-compare__eyebrow">Comparison</div>
                 <h2 class="fmstr-cmp-afg-compare__h2">How Formester compares to Jotform, Fillout, and Google Forms</h2>
-                <p class="fmstr-cmp-afg-compare__sub">
-                  Compare current free-plan limits and pricing.
-                </p>
+                <p class="fmstr-cmp-afg-compare__sub">Compare current free-plan limits and pricing.</p>
               </div>
               <div class="fmstr-cmp-afg-compare__scroll">
                 <table class="fmstr-cmp-afg-compare__table">
@@ -308,7 +328,7 @@
               </div>
               <p class="fmstr-cmp-afg-compare__note">
                 Every Formester plan, including Free, has unlimited forms, responses, and fields. Paid tiers add
-                features. On most competitors, paid tiers add volume. Pricing last checked August 2026.
+                features. On most competitors, paid tiers add volume.
               </p>
             </div>
           </section>
@@ -563,7 +583,6 @@
       </div>
     </section>
 
-
     <section class="page-component-item">
       <div class="raw-html-content">
         <div class="raw-html-embed">
@@ -574,8 +593,8 @@
                   Templates for every team. Make yours with AI.
                 </h2>
                 <p class="fmstr-cmp-afg-who-uses__sub">
-                  For marketers, HR teams, educators, and operations teams: choose a proven template, then use AI to adapt
-                  the questions, fields, and flow to your workflow.
+                  For marketers, HR teams, educators, and operations teams: choose a proven template, then use AI to
+                  adapt the questions, fields, and flow to your workflow.
                 </p>
               </header>
 
@@ -603,7 +622,9 @@
                     it takes to write the brief, then push responses straight to your CRM.
                   </p>
                   <hr class="fmstr-cmp-afg-who-uses__divider" />
-                  <a class="fmstr-cmp-afg-who-uses__cta" href="/templates/categories/lead-generation/">Browse lead generation templates →</a>
+                  <a class="fmstr-cmp-afg-who-uses__cta" href="/templates/categories/lead-generation/"
+                    >Browse lead generation templates →</a
+                  >
                 </article>
 
                 <article class="fmstr-cmp-afg-who-uses__card">
@@ -630,7 +651,9 @@
                     the application form, resume upload and salary dropdown included.
                   </p>
                   <hr class="fmstr-cmp-afg-who-uses__divider" />
-                  <a class="fmstr-cmp-afg-who-uses__cta" href="/templates/categories/job-application-forms/">Browse job application templates →</a>
+                  <a class="fmstr-cmp-afg-who-uses__cta" href="/templates/categories/job-application-forms/"
+                    >Browse job application templates →</a
+                  >
                 </article>
 
                 <article class="fmstr-cmp-afg-who-uses__card">
@@ -685,7 +708,9 @@
                     pre-assessment in one prompt.
                   </p>
                   <hr class="fmstr-cmp-afg-who-uses__divider" />
-                  <a class="fmstr-cmp-afg-who-uses__cta" href="/templates/categories/training-forms/">Browse training templates →</a>
+                  <a class="fmstr-cmp-afg-who-uses__cta" href="/templates/categories/training-forms/"
+                    >Browse training templates →</a
+                  >
                 </article>
 
                 <article class="fmstr-cmp-afg-who-uses__card">
@@ -779,7 +804,9 @@
                     prompts, then watch responses arrive live.
                   </p>
                   <hr class="fmstr-cmp-afg-who-uses__divider" />
-                  <a class="fmstr-cmp-afg-who-uses__cta" href="/templates/categories/registration-forms/">Browse event registration templates →</a>
+                  <a class="fmstr-cmp-afg-who-uses__cta" href="/templates/categories/registration-forms/"
+                    >Browse event registration templates →</a
+                  >
                 </article>
 
                 <article class="fmstr-cmp-afg-who-uses__card">
@@ -805,7 +832,9 @@
                     funding-requirement PDF in seconds.
                   </p>
                   <hr class="fmstr-cmp-afg-who-uses__divider" />
-                  <a class="fmstr-cmp-afg-who-uses__cta" href="/templates/categories/donation-forms/">Browse donation templates →</a>
+                  <a class="fmstr-cmp-afg-who-uses__cta" href="/templates/categories/donation-forms/"
+                    >Browse donation templates →</a
+                  >
                 </article>
               </div>
             </div>
@@ -922,8 +951,8 @@
                 The generator runs on Google Gemini. When you submit a prompt, a question list, or a PDF, the model maps
                 your input against Formester's field library: it writes the questions, picks a field type for each one
                 (short answer, multiple choice, rating scale, file upload), and wires conditional logic where the flow
-                needs it. A typical form is ready in 30 seconds, and you can edit the result by hand or ask the AI
-                to revise it. Your content is never used to train any model, ours or anyone else's.
+                needs it. A typical form is ready in 30 seconds, and you can edit the result by hand or ask the AI to
+                revise it. Your content is never used to train any model, ours or anyone else's.
               </p>
             </div>
           </section>
@@ -950,8 +979,8 @@
                       power AI features inherits the same boundary.
                     </p>
                     <p>
-                      Your form content is encrypted in transit and at rest, with encrypted backups and deletion on request.
-                      Formester supports GDPR, UK GDPR, and CCPA compliance, and HIPAA with a signed BAA on the
+                      Your form content is encrypted in transit and at rest, with encrypted backups and deletion on
+                      request. Formester supports GDPR, UK GDPR, and CCPA compliance, and HIPAA with a signed BAA on the
                       Enterprise plan.
                     </p>
                   </div>
@@ -964,7 +993,7 @@
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-ownership__divider" />
                   <p class="fmstr-cmp-privacy-data-ownership__cite">
-                    Section 4.4, Formester Data Processing Agreement, effective January 2026.
+                    Section 4.4, Formester Data Processing Agreement.
                   </p>
                   <div class="fmstr-cmp-privacy-data-ownership__links">
                     <a href="https://formester.com/dpa/">Read the DPA →</a>
@@ -1359,7 +1388,8 @@ const c13_testimonials = [
 ]
 const c14_ctaValue = {
   id: 67,
-  description: 'Start with a generated form, make it yours, then publish it when it is ready. Free includes unlimited forms and responses.',
+  description:
+    'Start with a generated form, make it yours, then publish it when it is ready. Free includes unlimited forms and responses.',
   type: 'default',
   createdAt: '2024-11-04T07:07:43.916Z',
   updatedAt: '2025-06-12T18:47:31.840Z',
@@ -1514,8 +1544,7 @@ useHead({
     {
       hid: 'description',
       name: 'description',
-      content:
-        `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
+      content: `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
     },
     {
       hid: 'og:site_name',
@@ -1540,8 +1569,7 @@ useHead({
     {
       hid: 'og:description',
       property: 'og:description',
-      content:
-        `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
+      content: `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
     },
     {
       hid: 'og:image',
@@ -1570,8 +1598,7 @@ useHead({
     {
       hid: 'twitter:description',
       name: 'twitter:description',
-      content:
-        `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
+      content: `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
     },
     {
       hid: 'twitter:image',
@@ -1651,8 +1678,7 @@ useJsonld([
           '@id': 'https://formester.com/ai-form-generator/#breadcrumb',
         },
         inLanguage: 'en-US',
-        description:
-          `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
+        description: `Create a live form in 30 seconds from a prompt, PDF, image, or URL. Edit every field, publish it, and collect unlimited responses on the free plan. Trusted by ${TEAM_COUNT} teams.`,
         dateModified: '2026-09-04',
         datePublished: '2024-07-12',
         primaryImageOfPage: {

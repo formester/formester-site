@@ -872,7 +872,7 @@
                     <tr>
                       <td>Payments inside the form</td>
                       <td><span class="fmstr-cmp-gdr-vs__no">No</span></td>
-                      <td><span class="fmstr-cmp-gdr-vs__yes">Native Stripe + PayPal</span></td>
+                      <td><span class="fmstr-cmp-gdr-vs__yes">Native Stripe, PayPal, Authorize.Net</span></td>
                     </tr>
                     <tr>
                       <td>Calculations, totals, conditional logic</td>

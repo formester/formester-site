@@ -250,7 +250,7 @@ const c4_steps = [
     title: 'Save and publish',
     description: 'When the form is ready, hit Save and Publish, then share the link or embed it on your site.',
     rawHtml:
-      "<div style='display:flex;gap:8px;align-items:center;'><span style='background:#6434d0;color:#fff;font-size:12px;font-weight:600;border-radius:8px;padding:8px 16px;'>Publish</span><span style='flex:1;border:1px solid #d0d5dd;border-radius:8px;padding:8px 12px;font-size:12px;color:#697586;'>formester.com/f/agreement</span></div>",
+      "<div style='display:flex;gap:8px;align-items:center;'><span style='background:#6434d0;color:#fff;font-size:12px;font-weight:600;border-radius:8px;padding:8px 16px;'>Publish</span><span style='flex:1;min-width:0;overflow-wrap:anywhere;border:1px solid #d0d5dd;border-radius:8px;padding:8px 12px;font-size:12px;color:#697586;'>formester.com/f/agreement</span></div>",
     image: null,
   },
   {
@@ -636,6 +636,8 @@ const c8_buttons = [
     showArrow: false,
   },
 ]
+
+useLocalizedHead()
 
 useHead({
   title: 'Online Form Builder With E-Signature Field | Formester',

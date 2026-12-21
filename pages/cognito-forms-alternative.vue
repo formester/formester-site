@@ -214,9 +214,7 @@
               <h2 id="fmstr-cmp-cfa-glance-heading" class="fmstr-cmp-cfa-glance__heading">
                 Formester vs Cognito Forms: where do they actually differ?
               </h2>
-              <p class="fmstr-cmp-cfa-glance__sub">
-                The differences that decide this choice, checked against both pricing pages.
-              </p>
+              <p class="fmstr-cmp-cfa-glance__sub">The differences that decide this choice.</p>
             </div>
 
             <div class="fmstr-cmp-cfa-glance__table-wrap">
@@ -1390,7 +1388,11 @@
                 <ul class="fmstr-cmp-cfa-when-wins__list">
                   <li>HIPAA support with a business associate agreement on Enterprise</li>
                   <li>Encryption at rest from the Team plan upward</li>
-                  <li>Formester also <a href="https://formester.com/hipaa-compliant-form-builder/">signs a BAA for HIPAA</a>, on its Enterprise plan</li>
+                  <li>
+                    Formester also
+                    <a href="https://formester.com/hipaa-compliant-form-builder/">signs a BAA for HIPAA</a>, on its
+                    Enterprise plan
+                  </li>
                 </ul>
                 <p class="fmstr-cmp-cfa-when-wins__tradeoff">Choose Cognito Forms when PHI is part of the workflow</p>
               </article>
@@ -1429,14 +1431,14 @@
               </div>
 
               <aside class="fmstr-cmp-cfa-privacy__card">
-                <span class="fmstr-cmp-cfa-privacy__pill">DPA &sect;4.4 &middot; January 2026</span>
+                <span class="fmstr-cmp-cfa-privacy__pill">DPA &sect;4.4</span>
                 <blockquote class="fmstr-cmp-cfa-privacy__quote">
                   "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or training
                   of artificial intelligence or machine learning models, except as strictly necessary to provide the
                   Services."
                 </blockquote>
                 <hr class="fmstr-cmp-cfa-privacy__divider" />
-                <p class="fmstr-cmp-cfa-privacy__cite">Formester Data Processing Addendum, effective January 2026.</p>
+                <p class="fmstr-cmp-cfa-privacy__cite">Formester Data Processing Addendum.</p>
                 <div class="fmstr-cmp-cfa-privacy__links">
                   <a href="https://formester.com/dpa/">Read the DPA &rarr;</a>
                   <a href="https://formester.com/security/">Security overview &rarr;</a>
@@ -1670,8 +1672,8 @@
                   and our HIPAA compliance program is verified by Accountable (see our
                   <a href="https://app.accountablehq.com/trust/formester">Trust Center</a>). Formester is also GDPR, UK
                   GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA,
-                  <a href="https://formester.com/enterprise/">contact us about Enterprise</a>. Cognito's Enterprise plan and Jotform's Gold and Enterprise plans
-                  also offer a BAA.
+                  <a href="https://formester.com/enterprise/">contact us about Enterprise</a>. Cognito's Enterprise plan
+                  and Jotform's Gold and Enterprise plans also offer a BAA.
                 </div>
               </details>
             </div>
@@ -2086,7 +2088,7 @@ useJsonld([
             name: 'Can I use Formester for HIPAA workloads?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, on the Enterprise plan. Formester signs a Business Associate Agreement (BAA) for HIPAA workloads, and our HIPAA compliance program is verified by Accountable (see our Trust Center). Formester is also GDPR, UK GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA, contact us about Enterprise. Cognito\'s Enterprise plan and Jotform\'s Gold and Enterprise plans also offer a BAA.',
+              text: "Yes, on the Enterprise plan. Formester signs a Business Associate Agreement (BAA) for HIPAA workloads, and our HIPAA compliance program is verified by Accountable (see our Trust Center). Formester is also GDPR, UK GDPR, and CCPA compliant, but does not hold SOC 2 or ISO 27001 certification yet. To get a BAA, contact us about Enterprise. Cognito's Enterprise plan and Jotform's Gold and Enterprise plans also offer a BAA.",
               '@type': 'Answer',
             },
           },

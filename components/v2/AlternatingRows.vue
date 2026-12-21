@@ -20,7 +20,7 @@
               </li>
             </ul>
             <a v-if="row.link" :href="row.link" class="zz-link">
-              {{ row.linkText || 'Learn more' }} <span aria-hidden="true">&rarr;</span>
+              {{ row.linkText || m.cardGrid.learnMore }} <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
         </div>
@@ -32,6 +32,8 @@
 <script setup>
 import IconCheck from '@/components/icons/IconCheck.vue'
 import SectionHeader from '@/components/v2/SectionHeader.vue'
+
+const m = useMessages()
 
 defineProps({
   eyebrow: { type: String, default: '' },

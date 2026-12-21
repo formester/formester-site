@@ -10,18 +10,14 @@
           <nuxt-img
             v-if="cardImg(item).src"
             :src="cardImg(item).src"
-            :alt="cardImg(item).alt || item.title || 'Feature image'"
+            :alt="cardImg(item).alt || item.title || m.featureShowcase.imageAlt"
             :width="cardImg(item).width || 600"
             :height="cardImg(item).height || 400"
             class="img-fluid fds__img"
             loading="lazy"
           />
           <h3 class="feature__heading fds__title">{{ item.title }}</h3>
-          <MarkdownContent
-            v-if="item.description_markdown"
-            class="fds__body"
-            :content="item.description_markdown"
-          />
+          <MarkdownContent v-if="item.description_markdown" class="fds__body" :content="item.description_markdown" />
           <p v-else class="fds__body">
             {{ item.description }}
           </p>
@@ -37,6 +33,9 @@ import { getStrapiImage } from '@/utils/strapiImage'
 
 export default {
   components: { MarkdownContent },
+  setup() {
+    return { m: useMessages() }
+  },
   props: {
     title: {
       type: Array,
@@ -54,8 +53,8 @@ export default {
   methods: {
     cardImg(item) {
       return getStrapiImage(item.cardImage)
-    }
-  }
+    },
+  },
 }
 </script>
 
@@ -89,7 +88,9 @@ export default {
   border-radius: var(--r-2xl);
   box-shadow: var(--shadow-xs);
   padding: 24px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .fds__card:hover {

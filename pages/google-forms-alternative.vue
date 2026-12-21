@@ -52,7 +52,7 @@
         <SectionHeader
           eyebrow="Side by side"
           :title="compareTitle"
-          description="Checked in December 2026. Formester prices are per month, billed yearly."
+          description="Formester prices are per month, billed yearly."
         />
         <table class="gfa-table">
           <thead>
@@ -74,9 +74,8 @@
           </tbody>
         </table>
         <p class="gfa-footnote">
-          Google Forms details come from Google’s help pages on
-          question types, sections and sharing. Comparing
-          more tools? See the
+          Google Forms details come from Google’s help pages on question types, sections and sharing. Comparing more
+          tools? See the
           <NuxtLink to="/blog/top-google-forms-alternatives/">best Google Forms alternatives, compared</NuxtLink>.
         </p>
       </div>

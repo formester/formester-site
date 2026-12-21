@@ -319,7 +319,7 @@
                 <article class="fmstr-cmp-tc-why-pick__card">
                   <h3 class="fmstr-cmp-tc-why-pick__title">Un chronomètre qui démarre où vous voulez</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Activez <strong>Timed Submissions</strong> dans les paramètres du formulaire et donnez aux élèves
+                    Activez <strong>Envois chronométrés</strong> dans les paramètres du formulaire et donnez aux élèves
                     deux heures, 40 minutes ou le temps qu’il faut. Choisissez la page où le chronomètre démarre, pour
                     que la page de consignes ne prenne pas sur le temps de l’examen.
                   </p>
@@ -496,8 +496,7 @@
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-ownership__divider" />
                   <p class="fmstr-cmp-privacy-data-ownership__cite">
-                    Section 4.4 du Data Processing Agreement (DPA) de Formester, en vigueur depuis janvier 2026. Traduit
-                    de l’anglais.
+                    Section 4.4 du Data Processing Agreement (DPA) de Formester. Traduit de l’anglais.
                   </p>
                   <div class="fmstr-cmp-privacy-data-ownership__links">
                     <a :href="lp('/dpa/')">Lire le DPA →</a>
@@ -850,13 +849,13 @@ const steps = [
   {
     id: 4,
     title: 'Définissez la notation ou les profils',
-    description_markdown: `Pour automatiser la notation, allez dans l’onglet **« Advanced »**. Utilisez la fonctionnalité **« Scored Quiz »** pour attribuer des points à chaque réponse de chaque question.\n\nSi vous voulez afficher des pages de remerciement différentes selon les réponses, utilisez la fonctionnalité **[« Outcome Quiz » (en anglais)](${lp('/blog/how-to-create-an-outcome-quiz/')})**.`,
+    description_markdown: `Pour automatiser la notation, allez dans l’onglet **« Avancé »**. Utilisez la fonctionnalité **« Quiz noté »** pour attribuer des points à chaque réponse de chaque question.\n\nSi vous voulez afficher des pages de remerciement différentes selon les réponses, utilisez la fonctionnalité **[« Quiz à résultats » (en anglais)](${lp('/blog/how-to-create-an-outcome-quiz/')})**.`,
     cardImage: strapiImage(`${S3}Component_964_71104b60cc.png`, 'Écran de notation de Formester', 682, 521),
   },
   {
     id: 5,
     title: 'Publiez et partagez',
-    description_markdown: `Une fois satisfait du design et du fonctionnement du test, cliquez sur **Publish.** Allez ensuite dans l’onglet **Share** pour régler les paramètres de partage.\n\nVous pouvez y **[limiter la date, l’heure et le nombre d’envois](${lp('/features/form-limiter/')})**. Pour partager le test, il suffit de copier le lien et de l’envoyer aux candidats via les réseaux sociaux.`,
+    description_markdown: `Une fois satisfait du design et du fonctionnement du test, cliquez sur **Publier.** Allez ensuite dans l’onglet **Partager** pour régler les paramètres de partage.\n\nVous pouvez y **[limiter la date, l’heure et le nombre d’envois](${lp('/features/form-limiter/')})**. Pour partager le test, il suffit de copier le lien et de l’envoyer aux candidats via les réseaux sociaux.`,
     cardImage: strapiImage(`${S3}Component_965_30b36ae0c5.png`, 'Écran de publication de Formester', 682, 521),
   },
   {
@@ -922,7 +921,7 @@ const extras = [
   {
     id: 2,
     title: 'Générateur de QR code',
-    description_markdown: `Pour créer un QR code unique pour ce test, utilisez le **[générateur de QR code intégré](${lp('/features/qr-code-generator/')})**, puis partagez-le. \n\nCette fonctionnalité se trouve dans les paramètres **« Share »**. Il suffit de télécharger le QR code généré et de le partager avec les candidats.`,
+    description_markdown: `Pour créer un QR code unique pour ce test, utilisez le **[générateur de QR code intégré](${lp('/features/qr-code-generator/')})**, puis partagez-le. \n\nCette fonctionnalité se trouve dans les paramètres **« Partager »**. Il suffit de télécharger le QR code généré et de le partager avec les candidats.`,
     cardImage: {
       imageAlt: 'Capture d’écran du générateur de QR code de Formester',
       imageUrl: `${S3}Component_925_3_badbf13f4c.png`,
@@ -1094,8 +1093,8 @@ const faqCategories = [
       },
       {
         header: 'Puis-je modifier les questions générées par l’IA ?',
-        body: 'Oui. Reformulez n’importe quel énoncé, changez un distracteur, modifiez une bonne réponse, ajustez les points ou régénérez une seule question sans toucher au reste. Rien n’est publié avant que vous cliquiez sur Publish.',
-        body_markdown: `Oui. Reformulez n’importe quel énoncé, changez un distracteur, modifiez une bonne réponse, ajustez les points ou régénérez une seule question sans toucher au reste. Rien n’est publié avant que vous cliquiez sur **Publish**.`,
+        body: 'Oui. Reformulez n’importe quel énoncé, changez un distracteur, modifiez une bonne réponse, ajustez les points ou régénérez une seule question sans toucher au reste. Rien n’est publié avant que vous cliquiez sur Publier.',
+        body_markdown: `Oui. Reformulez n’importe quel énoncé, changez un distracteur, modifiez une bonne réponse, ajustez les points ou régénérez une seule question sans toucher au reste. Rien n’est publié avant que vous cliquiez sur **Publier**.`,
       },
       {
         header: 'Quels types de questions sont pris en charge ?',
@@ -1121,8 +1120,8 @@ const faqCategories = [
       },
       {
         header: 'Puis-je fixer une limite de temps pour mon test ?',
-        body: 'Oui. Activez Timed Submissions dans Form Behavior, indiquez le temps en heures, minutes ou secondes et choisissez la page où le chronomètre démarre. Pour les examens, vous pouvez associer le chronomètre aux points négatifs. Ce guide montre les deux : comment créer un examen chronométré avec points négatifs (en anglais).',
-        body_markdown: `Oui. Activez **Timed Submissions** dans **Form Behavior**, indiquez le temps en heures, minutes ou secondes et choisissez la page où le chronomètre démarre. Pour les examens, vous pouvez associer le chronomètre aux points négatifs. Ce guide montre les deux : [comment créer un examen chronométré avec points négatifs (en anglais)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
+        body: 'Oui. Activez Envois chronométrés dans Comportement du formulaire, indiquez le temps en heures, minutes ou secondes et choisissez la page où le chronomètre démarre. Pour les examens, vous pouvez associer le chronomètre aux points négatifs. Ce guide montre les deux : comment créer un examen chronométré avec points négatifs (en anglais).',
+        body_markdown: `Oui. Activez **Envois chronométrés** dans **Comportement du formulaire**, indiquez le temps en heures, minutes ou secondes et choisissez la page où le chronomètre démarre. Pour les examens, vous pouvez associer le chronomètre aux points négatifs. Ce guide montre les deux : [comment créer un examen chronométré avec points négatifs (en anglais)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
         header: 'L’IA génère-t-elle aussi les bonnes réponses ?',

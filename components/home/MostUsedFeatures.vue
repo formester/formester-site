@@ -2,7 +2,7 @@
   <section class="container py-5">
     <div class="row justify-content-center align-items-center text-center mb-5">
       <SectionTitle :heading="heading" />
-       <p>Impress users. Capture more leads. Grow your brand.</p>
+      <p>{{ m.mostUsedFeatures.tagline }}</p>
     </div>
     <!-- Desktop -->
     <div class="feature__desktop d-none d-lg-flex row">
@@ -10,12 +10,7 @@
         <li
           v-for="(feature, index) in itemList"
           :key="feature.title"
-          :class="[
-            'feature__item',
-            'd-flex flex-column',
-            'p-4',
-            { active: activeIndex === index },
-          ]"
+          :class="['feature__item', 'd-flex flex-column', 'p-4', { active: activeIndex === index }]"
           @click="handleFeatureClick(index)"
         >
           <div class="d-flex align-items-start">
@@ -28,7 +23,7 @@
               <nuxt-img
                 v-if="featureIcon(feature).src"
                 :src="featureIcon(feature).src"
-                :alt="featureIcon(feature).alt || feature.title || 'Feature icon'"
+                :alt="featureIcon(feature).alt || feature.title || m.benefits.iconAlt"
                 :width="featureIcon(feature).width || 32"
                 :height="featureIcon(feature).height || 32"
                 loading="lazy"
@@ -36,12 +31,7 @@
               />
             </div>
             <div class="ms-3 mt-1">
-              <h3
-                :class="[
-                  'feature__title',
-                  { 'active-title': activeIndex === index },
-                ]"
-              >
+              <h3 :class="['feature__title', { 'active-title': activeIndex === index }]">
                 {{ feature.title }}
               </h3>
               <div v-if="activeIndex === index">
@@ -58,10 +48,7 @@
           </div>
 
           <!-- Individual progress bar for each tab -->
-          <div
-            v-if="activeIndex === index"
-            class="progress-container w-100 progress-wrapper"
-          >
+          <div v-if="activeIndex === index" class="progress-container w-100 progress-wrapper">
             <div class="progress">
               <div
                 class="progress-bar"
@@ -95,7 +82,7 @@
         <nuxt-img
           v-if="cardImg(feature).src"
           :src="cardImg(feature).src"
-          :alt="cardImg(feature).alt || feature.title || 'Feature image'"
+          :alt="cardImg(feature).alt || feature.title || m.featureShowcase.imageAlt"
           :width="cardImg(feature).width || 600"
           :height="cardImg(feature).height || 400"
           class="mb-4 img-fluid"
@@ -103,13 +90,11 @@
           sizes="10vw"
         />
         <div class="d-flex align-items-start mt-2">
-          <div
-            class="feature__icon-wrapper d-flex align-items-center justify-content-center"
-          >
+          <div class="feature__icon-wrapper d-flex align-items-center justify-content-center">
             <nuxt-img
               v-if="featureIcon(feature).src"
               :src="featureIcon(feature).src"
-              :alt="featureIcon(feature).alt || feature.title || 'Feature icon'"
+              :alt="featureIcon(feature).alt || feature.title || m.benefits.iconAlt"
               :width="featureIcon(feature).width || 32"
               :height="featureIcon(feature).height || 32"
               loading="lazy"
@@ -138,6 +123,9 @@ import { getStrapiImage } from '@/utils/strapiImage'
 
 export default {
   components: { MarkdownContent },
+  setup() {
+    return { m: useMessages() }
+  },
   props: {
     heading: {
       type: Array,
@@ -292,7 +280,8 @@ export default {
 }
 
 .feature__img {
-  box-shadow: 0px 20px 24px -4px rgba(16, 24, 40, 0.08),
+  box-shadow:
+    0px 20px 24px -4px rgba(16, 24, 40, 0.08),
     0px 8px 8px -4px rgba(16, 24, 40, 0.03);
   border-radius: 24px;
   transition: all 0.2s cubic-bezier(0.12, 0.26, 1, 0.6);
@@ -348,8 +337,7 @@ export default {
 
 .inactive-icon img,
 .inactive-icon svg {
-  filter: grayscale(1) brightness(1.3) contrast(1.2) sepia(0.18)
-    hue-rotate(175deg) saturate(1.2);
+  filter: grayscale(1) brightness(1.3) contrast(1.2) sepia(0.18) hue-rotate(175deg) saturate(1.2);
   transition: filter 0.3s ease;
 }
 

@@ -232,12 +232,6 @@
               <div class="fmstr-cmp-rfb-why__stat">
                 <div class="fmstr-cmp-rfb-why__stat-num">70%+</div>
                 <p class="fmstr-cmp-rfb-why__stat-label">of form submissions now happen on mobile</p>
-                <p class="fmstr-cmp-rfb-why__stat-src">
-                  Source:
-                  <a href="https://www.statista.com/topics/779/mobile-internet/"
-                    >Statista, mobile internet topic, 2025</a
-                  >
-                </p>
               </div>
               <div class="fmstr-cmp-rfb-why__pipe">
                 <p class="fmstr-cmp-rfb-why__pipe-h"><span>Your pipeline · by device</span><span>2025</span></p>
@@ -875,12 +869,6 @@
                 </tbody>
               </table>
             </div>
-            <p class="fmstr-cmp-rfb-cmp__src">
-              Sources: Formester verified product facts,
-              <a href="https://support.google.com/docs/answer/2839737">Google Forms help</a>,
-              <a href="https://www.jotform.com/help/">Jotform Form Builder docs</a>,
-              <a href="https://docs.gravityforms.com/">Gravity Forms documentation</a>.
-            </p>
           </div>
         </section>
       </div>

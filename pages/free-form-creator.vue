@@ -254,8 +254,8 @@
                 </p>
                 <p>
                   The Formester free plan ships <strong>the product, not a trailer</strong>. Same
-                  <a href="/ai-form-generator/#ai-form-builder">AI form generator</a>, same payment fields, same
-                  file uploads as the paid plans. Capped on volume, not on capability.
+                  <a href="/ai-form-generator/#ai-form-builder">AI form generator</a>, same payment fields, same file
+                  uploads as the paid plans. Capped on volume, not on capability.
                 </p>
               </div>
 
@@ -1053,9 +1053,10 @@
                 </div>
                 <h3 class="fmstr-cmp-ffc-why__card-title">Accept payments on day one</h3>
                 <p class="fmstr-cmp-ffc-why__card-body">
-                  Stripe and PayPal connect natively. Add a payment field, set a price, and you can sell event tickets,
-                  take donations, or collect deposits without a separate Stripe page. AES-256 encrypted at the payment
-                  layer. No transaction fee from Formester. You pay only Stripe or PayPal's standard processing rate.
+                  Stripe, PayPal, and Authorize.Net connect natively. Add a payment field, set a price, and you can sell
+                  event tickets, take donations, or collect deposits without a separate Stripe page. AES-256 encrypted
+                  at the payment layer. No transaction fee from Formester. You pay only Stripe or PayPal's standard
+                  processing rate.
                 </p>
               </div>
               <div class="fmstr-cmp-ffc-why__card">
@@ -1193,7 +1194,7 @@
                     <td>10MB storage</td>
                   </tr>
                   <tr>
-                    <td>Payment collection (Stripe, PayPal)</td>
+                    <td>Payment collection (Stripe, PayPal, Authorize.Net)</td>
                     <td class="fmstr-cmp-ffc-cmp__col-us">Yes, native</td>
                     <td>No native field</td>
                     <td>Yes, on free</td>
@@ -1244,11 +1245,6 @@
                 </tbody>
               </table>
             </div>
-            <p class="fmstr-cmp-ffc-cmp__src">
-              Source for competitor caps: <a href="https://www.jotform.com/pricing/">Jotform free plan page</a>,
-              <a href="https://forms.app/en/pricing">forms.app pricing</a>,
-              <a href="https://support.google.com/docs/answer/2839588">Google Forms limits</a>.
-            </p>
           </div>
         </section>
       </div>
@@ -1727,9 +1723,9 @@
                   ></span>
                 </summary>
                 <div class="fmstr-cmp-ffc-faq__answer">
-                  Yes. Stripe and PayPal connect natively, and the payment field works on every plan including free.
-                  Formester does not charge a transaction fee. You pay only the standard Stripe or PayPal processing
-                  rate.
+                  Yes. Stripe, PayPal, and Authorize.Net connect natively, and the payment field works on every plan
+                  including free. Formester does not charge a transaction fee. You pay only the standard Stripe or
+                  PayPal processing rate.
                 </div>
               </details>
               <details class="fmstr-cmp-ffc-faq__item">
@@ -2173,7 +2169,7 @@ useJsonld([
             name: 'Can I accept payments on the free plan?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Stripe and PayPal connect natively, and the payment field works on every plan including free. Formester does not charge a transaction fee. You pay only the standard Stripe or PayPal processing rate.',
+              text: 'Yes. Stripe, PayPal, and Authorize.Net connect natively, and the payment field works on every plan including free. Formester does not charge a transaction fee. You pay only the standard Stripe or PayPal processing rate.',
               '@type': 'Answer',
             },
           },
