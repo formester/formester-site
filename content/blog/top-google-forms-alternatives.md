@@ -130,7 +130,7 @@ publishedAt: "2023-11-07T02:23:02.066Z"
 <div class="rank" id="tally">
 <h3>2. Tally</h3>
 <p class="note">Best for: individuals and small teams who want a free form builder with unlimited responses.</p>
-<p><a href="https://tally.so/">Tally</a> works like a document: you type questions onto a blank page instead of dragging fields around. Its free plan is one of the most generous on this list, with unlimited forms and submissions under a fair-use policy, plus conditional logic, calculations, payments, signatures and file uploads. Tally is based in Belgium and stores form data in Europe. Our <a href="/tally-forms-alternative/">Tally alternative page</a> compares it with Formester, and there's a longer list of <a href="/blog/best-tally-forms-alternatives/">Tally alternatives</a> if it isn't the right fit.</p>
+<p><a href="https://tally.so/" rel="nofollow">Tally</a> works like a document: you type questions onto a blank page instead of dragging fields around. Its free plan is one of the most generous on this list, with unlimited forms and submissions under a fair-use policy, plus conditional logic, calculations, payments, signatures and file uploads. Tally is based in Belgium and stores form data in Europe. Our <a href="/tally-forms-alternative/">Tally alternative page</a> compares it with Formester, and there's a longer list of <a href="/blog/best-tally-forms-alternatives/">Tally alternatives</a> if it isn't the right fit.</p>
 <h4>Where it beats Google Forms</h4>
 <ul>
 <li>Question-level logic and calculations on the free plan.</li>
@@ -151,7 +151,7 @@ publishedAt: "2023-11-07T02:23:02.066Z"
 <div class="rank" id="fillout">
 <h3>3. Fillout</h3>
 <p class="note">Best for: teams whose data lives in Airtable, Notion, Salesforce or HubSpot.</p>
-<p><a href="https://www.fillout.com/">Fillout</a> connects forms straight to the database you already use. Its native Airtable, Notion and Salesforce integrations create and update records, and a form can pull data in before it loads. The free plan includes payments, conditional logic, scheduling, PDF generation and workflows, but it stops at 1,000 responses a month. Our <a href="/fillout-alternative/">Fillout alternative page</a> puts it side by side with Formester.</p>
+<p><a href="https://www.fillout.com/" rel="nofollow">Fillout</a> connects forms straight to the database you already use. Its native Airtable, Notion and Salesforce integrations create and update records, and a form can pull data in before it loads. The free plan includes payments, conditional logic, scheduling, PDF generation and workflows, but it stops at 1,000 responses a month. Our <a href="/fillout-alternative/">Fillout alternative page</a> puts it side by side with Formester.</p>
 <h4>Where it beats Google Forms</h4>
 <ul>
 <li>Reads from and writes to Airtable, Notion and Salesforce without Zapier.</li>
@@ -173,7 +173,7 @@ publishedAt: "2023-11-07T02:23:02.066Z"
 <div class="rank" id="jotform">
 <h3>4. Jotform</h3>
 <p class="note">Best for: teams that want a ready-made template for almost any form.</p>
-<p><a href="https://www.jotform.com/">Jotform</a> has more than 20,000 templates, plus widgets, payment integrations and a mobile app. It also offers HIPAA-enabled features from the Gold plan, which matters for healthcare forms. Read our <a href="/blog/google-forms-vs-jotform-the-comparison-everyone-asked-for/">Google Forms vs Jotform comparison</a> or see <a href="/jotform-alternative/">how Formester compares with Jotform</a>.</p>
+<p><a href="https://www.jotform.com/" rel="nofollow">Jotform</a> has more than 20,000 templates, plus widgets, payment integrations and a mobile app. It also offers HIPAA-enabled features from the Gold plan, which matters for healthcare forms. Read our <a href="/blog/google-forms-vs-jotform-the-comparison-everyone-asked-for/">Google Forms vs Jotform comparison</a> or see <a href="/jotform-alternative/">how Formester compares with Jotform</a>.</p>
 <h4>Where it beats Google Forms</h4>
 <ul>
 <li>Templates for almost every industry and form type.</li>
@@ -195,7 +195,7 @@ publishedAt: "2023-11-07T02:23:02.066Z"
 <div class="rank" id="microsoft-forms">
 <h3>5. Microsoft Forms</h3>
 <p class="note">Best for: schools and companies that already run on Microsoft 365.</p>
-<p><a href="https://forms.cloud.microsoft/">Microsoft Forms</a> is the closest thing to an office version of Google Forms. It comes with Microsoft 365 business plans, and you can open responses in Excel. It handles surveys, quizzes and branching, and it fits next to Teams, SharePoint and Power Automate. Like Google Forms, it keeps things simple. See our <a href="/google-forms-vs-microsoft-forms/">Google Forms vs Microsoft Forms comparison</a> and the <a href="/blog/best-microsoft-forms-alternative/">best Microsoft Forms alternatives</a>.</p>
+<p><a href="https://forms.cloud.microsoft/" rel="nofollow">Microsoft Forms</a> is the closest thing to an office version of Google Forms. It comes with Microsoft 365 business plans, and you can open responses in Excel. It handles surveys, quizzes and branching, and it fits next to Teams, SharePoint and Power Automate. Like Google Forms, it keeps things simple. See our <a href="/google-forms-vs-microsoft-forms/">Google Forms vs Microsoft Forms comparison</a> and the <a href="/blog/best-microsoft-forms-alternative/">best Microsoft Forms alternatives</a>.</p>
 <h4>Where it beats Google Forms</h4>
 <ul>
 <li>Built into Microsoft 365, so staff sign in with the work account they already have.</li>
@@ -214,7 +214,7 @@ publishedAt: "2023-11-07T02:23:02.066Z"
 <div class="rank" id="typeform">
 <h3>6. Typeform</h3>
 <p class="note">Best for: marketing surveys and lead forms where the look matters most.</p>
-<p><a href="https://www.typeform.com/">Typeform</a> shows one question at a time, full screen, so a form feels more like a conversation. Branching, scoring and calculations are included even on the free plan. The catch is volume: Free allows 10 responses a month, and the self-serve paid plans have monthly response limits too. Payment and file upload questions need a paid plan. Compare it on our <a href="/typeform-alternative/">Typeform alternative page</a> or in <a href="/typeform-vs-google-forms/">Typeform vs Google Forms</a>, and see these <a href="/blog/best-typeform-alternatives/">Typeform alternatives</a> if the response limits are a problem.</p>
+<p><a href="https://www.typeform.com/" rel="nofollow">Typeform</a> shows one question at a time, full screen, so a form feels more like a conversation. Branching, scoring and calculations are included even on the free plan. The catch is volume: Free allows 10 responses a month, and the self-serve paid plans have monthly response limits too. Payment and file upload questions need a paid plan. Compare it on our <a href="/typeform-alternative/">Typeform alternative page</a> or in <a href="/typeform-vs-google-forms/">Typeform vs Google Forms</a>, and see these <a href="/blog/best-typeform-alternatives/">Typeform alternatives</a> if the response limits are a problem.</p>
 <h4>Where it beats Google Forms</h4>
 <ul>
 <li>A polished one-question-per-screen layout.</li>
@@ -236,7 +236,7 @@ publishedAt: "2023-11-07T02:23:02.066Z"
 <div class="rank" id="youform">
 <h3>7. Youform</h3>
 <p class="note">Best for: people who like Typeform's style but want unlimited free responses.</p>
-<p><a href="https://youform.com/">Youform</a> builds one-question-at-a-time forms similar to Typeform, and its free plan has unlimited forms and responses under a fair-use policy. Logic, calculations, signatures, file uploads up to 10 MB each, and Google Sheets, Slack, Zapier and webhook integrations are all free.</p>
+<p><a href="https://youform.com/" rel="nofollow">Youform</a> builds one-question-at-a-time forms similar to Typeform, and its free plan has unlimited forms and responses under a fair-use policy. Logic, calculations, signatures, file uploads up to 10 MB each, and Google Sheets, Slack, Zapier and webhook integrations are all free.</p>
 <h4>Where it beats Google Forms</h4>
 <ul>
 <li>A modern one-question layout without a Google look.</li>
@@ -257,7 +257,7 @@ publishedAt: "2023-11-07T02:23:02.066Z"
 <div class="rank" id="forms-app">
 <h3>8. forms.app</h3>
 <p class="note">Best for: taking payments on a free plan and adding your whole team at no extra cost.</p>
-<p><a href="https://forms.app/">forms.app</a>'s free plan includes unlimited responses and team members, conditional logic, e-signatures, workflows and payments through Stripe, PayPal, Authorize.net, Square and other gateways, with no extra fees from forms.app. The limits are 5 forms, 10 MB of file storage and no email notifications.</p>
+<p><a href="https://forms.app/" rel="nofollow">forms.app</a>'s free plan includes unlimited responses and team members, conditional logic, e-signatures, workflows and payments through Stripe, PayPal, Authorize.net, Square and other gateways, with no extra fees from forms.app. The limits are 5 forms, 10 MB of file storage and no email notifications.</p>
 <h4>Where it beats Google Forms</h4>
 <ul>
 <li>Payments and conditional logic on the free plan.</li>
@@ -278,7 +278,7 @@ publishedAt: "2023-11-07T02:23:02.066Z"
 <div class="rank" id="surveymonkey">
 <h3>9. SurveyMonkey</h3>
 <p class="note">Best for: research surveys that need deep analysis.</p>
-<p><a href="https://www.surveymonkey.com/">SurveyMonkey</a> is built for surveys more than forms. Paid plans add statistical significance, AI analysis and multi-survey analysis, and the Premier plan adds crosstabs, so you can dig into results instead of just counting them. The free Basic plan allows 10 questions per survey and lets you view a limited number of responses. Skip logic starts on Standard and payments on Advantage. Our <a href="/surveymonkey-alternative/">SurveyMonkey alternative page</a> covers where Formester fits instead.</p>
+<p><a href="https://www.surveymonkey.com/" rel="nofollow">SurveyMonkey</a> is built for surveys more than forms. Paid plans add statistical significance, AI analysis and multi-survey analysis, and the Premier plan adds crosstabs, so you can dig into results instead of just counting them. The free Basic plan allows 10 questions per survey and lets you view a limited number of responses. Skip logic starts on Standard and payments on Advantage. Our <a href="/surveymonkey-alternative/">SurveyMonkey alternative page</a> covers where Formester fits instead.</p>
 <h4>Where it beats Google Forms</h4>
 <ul>
 <li>Analysis tools built for research, such as statistical significance and crosstabs.</li>
@@ -300,7 +300,7 @@ publishedAt: "2023-11-07T02:23:02.066Z"
 <div class="rank" id="paperform">
 <h3>10. Paperform</h3>
 <p class="note">Best for: order forms and forms that double as a landing page.</p>
-<p><a href="https://paperform.com/">Paperform</a> lets you mix text, images and questions on one page, so a form can work as a small landing page. Payments are available on every plan with no Paperform transaction fee, and seats are unlimited. Paperform also bundles e-signatures (Papersign) and workflow automation (Stepper). The free plan allows 30 submissions a month and shows a Paperform badge. Our <a href="/paperform-alternative/">Paperform alternative page</a> compares it with Formester.</p>
+<p><a href="https://paperform.com/" rel="nofollow">Paperform</a> lets you mix text, images and questions on one page, so a form can work as a small landing page. Payments are available on every plan with no Paperform transaction fee, and seats are unlimited. Paperform also bundles e-signatures (Papersign) and workflow automation (Stepper). The free plan allows 30 submissions a month and shows a Paperform badge. Our <a href="/paperform-alternative/">Paperform alternative page</a> compares it with Formester.</p>
 <h4>Where it beats Google Forms</h4>
 <ul>
 <li>Payments on every plan with no Paperform fee, for selling through a form.</li>
