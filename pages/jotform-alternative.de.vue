@@ -90,7 +90,7 @@
             </a>
 
             <a
-              href="https://www.capterra.com/p/formester/reviews/"
+              href="https://www.capterra.com/p/166904/Formester/"
               class="fmstr-cmp-jot-trust__seal"
               aria-label="Formester bei Capterra: 4,7 Sterne"
             >
