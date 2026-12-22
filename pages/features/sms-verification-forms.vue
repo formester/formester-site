@@ -437,9 +437,9 @@ const c5_itemList = [
   {
     id: 2313,
     title: 'Create your SMS message',
-    description: 'Write the SMS text users will receive with the OTP.\nSet how long the OTP stays valid.\n',
+    description: 'Write the SMS text users will receive with the OTP.\nEach code works for 10 minutes.\n',
     description_markdown:
-      '\n- Write the SMS text users will receive with the OTP.\n\n- Set how long the OTP stays valid.\n',
+      '\n- Write the SMS text users will receive with the OTP.\n\n- Each code works for 10 minutes.\n',
     icon: null,
     cardImage: {
       id: 3738,
