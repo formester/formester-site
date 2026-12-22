@@ -22,13 +22,13 @@
             <td v-for="side in SIDES" :key="side" :class="`jot-table__${side}`" :data-label="columns[side].name">
               <div class="jot-table__cell">
                 <IconCheckCircleSolid
-                  v-if="row.better === side"
+                  v-if="side === 'ours' && row.oursIsBetter"
                   :size="18"
                   check-color="#fff"
                   class="jot-table__check"
                 />
                 <span>
-                  <span v-if="row.better === side" class="visually-hidden">{{ betterLabel }}</span>
+                  <span v-if="side === 'ours' && row.oursIsBetter" class="visually-hidden">{{ betterLabel }}</span>
                   <JotformAlternativeRichText :content="row[side]" />
                 </span>
               </div>
@@ -53,8 +53,8 @@ defineProps({
   intro: { type: String, default: null },
   // { feature, ours: { name, logo }, theirs: { name, logo } }
   columns: { type: Object, required: true },
-  // { title, rows: { label, ours, theirs, better? }[] }
-  // ours and theirs are RichText content; better is 'ours' or 'theirs' when one side offers more
+  // { title, rows: { label, ours, theirs, oursIsBetter? }[] }
+  // ours and theirs are RichText content; oursIsBetter adds a check mark to our cell
   groups: { type: Array, required: true },
   // Read out by screen readers in place of the check mark
   betterLabel: { type: String, required: true },

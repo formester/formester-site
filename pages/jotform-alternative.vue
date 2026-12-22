@@ -82,8 +82,7 @@ const trustBar = {
 
 const comparison = {
   heading: 'Formester vs Jotform: pricing and features',
-  intro:
-    'Prices are in US dollars per month, billed yearly. A check mark shows which one gives you more for that row. Rows without one are about even, or depend on what you need.',
+  intro: 'Prices are in US dollars per month, billed yearly. A check mark shows where Formester gives you more.',
   betterLabel: 'Better here:',
   columns: {
     feature: 'What you get',
@@ -98,19 +97,19 @@ const comparison = {
           label: 'Monthly price',
           ours: 'Free $0, Personal $12, Business $45',
           theirs: 'Free $0, Bronze $34, Silver $39, Gold $99',
-          better: 'ours',
+          oursIsBetter: true,
         },
         {
           label: 'Forms',
           ours: 'Unlimited on every plan',
           theirs: '5 on Free, 25 on Bronze, 50 on Silver, 100 on Gold',
-          better: 'ours',
+          oursIsBetter: true,
         },
         {
           label: 'Responses per month',
           ours: 'Unlimited on every plan',
           theirs: '100 on Free, 1,000 on Bronze, 2,500 on Silver, 10,000 on Gold',
-          better: 'ours',
+          oursIsBetter: true,
         },
         {
           label: 'File storage',
@@ -121,13 +120,13 @@ const comparison = {
           label: 'Team members',
           ours: '25 on Business',
           theirs: '1 user on every plan below Enterprise',
-          better: 'ours',
+          oursIsBetter: true,
         },
         {
           label: 'Remove branding',
           ours: 'From Personal, $12',
           theirs: 'From Bronze, $34',
-          better: 'ours',
+          oursIsBetter: true,
         },
       ],
     },
@@ -141,13 +140,12 @@ const comparison = {
             { text: 'Stripe, PayPal and Authorize.Net', href: lp('/features/online-payments/') },
           ],
           theirs: '10 on Free, 100 on Bronze, 250 on Silver, 1,000 on Gold',
-          better: 'ours',
+          oursIsBetter: true,
         },
         {
           label: 'Payment gateways',
           ours: '3',
           theirs: '30 or more',
-          better: 'theirs',
         },
         {
           label: 'Payment fees',
@@ -166,7 +164,6 @@ const comparison = {
             ' from Personal. None on Free',
           ],
           theirs: 'Every plan, including Free',
-          better: 'theirs',
         },
         {
           label: 'Signatures',
@@ -175,7 +172,6 @@ const comparison = {
             ' on every plan, including Free',
           ],
           theirs: 'Signature field, plus Jotform Sign with 10 signed documents a month on Free',
-          better: 'theirs',
         },
         {
           label: 'Offline forms',
@@ -202,7 +198,7 @@ const comparison = {
             ' on Business, $45',
           ],
           theirs: 'Enterprise only, priced by quote',
-          better: 'ours',
+          oursIsBetter: true,
         },
       ],
     },
@@ -218,7 +214,6 @@ const comparison = {
             { text: 'See all integrations', href: lp('/integrations/') },
           ],
           theirs: '200+ integrations',
-          better: 'theirs',
         },
         {
           label: 'Google Analytics (GA4) and Tag Manager',
@@ -237,13 +232,11 @@ const comparison = {
             ' on every plan, for Claude, ChatGPT and others. REST API on Business',
           ],
           theirs: 'MCP server and API on every plan',
-          better: 'theirs',
         },
         {
           label: 'HIPAA',
           ours: 'Enterprise, with a signed BAA',
           theirs: 'Gold and Enterprise',
-          better: 'theirs',
         },
       ],
     },
