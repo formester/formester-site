@@ -15,7 +15,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/google_fo
 metaImage: []
 jsonld: []
 createdAt: "2024-04-07T10:04:37.827Z"
-updatedAt: "2026-01-28T11:39:47.560Z"
+updatedAt: "2026-12-22T00:00:00.000Z"
 publishedAt: "2023-07-05T19:07:52.420Z"
 ---
 

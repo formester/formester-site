@@ -668,7 +668,7 @@ useJsonld({
       headline: heroTitle.map((segment) => segment.text).join(' '),
       description: DESCRIPTION,
       inLanguage: 'de',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-22',
       isPartOf: { '@id': 'https://formester.com/#website' },
       breadcrumb: { '@id': `${PAGE_URL}#breadcrumb` },
     },

@@ -3349,7 +3349,7 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-07-28T14:31:08.836Z',
+      content: '2026-12-22T00:00:00.000Z',
     },
     {
       hid: 'description',
@@ -3471,7 +3471,7 @@ useJsonld([
         inLanguage: 'en-US',
         description:
           'Tally vs Typeform in 2026: pricing, features, free-plan limits, editor UX, and where Formester fits with unlimited responses and AI form generation.',
-        dateModified: '2026-07-26',
+        dateModified: '2026-12-22',
         datePublished: '2026-07-26',
         primaryImageOfPage: {
           '@id': 'https://formester.com/formester-og.png',
@@ -3519,7 +3519,7 @@ useJsonld([
         inLanguage: 'en-US',
         description:
           'Tally vs Typeform in 2026: pricing, features, free-plan limits, editor UX, and where Formester fits with unlimited responses and AI form generation.',
-        dateModified: '2026-07-26',
+        dateModified: '2026-12-22',
         datePublished: '2026-07-26',
         articleSection: 'Alternatives',
         mainEntityOfPage: {

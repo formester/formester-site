@@ -1999,7 +1999,7 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-07-19T03:05:59.571Z',
+      content: '2026-12-22T00:00:00.000Z',
     },
     {
       hid: 'description',
@@ -2119,7 +2119,7 @@ useJsonld([
         breadcrumb: {
           '@id': 'https://formester.com/zoho-forms-alternative/#breadcrumb',
         },
-        dateModified: '2026-05-09',
+        dateModified: '2026-12-22',
         datePublished: '2024-06-07',
       },
       {

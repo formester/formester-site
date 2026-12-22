@@ -3417,7 +3417,7 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-07-17T02:41:56.875Z',
+      content: '2026-12-22T00:00:00.000Z',
     },
     {
       hid: 'description',
@@ -3547,7 +3547,7 @@ useJsonld([
         inLanguage: 'en-US',
         description:
           'Honest 2026 comparison of Typeform vs Google Forms by pricing, features, completion rate, and when each wins. Plus a third option worth knowing about.',
-        dateModified: '2026-07-15',
+        dateModified: '2026-12-22',
         datePublished: '2026-07-15',
       },
       {

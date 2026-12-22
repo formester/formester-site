@@ -1891,7 +1891,7 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-08-17T05:47:32.368Z',
+      content: '2026-12-22T00:00:00.000Z',
     },
     {
       hid: 'description',
@@ -2012,7 +2012,7 @@ useJsonld([
         inLanguage: 'en-US',
         description:
           'Typeform looks cheaper until you count responses. Jotform Bronze gives 1,000 at $34; Typeform needs Plus at $56. Full comparison with verified pricing.',
-        dateModified: '2026-08-13',
+        dateModified: '2026-12-22',
       },
       {
         '@id': 'https://formester.com/jotform-vs-typeform/#breadcrumb',
@@ -2056,7 +2056,7 @@ useJsonld([
         },
         description:
           'Typeform looks cheaper until you count responses. Jotform Bronze gives 1,000 at $34; Typeform needs Plus at $56. Full comparison with verified pricing.',
-        dateModified: '2026-08-13',
+        dateModified: '2026-12-22',
         articleSection: 'Alternatives',
         mainEntityOfPage: {
           '@id': 'https://formester.com/jotform-vs-typeform/#webpage',

@@ -15,7 +15,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/jotform_v
 metaImage: []
 jsonld: []
 createdAt: "2024-04-07T10:04:46.526Z"
-updatedAt: "2024-08-23T09:22:47.170Z"
+updatedAt: "2026-12-22T00:00:00.000Z"
 publishedAt: "2023-07-19T18:06:39.673Z"
 ---
 

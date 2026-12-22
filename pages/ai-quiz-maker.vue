@@ -1374,7 +1374,7 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-12-18T03:00:00.000Z',
+      content: '2026-12-22T00:00:00.000Z',
     },
     {
       hid: 'description',
@@ -1518,7 +1518,7 @@ useJsonld([
         breadcrumb: {
           '@id': 'https://formester.com/ai-quiz-maker/#breadcrumb',
         },
-        dateModified: '2026-12-18',
+        dateModified: '2026-12-22',
         datePublished: '2024-06-07',
         primaryImageOfPage: {
           '@id': 'https://formester.com/#organization',
