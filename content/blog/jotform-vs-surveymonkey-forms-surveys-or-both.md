@@ -455,6 +455,8 @@ Although both platforms offer powerful features, they come with certain limitati
 
 That said, to end your quest for the best of both worlds, Formester is here!
 
+If Jotform's plan limits are what hold you back, look at [Formester as a Jotform alternative](/jotform-alternative/).
+
 Formester empowers you to:
 
 1. Design [highly customized and personalized web forms, aligning with your branding](/features/branding-kit/) and catering to diverse business needs.

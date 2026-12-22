@@ -490,6 +490,7 @@ min-width: 145px;
 <div>
 <p class="fmstr-cmp-bfs-body__block-title">How it handles the use case</p>
 <p class="fmstr-cmp-bfs-body__p">Native iOS + Android apps with offline mode. Kiosk mode auto-resets between submissions.</p>
+<p class="fmstr-cmp-bfs-body__p">For crews that do not need a native app, Formester is a <a href="/jotform-alternative/">Jotform alternative for field teams</a>: open a form once with a connection and it keeps collecting with no signal.</p>
 </div>
 <div>
 <p class="fmstr-cmp-bfs-body__block-title">Key features</p>

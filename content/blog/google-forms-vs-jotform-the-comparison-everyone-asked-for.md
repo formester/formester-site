@@ -517,4 +517,6 @@ It empowers you to create forms that not only look professional but also functio
 
 Whether you need [conditional logic](/features/conditional-logic/), [advanced reporting](/features/form-analytics/), [payment integration](/features/online-payments/), or [custom branding](/features/branding-kit/), Formester delivers it all while ensuring it fits within your [economic budget](/pricing/).
 
+If you already use Jotform and want to move, see how Formester works as [a free Jotform alternative](/jotform-alternative/).
+
 [Sign-up on Formester for free](https://app.formester.com/users/sign_up) and strike the balance today!

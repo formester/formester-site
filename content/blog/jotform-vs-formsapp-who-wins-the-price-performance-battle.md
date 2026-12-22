@@ -473,6 +473,8 @@ Formester is a newer form builder that addresses some of the limitations of Jotf
 
 If you are looking for a powerful, versatile, and easy-to-use form builder, Formester is a good option to consider.
 
+If Jotform is the one you want to replace, and Forms.app does not cover what you need, see how Formester compares as [another Jotform alternative](/jotform-alternative/).
+
 Here are some of the benefits of using Formester:
 
 ![]()

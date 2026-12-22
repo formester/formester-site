@@ -576,6 +576,7 @@ Not a native mobile app (browser-cached). HIPAA compliance only on Enterprise.
 <div>
 <p class="fmstr-cmp-bof-body__block-title">How offline works</p>
 <p class="fmstr-cmp-bof-body__p">Jotform Mobile Forms (iOS + Android) caches forms locally. Field staff fill forms with no signal; submissions queue and upload on reconnect. The mobile app is a separate product layered on top of regular Jotform.</p>
+<p class="fmstr-cmp-bof-body__p">Formester forms work offline once they have been opened with a connection, which makes it a <a href="/jotform-alternative/">Jotform alternative that works offline</a> without a separate mobile product.</p>
 </div>
 <div>
 <p class="fmstr-cmp-bof-body__block-title">Key features</p>

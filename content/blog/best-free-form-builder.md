@@ -307,6 +307,7 @@ publishedAt: "2026-08-20T05:15:11.734Z"
 <p><strong>Best for:</strong> free users who want to start from a ready-made template.</p>
 
 <p><strong>The catch:</strong> five forms and 100 submissions a month is a demo allowance, and the first real tier is $39 a month.</p>
+<p>To see both free tiers side by side, <a href="/jotform-alternative/">compare the Formester and Jotform free plans</a>.</p>
 
 <p><strong>G2 rating:</strong> 4.7/5, from 5,426 reviews, the largest base of any tool here.</p>
 

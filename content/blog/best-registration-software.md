@@ -145,6 +145,7 @@ publishedAt: "2026-08-20T05:15:31.132Z"
 <p><strong>Best for:</strong> patient registration on a self-serve HIPAA plan.</p>
 
 <p><strong>The catch:</strong> HIPAA sits on the $129 Gold plan, so a small clinic pays top-tier pricing for a compliance feature rather than for volume.</p>
+<p>If response limits are the problem, Formester is a <a href="/jotform-alternative/">Jotform alternative for registration payments</a>, with unlimited responses and payments on the free plan.</p>
 
 <p><strong>G2 rating:</strong> 4.7/5, from 5,426 reviews, the largest base of any tool here.</p>
 
