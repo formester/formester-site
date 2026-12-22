@@ -271,8 +271,7 @@
                     <a :href="lp('/blog/how-to-pre-fill-forms-for-certificates-and-feedback/')"
                       >un certificado (en inglés)</a
                     >
-                    a quien apruebe y al siguiente módulo a quien lo haga perfecto. El plan Personal incluye toda la
-                    lógica condicional.
+                    a quien apruebe y al siguiente módulo a quien lo haga perfecto.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -395,9 +394,9 @@
                   Los resultados de tus exámenes, listos para la IA que ya usas
                 </h2>
                 <p class="fmstr-cmp-tc-api-mcp__intro">
-                  Puedes obtener los resultados con nuestro servidor MCP, o con la API REST en el plan Business, así que
-                  las notas no se quedan en un CSV. Lleva los resultados a tu LMS. Envía los datos de cada pregunta a un
-                  copiloto para la enseñanza.
+                  Puedes obtener los resultados con nuestro servidor MCP o la API REST, así que las notas no se quedan
+                  en un CSV. Lleva los resultados a tu LMS. Envía los datos de cada pregunta a un copiloto para la
+                  enseñanza.
                 </p>
               </header>
 
@@ -435,7 +434,6 @@
                   <div class="fmstr-cmp-tc-api-mcp__chips">
                     <span class="fmstr-cmp-tc-api-mcp__chip">Token de autoservicio</span>
                     <span class="fmstr-cmp-tc-api-mcp__chip">Webhooks</span>
-                    <span class="fmstr-cmp-tc-api-mcp__chip">Plan Business o superior</span>
                   </div>
                   <p class="fmstr-cmp-tc-api-mcp__body">
                     Envía las notas a tu LMS, lleva el rendimiento por pregunta a tu libro de calificaciones o crea tu
@@ -760,7 +758,7 @@ const inputRows = [
     icon: IconUploadTray,
     name: 'Qué puedes subir',
     meta: 'Material de partida',
-    desc: 'PDF, imágenes (PNG, JPG, GIF o WebP), un prompt o apuntes y preguntas que pegues. Hasta 10 archivos a la vez. Cada archivo puede pesar 10 MB en el plan Free y 25 MB en Personal y Business.',
+    desc: 'PDF, imágenes (PNG, JPG, GIF o WebP), un prompt o apuntes y preguntas que pegues. Hasta 10 archivos a la vez. Cada archivo puede pesar hasta 10 MB.',
     pills: ['PDF', 'Imágenes', 'Prompt', 'Texto pegado'],
   },
   {
@@ -1067,8 +1065,8 @@ const faqCategories = [
       },
       {
         header: '¿Hay un creador de exámenes online gratis para docentes?',
-        body: 'Sí. Empezar con Formester es gratis. Los docentes pueden generar un examen a partir de apuntes o un PDF, dividirlo en secciones y compartirlo como un enlace. Las preguntas objetivas se califican automáticamente, y la calificación con IA sugiere puntuaciones para las respuestas escritas. El temporizador está en los planes Personal y Business.',
-        body_markdown: `Sí. Empezar con Formester es gratis. Los docentes pueden generar un examen a partir de apuntes o un PDF, dividirlo en secciones y compartirlo como un enlace. Las preguntas objetivas se califican automáticamente, y la [calificación con IA](${lp('/ai-grading-software/')}) sugiere puntuaciones para las respuestas escritas. El temporizador está en los planes Personal y Business.`,
+        body: 'Sí. Empezar con Formester es gratis. Los docentes pueden generar un examen a partir de apuntes o un PDF, dividirlo en secciones y compartirlo como un enlace. Las preguntas objetivas se califican automáticamente, y la calificación con IA sugiere puntuaciones para las respuestas escritas. ',
+        body_markdown: `Sí. Empezar con Formester es gratis. Los docentes pueden generar un examen a partir de apuntes o un PDF, dividirlo en secciones y compartirlo como un enlace. Las preguntas objetivas se califican automáticamente, y la [calificación con IA](${lp('/ai-grading-software/')}) sugiere puntuaciones para las respuestas escritas. `,
       },
       {
         header: '¿Cuál es la diferencia entre un examen y un quiz?',
@@ -1089,15 +1087,16 @@ const faqCategories = [
       },
       {
         header: '¿Qué formatos de archivo puedo subir?',
-        body: 'Puedes subir PDF e imágenes (PNG, JPG, GIF o WebP), hasta 10 archivos a la vez. Cada archivo puede pesar 10 MB en el plan Free y 25 MB en Personal y Business. También puedes escribir un prompt o pegar tus apuntes o una lista de preguntas.',
+        body: 'Puedes subir PDF e imágenes (PNG, JPG, GIF o WebP), hasta 10 archivos a la vez. Cada archivo puede pesar hasta 10 MB. También puedes escribir un prompt o pegar tus apuntes o una lista de preguntas.',
       },
       {
         header: '¿El generador de exámenes con IA es gratis?',
-        body: 'Sí. Te registras sin tarjeta de crédito y puedes generar y publicar exámenes en el plan Free. Incluye 2 generaciones con IA al día, exámenes y respuestas ilimitados y calificación automática. El plan Personal agrega temporizador y lógica condicional, y quita la marca de Formester.',
+        body: 'Sí. Te registras sin tarjeta de crédito y puedes generar y publicar exámenes gratis. Consulta qué agregan los planes de pago en la página de precios.',
+        body_markdown: `Sí. Te registras sin tarjeta de crédito y puedes generar y publicar exámenes gratis. Consulta qué agregan los planes de pago en la [página de precios](${lp('/pricing/')}).`,
       },
       {
         header: '¿Cuántas preguntas puedo generar con un solo archivo?',
-        body: 'No hay límite de preguntas por examen. Indica en el prompt cuántas quieres y agrega más en el editor. El plan Free incluye 2 generaciones con IA al día.',
+        body: 'No hay límite de preguntas por examen. Indica en el prompt cuántas quieres y agrega más en el editor. ',
       },
       {
         header: '¿Puedo editar las preguntas que genera la IA?',
@@ -1127,8 +1126,8 @@ const faqCategories = [
       },
       {
         header: '¿Puedo poner un límite de tiempo a mi examen?',
-        body: 'Sí, en los planes Personal y Business. Activa “Envíos con tiempo límite” en “Comportamiento del formulario”, define el tiempo en horas, minutos o segundos y elige la página en la que empieza a correr el reloj. En los exámenes puedes combinar el temporizador con puntos negativos. Esta guía muestra las dos cosas: cómo crear un examen con tiempo y puntos negativos (en inglés).',
-        body_markdown: `Sí, en los planes Personal y Business. Activa **Envíos con tiempo límite** en **Comportamiento del formulario**, define el tiempo en horas, minutos o segundos y elige la página en la que empieza a correr el reloj. En los exámenes puedes combinar el temporizador con puntos negativos. Esta guía muestra las dos cosas: [cómo crear un examen con tiempo y puntos negativos (en inglés)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
+        body: 'Sí. Activa “Envíos con tiempo límite” en “Comportamiento del formulario”, define el tiempo en horas, minutos o segundos y elige la página en la que empieza a correr el reloj. En los exámenes puedes combinar el temporizador con puntos negativos. Esta guía muestra las dos cosas: cómo crear un examen con tiempo y puntos negativos (en inglés).',
+        body_markdown: `Sí. Activa **Envíos con tiempo límite** en **Comportamiento del formulario**, define el tiempo en horas, minutos o segundos y elige la página en la que empieza a correr el reloj. En los exámenes puedes combinar el temporizador con puntos negativos. Esta guía muestra las dos cosas: [cómo crear un examen con tiempo y puntos negativos (en inglés)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
         header: '¿La IA también genera las respuestas correctas?',
@@ -1136,7 +1135,7 @@ const faqCategories = [
       },
       {
         header: '¿Se puede pausar el examen y seguir más tarde?',
-        body: 'Sí, en el plan Business. Los estudiantes pueden guardar su avance y terminar más tarde, algo útil en exámenes largos.',
+        body: 'Sí. Los estudiantes pueden guardar su avance y terminar más tarde, algo útil en exámenes largos.',
       },
       {
         header: '¿Puedo ver el examen antes de compartirlo?',

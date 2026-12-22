@@ -271,8 +271,7 @@
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Schicken Sie Teilnehmende mit weniger als 60 % zu Übungsmaterial. Wer besteht, bekommt ein
                     <a :href="lp('/blog/how-to-pre-fill-forms-for-certificates-and-feedback/')">Zertifikat (Englisch)</a
-                    >, und wer mit Bestnote abschließt, kommt zum nächsten Modul. Die vollständige bedingte Logik gibt
-                    es ab dem Personal-Tarif.
+                    >, und wer mit Bestnote abschließt, kommt zum nächsten Modul.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -395,9 +394,9 @@
                   Ihre Testergebnisse, bereit für die KI, die Sie schon nutzen
                 </h2>
                 <p class="fmstr-cmp-tc-api-mcp__intro">
-                  Testergebnisse erhalten Sie über unseren MCP-Server oder im Business-Tarif über die REST-API, damit
-                  Punktzahlen nicht in einer CSV-Datei enden. Übertragen Sie Ergebnisse in Ihr LMS. Geben Sie Daten zu
-                  einzelnen Fragen an einen KI-Assistenten für den Unterricht weiter.
+                  Testergebnisse erhalten Sie über unseren MCP-Server oder die REST-API, damit Punktzahlen nicht in
+                  einer CSV-Datei enden. Übertragen Sie Ergebnisse in Ihr LMS. Geben Sie Daten zu einzelnen Fragen an
+                  einen KI-Assistenten für den Unterricht weiter.
                 </p>
               </header>
 
@@ -435,7 +434,6 @@
                   <div class="fmstr-cmp-tc-api-mcp__chips">
                     <span class="fmstr-cmp-tc-api-mcp__chip">Token per Self-Service</span>
                     <span class="fmstr-cmp-tc-api-mcp__chip">Webhooks</span>
-                    <span class="fmstr-cmp-tc-api-mcp__chip">Ab Business-Tarif</span>
                   </div>
                   <p class="fmstr-cmp-tc-api-mcp__body">
                     Übertragen Sie Punktzahlen in Ihr LMS, holen Sie die Ergebnisse pro Frage in ein Notenbuch oder
@@ -760,7 +758,7 @@ const inputRows = [
     icon: IconUploadTray,
     name: 'Was Sie hochladen können',
     meta: 'Ausgangsmaterial',
-    desc: 'PDFs, Bilder (PNG, JPG, GIF oder WebP), ein Prompt oder eingefügte Notizen und Fragen. Bis zu 10 Dateien auf einmal. Pro Datei sind im Free-Tarif 10 MB möglich, in Personal und Business 25 MB.',
+    desc: 'PDFs, Bilder (PNG, JPG, GIF oder WebP), ein Prompt oder eingefügte Notizen und Fragen. Bis zu 10 Dateien auf einmal. Jede Datei kann bis zu 10 MB groß sein.',
     pills: ['PDF', 'Bilder', 'Prompt', 'Eingefügter Text'],
   },
   {
@@ -1058,8 +1056,8 @@ const faqCategories = [
       },
       {
         header: 'Gibt es ein kostenloses Online-Tool, mit dem Lehrkräfte Prüfungen erstellen können?',
-        body: 'Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, teilen sie in Abschnitte auf und versenden sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die KI-Bewertung schlägt Punkte für schriftliche Antworten vor. Das Zeitlimit gibt es in den Tarifen Personal und Business.',
-        body_markdown: `Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, teilen sie in Abschnitte auf und versenden sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die [KI-Bewertung](${lp('/ai-grading-software/')}) schlägt Punkte für schriftliche Antworten vor. Das Zeitlimit gibt es in den Tarifen Personal und Business.`,
+        body: 'Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, teilen sie in Abschnitte auf und versenden sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die KI-Bewertung schlägt Punkte für schriftliche Antworten vor. ',
+        body_markdown: `Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, teilen sie in Abschnitte auf und versenden sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die [KI-Bewertung](${lp('/ai-grading-software/')}) schlägt Punkte für schriftliche Antworten vor. `,
       },
       {
         header: 'Was ist der Unterschied zwischen einem Testgenerator und einem Quiz-Generator?',
@@ -1080,15 +1078,16 @@ const faqCategories = [
       },
       {
         header: 'Welche Dateien kann ich hochladen?',
-        body: 'Sie können PDFs und Bilder (PNG, JPG, GIF oder WebP) hochladen, bis zu 10 Dateien auf einmal. Pro Datei sind im Free-Tarif 10 MB möglich, in Personal und Business 25 MB. Sie können auch einen Prompt eingeben oder Notizen und eine Fragenliste einfügen.',
+        body: 'Sie können PDFs und Bilder (PNG, JPG, GIF oder WebP) hochladen, bis zu 10 Dateien auf einmal. Jede Datei kann bis zu 10 MB groß sein. Sie können auch einen Prompt eingeben oder Notizen und eine Fragenliste einfügen.',
       },
       {
         header: 'Ist der KI-Testgenerator kostenlos?',
-        body: 'Ja. Sie registrieren sich ohne Kreditkarte und können Tests im Free-Tarif generieren und veröffentlichen. Enthalten sind 2 KI-Generierungen pro Tag, unbegrenzt viele Tests und Antworten und die automatische Bewertung. Der Personal-Tarif bietet zusätzlich ein Zeitlimit und bedingte Logik und entfernt das Formester-Branding.',
+        body: 'Ja. Sie registrieren sich ohne Kreditkarte und können Tests kostenlos generieren und veröffentlichen. Was die kostenpflichtigen Tarife zusätzlich bieten, steht auf der Preisseite.',
+        body_markdown: `Ja. Sie registrieren sich ohne Kreditkarte und können Tests kostenlos generieren und veröffentlichen. Was die kostenpflichtigen Tarife zusätzlich bieten, steht auf der [Preisseite](${lp('/pricing/')}).`,
       },
       {
         header: 'Wie viele Fragen kann ich aus einem Upload generieren?',
-        body: 'Die Zahl der Fragen pro Test ist nicht begrenzt. Geben Sie im Prompt an, wie viele Sie möchten, und ergänzen Sie weitere im Editor. Der Free-Tarif enthält 2 KI-Generierungen pro Tag.',
+        body: 'Die Zahl der Fragen pro Test ist nicht begrenzt. Geben Sie im Prompt an, wie viele Sie möchten, und ergänzen Sie weitere im Editor. ',
       },
       {
         header: 'Kann ich die von der KI erstellten Fragen bearbeiten?',
@@ -1122,8 +1121,8 @@ const faqCategories = [
       },
       {
         header: 'Kann ich ein Zeitlimit für meinen Test festlegen?',
-        body: 'Ja, in den Tarifen Personal und Business. Aktivieren Sie unter „Formularverhalten“ die Option „Zeitlich begrenzte Einreichung“, legen Sie die Zeit in Stunden, Minuten oder Sekunden fest und wählen Sie die Seite, auf der die Zeit startet. Für Prüfungen können Sie das Zeitlimit mit Minuspunkten kombinieren. Eine Anleitung zu beidem finden Sie im Formester-Blog (Englisch).',
-        body_markdown: `Ja, in den Tarifen Personal und Business. Aktivieren Sie unter **Formularverhalten** die Option **Zeitlich begrenzte Einreichung**, legen Sie die Zeit in Stunden, Minuten oder Sekunden fest und wählen Sie die Seite, auf der die Zeit startet. Für Prüfungen können Sie das Zeitlimit mit Minuspunkten kombinieren. Diese Anleitung zeigt beides: [So erstellen Sie eine Prüfung mit Zeitlimit und Minuspunkten (Englisch)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
+        body: 'Ja. Aktivieren Sie unter „Formularverhalten“ die Option „Zeitlich begrenzte Einreichung“, legen Sie die Zeit in Stunden, Minuten oder Sekunden fest und wählen Sie die Seite, auf der die Zeit startet. Für Prüfungen können Sie das Zeitlimit mit Minuspunkten kombinieren. Eine Anleitung zu beidem finden Sie im Formester-Blog (Englisch).',
+        body_markdown: `Ja. Aktivieren Sie unter **Formularverhalten** die Option **Zeitlich begrenzte Einreichung**, legen Sie die Zeit in Stunden, Minuten oder Sekunden fest und wählen Sie die Seite, auf der die Zeit startet. Für Prüfungen können Sie das Zeitlimit mit Minuspunkten kombinieren. Diese Anleitung zeigt beides: [So erstellen Sie eine Prüfung mit Zeitlimit und Minuspunkten (Englisch)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
         header: 'Erstellt die KI auch die richtigen Antworten?',
@@ -1131,7 +1130,7 @@ const faqCategories = [
       },
       {
         header: 'Können Teilnehmende pausieren und später weitermachen?',
-        body: 'Ja, im Business-Tarif. Teilnehmende können ihren Fortschritt speichern und den Test später abschließen. Das hilft bei langen Tests.',
+        body: 'Ja. Teilnehmende können ihren Fortschritt speichern und den Test später abschließen. Das hilft bei langen Tests.',
       },
       {
         header: 'Kann ich meinen Test vor dem Teilen ansehen?',

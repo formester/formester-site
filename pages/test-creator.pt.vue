@@ -267,8 +267,7 @@
                     <a :href="lp('/blog/how-to-pre-fill-forms-for-certificates-and-feedback/')"
                       >um certificado (em inglês)</a
                     >
-                    se for aprovado e para o próximo módulo se gabaritar. O plano Personal libera a lógica condicional
-                    completa.
+                    se for aprovado e para o próximo módulo se gabaritar.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -391,9 +390,8 @@
                   Os resultados das suas provas, prontos para a IA que você já usa.
                 </h2>
                 <p class="fmstr-cmp-tc-api-mcp__intro">
-                  Você recebe os resultados pelo nosso servidor MCP, ou pela API REST no plano Business, então as notas
-                  não param em um CSV. Envie os resultados para o seu LMS. Leve os dados de cada pergunta para um
-                  copiloto de ensino.
+                  Você recebe os resultados pelo nosso servidor MCP ou pela API REST, então as notas não param em um
+                  CSV. Envie os resultados para o seu LMS. Leve os dados de cada pergunta para um copiloto de ensino.
                 </p>
               </header>
 
@@ -431,7 +429,6 @@
                   <div class="fmstr-cmp-tc-api-mcp__chips">
                     <span class="fmstr-cmp-tc-api-mcp__chip">Token self-service</span>
                     <span class="fmstr-cmp-tc-api-mcp__chip">Webhooks</span>
-                    <span class="fmstr-cmp-tc-api-mcp__chip">Plano Business ou superior</span>
                   </div>
                   <p class="fmstr-cmp-tc-api-mcp__body">
                     Envie as notas para o seu LMS, leve o desempenho por pergunta para um diário de classe ou monte um
@@ -755,7 +752,7 @@ const inputRows = [
     icon: IconUploadTray,
     name: 'O que você pode enviar',
     meta: 'Materiais de origem',
-    desc: 'PDFs, imagens (PNG, JPG, GIF ou WebP), um prompt ou anotações e perguntas que você colar. Até 10 arquivos por vez. Cada arquivo pode ter 10 MB no plano gratuito, ou 25 MB no Personal e no Business.',
+    desc: 'PDFs, imagens (PNG, JPG, GIF ou WebP), um prompt ou anotações e perguntas que você colar. Até 10 arquivos por vez. Cada arquivo pode ter até 10 MB.',
     pills: ['PDF', 'Imagens', 'Prompt', 'Texto colado'],
   },
   {
@@ -1047,8 +1044,8 @@ const faqCategories = [
       },
       {
         header: 'Existe um criador de provas online grátis para professores?',
-        body: 'Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, dividir em seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a correção com IA sugere notas para as respostas escritas. O limite de tempo está nos planos Personal e Business.',
-        body_markdown: `Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, dividir em seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a [correção com IA](${lp('/ai-grading-software/')}) sugere notas para as respostas escritas. O limite de tempo está nos planos Personal e Business.`,
+        body: 'Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, dividir em seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a correção com IA sugere notas para as respostas escritas. ',
+        body_markdown: `Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, dividir em seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a [correção com IA](${lp('/ai-grading-software/')}) sugere notas para as respostas escritas. `,
       },
       {
         header: 'Qual é a diferença entre um criador de provas e um criador de quiz?',
@@ -1069,15 +1066,16 @@ const faqCategories = [
       },
       {
         header: 'Que formatos de arquivo posso enviar?',
-        body: 'Você pode enviar PDFs e imagens (PNG, JPG, GIF ou WebP), até 10 arquivos por vez. Cada arquivo pode ter 10 MB no plano gratuito, ou 25 MB no Personal e no Business. Você também pode escrever um prompt ou colar suas anotações ou uma lista de perguntas.',
+        body: 'Você pode enviar PDFs e imagens (PNG, JPG, GIF ou WebP), até 10 arquivos por vez. Cada arquivo pode ter até 10 MB. Você também pode escrever um prompt ou colar suas anotações ou uma lista de perguntas.',
       },
       {
         header: 'O gerador de provas com IA é grátis?',
-        body: 'Sim. Você cria a conta sem cartão de crédito e pode gerar e publicar provas no plano gratuito. Ele inclui 2 gerações com IA por dia, provas e respostas ilimitadas e correção automática. O plano Personal adiciona limite de tempo e lógica condicional, e remove a marca do Formester.',
+        body: 'Sim. Você cria a conta sem cartão de crédito e pode gerar e publicar provas de graça. Veja o que os planos pagos adicionam na página de preços.',
+        body_markdown: `Sim. Você cria a conta sem cartão de crédito e pode gerar e publicar provas de graça. Veja o que os planos pagos adicionam na [página de preços](${lp('/pricing/')}).`,
       },
       {
         header: 'Quantas perguntas posso gerar a partir de um único arquivo?',
-        body: 'Não há limite de perguntas por prova. Diga no prompt quantas você quer e adicione mais no editor. O plano gratuito inclui 2 gerações com IA por dia.',
+        body: 'Não há limite de perguntas por prova. Diga no prompt quantas você quer e adicione mais no editor. ',
       },
       {
         header: 'Posso editar as perguntas que a IA gera?',
@@ -1108,8 +1106,8 @@ const faqCategories = [
       },
       {
         header: 'Posso definir um limite de tempo para a prova?',
-        body: 'Sim, nos planos Personal e Business. Ative Envios com tempo limite em Comportamento do formulário, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: como criar uma prova com tempo e pontuação negativa (em inglês).',
-        body_markdown: `Sim, nos planos Personal e Business. Ative **Envios com tempo limite** em **Comportamento do formulário**, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: [como criar uma prova com tempo e pontuação negativa (em inglês)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
+        body: 'Sim. Ative Envios com tempo limite em Comportamento do formulário, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: como criar uma prova com tempo e pontuação negativa (em inglês).',
+        body_markdown: `Sim. Ative **Envios com tempo limite** em **Comportamento do formulário**, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: [como criar uma prova com tempo e pontuação negativa (em inglês)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
         header: 'A IA também gera as respostas corretas?',
@@ -1117,7 +1115,7 @@ const faqCategories = [
       },
       {
         header: 'Quem faz a prova pode pausar e continuar depois?',
-        body: 'Sim, no plano Business. Quem faz a prova pode salvar o progresso e terminar depois, o que ajuda em provas longas.',
+        body: 'Sim. Quem faz a prova pode salvar o progresso e terminar depois, o que ajuda em provas longas.',
       },
       {
         header: 'Posso visualizar a prova antes de compartilhar?',

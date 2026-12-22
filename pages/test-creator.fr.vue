@@ -271,8 +271,7 @@
                     <a :href="lp('/blog/how-to-pre-fill-forms-for-certificates-and-feedback/')"
                       >un certificat (en anglais)</a
                     >
-                    s’il réussit et vers le module suivant s’il fait un sans-faute. L’offre Personal débloque toute la
-                    logique conditionnelle.
+                    s’il réussit et vers le module suivant s’il fait un sans-faute.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -396,9 +395,9 @@
                   Les résultats de vos tests, prêts pour l’IA que vous utilisez déjà.
                 </h2>
                 <p class="fmstr-cmp-tc-api-mcp__intro">
-                  Vous récupérez les résultats par notre serveur MCP, ou par l’API REST avec l’offre Business : les
-                  notes ne s’arrêtent pas à un fichier CSV. Envoyez les résultats vers votre LMS. Transmettez les
-                  données de chaque question à un copilote pédagogique.
+                  Vous récupérez les résultats par notre serveur MCP ou l’API REST : les notes ne s’arrêtent pas à un
+                  fichier CSV. Envoyez les résultats vers votre LMS. Transmettez les données de chaque question à un
+                  copilote pédagogique.
                 </p>
               </header>
 
@@ -436,7 +435,6 @@
                   <div class="fmstr-cmp-tc-api-mcp__chips">
                     <span class="fmstr-cmp-tc-api-mcp__chip">Jeton en libre-service</span>
                     <span class="fmstr-cmp-tc-api-mcp__chip">Webhooks</span>
-                    <span class="fmstr-cmp-tc-api-mcp__chip">Offre Business ou supérieure</span>
                   </div>
                   <p class="fmstr-cmp-tc-api-mcp__body">
                     Envoyez les notes vers votre LMS, importez les résultats par question dans un carnet de notes ou
@@ -767,7 +765,7 @@ const inputRows = [
     icon: IconUploadTray,
     name: 'Ce que vous pouvez importer',
     meta: 'Documents sources',
-    desc: 'Des PDF, des images (PNG, JPG, GIF ou WebP), un prompt, ou des notes et des questions que vous collez. Jusqu’à 10 fichiers à la fois. Chaque fichier peut peser 10 Mo avec l’offre gratuite, ou 25 Mo avec Personal et Business.',
+    desc: 'Des PDF, des images (PNG, JPG, GIF ou WebP), un prompt, ou des notes et des questions que vous collez. Jusqu’à 10 fichiers à la fois. Chaque fichier peut peser jusqu’à 10 Mo.',
     pills: ['PDF', 'Images', 'Prompt', 'Texte collé'],
   },
   {
@@ -1056,8 +1054,8 @@ const faqCategories = [
       },
       {
         header: 'Existe-t-il un outil gratuit pour créer un examen en ligne pour les enseignants ?',
-        body: 'Oui. Formester est gratuit pour commencer. Les enseignants peuvent générer un examen à partir de notes ou d’un PDF, le découper en sections et le partager par lien. Les questions objectives sont notées automatiquement, et la correction par IA propose des notes pour les réponses rédigées. Le chronomètre est inclus dans les offres Personal et Business.',
-        body_markdown: `Oui. Formester est gratuit pour commencer. Les enseignants peuvent générer un examen à partir de notes ou d’un PDF, le découper en sections et le partager par lien. Les questions objectives sont notées automatiquement, et la [correction par IA](${lp('/ai-grading-software/')}) propose des notes pour les réponses rédigées. Le chronomètre est inclus dans les offres Personal et Business.`,
+        body: 'Oui. Formester est gratuit pour commencer. Les enseignants peuvent générer un examen à partir de notes ou d’un PDF, le découper en sections et le partager par lien. Les questions objectives sont notées automatiquement, et la correction par IA propose des notes pour les réponses rédigées. ',
+        body_markdown: `Oui. Formester est gratuit pour commencer. Les enseignants peuvent générer un examen à partir de notes ou d’un PDF, le découper en sections et le partager par lien. Les questions objectives sont notées automatiquement, et la [correction par IA](${lp('/ai-grading-software/')}) propose des notes pour les réponses rédigées. `,
       },
       {
         header: 'Quelle est la différence entre un créateur de tests et un créateur de quiz ?',
@@ -1078,15 +1076,16 @@ const faqCategories = [
       },
       {
         header: 'Quels formats de fichier puis-je importer ?',
-        body: 'Vous pouvez importer des PDF et des images (PNG, JPG, GIF ou WebP), jusqu’à 10 fichiers à la fois. Chaque fichier peut peser 10 Mo avec l’offre gratuite, ou 25 Mo avec Personal et Business. Vous pouvez aussi écrire un prompt, ou coller vos notes ou une liste de questions.',
+        body: 'Vous pouvez importer des PDF et des images (PNG, JPG, GIF ou WebP), jusqu’à 10 fichiers à la fois. Chaque fichier peut peser jusqu’à 10 Mo. Vous pouvez aussi écrire un prompt, ou coller vos notes ou une liste de questions.',
       },
       {
         header: 'Le générateur de tests IA est-il gratuit ?',
-        body: 'Oui. Vous vous inscrivez sans carte bancaire et vous pouvez générer et publier des tests avec l’offre gratuite. Elle comprend 2 générations par IA par jour, des tests et des réponses illimités et la notation automatique. L’offre Personal ajoute un chronomètre et la logique conditionnelle, et retire la marque Formester.',
+        body: 'Oui. Vous vous inscrivez sans carte bancaire et vous pouvez générer et publier des tests gratuitement. La page des tarifs indique ce que les offres payantes ajoutent.',
+        body_markdown: `Oui. Vous vous inscrivez sans carte bancaire et vous pouvez générer et publier des tests gratuitement. La [page des tarifs](${lp('/pricing/')}) indique ce que les offres payantes ajoutent.`,
       },
       {
         header: 'Combien de questions puis-je générer à partir d’un seul fichier ?',
-        body: 'Le nombre de questions par test n’est pas limité. Indiquez dans le prompt combien vous en voulez, puis ajoutez-en dans l’éditeur. L’offre gratuite comprend 2 générations par IA par jour.',
+        body: 'Le nombre de questions par test n’est pas limité. Indiquez dans le prompt combien vous en voulez, puis ajoutez-en dans l’éditeur. ',
       },
       {
         header: 'Puis-je modifier les questions générées par l’IA ?',
@@ -1117,8 +1116,8 @@ const faqCategories = [
       },
       {
         header: 'Puis-je fixer une limite de temps pour mon test ?',
-        body: 'Oui, avec les offres Personal et Business. Activez Envois chronométrés dans Comportement du formulaire, indiquez le temps en heures, minutes ou secondes et choisissez la page où le chronomètre démarre. Pour les examens, vous pouvez associer le chronomètre aux points négatifs. Ce guide montre les deux : comment créer un examen chronométré avec points négatifs (en anglais).',
-        body_markdown: `Oui, avec les offres Personal et Business. Activez **Envois chronométrés** dans **Comportement du formulaire**, indiquez le temps en heures, minutes ou secondes et choisissez la page où le chronomètre démarre. Pour les examens, vous pouvez associer le chronomètre aux points négatifs. Ce guide montre les deux : [comment créer un examen chronométré avec points négatifs (en anglais)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
+        body: 'Oui. Activez Envois chronométrés dans Comportement du formulaire, indiquez le temps en heures, minutes ou secondes et choisissez la page où le chronomètre démarre. Pour les examens, vous pouvez associer le chronomètre aux points négatifs. Ce guide montre les deux : comment créer un examen chronométré avec points négatifs (en anglais).',
+        body_markdown: `Oui. Activez **Envois chronométrés** dans **Comportement du formulaire**, indiquez le temps en heures, minutes ou secondes et choisissez la page où le chronomètre démarre. Pour les examens, vous pouvez associer le chronomètre aux points négatifs. Ce guide montre les deux : [comment créer un examen chronométré avec points négatifs (en anglais)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
         header: 'L’IA génère-t-elle aussi les bonnes réponses ?',
@@ -1126,7 +1125,7 @@ const faqCategories = [
       },
       {
         header: 'Les candidats peuvent-ils faire une pause et reprendre plus tard ?',
-        body: 'Oui, avec l’offre Business. Les candidats peuvent enregistrer leur progression et terminer plus tard, ce qui aide pour les longs tests.',
+        body: 'Oui. Les candidats peuvent enregistrer leur progression et terminer plus tard, ce qui aide pour les longs tests.',
       },
       {
         header: 'Puis-je prévisualiser mon test avant de le partager ?',

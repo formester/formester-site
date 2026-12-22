@@ -768,7 +768,7 @@
                   <div class="fmstr-cmp-inputs__body">
                     <p class="fmstr-cmp-inputs__desc">
                       PDFs, images (PNG, JPG, GIF, or WebP), a prompt, or notes and questions you paste in. Add up to 10
-                      files at a time. Each file can be 10 MB on the Free plan, or 25 MB on Personal and Business.
+                      files at a time. Each file can be up to 10 MB.
                     </p>
                     <div class="fmstr-cmp-inputs__pills">
                       <span class="fmstr-cmp-inputs__pill">PDF</span>
@@ -1133,7 +1133,7 @@
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Send the test-taker to remediation if they score below 60%, to
                     <a href="/blog/how-to-pre-fill-forms-for-certificates-and-feedback/">a certificate</a> if they pass,
-                    and to the next module if they ace it. Personal plan unlocks the full conditional engine.
+                    and to the next module if they ace it.
                   </p>
                 </article>
 
@@ -1192,7 +1192,7 @@
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Turn on <strong>Timed Submissions</strong> in the form settings and give students two hours, 40
                     minutes, or any time you need. Pick the page where the clock starts, so the instructions page
-                    doesn't eat into exam time. The timer is on the Personal and Business plans.
+                    doesn't eat into exam time.
                   </p>
                 </article>
 
@@ -1438,8 +1438,8 @@
                   Your test results, ready for the AI you already use.
                 </h2>
                 <p class="fmstr-cmp-tc-api-mcp__intro">
-                  You can get test results through our MCP server, or the REST API on the Business plan, so scores don't
-                  stop at a CSV. Pipe results into your LMS. Stream item-level data into a teaching copilot.
+                  You can get test results through our MCP server or REST API, so scores don't stop at a CSV. Pipe
+                  results into your LMS. Stream item-level data into a teaching copilot.
                 </p>
               </header>
 
@@ -1503,7 +1503,6 @@
                   <div class="fmstr-cmp-tc-api-mcp__chips">
                     <span class="fmstr-cmp-tc-api-mcp__chip">Self-service token</span>
                     <span class="fmstr-cmp-tc-api-mcp__chip">Webhooks</span>
-                    <span class="fmstr-cmp-tc-api-mcp__chip">Business plan +</span>
                   </div>
                   <p class="fmstr-cmp-tc-api-mcp__body">
                     Push scores into your LMS, pull item-level performance into a gradebook, or build a custom analytics
@@ -1916,6 +1915,7 @@ import FeatureShowcase from '@/components/features/FeatureShowcase.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
 import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
+import * as englishPlans from '@/constants/plan'
 
 const c0_description =
   'Make a test or an exam online. Drop a PDF or notes, or type a prompt like "HR compliance test, 15 questions, pulled from the policy attached." In seconds you have a full test with the answer key written, ready to time, score, and share.'
@@ -3025,9 +3025,9 @@ const c15_categories = [
       {
         id: 9002,
         header: 'Is there a free online exam maker for teachers?',
-        body: 'Yes. On the Free plan, teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and AI grading suggests scores for written answers. The timer is on the Personal and Business plans.',
+        body: 'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and AI grading  suggests scores for written answers.',
         body_markdown:
-          'Yes. On the Free plan, teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and [AI grading](/ai-grading-software/) suggests scores for written answers. The timer is on the Personal and Business plans.',
+          'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and [AI grading](/ai-grading-software/)  suggests scores for written answers.',
         list: [],
       },
       {
@@ -3063,21 +3063,22 @@ const c15_categories = [
       {
         id: 2533,
         header: 'What file formats can I upload?',
-        body: 'You can upload PDFs and images (PNG, JPG, GIF, or WebP), up to 10 files at a time. Each file can be 10 MB on the Free plan, or 25 MB on Personal and Business. You can also type a prompt, or paste in your notes or a list of questions.',
+        body: 'You can upload PDFs and images (PNG, JPG, GIF, or WebP), up to 10 files at a time. Each file can be up to 10 MB. You can also type a prompt, or paste in your notes or a list of questions.',
         body_markdown: null,
         list: [],
       },
       {
         id: 2534,
         header: 'Is the AI test generator free?',
-        body: 'Yes. You can sign up without a credit card, then generate and publish tests on the Free plan. It includes 2 AI generations a day, unlimited tests and responses, and automatic scoring. The Personal plan adds a timer and conditional logic, and removes Formester branding.',
-        body_markdown: null,
+        body: 'Yes. You can sign up without a credit card, then generate and publish tests for free. See the pricing page for what paid plans add.',
+        body_markdown:
+          'Yes. You can sign up without a credit card, then generate and publish tests for free. See the [pricing page](/pricing/) for what paid plans add.',
         list: [],
       },
       {
         id: 2535,
         header: 'How many questions can I generate from one upload?',
-        body: "There's no limit on the number of questions in a test. Say how many you want in the prompt, and add more in the editor. The Free plan includes 2 AI generations a day.",
+        body: "There's no limit on the number of questions in a test. Say how many you want in the prompt, and add more in the editor. ",
         body_markdown: null,
         list: [],
       },
@@ -3129,9 +3130,9 @@ const c15_categories = [
       {
         id: 2540,
         header: 'Can I set time limits for my test?',
-        body: 'Yes, on the Personal and Business plans. Turn on Timed Submissions under Form Behavior, set the time in hours, minutes, or seconds, and pick the page where the clock starts. For exams, you can pair the timer with negative marking. This guide shows both: how to build a timed exam with negative marking.',
+        body: 'Yes. Turn on Timed Submissions under Form Behavior, set the time in hours, minutes, or seconds, and pick the page where the clock starts. For exams, you can pair the timer with negative marking. This guide shows both: how to build a timed exam with negative marking.',
         body_markdown:
-          'Yes, on the Personal and Business plans. Turn on **Timed Submissions** under **Form Behavior**, set the time in hours, minutes, or seconds, and pick the page where the clock starts. For exams, you can pair the timer with negative marking. This guide shows both: [how to build a timed exam with negative marking](/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/).',
+          'Yes. Turn on **Timed Submissions** under **Form Behavior**, set the time in hours, minutes, or seconds, and pick the page where the clock starts. For exams, you can pair the timer with negative marking. This guide shows both: [how to build a timed exam with negative marking](/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/).',
         list: [],
       },
       {
@@ -3145,7 +3146,7 @@ const c15_categories = [
       {
         id: 2542,
         header: 'Can test takers pause and continue later?',
-        body: 'Yes, on the Business plan. Test takers can save their progress and finish later, which helps with long tests.',
+        body: 'Yes. Test takers can save their progress and finish later, which helps with long tests.',
         body_markdown: null,
         list: [],
       },
@@ -3425,7 +3426,7 @@ useJsonld([
             url: 'https://formester.com/pricing/',
             name: 'Personal',
             '@type': 'Offer',
-            price: '13',
+            price: englishPlans.personalMonthly.price.replace('$', ''),
             availability: 'https://schema.org/InStock',
             priceCurrency: 'USD',
           },
@@ -3469,7 +3470,7 @@ useJsonld([
             name: 'Is there a free online exam maker for teachers?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. On the Free plan, teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and <a href="https://formester.com/ai-grading-software/">AI grading</a> suggests scores for written answers. The timer is on the Personal and Business plans.',
+              text: 'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and <a href="https://formester.com/ai-grading-software/">AI grading</a>  suggests scores for written answers.',
               '@type': 'Answer',
             },
           },
@@ -3509,7 +3510,7 @@ useJsonld([
             name: 'What file formats can I upload?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'You can upload PDFs and images (PNG, JPG, GIF, or WebP), up to 10 files at a time. Each file can be 10 MB on the Free plan, or 25 MB on Personal and Business. You can also type a prompt, or paste in your notes or a list of questions.',
+              text: 'You can upload PDFs and images (PNG, JPG, GIF, or WebP), up to 10 files at a time. Each file can be up to 10 MB. You can also type a prompt, or paste in your notes or a list of questions.',
               '@type': 'Answer',
             },
           },
@@ -3517,7 +3518,7 @@ useJsonld([
             name: 'Is the AI test generator free?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. You can sign up without a credit card, then generate and publish tests on the Free plan. It includes 2 AI generations a day, unlimited tests and responses, and automatic scoring. The Personal plan adds a timer and conditional logic, and removes Formester branding.',
+              text: 'Yes. You can sign up without a credit card, then generate and publish tests for free. See the <a href="https://formester.com/pricing/">pricing page</a> for what paid plans add.',
               '@type': 'Answer',
             },
           },
@@ -3525,7 +3526,7 @@ useJsonld([
             name: 'How many questions can I generate from one upload?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "There's no limit on the number of questions in a test. Say how many you want in the prompt, and add more in the editor. The Free plan includes 2 AI generations a day.",
+              text: "There's no limit on the number of questions in a test. Say how many you want in the prompt, and add more in the editor. ",
               '@type': 'Answer',
             },
           },
@@ -3565,7 +3566,7 @@ useJsonld([
             name: 'Can I set time limits for my test?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, on the Personal and Business plans. Turn on Timed Submissions under Form Behavior, set the time in hours, minutes, or seconds, and pick the page where the clock starts. For exams, you can pair the timer with negative marking. This guide shows both: <a href="https://formester.com/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/">how to build a timed exam with negative marking</a>.',
+              text: 'Yes. Turn on Timed Submissions under Form Behavior, set the time in hours, minutes, or seconds, and pick the page where the clock starts. For exams, you can pair the timer with negative marking. This guide shows both: <a href="https://formester.com/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/">how to build a timed exam with negative marking</a>.',
               '@type': 'Answer',
             },
           },
@@ -3581,7 +3582,7 @@ useJsonld([
             name: 'Can test takers pause and continue later?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, on the Business plan. Test takers can save their progress and finish later, which helps with long tests.',
+              text: 'Yes. Test takers can save their progress and finish later, which helps with long tests.',
               '@type': 'Answer',
             },
           },
