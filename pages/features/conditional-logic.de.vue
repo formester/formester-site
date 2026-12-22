@@ -822,7 +822,7 @@ useJsonld([
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://formester.com/de/' },
-      { '@type': 'ListItem', position: 2, name: 'Funktionen', item: 'https://formester.com/features/' },
+      { '@type': 'ListItem', position: 2, name: 'Funktionen', item: 'https://formester.com/de/funktionen/' },
       { '@type': 'ListItem', position: 3, name: 'Bedingte Logik', item: PAGE_URL },
     ],
   },

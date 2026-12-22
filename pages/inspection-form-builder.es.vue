@@ -602,7 +602,7 @@
                   </tr>
                   <tr>
                     <td>Lógica condicional</td>
-                    <td class="fmstr-cmp-ifb-cmp__col-us">Sí, desde el plan Personal (US$13/mes)</td>
+                    <td class="fmstr-cmp-ifb-cmp__col-us">Sí, desde el plan Personal (US${{ personalPrice }}/mes)</td>
                     <td>Sí, también en el plan gratis</td>
                     <td>Sí, en los planes de pago</td>
                   </tr>
@@ -1900,8 +1900,10 @@
 
 <script setup>
 import TrustSeals from '@/components/v2/TrustSeals.vue'
+import { personalMonthly } from '@/constants/plan'
 
 const lp = useLocalePath()
+const personalPrice = personalMonthly.price.replace('$', '')
 
 const c1_title = []
 const c1_logos = []
@@ -1984,7 +1986,7 @@ useJsonld([
             '@type': 'Offer',
             url: lp('/pricing/'),
             name: 'Personal',
-            price: '12',
+            price: personalPrice,
             priceCurrency: 'USD',
             availability: 'https://schema.org/InStock',
           },
