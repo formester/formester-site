@@ -120,6 +120,13 @@ defineProps({
   color: var(--violet-500);
 }
 
+/* German splits long words site-wide; a large heading only needs that on phones. */
+@media (min-width: 576px) {
+  .jot-hero__heading {
+    hyphens: manual;
+  }
+}
+
 @media (max-width: 575px) {
   .jot-hero {
     padding: 96px var(--space-4) 40px;

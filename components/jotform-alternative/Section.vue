@@ -57,6 +57,13 @@ defineProps({
   margin: var(--space-4) 0 0;
 }
 
+/* German splits long words site-wide; a large heading only needs that on phones. */
+@media (min-width: 576px) {
+  .jot-section__heading {
+    hyphens: manual;
+  }
+}
+
 @media (max-width: 575px) {
   .jot-section {
     padding: var(--space-12) var(--space-4);
