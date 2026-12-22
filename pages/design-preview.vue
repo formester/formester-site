@@ -670,7 +670,7 @@ const faq = {
       id: 1,
       question: 'Is Formester really free to start?',
       answer:
-        'Yes. The free plan includes unlimited forms, up to 100 responses/month, and all core features. No credit card required.',
+        'Yes. The free plan includes unlimited forms and responses, and all core features. No credit card required.',
     },
     {
       id: 2,

@@ -366,13 +366,12 @@ line-height: 1.55;
 <td><span class="fmstr-cmp-tmpl-cmpt__yes">Yes, real-time</span></td>
 <td><span class="fmstr-cmp-tmpl-cmpt__yes">Yes</span></td>
 <td><span class="fmstr-cmp-tmpl-cmpt__yes">Yes</span></td>
-<td>100 responses per month</td>
+<td>Unlimited forms and responses</td>
 </tr>
 </tbody>
 </table>
 </div>
 
-<p class="fmstr-cmp-tmpl-cmpt__note">Free plan numbers pulled from each vendor's pricing page as of 2026-06. Confirm before you commit: <a href="https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-forms-service-description">Microsoft Forms response limits</a>, <a href="https://www.jotform.com/pricing/">Jotform pricing</a>, and <a href="https://formester.com/pricing/">Formester pricing</a>.</p>
 </div>
 </section>
 
