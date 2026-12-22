@@ -35,7 +35,7 @@ const PAGE_URL = 'https://formester.com/jotform-alternative/'
 const SIGN_UP_URL = 'https://app.formester.com/users/sign_up'
 const JOTFORM_IMPORT_URL = 'https://app.formester.com/forms/create/import/jotform'
 const PAGE_TITLE = 'Free Jotform Alternative with Unlimited Forms and Responses'
-const PAGE_HEADING = 'A free Jotform alternative without response caps'
+const PAGE_HEADING = [{ text: 'A free Jotform alternative ' }, { text: 'without response caps', highlight: true }]
 const PAGE_DESCRIPTION =
   'Formester is a free Jotform alternative with unlimited forms and responses, and payments on the free plan. Compare pricing and import your Jotform forms.'
 const SOCIAL_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
@@ -46,7 +46,7 @@ const hero = {
   eyebrow: 'Free Jotform alternative',
   heading: PAGE_HEADING,
   subheading:
-    "Formester is a flexible form builder and a Jotform competitor for people who keep running into plan limits. Looking for Jotform alternatives free of form and response caps? Unlimited forms, unlimited responses and payment collection are all on Formester's free plan. Jotform's free plan stops at 5 forms and 100 submissions a month.",
+    "Get unlimited forms, unlimited responses and payment collection on the free plan. Jotform's free plan stops at 5 forms and 100 submissions a month.",
   primaryCta: { text: 'Try Formester free', href: SIGN_UP_URL },
   secondaryCta: { text: 'See pricing', href: lp('/pricing/') },
   notes: ['Free forever', 'No credit card'],
@@ -281,7 +281,8 @@ const reasons = {
 
 const pickGuide = {
   heading: 'Which should you pick?',
-  intro: 'It depends on what your form has to do. Find the case closest to yours.',
+  intro:
+    'Formester is a flexible form builder, but the right choice depends on what your form has to do. Find the case closest to yours.',
   cards: [
     {
       icon: IconRowsStack,
@@ -436,7 +437,7 @@ const moveSteps = {
 const otherAlternatives = {
   heading: 'Other Jotform alternatives',
   intro: [
-    'Formester will not suit every job. For more tools similar to Jotform, see our list of the ',
+    'Formester is one of many Jotform competitors, and it will not suit every job. Several other Jotform alternatives are free to start with too. For more tools similar to Jotform, see our list of the ',
     { text: 'best Jotform alternatives', href: lp('/blog/best-jotform-alternatives/') },
     ". If you're deciding between Google's free tool and Jotform, read ",
     { text: 'Google Forms vs Jotform', href: lp('/blog/google-forms-vs-jotform-the-comparison-everyone-asked-for/') },
@@ -848,7 +849,7 @@ useJsonld([
         url: 'https://formester.com/jotform-alternative/',
         name: PAGE_TITLE,
         '@type': 'WebPage',
-        headline: PAGE_HEADING,
+        headline: PAGE_HEADING.map((part) => part.text).join(''),
         isPartOf: {
           '@id': 'https://formester.com/#organization',
         },

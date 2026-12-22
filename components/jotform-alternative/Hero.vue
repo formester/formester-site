@@ -2,7 +2,11 @@
   <section class="jot-hero" aria-labelledby="jot-hero-heading">
     <div class="jot-hero__inner">
       <p class="jot-hero__eyebrow">{{ eyebrow }}</p>
-      <h1 id="jot-hero-heading" class="jot-hero__heading">{{ heading }}</h1>
+      <h1 id="jot-hero-heading" class="jot-hero__heading">
+        <span v-for="part in heading" :key="part.text" :class="{ 'jot-hero__highlight': part.highlight }">{{
+          part.text
+        }}</span>
+      </h1>
       <p class="jot-hero__sub">{{ subheading }}</p>
 
       <div class="jot-hero__actions">
@@ -28,7 +32,8 @@ import FButton from '@/components/UI/FButton.vue'
 
 defineProps({
   eyebrow: { type: String, required: true },
-  heading: { type: String, required: true },
+  // e.g. [{ text: 'A free form builder ' }, { text: 'without limits', highlight: true }]
+  heading: { type: Array, required: true },
   subheading: { type: String, required: true },
   // { text, href }
   primaryCta: { type: Object, required: true },
@@ -72,8 +77,13 @@ defineProps({
   margin: 0 0 var(--space-5);
 }
 
+.jot-hero__highlight {
+  color: var(--violet-500);
+}
+
 .jot-hero__sub {
-  max-width: 760px;
+  max-width: 720px;
+  text-wrap: balance;
   margin: 0 auto var(--space-8);
   font-size: 18px;
   line-height: 1.6;
