@@ -123,7 +123,7 @@ const comparison = {
         },
         {
           label: 'Team members',
-          ours: '25 on Business',
+          ours: 'Only on Business, up to 25',
           theirs: '1 user on every plan below Enterprise',
           oursIsBetter: true,
         },

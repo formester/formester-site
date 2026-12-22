@@ -132,7 +132,7 @@ const comparison = {
         },
         {
           label: 'Membres d’équipe',
-          ours: '25 avec Business',
+          ours: 'Uniquement avec Business, jusqu’à 25',
           theirs: '1 utilisateur dans toutes les offres inférieures à Enterprise',
           oursIsBetter: true,
         },

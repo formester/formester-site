@@ -131,7 +131,7 @@ const comparison = {
         },
         {
           label: 'Miembros del equipo',
-          ours: '25 en Business',
+          ours: 'Solo en Business, hasta 25',
           theirs: '1 usuario en todos los planes por debajo de Enterprise',
           oursIsBetter: true,
         },
