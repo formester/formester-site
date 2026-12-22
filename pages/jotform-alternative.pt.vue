@@ -203,7 +203,7 @@ const comparison = {
           label: 'Gerador de formulários com IA',
           ours: [
             { text: 'Gerador de formulários com IA', href: lp('/ai-form-generator/') },
-            ' em todos os planos, 2 por dia no Free',
+            ' a partir de um prompt ou PDF em todos os planos, 2 por dia no Free',
           ],
           theirs: 'Sim, inclusive no Free',
         },
@@ -298,7 +298,7 @@ const reasons = {
 const pickGuide = {
   heading: 'Formester ou Jotform: qual escolher?',
   intro:
-    'O Formester é um criador de formulários flexível, sem limite de formulários nem de respostas. O Jotform é a melhor opção se você precisa de lógica condicional grátis, um fluxo de assinaturas ou uma biblioteca de modelos muito grande.',
+    'O Formester é a alternativa ao Jotform para quem não quer limite de formulários nem de respostas. O Jotform é a melhor opção se você precisa de lógica condicional grátis, um fluxo de assinaturas ou uma biblioteca de modelos muito grande.',
   cards: [
     {
       icon: IconRowsStack,
@@ -457,7 +457,7 @@ const moveSteps = {
 }
 
 const otherAlternatives = {
-  heading: 'Compare outras alternativas ao Jotform',
+  heading: 'Compare as melhores alternativas ao Jotform',
   intro: [
     'Outras alternativas ao Jotform também são grátis para começar. Veja nossa lista das ',
     { text: 'melhores alternativas ao Jotform (em inglês)', href: lp('/blog/best-jotform-alternatives/') },

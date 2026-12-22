@@ -193,7 +193,10 @@ const comparison = {
         },
         {
           label: 'AI form generator',
-          ours: [{ text: 'AI form generator', href: lp('/ai-form-generator/') }, ' on every plan, 2 a day on Free'],
+          ours: [
+            { text: 'AI form generator', href: lp('/ai-form-generator/') },
+            ' from a prompt or a PDF on every plan, 2 a day on Free',
+          ],
           theirs: 'Yes, including Free',
         },
         {
@@ -287,7 +290,7 @@ const reasons = {
 const pickGuide = {
   heading: 'Formester or Jotform: which should you pick?',
   intro:
-    'Formester is a flexible form builder with no caps on forms or responses. Jotform is the better fit if you need free conditional logic, a signing workflow or a very large template library.',
+    'Formester is the Jotform alternative to pick if you want no caps on forms or responses. Jotform is the better fit if you need free conditional logic, a signing workflow or a very large template library.',
   cards: [
     {
       icon: IconRowsStack,
@@ -440,7 +443,7 @@ const moveSteps = {
 }
 
 const otherAlternatives = {
-  heading: 'Compare other Jotform alternatives',
+  heading: 'Compare the best Jotform alternatives',
   intro: [
     'Some other Jotform alternatives are free to start with too. See our list of the ',
     { text: 'best Jotform alternatives', href: lp('/blog/best-jotform-alternatives/') },
