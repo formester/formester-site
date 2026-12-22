@@ -862,7 +862,7 @@
                     </div>
                     <p class="fmstr-cmp-jvt-pricing__tier-body">
                       Unlimited forms, unlimited responses, AI form creator, all field types, quiz auto-scoring,
-                      drop-off analysis, payment collection.
+                      drop-off analysis, payment collection, MCP server.
                     </p>
                   </div>
                   <div class="fmstr-cmp-jvt-pricing__tier">
@@ -881,8 +881,8 @@
                       ><span class="fmstr-cmp-jvt-pricing__tier-cost">$49/mo</span>
                     </div>
                     <p class="fmstr-cmp-jvt-pricing__tier-body">
-                      Everything in Personal, plus API access, MCP server, PDF exports, 25 team members, real-time
-                      collaboration, 50 GB file storage.
+                      Everything in Personal, plus API access, PDF exports, 25 team members, real-time collaboration, 50
+                      GB file storage.
                     </p>
                   </div>
                   <div class="fmstr-cmp-jvt-pricing__tier">
@@ -1186,8 +1186,8 @@
               </h2>
               <p class="fmstr-cmp-jvt-api-mcp__intro">
                 All three ship an MCP server, so this is not a differentiator between Jotform and Typeform. What differs
-                is the plan you need and what else is capped there. Formester includes MCP and the REST API on the $49
-                Business plan, with unlimited responses and 25 seats.
+                is the plan you need and what else is capped there. Formester includes the MCP server on every plan,
+                Free included, with unlimited responses. The REST API is on the $49 Business plan, with 25 seats.
               </p>
             </header>
             <div class="fmstr-cmp-jvt-api-mcp__grid">
@@ -1219,7 +1219,7 @@
                 </div>
                 <p class="fmstr-cmp-jvt-api-mcp__body">
                   Jotform exposes mcp.jotform.com and Typeform exposes api.typeform.com/mcp, so agent access is
-                  available on all three products. Formester's is on Business at $49 a month, alongside unlimited
+                  available on all three products. Formester's is on every plan, Free included, alongside unlimited
                   responses rather than a monthly allowance.
                 </p>
                 <p>
@@ -1689,7 +1689,7 @@
                 <summary class="fmstr-cmp-jvt-faqs__q">Does either have an MCP server for AI agents?</summary>
                 <div class="fmstr-cmp-jvt-faqs__a">
                   Both do. Jotform exposes mcp.jotform.com and Typeform exposes api.typeform.com/mcp, so AI agent access
-                  is not a differentiator between them. Formester's MCP server is on its Business plan at $49 a month.
+                  is not a differentiator between them. Formester's MCP server is on every plan, including Free.
                 </div>
               </details>
               <details class="fmstr-cmp-jvt-faqs__item">
@@ -2110,7 +2110,7 @@ useJsonld([
             name: 'Does either have an MCP server for AI agents?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Both do. Jotform exposes mcp.jotform.com and Typeform exposes api.typeform.com/mcp, so AI agent access is not a differentiator between them. Formester's MCP server is on its Business plan at $49 a month.",
+              text: "Both do. Jotform exposes mcp.jotform.com and Typeform exposes api.typeform.com/mcp, so AI agent access is not a differentiator between them. Formester's MCP server is on every plan, including Free.",
               '@type': 'Answer',
             },
           },
