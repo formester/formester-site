@@ -236,6 +236,8 @@ Spam entries waste your time. Formester solves this with advanced, AI powered sp
 
 Real users enjoy a smooth experience. You enjoy clean data.
 
+Need a real phone number for every sign-up? Turn on [SMS verification](/features/sms-verification-forms/) for the phone field. Each person gets a code by text and types it in before the registration form submits. SMS verification is on the Formester Personal and Business plans.
+
 
 ### Final Thoughts
 
