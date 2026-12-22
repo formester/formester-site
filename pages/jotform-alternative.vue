@@ -678,7 +678,7 @@ const faqs = [
   },
   {
     header: 'What is the best free form builder?',
-    body: 'Formester is a strong first pick if you need unlimited forms and responses with payments at no cost. Tally is worth a look if you also need conditional logic for free.',
+    body: 'Formester is a strong first pick if you need unlimited forms, unlimited responses and payment collection on a free plan. Tally is worth a look if you also need conditional logic for free.',
   },
   {
     header: 'What are the downsides of Jotform?',
