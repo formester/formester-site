@@ -1,15 +1,15 @@
 {
   "constants/plan.de.js": {
-    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
+    "constants/plan.js": "7f37e1c34415e724bd3294cda0ce9fb29dc35a87"
   },
   "constants/plan.es.js": {
-    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
+    "constants/plan.js": "7f37e1c34415e724bd3294cda0ce9fb29dc35a87"
   },
   "constants/plan.fr.js": {
-    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
+    "constants/plan.js": "7f37e1c34415e724bd3294cda0ce9fb29dc35a87"
   },
   "constants/plan.pt.js": {
-    "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
+    "constants/plan.js": "7f37e1c34415e724bd3294cda0ce9fb29dc35a87"
   },
   "i18n/messages/de.js": {
     "i18n/messages/en.js": "ece3dc3deb0c644bff98fed540a8505b1ab22983"
@@ -48,16 +48,16 @@
     "pages/ai-grading-software.vue": "c98c5c9d5b2d500dbbf4efd46c6f9118a7574a67"
   },
   "pages/ai-quiz-maker.de.vue": {
-    "pages/ai-quiz-maker.vue": "2e413aaa31a33b7eb82c46aec093a0fce7d7949a"
+    "pages/ai-quiz-maker.vue": "55c60e149a95165d15ddcea0cced8a4f57d1e5c2"
   },
   "pages/ai-quiz-maker.es.vue": {
-    "pages/ai-quiz-maker.vue": "2e413aaa31a33b7eb82c46aec093a0fce7d7949a"
+    "pages/ai-quiz-maker.vue": "55c60e149a95165d15ddcea0cced8a4f57d1e5c2"
   },
   "pages/ai-quiz-maker.fr.vue": {
-    "pages/ai-quiz-maker.vue": "2e413aaa31a33b7eb82c46aec093a0fce7d7949a"
+    "pages/ai-quiz-maker.vue": "55c60e149a95165d15ddcea0cced8a4f57d1e5c2"
   },
   "pages/ai-quiz-maker.pt.vue": {
-    "pages/ai-quiz-maker.vue": "2e413aaa31a33b7eb82c46aec093a0fce7d7949a"
+    "pages/ai-quiz-maker.vue": "55c60e149a95165d15ddcea0cced8a4f57d1e5c2"
   },
   "pages/ai-survey-generator.de.vue": {
     "pages/ai-survey-generator.vue": "2f4457b07ef3aa33e65ffdae86dfb4ac8e2269c5"

@@ -267,7 +267,7 @@ const freeItems = [
     title: 'Integraciones',
     icon: 'blocks',
     title_url: lp('/integrations/'),
-    description_markdown: `Conecta Google Sheets, [Slack](${lp('/integrations/slack/')}), [Notion](${lp('/integrations/notion/')}), Mailchimp, Zapier y webhooks. HubSpot está disponible desde el plan Personal; Salesforce y la API REST v2, desde el plan Business.`,
+    description_markdown: `Conecta Google Sheets, [Slack](${lp('/integrations/slack/')}), [Notion](${lp('/integrations/notion/')}), Mailchimp, Zapier y webhooks. HubSpot, Salesforce y la API REST v2 están disponibles desde el plan Business.`,
   },
   {
     id: 9106,
@@ -334,7 +334,7 @@ const inputRows = [
     desc: [
       'Sigue las puntuaciones, el tiempo por campo, la tasa de finalización y el abandono por página en un solo panel. Conecta Google Sheets, Slack, Mailchimp, Notion, Zapier y webhooks con las ',
       { text: 'integraciones de Formester', path: '/integrations/' },
-      ', además de HubSpot en el plan Personal y Salesforce, ',
+      ', además de HubSpot, Salesforce, ',
       { text: 'envíos parciales', path: '/features/partial-submissions/' },
       ', certificados PDF personalizados y la API REST v2 en el plan Business. El contenido de tus quizzes no se usa para entrenar modelos de IA. Consulta todos los detalles en nuestro ',
       { text: 'resumen de seguridad (en inglés)', path: '/security/' },
@@ -411,7 +411,7 @@ const personas = [
     tag: 'Marketing',
     tagColor: 'blue',
     title: 'Quizzes para captar leads y recomendar productos',
-    body: 'Crea quizzes de resultados que llevan a cada visitante a recomendaciones a su medida y captan leads, con respuestas ilimitadas gratis. Aplica tu kit de marca, sincroniza los leads con HubSpot desde el plan Personal o conecta Salesforce en el plan Business, y revisa el abandono por página en la analítica.',
+    body: 'Crea quizzes de resultados que llevan a cada visitante a recomendaciones a su medida y captan leads, con respuestas ilimitadas gratis. Aplica tu kit de marca, sincroniza los leads con HubSpot o Salesforce en el plan Business, y revisa el abandono por página en la analítica.',
   },
   {
     id: 728,
@@ -532,7 +532,7 @@ const faqList = [
   },
   {
     header: '¿El creador de quizzes con IA de Formester es gratis? ¿Cuáles son los límites del plan Free?',
-    body: `Sí. El plan Free (${free.price} al mes) incluye quizzes ilimitados, respuestas ilimitadas, 2 quizzes generados con IA al día, cargas de PDF o imágenes para la IA de hasta 10 MB, puntuación automática, quizzes de resultados, enlaces públicos, códigos QR, inserción y exportación a CSV. Personal (${personalMonthly.price} al mes, o ${personalYearly.price} al mes con pago anual) quita la marca de Formester y agrega temporizadores de cuenta regresiva, lógica condicional, kit de marca y HubSpot. Business (${businessMonthly.price} al mes) agrega envíos parciales, traducción a 109 idiomas, Salesforce, certificados PDF personalizados y la API REST v2.`,
+    body: `Sí. El plan Free (${free.price} al mes) incluye quizzes ilimitados, respuestas ilimitadas, 2 quizzes generados con IA al día, cargas de PDF o imágenes para la IA de hasta 10 MB, puntuación automática, quizzes de resultados, enlaces públicos, códigos QR, inserción y exportación a CSV. Personal (${personalMonthly.price} al mes, o ${personalYearly.price} al mes con pago anual) quita la marca de Formester y agrega temporizadores de cuenta regresiva, lógica condicional y kit de marca. Business (${businessMonthly.price} al mes) agrega envíos parciales, traducción a 109 idiomas, HubSpot, Salesforce, certificados PDF personalizados y la API REST v2.`,
   },
   {
     header: '¿Qué archivos y tipos de preguntas admite el generador de preguntas con IA?',
