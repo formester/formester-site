@@ -335,7 +335,7 @@ font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14.5px; line-h
 <p>The <a href="/blog/5-ways-to-view-responses-in-google-forms/">Responses tab</a> shows each submission with its score. Link the form to <a href="/blog/how-to-link-google-sheets-to-google-forms/">Google Sheets</a> for a spreadsheet view of every answer.</p>
 
 <h2 class="fmstr-cmp-mcq-body__h2">Want to do it even faster? Use Formester</h2>
-<p>If you want to skip the back-and-forth between ChatGPT and Google Forms, Formester's <a href="/ai-quiz-maker/">AI Quiz Maker</a> generates the questions, sets the answer keys, and ships the quiz in one step.</p>
+<p>If you want to skip the back-and-forth between ChatGPT and Google Forms, Formester's <a href="/ai-quiz-maker/">AI Quiz Maker</a> generates the questions, sets the answer keys, and ships the quiz in one step. For a longer graded test, use the <a href="/test-creator/">AI test generator</a>.</p>
 <p>Type a prompt like "Create a 10-question multiple choice quiz on digital marketing." The AI generates the full quiz instantly with question text, options, correct answers, and point values configured. You can then:</p>
 <ul>
 <li>Edit the questions or answers</li>

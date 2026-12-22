@@ -114,9 +114,7 @@
               <header class="fmstr-cmp-inputs__header">
                 <span class="fmstr-cmp-inputs__eyebrow">En bref</span>
                 <h2 id="fmstr-cmp-inputs-heading" class="fmstr-cmp-inputs__heading">Entrées et types de questions</h2>
-                <p class="fmstr-cmp-inputs__subhead">
-                  La vraie liste des fonctionnalités. Rien de caché dans une page de tarifs.
-                </p>
+                <p class="fmstr-cmp-inputs__subhead">Ce que vous pouvez importer, et les questions que vous obtenez.</p>
               </header>
 
               <div class="fmstr-cmp-inputs__card">
@@ -157,23 +155,23 @@
                   </h2>
                   <div class="fmstr-cmp-tc-quality-control__body">
                     <p>
-                      Quand l’IA rédige un test, elle choisit le bon type pour chaque question, écrit des distracteurs
-                      plausibles plutôt que des choix évidents à éliminer, et établit le corrigé au fur et à mesure. Les
-                      questions à choix multiple ont quatre options dont deux sont vraiment crédibles, et non une bonne
-                      réponse et trois blagues. Les réponses courtes ont un critère d’acceptation clair. Les vrai ou
-                      faux évitent les pièges de la double négation. Ce sont les petites décisions qu’un concepteur de
-                      tests prend normalement à la main pour chaque question.
+                      Quand Formester rédige un test, il choisit le bon type pour chaque question, écrit des
+                      distracteurs plausibles plutôt que des choix évidents à éliminer, et établit le corrigé au fur et
+                      à mesure. Les questions à choix multiple ont quatre options dont deux sont vraiment crédibles, et
+                      non une bonne réponse et trois blagues. Les réponses courtes ont un critère d’acceptation clair.
+                      Les vrai ou faux évitent les pièges de la double négation. Ce sont les petites décisions qu’un
+                      concepteur de tests prend normalement à la main pour chaque question.
                     </p>
                     <p>
                       Chaque brouillon s’ouvre dans l’éditeur Formester, jamais sous une forme figée. Reformulez
                       l’énoncé, changez un distracteur, modifiez la difficulté, régénérez une seule question ou modifiez
-                      le corrigé. L’IA s’occupe des 80 % évidents. L’éditeur est l’endroit où les 20 % restants
+                      le corrigé. Le brouillon couvre les 80 % évidents. L’éditeur est l’endroit où les 20 % restants
                       reçoivent un jugement humain.
                     </p>
                   </div>
                 </div>
                 <aside class="fmstr-cmp-tc-quality-control__card">
-                  <span class="fmstr-cmp-tc-quality-control__pill">Ce que l’IA gère automatiquement</span>
+                  <span class="fmstr-cmp-tc-quality-control__pill">Ce qui est géré automatiquement</span>
                   <h3 class="fmstr-cmp-tc-quality-control__card-title">
                     Cinq décisions que vous n’avez plus à prendre.
                   </h3>
@@ -195,7 +193,7 @@
     </section>
 
     <FeatureShowcase
-      description="Créez et lancez rapidement un test complet grâce à l’IA. Suivez ces étapes simples pour générer les questions, personnaliser votre test et commencer à recevoir des réponses sans travail manuel."
+      description="Créez et lancez rapidement un test complet. Suivez ces étapes simples pour générer les questions, personnaliser votre test et commencer à recevoir des réponses sans travail manuel."
       steps
       :title="stepsTitle"
       :itemList="steps"
@@ -210,11 +208,10 @@
               <header class="fmstr-cmp-tc-why-pick__header">
                 <span class="fmstr-cmp-tc-why-pick__eyebrow">Pourquoi choisir Formester</span>
                 <h2 id="fmstr-cmp-tc-why-pick-heading" class="fmstr-cmp-tc-why-pick__heading">
-                  Pourquoi les enseignants et les formateurs choisissent Formester pour générer leurs tests avec l’IA
+                  Pourquoi les enseignants et les formateurs choisissent Formester
                 </h2>
                 <p class="fmstr-cmp-tc-why-pick__sub">
-                  Six raisons qui font revenir les enseignants et les responsables formation, tirées de l’usage réel du
-                  produit, pas d’une liste de fonctionnalités.
+                  Ce que vous obtenez en créant un test ou un examen avec Formester.
                 </p>
               </header>
 
@@ -223,13 +220,13 @@
                   <span class="fmstr-cmp-tc-why-pick__icon" aria-hidden="true">
                     <IconShieldCheck :size="22" />
                   </span>
-                  <h3 class="fmstr-cmp-tc-why-pick__title">Un générateur de tests IA dans l’offre gratuite</h3>
+                  <h3 class="fmstr-cmp-tc-why-pick__title">Commencez gratuitement</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Générez un test complet à partir d’un prompt, du PDF d’un programme ou d’une liste de questions
                     avant de décider de payer. Vous pouvez aussi
                     <a :href="lp('/ai-form-generator/#ai-form-builder')"
                       >transformer ce même contenu en formulaire modifiable avec l’IA</a
-                    >. Sans carte bancaire, sans fin d’essai, sans filigrane sur le test imprimé.
+                    >. Sans carte bancaire, sans fin d’essai.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -249,8 +246,8 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Des types de questions variés dans un même test</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Choix multiple, vrai/faux, réponse courte et association cohabitent dans le même test. L’IA choisit
-                    le bon type pour chaque question au lieu d’enchaîner 20 QCM d’affilée.
+                    Choix multiple, vrai/faux, liste déroulante et réponse courte cohabitent dans le même test.
+                    Formester choisit le bon type pour chaque question au lieu d’enchaîner 20 QCM d’affilée.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -259,7 +256,7 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Chaque brouillon est modifiable</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Ce que produit l’IA est un premier jet, jamais le dernier mot. Reformulez un énoncé, régénérez une
+                    Ce que vous obtenez est un premier jet, jamais le dernier mot. Reformulez un énoncé, régénérez une
                     seule question, changez la difficulté, remplacez un distracteur ou partez d’un modèle. Rien n’est
                     figé.
                   </p>
@@ -274,8 +271,7 @@
                     <a :href="lp('/blog/how-to-pre-fill-forms-for-certificates-and-feedback/')"
                       >un certificat (en anglais)</a
                     >
-                    s’il réussit et vers le module suivant s’il fait un sans-faute. L’offre Personal débloque toute la
-                    logique conditionnelle.
+                    s’il réussit et vers le module suivant s’il fait un sans-faute.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -361,7 +357,7 @@
             <div class="fmstr-cmp-who-uses-formester__inner">
               <header class="fmstr-cmp-who-uses-formester__header">
                 <h2 id="fmstr-cmp-who-uses-formester-heading" class="fmstr-cmp-who-uses-formester__heading">
-                  Qui utilise le générateur de tests IA de Formester
+                  Qui utilise Formester
                 </h2>
                 <p class="fmstr-cmp-who-uses-formester__subhead">
                   Chaque test a un rôle à jouer. Voici comment Formester répond aux besoins que nous voyons le plus
@@ -399,9 +395,9 @@
                   Les résultats de vos tests, prêts pour l’IA que vous utilisez déjà.
                 </h2>
                 <p class="fmstr-cmp-tc-api-mcp__intro">
-                  Chaque test Formester est livré avec une API REST et un serveur MCP : les notes ne s’arrêtent pas à un
+                  Vous récupérez les résultats par notre serveur MCP ou l’API REST : les notes ne s’arrêtent pas à un
                   fichier CSV. Envoyez les résultats vers votre LMS. Transmettez les données de chaque question à un
-                  copilote pédagogique. Aucun autre outil de cette liste ne propose MCP.
+                  copilote pédagogique.
                 </p>
               </header>
 
@@ -439,7 +435,6 @@
                   <div class="fmstr-cmp-tc-api-mcp__chips">
                     <span class="fmstr-cmp-tc-api-mcp__chip">Jeton en libre-service</span>
                     <span class="fmstr-cmp-tc-api-mcp__chip">Webhooks</span>
-                    <span class="fmstr-cmp-tc-api-mcp__chip">Offre Business ou supérieure</span>
                   </div>
                   <p class="fmstr-cmp-tc-api-mcp__body">
                     Envoyez les notes vers votre LMS, importez les résultats par question dans un carnet de notes ou
@@ -596,7 +591,7 @@ const lp = useLocalePath()
 const PAGE_URL = 'https://formester.com/fr/generateur-de-qcm/'
 const TITLE = 'Générateur de QCM et d’examens IA gratuit | Formester'
 const DESCRIPTION =
-  'Générateur de QCM et d’examens IA gratuit : transformez un PDF, un prompt ou une URL en test chronométré avec corrigé, points négatifs et notation automatique.'
+  'Générateur de QCM et d’examens IA gratuit : transformez un PDF, vos notes ou un prompt en test avec corrigé, points négatifs et notation automatique.'
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 const heroTitle = [
@@ -646,7 +641,7 @@ const demoCards = [
     kind: 'En classe',
     title: 'Contrôle de biologie : la cellule',
     seconds: 42,
-    source: 'Prompt IA simple',
+    source: 'Prompt simple',
     output: '20 QCM et 5 questions à réponse courte',
     count: 25,
     intro:
@@ -682,7 +677,7 @@ const demoCards = [
     kind: 'Entreprise',
     title: 'Test de conformité sur le harcèlement au travail',
     seconds: 28,
-    source: 'Prompt IA simple',
+    source: 'Prompt simple',
     output: '20 QCM et 5 questions à réponse courte',
     count: 25,
     intro:
@@ -770,21 +765,21 @@ const inputRows = [
     icon: IconUploadTray,
     name: 'Ce que vous pouvez importer',
     meta: 'Documents sources',
-    desc: 'PDF, DOCX, PPTX, TXT, texte collé, prompts, URL et liens de cours sur YouTube. Jusqu’à 100 pages ou 50 Mo par fichier avec l’offre gratuite. 500 pages avec les offres payantes.',
-    pills: ['PDF', 'DOCX', 'PPTX', 'TXT', 'URL', 'YouTube', 'Prompt'],
+    desc: 'Des PDF, des images (PNG, JPG, GIF ou WebP), un prompt, ou des notes et des questions que vous collez. Jusqu’à 10 fichiers à la fois. Chaque fichier peut peser jusqu’à 10 Mo.',
+    pills: ['PDF', 'Images', 'Prompt', 'Texte collé'],
   },
   {
     icon: IconListBullets,
     name: 'Les types de questions obtenus',
     meta: 'Formats produits',
-    desc: 'Choix multiple, vrai ou faux, texte à trous, réponse courte, association, réponse numérique et question ouverte. Mélangez les types dans un même test, attribuez des points à chaque question et extrayez le corrigé avant de publier.',
-    pills: ['QCM', 'Vrai ou faux', 'Texte à trous', 'Réponse courte', 'Association', 'Numérique', 'Ouverte'],
+    desc: 'Formester rédige des questions à choix multiple, vrai ou faux, à liste déroulante et à choix d’images, toutes notées automatiquement. Vous pouvez ajouter des textes à trous, des réponses courtes et des questions ouvertes dans le même test. Attribuez les points et vérifiez le corrigé avant de publier.',
+    pills: ['QCM', 'Vrai ou faux', 'Texte à trous', 'Réponse courte', 'Liste déroulante', 'Choix d’images', 'Ouverte'],
   },
   {
     icon: IconTranslate,
     name: 'Langues',
     meta: 'Résultat',
-    desc: 'Plus de 180 langues, dont l’anglais, l’espagnol, le français, l’hindi, l’arabe, le mandarin, le japonais, l’allemand, le portugais et le turc.',
+    desc: 'De nombreuses langues, dont l’anglais, l’espagnol, le français, l’hindi, l’arabe, le mandarin, le japonais, l’allemand, le portugais et le turc.',
   },
 ]
 
@@ -803,7 +798,7 @@ const qualityChecks = [
   },
   {
     name: 'Des types de questions variés',
-    text: ' entre QCM, vrai/faux, réponse courte et association, au lieu de 20 QCM d’affilée.',
+    text: ' entre QCM, vrai/faux et réponse courte, au lieu de 20 QCM d’affilée.',
   },
   {
     name: 'Les mots indices signalés',
@@ -819,7 +814,7 @@ const stepsTitle = [{ text: 'Comment créer un test en quelques secondes', highl
 const steps = [
   {
     id: 1,
-    title: 'Générez le test avec l’IA',
+    title: 'Générez votre test',
     description_markdown:
       'Connectez-vous, cliquez sur **New Form** et choisissez **AI Quiz**. Tapez votre prompt, par exemple « Test sur le changement climatique », et cliquez sur **Generate**.',
     cardImage: strapiImage(
@@ -1059,8 +1054,8 @@ const faqCategories = [
       },
       {
         header: 'Existe-t-il un outil gratuit pour créer un examen en ligne pour les enseignants ?',
-        body: 'Oui. Formester est gratuit pour commencer. Les enseignants peuvent générer un examen à partir de notes ou d’un PDF, ajouter un chronomètre et des sections, et le partager par lien. Les questions objectives sont notées automatiquement, et la correction par IA propose des notes pour les réponses rédigées.',
-        body_markdown: `Oui. Formester est gratuit pour commencer. Les enseignants peuvent générer un examen à partir de notes ou d’un PDF, ajouter un chronomètre et des sections, et le partager par lien. Les questions objectives sont notées automatiquement, et la [correction par IA](${lp('/ai-grading-software/')}) propose des notes pour les réponses rédigées.`,
+        body: 'Oui. Formester est gratuit pour commencer. Les enseignants peuvent générer un examen à partir de notes ou d’un PDF, le découper en sections et le partager par lien. Les questions objectives sont notées automatiquement, et la correction par IA propose des notes pour les réponses rédigées.',
+        body_markdown: `Oui. Formester est gratuit pour commencer. Les enseignants peuvent générer un examen à partir de notes ou d’un PDF, le découper en sections et le partager par lien. Les questions objectives sont notées automatiquement, et la [correction par IA](${lp('/ai-grading-software/')}) propose des notes pour les réponses rédigées.`,
       },
       {
         header: 'Quelle est la différence entre un créateur de tests et un créateur de quiz ?',
@@ -1069,7 +1064,7 @@ const faqCategories = [
       },
       {
         header: 'Comment fonctionne un générateur de tests IA ?',
-        body: 'Vous tapez un sujet comme « test d’algèbre de base » ou « quiz de formation à la sécurité au travail ». L’IA analyse votre demande et génère des questions pertinentes avec des choix de réponse. Vous pouvez ensuite modifier les questions, ajuster la difficulté, définir les points et publier le test.',
+        body: 'Vous tapez un sujet comme « test d’algèbre de base » ou « quiz de formation à la sécurité au travail ». Formester lit votre demande et génère des questions pertinentes avec des choix de réponse. Vous pouvez ensuite modifier les questions, ajuster la difficulté, définir les points et publier le test.',
       },
       {
         header: 'Qui peut utiliser un générateur de tests IA ?',
@@ -1081,33 +1076,34 @@ const faqCategories = [
       },
       {
         header: 'Quels formats de fichier puis-je importer ?',
-        body: 'PDF et TXT, jusqu’à 100 pages ou 50 Mo par fichier avec l’offre gratuite. Vous pouvez aussi coller du texte, indiquer une URL ou reprendre des formulaires d’autres plateformes comme Jotform, Typeform ou Google Forms. Combinez plusieurs sources si votre test doit couvrir plus d’un document.',
+        body: 'Vous pouvez importer des PDF et des images (PNG, JPG, GIF ou WebP), jusqu’à 10 fichiers à la fois. Chaque fichier peut peser jusqu’à 10 Mo. Vous pouvez aussi écrire un prompt, ou coller vos notes ou une liste de questions.',
       },
       {
         header: 'Le générateur de tests IA est-il gratuit ?',
-        body: 'Oui. Le générateur de tests IA de Formester est gratuit. Aucune carte bancaire n’est demandée à l’inscription, et vous pouvez générer et publier des tests avec l’offre gratuite. Les offres payantes débloquent votre propre image de marque, des intégrations avancées et des limites de réponses plus élevées.',
+        body: 'Oui. Vous vous inscrivez sans carte bancaire et vous pouvez générer et publier des tests gratuitement. La page des tarifs indique ce que les offres payantes ajoutent.',
+        body_markdown: `Oui. Vous vous inscrivez sans carte bancaire et vous pouvez générer et publier des tests gratuitement. La [page des tarifs](${lp('/pricing/')}) indique ce que les offres payantes ajoutent.`,
       },
       {
         header: 'Combien de questions puis-je générer à partir d’un seul fichier ?',
-        body: 'Vous pouvez générer un nombre illimité de questions.',
+        body: 'Le nombre de questions par test n’est pas limité. Indiquez dans le prompt combien vous en voulez, puis ajoutez-en dans l’éditeur.',
       },
       {
-        header: 'Puis-je modifier les questions générées par l’IA ?',
+        header: 'Puis-je modifier les questions générées ?',
         body: 'Oui. Reformulez n’importe quel énoncé, changez un distracteur, modifiez une bonne réponse, ajustez les points ou régénérez une seule question sans toucher au reste. Rien n’est publié avant que vous cliquiez sur Publier.',
         body_markdown: `Oui. Reformulez n’importe quel énoncé, changez un distracteur, modifiez une bonne réponse, ajustez les points ou régénérez une seule question sans toucher au reste. Rien n’est publié avant que vous cliquiez sur **Publier**.`,
       },
       {
         header: 'Quels types de questions sont pris en charge ?',
-        body: 'Choix multiple, vrai ou faux, texte à trous, réponse courte, association, réponse numérique et question ouverte.',
+        body: 'Formester rédige des questions à choix multiple, vrai ou faux, à liste déroulante et à choix d’images, toutes notées automatiquement. Vous pouvez aussi ajouter des textes à trous, des réponses courtes et des questions ouvertes.',
       },
       {
         header: 'Génère-t-il un corrigé et des règles de notation ?',
-        body: 'Oui. Chaque test généré est livré avec un corrigé, des points par question et des points partiels facultatifs pour les questions en plusieurs parties. Notez automatiquement les questions objectives et corrigez les réponses courtes avec une relecture assistée par IA. Modifiez n’importe quelle note et laissez un commentaire à l’élève.',
-        body_markdown: `Oui. Chaque test généré est livré avec un corrigé, des points par question et des points partiels facultatifs pour les questions en plusieurs parties. Notez automatiquement les questions objectives et corrigez les réponses courtes avec une [relecture assistée par IA](${lp('/features/quiz-maker-features/')}). Modifiez n’importe quelle note et laissez un commentaire à l’élève.`,
+        body: 'Oui. Formester indique la bonne réponse et fixe les points de chaque question qu’il peut noter, et vous pouvez modifier les deux avant de publier. La note est calculée dès que l’élève envoie le test. Pour les réponses courtes, vous pouvez utiliser la relecture assistée par IA.',
+        body_markdown: `Oui. Formester indique la bonne réponse et fixe les points de chaque question qu’il peut noter, et vous pouvez modifier les deux avant de publier. La note est calculée dès que l’élève envoie le test. Pour les réponses courtes, vous pouvez utiliser la [relecture assistée par IA](${lp('/features/quiz-maker-features/')}).`,
       },
       {
         header: 'Les questions générées par l’IA sont-elles fiables ?',
-        body: 'Chaque question est vérifiée par rapport au document que vous avez importé, et signalée si on ne peut pas y répondre à partir de ce contenu.',
+        body: 'Les questions viennent du contenu que vous donnez, mais l’IA peut se tromper. Vérifiez chaque question et sa réponse avant de publier. Vous pouvez toutes les modifier.',
       },
     ],
   },
@@ -1116,7 +1112,7 @@ const faqCategories = [
     faqList: [
       {
         header: 'Comment créer un QCM avec l’IA ?',
-        body: 'Écrivez dans le champ ci-dessus le sujet et le nombre de questions voulu, par exemple dix questions à choix multiple sur la Révolution française. L’IA génère les questions avec les choix de réponse et le corrigé. Vous relisez ensuite tout dans l’éditeur, remplacez les distracteurs, ajustez les points et partagez le test par lien ou par QR code.',
+        body: 'Écrivez dans le champ ci-dessus le sujet et le nombre de questions voulu, par exemple dix questions à choix multiple sur la Révolution française. Formester génère les questions avec les choix de réponse et le corrigé. Vous relisez ensuite tout dans l’éditeur, remplacez les distracteurs, ajustez les points et partagez le test par lien ou par QR code.',
       },
       {
         header: 'Puis-je fixer une limite de temps pour mon test ?',
@@ -1124,16 +1120,16 @@ const faqCategories = [
         body_markdown: `Oui. Activez **Envois chronométrés** dans **Comportement du formulaire**, indiquez le temps en heures, minutes ou secondes et choisissez la page où le chronomètre démarre. Pour les examens, vous pouvez associer le chronomètre aux points négatifs. Ce guide montre les deux : [comment créer un examen chronométré avec points négatifs (en anglais)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
-        header: 'L’IA génère-t-elle aussi les bonnes réponses ?',
-        body: 'Oui. Le générateur de tests IA de Formester crée les questions et propose aussi les bonnes réponses.',
+        header: 'Les bonnes réponses sont-elles aussi générées ?',
+        body: 'Oui. Formester rédige les questions et propose la bonne réponse pour chacune. Vérifiez-les avant de publier.',
       },
       {
         header: 'Les candidats peuvent-ils faire une pause et reprendre plus tard ?',
-        body: 'Oui, les élèves peuvent enregistrer leur progression et reprendre plus tard. Pratique pour les longs tests ou les connexions instables.',
+        body: 'Oui. Les candidats peuvent enregistrer leur progression et terminer plus tard, ce qui aide pour les longs tests.',
       },
       {
         header: 'Puis-je prévisualiser mon test avant de le partager ?',
-        body: 'Oui. Avant de publier, vous pouvez prévisualiser votre test généré par IA pour voir exactement ce que verront les candidats.',
+        body: 'Oui. Avant de publier, vous pouvez prévisualiser votre test pour voir exactement ce que verront les candidats.',
       },
       {
         header: 'À qui appartiennent les tests que je crée ?',
@@ -1146,7 +1142,7 @@ const faqCategories = [
     faqList: [
       {
         header: 'Quel est le meilleur générateur de tests IA pour les enseignants ?',
-        body: 'Formester fait partie des meilleurs. Il crée des tests avec l’IA, note les réponses automatiquement, accepte le multimédia et reste simple à utiliser.',
+        body: 'Choisissez un outil qui rédige des questions à partir de vos notes ou de votre PDF, vous laisse modifier chaque question et note les réponses pour vous. Formester fait les trois, et vous pouvez commencer gratuitement. Si vous cherchez surtout des jeux en direct pour la classe, un outil comme Kahoot convient mieux.',
       },
       {
         header: 'Quel outil permet de créer son propre quiz ?',
@@ -1154,7 +1150,7 @@ const faqCategories = [
       },
       {
         header: 'Quel est le meilleur logiciel pour créer des tests ?',
-        body: 'Formester fait partie des meilleurs outils pour créer des tests. Il propose la génération de tests par IA, la notation automatique, le fonctionnement hors ligne et des statistiques détaillées.',
+        body: 'Tout dépend du test. Si vous voulez un test noté à partir d’un PDF ou d’un prompt, Formester rédige les questions, établit le corrigé et note les réponses. Si vous devez surveiller les candidats par webcam, il vous faudra un outil de surveillance à part.',
       },
     ],
   },
@@ -1264,7 +1260,7 @@ useJsonld({
       name: 'Générateur de QCM IA de Formester',
       inLanguage: 'fr',
       description:
-        'Transformez un PDF, un prompt ou une URL en test noté en quelques secondes. Générez les questions, le corrigé et les règles de notation avec l’IA, puis modifiez, publiez et notez automatiquement au même endroit.',
+        'Transformez un PDF, vos notes ou un prompt en test noté en quelques secondes. Générez les questions, le corrigé et les règles de notation avec l’IA, puis modifiez, publiez et notez automatiquement au même endroit.',
       publisher: { '@id': 'https://formester.com/#organization' },
       offers: [englishPlans.free, englishPlans.personalMonthly].map((plan, i) => ({
         '@type': 'Offer',

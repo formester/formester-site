@@ -63,7 +63,7 @@ export default {
       surveys: 'AI Survey Generator',
       questionnaires: 'Questionnaire Maker',
       quizzes: 'AI Quiz Maker',
-      tests: 'AI Test Creator',
+      tests: 'AI Test Generator',
       pricing: 'Pricing',
       about: 'About',
       security: 'Security',

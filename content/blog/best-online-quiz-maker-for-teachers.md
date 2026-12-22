@@ -248,6 +248,8 @@ Traditional tests take more time to prepare and grade. They’re also less inter
 
 * Eco-friendly, as they reduce paper use.
 
+If you need a graded test or exam, an [AI test generator](/test-creator/) can write the questions and the answer key from your notes or a PDF.
+
 ### Types of Quizzes You Can Create
 With these quiz makers, you can design various types of quizzes:
 

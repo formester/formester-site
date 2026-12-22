@@ -169,7 +169,7 @@
             <NuxtLink to="/poll-maker/" class="site-footer__link">AI Poll Maker</NuxtLink>
           </li>
           <li>
-            <NuxtLink to="/test-creator/" class="site-footer__link">AI Test Creator</NuxtLink>
+            <NuxtLink to="/test-creator/" class="site-footer__link">AI Test Generator</NuxtLink>
           </li>
           <li>
             <NuxtLink to="/ai-survey-generator/" class="site-footer__link">AI Survey Generator</NuxtLink>

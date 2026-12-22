@@ -12,16 +12,16 @@
     "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
   },
   "i18n/messages/de.js": {
-    "i18n/messages/en.js": "55072aaa150447e8a4f52f75ed6c884fd8ac8dfc"
+    "i18n/messages/en.js": "ece3dc3deb0c644bff98fed540a8505b1ab22983"
   },
   "i18n/messages/es.js": {
-    "i18n/messages/en.js": "55072aaa150447e8a4f52f75ed6c884fd8ac8dfc"
+    "i18n/messages/en.js": "ece3dc3deb0c644bff98fed540a8505b1ab22983"
   },
   "i18n/messages/fr.js": {
-    "i18n/messages/en.js": "55072aaa150447e8a4f52f75ed6c884fd8ac8dfc"
+    "i18n/messages/en.js": "ece3dc3deb0c644bff98fed540a8505b1ab22983"
   },
   "i18n/messages/pt.js": {
-    "i18n/messages/en.js": "55072aaa150447e8a4f52f75ed6c884fd8ac8dfc"
+    "i18n/messages/en.js": "ece3dc3deb0c644bff98fed540a8505b1ab22983"
   },
   "pages/ai-form-generator.de.vue": {
     "pages/ai-form-generator.vue": "e4b708bc8c9da086361636bd741f8a1878db9827"
@@ -48,16 +48,16 @@
     "pages/ai-grading-software.vue": "c98c5c9d5b2d500dbbf4efd46c6f9118a7574a67"
   },
   "pages/ai-quiz-maker.de.vue": {
-    "pages/ai-quiz-maker.vue": "9e8c1f51f5ef35683c4e24a4acdd8f9c05ca8c9c"
+    "pages/ai-quiz-maker.vue": "2e413aaa31a33b7eb82c46aec093a0fce7d7949a"
   },
   "pages/ai-quiz-maker.es.vue": {
-    "pages/ai-quiz-maker.vue": "9e8c1f51f5ef35683c4e24a4acdd8f9c05ca8c9c"
+    "pages/ai-quiz-maker.vue": "2e413aaa31a33b7eb82c46aec093a0fce7d7949a"
   },
   "pages/ai-quiz-maker.fr.vue": {
-    "pages/ai-quiz-maker.vue": "9e8c1f51f5ef35683c4e24a4acdd8f9c05ca8c9c"
+    "pages/ai-quiz-maker.vue": "2e413aaa31a33b7eb82c46aec093a0fce7d7949a"
   },
   "pages/ai-quiz-maker.pt.vue": {
-    "pages/ai-quiz-maker.vue": "9e8c1f51f5ef35683c4e24a4acdd8f9c05ca8c9c"
+    "pages/ai-quiz-maker.vue": "2e413aaa31a33b7eb82c46aec093a0fce7d7949a"
   },
   "pages/ai-survey-generator.de.vue": {
     "pages/ai-survey-generator.vue": "2f4457b07ef3aa33e65ffdae86dfb4ac8e2269c5"
@@ -372,16 +372,16 @@
     "pages/tally-forms-alternative.vue": "918984f8a678123ce811aa5bd1514bbd9f6b74ab"
   },
   "pages/test-creator.de.vue": {
-    "pages/test-creator.vue": "962eaf4428079ade77cb16e9c7a913758c873d03"
+    "pages/test-creator.vue": "1b10945abdb5efe07de4e60c56d5d239c924f67c"
   },
   "pages/test-creator.es.vue": {
-    "pages/test-creator.vue": "962eaf4428079ade77cb16e9c7a913758c873d03"
+    "pages/test-creator.vue": "1b10945abdb5efe07de4e60c56d5d239c924f67c"
   },
   "pages/test-creator.fr.vue": {
-    "pages/test-creator.vue": "962eaf4428079ade77cb16e9c7a913758c873d03"
+    "pages/test-creator.vue": "1b10945abdb5efe07de4e60c56d5d239c924f67c"
   },
   "pages/test-creator.pt.vue": {
-    "pages/test-creator.vue": "962eaf4428079ade77cb16e9c7a913758c873d03"
+    "pages/test-creator.vue": "1b10945abdb5efe07de4e60c56d5d239c924f67c"
   },
   "pages/tools/fillable-pdf-creator.de.vue": {
     "pages/tools/fillable-pdf-creator.vue": "48b1f095cdd93b1f50b2e0646bdb6dd3e1a06455"

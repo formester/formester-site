@@ -95,7 +95,7 @@
               </li>
               <li class="mt-2">
                 <NuxtLink to="/test-creator/" class="footer__link"
-                  >AI Test Creator</NuxtLink
+                  >AI Test Generator</NuxtLink
                 >
               </li>
               <li class="mt-2">

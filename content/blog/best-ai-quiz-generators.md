@@ -46,7 +46,7 @@ Formester is an AI quiz generator for teachers, trainers, HR teams, and marketer
 
 * **Unlimited Free Quizzes & Auto-Scoring:** Build unlimited quizzes and collect unlimited responses on the Free plan, with weighted points, negative marking, outcome routing, and instant answer explanations.
 
-* **Multilingual Support:** Translate quizzes into [109 supported languages (80+ advertised)](/ai-powered-multilingual-forms/) on the Business plan.
+* **Multilingual Support:** Translate quizzes into [109 supported languages](/ai-powered-multilingual-forms/) on the Business plan.
 
 * **Set Time Limits:** Add a built-in countdown timer on the Personal plan and up, plus start/close dates and response limits.
 

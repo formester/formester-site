@@ -116,9 +116,7 @@
                 <h2 id="fmstr-cmp-inputs-heading" class="fmstr-cmp-inputs__heading">
                   Material de partida y tipos de preguntas
                 </h2>
-                <p class="fmstr-cmp-inputs__subhead">
-                  La lista honesta. Sin funciones escondidas en una página de precios.
-                </p>
+                <p class="fmstr-cmp-inputs__subhead">Lo que puedes subir y las preguntas que recibes.</p>
               </header>
 
               <div class="fmstr-cmp-inputs__card">
@@ -159,23 +157,23 @@
                   </h2>
                   <div class="fmstr-cmp-tc-quality-control__body">
                     <p>
-                      Cuando la IA redacta un examen, elige el tipo adecuado para cada pregunta, escribe distractores
-                      creíbles en lugar de opciones de relleno y define la clave de respuestas sobre la marcha. Las
-                      preguntas de opción múltiple tienen cuatro opciones, de las que dos son candidatas reales, no una
-                      correcta y tres bromas. Las de respuesta corta llevan un criterio claro de lo que se acepta. Las
-                      de verdadero o falso evitan la trampa de la doble negación. Son las pequeñas decisiones que quien
-                      diseña un examen suele tomar a mano en cada pregunta.
+                      Cuando Formester redacta un examen, elige el tipo adecuado para cada pregunta, escribe
+                      distractores creíbles en lugar de opciones de relleno y define la clave de respuestas sobre la
+                      marcha. Las preguntas de opción múltiple tienen cuatro opciones, de las que dos son candidatas
+                      reales, no una correcta y tres bromas. Las de respuesta corta llevan un criterio claro de lo que
+                      se acepta. Las de verdadero o falso evitan la trampa de la doble negación. Son las pequeñas
+                      decisiones que quien diseña un examen suele tomar a mano en cada pregunta.
                     </p>
                     <p>
                       Cada borrador llega al editor de Formester, nunca como un resultado cerrado. Reescribe el
                       enunciado, cambia un distractor, ajusta la dificultad, vuelve a generar una sola pregunta o
-                      corrige la clave de respuestas. La IA se encarga del 80% más obvio, y en el editor tú aplicas tu
+                      corrige la clave de respuestas. El borrador cubre el 80% más obvio, y en el editor tú aplicas tu
                       criterio al 20% restante.
                     </p>
                   </div>
                 </div>
                 <aside class="fmstr-cmp-tc-quality-control__card">
-                  <span class="fmstr-cmp-tc-quality-control__pill">De qué se encarga la IA automáticamente</span>
+                  <span class="fmstr-cmp-tc-quality-control__pill">Lo que se resuelve automáticamente</span>
                   <h3 class="fmstr-cmp-tc-quality-control__card-title">Cinco decisiones que no tienes que tomar</h3>
                   <ul class="fmstr-cmp-tc-quality-control__list">
                     <li v-for="check in qualityChecks" :key="check.name" class="fmstr-cmp-tc-quality-control__item">
@@ -195,7 +193,7 @@
     </section>
 
     <FeatureShowcase
-      description="Crea y publica rápidamente un examen completo con IA. Sigue estos pasos sencillos para generar preguntas, personalizar tu examen y empezar a recibir respuestas sin trabajo manual."
+      description="Crea y publica rápidamente un examen completo. Sigue estos pasos sencillos para generar preguntas, personalizar tu examen y empezar a recibir respuestas sin trabajo manual."
       steps
       :title="stepsTitle"
       :itemList="steps"
@@ -210,11 +208,10 @@
               <header class="fmstr-cmp-tc-why-pick__header">
                 <span class="fmstr-cmp-tc-why-pick__eyebrow">Por qué Formester</span>
                 <h2 id="fmstr-cmp-tc-why-pick-heading" class="fmstr-cmp-tc-why-pick__heading">
-                  Por qué docentes y capacitadores eligen Formester como generador de exámenes con IA
+                  Por qué docentes y capacitadores eligen Formester
                 </h2>
                 <p class="fmstr-cmp-tc-why-pick__sub">
-                  Seis razones por las que vuelven docentes y responsables de capacitación. Salen de cómo se usa
-                  realmente el producto, no de una lista de funciones.
+                  Esto es lo que obtienes al crear un test o un examen con Formester.
                 </p>
               </header>
 
@@ -223,13 +220,13 @@
                   <span class="fmstr-cmp-tc-why-pick__icon" aria-hidden="true">
                     <IconShieldCheck :size="22" />
                   </span>
-                  <h3 class="fmstr-cmp-tc-why-pick__title">Generador de exámenes con IA en el plan Free</h3>
+                  <h3 class="fmstr-cmp-tc-why-pick__title">Empieza gratis</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Genera un examen completo con un prompt, el PDF de un temario o una lista de preguntas antes de
                     decidir si quieres pagar. También puedes
                     <a :href="lp('/ai-form-generator/#ai-form-builder')"
                       >convertir ese mismo material en un formulario editable con IA</a
-                    >. Sin tarjeta de crédito, sin período de prueba que venza y sin marca de agua en el examen impreso.
+                    >. Sin tarjeta de crédito y sin período de prueba que venza.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -249,8 +246,8 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Varios tipos de preguntas en un mismo examen</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Opción múltiple, verdadero o falso, respuesta corta y relacionar columnas conviven en el mismo
-                    examen. La IA elige el tipo adecuado para cada pregunta en lugar de poner 20 de opción múltiple
+                    Opción múltiple, verdadero o falso, lista desplegable y respuesta corta caben en el mismo examen.
+                    Formester elige el tipo adecuado para cada pregunta en lugar de poner 20 de opción múltiple
                     seguidas.
                   </p>
                 </article>
@@ -260,7 +257,7 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Todos los borradores se pueden editar</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Lo que genera la IA es el primer borrador, nunca la última palabra. Reescribe un enunciado, vuelve a
+                    Lo que recibes es un primer borrador, nunca la última palabra. Reescribe un enunciado, vuelve a
                     generar una pregunta, cambia la dificultad, sustituye un distractor o parte de una plantilla. Nada
                     queda fijo.
                   </p>
@@ -275,8 +272,7 @@
                     <a :href="lp('/blog/how-to-pre-fill-forms-for-certificates-and-feedback/')"
                       >un certificado (en inglés)</a
                     >
-                    a quien apruebe y al siguiente módulo a quien lo haga perfecto. El plan Personal incluye toda la
-                    lógica condicional.
+                    a quien apruebe y al siguiente módulo a quien lo haga perfecto.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -361,7 +357,7 @@
             <div class="fmstr-cmp-who-uses-formester__inner">
               <header class="fmstr-cmp-who-uses-formester__header">
                 <h2 id="fmstr-cmp-who-uses-formester-heading" class="fmstr-cmp-who-uses-formester__heading">
-                  Quién usa el generador de exámenes con IA de Formester
+                  Quién usa Formester
                 </h2>
                 <p class="fmstr-cmp-who-uses-formester__subhead">
                   Cada examen tiene una función. Así encaja Formester en las que más vemos. Las plantillas están en
@@ -399,9 +395,9 @@
                   Los resultados de tus exámenes, listos para la IA que ya usas
                 </h2>
                 <p class="fmstr-cmp-tc-api-mcp__intro">
-                  Cada examen de Formester incluye una API REST y un servidor MCP, así que las notas no se quedan en un
-                  CSV. Lleva los resultados a tu LMS. Envía los datos de cada pregunta a un copiloto para la enseñanza.
-                  Nadie más en esta lista ofrece MCP.
+                  Puedes obtener los resultados con nuestro servidor MCP o la API REST, así que las notas no se quedan
+                  en un CSV. Lleva los resultados a tu LMS. Envía los datos de cada pregunta a un copiloto para la
+                  enseñanza.
                 </p>
               </header>
 
@@ -439,7 +435,6 @@
                   <div class="fmstr-cmp-tc-api-mcp__chips">
                     <span class="fmstr-cmp-tc-api-mcp__chip">Token de autoservicio</span>
                     <span class="fmstr-cmp-tc-api-mcp__chip">Webhooks</span>
-                    <span class="fmstr-cmp-tc-api-mcp__chip">Plan Business o superior</span>
                   </div>
                   <p class="fmstr-cmp-tc-api-mcp__body">
                     Envía las notas a tu LMS, lleva el rendimiento por pregunta a tu libro de calificaciones o crea tu
@@ -594,7 +589,7 @@ const lp = useLocalePath()
 const PAGE_URL = 'https://formester.com/es/generador-de-examenes/'
 const TITLE = 'Generador de exámenes y tests con IA gratis | Formester'
 const DESCRIPTION =
-  'Generador de exámenes con IA gratis: convierte un PDF, un prompt o una URL en un test con tiempo, clave de respuestas, puntos negativos y calificación automática.'
+  'Generador de exámenes con IA gratis: convierte un PDF, tus apuntes o un prompt en un test con clave de respuestas, puntos negativos y calificación automática.'
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 const heroTitle = [
@@ -640,7 +635,7 @@ const demoCards = [
     kind: 'Clase',
     title: 'Examen parcial de biología: la célula',
     seconds: 42,
-    source: 'Prompt simple de IA',
+    source: 'Prompt simple',
     output: '20 preguntas de opción múltiple y 5 de respuesta corta',
     count: 25,
     intro:
@@ -676,7 +671,7 @@ const demoCards = [
     kind: 'Empresa',
     title: 'Examen de cumplimiento de RR. HH. contra el acoso',
     seconds: 28,
-    source: 'Prompt simple de IA',
+    source: 'Prompt simple',
     output: '20 preguntas de opción múltiple y 5 de respuesta corta',
     count: 25,
     intro:
@@ -764,21 +759,21 @@ const inputRows = [
     icon: IconUploadTray,
     name: 'Qué puedes subir',
     meta: 'Material de partida',
-    desc: 'PDF, DOCX, PPTX, TXT, texto pegado, prompts, URL y enlaces a clases en YouTube. Hasta 100 páginas o 50 MB por archivo en el plan Free. 500 páginas en los planes de pago.',
-    pills: ['PDF', 'DOCX', 'PPTX', 'TXT', 'URL', 'YouTube', 'Prompt'],
+    desc: 'PDF, imágenes (PNG, JPG, GIF o WebP), un prompt o apuntes y preguntas que pegues. Hasta 10 archivos a la vez. Cada archivo puede pesar hasta 10 MB.',
+    pills: ['PDF', 'Imágenes', 'Prompt', 'Texto pegado'],
   },
   {
     icon: IconListBullets,
     name: 'Qué tipos de preguntas recibes',
     meta: 'Formatos de salida',
-    desc: 'Opción múltiple, verdadero o falso, completar espacios, respuesta corta, relacionar columnas, numéricas y abiertas. Mezcla tipos de preguntas en un mismo examen, define los puntos de cada una y obtén la clave de respuestas antes de publicar.',
+    desc: 'Formester escribe preguntas de opción múltiple, verdadero o falso, lista desplegable y selección de imágenes, y todas se califican automáticamente. En el mismo examen puedes agregar preguntas de completar espacios, de respuesta corta y abiertas. Define los puntos y revisa la clave de respuestas antes de publicar.',
     pills: [
       'Opción múltiple',
       'Verdadero o falso',
       'Completar espacios',
       'Respuesta corta',
-      'Relacionar columnas',
-      'Numérica',
+      'Lista desplegable',
+      'Selección de imágenes',
       'Abierta',
     ],
   },
@@ -786,7 +781,7 @@ const inputRows = [
     icon: IconTranslate,
     name: 'Idiomas',
     meta: 'Resultado',
-    desc: 'Más de 180 idiomas, entre ellos inglés, español, francés, hindi, árabe, mandarín, japonés, alemán, portugués y turco.',
+    desc: 'Muchos idiomas, entre ellos inglés, español, francés, hindi, árabe, mandarín, japonés, alemán, portugués y turco.',
   },
 ]
 
@@ -805,7 +800,7 @@ const qualityChecks = [
   },
   {
     name: 'Variedad de preguntas',
-    text: ' entre opción múltiple, verdadero o falso, respuesta corta y relacionar columnas, en lugar de 20 de opción múltiple seguidas.',
+    text: ' entre opción múltiple, verdadero o falso y respuesta corta, en lugar de 20 de opción múltiple seguidas.',
   },
   {
     name: 'Palabras que dan pistas, señaladas',
@@ -821,7 +816,7 @@ const stepsTitle = [{ text: 'Cómo crear un examen en segundos', highlight: fals
 const steps = [
   {
     id: 1,
-    title: 'Genera el examen con IA',
+    title: 'Genera tu examen',
     description_markdown:
       'Inicia sesión, haz clic en **Nuevo formulario** y elige **Quiz con IA**. Escribe tu prompt, por ejemplo “Genera un examen sobre el cambio climático”, y haz clic en **Generar**.',
     cardImage: strapiImage(
@@ -1071,8 +1066,8 @@ const faqCategories = [
       },
       {
         header: '¿Hay un creador de exámenes online gratis para docentes?',
-        body: 'Sí. Empezar con Formester es gratis. Los docentes pueden generar un examen a partir de apuntes o un PDF, agregar un temporizador y secciones, y compartirlo como un enlace. Las preguntas objetivas se califican automáticamente, y la calificación con IA sugiere puntuaciones para las respuestas escritas.',
-        body_markdown: `Sí. Empezar con Formester es gratis. Los docentes pueden generar un examen a partir de apuntes o un PDF, agregar un temporizador y secciones, y compartirlo como un enlace. Las preguntas objetivas se califican automáticamente, y la [calificación con IA](${lp('/ai-grading-software/')}) sugiere puntuaciones para las respuestas escritas.`,
+        body: 'Sí. Empezar con Formester es gratis. Los docentes pueden generar un examen a partir de apuntes o un PDF, dividirlo en secciones y compartirlo como un enlace. Las preguntas objetivas se califican automáticamente, y la calificación con IA sugiere puntuaciones para las respuestas escritas.',
+        body_markdown: `Sí. Empezar con Formester es gratis. Los docentes pueden generar un examen a partir de apuntes o un PDF, dividirlo en secciones y compartirlo como un enlace. Las preguntas objetivas se califican automáticamente, y la [calificación con IA](${lp('/ai-grading-software/')}) sugiere puntuaciones para las respuestas escritas.`,
       },
       {
         header: '¿Cuál es la diferencia entre un examen y un quiz?',
@@ -1081,7 +1076,7 @@ const faqCategories = [
       },
       {
         header: '¿Cómo funciona un generador de exámenes con IA?',
-        body: 'Escribes un tema, como “examen de álgebra básica” o “quiz de seguridad laboral”. La IA analiza lo que escribiste y genera preguntas relevantes con opciones de respuesta. Después puedes editar las preguntas, ajustar la dificultad, definir los puntos y publicar el examen.',
+        body: 'Escribes un tema, como “examen de álgebra básica” o “quiz de seguridad laboral”. Formester lee lo que escribiste y genera preguntas relevantes con opciones de respuesta. Después puedes editar las preguntas, ajustar la dificultad, definir los puntos y publicar el examen.',
       },
       {
         header: '¿Quién puede usar una IA para hacer exámenes?',
@@ -1093,32 +1088,33 @@ const faqCategories = [
       },
       {
         header: '¿Qué formatos de archivo puedo subir?',
-        body: 'PDF y TXT, hasta 100 páginas o 50 MB por archivo en el plan Free. También puedes pegar texto, poner una URL o usar formularios de otras plataformas como Jotform, Typeform o Google Forms. Combina fuentes si tu examen tiene que cubrir más de un documento.',
+        body: 'Puedes subir PDF e imágenes (PNG, JPG, GIF o WebP), hasta 10 archivos a la vez. Cada archivo puede pesar hasta 10 MB. También puedes escribir un prompt o pegar tus apuntes o una lista de preguntas.',
       },
       {
         header: '¿El generador de exámenes con IA es gratis?',
-        body: 'Sí. El generador de exámenes con IA de Formester es gratis. No necesitas tarjeta de crédito para registrarte, y puedes generar y publicar exámenes en el plan Free. Los planes de pago agregan tu propia marca, integraciones avanzadas y límites de respuestas más altos.',
+        body: 'Sí. Te registras sin tarjeta de crédito y puedes generar y publicar exámenes gratis. Consulta qué agregan los planes de pago en la página de precios.',
+        body_markdown: `Sí. Te registras sin tarjeta de crédito y puedes generar y publicar exámenes gratis. Consulta qué agregan los planes de pago en la [página de precios](${lp('/pricing/')}).`,
       },
       {
         header: '¿Cuántas preguntas puedo generar con un solo archivo?',
-        body: 'Puedes generar un número ilimitado de preguntas.',
+        body: 'No hay límite de preguntas por examen. Indica en el prompt cuántas quieres y agrega más en el editor.',
       },
       {
-        header: '¿Puedo editar las preguntas que genera la IA?',
+        header: '¿Puedo editar las preguntas generadas?',
         body: 'Sí. Reescribe cualquier enunciado, cambia un distractor, corrige una respuesta, ajusta los puntos o vuelve a generar una sola pregunta sin tocar las demás. Nada se publica hasta que tú lo publicas.',
       },
       {
         header: '¿Qué tipos de preguntas admite?',
-        body: 'Opción múltiple, verdadero o falso, completar espacios, respuesta corta, relacionar columnas, numéricas y abiertas.',
+        body: 'Formester escribe preguntas de opción múltiple, verdadero o falso, lista desplegable y selección de imágenes, y todas se califican automáticamente. También puedes agregar preguntas de completar espacios, de respuesta corta y abiertas.',
       },
       {
         header: '¿Genera claves de respuestas y reglas de calificación?',
-        body: 'Sí. Cada examen generado incluye una clave de respuestas, puntos por pregunta y, si quieres, puntuación parcial en las preguntas de varias partes. Las preguntas objetivas se califican automáticamente y las respuestas cortas las calificas con revisión asistida por IA. Puedes cambiar cualquier puntuación y dejarle una nota al estudiante.',
-        body_markdown: `Sí. Cada examen generado incluye una clave de respuestas, puntos por pregunta y, si quieres, puntuación parcial en las preguntas de varias partes. Las preguntas objetivas se califican automáticamente y las respuestas cortas las calificas con [revisión asistida por IA](${lp('/features/quiz-maker-features/')}). Puedes cambiar cualquier puntuación y dejarle una nota al estudiante.`,
+        body: 'Sí. Formester marca la respuesta correcta y define los puntos de cada pregunta que puede calificar, y puedes cambiar ambas cosas antes de publicar. La puntuación se calcula en cuanto el estudiante envía el examen. Para las respuestas cortas puedes usar la revisión asistida por IA.',
+        body_markdown: `Sí. Formester marca la respuesta correcta y define los puntos de cada pregunta que puede calificar, y puedes cambiar ambas cosas antes de publicar. La puntuación se calcula en cuanto el estudiante envía el examen. Para las respuestas cortas puedes usar la [revisión asistida por IA](${lp('/features/quiz-maker-features/')}).`,
       },
       {
         header: '¿Qué tan precisas son las preguntas que genera la IA?',
-        body: 'Cada pregunta se compara con el material que subiste y se señala si no se puede responder a partir de él.',
+        body: 'Las preguntas salen del material que le das, pero la IA puede equivocarse. Revisa cada pregunta y su respuesta antes de publicar. Puedes editarlas todas.',
       },
     ],
   },
@@ -1127,7 +1123,7 @@ const faqCategories = [
     faqList: [
       {
         header: '¿Cómo creo preguntas de opción múltiple con IA?',
-        body: 'Escribe en el cuadro de arriba el tema y cuántas preguntas quieres, por ejemplo diez preguntas de opción múltiple sobre la Revolución francesa. La IA genera las preguntas con sus opciones y la clave de respuestas. Después revisas todo en el editor, cambias los distractores, ajustas los puntos y compartes el test con un enlace o un código QR.',
+        body: 'Escribe en el cuadro de arriba el tema y cuántas preguntas quieres, por ejemplo diez preguntas de opción múltiple sobre la Revolución francesa. Formester genera las preguntas con sus opciones y la clave de respuestas. Después revisas todo en el editor, cambias los distractores, ajustas los puntos y compartes el test con un enlace o un código QR.',
       },
       {
         header: '¿Puedo poner un límite de tiempo a mi examen?',
@@ -1135,16 +1131,16 @@ const faqCategories = [
         body_markdown: `Sí. Activa **Envíos con tiempo límite** en **Comportamiento del formulario**, define el tiempo en horas, minutos o segundos y elige la página en la que empieza a correr el reloj. En los exámenes puedes combinar el temporizador con puntos negativos. Esta guía muestra las dos cosas: [cómo crear un examen con tiempo y puntos negativos (en inglés)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
-        header: '¿La IA también genera las respuestas correctas?',
-        body: 'Sí. El generador de exámenes con IA de Formester no solo crea las preguntas, también sugiere las respuestas correctas.',
+        header: '¿También genera las respuestas correctas?',
+        body: 'Sí. Formester escribe las preguntas y sugiere la respuesta correcta de cada una. Revísalas antes de publicar.',
       },
       {
         header: '¿Se puede pausar el examen y seguir más tarde?',
-        body: 'Sí, los estudiantes pueden guardar su avance y seguir más tarde. Ideal para exámenes largos o conexiones a internet inestables.',
+        body: 'Sí. Los estudiantes pueden guardar su avance y terminar más tarde, algo útil en exámenes largos.',
       },
       {
         header: '¿Puedo ver el examen antes de compartirlo?',
-        body: 'Sí. Antes de publicar, puedes abrir una vista previa del examen generado con IA y ver exactamente cómo lo verán quienes lo hagan.',
+        body: 'Sí. Antes de publicar, puedes abrir una vista previa del examen y ver exactamente cómo lo verán quienes lo hagan.',
       },
       {
         header: '¿De quién son los exámenes que creo?',
@@ -1157,7 +1153,7 @@ const faqCategories = [
     faqList: [
       {
         header: '¿Cuál es el mejor generador de exámenes con IA para docentes?',
-        body: 'Formester es uno de los mejores. Crea exámenes con IA, califica las respuestas automáticamente, admite contenido multimedia y es fácil de usar.',
+        body: 'Elige uno que escriba preguntas a partir de tus apuntes o tu PDF, te deje editar cada pregunta y califique las respuestas por ti. Formester hace las tres cosas y puedes empezar gratis. Si buscas sobre todo juegos en vivo para la clase, te conviene más una herramienta como Kahoot.',
       },
       {
         header: '¿Qué herramienta sirve para crear tu propio quiz?',
@@ -1165,7 +1161,7 @@ const faqCategories = [
       },
       {
         header: '¿Cuál es el mejor software para crear exámenes?',
-        body: 'Formester está entre las mejores herramientas para crear exámenes. Ofrece generación de exámenes con IA, puntuación automática, soporte sin conexión y analítica detallada.',
+        body: 'Depende del examen. Si quieres un examen con puntuación a partir de un PDF o un prompt, Formester escribe las preguntas, define la clave de respuestas y califica. Si necesitas vigilar a los estudiantes por cámara web, te hará falta otra herramienta de supervisión.',
       },
     ],
   },
@@ -1275,7 +1271,7 @@ useJsonld({
       name: 'Generador de exámenes con IA de Formester',
       inLanguage: 'es',
       description:
-        'Convierte un PDF, un prompt o una URL en un examen con puntuación en segundos. Genera preguntas, clave de respuestas y reglas de calificación con IA, y después edita, publica y califica automáticamente en un solo lugar.',
+        'Convierte un PDF, tus apuntes o un prompt en un examen con puntuación en segundos. Genera preguntas, clave de respuestas y reglas de calificación con IA, y después edita, publica y califica automáticamente en un solo lugar.',
       publisher: { '@id': 'https://formester.com/#organization' },
       offers: [englishPlans.free, englishPlans.personalMonthly].map((plan, i) => ({
         '@type': 'Offer',
