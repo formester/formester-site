@@ -238,6 +238,15 @@ const toggle = (id) => {
   background: var(--gray-100);
 }
 
+/* Long labels, common in translations, wrap instead of pushing the page wider than a phone. */
+@media (max-width: 575px) {
+  .faq-cta {
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.4;
+  }
+}
+
 .faq-right {
   flex: 1;
   min-width: 0;

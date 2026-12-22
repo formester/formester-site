@@ -79,6 +79,14 @@ defineProps({
   margin: var(--space-8) auto 0;
 }
 
+@media (max-width: 575px) {
+  .jot-others__all {
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.4;
+  }
+}
+
 .jot-others__tile h3 {
   font-size: 17px;
   font-weight: var(--fw-bold);
