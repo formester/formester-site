@@ -272,7 +272,7 @@ const reasons = {
   items: [
     {
       icon: IconGridFour,
-      title: 'El plan gratis de Jotform es pequeño',
+      title: 'El plan gratis de Jotform es muy limitado',
       text: 'Jotform Free se queda en 5 formularios, 100 envíos al mes y 10 pagos al mes. Los envíos almacenados tienen un tope de 500 en total, incluidos los antiguos.',
     },
     {
@@ -315,7 +315,7 @@ const pickGuide = {
       icon: IconCalendar,
       title: 'Inscripción a eventos con pagos',
       paragraphs: [
-        'Formester cobra las inscripciones a eventos en todos los planes, sin comisión. Agrega un campo de pago al formulario y conecta Stripe, PayPal o Authorize.Net.',
+        'Formester acepta pagos de inscripciones a eventos en todos los planes, sin comisión. Agrega un campo de pago al formulario y conecta Stripe, PayPal o Authorize.Net.',
         [
           'Empieza con la ',
           {
@@ -435,7 +435,7 @@ const moveSteps = {
     {
       title: 'Agrega lo que el importador de Jotform no copia',
       description:
-        'Formester importa preguntas, páginas, estilos y las reglas de lógica que puede emparejar. Agrega a mano los campos de pago y los widgets que falten, y revisa las fórmulas, las claves de reCAPTCHA y los campos de citas. La lógica condicional requiere Formester Personal, a US$12 al mes con pago anual.',
+        'Formester importa preguntas, páginas, estilos y las reglas de lógica que puede reproducir. Agrega a mano los campos de pago y los widgets que falten, y revisa las fórmulas, las claves de reCAPTCHA y los campos de citas. La lógica condicional requiere Formester Personal, a US$12 al mes con pago anual.',
       visual: {
         items: [
           { text: 'Preguntas y páginas', status: 'Importado', done: true },
@@ -512,7 +512,7 @@ const testimonials = [
     position: 'Customer Success Manager',
     organization: 'Orion Growth Partners',
     comment:
-      'Antes de esta probé como 4 herramientas de quizzes para nuestro embudo de captación de contactos y, siendo sincero, es la única que no terminé odiando. La IA hizo casi todo el trabajo y la personalización funciona de verdad.',
+      'Antes de esta probé como 4 herramientas de quizzes para nuestro embudo de captación de contactos y, sinceramente, es la única que no terminé odiando. La IA hizo casi todo el trabajo y la personalización funciona de verdad.',
     createdAt: '2025-06-29T23:32:05.746Z',
     updatedAt: '2026-05-11T05:16:55.955Z',
     publishedAt: '2025-06-29T23:32:07.219Z',
@@ -549,7 +549,7 @@ const testimonials = [
     position: 'Operations Lead',
     organization: 'SummitCloud Software',
     comment:
-      'Muy intuitiva, y las encuestas se ven realmente profesionales desde el principio. Lo más importante: pedí una escala de calificación personalizada y la entregaron en pocas horas. Un soporte estelar, claramente mejor que el de Jotform.',
+      'Muy intuitivo, y las encuestas se ven realmente profesionales desde el principio. Lo más importante: pedí una escala de calificación personalizada y la entregaron en pocas horas. Un soporte estelar, claramente mejor que el de Jotform.',
     createdAt: '2025-06-29T23:30:38.521Z',
     updatedAt: '2026-05-11T05:18:51.458Z',
     publishedAt: '2025-06-29T23:30:40.007Z',
@@ -698,7 +698,7 @@ const faqs = [
   },
   {
     header: '¿Cuál es el mejor creador de formularios gratis?',
-    body: 'Formester es una muy buena primera opción si necesitas formularios y respuestas ilimitados con pagos sin costo. Vale la pena mirar Tally si además necesitas lógica condicional gratis.',
+    body: 'Formester es una muy buena primera opción si necesitas formularios ilimitados, respuestas ilimitadas y cobro de pagos en un plan gratis. Vale la pena mirar Tally si además necesitas lógica condicional gratis.',
   },
   {
     header: '¿Cuáles son las desventajas de Jotform?',
@@ -883,7 +883,7 @@ useJsonld([
         '@type': 'BreadcrumbList',
         itemListElement: [
           {
-            item: 'https://formester.com/',
+            item: 'https://formester.com/es/',
             name: 'Inicio',
             '@type': 'ListItem',
             position: 1,

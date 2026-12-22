@@ -269,7 +269,7 @@ const reasons = {
   items: [
     {
       icon: IconGridFour,
-      title: 'O plano grátis do Jotform é pequeno',
+      title: 'O plano grátis do Jotform é muito limitado',
       text: 'O Jotform Free para em 5 formulários, 100 envios por mês e 10 pagamentos por mês. Os envios armazenados têm um teto de 500 no total, contando os antigos.',
     },
     {
@@ -351,7 +351,7 @@ const pickGuide = {
       icon: IconHeart,
       title: 'Formulários que coletam dados de saúde',
       paragraphs: [
-        'O Formester assina um Business Associate Agreement (BAA) de HIPAA somente no plano Enterprise, que tem preço personalizado. O Jotform oferece HIPAA no Gold e no Enterprise. Escolha o Jotform Gold, por US$ 99 por mês no plano anual, se você precisa de um preço publicado.',
+        'O Formester assina um Business Associate Agreement (BAA) de HIPAA somente no plano Enterprise, que tem preço personalizado. O Jotform oferece HIPAA no Gold e no Enterprise. Escolha o Jotform Gold, por US$ 99 por mês no plano anual, se você precisa de um preço divulgado.',
         [
           'Saiba mais sobre o ',
           { text: 'criador de formulários HIPAA do Formester (em inglês)', href: lp('/hipaa-compliant-form-builder/') },
@@ -437,7 +437,7 @@ const moveSteps = {
         items: [
           { text: 'Perguntas e páginas', status: 'Importado', done: true },
           { text: 'Cores e fontes', status: 'Importado', done: true },
-          { text: 'Campo de pagamento', status: 'Refazer', done: false },
+          { text: 'Campo de pagamento', status: 'Adicionar', done: false },
         ],
       },
     },
@@ -695,7 +695,7 @@ const faqs = [
   },
   {
     header: 'Qual é o melhor criador de formulários grátis?',
-    body: 'O Formester é uma ótima primeira escolha se você precisa de formulários e respostas ilimitados com pagamentos sem custo. Vale olhar o Tally se você também precisa de lógica condicional grátis.',
+    body: 'O Formester é uma ótima primeira escolha se você precisa de formulários ilimitados, respostas ilimitadas e cobrança de pagamentos em um plano grátis. Vale olhar o Tally se você também precisa de lógica condicional grátis.',
   },
   {
     header: 'Quais são as desvantagens do Jotform?',
@@ -895,7 +895,7 @@ useJsonld([
       },
       {
         '@id': `${PAGE_URL}#software`,
-        url: 'https://formester.com/pt/',
+        url: 'https://formester.com/',
         name: 'Formester',
         '@type': 'SoftwareApplication',
         inLanguage: 'pt',

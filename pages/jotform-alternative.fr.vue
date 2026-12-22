@@ -133,7 +133,7 @@ const comparison = {
         {
           label: 'Membres d’équipe',
           ours: '25 avec Business',
-          theirs: '1 utilisateur dans toutes les offres sous Enterprise',
+          theirs: '1 utilisateur dans toutes les offres inférieures à Enterprise',
           oursIsBetter: true,
         },
         {
@@ -278,7 +278,7 @@ const reasons = {
     },
     {
       icon: IconDollar,
-      title: 'L’offre payante la moins chère de Jotform coûte plus que celle de Formester',
+      title: 'L’offre payante la moins chère de Jotform coûte plus cher que celle de Formester',
       text: 'Jotform Bronze coûte 34 $ par mois en facturation annuelle, ou 39 $ en paiement mensuel. Formester Personal coûte 12 $ par mois en facturation annuelle, avec des réponses illimitées.',
     },
     {
@@ -392,7 +392,7 @@ const pickGuide = {
       'Vous avez besoin de la logique conditionnelle dans une offre gratuite. Formester inclut la logique conditionnelle dès Personal, à 12 $ par mois en facturation annuelle.',
       'Vous avez besoin d’un circuit de signature. Jotform Sign ajoute des pistes d’audit, la signature dans un ordre défini et des modèles de documents. Formester vous donne un champ de signature dans un formulaire.',
       'Vous voulez partir d’une très grande bibliothèque de modèles. Jotform compte plus de 20 000 modèles.',
-      'Vous avez besoin d’un prestataire de paiement autre que Stripe, PayPal ou Authorize.Net. Jotform en connecte 30 ou plus.',
+      'Vous avez besoin d’un prestataire de paiement autre que Stripe, PayPal ou Authorize.Net. Jotform en prend en charge 30 ou plus.',
     ],
   },
 }
@@ -702,7 +702,7 @@ const faqs = [
   },
   {
     header: 'Quel est le meilleur créateur de formulaires gratuit ?',
-    body: 'Formester est un très bon premier choix si vous voulez des formulaires et des réponses illimités avec paiements, sans frais. Tally mérite un coup d’œil s’il vous faut aussi la logique conditionnelle gratuitement.',
+    body: 'Formester est un très bon premier choix si vous voulez des formulaires illimités, des réponses illimitées et l’encaissement de paiements dans une offre gratuite. Tally mérite un coup d’œil s’il vous faut aussi la logique conditionnelle gratuitement.',
   },
   {
     header: 'Quels sont les inconvénients de Jotform ?',

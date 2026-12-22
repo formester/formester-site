@@ -55,7 +55,7 @@ const hero = {
   eyebrow: 'Formester vs Jotform',
   heading: PAGE_HEADING,
   subheading:
-    'Im Free-Tarif von Formester bekommen Sie unbegrenzte Formulare, unbegrenzte Antworten und Zahlungen. Der Free-Tarif von Jotform endet bei 5 Formularen und 100 Einreichungen im Monat.',
+    'Im Free-Tarif von Formester bekommen Sie unbegrenzte Formulare und unbegrenzte Antworten und können Zahlungen annehmen. Der Free-Tarif von Jotform endet bei 5 Formularen und 100 Einreichungen im Monat.',
   primaryCta: { text: 'Formester kostenlos testen', href: SIGN_UP_URL },
   secondaryCta: { text: 'Preise ansehen', href: lp('/pricing/') },
   notes: ['Dauerhaft kostenlos', 'Keine Kreditkarte'],
@@ -224,7 +224,7 @@ const comparison = {
           ours: [
             'Free: Slack, ',
             { text: 'Notion (Englisch)', href: lp('/integrations/notion/') },
-            ', Zapier, Mailchimp und 1 Google Sheet. Business ergänzt HubSpot und Salesforce. ',
+            ', Zapier, Mailchimp und 1 Google Sheet. Mit Business kommen HubSpot und Salesforce dazu. ',
             { text: 'Alle Integrationen ansehen (Englisch)', href: lp('/integrations/') },
           ],
           theirs: 'Über 200 Integrationen',
@@ -267,7 +267,7 @@ const reasons = {
   items: [
     {
       icon: IconGridFour,
-      title: 'Der Free-Tarif von Jotform ist klein',
+      title: 'Der Free-Tarif von Jotform ist stark begrenzt',
       text: 'Jotform Free endet bei 5 Formularen, 100 Einreichungen im Monat und 10 Zahlungen im Monat. Gespeicherte Einreichungen sind auf insgesamt 500 begrenzt, ältere eingeschlossen.',
     },
     {
@@ -302,7 +302,7 @@ const pickGuide = {
       icon: IconRowsStack,
       title: 'Viele Formulare oder viele Antworten',
       paragraphs: [
-        'Wählen Sie Formester, wenn Ihnen ständig Formulare oder monatliche Einreichungen ausgehen. Im Free-Tarif von Formester können Sie ein Kontaktformular, eine Stellenbewerbung und eine Anmeldeliste veröffentlichen, ohne Antwortlimit für irgendein Formular.',
+        'Wählen Sie Formester, wenn Ihnen ständig Formulare oder monatliche Einreichungen ausgehen. Im Free-Tarif von Formester können Sie ein Kontaktformular, eine Stellenbewerbung und eine Anmeldeliste veröffentlichen, ganz ohne Antwortlimit.',
         'Den Dateispeicher begrenzt Formester allerdings: 100 MB bei Free, 1 GB bei Personal und 50 GB bei Business.',
       ],
     },
@@ -346,7 +346,7 @@ const pickGuide = {
       icon: IconHeart,
       title: 'Formulare, die Gesundheitsdaten erfassen',
       paragraphs: [
-        'Formester unterzeichnet ein HIPAA Business Associate Agreement (BAA) nur im Enterprise-Tarif, und Enterprise hat einen individuellen Preis. Jotform bietet HIPAA bei Gold und Enterprise. Wählen Sie Jotform Gold für 99 $ im Monat bei jährlicher Zahlung, wenn Sie einen veröffentlichten Preis brauchen.',
+        'Formester unterzeichnet ein HIPAA Business Associate Agreement (BAA) nur im Enterprise-Tarif, und Enterprise hat einen individuellen Preis. Jotform bietet HIPAA bei Gold und Enterprise. Wählen Sie Jotform Gold für 99 $ im Monat bei jährlicher Zahlung, wenn Sie einen öffentlich einsehbaren Preis brauchen.',
         [
           'Lesen Sie mehr über den ',
           { text: 'HIPAA-Formular-Builder von Formester (Englisch)', href: lp('/hipaa-compliant-form-builder/') },
@@ -368,7 +368,7 @@ const pickGuide = {
       icon: IconPen,
       title: 'Formulare mit Ihrem Branding',
       paragraphs: [
-        'Ihr Logo können Sie in jedem Formester-Tarif einfügen. Personal für 12 $ im Monat bei jährlicher Zahlung entfernt das Formester-Branding und ergänzt ein Branding-Kit für Schriften und Farben. Business für 45 $ ergänzt Ihre eigene Domain und eine eigene Formular-URL.',
+        'Ihr Logo können Sie in jedem Formester-Tarif einfügen. Personal für 12 $ im Monat bei jährlicher Zahlung entfernt das Formester-Branding und bietet zusätzlich ein Branding-Kit für Schriften und Farben. Business für 45 $ bietet außerdem Ihre eigene Domain und eine eigene Formular-URL.',
         'Jotform zeigt im Free-Tarif sein Branding. Das Jotform-Branding können Sie ab Bronze entfernen, für 34 $ im Monat bei jährlicher Zahlung.',
       ],
     },
@@ -378,7 +378,7 @@ const pickGuide = {
     title: 'Wann Sie bei Jotform bleiben sollten',
     reasons: [
       'Sie brauchen bedingte Logik in einem kostenlosen Tarif. Formester enthält bedingte Logik ab Personal, für 12 $ im Monat bei jährlicher Zahlung.',
-      'Sie brauchen einen Unterschriften-Workflow. Jotform Sign ergänzt Prüfprotokolle, das Unterschreiben in fester Reihenfolge und Dokumentvorlagen. Formester gibt Ihnen ein Unterschriftenfeld innerhalb eines Formulars.',
+      'Sie brauchen einen Unterschriften-Workflow. Jotform Sign bietet zusätzlich Prüfprotokolle, das Unterschreiben in fester Reihenfolge und Dokumentvorlagen. Formester gibt Ihnen ein Unterschriftenfeld innerhalb eines Formulars.',
       'Sie möchten mit einer sehr großen Vorlagenbibliothek starten. Jotform hat über 20.000 Vorlagen.',
       'Sie brauchen einen anderen Zahlungsanbieter als Stripe, PayPal oder Authorize.Net. Jotform lässt sich mit 30 oder mehr verbinden.',
     ],
@@ -454,7 +454,7 @@ const moveSteps = {
 const otherAlternatives = {
   heading: 'Weitere Jotform Alternativen vergleichen',
   intro: [
-    'Auch einige andere Jotform Alternativen können Sie kostenlos starten. Sehen Sie sich unsere Liste der ',
+    'Auch einige andere Jotform Alternativen können Sie kostenlos nutzen. Sehen Sie sich unsere Liste der ',
     { text: 'besten Jotform Alternativen (Englisch)', href: lp('/blog/best-jotform-alternatives/') },
     ' an oder vergleichen Sie Jotform unten mit einem Mitbewerber.',
   ],
@@ -686,11 +686,11 @@ const closingBanner = {
 const faqs = [
   {
     header: 'Gibt es eine kostenlose Alternative zu Jotform?',
-    body: 'Ja. Formester ist eine kostenlose Alternative zu Jotform mit unbegrenzten Formularen und Antworten, Zahlungen, einem Unterschriftenfeld und Offline-Formularen. Bedingte Logik und das Entfernen des Formester-Brandings gibt es ab dem Personal-Tarif, für 12 $ im Monat bei jährlicher Zahlung.',
+    body: 'Ja. Formester ist eine kostenlose Alternative zu Jotform mit unbegrenzten Formularen und Antworten, Zahlungsannahme, einem Unterschriftenfeld und Offline-Formularen. Bedingte Logik und das Entfernen des Formester-Brandings gibt es ab dem Personal-Tarif, für 12 $ im Monat bei jährlicher Zahlung.',
   },
   {
     header: 'Was ist der beste kostenlose Formular-Builder?',
-    body: 'Formester ist eine starke erste Wahl, wenn Sie unbegrenzte Formulare und Antworten mit Zahlungen ohne Kosten brauchen. Tally ist einen Blick wert, wenn Sie auch bedingte Logik kostenlos brauchen.',
+    body: 'Formester ist eine starke erste Wahl, wenn Sie unbegrenzte Formulare, unbegrenzte Antworten und Zahlungsannahme in einem kostenlosen Tarif brauchen. Tally ist einen Blick wert, wenn Sie auch bedingte Logik kostenlos brauchen.',
   },
   {
     header: 'Welche Nachteile hat Jotform?',
@@ -714,11 +714,11 @@ const faqs = [
   },
   {
     header: 'Wie sicher ist Formester?',
-    body: 'Formester verschlüsselt Ihre Daten während der Übertragung (TLS) und bei der Speicherung. Zahlungen über Stripe sind mit AES-256-Verschlüsselung geschützt. Außerdem führt ein externes Unternehmen jedes Jahr einen Penetrationstest durch und versucht einzudringen, um Schwachstellen zu finden. Der Auftragsverarbeitungsvertrag (AVV) von Formester deckt DSGVO, UK GDPR und CCPA ab und sagt, dass Kundendaten nicht für Werbung, Analysen oder das Training von KI verwendet werden. Formester hat keine Zertifizierung nach SOC 2 oder ISO 27001. Für Gesundheitsdaten unterzeichnet Formester im Enterprise-Tarif ein HIPAA Business Associate Agreement (BAA), während Jotform HIPAA bei Gold und Enterprise anbietet.',
+    body: 'Formester verschlüsselt Ihre Daten während der Übertragung (TLS) und bei der Speicherung. Zahlungen über Stripe sind mit AES-256-Verschlüsselung geschützt. Außerdem führt ein externes Unternehmen jedes Jahr einen Penetrationstest durch und versucht einzudringen, um Schwachstellen zu finden. Der Auftragsverarbeitungsvertrag (AVV) von Formester deckt DSGVO, UK GDPR und CCPA ab und legt fest, dass Kundendaten nicht für Werbung, Analysen oder das Training von KI verwendet werden. Formester hat keine Zertifizierung nach SOC 2 oder ISO 27001. Für Gesundheitsdaten unterzeichnet Formester im Enterprise-Tarif ein HIPAA Business Associate Agreement (BAA), während Jotform HIPAA bei Gold und Enterprise anbietet.',
   },
   {
     header: 'Welchen Support bietet Formester?',
-    body: 'Formester bietet Support per E-Mail und Chat in jedem Tarif, auch im Free-Tarif. Die meisten Antworten kommen während der Geschäftszeiten in unter 10 Minuten. Business und Enterprise bieten zusätzlich Hilfe beim Erstellen individueller Formulare, und Enterprise bietet außerdem bevorzugte Bearbeitung und einen namentlich zugeordneten Account Manager.',
+    body: 'Formester bietet Support per E-Mail und Chat in jedem Tarif, auch im Free-Tarif. Die meisten Antworten kommen während der Geschäftszeiten in unter 10 Minuten. Business und Enterprise bieten zusätzlich Hilfe beim Erstellen individueller Formulare, und Enterprise bietet außerdem bevorzugte Bearbeitung und einen festen Account Manager.',
   },
 ]
 
@@ -924,7 +924,7 @@ useJsonld([
           '@id': 'https://formester.com/#organization',
         },
         description:
-          'Formular-Builder mit unbegrenzten Formularen und Antworten im Free-Tarif, Zahlungen und Offline-Formularen.',
+          'Formular-Builder mit unbegrenzten Formularen und Antworten im Free-Tarif, Zahlungsannahme und Offline-Formularen.',
         aggregateRating: {
           '@type': 'AggregateRating',
           ratingCount: '450',
