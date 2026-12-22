@@ -109,7 +109,7 @@
       :description="faq.description"
       :descriptionFallback="false"
       :faqList="faq.list"
-      centered
+      :centered="!blogData.faqSplit"
     />
 
     <!-- Optional per-post conversion card, opted into from frontmatter -->

@@ -87,7 +87,7 @@ You can also send instant confirmation emails after submission. Go to Automate. 
 
 #### Reduce spam and fake submissions
 
-To make sure only real people submit waivers, enable verification features. You can turn on email or SMS verification. You can also enable AI spam protection. This helps block fake entries and keeps your data clean.
+To make sure only real people submit waivers, enable verification features. You can turn on email or [SMS verification](/features/sms-verification-forms/). You can also enable AI spam protection. This helps block fake entries and keeps your data clean.
 
 ### Final thoughts
 

@@ -209,7 +209,7 @@ const c3_rows = [
   {
     id: 79,
     feature: 'Zu viele Antworten über das Limit hinaus',
-    us: 'Ausgeschlossen, denn die Zählung ist exakt',
+    us: 'Schließt beim Limit',
     them: 'Zusätzliche Einträge rutschen durch',
   },
   {
@@ -227,7 +227,7 @@ const c3_rows = [
   {
     id: 82,
     feature: 'Einrichtung',
-    us: 'Ein paar Felder beim Veröffentlichen',
+    us: 'Ein paar Schalter unter Einstellungen, Zugriff & Zeitplan',
     them: 'Dauerhaft manuell überwachen',
   },
 ]
@@ -601,42 +601,42 @@ const c6_title = [
 const c6_faqList = [
   {
     id: 2364,
-    header: 'Was ist ein Formular-Limit?',
+    header: 'Was ist das Formular-Limit von Formester?',
     body: 'Mit einem Formular-Limit steuern Sie, wie viele Personen Ihr Formular absenden können und wann es geöffnet bleibt. Mit dem Formular-Limit von Formester legen Sie für jedes Online-Formular ein Antwortlimit sowie ein Start- und Enddatum fest. Sobald das Limit erreicht ist, schließt sich das Formular automatisch.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2365,
-    header: 'Kann ich für mein Formular ein Zeitlimit festlegen?',
-    body: 'Ja. Wählen Sie Start- und Enddatum mit Uhrzeit, damit Ihr Formular nur in einem bestimmten Zeitfenster verfügbar ist. Lassen Sie den Start leer, damit es mit der Veröffentlichung öffnet, oder das Ende, damit Sie so lange Antworten sammeln, bis Sie es manuell schließen.',
+    header: 'Kann ich für ein Formester-Formular ein Zeitlimit festlegen?',
+    body: 'Ja. Wählen Sie Start- und Enddatum mit Uhrzeit, damit das Formester-Formular nur in einem bestimmten Zeitfenster verfügbar ist. Lassen Sie den Start leer, damit es mit der Veröffentlichung öffnet, oder das Ende, damit Sie so lange Antworten sammeln, bis Sie es manuell schließen.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2366,
-    header: 'Wie nutze ich das Formular-Limit in Formester?',
-    body: 'Öffnen Sie Ihr Formular, klicken Sie auf „Veröffentlichen“ und wählen Sie „Zeit- und Antwortlimits festlegen“. Dort legen Sie Start- und Enddatum mit Uhrzeit sowie die Höchstzahl der Antworten fest. So steuern Sie, wie lange und wie oft Ihr Formular abgesendet werden kann.',
+    header: 'Wie begrenze ich Formular-Einreichungen in Formester?',
+    body: 'Öffnen Sie Ihr Formular in Formester, gehen Sie zu „Einstellungen“ und dann zu „Zugriff & Zeitplan“. Aktivieren Sie das Startdatum, das Enddatum oder das Einreichungslimit und geben Sie dann die Daten oder die Zahl ein. Sie können alle drei zusammen nutzen, um zu steuern, wie lange und wie oft das Formular abgesendet werden kann.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2369,
-    header: 'Kann ich die Zahl der Formular-Einreichungen begrenzen?',
+    header: 'Kann Formester nach einer festgelegten Zahl von Antworten keine Einreichungen mehr annehmen?',
     body: 'Ja. Legen Sie eine Höchstzahl für Antworten fest, damit nach einer bestimmten Anzahl von Einträgen keine Einreichungen mehr angenommen werden. Formester zählt jede Antwort und schließt das Formular, sobald das Limit erreicht ist. So sammeln Sie nie mehr Antworten, als Sie geplant haben.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2367,
-    header: 'Können sich Formulare nach Erreichen des Limits automatisch schließen?',
+    header: 'Schließt sich ein Formester-Formular beim Antwortlimit automatisch?',
     body: 'Ja. Sobald Ihr Formular das Antwortlimit oder das Enddatum erreicht, schließt es sich automatisch, ohne dass Sie etwas tun müssen. Wer danach kommt, sieht statt des Formulars Ihre Meldung, dass es geschlossen ist.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2368,
-    header: 'Ist das Formular-Limit kostenlos?',
+    header: 'Ist das Formular-Limit von Formester kostenlos?',
     body: 'Ja. Formester bietet das Formular-Limit im Free-Tarif an. Sie können also kostenlos Antworten begrenzen und Öffnungs- und Schließzeiten planen.',
     body_markdown: null,
     list: [],
@@ -713,7 +713,7 @@ useJsonld([
     '@type': 'FAQPage',
     mainEntity: [
       {
-        name: 'Was ist ein Formular-Limit?',
+        name: 'Was ist das Formular-Limit von Formester?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Mit einem Formular-Limit steuern Sie, wie viele Personen Ihr Formular absenden können und wann es geöffnet bleibt. Mit dem Formular-Limit von Formester legen Sie für jedes Online-Formular ein Antwortlimit sowie ein Start- und Enddatum fest. Sobald das Limit erreicht ist, schließt sich das Formular automatisch.',
@@ -721,23 +721,23 @@ useJsonld([
         },
       },
       {
-        name: 'Kann ich für mein Formular ein Zeitlimit festlegen?',
+        name: 'Kann ich für ein Formester-Formular ein Zeitlimit festlegen?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Ja. Wählen Sie Start- und Enddatum mit Uhrzeit, damit Ihr Formular nur in einem bestimmten Zeitfenster verfügbar ist. Lassen Sie den Start leer, damit es mit der Veröffentlichung öffnet, oder das Ende, damit Sie so lange Antworten sammeln, bis Sie es manuell schließen.',
+          text: 'Ja. Wählen Sie Start- und Enddatum mit Uhrzeit, damit das Formester-Formular nur in einem bestimmten Zeitfenster verfügbar ist. Lassen Sie den Start leer, damit es mit der Veröffentlichung öffnet, oder das Ende, damit Sie so lange Antworten sammeln, bis Sie es manuell schließen.',
           '@type': 'Answer',
         },
       },
       {
-        name: 'Wie nutze ich das Formular-Limit in Formester?',
+        name: 'Wie begrenze ich Formular-Einreichungen in Formester?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Öffnen Sie Ihr Formular, klicken Sie auf „Veröffentlichen“ und wählen Sie „Zeit- und Antwortlimits festlegen“. Dort legen Sie Start- und Enddatum mit Uhrzeit sowie die Höchstzahl der Antworten fest. So steuern Sie, wie lange und wie oft Ihr Formular abgesendet werden kann.',
+          text: 'Öffnen Sie Ihr Formular in Formester, gehen Sie zu „Einstellungen“ und dann zu „Zugriff & Zeitplan“. Aktivieren Sie das Startdatum, das Enddatum oder das Einreichungslimit und geben Sie dann die Daten oder die Zahl ein. Sie können alle drei zusammen nutzen, um zu steuern, wie lange und wie oft das Formular abgesendet werden kann.',
           '@type': 'Answer',
         },
       },
       {
-        name: 'Kann ich die Zahl der Formular-Einreichungen begrenzen?',
+        name: 'Kann Formester nach einer festgelegten Zahl von Antworten keine Einreichungen mehr annehmen?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Ja. Legen Sie eine Höchstzahl für Antworten fest, damit nach einer bestimmten Anzahl von Einträgen keine Einreichungen mehr angenommen werden. Formester zählt jede Antwort und schließt das Formular, sobald das Limit erreicht ist. So sammeln Sie nie mehr Antworten, als Sie geplant haben.',
@@ -745,7 +745,7 @@ useJsonld([
         },
       },
       {
-        name: 'Können sich Formulare nach Erreichen des Limits automatisch schließen?',
+        name: 'Schließt sich ein Formester-Formular beim Antwortlimit automatisch?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Ja. Sobald Ihr Formular das Antwortlimit oder das Enddatum erreicht, schließt es sich automatisch, ohne dass Sie etwas tun müssen. Wer danach kommt, sieht statt des Formulars Ihre Meldung, dass es geschlossen ist.',
@@ -753,7 +753,7 @@ useJsonld([
         },
       },
       {
-        name: 'Ist das Formular-Limit kostenlos?',
+        name: 'Ist das Formular-Limit von Formester kostenlos?',
         '@type': 'Question',
         acceptedAnswer: {
           text: 'Ja. Formester bietet das Formular-Limit im Free-Tarif an. Sie können also kostenlos Antworten begrenzen und Öffnungs- und Schließzeiten planen.',

@@ -33,6 +33,8 @@ export const blog = z.object({
   // Optional per-post conversion card (see components/blog/PromoPopup.vue).
   // Wrapped as an object with a catchall, never a bare z.any() (Phase 0 bug).
   promoPopup: anyObject.nullable().optional(),
+  // Optional: true puts the FAQ heading on the left and the questions on the right.
+  faqSplit: z.boolean().optional(),
   createdAt: z.string().optional(),
   updatedAt: z.string().optional(),
   publishedAt: z.string().optional(),
