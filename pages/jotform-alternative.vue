@@ -86,7 +86,8 @@ const trustBar = {
 
 const comparison = {
   heading: 'Formester vs Jotform: pricing and features',
-  intro: 'Prices are in US dollars per month, billed yearly. A check mark shows where Formester gives you more.',
+  intro:
+    'Prices are in US dollars per month, billed yearly. A check mark shows where Formester gives you more or costs less.',
   betterLabel: 'Better here:',
   columns: {
     feature: 'What you get',
@@ -701,7 +702,7 @@ const faqs = [
   },
   {
     header: 'How secure is Formester?',
-    body: "Formester encrypts your data while it is being sent (TLS) and while it is stored. Payment data gets AES-256 encryption through Stripe. An outside company also runs a penetration test every year, trying to break in to find weak spots. Formester's Data Processing Addendum covers GDPR, UK GDPR and CCPA, and says customer data is not used for advertising, analytics or AI training. Formester does not hold SOC 2 or ISO 27001 certification. For health data, Formester signs a HIPAA Business Associate Agreement (BAA) on Enterprise, while Jotform offers HIPAA on Gold and Enterprise.",
+    body: "Formester encrypts your data while it is being sent (TLS) and while it is stored. Payments taken through Stripe are protected with AES-256 encryption. An outside company also runs a penetration test every year, trying to break in to find weak spots. Formester's Data Processing Addendum covers GDPR, UK GDPR and CCPA, and says customer data is not used for advertising, analytics or AI training. Formester does not hold SOC 2 or ISO 27001 certification. For health data, Formester signs a HIPAA Business Associate Agreement (BAA) on Enterprise, while Jotform offers HIPAA on Gold and Enterprise.",
   },
   {
     header: 'What kind of support does Formester offer?',
