@@ -356,6 +356,14 @@ export default defineNuxtConfig({
   // Compatibility
   compatibilityDate: '2024-10-22',
 
+  // Load a linked page's files on hover, not when the link comes into view.
+  // Google sees every link at once, so it was fetching data for all of them.
+  experimental: {
+    defaults: {
+      nuxtLink: { prefetchOn: { visibility: false, interaction: true } },
+    },
+  },
+
   $development: {
     experimental: {
       defaults: {
