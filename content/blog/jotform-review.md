@@ -117,7 +117,7 @@ publishedAt: "2026-07-23T09:24:18.828Z"
 
 <p>Jotform's integrations library is one of the deepest in the category. First-party integrations are maintained by the Jotform team; there are also Zapier and Make (formerly Integromat) integrations for anything not natively supported.</p>
 
-<p><strong>Payment gateways (40+ on Bronze and above):</strong></p>
+<p><strong>Payment gateways (40+). The free plan allows 10 payments a month:</strong></p>
 
 <ul>
 <li>Stripe, PayPal, Square, Authorize.Net, Braintree, 2Checkout, Cybersource, Chargify, Worldpay, Payflow, Skrill, PicPay, and 25+ more</li>
@@ -218,7 +218,7 @@ publishedAt: "2026-07-23T09:24:18.828Z"
 
 <p><strong>You want to skip the per-user pricing on team collaboration.</strong> Formester Business at $49/month covers your whole team. Jotform Enterprise is per-user.</p>
 
-<p><strong>You want payment collection on the free plan.</strong> Formester ships Stripe / PayPal on free. Jotform gates payment behind Bronze ($34/month).</p>
+<p><strong>You want payment collection on the free plan.</strong> Formester takes payments through Stripe, PayPal and Authorize.Net on free, with no monthly payment cap. Jotform's free plan allows 10 payments a month.</p>
 
 <p>Full comparison and switching guide: <a href="https://formester.com/jotform-alternative/">Formester vs Jotform</a>.</p>
 
@@ -227,7 +227,7 @@ publishedAt: "2026-07-23T09:24:18.828Z"
 
 <p><strong>HIPAA is required on a self-serve plan.</strong> Formester is GDPR, UK GDPR, and CCPA compliant, and supports HIPAA with a signed BAA only on its <a href="https://formester.com/enterprise/">Enterprise plan</a>. If you want a BAA without going through sales, Jotform Gold at $99/month with the signed BAA add-on is the direct path. Enterprise adds multi-user access on top.</p>
 
-<p><strong>You need the widest possible payment gateway support.</strong> 40+ native payment gateways vs Formester's 2. If you're in a region where Stripe / PayPal don't cover it, Jotform likely has native support.</p>
+<p><strong>You need the widest possible payment gateway support.</strong> 40+ native payment gateways vs Formester's 3 (Stripe, PayPal, Authorize.Net). If you're in a region where Stripe / PayPal don't cover it, Jotform likely has native support.</p>
 
 <p><strong>You want 20,000+ templates.</strong> For niche use cases where a specific template starts you 80% of the way there, template depth matters.</p>
 
