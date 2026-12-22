@@ -12,9 +12,9 @@ featured: false
 category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_collaborative_form_feature_43f36be0dc.webp","width":1214,"height":630}
 metaImage: []
-jsonld: [{"@graph":[{"@type":"Article","image":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_collaborative_form_feature_43f36be0dc.webp","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"headline":"Collaborative Forms: How to Let Multiple People Fill Out One Form","publisher":{"logo":{"url":"https://formester.com/logo.png","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Collaborative forms let multiple people fill out the same form together. See how Google Forms, Microsoft Forms, Jotform, and Formester compare, with step-by-step setup.","dateModified":"2026-06-11","datePublished":"2024-07-03","mainEntityOfPage":"https://formester.com/blog/collaborative-forms/"},{"name":"How to Build a Collaborative Form in Formester","step":[{"name":"Set up organization access","text":"Open the Teams tab in your Formester dashboard, invite members by email, and assign Admin or Staff roles.","@type":"HowToStep"},{"name":"Group people into teams","text":"Create teams for each function, invite members, and assign Maintainer or Member roles per team.","@type":"HowToStep"},{"name":"Set per-form permissions","text":"Open the Share tab on the form, invite members or teams, and assign Maintainer, Editor, Viewer, or Submitter roles.","@type":"HowToStep"},{"name":"Assign specific fields to specific people","text":"Select a field, enable Field Assignee in Advanced Settings, create a role, and assign members or teams to that field only.","@type":"HowToStep"}],"@type":"HowTo","description":"Set up a collaborative form in Formester with organization, team, form, and field-level permissions."},{"@type":"FAQPage","mainEntity":[{"name":"What is a collaborative form?","@type":"Question","acceptedAnswer":{"text":"A collaborative form is a form that more than one person contributes to. Collaborative editing means more than one admin co-builds the form. Collaborative filling means more than one respondent contributes to a single submission.","@type":"Answer"}},{"name":"Can two people fill out the same Google Form at once?","@type":"Question","acceptedAnswer":{"text":"No. Google Forms supports collaborative editing but not collaborative filling. Each submitted response is a single respondent's row in the Sheet.","@type":"Answer"}},{"name":"Can you collaborate on Microsoft Forms?","@type":"Question","acceptedAnswer":{"text":"You can collaborate on building a Microsoft Form using Collect responses, Get a link to view and edit. You cannot have multiple respondents fill the same response together.","@type":"Answer"}},{"name":"What is the difference between collaborative editing and collaborative filling?","@type":"Question","acceptedAnswer":{"text":"Collaborative editing happens before responses come in: admins co-author the form. Collaborative filling happens during the response: multiple respondents enter data into a single submission.","@type":"Answer"}},{"name":"Which form builders support real-time collaborative filling?","@type":"Question","acceptedAnswer":{"text":"Formester offers real-time collaborative filling with field-level assignees. Jotform offers Assign Form for sequential and role-based filling. Fillout and Zoho Forms support related patterns but not true real-time fill.","@type":"Answer"}},{"name":"Is collaborative form filling available on free plans?","@type":"Question","acceptedAnswer":{"text":"It depends. Formester offers collaboration features on paid plans. Jotform's Assign Form is available on free with submission caps. Google Forms and Microsoft Forms only offer collaborative editing, which is free.","@type":"Answer"}}]},{"@type":"BreadcrumbList","itemListElement":[{"item":"https://formester.com/","name":"Home","@type":"ListItem","position":1},{"item":"https://formester.com/blog/","name":"Blog","@type":"ListItem","position":2},{"item":"https://formester.com/blog/collaborative-forms/","name":"Collaborative Forms","@type":"ListItem","position":3}]}],"@context":"https://schema.org"}]
+jsonld: [{"@graph":[{"@type":"Article","image":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_collaborative_form_feature_43f36be0dc.webp","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"headline":"Collaborative Forms: How to Let Multiple People Fill Out One Form","publisher":{"logo":{"url":"https://formester.com/logo.png","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Collaborative forms let multiple people fill out the same form together. See how Google Forms, Microsoft Forms, Jotform, and Formester compare, with step-by-step setup.","dateModified":"2026-12-22","datePublished":"2024-07-03","mainEntityOfPage":"https://formester.com/blog/collaborative-forms/"},{"name":"How to Build a Collaborative Form in Formester","step":[{"name":"Turn on collaborative submission","text":"In your form settings, open Save, resume and collaborate and turn on Collaborative form submission. Publish the form, open it, click Invite collaborators, and share the link. No account is needed to fill the form.","@type":"HowToStep"},{"name":"Set up organization access","text":"Open the Teams tab in your Formester dashboard, invite members by email, and assign Admin or Staff roles.","@type":"HowToStep"},{"name":"Group people into teams","text":"Create teams for each function, invite members, and assign Maintainer or Member roles per team.","@type":"HowToStep"},{"name":"Set per-form permissions","text":"Open the Share tab on the form, invite members or teams, and assign Maintainer, Editor, Viewer, or Submitter roles.","@type":"HowToStep"},{"name":"Assign specific fields to specific people","text":"Select a field, enable Field Assignee in Advanced Settings, create a role, and assign members or teams to that field only.","@type":"HowToStep"}],"@type":"HowTo","description":"Set up a collaborative form in Formester with organization, team, form, and field-level permissions."},{"@type":"FAQPage","mainEntity":[{"name":"What is a collaborative form?","@type":"Question","acceptedAnswer":{"text":"A collaborative form is a form that more than one person contributes to. Collaborative editing means more than one admin co-builds the form. Collaborative filling means more than one respondent contributes to a single submission.","@type":"Answer"}},{"name":"Can two people fill out the same Google Form at once?","@type":"Question","acceptedAnswer":{"text":"No. Google Forms supports collaborative editing but not collaborative filling. Each submitted response is a single respondent's row in the Sheet.","@type":"Answer"}},{"name":"Can you collaborate on Microsoft Forms?","@type":"Question","acceptedAnswer":{"text":"You can collaborate on building a Microsoft Form using Collect responses, Get a link to view and edit. You cannot have multiple respondents fill the same response together.","@type":"Answer"}},{"name":"What is the difference between collaborative editing and collaborative filling?","@type":"Question","acceptedAnswer":{"text":"Collaborative editing happens before responses come in: admins co-author the form. Collaborative filling happens during the response: multiple respondents enter data into a single submission.","@type":"Answer"}},{"name":"Which form builders support real-time collaborative filling?","@type":"Question","acceptedAnswer":{"text":"Formester offers real-time collaborative filling with field-level assignees. Jotform offers Assign Form for sequential and role-based filling. Fillout and Zoho Forms support related patterns but not true real-time fill.","@type":"Answer"}},{"name":"Is collaborative form filling available on free plans?","@type":"Question","acceptedAnswer":{"text":"It depends. Formester includes collaborative filling on the Business plan. Only the form owner needs the plan, and the people filling the form don't need an account. Jotform's Assign Form is available on free with submission caps. Google Forms and Microsoft Forms only offer collaborative editing, which is free.","@type":"Answer"}}]},{"@type":"BreadcrumbList","itemListElement":[{"item":"https://formester.com/","name":"Home","@type":"ListItem","position":1},{"item":"https://formester.com/blog/","name":"Blog","@type":"ListItem","position":2},{"item":"https://formester.com/blog/collaborative-forms/","name":"Collaborative Forms","@type":"ListItem","position":3}]}],"@context":"https://schema.org"}]
 createdAt: "2024-07-03T04:35:24.309Z"
-updatedAt: "2026-06-15T04:49:57.688Z"
+updatedAt: "2026-12-22T00:00:00.000Z"
 publishedAt: "2026-06-15T04:49:57.684Z"
 ---
 ![an illustration of collaborative form feature](https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illustration_of_collaborative_form_feature_43f36be0dc.webp)
@@ -193,7 +193,7 @@ background: var(--c-violet-500);
 <li class="fmstr-cmp-tmpl-tldr__item">A <strong>collaborative form</strong> supports more than one filler on the same submission, not just more than one editor on the form.</li>
 <li class="fmstr-cmp-tmpl-tldr__item">Google Forms, Microsoft Forms, and Typeform support collaborative editing (admin co-authoring), not collaborative filling.</li>
 <li class="fmstr-cmp-tmpl-tldr__item">Jotform supports collaborative filling through the Assign Form feature; the form is shared with named users who each see and complete their part.</li>
-<li class="fmstr-cmp-tmpl-tldr__item">Formester supports real-time collaborative filling with field-level assignees, on Personal and Business plans.</li>
+<li class="fmstr-cmp-tmpl-tldr__item">Formester supports real-time collaborative filling with field-level assignees, on the Business plan. People join from a link and don't need an account.</li>
 <li class="fmstr-cmp-tmpl-tldr__item">Fastest setup: use a builder with native collaborative filling. Fastest workaround in builders without it: resumable draft links shared by email.</li>
 </ul>
 </div>
@@ -463,12 +463,20 @@ color: var(--c-fg-2); margin: 0 !important;
 <div class="fmstr-cmp-tmpl-steps__head">
 <span class="fmstr-cmp-tmpl-steps__eyebrow">Formester</span>
 <h2 class="fmstr-cmp-tmpl-steps__h2" id="fmstr-cmp-tmpl-steps-formester">How to build a collaborative form in Formester</h2>
-<p class="fmstr-cmp-tmpl-steps__intro">Four levels of permission, from the whole organization down to a single field. Each contributor sees only what they own.</p>
+<p class="fmstr-cmp-tmpl-steps__intro">Turn on collaborative submission and share one link. Anyone with the link can fill the form with you, no account needed. If you want to control who fills what, invite people as team members and set permissions. They will need a Formester login for that.</p>
 </div>
 <ol class="fmstr-cmp-tmpl-steps__list">
 
 <li class="fmstr-cmp-tmpl-steps__item">
 <span class="fmstr-cmp-tmpl-steps__num" aria-hidden="true">1</span>
+<div class="fmstr-cmp-tmpl-steps__main">
+<h3 class="fmstr-cmp-tmpl-steps__title">Turn on collaborative submission</h3>
+<p class="fmstr-cmp-tmpl-steps__body">In your form, open <strong>Settings</strong>, go to <strong>Save, resume and collaborate</strong>, and turn on <strong>Collaborative form submission</strong>. Publish the form, open it, click <strong>Invite collaborators</strong>, and send the link to the people filling it with you. If anyone with the link can fill any field, you can stop here. The next steps are for controlling access.</p>
+</div>
+</li>
+
+<li class="fmstr-cmp-tmpl-steps__item">
+<span class="fmstr-cmp-tmpl-steps__num" aria-hidden="true">2</span>
 <div class="fmstr-cmp-tmpl-steps__main">
 <h3 class="fmstr-cmp-tmpl-steps__title">Set up organization access</h3>
 <p class="fmstr-cmp-tmpl-steps__body">Open the Teams tab in your Formester dashboard, invite members by email, and assign <strong>Admin</strong> or <strong>Staff</strong> roles. Use Admin for the people who manage your form templates, billing, and integrations. Use Staff for the people who only need access to specific forms, like a regional sales rep who works on lead intake but should not see finance forms.</p>
@@ -476,7 +484,7 @@ color: var(--c-fg-2); margin: 0 !important;
 </li>
 
 <li class="fmstr-cmp-tmpl-steps__item">
-<span class="fmstr-cmp-tmpl-steps__num" aria-hidden="true">2</span>
+<span class="fmstr-cmp-tmpl-steps__num" aria-hidden="true">3</span>
 <div class="fmstr-cmp-tmpl-steps__main">
 <h3 class="fmstr-cmp-tmpl-steps__title">Group people into teams</h3>
 <p class="fmstr-cmp-tmpl-steps__body">Create a Marketing team for campaign intake, a Recruiting team for hiring intake, and a Customer Success team for QBR prep. Assign <strong>Maintainer</strong> or <strong>Member</strong> roles per team. Each team only sees the forms assigned to it, so the recruiting form does not show up in the marketing dashboard.</p>
@@ -484,7 +492,7 @@ color: var(--c-fg-2); margin: 0 !important;
 </li>
 
 <li class="fmstr-cmp-tmpl-steps__item">
-<span class="fmstr-cmp-tmpl-steps__num" aria-hidden="true">3</span>
+<span class="fmstr-cmp-tmpl-steps__num" aria-hidden="true">4</span>
 <div class="fmstr-cmp-tmpl-steps__main">
 <h3 class="fmstr-cmp-tmpl-steps__title">Set per-form permissions</h3>
 <p class="fmstr-cmp-tmpl-steps__body">Open the Share tab on the form, invite members or teams, and assign <strong>Maintainer</strong>, <strong>Editor</strong>, <strong>Viewer</strong>, or <strong>Submitter</strong> roles. On a vendor onboarding form: Maintainer to procurement, Editor to legal, Viewer to finance, Submitter to the vendor itself.</p>
@@ -492,7 +500,7 @@ color: var(--c-fg-2); margin: 0 !important;
 </li>
 
 <li class="fmstr-cmp-tmpl-steps__item">
-<span class="fmstr-cmp-tmpl-steps__num" aria-hidden="true">4</span>
+<span class="fmstr-cmp-tmpl-steps__num" aria-hidden="true">5</span>
 <div class="fmstr-cmp-tmpl-steps__main">
 <h3 class="fmstr-cmp-tmpl-steps__title">Assign specific fields to specific people</h3>
 <p class="fmstr-cmp-tmpl-steps__body">Select a field, enable <strong>Field Assignee</strong> in Advanced Settings, create a role, and assign members or teams to that field only. On a hiring brief: lock the salary band to finance, lock the offer's legal language to the legal reviewer, leave the role description open to the hiring manager. Nothing gets entered by the wrong person.</p>
@@ -715,12 +723,12 @@ transition: transform .15s ease, background-color .15s ease;
 
 <details class="fmstr-cmp-tmpl-faq__item">
 <summary>Which form builders support real-time collaborative filling?</summary>
-<div class="fmstr-cmp-tmpl-faq__answer">Formester and Jotform are the two with the clearest support. Formester offers real-time collaborative filling with field-level assignees on Personal and Business plans. Jotform offers <a href="https://www.jotform.com/help/445-jotform-assign-feature/">Assign Form</a> for sequential and role-based filling. Fillout and Zoho Forms support related patterns (role-based multi-page forms, approval workflows) but not true real-time fill.</div>
+<div class="fmstr-cmp-tmpl-faq__answer">Formester and Jotform are the two with the clearest support. Formester offers real-time collaborative filling with field-level assignees on the Business plan. Jotform offers <a href="https://www.jotform.com/help/445-jotform-assign-feature/">Assign Form</a> for sequential and role-based filling. Fillout and Zoho Forms support related patterns (role-based multi-page forms, approval workflows) but not true real-time fill.</div>
 </details>
 
 <details class="fmstr-cmp-tmpl-faq__item">
 <summary>Is collaborative form filling available on free plans?</summary>
-<div class="fmstr-cmp-tmpl-faq__answer">It depends. Formester offers collaboration features on paid plans (Personal and Business). Jotform's Assign Form is available on free with submission caps. Google Forms and Microsoft Forms only offer collaborative editing, which is free in both products. Confirm current pricing on each vendor's site before committing.</div>
+<div class="fmstr-cmp-tmpl-faq__answer">It depends. Formester includes collaborative filling on the Business plan. Only the form owner needs the plan, and the people filling the form don't need an account. Jotform's Assign Form is available on free with submission caps. Google Forms and Microsoft Forms only offer collaborative editing, which is free in both products. Confirm current pricing on each vendor's site before committing.</div>
 </details>
 
 </div>
@@ -833,7 +841,7 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/pricing/">
 <span class="fmstr-cmp-tmpl-rel__chip">Pricing</span>
 <h3 class="fmstr-cmp-tmpl-rel__title">Formester pricing</h3>
-<p class="fmstr-cmp-tmpl-rel__body">Collaboration features sit on Personal and Business plans.</p>
+<p class="fmstr-cmp-tmpl-rel__body">Collaborative filling is on the Business plan.</p>
 <span class="fmstr-cmp-tmpl-rel__arrow">Open</span>
 </a>
 
