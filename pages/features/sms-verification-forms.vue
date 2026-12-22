@@ -75,13 +75,13 @@ import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_description =
-  'Verify real users with SMS OTP verification and stop fake submissions. Create secure SMS opt-in and verification forms to protect your data and improve form quality.'
+  'Add SMS OTP verification to your online form. Visitors confirm their phone number with a code before they can submit. Available on the Personal and Business plans.'
 const c0_buttons = []
 const c0_titleParts = []
 const c0_button = {
   id: 1160,
   link: 'https://app.formester.com/users/sign_up',
-  text: 'Start Building Forms for Free',
+  text: 'Start building your form',
   type: 'Secondary',
   showArrow: null,
 }
@@ -1036,7 +1036,7 @@ const c9_ctaValue = {
     {
       id: 338,
       link: 'https://app.formester.com/users/sign_up',
-      text: 'Get Started–It’s Free!',
+      text: 'Start building your form',
       type: 'Primary',
       showArrow: null,
     },
