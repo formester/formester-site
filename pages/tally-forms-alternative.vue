@@ -770,7 +770,7 @@ const compareTables = [
       { text: 'Free plan ', highlight: false },
       { text: 'comparison', highlight: true },
     ],
-    description: 'Tally features from its pricing and features pages.',
+    description: '',
     cols: [{ label: 'Formester Free', us: true }, { label: 'Tally Free' }],
     rows: [
       { label: 'Forms', values: ['Unlimited', 'Unlimited'] },
@@ -1300,6 +1300,8 @@ const c12_ctaValue = {
   localizations: [],
 }
 
+useLocalizedHead()
+
 useHead({
   title: 'Formester: The Free Tally Forms Alternative',
   link: [
@@ -1418,109 +1420,4 @@ useHead({
 })
 </script>
 
-<style scoped>
-.tfa-compare {
-  background: #fff;
-  padding: var(--space-16) var(--space-6);
-}
-.tfa-compare__inner {
-  max-width: 960px;
-  margin: 0 auto;
-}
-.tfa-sr {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-}
-.tfa-table {
-  width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
-  border: 1px solid var(--gray-200, #eaecf0);
-  border-radius: 12px;
-  overflow: hidden;
-  font-size: 15px;
-}
-.tfa-table th,
-.tfa-table td {
-  padding: 14px 16px;
-  text-align: left;
-  border-bottom: 1px solid var(--gray-200, #eaecf0);
-  color: var(--gray-700, #344054);
-  vertical-align: top;
-}
-.tfa-table tbody tr:last-child th,
-.tfa-table tbody tr:last-child td {
-  border-bottom: 0;
-}
-.tfa-table thead th {
-  background: var(--gray-50, #f9fafb);
-  font-weight: 600;
-  color: var(--gray-900, #101828);
-}
-.tfa-table tbody th {
-  font-weight: 500;
-  color: var(--gray-900, #101828);
-  width: 32%;
-}
-.tfa-table .tfa-us {
-  background: #faf7ff;
-}
-.tfa-table thead .tfa-us {
-  background: #f0ebfa;
-  color: #6434d0;
-}
-
-@media (max-width: 720px) {
-  .tfa-compare {
-    padding: var(--space-12) var(--space-4);
-  }
-  .tfa-table,
-  .tfa-table tbody,
-  .tfa-table tr,
-  .tfa-table th,
-  .tfa-table td {
-    display: block;
-    width: 100%;
-  }
-  .tfa-table {
-    border: 0;
-    border-radius: 0;
-  }
-  .tfa-table thead {
-    display: none;
-  }
-  .tfa-table tbody tr {
-    border: 1px solid var(--gray-200, #eaecf0);
-    border-radius: 12px;
-    margin-bottom: 12px;
-    overflow: hidden;
-  }
-  .tfa-table tbody th {
-    width: 100%;
-    background: var(--gray-50, #f9fafb);
-    padding: 10px 14px;
-  }
-  .tfa-table td {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 8px 14px;
-    text-align: right;
-  }
-  .tfa-table td::before {
-    content: attr(data-label);
-    color: var(--gray-500, #697586);
-    text-align: left;
-    flex-shrink: 0;
-  }
-  .tfa-table tbody tr:last-child td {
-    border-bottom: 1px solid var(--gray-200, #eaecf0);
-  }
-  .tfa-table tbody tr td:last-child {
-    border-bottom: 0;
-  }
-}
-</style>
+<style scoped src="../assets/css/pages/tally-forms-alternative.css"></style>

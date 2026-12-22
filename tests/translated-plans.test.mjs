@@ -98,7 +98,7 @@ for (const [locale, { plans, price, informal, formal }] of Object.entries(LANGUA
 test('localizeLink swaps translated pages and leaves the rest alone', () => {
   assert.equal(localizeLink(`${SITE_URL}/pricing/`, 'de'), `${SITE_URL}/de/preise/`)
   assert.equal(localizeLink(`${SITE_URL}/`, 'de'), `${SITE_URL}/de/`)
-  assert.equal(localizeLink(`${SITE_URL}/features/conditional-logic/`, 'de'), `${SITE_URL}/features/conditional-logic/`)
+  assert.equal(localizeLink(`${SITE_URL}/features/workflows/`, 'de'), `${SITE_URL}/features/workflows/`)
   assert.equal(localizeLink('https://example.com/pricing/', 'de'), 'https://example.com/pricing/')
   assert.equal(localizeLink(undefined, 'de'), undefined)
 })

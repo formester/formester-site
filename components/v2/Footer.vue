@@ -1,7 +1,6 @@
 <template>
   <footer class="site-footer">
     <div class="site-footer__inner">
-
       <!-- Brand column -->
       <div class="site-footer__brand">
         <NuxtLink :to="localePath('/')" class="site-footer__logo-link">
@@ -11,39 +10,77 @@
           {{ m.footer.tagline }}
         </p>
         <div class="site-footer__socials">
-          <a href="https://twitter.com/_Formester_" target="_blank" rel="noopener" aria-label="X / Twitter"
-            class="site-footer__social-icon">
+          <a
+            href="https://twitter.com/_Formester_"
+            target="_blank"
+            rel="noopener"
+            aria-label="X / Twitter"
+            class="site-footer__social-icon"
+          >
             <img src="/social/twitter-light.svg" alt="X" :width="SOCIAL_ICON_SIZE" :height="SOCIAL_ICON_SIZE" />
           </a>
-          <a href="https://www.linkedin.com/company/formester-inc/" target="_blank" rel="noopener" aria-label="LinkedIn"
-            class="site-footer__social-icon">
+          <a
+            href="https://www.linkedin.com/company/formester-inc/"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+            class="site-footer__social-icon"
+          >
             <img src="/social/linkedin-light.svg" alt="LinkedIn" :width="SOCIAL_ICON_SIZE" :height="SOCIAL_ICON_SIZE" />
           </a>
-          <a href="https://www.youtube.com/channel/UCVfBesiZINubCEC9Xu5Z6gQ" target="_blank" rel="noopener"
-            aria-label="YouTube" class="site-footer__social-icon">
+          <a
+            href="https://www.youtube.com/channel/UCVfBesiZINubCEC9Xu5Z6gQ"
+            target="_blank"
+            rel="noopener"
+            aria-label="YouTube"
+            class="site-footer__social-icon"
+          >
             <img src="/social/youtube-light.svg" alt="YouTube" :width="SOCIAL_ICON_SIZE" :height="SOCIAL_ICON_SIZE" />
           </a>
-          <a href="https://instagram.com/_formester_" target="_blank" rel="noopener" aria-label="Instagram"
-            class="site-footer__social-icon">
-            <img src="/social/instagram-light.svg" alt="Instagram" :width="SOCIAL_ICON_SIZE"
-              :height="SOCIAL_ICON_SIZE" />
+          <a
+            href="https://instagram.com/_formester_"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram"
+            class="site-footer__social-icon"
+          >
+            <img
+              src="/social/instagram-light.svg"
+              alt="Instagram"
+              :width="SOCIAL_ICON_SIZE"
+              :height="SOCIAL_ICON_SIZE"
+            />
           </a>
-          <a href="https://www.reddit.com/r/formester/" target="_blank" rel="noopener" aria-label="Reddit"
-            class="site-footer__social-icon">
+          <a
+            href="https://www.reddit.com/r/formester/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Reddit"
+            class="site-footer__social-icon"
+          >
             <img src="/social/reddit-light.svg" alt="Reddit" :width="SOCIAL_ICON_SIZE" :height="SOCIAL_ICON_SIZE" />
           </a>
-          <a href="https://www.facebook.com/formester" target="_blank" rel="noopener" aria-label="Facebook"
-            class="site-footer__social-icon">
+          <a
+            href="https://www.facebook.com/formester"
+            target="_blank"
+            rel="noopener"
+            aria-label="Facebook"
+            class="site-footer__social-icon"
+          >
             <img src="/social/facebook-light.svg" alt="Facebook" :width="SOCIAL_ICON_SIZE" :height="SOCIAL_ICON_SIZE" />
           </a>
         </div>
         <a href="https://www.trustpilot.com/review/formester.com" target="_blank" class="site-footer__trustpilot">
           <img src="/trustpilot-footer-light.svg" alt="Trustpilot" width="260" height="36" loading="lazy" />
         </a>
-        <a href="https://app.accountablehq.com/trust/formester" target="_blank" rel="noopener noreferrer"
-          :title="m.footer.hipaaTitle" class="site-footer__hipaa">
-          <img src="/hipaa-badge.webp" :alt="m.footer.hipaaAlt" width="79" height="80"
-            loading="lazy" />
+        <a
+          href="https://app.accountablehq.com/trust/formester"
+          target="_blank"
+          rel="noopener noreferrer"
+          :title="m.footer.hipaaTitle"
+          class="site-footer__hipaa"
+        >
+          <img src="/hipaa-badge.webp" :alt="m.footer.hipaaAlt" width="79" height="80" loading="lazy" />
         </a>
       </div>
 
@@ -54,7 +91,9 @@
           <ul class="site-footer__links">
             <li v-for="link in column.links" :key="link.key">
               <a v-if="link.href" :href="link.href" class="site-footer__link">{{ m.footer.short[link.key] }}</a>
-              <NuxtLink v-else :to="localePath(link.path)" class="site-footer__link">{{ m.footer.short[link.key] }}</NuxtLink>
+              <NuxtLink v-else :to="localePath(link.path)" class="site-footer__link">{{
+                m.footer.short[link.key]
+              }}</NuxtLink>
             </li>
           </ul>
         </div>
@@ -88,7 +127,9 @@
             <NuxtLink to="/use-case/human-resource/" class="site-footer__link">HR &amp; People</NuxtLink>
           </li>
           <li>
-            <NuxtLink to="/use-case/formester-for-training-and-assessments/" class="site-footer__link">Education</NuxtLink>
+            <NuxtLink to="/use-case/formester-for-training-and-assessments/" class="site-footer__link"
+              >Education</NuxtLink
+            >
           </li>
           <li>
             <NuxtLink to="/use-case/formester-for-compliance/" class="site-footer__link">Operations</NuxtLink>
@@ -117,7 +158,8 @@
             <NuxtLink to="/ai-quiz-maker/" class="site-footer__link">AI Quiz Maker</NuxtLink>
           </li>
           <li>
-            <NuxtLink to="/build-conditional-logic-forms-with-ai/" class="site-footer__link">AI Conditional Logic
+            <NuxtLink to="/build-conditional-logic-forms-with-ai/" class="site-footer__link"
+              >AI Conditional Logic
             </NuxtLink>
           </li>
           <li>
@@ -171,7 +213,6 @@
           </li>
         </ul>
       </div>
-
     </div>
 
     <!-- Bottom bar -->
@@ -184,7 +225,8 @@
           :key="link.key"
           :to="localePath(link.path)"
           class="site-footer__legal-link"
-        >{{ m.footer.legal[link.key] }}</NuxtLink>
+          >{{ m.footer.legal[link.key] }}</NuxtLink
+        >
       </nav>
     </div>
   </footer>
@@ -227,6 +269,23 @@ const SHORT_COLUMNS = [
       { key: 'contactForms', path: '/contact-form-generator/' },
       { key: 'contracts', path: '/contract-generator/' },
       { key: 'canvaForms', path: '/plugins/canva-form-builder/' },
+      { key: 'inspection', path: '/inspection-form-builder/' },
+      { key: 'grading', path: '/ai-grading-software/' },
+    ],
+  },
+  {
+    key: 'features',
+    links: [
+      { key: 'featuresOverview', path: '/features/' },
+      { key: 'conditionalLogic', path: '/features/conditional-logic/' },
+      { key: 'fileUpload', path: '/features/file-upload-forms/' },
+      { key: 'payments', path: '/features/online-payments/' },
+      { key: 'embedForms', path: '/features/embed-forms/' },
+      { key: 'offlineForms', path: '/features/offline-forms/' },
+      { key: 'autoresponder', path: '/features/autoresponder-email/' },
+      { key: 'eSignature', path: '/features/electronic-signature/' },
+      { key: 'qrCodes', path: '/features/qr-code-generator/' },
+      { key: 'formLimiter', path: '/features/form-limiter/' },
     ],
   },
   {
@@ -236,6 +295,8 @@ const SHORT_COLUMNS = [
       { key: 'jotformAlternative', path: '/jotform-alternative/' },
       { key: 'typeformAlternative', path: '/typeform-alternative/' },
       { key: 'surveymonkeyAlternative', path: '/surveymonkey-alternative/' },
+      { key: 'tallyAlternative', path: '/tally-forms-alternative/' },
+      { key: 'formstackAlternative', path: '/formstack-alternative/' },
     ],
   },
   {
@@ -257,8 +318,8 @@ const LEGAL_LINKS = [
   { key: 'status', path: '/status/' },
   { key: 'security', path: '/security/' },
 ]
-const currentYear = computed(() => Math.max(new Date().getFullYear(), 2026));
-const SOCIAL_ICON_SIZE = 30;
+const currentYear = computed(() => Math.max(new Date().getFullYear(), 2026))
+const SOCIAL_ICON_SIZE = 30
 </script>
 
 <style scoped>
@@ -316,7 +377,10 @@ const SOCIAL_ICON_SIZE = 30;
   border-radius: var(--r-half);
   background: transparent;
   border: 1px solid var(--border-light);
-  transition: background 0.2s, border-color 0.2s, transform 0.15s;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    transform 0.15s;
 }
 
 .site-footer__social-icon:hover {

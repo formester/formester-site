@@ -1,0 +1,14 @@
+/* Raw-HTML hero mockup and step screenshots: unscoped, namespaced. */
+.hero-v2__media:has(.cl-opt) {
+  min-width: 0;
+}
+.cl-step-img {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  margin-top: 16px;
+  border-radius: 12px;
+  border: 1px solid #eaecf0;
+  background: #fff;
+}

@@ -655,6 +655,8 @@ const c8_buttons = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Offline Forms | Collect Submissions Without Internet',
   link: [

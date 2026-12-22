@@ -597,6 +597,8 @@ const c7_buttons = [
   },
 ]
 
+useLocalizedHead()
+
 useHead({
   title: 'Embed Forms on Any Website | Copy-Paste Embed Code | Formester',
   link: [
