@@ -2,12 +2,14 @@
   <JotformAlternativeSection id="jot-pick-heading" :heading="heading" :intro="intro">
     <div class="jot-pick">
       <article v-for="card in cards" :key="card.title" class="jot-pick__card">
+        <JotformAlternativeCardIcon :icon="card.icon" />
         <h3>{{ card.title }}</h3>
         <p v-for="(paragraph, index) in card.paragraphs" :key="index">
           <JotformAlternativeRichText :content="paragraph" />
         </p>
       </article>
       <article class="jot-pick__card jot-pick__card--stay">
+        <JotformAlternativeCardIcon :icon="stay.icon" />
         <h3>{{ stay.title }}</h3>
         <ul>
           <li v-for="(reason, index) in stay.reasons" :key="index">
@@ -23,9 +25,9 @@
 defineProps({
   heading: { type: String, required: true },
   intro: { type: String, default: null },
-  // { title, paragraphs: RichText content[] }
+  // { icon, title, paragraphs: RichText content[] }
   cards: { type: Array, required: true },
-  // { title, reasons: RichText content[] }, for staying with the other tool
+  // { icon, title, reasons: RichText content[] }, for staying with the other tool
   stay: { type: Object, required: true },
 })
 </script>

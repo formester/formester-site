@@ -2,6 +2,7 @@
   <JotformAlternativeSection id="jot-reasons-heading" :heading="heading" :intro="intro" tinted>
     <div class="jot-reasons">
       <article v-for="item in items" :key="item.title" class="jot-reasons__card">
+        <JotformAlternativeCardIcon :icon="item.icon" />
         <h3>{{ item.title }}</h3>
         <p><JotformAlternativeRichText :content="item.text" /></p>
       </article>
@@ -14,7 +15,7 @@
 defineProps({
   heading: { type: String, required: true },
   intro: { type: String, default: null },
-  // { title, text }
+  // { icon, title, text }
   items: { type: Array, required: true },
   footer: { type: [String, Array], required: true },
 })

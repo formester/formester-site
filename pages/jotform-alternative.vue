@@ -16,6 +16,17 @@
 
 <script setup>
 import { TEAM_COUNT } from '@/constants/userCount'
+import IconCalendar from '@/components/icons/IconCalendar.vue'
+import IconChartColumns from '@/components/icons/IconChartColumns.vue'
+import IconCompass from '@/components/icons/IconCompass.vue'
+import IconDollar from '@/components/icons/IconDollar.vue'
+import IconGridFour from '@/components/icons/IconGridFour.vue'
+import IconHeart from '@/components/icons/IconHeart.vue'
+import IconPen from '@/components/icons/IconPen.vue'
+import IconRowsStack from '@/components/icons/IconRowsStack.vue'
+import IconUsers from '@/components/icons/IconUsers.vue'
+import IconUsersPlus from '@/components/icons/IconUsersPlus.vue'
+import IconWifiOff from '@/components/icons/IconWifiOff.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import IntegrationsShowcase from '@/components/v2/IntegrationsShowcase.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
@@ -69,89 +80,176 @@ const trustBar = {
   ],
 }
 
-const checkJotformPricing = [{ text: "Check Jotform's pricing page", href: 'https://www.jotform.com/pricing/' }]
-
 const comparison = {
-  heading: 'Formester vs Jotform: pricing and free plans',
+  heading: 'Formester vs Jotform: pricing and features',
   intro:
-    'Prices are in US dollars per month, billed yearly. Formester includes unlimited forms and responses on every plan.',
-  columns: { feature: 'Feature', ours: 'Formester', theirs: 'Jotform' },
-  rows: [
+    'Prices are in US dollars per month, billed yearly. A check mark shows which one gives you more for that row. Rows without one are about even, or depend on what you need.',
+  betterLabel: 'Better here:',
+  columns: {
+    feature: 'What you get',
+    ours: { name: 'Formester', logo: '/img/compare-logos/formester.png' },
+    theirs: { name: 'Jotform', logo: '/img/compare-logos/jotform.png' },
+  },
+  groups: [
     {
-      label: 'Monthly price, billed yearly',
-      ours: 'Free $0, Personal $12, Business $45',
-      theirs: 'Free $0, Bronze $34, Silver $39, Gold $99',
-    },
-    { label: 'Forms', ours: 'Unlimited on every plan', theirs: '5 on Free' },
-    {
-      label: 'Responses',
-      ours: 'Unlimited on every plan',
-      theirs: 'Per month: 100 on Free, 1,000 on Bronze, 2,500 on Silver, 10,000 on Gold',
-    },
-    {
-      label: 'Payments',
-      ours: [
-        { text: 'Stripe, PayPal and Authorize.Net payments', href: lp('/features/online-payments/') },
-        ' on every plan, including Free',
+      title: 'Price and limits',
+      rows: [
+        {
+          label: 'Monthly price',
+          ours: 'Free $0, Personal $12, Business $45',
+          theirs: 'Free $0, Bronze $34, Silver $39, Gold $99',
+          better: 'ours',
+        },
+        {
+          label: 'Forms',
+          ours: 'Unlimited on every plan',
+          theirs: '5 on Free, 25 on Bronze, 50 on Silver, 100 on Gold',
+          better: 'ours',
+        },
+        {
+          label: 'Responses per month',
+          ours: 'Unlimited on every plan',
+          theirs: '100 on Free, 1,000 on Bronze, 2,500 on Silver, 10,000 on Gold',
+          better: 'ours',
+        },
+        {
+          label: 'File storage',
+          ours: '100 MB on Free, 1 GB on Personal, 50 GB on Business',
+          theirs: '100 MB on Free, 1 GB on Bronze, 10 GB on Silver, 100 GB on Gold',
+        },
+        {
+          label: 'Team members',
+          ours: '25 on Business',
+          theirs: '1 user on every plan below Enterprise',
+          better: 'ours',
+        },
+        {
+          label: 'Remove branding',
+          ours: 'From Personal, $12',
+          theirs: 'From Bronze, $34',
+          better: 'ours',
+        },
       ],
-      theirs: 'Payment submissions per month: 10 on Free, 100 on Bronze, 250 on Silver, 1,000 on Gold',
     },
     {
-      label: 'Conditional logic',
-      ours: [{ text: 'Conditional logic', href: lp('/features/conditional-logic/') }, ' from Personal. None on Free'],
-      theirs: 'Every plan, including Free',
-    },
-    {
-      label: 'Signature field',
-      ours: [
-        { text: 'E-signature field', href: lp('/features/electronic-signature/') },
-        ' on every plan, including Free',
+      title: 'Payments',
+      rows: [
+        {
+          label: 'Payments per month',
+          ours: [
+            'Unlimited on every plan, with ',
+            { text: 'Stripe, PayPal and Authorize.Net', href: lp('/features/online-payments/') },
+          ],
+          theirs: '10 on Free, 100 on Bronze, 250 on Silver, 1,000 on Gold',
+          better: 'ours',
+        },
+        {
+          label: 'Payment gateways',
+          ours: '3',
+          theirs: '30 or more',
+          better: 'theirs',
+        },
+        {
+          label: 'Payment fees',
+          ours: 'No commission. Your gateway charges its own fees',
+          theirs: 'No extra transaction fee. Your gateway charges its own fees',
+        },
       ],
-      theirs: 'Yes, plus Jotform Sign for signing workflows',
     },
     {
-      label: 'Custom domain',
-      ours: [{ text: 'Your own domain', href: lp('/features/custom-subdomains-for-form-url/') }, ' on Business'],
-      theirs: checkJotformPricing,
-    },
-    {
-      label: 'Languages',
-      ours: [
-        { text: 'Form translations', href: lp('/features/multi-language-form-translations/') },
-        ' on Business, with AI translation into 180+ languages',
+      title: 'Form features',
+      rows: [
+        {
+          label: 'Conditional logic',
+          ours: [
+            { text: 'Conditional logic', href: lp('/features/conditional-logic/') },
+            ' from Personal. None on Free',
+          ],
+          theirs: 'Every plan, including Free',
+          better: 'theirs',
+        },
+        {
+          label: 'Signatures',
+          ours: [
+            { text: 'E-signature field', href: lp('/features/electronic-signature/') },
+            ' on every plan, including Free',
+          ],
+          theirs: 'Signature field, plus Jotform Sign with 10 signed documents a month on Free',
+          better: 'theirs',
+        },
+        {
+          label: 'Offline forms',
+          ours: 'Every plan, in the browser or installed as an app',
+          theirs: 'Through the Jotform mobile app',
+        },
+        {
+          label: 'Languages',
+          ours: [
+            { text: 'Form translations', href: lp('/features/multi-language-form-translations/') },
+            ' on Business, with AI translation into 180+ languages',
+          ],
+          theirs: 'Multi-language forms',
+        },
+        {
+          label: 'AI form generator',
+          ours: [{ text: 'AI form generator', href: lp('/ai-form-generator/') }, ' on every plan, 2 a day on Free'],
+          theirs: 'Yes, including Free',
+        },
+        {
+          label: 'Custom domain',
+          ours: [
+            { text: 'Your own domain', href: lp('/features/custom-subdomains-for-form-url/') },
+            ' on Business, $45',
+          ],
+          theirs: 'Enterprise only, priced by quote',
+          better: 'ours',
+        },
       ],
-      theirs: 'Multi-language forms',
     },
     {
-      label: 'Integrations',
-      ours: [
-        'Free: Slack, ',
-        { text: 'Notion', href: lp('/integrations/notion/') },
-        ', Zapier, Mailchimp and 1 Google Sheet. Personal: unlimited Google Sheets. Business: HubSpot and Salesforce. ',
-        { text: 'See all integrations', href: lp('/integrations/') },
+      title: 'Integrations and data',
+      rows: [
+        {
+          label: 'Integrations',
+          ours: [
+            'Free: Slack, ',
+            { text: 'Notion', href: lp('/integrations/notion/') },
+            ', Zapier, Mailchimp and 1 Google Sheet. Business adds HubSpot and Salesforce. ',
+            { text: 'See all integrations', href: lp('/integrations/') },
+          ],
+          theirs: '200+ integrations',
+          better: 'theirs',
+        },
+        {
+          label: 'Google Analytics (GA4) and Tag Manager',
+          ours: [
+            { text: 'Google Analytics 4', href: lp('/integrations/google-analytics/') },
+            ' and ',
+            { text: 'Google Tag Manager', href: lp('/integrations/google-tag-manager/') },
+            ' from Personal',
+          ],
+          theirs: 'GA4 integration. For Tag Manager, you embed the form on your own site',
+        },
+        {
+          label: 'API and MCP server for AI tools',
+          ours: [
+            { text: 'MCP server', href: 'https://docs.formester.com/formester-mcp-server.html' },
+            ' on every plan, for Claude, ChatGPT and others. REST API on Business',
+          ],
+          theirs: 'MCP server and API on every plan',
+          better: 'theirs',
+        },
+        {
+          label: 'HIPAA',
+          ours: 'Enterprise, with a signed BAA',
+          theirs: 'Gold and Enterprise',
+          better: 'theirs',
+        },
       ],
-      theirs: '150+ integrations',
-    },
-    {
-      label: 'Google Analytics and Tag Manager',
-      ours: [
-        { text: 'Google Analytics', href: lp('/integrations/google-analytics/') },
-        ' and ',
-        { text: 'Google Tag Manager', href: lp('/integrations/google-tag-manager/') },
-        ' from Personal',
-      ],
-      theirs: checkJotformPricing,
     },
   ],
   notes: [
-    'Paid monthly, Formester costs $13 for Personal and $49 for Business. Jotform costs $39 for Bronze, $49 for Silver and $129 for Gold. Formester also has an Enterprise plan with custom pricing.',
-    [
-      'Formester has an ',
-      { text: 'AI form generator', href: lp('/ai-form-generator/') },
-      ' on the free plan, with 2 generations a day. Every plan includes an MCP server for Claude, ChatGPT and other AI tools, and Business adds the REST API (',
-      { text: 'MCP server docs', href: 'https://docs.formester.com/formester-mcp-server.html' },
-      ').',
-    ],
+    'Paid monthly, Formester costs $13 for Personal and $49 for Business. Jotform costs $39 for Bronze, $49 for Silver and $129 for Gold. Both have an Enterprise plan with custom pricing.',
   ],
 }
 
@@ -160,18 +258,22 @@ const reasons = {
   intro: "The usual reasons are Jotform's plan limits and what it costs to raise them.",
   items: [
     {
+      icon: IconGridFour,
       title: "Jotform's free plan is small",
-      text: 'Jotform Free stops at 5 forms, 100 submissions a month, 100 MB of storage and 10 payment submissions a month. One busy event can use up a month of submissions.',
+      text: 'Jotform Free stops at 5 forms, 100 submissions a month and 10 payments a month. It also stores 500 submissions in total, and your older answers count toward that limit.',
     },
     {
+      icon: IconDollar,
       title: "Jotform's first paid step costs more",
       text: 'Jotform Bronze is $34 a month billed yearly, or $39 paid monthly. Formester Personal is $12 a month billed yearly, with unlimited responses.',
     },
     {
+      icon: IconChartColumns,
       title: "Jotform's paid plans still count submissions",
       text: 'Bronze allows 1,000 submissions a month, Silver 2,500 and Gold 10,000. A form that gets popular can push you up a plan.',
     },
     {
+      icon: IconUsers,
       title: 'Jotform teams need Enterprise',
       text: 'Bronze, Silver and Gold each come with one user. Formester Business includes 25 team members for $45 a month billed yearly.',
     },
@@ -188,6 +290,7 @@ const pickGuide = {
   intro: 'It depends on what your form has to do. Find the case closest to yours.',
   cards: [
     {
+      icon: IconRowsStack,
       title: 'Many forms or many responses',
       paragraphs: [
         'Pick Formester if you keep running out of forms or monthly submissions. You can publish a contact form, a job application and a signup sheet on the free plan, and none of them has a response cap.',
@@ -195,9 +298,10 @@ const pickGuide = {
       ],
     },
     {
+      icon: IconCalendar,
       title: 'Event registration with payments',
       paragraphs: [
-        'Formester collects ticket and registration fees through Stripe, PayPal or Authorize.Net on every plan. Formester takes no commission on a payment, and your payment gateway still charges its own fees.',
+        'To take payments on an event registration form, add a payment field and connect Stripe, PayPal or Authorize.Net. This works on every Formester plan, and Formester takes no commission.',
         [
           'Start from the ',
           {
@@ -211,6 +315,7 @@ const pickGuide = {
       ],
     },
     {
+      icon: IconWifiOff,
       title: 'Offline field data collection',
       paragraphs: [
         [
@@ -226,6 +331,7 @@ const pickGuide = {
       ],
     },
     {
+      icon: IconHeart,
       title: 'Forms that collect health data',
       paragraphs: [
         'Formester signs a HIPAA Business Associate Agreement (BAA) on the Enterprise plan only, which has custom pricing. Jotform offers HIPAA on Gold and Enterprise, so Gold is the choice if you need a published price.',
@@ -239,6 +345,7 @@ const pickGuide = {
       ],
     },
     {
+      icon: IconUsersPlus,
       title: 'Teams that share forms',
       paragraphs: [
         'Formester Business includes 25 team members, workspaces, real-time collaboration and permissions that set who can edit or view. It costs $45 a month billed yearly.',
@@ -246,6 +353,7 @@ const pickGuide = {
       ],
     },
     {
+      icon: IconPen,
       title: 'Forms that carry your brand',
       paragraphs: [
         'You can add your logo on every Formester plan. Personal removes Formester branding and adds a branding kit for fonts and colors. Business adds your own domain and a custom form URL.',
@@ -254,6 +362,7 @@ const pickGuide = {
     },
   ],
   stay: {
+    icon: IconCompass,
     title: 'When to stay on Jotform',
     reasons: [
       'You need conditional logic on a free plan. Formester starts it on Personal.',
@@ -265,37 +374,63 @@ const pickGuide = {
 }
 
 const moveSteps = {
+  badge: 'Switch',
   heading: 'How to move from Jotform',
   intro:
     "Formester has a built-in Jotform importer, so you don't have to rebuild each form by hand. It copies one form at a time using your Jotform API key.",
+  buttons: [{ id: 'start', text: 'Try Formester free', link: SIGN_UP_URL, type: 'Primary' }],
   steps: [
     {
       title: 'Get your Jotform API key',
-      text: [
+      description: [
         'Copy it from the ',
         { text: 'API page of your Jotform account', href: 'https://www.jotform.com/myaccount/api' },
         '. Formester only uses the key to import your form and never stores it.',
       ],
+      visual: { fields: [{ label: 'JotForm API Key', value: '••••••••••••4f2a', action: 'Copy' }] },
     },
     {
       title: 'Import your Jotform form',
-      text: [
+      description: [
         'In Formester, choose ',
         { strong: 'Import Form' },
         ', then ',
         { strong: 'Import from JotForm' },
-        '. Paste the key, pick your account region (Standard, EU or HIPAA), select a form and click ',
+        '. Paste the key, pick your account region, select a form and click ',
         { strong: 'Generate Form' },
         '. Your questions, pages and basic styling come across, along with the logic rules that Formester can match. Conditional logic needs the Personal plan. Jotform Enterprise accounts are not supported.',
       ],
+      visual: {
+        fields: [
+          { label: 'JotForm Account Region', value: 'Standard (jotform.com)', select: true },
+          { label: 'Select a Form', value: 'Event registration', select: true },
+        ],
+        button: 'Generate Form',
+      },
     },
     {
       title: 'Add what the importer leaves out',
-      text: 'Payment fields are skipped, so add them again in Formester. Re-enter calculation formulas, add your reCAPTCHA keys and connect a scheduling link for appointment fields. Some Jotform widgets have no match and are left out, so read through the new form.',
+      description:
+        'Payment fields are skipped, so add them again in Formester. Re-enter calculation formulas, add your reCAPTCHA keys and connect a scheduling link for appointment fields. Some Jotform widgets have no match and are left out, so read through the new form.',
+      visual: {
+        items: [
+          { text: 'Questions and pages', status: 'Imported', done: true },
+          { text: 'Colors and fonts', status: 'Imported', done: true },
+          { text: 'Payment field', status: 'Add again', done: false },
+        ],
+      },
     },
     {
       title: 'Move your responses and links',
-      text: 'The importer does not copy submissions. Download them from Jotform as CSV or Excel before you close your account. Then set up your integrations in Formester, swap the embed code on your site and send a test response. Keep the Jotform form live until that response shows up where you expect it.',
+      description:
+        'The importer does not copy submissions. Download them from Jotform as CSV or Excel before you close your account. Then set up your integrations in Formester, swap the embed code on your site and send a test response. Keep the Jotform form live until that response shows up where you expect it.',
+      visual: {
+        items: [
+          { text: 'Old responses saved as CSV', status: 'Done', done: true },
+          { text: 'New embed code on your site', status: 'Done', done: true },
+          { text: 'Test response received', status: 'Done', done: true },
+        ],
+      },
     },
   ],
 }
@@ -303,9 +438,9 @@ const moveSteps = {
 const otherAlternatives = {
   heading: 'Other Jotform alternatives',
   intro: [
-    'Formester will not suit every job. Our list of the ',
+    'Formester will not suit every job. For more tools similar to Jotform, see our list of the ',
     { text: 'best Jotform alternatives', href: lp('/blog/best-jotform-alternatives/') },
-    " compares more tools. If you're deciding between Google's free tool and Jotform, read ",
+    ". If you're deciding between Google's free tool and Jotform, read ",
     { text: 'Google Forms vs Jotform', href: lp('/blog/google-forms-vs-jotform-the-comparison-everyone-asked-for/') },
     '.',
   ],
@@ -313,26 +448,31 @@ const otherAlternatives = {
   tiles: [
     {
       href: lp('/google-forms-alternative/'),
+      logo: '/img/compare-logos/google-forms.png',
       title: 'Google Forms alternative',
       text: 'For people who build simple forms in Google Workspace and want more control over them.',
     },
     {
       href: lp('/zoho-forms-alternative/'),
+      logo: '/img/compare-logos/zoho-forms.png',
       title: 'Zoho Forms alternative',
       text: 'For teams weighing Zoho Forms, often alongside other Zoho products.',
     },
     {
       href: lp('/typeform-alternative/'),
+      logo: '/img/compare-logos/typeform.png',
       title: 'Typeform alternative',
       text: 'For teams that like forms with one question on each screen.',
     },
     {
       href: lp('/surveymonkey-alternative/'),
+      logo: '/img/compare-logos/surveymonkey.png',
       title: 'SurveyMonkey alternative',
       text: 'For people whose forms are mostly surveys and feedback questions.',
     },
     {
       href: lp('/tally-forms-alternative/'),
+      logo: '/img/compare-logos/tally-forms.png',
       title: 'Tally alternative',
       text: 'For people who like to build a form the way they write a document.',
     },
