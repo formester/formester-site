@@ -1096,6 +1096,13 @@ const c10_faqList = [
     body_markdown: null,
     list: [],
   },
+  {
+    id: 1562,
+    header: 'Is SMS verification free in Formester?',
+    body: 'No. SMS verification is a paid feature on the Personal and Business plans, so a free Formester account cannot turn it on. Personal costs $12 a month billed yearly ($13 billed monthly). Business costs $45 a month billed yearly ($49 billed monthly). SMS messages are paid from credit, and you can buy more credit from $10 or connect your own AWS account.',
+    body_markdown: null,
+    list: [],
+  },
 ]
 
 useHead({
@@ -1328,6 +1335,14 @@ useJsonld([
             '@type': 'Question',
             acceptedAnswer: {
               text: 'SMS verification forms can be used for lead generation, registrations, bookings, surveys, and order forms wherever verified phone numbers are required.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Is SMS verification free in Formester?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'No. SMS verification is a paid feature on the Personal and Business plans, so a free Formester account cannot turn it on. Personal costs $12 a month billed yearly ($13 billed monthly). Business costs $45 a month billed yearly ($49 billed monthly). SMS messages are paid from credit, and you can buy more credit from $10 or connect your own AWS account.',
               '@type': 'Answer',
             },
           },
