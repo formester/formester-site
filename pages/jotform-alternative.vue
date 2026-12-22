@@ -393,7 +393,7 @@ const moveSteps = {
         ' and ',
         { strong: 'Import from JotForm' },
         ', or go straight to the ',
-        { text: 'Jotform import page', href: JOTFORM_IMPORT_URL },
+        { text: 'Jotform import page', href: JOTFORM_IMPORT_URL, newTab: true },
         '. Paste your key, pick a form and click ',
         { strong: 'Generate Form' },
         '. Jotform Enterprise accounts are not supported.',
