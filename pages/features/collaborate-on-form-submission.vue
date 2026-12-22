@@ -624,14 +624,14 @@ const c7_faqList = [
   {
     id: 2266,
     header: 'Does everyone need their own account to fill the form together?',
-    body: 'Collaborators join the same shared form so their presence shows up live. You control who can join and fill, so the right people are on the form together and the response stays clean.',
+    body: "No. Anyone with the collaboration link can open the form and fill it with you, without signing up or logging in. You don't pay for a seat for each person who fills the form. Only the form owner needs a Business plan. People need a Formester login only if you make the form private or assign specific fields to them.",
     body_markdown: null,
     list: [],
   },
   {
     id: 2267,
     header: 'Which plan includes collaborative form filling?',
-    body: 'Collaborating on a form submission with real-time, field-level presence is available on the Business plan.',
+    body: "Collaborative form filling is on the Business plan. Only the form owner needs the plan. The people filling the form with you don't need one.",
     body_markdown: null,
     list: [],
   },
@@ -810,7 +810,7 @@ useJsonld([
         name: 'Does everyone need their own account to fill the form together?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Collaborators join the same shared form so their presence shows up live. You control who can join and fill, so the right people are on the form together and the response stays clean.',
+          text: "No. Anyone with the collaboration link can open the form and fill it with you, without signing up or logging in. You don't pay for a seat for each person who fills the form. Only the form owner needs a Business plan. People need a Formester login only if you make the form private or assign specific fields to them.",
           '@type': 'Answer',
         },
       },
@@ -818,7 +818,7 @@ useJsonld([
         name: 'Which plan includes collaborative form filling?',
         '@type': 'Question',
         acceptedAnswer: {
-          text: 'Collaborating on a form submission with real-time, field-level presence is available on the Business plan.',
+          text: "Collaborative form filling is on the Business plan. Only the form owner needs the plan. The people filling the form with you don't need one.",
           '@type': 'Answer',
         },
       },

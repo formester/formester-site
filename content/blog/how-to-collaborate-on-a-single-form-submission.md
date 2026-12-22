@@ -14,7 +14,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Ma
 metaImage: []
 jsonld: []
 createdAt: "2025-06-11T00:35:13.101Z"
-updatedAt: "2025-06-11T00:38:12.895Z"
+updatedAt: "2026-12-22T00:00:00.000Z"
 publishedAt: "2025-06-11T00:38:12.890Z"
 ---
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/ruVP5GKQhHo?si=Qd64mMMERhEgnZtt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -50,46 +50,44 @@ Here’s why this feature is a game-changer:
 
 - **Reduce Errors:** Everyone sees what’s already filled, so nothing gets duplicated or missed.
 
-- **Easy to Use:** No logins, no technical setup. Just toggle a setting and share a link.
+- **Easy to Use:** The people filling the form don't need an account. Turn on a setting and share a link.
 
 ### How to Collaborate on a Form in Formester
-You can set up a collaborative form in just **3 simple steps**:
+Collaborative form submission is on the [Business plan](/pricing/). Only the form owner needs the plan. The people filling the form with you don't need a plan or an account.
 
 ### Step 1: Turn On Collaboration
 
-- **[Go to](https://app.formester.com/users/sign_in)** the Formester form builder
+- [Log in to Formester](https://app.formester.com/users/sign_in) and open your form, or create a new one
 
-- Open your form or create a new one
+- Open **Settings** and go to **Save, resume and collaborate**
 
-- Click Settings → Advanced Settings
+- Turn on **Collaborative form submission**
 
-- Toggle **[Save and Resume Later](/features/save-and-continue/)**
+- Publish the form
 
-This option enables users to save a partially filled form and return later or pass it to someone else.
+### Step 2: Invite Collaborators
 
-### Step 2: Fill and Save Your Progress
+- Open the published form
 
-- Start filling out the form
+- Click **Invite collaborators**
 
-- Click the Save and Resume Later button
+- Copy the link
 
-- You’ll get a unique collaboration link
+### Step 3: Fill the Form Together
 
-This link saves all current entries and lets the next person continue where you left off.
+- Send the link to the people who need to fill the form
 
-### Step 3: Share the Link with Your Team
+- They open it and see everything filled so far, with no login
 
-- Send the collaboration link to the next person
+- Everyone fills their part, and new answers show up for the whole group in real time
 
-- They open the form and see everything filled so far
+- When the form is complete, one person submits it
 
-- They complete their part and either submit or pass it on again
-
-Repeat this until the form is complete and ready to submit.
+People need a Formester login only if you make the form private or assign specific fields to them.
 
 ### Conclusion
 Some forms need input from more than one person. Instead of sending emails or sharing files, use Formester’s form collaboration feature. It lets your team work together on a single form entry with one simple link.
 
 Each person fills in their part. Everyone sees what is already done. And the final form stays complete and organized.
 
-**{Start using collaborative forms today](https://app.formester.com/users/sign_up)** and make teamwork easier.
+**[Start using collaborative forms today](https://app.formester.com/users/sign_up)** and make teamwork easier.

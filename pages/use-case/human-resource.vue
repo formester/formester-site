@@ -78,7 +78,7 @@ const stepsToCreateForm = {
   step1: {
     title: 'Signup with a free account',
     description:
-      'Sign up with your email address to start using Formester. Our free plan allows you to create 10 forms with 100 submissions per month.',
+      'Sign up with your email address to start using Formester. Our free plan includes unlimited forms and unlimited responses.',
   },
   step2: {
     title: 'Select a template or Create a form',
