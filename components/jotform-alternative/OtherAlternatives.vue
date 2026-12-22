@@ -2,7 +2,9 @@
   <JotformAlternativeSection id="jot-others-heading" :heading="heading" :intro="intro">
     <div class="jot-others">
       <NuxtLink v-for="tile in tiles" :key="tile.href" :to="tile.href" class="jot-others__tile">
-        <img :src="tile.logo" alt="" width="40" height="40" loading="lazy" class="jot-others__logo" />
+        <span class="jot-others__logos">
+          <img v-for="logo in tile.logos" :key="logo" :src="logo" alt="" width="40" height="40" loading="lazy" />
+        </span>
         <h3>{{ tile.title }}</h3>
         <p>{{ tile.text }}</p>
         <span class="jot-others__cta">
@@ -11,18 +13,27 @@
         </span>
       </NuxtLink>
     </div>
+    <NuxtLink v-slot="{ href, navigate }" :to="allLink.href" custom>
+      <FButton variant="violet-outline" size="lg" :href="href" class="jot-others__all" @click="navigate">
+        {{ allLink.text }}
+        <IconArrowRight :size="16" />
+      </FButton>
+    </NuxtLink>
   </JotformAlternativeSection>
 </template>
 
 <script setup>
+import FButton from '@/components/UI/FButton.vue'
 import IconArrowRight from '@/components/icons/IconArrowRight.vue'
 
 defineProps({
   heading: { type: String, required: true },
   intro: { type: [String, Array], default: null },
-  // { href, logo, title, text }
+  // { href, logos, title, text }
   tiles: { type: Array, required: true },
   cta: { type: String, required: true },
+  // { text, href } for the button under the cards
+  allLink: { type: Object, required: true },
 })
 </script>
 
@@ -37,7 +48,7 @@ defineProps({
 .jot-others__tile {
   display: flex;
   flex-direction: column;
-  flex: 1 1 190px;
+  flex: 1 1 230px;
   max-width: 360px;
   border: 1px solid var(--border-light);
   border-radius: var(--r-2xl);
@@ -52,9 +63,20 @@ defineProps({
   color: var(--fg-2);
 }
 
-.jot-others__logo {
+.jot-others__logos {
+  display: flex;
+  gap: var(--space-2);
   margin-bottom: var(--space-4);
+}
+
+.jot-others__logos img {
   border-radius: 10px;
+}
+
+.jot-others__all {
+  display: flex;
+  width: fit-content;
+  margin: var(--space-8) auto 0;
 }
 
 .jot-others__tile h3 {

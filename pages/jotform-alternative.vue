@@ -6,11 +6,11 @@
     <JotformAlternativeReasons v-bind="reasons" />
     <JotformAlternativePickGuide v-bind="pickGuide" />
     <JotformAlternativeMoveSteps v-bind="moveSteps" />
-    <JotformAlternativeOtherAlternatives v-bind="otherAlternatives" />
     <TestimonialsV2 version="home" :heading="testimonialsHeading" :testimonials="testimonials" />
     <IntegrationsShowcase v-bind="integrations" />
     <JotformAlternativeClosingBanner v-bind="closingBanner" />
     <FaqSection v-bind="faq" />
+    <JotformAlternativeOtherAlternatives v-bind="otherAlternatives" />
   </div>
 </template>
 
@@ -30,6 +30,9 @@ import IconWifiOff from '@/components/icons/IconWifiOff.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import IntegrationsShowcase from '@/components/v2/IntegrationsShowcase.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
+
+// The compare section on this page replaces the shared MoreComparisons strip.
+definePageMeta({ hideMoreComparisons: true })
 
 const PAGE_URL = 'https://formester.com/jotform-alternative/'
 const SIGN_UP_URL = 'https://app.formester.com/users/sign_up'
@@ -435,45 +438,38 @@ const moveSteps = {
 }
 
 const otherAlternatives = {
-  heading: 'Other Jotform alternatives',
+  heading: 'Compare other Jotform alternatives',
   intro: [
-    'Formester is one of many Jotform competitors, and Formester will not suit every job. Several other Jotform alternatives are free to start with too. For more tools similar to Jotform, see our list of the ',
+    'Formester is not the only Jotform competitor, and some other Jotform alternatives are free to start with too. For more tools similar to Jotform, see our list of the ',
     { text: 'best Jotform alternatives', href: lp('/blog/best-jotform-alternatives/') },
-    ". If you're deciding between Google's free tool and Jotform, read ",
-    { text: 'Google Forms vs Jotform', href: lp('/blog/google-forms-vs-jotform-the-comparison-everyone-asked-for/') },
     '.',
   ],
   cta: 'Compare',
+  allLink: { text: 'See all comparisons', href: lp('/vs/') },
   tiles: [
     {
-      href: lp('/google-forms-alternative/'),
-      logo: '/img/compare-logos/google-forms.png',
-      title: 'Google Forms alternative',
-      text: 'For people who build simple forms in Google Workspace and want more control over the design.',
+      href: lp('/blog/google-forms-vs-jotform-the-comparison-everyone-asked-for/'),
+      logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/google-forms.png'],
+      title: 'Jotform vs Google Forms',
+      text: "For people deciding between Google's free form tool and a paid Jotform plan.",
     },
     {
-      href: lp('/zoho-forms-alternative/'),
-      logo: '/img/compare-logos/zoho-forms.png',
-      title: 'Zoho Forms alternative',
-      text: 'For teams weighing Zoho Forms, often alongside other Zoho products.',
+      href: lp('/jotform-vs-typeform/'),
+      logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/typeform.png'],
+      title: 'Jotform vs Typeform',
+      text: 'For people who want forms with one question on each screen.',
     },
     {
-      href: lp('/typeform-alternative/'),
-      logo: '/img/compare-logos/typeform.png',
-      title: 'Typeform alternative',
-      text: 'For teams that like forms with one question on each screen.',
+      href: lp('/blog/jotform-vs-surveymonkey-forms-surveys-or-both/'),
+      logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/surveymonkey.png'],
+      title: 'Jotform vs SurveyMonkey',
+      text: 'For people who mostly send surveys and feedback questions.',
     },
     {
-      href: lp('/surveymonkey-alternative/'),
-      logo: '/img/compare-logos/surveymonkey.png',
-      title: 'SurveyMonkey alternative',
-      text: 'For people whose forms are mostly surveys and feedback questions.',
-    },
-    {
-      href: lp('/tally-forms-alternative/'),
-      logo: '/img/compare-logos/tally-forms.png',
-      title: 'Tally alternative',
-      text: 'For people who like to build a form the way they write a document.',
+      href: lp('/jotform-vs-formstack/'),
+      logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/formstack.png'],
+      title: 'Jotform vs Formstack',
+      text: 'For larger teams comparing pricing, HIPAA and integrations.',
     },
   ],
 }

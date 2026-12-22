@@ -50,8 +50,9 @@ const RELATED_COUNT = 4
 
 const route = useRoute()
 
-// Only renders on routes listed in constants/comparisons.js.
-const current = computed(() => findComparisonPage(route.path))
+// Only renders on routes listed in constants/comparisons.js. A page with its own compare
+// section turns the strip off with definePageMeta({ hideMoreComparisons: true }).
+const current = computed(() => (route.meta.hideMoreComparisons ? undefined : findComparisonPage(route.path)))
 
 // The next few comparisons of the same kind (wrapping round the list), so every page,
 // not just the popular ones, gets sibling links. Blog posts are left out.
