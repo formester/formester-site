@@ -115,9 +115,7 @@
               <header class="fmstr-cmp-inputs__header">
                 <span class="fmstr-cmp-inputs__eyebrow">Auf einen Blick</span>
                 <h2 id="fmstr-cmp-inputs-heading" class="fmstr-cmp-inputs__heading">Eingaben und Fragetypen</h2>
-                <p class="fmstr-cmp-inputs__subhead">
-                  Die ehrliche Übersicht. Keine Funktionen, die auf einer Preisseite versteckt sind.
-                </p>
+                <p class="fmstr-cmp-inputs__subhead">Das können Sie der KI geben, und das bekommen Sie zurück.</p>
               </header>
 
               <div class="fmstr-cmp-inputs__card">
@@ -214,8 +212,7 @@
                   Warum Lehrkräfte und Trainer Formester als KI-Testgenerator wählen
                 </h2>
                 <p class="fmstr-cmp-tc-why-pick__sub">
-                  Sechs Gründe, aus denen Lehrkräfte und Weiterbildungsteams immer wiederkommen. Sie stammen aus der
-                  tatsächlichen Nutzung des Produkts, nicht aus einer Funktionsliste.
+                  Das bekommen Sie, wenn Sie einen Test oder eine Prüfung mit Formester erstellen.
                 </p>
               </header>
 
@@ -230,7 +227,7 @@
                     Fragenliste, bevor Sie entscheiden, ob Sie zahlen möchten. Aus derselben Quelle können Sie auch
                     <a :href="lp('/ai-form-generator/') + '#ai-form-builder'"
                       >ein bearbeitbares Formular mit KI erstellen</a
-                    >. Keine Kreditkarte, kein ablaufender Testzeitraum, kein Wasserzeichen auf dem gedruckten Test.
+                    >. Keine Kreditkarte, kein ablaufender Testzeitraum.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -251,9 +248,8 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Verschiedene Fragetypen in einem Test</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Multiple Choice, wahr oder falsch, Kurzantwort und Zuordnung stehen gemeinsam in einem Test. Die KI
-                    wählt für jede Frage den richtigen Typ, statt einfach 20 Multiple-Choice-Fragen hintereinander zu
-                    stellen.
+                    Multiple Choice, wahr oder falsch, Dropdown und Kurzantwort passen in denselben Test. Die KI wählt
+                    für jede Frage den richtigen Typ, statt einfach 20 Multiple-Choice-Fragen hintereinander zu stellen.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -399,9 +395,9 @@
                   Ihre Testergebnisse, bereit für die KI, die Sie schon nutzen
                 </h2>
                 <p class="fmstr-cmp-tc-api-mcp__intro">
-                  Jeder Formester-Test kommt mit REST-API und MCP-Server, damit Punktzahlen nicht in einer CSV-Datei
-                  enden. Übertragen Sie Ergebnisse in Ihr LMS. Geben Sie Daten zu einzelnen Fragen an einen
-                  KI-Assistenten für den Unterricht weiter. Kein anderer Anbieter auf dieser Liste bietet MCP.
+                  Testergebnisse erhalten Sie über unseren MCP-Server oder im Business-Tarif über die REST-API, damit
+                  Punktzahlen nicht in einer CSV-Datei enden. Übertragen Sie Ergebnisse in Ihr LMS. Geben Sie Daten zu
+                  einzelnen Fragen an einen KI-Assistenten für den Unterricht weiter.
                 </p>
               </header>
 
@@ -764,21 +760,21 @@ const inputRows = [
     icon: IconUploadTray,
     name: 'Was Sie hochladen können',
     meta: 'Ausgangsmaterial',
-    desc: 'PDF, DOCX, PPTX, TXT, eingefügter Text, Prompts, URLs und Links zu YouTube-Vorlesungen. Im Free-Tarif bis zu 100 Seiten oder 50 MB pro Datei, in den kostenpflichtigen Tarifen 500 Seiten.',
-    pills: ['PDF', 'DOCX', 'PPTX', 'TXT', 'URL', 'YouTube', 'Prompt'],
+    desc: 'PDFs, Bilder (PNG, JPG, GIF oder WebP), ein Prompt oder eingefügte Notizen und Fragen. Bis zu 10 Dateien auf einmal. Pro Datei sind im Free-Tarif 10 MB möglich, in Personal und Business 25 MB.',
+    pills: ['PDF', 'Bilder', 'Prompt', 'Eingefügter Text'],
   },
   {
     icon: IconListBullets,
     name: 'Welche Fragetypen Sie bekommen',
     meta: 'Ausgabeformate',
-    desc: 'Multiple Choice, wahr oder falsch, Lückentext, Kurzantwort, Zuordnung, numerische Fragen und offene Fragen. Mischen Sie Fragetypen in einem Test, legen Sie Punkte pro Frage fest und holen Sie sich die Lösungen, bevor Sie veröffentlichen.',
+    desc: 'Die KI schreibt Multiple-Choice-, Wahr-oder-falsch-, Dropdown- und Bildauswahl-Fragen, die alle automatisch bewertet werden. Lückentexte, Kurzantworten und offene Fragen können Sie im selben Test ergänzen. Legen Sie die Punkte fest und prüfen Sie die Lösungen, bevor Sie veröffentlichen.',
     pills: [
       'Multiple Choice',
       'Wahr oder falsch',
       'Lückentext',
       'Kurzantwort',
-      'Zuordnung',
-      'Numerisch',
+      'Dropdown',
+      'Bildauswahl',
       'Offene Fragen',
     ],
   },
@@ -786,7 +782,7 @@ const inputRows = [
     icon: IconTranslate,
     name: 'Sprachen',
     meta: 'Ausgabe',
-    desc: 'Über 180 Sprachen, darunter Englisch, Spanisch, Französisch, Hindi, Arabisch, Mandarin, Japanisch, Deutsch, Portugiesisch und Türkisch.',
+    desc: 'Viele Sprachen, darunter Englisch, Spanisch, Französisch, Hindi, Arabisch, Mandarin, Japanisch, Deutsch, Portugiesisch und Türkisch.',
   },
 ]
 
@@ -805,7 +801,7 @@ const qualityChecks = [
   },
   {
     name: 'Verschiedene Fragetypen',
-    text: ' wie Multiple Choice, wahr oder falsch, Kurzantwort und Zuordnung statt 20 Multiple-Choice-Fragen hintereinander.',
+    text: ' wie Multiple Choice, wahr oder falsch und Kurzantwort statt 20 Multiple-Choice-Fragen hintereinander.',
   },
   {
     name: 'Verräterische Wörter werden markiert',
@@ -1062,8 +1058,8 @@ const faqCategories = [
       },
       {
         header: 'Gibt es ein kostenloses Online-Tool, mit dem Lehrkräfte Prüfungen erstellen können?',
-        body: 'Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, fügen einen Timer und Abschnitte hinzu und teilen sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die KI-Bewertung schlägt Punkte für schriftliche Antworten vor.',
-        body_markdown: `Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, fügen einen Timer und Abschnitte hinzu und teilen sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die [KI-Bewertung](${lp('/ai-grading-software/')}) schlägt Punkte für schriftliche Antworten vor.`,
+        body: 'Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, teilen sie in Abschnitte auf und versenden sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die KI-Bewertung schlägt Punkte für schriftliche Antworten vor. Das Zeitlimit gibt es in den Tarifen Personal und Business.',
+        body_markdown: `Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, teilen sie in Abschnitte auf und versenden sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die [KI-Bewertung](${lp('/ai-grading-software/')}) schlägt Punkte für schriftliche Antworten vor. Das Zeitlimit gibt es in den Tarifen Personal und Business.`,
       },
       {
         header: 'Was ist der Unterschied zwischen einem Testgenerator und einem Quiz-Generator?',
@@ -1084,15 +1080,15 @@ const faqCategories = [
       },
       {
         header: 'Welche Dateien kann ich hochladen?',
-        body: 'PDF und TXT, im Free-Tarif bis zu 100 Seiten oder 50 MB pro Datei. Sie können auch Text einfügen, eine URL angeben oder Formulare von anderen Plattformen wie Jotform, Typeform oder Google Forms übernehmen. Kombinieren Sie mehrere Quellen, wenn Ihr Test mehr als ein Dokument abdecken soll.',
+        body: 'Sie können PDFs und Bilder (PNG, JPG, GIF oder WebP) hochladen, bis zu 10 Dateien auf einmal. Pro Datei sind im Free-Tarif 10 MB möglich, in Personal und Business 25 MB. Sie können auch einen Prompt eingeben oder Notizen und eine Fragenliste einfügen.',
       },
       {
         header: 'Ist der KI-Testgenerator kostenlos?',
-        body: 'Ja. Der KI-Testgenerator von Formester ist kostenlos. Für die Registrierung brauchen Sie keine Kreditkarte, und Sie können Tests im Free-Tarif generieren und veröffentlichen. Kostenpflichtige Tarife bieten eigenes Branding, erweiterte Integrationen und höhere Antwortlimits.',
+        body: 'Ja. Sie registrieren sich ohne Kreditkarte und können Tests im Free-Tarif generieren und veröffentlichen. Enthalten sind 2 KI-Generierungen pro Tag, unbegrenzt viele Tests und Antworten und die automatische Bewertung. Der Personal-Tarif bietet zusätzlich ein Zeitlimit und bedingte Logik und entfernt das Formester-Branding.',
       },
       {
         header: 'Wie viele Fragen kann ich aus einem Upload generieren?',
-        body: 'Sie können unbegrenzt viele Fragen generieren.',
+        body: 'Die Zahl der Fragen pro Test ist nicht begrenzt. Geben Sie im Prompt an, wie viele Sie möchten, und ergänzen Sie weitere im Editor. Der Free-Tarif enthält 2 KI-Generierungen pro Tag.',
       },
       {
         header: 'Kann ich die von der KI erstellten Fragen bearbeiten?',
@@ -1100,16 +1096,16 @@ const faqCategories = [
       },
       {
         header: 'Welche Fragetypen werden unterstützt?',
-        body: 'Multiple Choice, wahr oder falsch, Lückentext, Kurzantwort, Zuordnung, numerische Fragen und offene Fragen.',
+        body: 'Die KI schreibt Multiple-Choice-, Wahr-oder-falsch-, Dropdown- und Bildauswahl-Fragen, die alle automatisch bewertet werden. Sie können außerdem Lückentexte, Kurzantworten und offene Fragen ergänzen.',
       },
       {
         header: 'Erstellt die KI auch Lösungen und Bewertungsregeln?',
-        body: 'Ja. Jeder generierte Test enthält Lösungen, Punkte pro Frage und optional Teilpunkte bei mehrteiligen Fragen. Fragen mit festen Antworten werden automatisch bewertet, Kurzantworten bewerten Sie mit KI-Unterstützung. Sie können jede Punktzahl ändern und den Lernenden eine Notiz hinterlassen.',
-        body_markdown: `Ja. Jeder generierte Test enthält Lösungen, Punkte pro Frage und optional Teilpunkte bei mehrteiligen Fragen. Fragen mit festen Antworten werden automatisch bewertet, Kurzantworten bewerten Sie mit [KI-Unterstützung](${lp('/features/quiz-maker-features/')}). Sie können jede Punktzahl ändern und den Lernenden eine Notiz hinterlassen.`,
+        body: 'Ja. Die KI markiert die richtige Antwort und legt die Punkte für jede Frage fest, die sie bewerten kann. Beides können Sie vor dem Veröffentlichen ändern. Die Punktzahl steht fest, sobald der Test abgeschickt ist. Kurzantworten können Sie mit KI-Unterstützung bewerten.',
+        body_markdown: `Ja. Die KI markiert die richtige Antwort und legt die Punkte für jede Frage fest, die sie bewerten kann. Beides können Sie vor dem Veröffentlichen ändern. Die Punktzahl steht fest, sobald der Test abgeschickt ist. Kurzantworten können Sie mit [KI-Unterstützung](${lp('/features/quiz-maker-features/')}) bewerten.`,
       },
       {
         header: 'Wie genau sind die Fragen, die die KI erstellt?',
-        body: 'Jede Frage wird mit der Quelle abgeglichen, die Sie hochgeladen haben, und markiert, wenn sie sich mit dem Material nicht beantworten lässt.',
+        body: 'Die Fragen beruhen auf Ihrem Material, aber die KI kann trotzdem Fehler machen. Prüfen Sie jede Frage und ihre Antwort, bevor Sie den Test veröffentlichen. Sie können alle Fragen bearbeiten.',
       },
     ],
   },
@@ -1126,8 +1122,8 @@ const faqCategories = [
       },
       {
         header: 'Kann ich ein Zeitlimit für meinen Test festlegen?',
-        body: 'Ja. Aktivieren Sie unter „Formularverhalten“ die Option „Zeitlich begrenzte Einreichung“, legen Sie die Zeit in Stunden, Minuten oder Sekunden fest und wählen Sie die Seite, auf der die Zeit startet. Für Prüfungen können Sie das Zeitlimit mit Minuspunkten kombinieren. Eine Anleitung zu beidem finden Sie im Formester-Blog (Englisch).',
-        body_markdown: `Ja. Aktivieren Sie unter **Formularverhalten** die Option **Zeitlich begrenzte Einreichung**, legen Sie die Zeit in Stunden, Minuten oder Sekunden fest und wählen Sie die Seite, auf der die Zeit startet. Für Prüfungen können Sie das Zeitlimit mit Minuspunkten kombinieren. Diese Anleitung zeigt beides: [So erstellen Sie eine Prüfung mit Zeitlimit und Minuspunkten (Englisch)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
+        body: 'Ja, in den Tarifen Personal und Business. Aktivieren Sie unter „Formularverhalten“ die Option „Zeitlich begrenzte Einreichung“, legen Sie die Zeit in Stunden, Minuten oder Sekunden fest und wählen Sie die Seite, auf der die Zeit startet. Für Prüfungen können Sie das Zeitlimit mit Minuspunkten kombinieren. Eine Anleitung zu beidem finden Sie im Formester-Blog (Englisch).',
+        body_markdown: `Ja, in den Tarifen Personal und Business. Aktivieren Sie unter **Formularverhalten** die Option **Zeitlich begrenzte Einreichung**, legen Sie die Zeit in Stunden, Minuten oder Sekunden fest und wählen Sie die Seite, auf der die Zeit startet. Für Prüfungen können Sie das Zeitlimit mit Minuspunkten kombinieren. Diese Anleitung zeigt beides: [So erstellen Sie eine Prüfung mit Zeitlimit und Minuspunkten (Englisch)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
         header: 'Erstellt die KI auch die richtigen Antworten?',
@@ -1135,7 +1131,7 @@ const faqCategories = [
       },
       {
         header: 'Können Teilnehmende pausieren und später weitermachen?',
-        body: 'Ja, Teilnehmende können ihren Fortschritt speichern und später weitermachen. Das ist praktisch bei langen Tests oder schlechter Internetverbindung.',
+        body: 'Ja, im Business-Tarif. Teilnehmende können ihren Fortschritt speichern und den Test später abschließen. Das hilft bei langen Tests.',
       },
       {
         header: 'Kann ich meinen Test vor dem Teilen ansehen?',
@@ -1152,7 +1148,7 @@ const faqCategories = [
     faqList: [
       {
         header: 'Was ist der beste KI-Testgenerator für Lehrkräfte?',
-        body: 'Formester ist einer der besten. Formester erstellt Tests mit KI, bewertet Antworten automatisch, unterstützt Multimedia-Inhalte und ist einfach zu bedienen.',
+        body: 'Wählen Sie ein Tool, das Fragen aus Ihren eigenen Notizen oder PDFs schreibt, jede Frage bearbeiten lässt und die Antworten für Sie bewertet. Formester kann alles drei, und der Einstieg ist kostenlos. Für Live-Spiele im Unterricht passt ein Tool wie Kahoot besser.',
       },
       {
         header: 'Mit welchem Tool erstelle ich ein eigenes Quiz?',
@@ -1161,7 +1157,7 @@ const faqCategories = [
       },
       {
         header: 'Was ist die beste Software zum Erstellen von Tests?',
-        body: 'Formester gehört zu den besten Tools zum Erstellen von Tests. Es bietet Tests mit KI, automatische Bewertung, Offline-Unterstützung und detaillierte Auswertungen.',
+        body: 'Das hängt vom Test ab. Wenn Sie einen bewerteten Test aus einem PDF oder Prompt möchten, schreibt Formester die Fragen, legt die Lösungen fest und bewertet die Antworten. Wenn Sie Teilnehmende per Webcam beaufsichtigen müssen, brauchen Sie dafür ein eigenes Tool.',
       },
     ],
   },
@@ -1271,7 +1267,7 @@ useJsonld({
       name: 'Formester KI-Testgenerator',
       inLanguage: 'de',
       description:
-        'Machen Sie aus einem PDF, einem Prompt oder einer URL in Sekunden einen vollständig bewerteten Test. Generieren Sie Fragen, Lösungen und Bewertungsregeln mit KI und bearbeiten, veröffentlichen und bewerten Sie den Test automatisch an einem Ort.',
+        'Machen Sie aus einem PDF, Notizen oder einem Prompt in Sekunden einen vollständig bewerteten Test. Generieren Sie Fragen, Lösungen und Bewertungsregeln mit KI und bearbeiten, veröffentlichen und bewerten Sie den Test automatisch an einem Ort.',
       publisher: { '@id': 'https://formester.com/#organization' },
       offers: [englishPlans.free, englishPlans.personalMonthly].map((plan, i) => ({
         '@type': 'Offer',

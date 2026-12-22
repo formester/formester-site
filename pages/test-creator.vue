@@ -738,9 +738,7 @@
               <header class="fmstr-cmp-inputs__header">
                 <span class="fmstr-cmp-inputs__eyebrow">At a glance</span>
                 <h2 id="fmstr-cmp-inputs-heading" class="fmstr-cmp-inputs__heading">Inputs and question types</h2>
-                <p class="fmstr-cmp-inputs__subhead">
-                  The honest attribute list. No feature toggles buried in a pricing page.
-                </p>
+                <p class="fmstr-cmp-inputs__subhead">What you can give the AI, and what it gives you back.</p>
               </header>
 
               <div class="fmstr-cmp-inputs__card">
@@ -769,17 +767,14 @@
                   </div>
                   <div class="fmstr-cmp-inputs__body">
                     <p class="fmstr-cmp-inputs__desc">
-                      PDF, DOCX, PPTX, TXT, pasted text, prompts, URLs, and YouTube lecture links. Up to 100 pages or 50
-                      MB per file on the free plan. 500 pages on paid plans.
+                      PDFs, images (PNG, JPG, GIF, or WebP), a prompt, or notes and questions you paste in. Add up to 10
+                      files at a time. Each file can be 10 MB on the Free plan, or 25 MB on Personal and Business.
                     </p>
                     <div class="fmstr-cmp-inputs__pills">
                       <span class="fmstr-cmp-inputs__pill">PDF</span>
-                      <span class="fmstr-cmp-inputs__pill">DOCX</span>
-                      <span class="fmstr-cmp-inputs__pill">PPTX</span>
-                      <span class="fmstr-cmp-inputs__pill">TXT</span>
-                      <span class="fmstr-cmp-inputs__pill">URL</span>
-                      <span class="fmstr-cmp-inputs__pill">YouTube</span>
+                      <span class="fmstr-cmp-inputs__pill">Images</span>
                       <span class="fmstr-cmp-inputs__pill">Prompt</span>
+                      <span class="fmstr-cmp-inputs__pill">Pasted text</span>
                     </div>
                   </div>
                 </div>
@@ -812,17 +807,17 @@
                   </div>
                   <div class="fmstr-cmp-inputs__body">
                     <p class="fmstr-cmp-inputs__desc">
-                      Multiple choice, true or false, fill in the blank, short answer, matching, numeric, and open
-                      ended. Mix question types in a single test, set points per item, and pull the answer key out
-                      before you publish.
+                      The AI writes multiple choice, true or false, dropdown, and picture choice questions, and all of
+                      them are scored automatically. You can add fill in the blank, short answer, and open-ended
+                      questions to the same test. Set the points and check the answer key before you publish.
                     </p>
                     <div class="fmstr-cmp-inputs__pills">
                       <span class="fmstr-cmp-inputs__pill">MCQ</span>
                       <span class="fmstr-cmp-inputs__pill">True or False</span>
                       <span class="fmstr-cmp-inputs__pill">Fill in the blank</span>
                       <span class="fmstr-cmp-inputs__pill">Short answer</span>
-                      <span class="fmstr-cmp-inputs__pill">Matching</span>
-                      <span class="fmstr-cmp-inputs__pill">Numeric</span>
+                      <span class="fmstr-cmp-inputs__pill">Dropdown</span>
+                      <span class="fmstr-cmp-inputs__pill">Picture choice</span>
                       <span class="fmstr-cmp-inputs__pill">Open ended</span>
                     </div>
                   </div>
@@ -856,8 +851,8 @@
                   </div>
                   <div class="fmstr-cmp-inputs__body">
                     <p class="fmstr-cmp-inputs__desc">
-                      180+ languages including English, Spanish, French, Hindi, Arabic, Mandarin, Japanese, German,
-                      Portuguese, and Turkish.
+                      Works in many languages, including English, Spanish, French, Hindi, Arabic, Mandarin, Japanese,
+                      German, Portuguese, and Turkish.
                     </p>
                   </div>
                 </div>
@@ -967,8 +962,8 @@
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
                       <span class="fmstr-cmp-tc-quality-control__item-text"
-                        ><strong>Item-type variety</strong> across MCQ, true/false, short answer, and matching, instead
-                        of 20 multiple-choice items in a row.</span
+                        ><strong>Item-type variety</strong> across MCQ, true/false, and short answer, instead of 20
+                        multiple-choice items in a row.</span
                       >
                     </li>
                     <li class="fmstr-cmp-tc-quality-control__item">
@@ -1016,10 +1011,7 @@
                 <h2 id="fmstr-cmp-tc-why-pick-heading" class="fmstr-cmp-tc-why-pick__heading">
                   Why teachers and trainers pick Formester as their AI test generator.
                 </h2>
-                <p class="fmstr-cmp-tc-why-pick__sub">
-                  Six things educators and L&amp;D leads keep coming back for, sourced from how the product is actually
-                  used, not from a feature list.
-                </p>
+                <p class="fmstr-cmp-tc-why-pick__sub">What you get when you build a test or an exam with Formester.</p>
               </header>
 
               <div class="fmstr-cmp-tc-why-pick__grid">
@@ -1044,7 +1036,7 @@
                     Generate a complete test from a prompt, a syllabus PDF, or a question list before you decide whether
                     to pay. You can also
                     <a href="/ai-form-generator/#ai-form-builder">turn that same source into an editable form with AI</a
-                    >. No credit card, no trial expiry, no watermark on the printed test.
+                    >. No credit card, and no trial that runs out.
                   </p>
                 </article>
 
@@ -1092,7 +1084,7 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Item-type variety in one test</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Multiple choice, true/false, short answer, and matching all coexist in the same test. The AI picks
+                    Multiple choice, true/false, dropdown, and short answer can all go in the same test. The AI picks
                     the right type for each question instead of defaulting to 20 multiple-choice items in a row.
                   </p>
                 </article>
@@ -1200,7 +1192,7 @@
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Turn on <strong>Timed Submissions</strong> in the form settings and give students two hours, 40
                     minutes, or any time you need. Pick the page where the clock starts, so the instructions page
-                    doesn't eat into exam time.
+                    doesn't eat into exam time. The timer is on the Personal and Business plans.
                   </p>
                 </article>
 
@@ -1446,9 +1438,8 @@
                   Your test results, ready for the AI you already use.
                 </h2>
                 <p class="fmstr-cmp-tc-api-mcp__intro">
-                  Every Formester test ships with a REST API and an MCP server, so scores don't stop at a CSV. Pipe
-                  results into your LMS. Stream item-level data into a teaching copilot. Nobody else on this list ships
-                  MCP.
+                  You can get test results through our MCP server, or the REST API on the Business plan, so scores don't
+                  stop at a CSV. Pipe results into your LMS. Stream item-level data into a teaching copilot.
                 </p>
               </header>
 
@@ -1931,7 +1922,7 @@ const c0_description =
 const c0_title = [
   {
     id: 4953,
-    text: 'Online Test Maker and Exam Creator With AI: Turn a PDF or Prompt Into ',
+    text: 'AI Test Generator and Online Test Maker: Turn a PDF or Prompt Into ',
     highlight: false,
     color: '#000000',
     bold: false,
@@ -1947,8 +1938,8 @@ const c0_title = [
 const c0_suggestions = [
   {
     id: 46,
-    text: "Preview the questions free. Save, export, share, and proctor when you're ready.",
-    label: 'Preview questions free',
+    text: 'Create a biology midterm on the cell with 20 multiple choice and 5 short answer questions.',
+    label: 'Biology midterm',
   },
   {
     id: 47,
@@ -3034,9 +3025,9 @@ const c15_categories = [
       {
         id: 9002,
         header: 'Is there a free online exam maker for teachers?',
-        body: 'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, add a timer and sections, and share it as a link. Objective questions are graded automatically, and AI grading suggests scores for written answers.',
+        body: 'Yes. On the Free plan, teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and AI grading suggests scores for written answers. The timer is on the Personal and Business plans.',
         body_markdown:
-          'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, add a timer and sections, and share it as a link. Objective questions are graded automatically, and [AI grading](/ai-grading-software/) suggests scores for written answers.',
+          'Yes. On the Free plan, teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and [AI grading](/ai-grading-software/) suggests scores for written answers. The timer is on the Personal and Business plans.',
         list: [],
       },
       {
@@ -3072,21 +3063,21 @@ const c15_categories = [
       {
         id: 2533,
         header: 'What file formats can I upload?',
-        body: 'PDF, and TXT, up to 100 pages or 50 MB per file on the free plan. You can also paste text, drop in a URL, or forms from other platform such as Jotform, Typeform, Google forms, etc. \nMix sources if your test needs to cover more than one document.',
+        body: 'You can upload PDFs and images (PNG, JPG, GIF, or WebP), up to 10 files at a time. Each file can be 10 MB on the Free plan, or 25 MB on Personal and Business. You can also type a prompt, or paste in your notes or a list of questions.',
         body_markdown: null,
         list: [],
       },
       {
         id: 2534,
         header: 'Is the AI test generator free?',
-        body: 'Yes. Formester AI Test Generator is free to use. No credit card required to sign up, and you can generate and publish test on the free plan. Paid plans unlock custom branding, advanced integrations, and higher response limits.',
+        body: 'Yes. You can sign up without a credit card, then generate and publish tests on the Free plan. It includes 2 AI generations a day, unlimited tests and responses, and automatic scoring. The Personal plan adds a timer and conditional logic, and removes Formester branding.',
         body_markdown: null,
         list: [],
       },
       {
         id: 2535,
         header: 'How many questions can I generate from one upload?',
-        body: 'You can generate an unlimited number of questions',
+        body: "There's no limit on the number of questions in a test. Say how many you want in the prompt, and add more in the editor. The Free plan includes 2 AI generations a day.",
         body_markdown: null,
         list: [],
       },
@@ -3100,22 +3091,22 @@ const c15_categories = [
       {
         id: 2537,
         header: 'What question types are supported?',
-        body: 'Multiple choice, true or false, fill in the blank, short answer, matching, numeric, and open ended.',
+        body: 'The AI writes multiple choice, true or false, dropdown, and picture choice questions, and all of them are scored automatically. You can also add fill in the blank, short answer, and open-ended questions.',
         body_markdown: null,
         list: [],
       },
       {
         id: 2538,
         header: 'Does it generate answer keys and grading rules?',
-        body: 'Yes. Every generated test ships with an answer key, points per question, and optional partial credit on multi-part items. Auto-grade the objective questions and grade short answers with AI-assisted review. Override any score and leave a note for the student.',
+        body: 'Yes. The AI marks the right answer and sets the points for each question it can score, and you can change both before you publish. The score adds up as soon as a student submits. For short answers, you can use AI-assisted review.',
         body_markdown:
-          'Yes. Every generated test ships with an answer key, points per question, and optional partial credit on multi-part items. Auto-grade the objective questions and grade short answers with [AI-assisted review](https://formester.com/features/quiz-maker-features/). Override any score and leave a note for the student.',
+          'Yes. The AI marks the right answer and sets the points for each question it can score, and you can change both before you publish. The score adds up as soon as a student submits. For short answers, you can use [AI-assisted review](/features/quiz-maker-features/).',
         list: [],
       },
       {
         id: 2539,
         header: 'How accurate are the questions the AI generates?',
-        body: "Every question is graded against the source you uploaded, flagged if it can't be answered from the material.",
+        body: 'The questions come from the material you give it, but AI can still make mistakes. Check each question and its answer before you publish. You can edit all of them.',
         body_markdown: null,
         list: [],
       },
@@ -3138,9 +3129,9 @@ const c15_categories = [
       {
         id: 2540,
         header: 'Can I set time limits for my test?',
-        body: 'Yes. Turn on Timed Submissions under Form Behavior, set the time in hours, minutes, or seconds, and pick the page where the clock starts. This works for exams, timed practice quizzes, and certification assessments.',
+        body: 'Yes, on the Personal and Business plans. Turn on Timed Submissions under Form Behavior, set the time in hours, minutes, or seconds, and pick the page where the clock starts. For exams, you can pair the timer with negative marking. This guide shows both: how to build a timed exam with negative marking.',
         body_markdown:
-          'Yes. Turn on **Timed Submissions** under **Form Behavior**, set the time in hours, minutes, or seconds, and pick the page where the clock starts. For exams, you can pair the timer with negative marking. This guide shows both: [how to build a timed exam with negative marking](/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/).',
+          'Yes, on the Personal and Business plans. Turn on **Timed Submissions** under **Form Behavior**, set the time in hours, minutes, or seconds, and pick the page where the clock starts. For exams, you can pair the timer with negative marking. This guide shows both: [how to build a timed exam with negative marking](/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/).',
         list: [],
       },
       {
@@ -3154,9 +3145,8 @@ const c15_categories = [
       {
         id: 2542,
         header: 'Can test takers pause and continue later?',
-        body: 'Yes. Test takers can save their progress and resume later if needed. This is helpful for longer tests or situations where internet connectivity may not be stable.\n',
-        body_markdown:
-          'Yes, students can save their progress and continue later. Great for long tests or poor internet connections.\n\n',
+        body: 'Yes, on the Business plan. Test takers can save their progress and finish later, which helps with long tests.',
+        body_markdown: null,
         list: [],
       },
       {
@@ -3193,9 +3183,8 @@ const c15_categories = [
       {
         id: 2527,
         header: 'What is the best AI test generator for teachers?',
-        body: 'A good AI test generator should create questions quickly, support automatic grading, and allow easy customization. Formester helps you generate tests, edit questions, and track results in one place.\n',
-        body_markdown:
-          'Formester is one of the best. It creates tests with AI, auto-grades answers, supports multimedia, and is easy to use.\n\n',
+        body: 'Pick one that writes questions from your own notes or PDF, lets you edit every question, and scores the answers for you. Formester does all three, and you can start free. If you mainly want live games in class, a tool like Kahoot fits better.',
+        body_markdown: null,
         list: [],
       },
       {
@@ -3209,9 +3198,8 @@ const c15_categories = [
       {
         id: 2528,
         header: 'What is the top test generator software?',
-        body: 'Top test generator software should make it easy to create, share, and grade tests. Formester offers AI test creation, automatic scoring, multimedia support, and detailed results in one platform.\n',
-        body_markdown:
-          'Formester ranks among the top test generator tools. It offers AI test generation, auto-scoring, offline support, and detailed analytics.\n\n',
+        body: "It depends on the test. If you want a scored test from a PDF or a prompt, Formester writes the questions, sets the answer key, and scores the answers. If you need to watch students on a webcam, you'll need a separate exam proctoring tool.",
+        body_markdown: null,
         list: [],
       },
     ],
@@ -3221,7 +3209,7 @@ const c15_categories = [
 useLocalizedHead()
 
 useHead({
-  title: 'Online Test Maker & Exam Creator with AI (Free) | Formester',
+  title: 'Free AI Test Generator & Online Test Maker | Formester',
   link: [
     {
       hid: 'canonical',
@@ -3232,18 +3220,18 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-11-23T09:00:00.000Z',
+      content: '2026-12-22T09:00:00.000Z',
     },
     {
       hid: 'description',
       name: 'description',
       content:
-        'Free online test maker and exam creator with AI. Turn a PDF, prompt, or URL into a timed test with an answer key, negative marking, sections, and auto-grading. For teachers and trainers.',
+        'Free AI test generator and online test maker. Turn a PDF, notes, or a prompt into a test or exam with an answer key, negative marking, and auto-grading.',
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Online Test Maker & Exam Creator with AI (Free) | Formester',
+      content: 'Free AI Test Generator & Online Test Maker | Formester',
     },
     {
       hid: 'og:type',
@@ -3258,13 +3246,13 @@ useHead({
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'Online Test Maker & Exam Creator with AI (Free) | Formester',
+      content: 'Free AI Test Generator & Online Test Maker | Formester',
     },
     {
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Free online test maker and exam creator with AI. Turn a PDF, prompt, or URL into a timed test with an answer key, negative marking, sections, and auto-grading. For teachers and trainers.',
+        'Free AI test generator and online test maker. Turn a PDF, notes, or a prompt into a test or exam with an answer key, negative marking, and auto-grading.',
     },
     {
       hid: 'og:image',
@@ -3288,13 +3276,13 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Online Test Maker & Exam Creator with AI (Free) | Formester',
+      content: 'Free AI Test Generator & Online Test Maker | Formester',
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Free online test maker and exam creator with AI. Turn a PDF, prompt, or URL into a timed test with an answer key, negative marking, sections, and auto-grading. For teachers and trainers.',
+        'Free AI test generator and online test maker. Turn a PDF, notes, or a prompt into a test or exam with an answer key, negative marking, and auto-grading.',
     },
     {
       hid: 'twitter:image',
@@ -3389,16 +3377,16 @@ useJsonld([
       {
         '@id': 'https://formester.com/test-creator/#webpage',
         url: 'https://formester.com/test-creator/',
-        name: 'Online Test Maker & Exam Creator with AI (Free) | Formester',
+        name: 'Free AI Test Generator & Online Test Maker | Formester',
         '@type': 'WebPage',
-        headline: 'Online Test Maker and Exam Creator With AI: Turn a PDF or Prompt Into a Scored Test',
+        headline: 'AI Test Generator and Online Test Maker: Turn a PDF or Prompt Into a Scored Test',
         isPartOf: {
           '@id': 'https://formester.com/#organization',
         },
         breadcrumb: {
           '@id': 'https://formester.com/test-creator/#breadcrumb',
         },
-        dateModified: '2026-11-23',
+        dateModified: '2026-12-22',
         datePublished: '2025-06-07',
       },
       {
@@ -3446,7 +3434,7 @@ useJsonld([
           '@id': 'https://formester.com/#organization',
         },
         description:
-          'Turn a PDF, prompt, or URL into a fully scored test in seconds. Generate questions, an answer key, and grading rules with AI, then edit, publish, and auto-grade in one place.',
+          'Turn a PDF, notes, or a prompt into a fully scored test in seconds. Generate questions, an answer key, and grading rules with AI, then edit, publish, and auto-grade in one place.',
         aggregateRating: {
           '@type': 'AggregateRating',
           bestRating: '5',
@@ -3481,7 +3469,7 @@ useJsonld([
             name: 'Is there a free online exam maker for teachers?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, add a timer and sections, and share it as a link. Objective questions are graded automatically, and <a href="https://formester.com/ai-grading-software/">AI grading</a> suggests scores for written answers.',
+              text: 'Yes. On the Free plan, teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and <a href="https://formester.com/ai-grading-software/">AI grading</a> suggests scores for written answers. The timer is on the Personal and Business plans.',
               '@type': 'Answer',
             },
           },
@@ -3521,7 +3509,7 @@ useJsonld([
             name: 'What file formats can I upload?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'PDF, and TXT, up to 100 pages or 50 MB per file on the free plan. You can also paste text, drop in a URL, or forms from other platform such as Jotform, Typeform, Google forms, etc. Mix sources if your test needs to cover more than one document.',
+              text: 'You can upload PDFs and images (PNG, JPG, GIF, or WebP), up to 10 files at a time. Each file can be 10 MB on the Free plan, or 25 MB on Personal and Business. You can also type a prompt, or paste in your notes or a list of questions.',
               '@type': 'Answer',
             },
           },
@@ -3529,7 +3517,7 @@ useJsonld([
             name: 'Is the AI test generator free?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Formester AI Test Generator is free to use. No credit card required to sign up, and you can generate and publish test on the free plan. Paid plans unlock custom branding, advanced integrations, and higher response limits.',
+              text: 'Yes. You can sign up without a credit card, then generate and publish tests on the Free plan. It includes 2 AI generations a day, unlimited tests and responses, and automatic scoring. The Personal plan adds a timer and conditional logic, and removes Formester branding.',
               '@type': 'Answer',
             },
           },
@@ -3537,7 +3525,7 @@ useJsonld([
             name: 'How many questions can I generate from one upload?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'You can generate an unlimited number of questions',
+              text: "There's no limit on the number of questions in a test. Say how many you want in the prompt, and add more in the editor. The Free plan includes 2 AI generations a day.",
               '@type': 'Answer',
             },
           },
@@ -3553,7 +3541,7 @@ useJsonld([
             name: 'What question types are supported?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Multiple choice, true or false, fill in the blank, short answer, matching, numeric, and open ended.',
+              text: 'The AI writes multiple choice, true or false, dropdown, and picture choice questions, and all of them are scored automatically. You can also add fill in the blank, short answer, and open-ended questions.',
               '@type': 'Answer',
             },
           },
@@ -3561,7 +3549,7 @@ useJsonld([
             name: 'Does it generate answer keys and grading rules?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Every generated test ships with an answer key, points per question, and optional partial credit on multi-part items. Auto-grade the objective questions and grade short answers with <a href="https://formester.com/features/quiz-maker-features/">AI-assisted review</a>. Override any score and leave a note for the student.',
+              text: 'Yes. The AI marks the right answer and sets the points for each question it can score, and you can change both before you publish. The score adds up as soon as a student submits. For short answers, you can use <a href="https://formester.com/features/quiz-maker-features/">AI-assisted review</a>.',
               '@type': 'Answer',
             },
           },
@@ -3569,7 +3557,7 @@ useJsonld([
             name: 'How accurate are the questions the AI generates?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Every question is graded against the source you uploaded, flagged if it can't be answered from the material.",
+              text: 'The questions come from the material you give it, but AI can still make mistakes. Check each question and its answer before you publish. You can edit all of them.',
               '@type': 'Answer',
             },
           },
@@ -3577,7 +3565,7 @@ useJsonld([
             name: 'Can I set time limits for my test?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Turn on Timed Submissions under Form Behavior, set the time in hours, minutes, or seconds, and pick the page where the clock starts. For exams, you can pair the timer with negative marking. This guide shows both: <a href="https://formester.com/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/">how to build a timed exam with negative marking</a>.',
+              text: 'Yes, on the Personal and Business plans. Turn on Timed Submissions under Form Behavior, set the time in hours, minutes, or seconds, and pick the page where the clock starts. For exams, you can pair the timer with negative marking. This guide shows both: <a href="https://formester.com/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/">how to build a timed exam with negative marking</a>.',
               '@type': 'Answer',
             },
           },
@@ -3593,7 +3581,7 @@ useJsonld([
             name: 'Can test takers pause and continue later?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, students can save their progress and continue later. Great for long tests or poor internet connections.',
+              text: 'Yes, on the Business plan. Test takers can save their progress and finish later, which helps with long tests.',
               '@type': 'Answer',
             },
           },
@@ -3617,7 +3605,7 @@ useJsonld([
             name: 'What is the best AI test generator for teachers?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Formester is one of the best. It creates tests with AI, auto-grades answers, supports multimedia, and is easy to use.',
+              text: 'Pick one that writes questions from your own notes or PDF, lets you edit every question, and scores the answers for you. Formester does all three, and you can start free. If you mainly want live games in class, a tool like Kahoot fits better.',
               '@type': 'Answer',
             },
           },
@@ -3633,7 +3621,7 @@ useJsonld([
             name: 'What is the top test generator software?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Formester ranks among the top test generator tools. It offers AI test generation, auto-scoring, offline support, and detailed analytics.',
+              text: "It depends on the test. If you want a scored test from a PDF or a prompt, Formester writes the questions, sets the answer key, and scores the answers. If you need to watch students on a webcam, you'll need a separate exam proctoring tool.",
               '@type': 'Answer',
             },
           },

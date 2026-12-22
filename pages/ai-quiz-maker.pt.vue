@@ -377,7 +377,7 @@ const extras = [
   {
     id: 3,
     title: 'Traduza quizzes para 109 idiomas',
-    description_markdown: `Gere um quiz em inglês e publique versões traduzidas em 109 idiomas compatíveis (mais de 80 anunciados) no plano Business, sem refazer a pontuação. Pontuações, resultados e análises de todos os idiomas se juntam em um só painel. [Saiba mais sobre as traduções multilíngues →](${lp('/features/multi-language-form-translations/')})`,
+    description_markdown: `Gere um quiz em inglês e publique versões traduzidas em 109 idiomas compatíveis no plano Business, sem refazer a pontuação. Pontuações, resultados e análises de todos os idiomas se juntam em um só painel. [Saiba mais sobre as traduções multilíngues →](${lp('/features/multi-language-form-translations/')})`,
     cardImage: strapiImage(
       'Component_926_2_91ff6d31b7.svg',
       'Captura de tela das traduções multilíngues do Formester',

@@ -370,7 +370,7 @@ const extras = [
   {
     id: 3,
     title: 'Quizze in 109 Sprachen übersetzen',
-    description_markdown: `Erstellen Sie ein Quiz auf Englisch und veröffentlichen Sie im Business-Tarif übersetzte Versionen in 109 unterstützten Sprachen (beworben werden über 80), ohne die Bewertung neu aufzubauen. Punkte, Ergebnisse und Auswertungen aller Sprachen laufen in einem Dashboard zusammen. [Mehr zu mehrsprachigen Übersetzungen →](${lp('/features/multi-language-form-translations/')})`,
+    description_markdown: `Erstellen Sie ein Quiz auf Englisch und veröffentlichen Sie im Business-Tarif übersetzte Versionen in 109 unterstützten Sprachen, ohne die Bewertung neu aufzubauen. Punkte, Ergebnisse und Auswertungen aller Sprachen laufen in einem Dashboard zusammen. [Mehr zu mehrsprachigen Übersetzungen →](${lp('/features/multi-language-form-translations/')})`,
     cardImage: strapiImage(
       'Component_926_2_91ff6d31b7.svg',
       'Screenshot der mehrsprachigen Übersetzungen in Formester',

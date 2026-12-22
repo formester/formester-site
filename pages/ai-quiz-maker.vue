@@ -977,9 +977,9 @@ const c10_itemList = [
     id: 2488,
     title: 'Translate quizzes into 109 languages',
     description:
-      'Generate a quiz in English and publish localized versions in 109 supported languages (80+ advertised) on the Business plan without rebuilding your scoring. Scores, outcomes, and analytics merge in one dashboard across every language. Learn about multi-language translations →',
+      'Generate a quiz in English and publish localized versions in 109 supported languages on the Business plan without rebuilding your scoring. Scores, outcomes, and analytics merge in one dashboard across every language. Learn about multi-language translations →',
     description_markdown:
-      'Generate a quiz in English and publish localized versions in 109 supported languages (80+ advertised) on the Business plan without rebuilding your scoring. Scores, outcomes, and analytics merge in one dashboard across every language. [Learn about multi-language translations →](/features/multi-language-form-translations/)',
+      'Generate a quiz in English and publish localized versions in 109 supported languages on the Business plan without rebuilding your scoring. Scores, outcomes, and analytics merge in one dashboard across every language. [Learn about multi-language translations →](/features/multi-language-form-translations/)',
     icon: null,
     cardImage: {
       id: 4075,

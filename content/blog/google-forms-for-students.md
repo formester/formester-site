@@ -233,7 +233,7 @@ publishedAt: "2026-09-10T00:00:00.000Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_scored_quiz_builder_7b07c13e2d.jpg" alt="A Cell Biology Mastery Quiz open in the Formester builder with a multiple choice question and the design panel" loading="lazy"></p>
 
-<p>Formester's <a href="/ai-quiz-maker/">AI quiz maker</a> can create the quiz for you. Enter the topic and grade level, paste in a list of questions, or upload the lesson PDF. It returns the questions, answer key and points, ready for you to edit. True or false questions come out as two-option single-choice questions.</p>
+<p>Formester's <a href="/ai-quiz-maker/">AI quiz maker</a> can create the quiz for you. Enter the topic and grade level, paste in a list of questions, or upload the lesson PDF. It returns the questions, answer key and points, ready for you to edit. True or false questions come out as two-option single-choice questions. For a longer graded test, use the <a href="/test-creator/">AI test generator</a>.</p>
 
 <p>The quiz features also cover several things Google Forms does not: a timer for the whole quiz, negative marking for wrong answers, a pass mark, retakes limited by email or IP address, and the student's score on the thank-you page. Results include a per-question breakdown and show where students dropped off.</p>
 

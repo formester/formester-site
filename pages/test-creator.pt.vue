@@ -114,9 +114,7 @@
               <header class="fmstr-cmp-inputs__header">
                 <span class="fmstr-cmp-inputs__eyebrow">Em resumo</span>
                 <h2 id="fmstr-cmp-inputs-heading" class="fmstr-cmp-inputs__heading">Entradas e tipos de pergunta</h2>
-                <p class="fmstr-cmp-inputs__subhead">
-                  A lista real de recursos. Nada escondido em uma página de preços.
-                </p>
+                <p class="fmstr-cmp-inputs__subhead">O que você pode enviar para a IA e o que ela devolve.</p>
               </header>
 
               <div class="fmstr-cmp-inputs__card">
@@ -210,10 +208,7 @@
                 <h2 id="fmstr-cmp-tc-why-pick-heading" class="fmstr-cmp-tc-why-pick__heading">
                   Por que professores e instrutores escolhem o Formester como gerador de provas com IA
                 </h2>
-                <p class="fmstr-cmp-tc-why-pick__sub">
-                  Seis motivos que fazem educadores e líderes de T&D voltarem, tirados de como o produto é usado de
-                  verdade, não de uma lista de recursos.
-                </p>
+                <p class="fmstr-cmp-tc-why-pick__sub">O que você tem ao criar uma prova ou um exame com o Formester.</p>
               </header>
 
               <div class="fmstr-cmp-tc-why-pick__grid">
@@ -227,7 +222,7 @@
                     perguntas antes de decidir se vai pagar. Você também pode
                     <a :href="lp('/ai-form-generator/#ai-form-builder')"
                       >transformar esse mesmo material em um formulário editável com IA</a
-                    >. Sem cartão de crédito, sem prazo de expiração, sem marca-d’água na prova impressa.
+                    >. Sem cartão de crédito e sem prazo de expiração.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -247,7 +242,7 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Vários tipos de pergunta em uma prova</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Múltipla escolha, verdadeiro ou falso, resposta curta e associação convivem na mesma prova. A IA
+                    Múltipla escolha, verdadeiro ou falso, lista suspensa e resposta curta cabem na mesma prova. A IA
                     escolhe o tipo certo para cada pergunta, em vez de fazer 20 perguntas de múltipla escolha seguidas.
                   </p>
                 </article>
@@ -396,9 +391,9 @@
                   Os resultados das suas provas, prontos para a IA que você já usa.
                 </h2>
                 <p class="fmstr-cmp-tc-api-mcp__intro">
-                  Toda prova do Formester vem com uma API REST e um servidor MCP, então as notas não param em um CSV.
-                  Envie os resultados para o seu LMS. Leve os dados de cada pergunta para um copiloto de ensino. Nenhuma
-                  outra ferramenta desta lista oferece MCP.
+                  Você recebe os resultados pelo nosso servidor MCP, ou pela API REST no plano Business, então as notas
+                  não param em um CSV. Envie os resultados para o seu LMS. Leve os dados de cada pergunta para um
+                  copiloto de ensino.
                 </p>
               </header>
 
@@ -591,7 +586,7 @@ const lp = useLocalePath()
 const PAGE_URL = 'https://formester.com/pt/gerador-de-provas/'
 const TITLE = 'Gerador de provas online com IA grátis | Formester'
 const DESCRIPTION =
-  'Gerador de provas com IA grátis: transforme um PDF, um prompt ou uma URL em uma prova com tempo, gabarito, pontuação negativa e correção automática.'
+  'Gerador de provas com IA grátis: transforme um PDF, suas anotações ou um prompt em uma prova com gabarito, pontuação negativa e correção automática.'
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 const heroTitle = [
@@ -760,21 +755,21 @@ const inputRows = [
     icon: IconUploadTray,
     name: 'O que você pode enviar',
     meta: 'Materiais de origem',
-    desc: 'PDF, DOCX, PPTX, TXT, texto colado, prompts, URLs e links de aulas no YouTube. Até 100 páginas ou 50 MB por arquivo no plano gratuito. 500 páginas nos planos pagos.',
-    pills: ['PDF', 'DOCX', 'PPTX', 'TXT', 'URL', 'YouTube', 'Prompt'],
+    desc: 'PDFs, imagens (PNG, JPG, GIF ou WebP), um prompt ou anotações e perguntas que você colar. Até 10 arquivos por vez. Cada arquivo pode ter 10 MB no plano gratuito, ou 25 MB no Personal e no Business.',
+    pills: ['PDF', 'Imagens', 'Prompt', 'Texto colado'],
   },
   {
     icon: IconListBullets,
     name: 'Tipos de pergunta que você recebe',
     meta: 'Formatos de saída',
-    desc: 'Múltipla escolha, verdadeiro ou falso, preencher lacunas, resposta curta, associação, resposta numérica e pergunta aberta. Misture tipos de pergunta em uma mesma prova, defina os pontos de cada pergunta e separe o gabarito antes de publicar.',
+    desc: 'A IA escreve perguntas de múltipla escolha, verdadeiro ou falso, lista suspensa e escolha de imagens, todas corrigidas automaticamente. Você pode incluir perguntas de preencher lacunas, de resposta curta e abertas na mesma prova. Defina os pontos e confira o gabarito antes de publicar.',
     pills: [
       'Múltipla escolha',
       'Verdadeiro ou falso',
       'Preencher lacunas',
       'Resposta curta',
-      'Associação',
-      'Numérica',
+      'Lista suspensa',
+      'Escolha de imagens',
       'Aberta',
     ],
   },
@@ -782,7 +777,7 @@ const inputRows = [
     icon: IconTranslate,
     name: 'Idiomas',
     meta: 'Saída',
-    desc: 'Mais de 180 idiomas, incluindo inglês, espanhol, francês, híndi, árabe, mandarim, japonês, alemão, português e turco.',
+    desc: 'Muitos idiomas, incluindo inglês, espanhol, francês, híndi, árabe, mandarim, japonês, alemão, português e turco.',
   },
 ]
 
@@ -801,7 +796,7 @@ const qualityChecks = [
   },
   {
     name: 'Variedade de tipos de pergunta',
-    text: ' entre múltipla escolha, verdadeiro ou falso, resposta curta e associação, em vez de 20 perguntas de múltipla escolha seguidas.',
+    text: ' entre múltipla escolha, verdadeiro ou falso e resposta curta, em vez de 20 perguntas de múltipla escolha seguidas.',
   },
   {
     name: 'Alerta para palavras que dão pistas',
@@ -1052,8 +1047,8 @@ const faqCategories = [
       },
       {
         header: 'Existe um criador de provas online grátis para professores?',
-        body: 'Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, adicionar um limite de tempo e seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a correção com IA sugere notas para as respostas escritas.',
-        body_markdown: `Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, adicionar um limite de tempo e seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a [correção com IA](${lp('/ai-grading-software/')}) sugere notas para as respostas escritas.`,
+        body: 'Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, dividir em seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a correção com IA sugere notas para as respostas escritas. O limite de tempo está nos planos Personal e Business.',
+        body_markdown: `Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, dividir em seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a [correção com IA](${lp('/ai-grading-software/')}) sugere notas para as respostas escritas. O limite de tempo está nos planos Personal e Business.`,
       },
       {
         header: 'Qual é a diferença entre um criador de provas e um criador de quiz?',
@@ -1074,15 +1069,15 @@ const faqCategories = [
       },
       {
         header: 'Que formatos de arquivo posso enviar?',
-        body: 'PDF e TXT, com até 100 páginas ou 50 MB por arquivo no plano gratuito. Você também pode colar texto, informar uma URL ou trazer formulários de outras plataformas, como Jotform, Typeform e Google Forms. Combine fontes se a sua prova precisar cobrir mais de um documento.',
+        body: 'Você pode enviar PDFs e imagens (PNG, JPG, GIF ou WebP), até 10 arquivos por vez. Cada arquivo pode ter 10 MB no plano gratuito, ou 25 MB no Personal e no Business. Você também pode escrever um prompt ou colar suas anotações ou uma lista de perguntas.',
       },
       {
         header: 'O gerador de provas com IA é grátis?',
-        body: 'Sim. O gerador de provas com IA do Formester é grátis. Não é preciso cartão de crédito para criar a conta, e você pode gerar e publicar provas no plano gratuito. Os planos pagos liberam marca personalizada, integrações avançadas e limites de respostas maiores.',
+        body: 'Sim. Você cria a conta sem cartão de crédito e pode gerar e publicar provas no plano gratuito. Ele inclui 2 gerações com IA por dia, provas e respostas ilimitadas e correção automática. O plano Personal adiciona limite de tempo e lógica condicional, e remove a marca do Formester.',
       },
       {
         header: 'Quantas perguntas posso gerar a partir de um único arquivo?',
-        body: 'Você pode gerar um número ilimitado de perguntas.',
+        body: 'Não há limite de perguntas por prova. Diga no prompt quantas você quer e adicione mais no editor. O plano gratuito inclui 2 gerações com IA por dia.',
       },
       {
         header: 'Posso editar as perguntas que a IA gera?',
@@ -1091,16 +1086,16 @@ const faqCategories = [
       },
       {
         header: 'Quais tipos de pergunta são aceitos?',
-        body: 'Múltipla escolha, verdadeiro ou falso, preencher lacunas, resposta curta, associação, resposta numérica e pergunta aberta.',
+        body: 'A IA escreve perguntas de múltipla escolha, verdadeiro ou falso, lista suspensa e escolha de imagens, todas corrigidas automaticamente. Você também pode incluir perguntas de preencher lacunas, de resposta curta e abertas.',
       },
       {
         header: 'Ele gera gabarito e regras de correção?',
-        body: 'Sim. Toda prova gerada vem com gabarito, pontos por pergunta e crédito parcial opcional em perguntas com várias partes. Corrija automaticamente as questões objetivas e corrija as respostas curtas com revisão assistida por IA. Altere qualquer nota e deixe um comentário para o aluno.',
-        body_markdown: `Sim. Toda prova gerada vem com gabarito, pontos por pergunta e crédito parcial opcional em perguntas com várias partes. Corrija automaticamente as questões objetivas e corrija as respostas curtas com [revisão assistida por IA](${lp('/features/quiz-maker-features/')}). Altere qualquer nota e deixe um comentário para o aluno.`,
+        body: 'Sim. A IA marca a resposta certa e define os pontos de cada pergunta que consegue corrigir, e você pode mudar os dois antes de publicar. A nota é calculada assim que o aluno envia a prova. Para respostas curtas, você pode usar a revisão assistida por IA.',
+        body_markdown: `Sim. A IA marca a resposta certa e define os pontos de cada pergunta que consegue corrigir, e você pode mudar os dois antes de publicar. A nota é calculada assim que o aluno envia a prova. Para respostas curtas, você pode usar a [revisão assistida por IA](${lp('/features/quiz-maker-features/')}).`,
       },
       {
         header: 'As perguntas que a IA gera são precisas?',
-        body: 'Cada pergunta é verificada com base no material que você enviou e sinalizada se não puder ser respondida a partir dele.',
+        body: 'As perguntas vêm do material que você fornece, mas a IA pode errar. Confira cada pergunta e a resposta antes de publicar. Você pode editar todas.',
       },
     ],
   },
@@ -1113,8 +1108,8 @@ const faqCategories = [
       },
       {
         header: 'Posso definir um limite de tempo para a prova?',
-        body: 'Sim. Ative Envios com tempo limite em Comportamento do formulário, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: como criar uma prova com tempo e pontuação negativa (em inglês).',
-        body_markdown: `Sim. Ative **Envios com tempo limite** em **Comportamento do formulário**, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: [como criar uma prova com tempo e pontuação negativa (em inglês)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
+        body: 'Sim, nos planos Personal e Business. Ative Envios com tempo limite em Comportamento do formulário, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: como criar uma prova com tempo e pontuação negativa (em inglês).',
+        body_markdown: `Sim, nos planos Personal e Business. Ative **Envios com tempo limite** em **Comportamento do formulário**, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: [como criar uma prova com tempo e pontuação negativa (em inglês)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
         header: 'A IA também gera as respostas corretas?',
@@ -1122,7 +1117,7 @@ const faqCategories = [
       },
       {
         header: 'Quem faz a prova pode pausar e continuar depois?',
-        body: 'Sim, os alunos podem salvar o progresso e continuar depois. Ótimo para provas longas ou conexões ruins.',
+        body: 'Sim, no plano Business. Quem faz a prova pode salvar o progresso e terminar depois, o que ajuda em provas longas.',
       },
       {
         header: 'Posso visualizar a prova antes de compartilhar?',
@@ -1139,7 +1134,7 @@ const faqCategories = [
     faqList: [
       {
         header: 'Qual é o melhor gerador de provas com IA para professores?',
-        body: 'O Formester é um dos melhores. Ele cria provas com IA, corrige as respostas automaticamente, aceita conteúdo multimídia e é fácil de usar.',
+        body: 'Escolha um que escreva perguntas a partir das suas anotações ou do seu PDF, deixe você editar cada pergunta e corrija as respostas por você. O Formester faz as três coisas, e você pode começar grátis. Se você quer principalmente jogos ao vivo em sala, uma ferramenta como o Kahoot combina mais.',
       },
       {
         header: 'Qual ferramenta ajuda a criar o seu próprio quiz?',
@@ -1147,7 +1142,7 @@ const faqCategories = [
       },
       {
         header: 'Qual é o melhor software para criar provas?',
-        body: 'O Formester está entre as melhores ferramentas para criar provas. Ele oferece geração de provas com IA, correção automática, funcionamento offline e análises detalhadas.',
+        body: 'Depende da prova. Se você quer uma prova com pontuação a partir de um PDF ou de um prompt, o Formester escreve as perguntas, define o gabarito e corrige as respostas. Se precisa vigiar os alunos pela webcam, vai precisar de outra ferramenta de monitoramento.',
       },
     ],
   },
@@ -1257,7 +1252,7 @@ useJsonld({
       name: 'Gerador de provas com IA do Formester',
       inLanguage: 'pt',
       description:
-        'Transforme um PDF, um prompt ou uma URL em uma prova com pontuação em segundos. Gere perguntas, gabarito e regras de correção com IA e depois edite, publique e corrija automaticamente em um só lugar.',
+        'Transforme um PDF, suas anotações ou um prompt em uma prova com pontuação em segundos. Gere perguntas, gabarito e regras de correção com IA e depois edite, publique e corrija automaticamente em um só lugar.',
       publisher: { '@id': 'https://formester.com/#organization' },
       offers: [englishPlans.free, englishPlans.personalMonthly].map((plan, i) => ({
         '@type': 'Offer',
