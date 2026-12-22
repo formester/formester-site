@@ -75,13 +75,13 @@ import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_description =
-  'Verify real users with SMS OTP verification and stop fake submissions. Create secure SMS opt-in and verification forms to protect your data and improve form quality.'
+  'Add SMS OTP verification to your online form. Visitors confirm their phone number with a code before they can submit. Available on the Personal and Business plans.'
 const c0_buttons = []
 const c0_titleParts = []
 const c0_button = {
   id: 1160,
   link: 'https://app.formester.com/users/sign_up',
-  text: 'Start Building Forms for Free',
+  text: 'Start building your form',
   type: 'Secondary',
   showArrow: null,
 }
@@ -437,9 +437,9 @@ const c5_itemList = [
   {
     id: 2313,
     title: 'Create your SMS message',
-    description: 'Write the SMS text users will receive with the OTP.\nSet how long the OTP stays valid.\n',
+    description: 'Write the SMS text users will receive with the OTP.\nEach code works for 10 minutes.\n',
     description_markdown:
-      '\n- Write the SMS text users will receive with the OTP.\n\n- Set how long the OTP stays valid.\n',
+      '\n- Write the SMS text users will receive with the OTP.\n\n- Each code works for 10 minutes.\n',
     icon: null,
     cardImage: {
       id: 3738,
@@ -1036,7 +1036,7 @@ const c9_ctaValue = {
     {
       id: 338,
       link: 'https://app.formester.com/users/sign_up',
-      text: 'Get Started–It’s Free!',
+      text: 'Start building your form',
       type: 'Primary',
       showArrow: null,
     },
@@ -1093,6 +1093,13 @@ const c10_faqList = [
     id: 1561,
     header: 'Where can SMS OTP forms be used?',
     body: 'SMS verification forms can be used for lead generation, user registrations, bookings, surveys, and order forms anywhere you need verified phone numbers and secure submissions.',
+    body_markdown: null,
+    list: [],
+  },
+  {
+    id: 1562,
+    header: 'Is SMS verification free in Formester?',
+    body: 'No. SMS verification is a paid feature on the Personal and Business plans, so a free Formester account cannot turn it on. Personal costs $12 a month billed yearly ($13 billed monthly). Business costs $45 a month billed yearly ($49 billed monthly). SMS messages are paid from credit, and you can buy more credit from $10 or connect your own AWS account.',
     body_markdown: null,
     list: [],
   },
@@ -1328,6 +1335,14 @@ useJsonld([
             '@type': 'Question',
             acceptedAnswer: {
               text: 'SMS verification forms can be used for lead generation, registrations, bookings, surveys, and order forms wherever verified phone numbers are required.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Is SMS verification free in Formester?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'No. SMS verification is a paid feature on the Personal and Business plans, so a free Formester account cannot turn it on. Personal costs $12 a month billed yearly ($13 billed monthly). Business costs $45 a month billed yearly ($49 billed monthly). SMS messages are paid from credit, and you can buy more credit from $10 or connect your own AWS account.',
               '@type': 'Answer',
             },
           },
