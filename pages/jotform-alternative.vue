@@ -33,6 +33,7 @@ import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
 
 const PAGE_URL = 'https://formester.com/jotform-alternative/'
 const SIGN_UP_URL = 'https://app.formester.com/users/sign_up'
+const JOTFORM_IMPORT_URL = 'https://app.formester.com/forms/create/import/jotform'
 const PAGE_TITLE = 'Free Jotform Alternative with Unlimited Forms and Responses'
 const PAGE_HEADING = 'A free Jotform alternative without response caps'
 const PAGE_DESCRIPTION =
@@ -370,7 +371,7 @@ const moveSteps = {
   badge: 'Switch',
   heading: 'How to move from Jotform',
   intro:
-    "Formester has a built-in Jotform importer, so you don't have to rebuild each form by hand. It copies one form at a time using your Jotform API key.",
+    "Formester has a built-in Jotform importer, so you don't have to rebuild each form by hand. It copies one form at a time.",
   buttons: [{ id: 'start', text: 'Try Formester free', link: SIGN_UP_URL, type: 'Primary' }],
   steps: [
     {
@@ -378,20 +379,24 @@ const moveSteps = {
       description: [
         'Copy it from the ',
         { text: 'API page of your Jotform account', href: 'https://www.jotform.com/myaccount/api' },
-        '. Formester only uses the key to import your form and never stores it.',
+        '. Formester never stores the key.',
       ],
       visual: { fields: [{ label: 'JotForm API Key', value: '••••••••••••4f2a', action: 'Copy' }] },
     },
     {
       title: 'Import your Jotform form',
       description: [
-        'In Formester, choose ',
-        { strong: 'Import Form' },
+        'Click ',
+        { strong: 'Create New Form' },
         ', then ',
+        { strong: 'Import Form' },
+        ' and ',
         { strong: 'Import from JotForm' },
-        '. Paste the key, pick your account region, select a form and click ',
+        ', or go straight to the ',
+        { text: 'Jotform import page', href: JOTFORM_IMPORT_URL },
+        '. Paste your key, pick a form and click ',
         { strong: 'Generate Form' },
-        '. Your questions, pages and basic styling come across, along with the logic rules that Formester can match. Conditional logic needs the Personal plan. Jotform Enterprise accounts are not supported.',
+        '. Jotform Enterprise accounts are not supported.',
       ],
       visual: {
         fields: [
@@ -404,7 +409,7 @@ const moveSteps = {
     {
       title: 'Add what the importer leaves out',
       description:
-        'Payment fields are skipped, so add them again in Formester. Re-enter calculation formulas, add your reCAPTCHA keys and connect a scheduling link for appointment fields. Some Jotform widgets have no match and are left out, so read through the new form.',
+        'Questions, pages, styling and the logic rules Formester can match come across. Payment fields and some widgets do not, so add what you need by hand. Check any formulas, reCAPTCHA keys and appointment fields too. Logic needs the Personal plan.',
       visual: {
         items: [
           { text: 'Questions and pages', status: 'Imported', done: true },
@@ -416,7 +421,7 @@ const moveSteps = {
     {
       title: 'Move your responses and links',
       description:
-        'The importer does not copy submissions. Download them from Jotform as CSV or Excel before you close your account. Then set up your integrations in Formester, swap the embed code on your site and send a test response. Keep the Jotform form live until that response shows up where you expect it.',
+        'Submissions are not imported, so download them from Jotform as CSV or Excel. Then swap the embed code on your site and send a test response before you turn off the old form.',
       visual: {
         items: [
           { text: 'Old responses saved as CSV', status: 'Done', done: true },
