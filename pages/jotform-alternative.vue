@@ -46,7 +46,7 @@ const SOCIAL_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/forme
 const lp = useLocalePath()
 
 const hero = {
-  eyebrow: 'Free Jotform alternative',
+  eyebrow: 'Formester vs Jotform',
   heading: PAGE_HEADING,
   subheading:
     "Get unlimited forms, unlimited responses and payment collection on Formester's free plan. Jotform's free plan stops at 5 forms and 100 submissions a month.",
@@ -239,7 +239,7 @@ const comparison = {
         },
         {
           label: 'HIPAA',
-          ours: 'Enterprise, with a signed BAA',
+          ours: 'Enterprise, with a signed Business Associate Agreement (BAA)',
           theirs: 'Gold and Enterprise',
         },
       ],
@@ -252,16 +252,17 @@ const comparison = {
 
 const reasons = {
   heading: 'Why people look for a Jotform alternative',
-  intro: 'People usually leave Jotform because of its plan limits and the price of the next plan up.',
+  intro:
+    'Jotform limits forms, submissions and users on each plan, and raising a limit means paying for the next plan up.',
   items: [
     {
       icon: IconGridFour,
       title: "Jotform's free plan is small",
-      text: 'Jotform Free stops at 5 forms, 100 submissions a month and 10 payments a month. Jotform Free also stores 500 submissions in total, and older submissions count toward the 500.',
+      text: 'Jotform Free stops at 5 forms, 100 submissions a month and 10 payments a month. Stored submissions are capped at 500 in total, including older ones.',
     },
     {
       icon: IconDollar,
-      title: "Jotform's first paid step costs more",
+      title: "Jotform's cheapest paid plan costs more than Formester's",
       text: 'Jotform Bronze is $34 a month billed yearly, or $39 paid monthly. Formester Personal is $12 a month billed yearly, with unlimited responses.',
     },
     {
@@ -272,11 +273,11 @@ const reasons = {
     {
       icon: IconUsers,
       title: 'Jotform teams need Enterprise',
-      text: 'Jotform Bronze, Silver and Gold each come with one user. Formester Business includes 25 team members for $45 a month billed yearly.',
+      text: 'Jotform Bronze, Silver and Gold each come with one user, so adding a teammate means moving to Jotform Enterprise, which is priced by quote.',
     },
   ],
   footer: [
-    'For a closer look at the product, read our ',
+    'For a closer look at Jotform, read our ',
     { text: 'Jotform review', href: lp('/blog/jotform-review/') },
     '.',
   ],
@@ -285,14 +286,14 @@ const reasons = {
 const pickGuide = {
   heading: 'Formester or Jotform: which should you pick?',
   intro:
-    'Formester is a flexible form builder, but the right choice depends on what your form has to do. Find the case closest to yours.',
+    'Formester is a flexible form builder with no caps on forms or responses. Jotform is the better fit if you need free conditional logic, a signing workflow or a very large template library.',
   cards: [
     {
       icon: IconRowsStack,
       title: 'Many forms or many responses',
       paragraphs: [
         "Pick Formester if you keep running out of forms or monthly submissions. You can publish a contact form, a job application and a signup sheet on Formester's free plan, with no response cap on any form.",
-        'Formester does limit file uploads: 100 MB on Free, 1 GB on Personal and 50 GB on Business.',
+        'Formester does limit file storage: 100 MB on Free, 1 GB on Personal and 50 GB on Business.',
       ],
     },
     {
@@ -319,7 +320,7 @@ const pickGuide = {
         [
           'Formester has ',
           { text: 'offline forms', href: lp('/features/offline-forms/') },
-          ' on every plan. Open the form once with a connection, or install it as an app, then collect answers with no signal. Answers are saved on the device and upload when the device reconnects.',
+          ' on every plan. Open the form once with a connection, or install it as an app, then collect answers with no signal. Formester saves the answers on the device and uploads them when the device reconnects.',
         ],
         [
           'Jotform also works offline through its mobile app. We compare more tools in the ',
@@ -332,7 +333,7 @@ const pickGuide = {
       icon: IconHeart,
       title: 'Forms that collect health data',
       paragraphs: [
-        'Formester signs a HIPAA Business Associate Agreement (BAA) on the Enterprise plan only, and Enterprise has custom pricing. Jotform offers HIPAA on Gold and Enterprise, so Gold is the choice if you need a published price.',
+        'Formester signs a HIPAA Business Associate Agreement (BAA) on the Enterprise plan only, and Enterprise has custom pricing. Jotform offers HIPAA on Gold and Enterprise. Choose Jotform Gold, at $99 a month billed yearly, if you need a published price.',
         [
           'Read about the ',
           { text: 'Formester HIPAA form builder', href: lp('/hipaa-compliant-form-builder/') },
@@ -354,8 +355,8 @@ const pickGuide = {
       icon: IconPen,
       title: 'Forms that carry your brand',
       paragraphs: [
-        'You can add your logo on every Formester plan. Formester Personal removes Formester branding and adds a branding kit for fonts and colors. Formester Business adds your own domain and a custom form URL.',
-        'Jotform shows its branding on the free plan. Jotform branding can be removed from Bronze up, at $34 a month billed yearly.',
+        'You can add your logo on every Formester plan. Personal, at $12 a month billed yearly, removes Formester branding and adds a branding kit for fonts and colors. Business, at $45, adds your own domain and a custom form URL.',
+        'Jotform shows its branding on the free plan. You can remove Jotform branding from Bronze up, at $34 a month billed yearly.',
       ],
     },
   ],
@@ -363,7 +364,7 @@ const pickGuide = {
     icon: IconCompass,
     title: 'When to stay on Jotform',
     reasons: [
-      'You need conditional logic on a free plan. Formester starts conditional logic on Personal.',
+      'You need conditional logic on a free plan. Formester includes conditional logic from Personal, at $12 a month billed yearly.',
       'You need a signing workflow. Jotform Sign adds audit trails, signing in a set order and document templates. Formester gives you a signature field inside a form.',
       'You want a very large template library to start from. Jotform has 20,000+ templates.',
       'You need a payment provider other than Stripe, PayPal or Authorize.Net. Jotform connects to 30 or more.',
@@ -375,13 +376,13 @@ const moveSteps = {
   badge: 'Switch',
   heading: 'How to move from Jotform',
   intro:
-    "Formester has a built-in Jotform importer, so you don't have to rebuild each form by hand. The importer copies one form at a time.",
+    "Formester has a built-in Jotform importer, so you don't have to rebuild each form by hand. The importer copies one form at a time and does not support Jotform Enterprise accounts.",
   buttons: [{ id: 'start', text: 'Try Formester free', link: SIGN_UP_URL, type: 'Primary' }],
   steps: [
     {
       title: 'Get your Jotform API key',
       description: [
-        'Copy your API key from the ',
+        'To read your forms, Formester needs your Jotform API key, a private code for your account. Copy the key from the ',
         { text: 'API page of your Jotform account', href: 'https://www.jotform.com/myaccount/api' },
         '. Formester never stores the key.',
       ],
@@ -390,7 +391,7 @@ const moveSteps = {
     {
       title: 'Import your Jotform form',
       description: [
-        'Click ',
+        'In Formester, click ',
         { strong: 'Create New Form' },
         ', then ',
         { strong: 'Import Form' },
@@ -398,9 +399,9 @@ const moveSteps = {
         { strong: 'Import from JotForm' },
         ', or go straight to the ',
         { text: 'Jotform import page', href: JOTFORM_IMPORT_URL, newTab: true },
-        '. Paste your key, pick a form and click ',
+        '. Paste your Jotform API key, pick a form and click ',
         { strong: 'Generate Form' },
-        '. Jotform Enterprise accounts are not supported.',
+        '.',
       ],
       visual: {
         fields: [
@@ -413,7 +414,7 @@ const moveSteps = {
     {
       title: 'Add what the Jotform importer leaves out',
       description:
-        "Questions, pages, styling and the logic rules Formester can match come across. Payment fields and some widgets are not imported, so add those fields by hand. Check any formulas, reCAPTCHA keys and appointment fields too. Conditional logic needs Formester's Personal plan.",
+        'Formester imports questions, pages, styling and the logic rules it can match. Add payment fields and any missing widgets by hand, then check formulas, reCAPTCHA keys and appointment fields. Conditional logic needs Formester Personal, at $12 a month billed yearly.',
       visual: {
         items: [
           { text: 'Questions and pages', status: 'Imported', done: true },
@@ -423,9 +424,9 @@ const moveSteps = {
       },
     },
     {
-      title: 'Move your Jotform responses and links',
+      title: 'Switch your site to the Formester form',
       description:
-        'Jotform submissions are not imported, so download your submissions from Jotform as CSV or Excel. Then swap the embed code on your site and send a test response before you turn off the Jotform form.',
+        'Formester does not import Jotform submissions, so download them from Jotform as CSV or Excel. Then replace the Jotform embed code on your site with the Formester one. Send a test response before you turn off the Jotform form.',
       visual: {
         items: [
           { text: 'Old responses saved as CSV', status: 'Done', done: true },
@@ -440,9 +441,9 @@ const moveSteps = {
 const otherAlternatives = {
   heading: 'Compare other Jotform alternatives',
   intro: [
-    'Formester is not the only Jotform competitor, and some other Jotform alternatives are free to start with too. For more tools similar to Jotform, see our list of the ',
+    'Some other Jotform alternatives are free to start with too. See our list of the ',
     { text: 'best Jotform alternatives', href: lp('/blog/best-jotform-alternatives/') },
-    '.',
+    ', or compare Jotform with a competitor below.',
   ],
   cta: 'Compare',
   allLink: { text: 'See all comparisons', href: lp('/vs/') },
@@ -451,25 +452,25 @@ const otherAlternatives = {
       href: lp('/blog/google-forms-vs-jotform-the-comparison-everyone-asked-for/'),
       logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/google-forms.png'],
       title: 'Jotform vs Google Forms',
-      text: "For people deciding between Google's free form tool and a paid Jotform plan.",
+      text: 'Google Forms suits people who want a simple, free form tool in Google Workspace.',
     },
     {
       href: lp('/jotform-vs-typeform/'),
       logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/typeform.png'],
       title: 'Jotform vs Typeform',
-      text: 'For people who want forms with one question on each screen.',
+      text: 'Typeform suits people who want forms with one question on each screen.',
     },
     {
       href: lp('/blog/jotform-vs-surveymonkey-forms-surveys-or-both/'),
       logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/surveymonkey.png'],
       title: 'Jotform vs SurveyMonkey',
-      text: 'For people who mostly send surveys and feedback questions.',
+      text: 'SurveyMonkey suits people who mostly send surveys and feedback questions.',
     },
     {
       href: lp('/jotform-vs-formstack/'),
       logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/formstack.png'],
       title: 'Jotform vs Formstack',
-      text: 'For larger teams comparing pricing, HIPAA and integrations.',
+      text: 'Compare Jotform and Formstack on pricing, HIPAA and integrations for larger teams.',
     },
   ],
 }
@@ -659,14 +660,14 @@ const testimonials = [
 ]
 
 const integrations = {
-  heading: 'Send form data to the tools you use',
-  description: 'Connect your forms with 1000+ apps',
+  heading: 'Send your Formester data to the tools you use',
+  description: 'Connect your Formester forms with 1,000+ apps',
 }
 
 const closingBanner = {
   heading: 'Try Formester before you renew Jotform',
-  text: 'Formester Free has unlimited forms, unlimited responses and payment collection. You can sign up without a credit card.',
-  cta: { text: 'Get started free', href: SIGN_UP_URL },
+  text: 'Import one of your Jotform forms and send a test response. You can sign up for Formester without a credit card.',
+  cta: { text: 'Try Formester free', href: SIGN_UP_URL },
 }
 
 const faqs = [
@@ -676,7 +677,7 @@ const faqs = [
   },
   {
     header: 'What is the best free form builder?',
-    body: 'Formester is a strong first pick if you need unlimited forms and responses with payments at no cost. Tally is worth a look if you need conditional logic for free, since Tally includes conditional logic on its free plan.',
+    body: 'Formester is a strong first pick if you need unlimited forms and responses with payments at no cost. Tally is worth a look if you also need conditional logic for free.',
   },
   {
     header: 'What are the downsides of Jotform?',
@@ -684,7 +685,7 @@ const faqs = [
   },
   {
     header: 'Is there a free version of Jotform?',
-    body: 'Yes. Jotform has a free plan with 5 forms, 100 submissions a month, 100 MB of storage and 10 payment submissions a month.',
+    body: 'Yes. Jotform has a free plan with 5 forms, 100 submissions a month, 100 MB of storage and 10 payments a month.',
   },
   {
     header: 'Is Google Forms or Jotform better?',
@@ -692,15 +693,15 @@ const faqs = [
   },
   {
     header: 'Is SurveyMonkey or Jotform better?',
-    body: 'SurveyMonkey is built for surveys and for analyzing the results. Jotform is built for forms that collect orders, registrations, payments and signatures. Choose SurveyMonkey for research. Choose Jotform, or a tool like Formester, to collect payments or sign-ups.',
+    body: 'SurveyMonkey is better for research, because it is built for surveys and for analyzing the results. Jotform is better for collecting orders, registrations, payments and signatures. Formester also handles payments and sign-ups.',
   },
   {
     header: "Can I take payments on Formester's free plan?",
-    body: "Yes. Formester's free plan accepts payments through Stripe, PayPal and Authorize.Net. Add a payment field, connect your gateway and publish the form. Formester takes no commission, and your payment gateway charges its usual fees. Jotform's free plan allows 10 payment submissions a month.",
+    body: "Yes. Formester's free plan accepts payments through Stripe, PayPal and Authorize.Net. Add a payment field, connect your gateway and publish the form. Formester takes no commission, and your payment gateway charges its usual fees. Jotform's free plan allows 10 payments a month.",
   },
   {
-    header: 'How secure is Formester compared to Jotform?',
-    body: "Formester encrypts data in transit (TLS) and at rest, adds AES-256 encryption to payment data through Stripe, and runs annual third-party penetration tests. Formester's Data Processing Addendum covers GDPR, UK GDPR and CCPA, and says customer data is not used for advertising, analytics or AI training. Formester does not hold SOC 2 or ISO 27001 certification. Formester signs a HIPAA BAA on Enterprise, while Jotform offers HIPAA on Gold and Enterprise.",
+    header: 'How secure is Formester?',
+    body: "Formester encrypts your data while it is being sent (TLS) and while it is stored. Payment data gets AES-256 encryption through Stripe. An outside company also runs a penetration test every year, trying to break in to find weak spots. Formester's Data Processing Addendum covers GDPR, UK GDPR and CCPA, and says customer data is not used for advertising, analytics or AI training. Formester does not hold SOC 2 or ISO 27001 certification. For health data, Formester signs a HIPAA Business Associate Agreement (BAA) on Enterprise, while Jotform offers HIPAA on Gold and Enterprise.",
   },
   {
     header: 'What kind of support does Formester offer?',
@@ -709,7 +710,7 @@ const faqs = [
 ]
 
 const faq = {
-  title: 'Jotform alternative questions',
+  title: 'Questions about Jotform and Formester',
   descriptionFallback: false,
   faqList: faqs,
   ctaButton: { text: 'Read our security overview', link: lp('/security/') },
