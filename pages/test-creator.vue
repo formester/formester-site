@@ -41,7 +41,7 @@
                       <span class="fmstr-cmp-three-real-inputs__kind">Classroom</span>
                       <h3 class="fmstr-cmp-three-real-inputs__card-title">Biology 101 midterm: the cell</h3>
                       <div class="fmstr-cmp-three-real-inputs__meta">
-                        <span><strong>Source:</strong> Simple AI prompt</span>
+                        <span><strong>Source:</strong> Simple prompt</span>
                         <span><strong>Output:</strong> 20 MCQs + 5 short-answer items</span>
                       </div>
                       <div class="fmstr-cmp-three-real-inputs__pills">
@@ -260,7 +260,7 @@
                       <span class="fmstr-cmp-three-real-inputs__kind">Corporate</span>
                       <h3 class="fmstr-cmp-three-real-inputs__card-title">HR anti-harassment compliance test</h3>
                       <div class="fmstr-cmp-three-real-inputs__meta">
-                        <span><strong>Source:</strong> Simple AI prompt</span>
+                        <span><strong>Source:</strong> Simple prompt</span>
                         <span><strong>Output:</strong> 20 MCQs + 5 short-answer items</span>
                       </div>
                       <div class="fmstr-cmp-three-real-inputs__pills">
@@ -738,7 +738,7 @@
               <header class="fmstr-cmp-inputs__header">
                 <span class="fmstr-cmp-inputs__eyebrow">At a glance</span>
                 <h2 id="fmstr-cmp-inputs-heading" class="fmstr-cmp-inputs__heading">Inputs and question types</h2>
-                <p class="fmstr-cmp-inputs__subhead">What you can give the AI, and what it gives you back.</p>
+                <p class="fmstr-cmp-inputs__subhead">What you can upload, and the questions you get.</p>
               </header>
 
               <div class="fmstr-cmp-inputs__card">
@@ -807,8 +807,8 @@
                   </div>
                   <div class="fmstr-cmp-inputs__body">
                     <p class="fmstr-cmp-inputs__desc">
-                      The AI writes multiple choice, true or false, dropdown, and picture choice questions, and all of
-                      them are scored automatically. You can add fill in the blank, short answer, and open-ended
+                      Formester writes multiple choice, true or false, dropdown, and picture choice questions, and all
+                      of them are scored automatically. You can add fill in the blank, short answer, and open-ended
                       questions to the same test. Set the points and check the answer key before you publish.
                     </p>
                     <div class="fmstr-cmp-inputs__pills">
@@ -876,7 +876,7 @@
                   </h2>
                   <div class="fmstr-cmp-tc-quality-control__body">
                     <p>
-                      When the AI drafts a test, it picks the right item type for each question, writes plausible
+                      When Formester drafts a test, it picks the right item type for each question, writes plausible
                       distractors instead of obvious throwaways, and sets the answer key as it goes. Multiple choice
                       gets four options where two are real contenders, not one correct plus three jokes. Short answer
                       gets a clean acceptance pattern. True/false stays out of double-negative traps. These are the
@@ -884,14 +884,14 @@
                     </p>
                     <p>
                       Every draft lands in the Formester editor, never as a frozen output. Rewrite the stem, swap a
-                      distractor, change the difficulty, regenerate a single item, or override the answer key. The AI
-                      handles the obvious 80%; the editor is where the last 20% gets human judgment.
+                      distractor, change the difficulty, regenerate a single item, or override the answer key. The draft
+                      covers the obvious 80%; the editor is where the last 20% gets human judgment.
                     </p>
                   </div>
                 </div>
 
                 <aside class="fmstr-cmp-tc-quality-control__card">
-                  <span class="fmstr-cmp-tc-quality-control__pill">What the AI handles automatically</span>
+                  <span class="fmstr-cmp-tc-quality-control__pill">What gets handled automatically</span>
                   <h3 class="fmstr-cmp-tc-quality-control__card-title">Five calls you don't have to make.</h3>
                   <ul class="fmstr-cmp-tc-quality-control__list">
                     <li class="fmstr-cmp-tc-quality-control__item">
@@ -1009,7 +1009,7 @@
               <header class="fmstr-cmp-tc-why-pick__header">
                 <span class="fmstr-cmp-tc-why-pick__eyebrow">Why pick Formester</span>
                 <h2 id="fmstr-cmp-tc-why-pick-heading" class="fmstr-cmp-tc-why-pick__heading">
-                  Why teachers and trainers pick Formester as their AI test generator.
+                  Why teachers and trainers pick Formester
                 </h2>
                 <p class="fmstr-cmp-tc-why-pick__sub">What you get when you build a test or an exam with Formester.</p>
               </header>
@@ -1031,7 +1031,7 @@
                       <path d="M9 12l2 2 4-4"></path>
                     </svg>
                   </span>
-                  <h3 class="fmstr-cmp-tc-why-pick__title">AI test generator on the free plan</h3>
+                  <h3 class="fmstr-cmp-tc-why-pick__title">Start on the free plan</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Generate a complete test from a prompt, a syllabus PDF, or a question list before you decide whether
                     to pay. You can also
@@ -1084,7 +1084,7 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Item-type variety in one test</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Multiple choice, true/false, dropdown, and short answer can all go in the same test. The AI picks
+                    Multiple choice, true/false, dropdown, and short answer can all go in the same test. Formester picks
                     the right type for each question instead of defaulting to 20 multiple-choice items in a row.
                   </p>
                 </article>
@@ -1107,7 +1107,7 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Every draft is editable</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    The AI output is the first draft, never the final word. Rewrite a stem, regenerate a single item,
+                    What you get is a first draft, never the final word. Rewrite a stem, regenerate a single item,
                     change difficulty, swap a distractor, or pull from a template. Nothing freezes.
                   </p>
                 </article>
@@ -1230,7 +1230,7 @@
             <div class="fmstr-cmp-who-uses-formester__inner">
               <header class="fmstr-cmp-who-uses-formester__header">
                 <h2 id="fmstr-cmp-who-uses-formester-heading" class="fmstr-cmp-who-uses-formester__heading">
-                  Who uses Formester AI test generator
+                  Who uses Formester
                 </h2>
                 <p class="fmstr-cmp-who-uses-formester__subhead">
                   Every test has a job to do. Below is how Formester fits the jobs we see most.
@@ -2189,7 +2189,7 @@ const c2_badges = [
   },
 ]
 const c6_description =
-  'Create and launch a complete test quickly using AI. Follow these simple steps to generate questions, customize your test, and start collecting responses without manual work.'
+  'Create and launch a complete test quickly. Follow these simple steps to generate questions, customize your test, and start collecting responses without manual work.'
 const c6_title = [
   {
     id: 4959,
@@ -2202,7 +2202,7 @@ const c6_title = [
 const c6_itemList = [
   {
     id: 2512,
-    title: 'Generate Test with AI',
+    title: 'Generate your test',
     description:
       'Start by choosing the AI test creator and describe or upload a PDF about what your test should include. Add your topic, difficulty level, or question type, and generate a ready-to-use test in seconds.',
     description_markdown:
@@ -3025,9 +3025,9 @@ const c15_categories = [
       {
         id: 9002,
         header: 'Is there a free online exam maker for teachers?',
-        body: 'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and AI grading  suggests scores for written answers.',
+        body: 'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and AI grading suggests scores for written answers.',
         body_markdown:
-          'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and [AI grading](/ai-grading-software/)  suggests scores for written answers.',
+          'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and [AI grading](/ai-grading-software/) suggests scores for written answers.',
         list: [],
       },
       {
@@ -3041,7 +3041,7 @@ const c15_categories = [
       {
         id: 2531,
         header: 'How does an AI test generator work?',
-        body: 'You type a topic such as “basic algebra test” or “employee safety training quiz.” The AI analyzes your input and generates relevant questions with answer choices. You can then edit the questions, adjust difficulty, set scores, and publish the test.\n',
+        body: 'You type a topic such as “basic algebra test” or “employee safety training quiz.” Formester reads your input and generates relevant questions with answer choices. You can then edit the questions, adjust difficulty, set scores, and publish the test.\n',
         body_markdown: null,
         list: [],
       },
@@ -3084,7 +3084,7 @@ const c15_categories = [
       },
       {
         id: 2536,
-        header: 'Can I edit the questions the AI generates?',
+        header: 'Can I edit the generated questions?',
         body: 'Yes. Rewrite any stem, swap a distractor, change a correct answer, adjust the points, or regenerate a single question without touching the rest. Nothing publishes until you hit publish.',
         body_markdown: null,
         list: [],
@@ -3092,16 +3092,16 @@ const c15_categories = [
       {
         id: 2537,
         header: 'What question types are supported?',
-        body: 'The AI writes multiple choice, true or false, dropdown, and picture choice questions, and all of them are scored automatically. You can also add fill in the blank, short answer, and open-ended questions.',
+        body: 'Formester writes multiple choice, true or false, dropdown, and picture choice questions, and all of them are scored automatically. You can also add fill in the blank, short answer, and open-ended questions.',
         body_markdown: null,
         list: [],
       },
       {
         id: 2538,
         header: 'Does it generate answer keys and grading rules?',
-        body: 'Yes. The AI marks the right answer and sets the points for each question it can score, and you can change both before you publish. The score adds up as soon as a student submits. For short answers, you can use AI-assisted review.',
+        body: 'Yes. Formester marks the right answer and sets the points for each question it can score, and you can change both before you publish. The score adds up as soon as a student submits. For short answers, you can use AI-assisted review.',
         body_markdown:
-          'Yes. The AI marks the right answer and sets the points for each question it can score, and you can change both before you publish. The score adds up as soon as a student submits. For short answers, you can use [AI-assisted review](/features/quiz-maker-features/).',
+          'Yes. Formester marks the right answer and sets the points for each question it can score, and you can change both before you publish. The score adds up as soon as a student submits. For short answers, you can use [AI-assisted review](/features/quiz-maker-features/).',
         list: [],
       },
       {
@@ -3137,10 +3137,10 @@ const c15_categories = [
       },
       {
         id: 2541,
-        header: 'Does the AI also generate correct answers?',
-        body: 'Yes. The AI test generator creates both the questions and suggested answers. You can review and modify them before publishing to make sure everything matches your requirements.\n',
+        header: 'Does it also generate the correct answers?',
+        body: 'Yes. Formester writes the questions and suggests the right answer for each one. Check them before you publish.\n',
         body_markdown:
-          'Yes. With Formester’s AI test generator, the tool not only creates questions but also suggests accurate test answers.\n\n',
+          'Yes. Formester writes the questions and suggests the right answer for each one. Check them before you publish.\n\n',
         list: [],
       },
       {
@@ -3155,7 +3155,7 @@ const c15_categories = [
         header: 'Can I preview my test before sharing it?',
         body: 'Yes. You can preview the test exactly as your audience will see it. This allows you to check formatting, scoring, and question flow before publishing.\n',
         body_markdown:
-          'Yes. Before publishing, you can preview your AI generated test to see exactly how it looks for test takers.\n\n',
+          'Yes. Before publishing, you can preview your test to see exactly how it looks for test takers.\n\n',
         list: [],
       },
       {
@@ -3470,7 +3470,7 @@ useJsonld([
             name: 'Is there a free online exam maker for teachers?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and <a href="https://formester.com/ai-grading-software/">AI grading</a>  suggests scores for written answers.',
+              text: 'Yes. Formester is free to start. Teachers can generate an exam from notes or a PDF, split it into sections, and share it as a link. Objective questions are graded automatically, and <a href="https://formester.com/ai-grading-software/">AI grading</a> suggests scores for written answers.',
               '@type': 'Answer',
             },
           },
@@ -3486,7 +3486,7 @@ useJsonld([
             name: 'How does an AI test generator work?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'You type a topic such as “basic algebra test” or “employee safety training quiz.” The AI analyzes your input and generates relevant questions with answer choices. You can then edit the questions, adjust difficulty, set scores, and publish the test.',
+              text: 'You type a topic such as “basic algebra test” or “employee safety training quiz.” Formester reads your input and generates relevant questions with answer choices. You can then edit the questions, adjust difficulty, set scores, and publish the test.',
               '@type': 'Answer',
             },
           },
@@ -3531,7 +3531,7 @@ useJsonld([
             },
           },
           {
-            name: 'Can I edit the questions the AI generates?',
+            name: 'Can I edit the generated questions?',
             '@type': 'Question',
             acceptedAnswer: {
               text: 'Yes. Rewrite any stem, swap a distractor, change a correct answer, adjust the points, or regenerate a single question without touching the rest. Nothing publishes until you hit publish.',
@@ -3542,7 +3542,7 @@ useJsonld([
             name: 'What question types are supported?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'The AI writes multiple choice, true or false, dropdown, and picture choice questions, and all of them are scored automatically. You can also add fill in the blank, short answer, and open-ended questions.',
+              text: 'Formester writes multiple choice, true or false, dropdown, and picture choice questions, and all of them are scored automatically. You can also add fill in the blank, short answer, and open-ended questions.',
               '@type': 'Answer',
             },
           },
@@ -3550,7 +3550,7 @@ useJsonld([
             name: 'Does it generate answer keys and grading rules?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. The AI marks the right answer and sets the points for each question it can score, and you can change both before you publish. The score adds up as soon as a student submits. For short answers, you can use <a href="https://formester.com/features/quiz-maker-features/">AI-assisted review</a>.',
+              text: 'Yes. Formester marks the right answer and sets the points for each question it can score, and you can change both before you publish. The score adds up as soon as a student submits. For short answers, you can use <a href="https://formester.com/features/quiz-maker-features/">AI-assisted review</a>.',
               '@type': 'Answer',
             },
           },
@@ -3571,10 +3571,10 @@ useJsonld([
             },
           },
           {
-            name: 'Does the AI also generate correct answers?',
+            name: 'Does it also generate the correct answers?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. With Formester’s AI test generator, the tool not only creates questions but also suggests accurate test answers.',
+              text: 'Yes. Formester writes the questions and suggests the right answer for each one. Check them before you publish.',
               '@type': 'Answer',
             },
           },
@@ -3590,7 +3590,7 @@ useJsonld([
             name: 'Can I preview my test before sharing it?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Before publishing, you can preview your AI generated test to see exactly how it looks for test takers.',
+              text: 'Yes. Before publishing, you can preview your test to see exactly how it looks for test takers.',
               '@type': 'Answer',
             },
           },

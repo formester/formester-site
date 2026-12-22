@@ -115,7 +115,7 @@
               <header class="fmstr-cmp-inputs__header">
                 <span class="fmstr-cmp-inputs__eyebrow">Auf einen Blick</span>
                 <h2 id="fmstr-cmp-inputs-heading" class="fmstr-cmp-inputs__heading">Eingaben und Fragetypen</h2>
-                <p class="fmstr-cmp-inputs__subhead">Das können Sie der KI geben, und das bekommen Sie zurück.</p>
+                <p class="fmstr-cmp-inputs__subhead">Das können Sie hochladen, und diese Fragen bekommen Sie.</p>
               </header>
 
               <div class="fmstr-cmp-inputs__card">
@@ -156,7 +156,7 @@
                   </h2>
                   <div class="fmstr-cmp-tc-quality-control__body">
                     <p>
-                      Wenn die KI einen Test entwirft, wählt sie für jede Frage den passenden Fragetyp, schreibt
+                      Wenn Formester einen Test entwirft, wählt es für jede Frage den passenden Fragetyp, schreibt
                       plausible falsche Antworten statt offensichtlicher Lückenfüller und legt dabei gleich die Lösungen
                       fest. Multiple-Choice-Fragen bekommen vier Optionen, von denen zwei ernsthaft infrage kommen,
                       nicht eine richtige und drei Scherzantworten. Kurzantworten bekommen klare Vorgaben, was als
@@ -166,13 +166,13 @@
                     <p>
                       Jeder Entwurf landet im Formester-Editor und ist nie ein starres Ergebnis. Formulieren Sie die
                       Frage um, tauschen Sie eine falsche Antwort aus, ändern Sie den Schwierigkeitsgrad, generieren Sie
-                      eine einzelne Frage neu oder ändern Sie die Lösung. Die KI erledigt die naheliegenden 80 %. Im
-                      Editor kommt bei den letzten 20 % Ihr Urteil dazu.
+                      eine einzelne Frage neu oder ändern Sie die Lösung. Der Entwurf deckt die naheliegenden 80 % ab.
+                      Im Editor kommt bei den letzten 20 % Ihr Urteil dazu.
                     </p>
                   </div>
                 </div>
                 <aside class="fmstr-cmp-tc-quality-control__card">
-                  <span class="fmstr-cmp-tc-quality-control__pill">Was die KI automatisch übernimmt</span>
+                  <span class="fmstr-cmp-tc-quality-control__pill">Was automatisch erledigt wird</span>
                   <h3 class="fmstr-cmp-tc-quality-control__card-title">
                     Fünf Entscheidungen, die Sie nicht treffen müssen
                   </h3>
@@ -194,7 +194,7 @@
     </section>
 
     <FeatureShowcase
-      description="Erstellen und starten Sie mit KI schnell einen vollständigen Test. Mit diesen einfachen Schritten generieren Sie Fragen, passen Ihren Test an und sammeln Antworten, ganz ohne Handarbeit."
+      description="Erstellen und starten Sie schnell einen vollständigen Test. Mit diesen einfachen Schritten generieren Sie Fragen, passen Ihren Test an und sammeln Antworten, ganz ohne Handarbeit."
       steps
       :title="stepsTitle"
       :itemList="steps"
@@ -209,7 +209,7 @@
               <header class="fmstr-cmp-tc-why-pick__header">
                 <span class="fmstr-cmp-tc-why-pick__eyebrow">Warum Formester</span>
                 <h2 id="fmstr-cmp-tc-why-pick-heading" class="fmstr-cmp-tc-why-pick__heading">
-                  Warum Lehrkräfte und Trainer Formester als KI-Testgenerator wählen
+                  Warum Lehrkräfte und Trainer Formester wählen
                 </h2>
                 <p class="fmstr-cmp-tc-why-pick__sub">
                   Das bekommen Sie, wenn Sie einen Test oder eine Prüfung mit Formester erstellen.
@@ -221,7 +221,7 @@
                   <span class="fmstr-cmp-tc-why-pick__icon" aria-hidden="true">
                     <IconShieldCheck :size="22" />
                   </span>
-                  <h3 class="fmstr-cmp-tc-why-pick__title">KI-Testgenerator im Free-Tarif</h3>
+                  <h3 class="fmstr-cmp-tc-why-pick__title">Kostenlos starten</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Erstellen Sie einen vollständigen Test aus einem Prompt, einem Lehrplan als PDF oder einer
                     Fragenliste, bevor Sie entscheiden, ob Sie zahlen möchten. Aus derselben Quelle können Sie auch
@@ -248,8 +248,9 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Verschiedene Fragetypen in einem Test</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Multiple Choice, wahr oder falsch, Dropdown und Kurzantwort passen in denselben Test. Die KI wählt
-                    für jede Frage den richtigen Typ, statt einfach 20 Multiple-Choice-Fragen hintereinander zu stellen.
+                    Multiple Choice, wahr oder falsch, Dropdown und Kurzantwort passen in denselben Test. Formester
+                    wählt für jede Frage den richtigen Typ, statt einfach 20 Multiple-Choice-Fragen hintereinander zu
+                    stellen.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -258,9 +259,9 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Jeder Entwurf ist bearbeitbar</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Das Ergebnis der KI ist der erste Entwurf, nie das letzte Wort. Formulieren Sie eine Frage um,
-                    generieren Sie eine einzelne Frage neu, ändern Sie den Schwierigkeitsgrad, tauschen Sie eine falsche
-                    Antwort aus oder nutzen Sie eine Vorlage. Nichts ist festgeschrieben.
+                    Das Ergebnis ist ein erster Entwurf, nie das letzte Wort. Formulieren Sie eine Frage um, generieren
+                    Sie eine einzelne Frage neu, ändern Sie den Schwierigkeitsgrad, tauschen Sie eine falsche Antwort
+                    aus oder nutzen Sie eine Vorlage. Nichts ist festgeschrieben.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -357,7 +358,7 @@
             <div class="fmstr-cmp-who-uses-formester__inner">
               <header class="fmstr-cmp-who-uses-formester__header">
                 <h2 id="fmstr-cmp-who-uses-formester-heading" class="fmstr-cmp-who-uses-formester__heading">
-                  Wer mit dem KI-Testgenerator von Formester arbeitet
+                  Wer mit Formester arbeitet
                 </h2>
                 <p class="fmstr-cmp-who-uses-formester__subhead">
                   Jeder Test hat eine Aufgabe. So passt Formester zu den Aufgaben, die wir am häufigsten sehen.
@@ -634,7 +635,7 @@ const demoCards = [
     kind: 'Unterricht',
     title: 'Klassenarbeit Biologie: die Zelle',
     seconds: 42,
-    source: 'Kurzer KI-Prompt',
+    source: 'Kurzer Prompt',
     output: '20 Multiple-Choice-Fragen und 5 Kurzantwort-Fragen',
     count: 25,
     intro:
@@ -670,7 +671,7 @@ const demoCards = [
     kind: 'Unternehmen',
     title: 'Compliance-Test: Belästigung am Arbeitsplatz',
     seconds: 28,
-    source: 'Kurzer KI-Prompt',
+    source: 'Kurzer Prompt',
     output: '20 Multiple-Choice-Fragen und 5 Kurzantwort-Fragen',
     count: 25,
     intro:
@@ -765,7 +766,7 @@ const inputRows = [
     icon: IconListBullets,
     name: 'Welche Fragetypen Sie bekommen',
     meta: 'Ausgabeformate',
-    desc: 'Die KI schreibt Multiple-Choice-, Wahr-oder-falsch-, Dropdown- und Bildauswahl-Fragen, die alle automatisch bewertet werden. Lückentexte, Kurzantworten und offene Fragen können Sie im selben Test ergänzen. Legen Sie die Punkte fest und prüfen Sie die Lösungen, bevor Sie veröffentlichen.',
+    desc: 'Formester schreibt Multiple-Choice-, Wahr-oder-falsch-, Dropdown- und Bildauswahl-Fragen, die alle automatisch bewertet werden. Lückentexte, Kurzantworten und offene Fragen können Sie im selben Test ergänzen. Legen Sie die Punkte fest und prüfen Sie die Lösungen, bevor Sie veröffentlichen.',
     pills: [
       'Multiple Choice',
       'Wahr oder falsch',
@@ -815,7 +816,7 @@ const stepsTitle = [{ text: 'So erstellen Sie einen Online-Test in Sekunden', hi
 const steps = [
   {
     id: 1,
-    title: 'Test mit KI generieren',
+    title: 'Test generieren',
     description_markdown:
       'Melden Sie sich an, klicken Sie auf **Neues Formular erstellen** und wählen Sie das **KI-Quiz**. Geben Sie Ihren Prompt ein, zum Beispiel „Erstelle einen Test zum Klimawandel“, und klicken Sie auf **Generieren**.',
     cardImage: strapiImage(`${S3}Component_960_490ea62b2d.png`, 'Screenshot des KI-Generators in Formester', 682, 521),
@@ -1056,8 +1057,8 @@ const faqCategories = [
       },
       {
         header: 'Gibt es ein kostenloses Online-Tool, mit dem Lehrkräfte Prüfungen erstellen können?',
-        body: 'Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, teilen sie in Abschnitte auf und versenden sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die KI-Bewertung schlägt Punkte für schriftliche Antworten vor. ',
-        body_markdown: `Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, teilen sie in Abschnitte auf und versenden sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die [KI-Bewertung](${lp('/ai-grading-software/')}) schlägt Punkte für schriftliche Antworten vor. `,
+        body: 'Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, teilen sie in Abschnitte auf und versenden sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die KI-Bewertung schlägt Punkte für schriftliche Antworten vor.',
+        body_markdown: `Ja. Sie können mit Formester kostenlos starten. Lehrkräfte generieren eine Prüfung aus Notizen oder einem PDF, teilen sie in Abschnitte auf und versenden sie als Link. Fragen mit festen Antworten werden automatisch bewertet, und die [KI-Bewertung](${lp('/ai-grading-software/')}) schlägt Punkte für schriftliche Antworten vor.`,
       },
       {
         header: 'Was ist der Unterschied zwischen einem Testgenerator und einem Quiz-Generator?',
@@ -1066,7 +1067,7 @@ const faqCategories = [
       },
       {
         header: 'Wie funktioniert ein KI-Testgenerator?',
-        body: 'Sie geben ein Thema ein, zum Beispiel „Test zu Grundlagen der Algebra“ oder „Quiz zur Arbeitssicherheit für Mitarbeitende“. Die KI analysiert Ihre Eingabe und erstellt passende Fragen mit Antwortoptionen. Danach können Sie die Fragen bearbeiten, den Schwierigkeitsgrad anpassen, Punkte festlegen und den Test veröffentlichen.',
+        body: 'Sie geben ein Thema ein, zum Beispiel „Test zu Grundlagen der Algebra“ oder „Quiz zur Arbeitssicherheit für Mitarbeitende“. Formester liest Ihre Eingabe und erstellt passende Fragen mit Antwortoptionen. Danach können Sie die Fragen bearbeiten, den Schwierigkeitsgrad anpassen, Punkte festlegen und den Test veröffentlichen.',
       },
       {
         header: 'Wer kann einen KI-Testgenerator nutzen?',
@@ -1087,20 +1088,20 @@ const faqCategories = [
       },
       {
         header: 'Wie viele Fragen kann ich aus einem Upload generieren?',
-        body: 'Die Zahl der Fragen pro Test ist nicht begrenzt. Geben Sie im Prompt an, wie viele Sie möchten, und ergänzen Sie weitere im Editor. ',
+        body: 'Die Zahl der Fragen pro Test ist nicht begrenzt. Geben Sie im Prompt an, wie viele Sie möchten, und ergänzen Sie weitere im Editor.',
       },
       {
-        header: 'Kann ich die von der KI erstellten Fragen bearbeiten?',
+        header: 'Kann ich die erstellten Fragen bearbeiten?',
         body: 'Ja. Formulieren Sie jede Frage um, tauschen Sie eine falsche Antwort aus, ändern Sie die richtige Antwort, passen Sie die Punkte an oder generieren Sie eine einzelne Frage neu, ohne den Rest zu verändern. Nichts wird veröffentlicht, bevor Sie auf Veröffentlichen klicken.',
       },
       {
         header: 'Welche Fragetypen werden unterstützt?',
-        body: 'Die KI schreibt Multiple-Choice-, Wahr-oder-falsch-, Dropdown- und Bildauswahl-Fragen, die alle automatisch bewertet werden. Sie können außerdem Lückentexte, Kurzantworten und offene Fragen ergänzen.',
+        body: 'Formester schreibt Multiple-Choice-, Wahr-oder-falsch-, Dropdown- und Bildauswahl-Fragen, die alle automatisch bewertet werden. Sie können außerdem Lückentexte, Kurzantworten und offene Fragen ergänzen.',
       },
       {
-        header: 'Erstellt die KI auch Lösungen und Bewertungsregeln?',
-        body: 'Ja. Die KI markiert die richtige Antwort und legt die Punkte für jede Frage fest, die sie bewerten kann. Beides können Sie vor dem Veröffentlichen ändern. Die Punktzahl steht fest, sobald der Test abgeschickt ist. Kurzantworten können Sie mit KI-Unterstützung bewerten.',
-        body_markdown: `Ja. Die KI markiert die richtige Antwort und legt die Punkte für jede Frage fest, die sie bewerten kann. Beides können Sie vor dem Veröffentlichen ändern. Die Punktzahl steht fest, sobald der Test abgeschickt ist. Kurzantworten können Sie mit [KI-Unterstützung](${lp('/features/quiz-maker-features/')}) bewerten.`,
+        header: 'Bekomme ich auch Lösungen und Bewertungsregeln?',
+        body: 'Ja. Formester markiert die richtige Antwort und legt die Punkte für jede Frage fest, die automatisch bewertet wird. Beides können Sie vor dem Veröffentlichen ändern. Die Punktzahl steht fest, sobald der Test abgeschickt ist. Kurzantworten können Sie mit KI-Unterstützung bewerten.',
+        body_markdown: `Ja. Formester markiert die richtige Antwort und legt die Punkte für jede Frage fest, die automatisch bewertet wird. Beides können Sie vor dem Veröffentlichen ändern. Die Punktzahl steht fest, sobald der Test abgeschickt ist. Kurzantworten können Sie mit [KI-Unterstützung](${lp('/features/quiz-maker-features/')}) bewerten.`,
       },
       {
         header: 'Wie genau sind die Fragen, die die KI erstellt?',
@@ -1113,11 +1114,11 @@ const faqCategories = [
     faqList: [
       {
         header: 'Wie kann ich einen Multiple-Choice-Test erstellen?',
-        body: 'Beschreiben Sie den Test im Eingabefeld, zum Beispiel einen Multiple-Choice-Test zur Zellbiologie mit 20 Fragen. Die KI erstellt die Fragen mit Antwortoptionen und schlägt eine Punkteverteilung vor. Prüfen Sie die Fragen im Editor und teilen Sie den Test per Link oder QR-Code.',
+        body: 'Beschreiben Sie den Test im Eingabefeld, zum Beispiel einen Multiple-Choice-Test zur Zellbiologie mit 20 Fragen. Formester erstellt die Fragen mit Antwortoptionen und schlägt eine Punkteverteilung vor. Prüfen Sie die Fragen im Editor und teilen Sie den Test per Link oder QR-Code.',
       },
       {
         header: 'Wie kann ich Multiple-Choice-Fragen erstellen?',
-        body: 'Geben Sie im Eingabefeld das Thema und die gewünschte Zahl der Fragen an, zum Beispiel zehn Multiple-Choice-Fragen zur Französischen Revolution mit je vier Antwortoptionen. Die KI erstellt die Fragen mit Antwortoptionen und schlägt eine Punkteverteilung vor. Im Editor ändern Sie Antwortoptionen, legen die Punkte fest oder fügen weitere Fragen hinzu.',
+        body: 'Geben Sie im Eingabefeld das Thema und die gewünschte Zahl der Fragen an, zum Beispiel zehn Multiple-Choice-Fragen zur Französischen Revolution mit je vier Antwortoptionen. Formester erstellt die Fragen mit Antwortoptionen und schlägt eine Punkteverteilung vor. Im Editor ändern Sie Antwortoptionen, legen die Punkte fest oder fügen weitere Fragen hinzu.',
       },
       {
         header: 'Kann ich ein Zeitlimit für meinen Test festlegen?',
@@ -1125,8 +1126,8 @@ const faqCategories = [
         body_markdown: `Ja. Aktivieren Sie unter **Formularverhalten** die Option **Zeitlich begrenzte Einreichung**, legen Sie die Zeit in Stunden, Minuten oder Sekunden fest und wählen Sie die Seite, auf der die Zeit startet. Für Prüfungen können Sie das Zeitlimit mit Minuspunkten kombinieren. Diese Anleitung zeigt beides: [So erstellen Sie eine Prüfung mit Zeitlimit und Minuspunkten (Englisch)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
-        header: 'Erstellt die KI auch die richtigen Antworten?',
-        body: 'Ja. Der KI-Testgenerator von Formester erstellt nicht nur die Fragen, sondern schlägt auch die richtigen Antworten vor.',
+        header: 'Werden auch die richtigen Antworten erstellt?',
+        body: 'Ja. Formester schreibt die Fragen und schlägt zu jeder die richtige Antwort vor. Prüfen Sie die Antworten, bevor Sie veröffentlichen.',
       },
       {
         header: 'Können Teilnehmende pausieren und später weitermachen?',
@@ -1134,7 +1135,7 @@ const faqCategories = [
       },
       {
         header: 'Kann ich meinen Test vor dem Teilen ansehen?',
-        body: 'Ja. Vor dem Veröffentlichen sehen Sie Ihren mit KI erstellten Test in der Vorschau genau so, wie ihn die Teilnehmenden sehen.',
+        body: 'Ja. Vor dem Veröffentlichen sehen Sie Ihren Test in der Vorschau genau so, wie ihn die Teilnehmenden sehen.',
       },
       {
         header: 'Wem gehören die Tests, die ich erstelle?',

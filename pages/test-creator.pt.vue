@@ -114,7 +114,7 @@
               <header class="fmstr-cmp-inputs__header">
                 <span class="fmstr-cmp-inputs__eyebrow">Em resumo</span>
                 <h2 id="fmstr-cmp-inputs-heading" class="fmstr-cmp-inputs__heading">Entradas e tipos de pergunta</h2>
-                <p class="fmstr-cmp-inputs__subhead">O que você pode enviar para a IA e o que ela devolve.</p>
+                <p class="fmstr-cmp-inputs__subhead">O que você pode enviar e as perguntas que recebe.</p>
               </header>
 
               <div class="fmstr-cmp-inputs__card">
@@ -155,23 +155,23 @@
                   </h2>
                   <div class="fmstr-cmp-tc-quality-control__body">
                     <p>
-                      Quando a IA escreve uma prova, ela escolhe o tipo certo para cada pergunta, escreve alternativas
-                      incorretas plausíveis em vez de opções óbvias demais e monta o gabarito ao mesmo tempo. Na
-                      múltipla escolha, são quatro alternativas, duas delas realmente concorrentes, e não uma correta e
-                      três absurdas. A resposta curta ganha um padrão de aceitação claro. O verdadeiro ou falso evita
-                      armadilhas de dupla negação. São as pequenas decisões que quem elabora uma prova normalmente toma
-                      à mão para cada pergunta.
+                      Quando o Formester escreve uma prova, ele escolhe o tipo certo para cada pergunta, escreve
+                      alternativas incorretas plausíveis em vez de opções óbvias demais e monta o gabarito ao mesmo
+                      tempo. Na múltipla escolha, são quatro alternativas, duas delas realmente concorrentes, e não uma
+                      correta e três absurdas. A resposta curta ganha um padrão de aceitação claro. O verdadeiro ou
+                      falso evita armadilhas de dupla negação. São as pequenas decisões que quem elabora uma prova
+                      normalmente toma à mão para cada pergunta.
                     </p>
                     <p>
                       Todo rascunho abre no editor do Formester, nunca como um resultado travado. Reescreva o enunciado,
                       troque uma alternativa incorreta, mude a dificuldade, gere de novo uma única pergunta ou altere o
-                      gabarito. A IA resolve os 80% óbvios, e o editor é onde os últimos 20% recebem o julgamento
+                      gabarito. O rascunho cobre os 80% óbvios, e o editor é onde os últimos 20% recebem o julgamento
                       humano.
                     </p>
                   </div>
                 </div>
                 <aside class="fmstr-cmp-tc-quality-control__card">
-                  <span class="fmstr-cmp-tc-quality-control__pill">O que a IA resolve automaticamente</span>
+                  <span class="fmstr-cmp-tc-quality-control__pill">O que é resolvido automaticamente</span>
                   <h3 class="fmstr-cmp-tc-quality-control__card-title">Cinco decisões que você não precisa tomar</h3>
                   <ul class="fmstr-cmp-tc-quality-control__list">
                     <li v-for="check in qualityChecks" :key="check.name" class="fmstr-cmp-tc-quality-control__item">
@@ -191,7 +191,7 @@
     </section>
 
     <FeatureShowcase
-      description="Crie e lance uma prova completa rapidamente com IA. Siga estes passos simples para gerar as perguntas, personalizar a prova e começar a receber respostas sem trabalho manual."
+      description="Crie e lance uma prova completa rapidamente. Siga estes passos simples para gerar as perguntas, personalizar a prova e começar a receber respostas sem trabalho manual."
       steps
       :title="stepsTitle"
       :itemList="steps"
@@ -206,7 +206,7 @@
               <header class="fmstr-cmp-tc-why-pick__header">
                 <span class="fmstr-cmp-tc-why-pick__eyebrow">Por que escolher o Formester</span>
                 <h2 id="fmstr-cmp-tc-why-pick-heading" class="fmstr-cmp-tc-why-pick__heading">
-                  Por que professores e instrutores escolhem o Formester como gerador de provas com IA
+                  Por que professores e instrutores escolhem o Formester
                 </h2>
                 <p class="fmstr-cmp-tc-why-pick__sub">O que você tem ao criar uma prova ou um exame com o Formester.</p>
               </header>
@@ -216,7 +216,7 @@
                   <span class="fmstr-cmp-tc-why-pick__icon" aria-hidden="true">
                     <IconShieldCheck :size="22" />
                   </span>
-                  <h3 class="fmstr-cmp-tc-why-pick__title">Gerador de provas com IA no plano gratuito</h3>
+                  <h3 class="fmstr-cmp-tc-why-pick__title">Comece grátis</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
                     Gere uma prova completa a partir de um prompt, do PDF de um programa de curso ou de uma lista de
                     perguntas antes de decidir se vai pagar. Você também pode
@@ -242,8 +242,9 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Vários tipos de pergunta em uma prova</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    Múltipla escolha, verdadeiro ou falso, lista suspensa e resposta curta cabem na mesma prova. A IA
-                    escolhe o tipo certo para cada pergunta, em vez de fazer 20 perguntas de múltipla escolha seguidas.
+                    Múltipla escolha, verdadeiro ou falso, lista suspensa e resposta curta cabem na mesma prova. O
+                    Formester escolhe o tipo certo para cada pergunta, em vez de fazer 20 perguntas de múltipla escolha
+                    seguidas.
                   </p>
                 </article>
                 <article class="fmstr-cmp-tc-why-pick__card">
@@ -252,7 +253,7 @@
                   </span>
                   <h3 class="fmstr-cmp-tc-why-pick__title">Todo rascunho é editável</h3>
                   <p class="fmstr-cmp-tc-why-pick__body">
-                    O que a IA entrega é o primeiro rascunho, nunca a palavra final. Reescreva um enunciado, gere de
+                    O que você recebe é um primeiro rascunho, nunca a palavra final. Reescreva um enunciado, gere de
                     novo uma única pergunta, mude a dificuldade, troque uma alternativa incorreta ou use um modelo. Nada
                     fica travado.
                   </p>
@@ -352,7 +353,7 @@
             <div class="fmstr-cmp-who-uses-formester__inner">
               <header class="fmstr-cmp-who-uses-formester__header">
                 <h2 id="fmstr-cmp-who-uses-formester-heading" class="fmstr-cmp-who-uses-formester__heading">
-                  Quem usa o gerador de provas com IA do Formester
+                  Quem usa o Formester
                 </h2>
                 <p class="fmstr-cmp-who-uses-formester__subhead">
                   Toda prova tem uma função. Veja como o Formester se encaixa nas que vemos com mais frequência. Os
@@ -629,7 +630,7 @@ const demoCards = [
     kind: 'Sala de aula',
     title: 'Prova de biologia: a célula',
     seconds: 42,
-    source: 'Prompt simples de IA',
+    source: 'Prompt simples',
     output: '20 perguntas de múltipla escolha e 5 de resposta curta',
     count: 25,
     intro:
@@ -664,7 +665,7 @@ const demoCards = [
     kind: 'Empresas',
     title: 'Teste de compliance sobre assédio no trabalho',
     seconds: 28,
-    source: 'Prompt simples de IA',
+    source: 'Prompt simples',
     output: '20 perguntas de múltipla escolha e 5 de resposta curta',
     count: 25,
     intro:
@@ -759,7 +760,7 @@ const inputRows = [
     icon: IconListBullets,
     name: 'Tipos de pergunta que você recebe',
     meta: 'Formatos de saída',
-    desc: 'A IA escreve perguntas de múltipla escolha, verdadeiro ou falso, lista suspensa e escolha de imagens, todas corrigidas automaticamente. Você pode incluir perguntas de preencher lacunas, de resposta curta e abertas na mesma prova. Defina os pontos e confira o gabarito antes de publicar.',
+    desc: 'O Formester escreve perguntas de múltipla escolha, verdadeiro ou falso, lista suspensa e escolha de imagens, todas corrigidas automaticamente. Você pode incluir perguntas de preencher lacunas, de resposta curta e abertas na mesma prova. Defina os pontos e confira o gabarito antes de publicar.',
     pills: [
       'Múltipla escolha',
       'Verdadeiro ou falso',
@@ -809,7 +810,7 @@ const stepsTitle = [{ text: 'Como criar uma prova em segundos', highlight: false
 const steps = [
   {
     id: 1,
-    title: 'Gere a prova com IA',
+    title: 'Gere sua prova',
     description_markdown:
       'Entre na sua conta, clique em **Novo formulário** e escolha **Quiz com IA**. Digite seu prompt, como “Gere uma prova sobre mudanças climáticas”, e clique em **Gerar**.',
     cardImage: strapiImage(
@@ -1044,8 +1045,8 @@ const faqCategories = [
       },
       {
         header: 'Existe um criador de provas online grátis para professores?',
-        body: 'Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, dividir em seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a correção com IA sugere notas para as respostas escritas. ',
-        body_markdown: `Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, dividir em seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a [correção com IA](${lp('/ai-grading-software/')}) sugere notas para as respostas escritas. `,
+        body: 'Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, dividir em seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a correção com IA sugere notas para as respostas escritas.',
+        body_markdown: `Sim. O Formester é grátis para começar. Os professores podem gerar uma prova a partir de anotações ou de um PDF, dividir em seções e compartilhar por link. As questões objetivas são corrigidas automaticamente, e a [correção com IA](${lp('/ai-grading-software/')}) sugere notas para as respostas escritas.`,
       },
       {
         header: 'Qual é a diferença entre um criador de provas e um criador de quiz?',
@@ -1054,7 +1055,7 @@ const faqCategories = [
       },
       {
         header: 'Como funciona um gerador de provas com IA?',
-        body: 'Você digita um tema, como “prova básica de álgebra” ou “quiz de treinamento em segurança do trabalho”. A IA analisa o que você escreveu e gera perguntas relevantes com alternativas. Depois, você pode editar as perguntas, ajustar a dificuldade, definir as notas e publicar a prova.',
+        body: 'Você digita um tema, como “prova básica de álgebra” ou “quiz de treinamento em segurança do trabalho”. O Formester lê o que você escreveu e gera perguntas relevantes com alternativas. Depois, você pode editar as perguntas, ajustar a dificuldade, definir as notas e publicar a prova.',
       },
       {
         header: 'Quem pode usar uma IA para criar provas?',
@@ -1075,21 +1076,21 @@ const faqCategories = [
       },
       {
         header: 'Quantas perguntas posso gerar a partir de um único arquivo?',
-        body: 'Não há limite de perguntas por prova. Diga no prompt quantas você quer e adicione mais no editor. ',
+        body: 'Não há limite de perguntas por prova. Diga no prompt quantas você quer e adicione mais no editor.',
       },
       {
-        header: 'Posso editar as perguntas que a IA gera?',
+        header: 'Posso editar as perguntas geradas?',
         body: 'Sim. Reescreva qualquer enunciado, troque uma alternativa incorreta, mude uma resposta correta, ajuste os pontos ou gere de novo uma única pergunta sem mexer no resto. Nada é publicado até você clicar em Publicar.',
         body_markdown: `Sim. Reescreva qualquer enunciado, troque uma alternativa incorreta, mude uma resposta correta, ajuste os pontos ou gere de novo uma única pergunta sem mexer no resto. Nada é publicado até você clicar em **Publicar**.`,
       },
       {
         header: 'Quais tipos de pergunta são aceitos?',
-        body: 'A IA escreve perguntas de múltipla escolha, verdadeiro ou falso, lista suspensa e escolha de imagens, todas corrigidas automaticamente. Você também pode incluir perguntas de preencher lacunas, de resposta curta e abertas.',
+        body: 'O Formester escreve perguntas de múltipla escolha, verdadeiro ou falso, lista suspensa e escolha de imagens, todas corrigidas automaticamente. Você também pode incluir perguntas de preencher lacunas, de resposta curta e abertas.',
       },
       {
         header: 'Ele gera gabarito e regras de correção?',
-        body: 'Sim. A IA marca a resposta certa e define os pontos de cada pergunta que consegue corrigir, e você pode mudar os dois antes de publicar. A nota é calculada assim que o aluno envia a prova. Para respostas curtas, você pode usar a revisão assistida por IA.',
-        body_markdown: `Sim. A IA marca a resposta certa e define os pontos de cada pergunta que consegue corrigir, e você pode mudar os dois antes de publicar. A nota é calculada assim que o aluno envia a prova. Para respostas curtas, você pode usar a [revisão assistida por IA](${lp('/features/quiz-maker-features/')}).`,
+        body: 'Sim. O Formester marca a resposta certa e define os pontos de cada pergunta que consegue corrigir, e você pode mudar os dois antes de publicar. A nota é calculada assim que o aluno envia a prova. Para respostas curtas, você pode usar a revisão assistida por IA.',
+        body_markdown: `Sim. O Formester marca a resposta certa e define os pontos de cada pergunta que consegue corrigir, e você pode mudar os dois antes de publicar. A nota é calculada assim que o aluno envia a prova. Para respostas curtas, você pode usar a [revisão assistida por IA](${lp('/features/quiz-maker-features/')}).`,
       },
       {
         header: 'As perguntas que a IA gera são precisas?',
@@ -1102,7 +1103,7 @@ const faqCategories = [
     faqList: [
       {
         header: 'Como criar perguntas de múltipla escolha com IA?',
-        body: 'Escreva na caixa acima o tema e quantas perguntas você quer, por exemplo dez perguntas de múltipla escolha sobre a Revolução Francesa. A IA gera as perguntas com as alternativas e o gabarito. Depois, você revisa tudo no editor, troca as alternativas incorretas, ajusta os pontos e compartilha a prova por link ou QR code.',
+        body: 'Escreva na caixa acima o tema e quantas perguntas você quer, por exemplo dez perguntas de múltipla escolha sobre a Revolução Francesa. O Formester gera as perguntas com as alternativas e o gabarito. Depois, você revisa tudo no editor, troca as alternativas incorretas, ajusta os pontos e compartilha a prova por link ou QR code.',
       },
       {
         header: 'Posso definir um limite de tempo para a prova?',
@@ -1110,8 +1111,8 @@ const faqCategories = [
         body_markdown: `Sim. Ative **Envios com tempo limite** em **Comportamento do formulário**, defina o tempo em horas, minutos ou segundos e escolha a página em que o relógio começa. Nas provas, você pode combinar o cronômetro com a pontuação negativa. Este guia mostra as duas coisas: [como criar uma prova com tempo e pontuação negativa (em inglês)](${lp('/blog/how-to-create-online-section-based-tests-and-quizzes-with-negative-scores-and-timer/')}).`,
       },
       {
-        header: 'A IA também gera as respostas corretas?',
-        body: 'Sim. O gerador de provas com IA do Formester não só cria as perguntas como também sugere as respostas corretas.',
+        header: 'As respostas corretas também são geradas?',
+        body: 'Sim. O Formester escreve as perguntas e sugere a resposta correta de cada uma. Confira antes de publicar.',
       },
       {
         header: 'Quem faz a prova pode pausar e continuar depois?',
@@ -1119,7 +1120,7 @@ const faqCategories = [
       },
       {
         header: 'Posso visualizar a prova antes de compartilhar?',
-        body: 'Sim. Antes de publicar, você pode visualizar a prova gerada por IA para ver exatamente como ela aparece para quem vai fazê-la.',
+        body: 'Sim. Antes de publicar, você pode visualizar a prova para ver exatamente como ela aparece para quem vai fazê-la.',
       },
       {
         header: 'De quem são as provas que eu crio?',
