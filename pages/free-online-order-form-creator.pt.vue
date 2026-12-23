@@ -1291,7 +1291,7 @@
                   >stripe</span
                 >
                 <div>
-                  <h3 class="fmstr-cmp-foof-rel__title">Integração com o Stripe (em inglês)</h3>
+                  <h3 class="fmstr-cmp-foof-rel__title">Integração com o Stripe</h3>
                   <p class="fmstr-cmp-foof-rel__copy">Como é o fluxo de conexão com o Stripe.</p>
                 </div></a
               >

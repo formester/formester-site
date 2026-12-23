@@ -378,7 +378,7 @@ const featureCards = [
     title: 'Guardar y continuar',
     body: 'Quienes responden guardan un formulario largo y lo terminan más tarde.',
     link: lp('/features/save-and-continue/'),
-    linkText: 'Guardar y continuar (en inglés)',
+    linkText: 'Guardar y continuar',
   },
   {
     tag: 'Plan Business',

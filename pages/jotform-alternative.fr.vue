@@ -231,7 +231,7 @@ const comparison = {
             'Free : Slack, ',
             { text: 'Notion (en anglais)', href: lp('/integrations/notion/') },
             ', Zapier, Mailchimp et 1 feuille Google Sheets. Business ajoute HubSpot et Salesforce. ',
-            { text: 'Voir toutes les intégrations (en anglais)', href: lp('/integrations/') },
+            { text: 'Voir toutes les intégrations', href: lp('/integrations/') },
           ],
           theirs: 'Plus de 200 intégrations',
         },

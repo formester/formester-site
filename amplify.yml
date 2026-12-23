@@ -9,7 +9,7 @@ frontend:
         - npm ci
     build:
       commands:
-        - export NODE_OPTIONS=--max-old-space-size=4096
+        - export NODE_OPTIONS=--max-old-space-size=6144
         - npm run build
   artifacts:
     baseDirectory: .output/public

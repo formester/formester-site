@@ -80,6 +80,9 @@ export default {
       eSignature: 'E-Signatures',
       qrCodes: 'QR Code Generator',
       formLimiter: 'Form Limiter',
+      integrations: 'Integrations',
+      saveAndContinue: 'Save and Continue',
+      approvals: 'Approval Workflows',
       inspection: 'Inspection Form Builder',
       grading: 'AI Grading',
       tallyAlternative: 'Tally Alternative',
@@ -146,6 +149,16 @@ export default {
     heading: 'Plays well with your stack.',
     description: 'Native connections to 50+ tools, plus webhooks and a typed API for the rest.',
     browseAll: 'Browse all integrations',
+  },
+
+  integrationsDirectory: {
+    heading: 'All integrations',
+    searchPlaceholder: 'Search integrations…',
+    searchLabel: 'Search integrations',
+    showing: (n) => `Showing ${n} integration${n === 1 ? '' : 's'}`,
+    emptyTitle: 'No integrations match your search',
+    emptyBody: 'Try a different name, or connect it through Zapier and webhooks — they cover 8,000+ apps.',
+    request: 'Request an integration',
   },
 
   cardCarousel: {

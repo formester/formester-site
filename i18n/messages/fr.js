@@ -72,6 +72,9 @@ export default {
       eSignature: 'Signature électronique',
       qrCodes: 'Générateur de QR code',
       formLimiter: 'Limiter les réponses',
+      integrations: 'Intégrations',
+      saveAndContinue: 'Enregistrer et continuer',
+      approvals: 'Workflow de validation',
       inspection: 'Application d’inspection',
       grading: 'Correction par IA',
       tallyAlternative: 'Alternative Tally',
@@ -136,6 +139,16 @@ export default {
     heading: 'S’intègre à vos outils.',
     description: 'Des connexions natives avec plus de 50 outils, plus des webhooks et une API typée pour le reste.',
     browseAll: 'Voir toutes les intégrations',
+  },
+
+  integrationsDirectory: {
+    heading: 'Toutes les intégrations',
+    searchPlaceholder: 'Rechercher une intégration…',
+    searchLabel: 'Rechercher une intégration',
+    showing: (n) => `${n} ${n < 2 ? 'intégration affichée' : 'intégrations affichées'}`,
+    emptyTitle: 'Aucune intégration ne correspond à votre recherche',
+    emptyBody: 'Essayez un autre nom, ou passez par Zapier et les webhooks : ils couvrent plus de 8 000 applis.',
+    request: 'Demander une intégration',
   },
 
   cardCarousel: {

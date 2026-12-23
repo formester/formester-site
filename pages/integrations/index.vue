@@ -535,6 +535,7 @@ const c3_buttons = [
   },
 ]
 
+useLocalizedHead()
 useHead({
   title: 'Form Integrations — Connect Your Forms to 8,000+ Apps | Formester',
   link: [

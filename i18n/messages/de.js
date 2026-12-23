@@ -75,6 +75,9 @@ export default {
       eSignature: 'Elektronische Unterschrift',
       qrCodes: 'QR-Code-Generator',
       formLimiter: 'Antworten begrenzen',
+      integrations: 'Integrationen',
+      saveAndContinue: 'Zwischenspeichern',
+      approvals: 'Freigabe-Workflow',
       inspection: 'Prüfprotokoll-App',
       grading: 'KI-Korrektur',
       tallyAlternative: 'Tally Alternative',
@@ -138,6 +141,17 @@ export default {
     heading: 'Passt zu Ihrem Tool-Stack.',
     description: 'Native Anbindungen an über 50 Tools, dazu Webhooks und eine typisierte API für alles andere.',
     browseAll: 'Alle Integrationen ansehen',
+  },
+
+  integrationsDirectory: {
+    heading: 'Alle Integrationen',
+    searchPlaceholder: 'Integrationen suchen…',
+    searchLabel: 'Integrationen suchen',
+    showing: (n) => `${n} ${n === 1 ? 'Integration' : 'Integrationen'} angezeigt`,
+    emptyTitle: 'Keine passende Integration gefunden',
+    emptyBody:
+      'Versuchen Sie einen anderen Namen oder verbinden Sie das Tool über Zapier und Webhooks. Damit erreichen Sie über 8.000 Apps.',
+    request: 'Integration anfragen',
   },
 
   cardCarousel: {

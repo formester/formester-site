@@ -1310,7 +1310,7 @@
                   >stripe</span
                 >
                 <div>
-                  <h3 class="fmstr-cmp-foof-rel__title">Intégration Stripe (en anglais)</h3>
+                  <h3 class="fmstr-cmp-foof-rel__title">Intégration Stripe</h3>
                   <p class="fmstr-cmp-foof-rel__copy">À quoi ressemble la connexion à Stripe.</p>
                 </div></a
               >

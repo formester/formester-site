@@ -374,7 +374,7 @@ const featureCards = [
     title: 'Enregistrer et reprendre',
     body: 'Les répondants enregistrent un long formulaire et le terminent plus tard.',
     link: lp('/features/save-and-continue/'),
-    linkText: 'Enregistrer et reprendre (en anglais)',
+    linkText: 'Enregistrer et continuer',
   },
   {
     tag: 'Offre Business',

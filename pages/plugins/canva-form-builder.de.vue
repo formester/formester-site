@@ -116,7 +116,7 @@
                   <p>
                     Passen Sie Layouts, Farben und Schriften so an, dass sie nahtlos zu Ihrer Canva-Website passen.
                     Ergänzen Sie smarte Funktionen wie bedingte Logik, mehrstufige Formulare und
-                    <a :href="lp('/features/file-upload-forms/')">Datei-Uploads (Englisch)</a>.
+                    <a :href="lp('/features/file-upload-forms/')">Datei-Uploads</a>.
                   </p>
                 </div>
                 <div class="fpl-fs-media">
@@ -188,7 +188,7 @@
                   <p>
                     Machen Sie Ihre Canva-Formulare zu Bestellformularen, Spendenseiten oder Anmeldeformularen, indem
                     Sie
-                    <a :href="lp('/features/online-payments/')">sichere Zahlungen über PayPal und Stripe (Englisch)</a>
+                    <a :href="lp('/features/online-payments/')">sichere Zahlungen über PayPal und Stripe</a>
                     annehmen. Ohne zusätzliche Einrichtung: Aktivieren Sie einfach Zahlungen und legen Sie los!
                   </p>
                 </div>
@@ -201,8 +201,8 @@
                   <h4>E-Mail-Autoresponder</h4>
                   <p>
                     Senden Sie Nutzern nach dem Absenden eines Formulars automatisch Bestätigungs-E-Mails mit dem
-                    <a :href="lp('/features/autoresponder-email/')">E-Mail-Autoresponder (Englisch)</a>. Sie können
-                    diese E-Mails mit persönlichen Nachrichten, Anhängen oder Hinweisen zum weiteren Vorgehen anpassen.
+                    <a :href="lp('/features/autoresponder-email/')">E-Mail-Autoresponder</a>. Sie können diese E-Mails
+                    mit persönlichen Nachrichten, Anhängen oder Hinweisen zum weiteren Vorgehen anpassen.
                   </p>
                 </div>
                 <div class="fpl-card">

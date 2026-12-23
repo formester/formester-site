@@ -515,6 +515,7 @@ const c7_buttons = [
   },
 ]
 
+useLocalizedHead()
 useHead({
   title: 'Slack Integration for Online Forms | Formester',
   link: [

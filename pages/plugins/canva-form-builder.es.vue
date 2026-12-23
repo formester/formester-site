@@ -116,7 +116,7 @@
                   <p>
                     Ajusta diseños, colores y fuentes para que se integren con tu sitio web de Canva. Agrega funciones
                     inteligentes como lógica condicional, formularios de varios pasos y
-                    <a :href="lp('/features/file-upload-forms/')">carga de archivos (en inglés)</a>.
+                    <a :href="lp('/features/file-upload-forms/')">carga de archivos</a>.
                   </p>
                 </div>
                 <div class="fpl-fs-media">
@@ -188,8 +188,8 @@
                   <p>
                     Convierte tus formularios de Canva en formularios de pedido, páginas de donación o formularios de
                     inscripción aceptando
-                    <a :href="lp('/features/online-payments/')">pagos seguros con PayPal y Stripe (en inglés)</a>. No
-                    necesitas ninguna configuración extra: activa los pagos y empieza a cobrar.
+                    <a :href="lp('/features/online-payments/')">pagos seguros con PayPal y Stripe</a>. No necesitas
+                    ninguna configuración extra: activa los pagos y empieza a cobrar.
                   </p>
                 </div>
                 <div class="fpl-card">
@@ -201,8 +201,8 @@
                   <h4>Respuestas automáticas por correo</h4>
                   <p>
                     Envía correos de confirmación automáticos a los usuarios después de que envíen un formulario con la
-                    <a :href="lp('/features/autoresponder-email/')">respuesta automática por correo (en inglés)</a>.
-                    Puedes personalizar estos correos con mensajes, archivos adjuntos o instrucciones de seguimiento.
+                    <a :href="lp('/features/autoresponder-email/')">respuesta automática por correo</a>. Puedes
+                    personalizar estos correos con mensajes, archivos adjuntos o instrucciones de seguimiento.
                   </p>
                 </div>
                 <div class="fpl-card">

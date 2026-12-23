@@ -241,6 +241,62 @@ export const TRANSLATIONS = [
     pt: '/pt/alternativa-ao-formstack/',
     fr: '/fr/alternative-formstack/',
   },
+  {
+    en: '/integrations/',
+    es: '/es/integraciones/',
+    de: '/de/integrationen/',
+    pt: '/pt/integracoes/',
+    fr: '/fr/integrations/',
+  },
+  {
+    en: '/integrations/google-sheets/',
+    es: '/es/formulario-google-sheets/',
+    de: '/de/google-sheets-formular/',
+    pt: '/pt/formulario-google-sheets/',
+    fr: '/fr/formulaire-google-sheets/',
+  },
+  {
+    en: '/integrations/hubspot/',
+    es: '/es/formularios-hubspot/',
+    de: '/de/hubspot-formulare/',
+    pt: '/pt/integracao-hubspot/',
+    fr: '/fr/formulaire-hubspot/',
+  },
+  {
+    en: '/integrations/mailchimp/',
+    es: '/es/formulario-mailchimp/',
+    de: '/de/mailchimp-formular/',
+    pt: '/pt/integracao-mailchimp/',
+    fr: '/fr/formulaire-mailchimp/',
+  },
+  {
+    en: '/integrations/slack/',
+    es: '/es/integracion-slack/',
+    de: '/de/slack-integration/',
+    pt: '/pt/integracao-slack/',
+    fr: '/fr/integration-slack/',
+  },
+  {
+    en: '/integrations/stripe/',
+    es: '/es/formulario-de-pago-stripe/',
+    de: '/de/stripe-zahlungsformular/',
+    pt: '/pt/formulario-de-pagamento-stripe/',
+    fr: '/fr/formulaire-de-paiement-stripe/',
+  },
+  {
+    en: '/features/save-and-continue/',
+    es: '/es/formulario-guardar-y-continuar/',
+    de: '/de/formular-zwischenspeichern/',
+    pt: '/pt/formulario-salvar-e-continuar/',
+    fr: '/fr/formulaire-enregistrer-et-continuer/',
+  },
+  {
+    en: '/features/approvals/',
+    es: '/es/flujo-de-aprobacion/',
+    de: '/de/freigabe-workflow/',
+    pt: '/pt/fluxo-de-aprovacao/',
+    fr: '/fr/workflow-de-validation/',
+  },
 ]
 
 /**

@@ -558,6 +558,7 @@ const ctaButtons = [
   { id: 2104, link: '/pricing/', text: 'See pricing', type: 'White', showArrow: false },
 ]
 
+useLocalizedHead()
 useHead({
   title: pageTitle,
   link: [{ hid: 'canonical', rel: 'canonical', href: pageUrl }],
@@ -623,90 +624,4 @@ useJsonld([
 ])
 </script>
 
-<style scoped>
-.mc-section {
-  padding: var(--space-16) var(--space-6);
-}
-.mc-section--alt {
-  background: #f9fafb;
-}
-.mc-inner {
-  max-width: 1000px;
-  margin: 0 auto;
-}
-.mc-inner--narrow {
-  max-width: 720px;
-}
-.mc-scroll {
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  border-radius: var(--r-xl);
-}
-@media (max-width: 768px) {
-  .mc-scroll::after {
-    content: 'Swipe sideways to see all columns \2192';
-    display: block;
-    position: sticky;
-    left: 0;
-    width: 342px;
-    max-width: 100vw;
-    padding: 10px 0 2px;
-    text-align: center;
-    font-size: 12px;
-    color: #697586;
-  }
-}
-.mc-table {
-  width: 100%;
-  min-width: 720px;
-  border-collapse: separate;
-  border-spacing: 0;
-  background: #fff;
-  border: 1px solid var(--gray-200);
-  border-radius: var(--r-xl);
-  overflow: hidden;
-}
-.mc-table th,
-.mc-table td {
-  padding: var(--space-4);
-  border-bottom: 1px solid var(--gray-200);
-  font-size: var(--fs-sm);
-  text-align: left;
-  vertical-align: top;
-  color: var(--fg-1);
-}
-.mc-table thead th {
-  font-weight: var(--fw-semibold);
-  color: var(--fg-2);
-}
-.mc-table tbody th {
-  font-weight: var(--fw-medium);
-}
-.mc-table tbody tr:last-child th,
-.mc-table tbody tr:last-child td {
-  border-bottom: none;
-}
-.mc-us {
-  background: var(--violet-50);
-}
-.mc-table thead th.mc-us {
-  color: var(--violet-600);
-}
-.mc-note {
-  margin-top: var(--space-5);
-  font-size: var(--fs-sm);
-  line-height: 1.6;
-  color: var(--fg-2);
-}
-.mc-text {
-  font-size: 1.0625rem;
-  line-height: 1.7;
-  color: var(--fg-1);
-  margin-bottom: var(--space-4);
-}
-.mc-actions {
-  margin-top: var(--space-6);
-  display: flex;
-  justify-content: center;
-}
-</style>
+<style scoped src="../../assets/css/pages/mailchimp.css"></style>
