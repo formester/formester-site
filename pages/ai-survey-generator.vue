@@ -5,7 +5,7 @@
       type="Form"
       :hideIcons="false"
       buttonText="Generate My Survey"
-      placeholder="Quarterly engagement pulse for a 40-person sales team. 8 questions, mix of Likert and open-ende"
+      placeholder="Quarterly engagement pulse for a 40-person sales team. 8 questions, mix of Likert and open-ended."
       badgeText="TRY IT NOW. NO SIGN-UP REQUIRED."
       :title="c0_title"
       :suggestions="c0_suggestions"
@@ -25,11 +25,11 @@
               <header class="fmstr-cmp-survey-previews__header">
                 <span class="fmstr-cmp-survey-previews__eyebrow">See it work</span>
                 <h2 id="fmstr-cmp-survey-previews-title" class="fmstr-cmp-survey-previews__title">
-                  Three real surveys it drafted in under a minute.
+                  Example surveys to start from.
                 </h2>
                 <p class="fmstr-cmp-survey-previews__intro">
-                  Same generator, three different starting points: a prompt, a PDF, and a template. Scroll inside each
-                  card to see the questions that came out.
+                  An AI survey generator writes survey questions from a short description. Here's what a survey can look
+                  like when you start from a prompt, a PDF or a template.
                 </p>
               </header>
 
@@ -38,13 +38,13 @@
                   <article class="fmstr-cmp-survey-previews__card">
                     <div class="fmstr-cmp-survey-previews__head">
                       <span class="fmstr-cmp-survey-previews__cat">From a prompt</span>
-                      <h3 class="fmstr-cmp-survey-previews__name">Quarterly CSAT, post-purchase email</h3>
+                      <h3 class="fmstr-cmp-survey-previews__name">Quarterly customer satisfaction survey</h3>
                       <p class="fmstr-cmp-survey-previews__meta">
                         <b>Prompt:</b> "Quarterly customer satisfaction survey for a SaaS team. Mix of Likert and
                         open-ended. 8 questions."
                       </p>
                       <p class="fmstr-cmp-survey-previews__meta">
-                        <b>Output:</b> 8 questions, CSAT-ready scoring, conditional logic on Q6
+                        <b>Good for:</b> finding out why a customer gave a low score
                       </p>
                       <div class="fmstr-cmp-survey-previews__pills"><span>8 questions</span><span>~3 min</span></div>
                     </div>
@@ -76,9 +76,10 @@
                         </div>
                       </div>
                       <div class="fmstr-cmp-survey-previews__qa">
-                        <div class="fmstr-cmp-survey-previews__qn">Q6 · Conditional</div>
+                        <div class="fmstr-cmp-survey-previews__qn">Q6 · Follow-up</div>
                         <div class="fmstr-cmp-survey-previews__qt">
-                          What would have made today a 10/10? (shown when Q1 is 3 or below)
+                          What would have made today a 10/10? (in the editor, ask the AI to show this when Q1 is 3 or
+                          below)
                         </div>
                       </div>
                       <div class="fmstr-cmp-survey-previews__qa">
@@ -90,9 +91,9 @@
                         <div class="fmstr-cmp-survey-previews__qt">Anything else you want us to know?</div>
                       </div>
                     </div>
-                    <div class="fmstr-cmp-survey-previews__foot">All 8 questions visible. Scroll to see logic.</div>
+                    <div class="fmstr-cmp-survey-previews__foot">Scroll to see all 8 questions.</div>
                   </article>
-                  <a class="fmstr-cmp-survey-previews__cta" href="#generator">Open this draft in the editor →</a>
+                  <a class="fmstr-cmp-survey-previews__cta" href="#ai-form-builder">Write your own survey →</a>
                 </div>
 
                 <div class="fmstr-cmp-survey-previews__col">
@@ -102,7 +103,7 @@
                       <h3 class="fmstr-cmp-survey-previews__name">Quarterly engagement pulse, sales org</h3>
                       <p class="fmstr-cmp-survey-previews__meta"><b>Source:</b> Q2 OKR brief (PDF, 4 pages)</p>
                       <p class="fmstr-cmp-survey-previews__meta">
-                        <b>Output:</b> 12 questions, eNPS scoring, three theme clusters
+                        <b>Good for:</b> checking how a team feels each quarter
                       </p>
                       <div class="fmstr-cmp-survey-previews__pills"><span>12 questions</span><span>~5 min</span></div>
                     </div>
@@ -143,14 +144,12 @@
                       </div>
                       <div class="fmstr-cmp-survey-previews__qa">
                         <div class="fmstr-cmp-survey-previews__qn">Q7 · Multiple choice</div>
-                        <div class="fmstr-cmp-survey-previews__qt">
-                          How often do you collaborate with adjacent teams?
-                        </div>
+                        <div class="fmstr-cmp-survey-previews__qt">How often do you work with other teams?</div>
                       </div>
                       <div class="fmstr-cmp-survey-previews__qa">
                         <div class="fmstr-cmp-survey-previews__qn">Q8 · Likert</div>
                         <div class="fmstr-cmp-survey-previews__qt">
-                          I understand how my work ladders to company priorities.
+                          I understand how my work supports company priorities.
                         </div>
                       </div>
                       <div class="fmstr-cmp-survey-previews__qa">
@@ -172,9 +171,9 @@
                         <div class="fmstr-cmp-survey-previews__qt">Anything else we should know?</div>
                       </div>
                     </div>
-                    <div class="fmstr-cmp-survey-previews__foot">12 questions, three theme clusters auto-tagged.</div>
+                    <div class="fmstr-cmp-survey-previews__foot">Scroll to see all 12 questions.</div>
                   </article>
-                  <a class="fmstr-cmp-survey-previews__cta" href="#generator">Open this draft in the editor →</a>
+                  <a class="fmstr-cmp-survey-previews__cta" href="#ai-form-builder">Write your own survey →</a>
                 </div>
 
                 <div class="fmstr-cmp-survey-previews__col">
@@ -186,7 +185,7 @@
                         <b>Template:</b> Customer feedback (Formester library)
                       </p>
                       <p class="fmstr-cmp-survey-previews__meta">
-                        <b>Output:</b> 10 questions, conditional branching by usage frequency
+                        <b>Good for:</b> deciding what to fix before a full launch
                       </p>
                       <div class="fmstr-cmp-survey-previews__pills"><span>10 questions</span><span>~4 min</span></div>
                     </div>
@@ -214,9 +213,9 @@
                         <div class="fmstr-cmp-survey-previews__qt">How satisfied are you with the feature today?</div>
                       </div>
                       <div class="fmstr-cmp-survey-previews__qa">
-                        <div class="fmstr-cmp-survey-previews__qn">Q5 · Conditional</div>
+                        <div class="fmstr-cmp-survey-previews__qn">Q5 · Follow-up</div>
                         <div class="fmstr-cmp-survey-previews__qt">
-                          Which part felt rough? (shown when Q4 is 3 or below)
+                          Which part felt rough? (in the editor, ask the AI to show this when Q4 is 3 or below)
                         </div>
                       </div>
                       <div class="fmstr-cmp-survey-previews__qa">
@@ -244,9 +243,9 @@
                         <div class="fmstr-cmp-survey-previews__qt">Anything else we should fix?</div>
                       </div>
                     </div>
-                    <div class="fmstr-cmp-survey-previews__foot">10 questions, branched by usage frequency.</div>
+                    <div class="fmstr-cmp-survey-previews__foot">Scroll to see all 10 questions.</div>
                   </article>
-                  <a class="fmstr-cmp-survey-previews__cta" href="#generator">Open this draft in the editor →</a>
+                  <a class="fmstr-cmp-survey-previews__cta" href="#ai-form-builder">Write your own survey →</a>
                 </div>
               </div>
             </div>
@@ -263,11 +262,10 @@
               <header class="fmstr-cmp-attributes__header">
                 <span class="fmstr-cmp-attributes__eyebrow">What it accepts</span>
                 <h2 id="fmstr-cmp-attributes-title" class="fmstr-cmp-attributes__title">
-                  Everything the generator accepts, ships, and connects to.
+                  What you can put in, and what you get back.
                 </h2>
                 <p class="fmstr-cmp-attributes__intro">
-                  Three places where you can start, three formats it produces, six ways to send it, and a native
-                  integrations list you can read at a glance.
+                  Start with a prompt, a file or your own questions, and get a survey you can edit and share.
                 </p>
               </header>
 
@@ -294,13 +292,14 @@
                   </div>
                   <div class="fmstr-cmp-attributes__value">
                     <p>
-                      Plain-text prompt, paste-list of existing questions, or a PDF brief. The AI reads the file and
-                      drafts a survey from the source rather than pasting it back.
+                      Type a prompt, paste questions you already have, or upload a PDF or image. The AI reads the file
+                      and writes survey questions from it.
                     </p>
                     <div class="fmstr-cmp-attributes__chips">
                       <span class="fmstr-cmp-attributes__chip">Prompt</span>
                       <span class="fmstr-cmp-attributes__chip">Paste questions</span>
                       <span class="fmstr-cmp-attributes__chip">PDF upload</span>
+                      <span class="fmstr-cmp-attributes__chip">Image upload</span>
                     </div>
                   </div>
                 </div>
@@ -327,17 +326,17 @@
                   </div>
                   <div class="fmstr-cmp-attributes__value">
                     <p>
-                      Multiple choice, single choice, dropdown. True/false ships as a single-choice with True and False
-                      as the two options. Open-ended, scale, rating, NPS, and date fields are added in the editor in one
-                      click.
+                      Single choice, multiple choice, dropdown, rating scales, star ratings, ranking, grids, dates and
+                      open questions. If you want a certain type, ask for it in your prompt.
                     </p>
                     <div class="fmstr-cmp-attributes__chips">
                       <span class="fmstr-cmp-attributes__chip">Multiple choice</span>
                       <span class="fmstr-cmp-attributes__chip">Single choice</span>
                       <span class="fmstr-cmp-attributes__chip">Dropdown</span>
-                      <span class="fmstr-cmp-attributes__chip">True / false</span>
-                      <span class="fmstr-cmp-attributes__chip">Open-ended (editor)</span>
-                      <span class="fmstr-cmp-attributes__chip">NPS / CSAT scale</span>
+                      <span class="fmstr-cmp-attributes__chip">Ranking</span>
+                      <span class="fmstr-cmp-attributes__chip">Grid</span>
+                      <span class="fmstr-cmp-attributes__chip">Open questions</span>
+                      <span class="fmstr-cmp-attributes__chip">Rating scale</span>
                     </div>
                   </div>
                 </div>
@@ -359,7 +358,7 @@
                         <path d="M16 6l-4-4-4 4M12 2v14"></path></svg
                     ></span>
                     <span class="fmstr-cmp-attributes__label-text"
-                      ><strong>Sharing</strong><span>Where the survey ships</span></span
+                      ><strong>Sharing</strong><span>Where you can share it</span></span
                     >
                   </div>
                   <div class="fmstr-cmp-attributes__value">
@@ -402,9 +401,8 @@
                   </div>
                   <div class="fmstr-cmp-attributes__value">
                     <p>
-                      Native HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, plus webhooks (Submission
-                      Created / Updated / Deleted) and Zapier for the long tail. Fire workflows on submit, push
-                      responses straight into a CRM, or auto-route based on the answer.
+                      Connect HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly and n8n, plus 1,000+ more apps
+                      through Zapier. Send each response to your CRM, or use webhooks to pass it to your own systems.
                     </p>
                     <div class="fmstr-cmp-attributes__chips">
                       <span class="fmstr-cmp-attributes__chip">HubSpot</span>
@@ -435,25 +433,23 @@
                 <div class="fmstr-cmp-asg-quality-control__text">
                   <span class="fmstr-cmp-asg-quality-control__eyebrow">Question quality</span>
                   <h2 id="fmstr-cmp-asg-quality-control-heading" class="fmstr-cmp-asg-quality-control__heading">
-                    Catch the bias before launch.
+                    Check the questions before you send.
                   </h2>
                   <div class="fmstr-cmp-asg-quality-control__body">
                     <p>
-                      Leading, loaded, double-barrelled, absolute, and prescriptive phrasing get flagged before you
-                      send. The generator does not pretend to be perfect. The editor is where the last pass happens,
-                      with the bias warnings inline next to each suspect question.
+                      The way you word a question can change the answer you get. AI can write a biased question just
+                      like a person can, so read the draft once before you share it.
                     </p>
                     <p>
-                      Every draft lands in the editor before it ships. Rewrite the question, change the scale, drop the
-                      field, swap the order. The AI handles the obvious 80 percent; you spend time on the 20 percent
-                      that needs human judgment.
+                      Every draft opens in the editor first. You can reword a question, change its scale, remove it or
+                      move it. You can also tell the AI what to change.
                     </p>
                   </div>
                 </div>
 
                 <aside class="fmstr-cmp-asg-quality-control__card">
-                  <span class="fmstr-cmp-asg-quality-control__pill">What the editor flags</span>
-                  <h3 class="fmstr-cmp-asg-quality-control__card-title">Five bias patterns the AI catches.</h3>
+                  <span class="fmstr-cmp-asg-quality-control__pill">What to look for</span>
+                  <h3 class="fmstr-cmp-asg-quality-control__card-title">Wording that skews your answers</h3>
                   <ul class="fmstr-cmp-asg-quality-control__list">
                     <li class="fmstr-cmp-asg-quality-control__item">
                       <svg
@@ -488,7 +484,7 @@
                       </svg>
                       <span class="fmstr-cmp-asg-quality-control__item-text"
                         ><strong>Loaded questions</strong> that contain assumptions the respondent has not confirmed
-                        ('How often do you...').</span
+                        ('What do you love most about our app?').</span
                       >
                     </li>
                     <li class="fmstr-cmp-asg-quality-control__item">
@@ -523,8 +519,8 @@
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
                       <span class="fmstr-cmp-asg-quality-control__item-text"
-                        ><strong>Absolute phrasing</strong> with words like 'always,' 'never,' 'every' that force a
-                        binary read.</span
+                        ><strong>Absolute phrasing</strong> with words like 'always,' 'never,' 'every' that few people
+                        can fully agree with.</span
                       >
                     </li>
                     <li class="fmstr-cmp-asg-quality-control__item">
@@ -541,8 +537,8 @@
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
                       <span class="fmstr-cmp-asg-quality-control__item-text"
-                        ><strong>Prescriptive scales</strong> where the option labels themselves carry a value judgment
-                        ('excellent / poor').</span
+                        ><strong>Uneven scales</strong> with more good options than bad ones ('Good, great,
+                        excellent').</span
                       >
                     </li>
                   </ul>
@@ -565,8 +561,7 @@
                   AI survey generator vs traditional survey builder.
                 </h2>
                 <p class="fmstr-cmp-comparison-table__intro">
-                  Both ship surveys. Only one knows the difference between a Likert scale and a leading question. Eight
-                  rows of where each one earns its keep.
+                  Both give you a survey at the end. The difference is how much of it you write yourself.
                 </p>
               </header>
 
@@ -575,73 +570,68 @@
                   <table class="fmstr-cmp-comparison-table__table">
                     <thead>
                       <tr>
-                        <th scope="col">Job to be done</th>
+                        <th scope="col">Task</th>
                         <th scope="col" class="fmstr-cmp-comparison-table__th-us">Formester AI survey generator</th>
                         <th scope="col">Traditional survey builder</th>
                       </tr>
                     </thead>
                     <tbody>
                       <tr>
-                        <td class="fmstr-cmp-comparison-table__row-label">Time to first draft</td>
-                        <td class="fmstr-cmp-comparison-table__cell-us">~30 seconds from prompt or PDF</td>
-                        <td>60 to 90 minutes of manual writing</td>
+                        <td class="fmstr-cmp-comparison-table__row-label">Writing the questions</td>
+                        <td class="fmstr-cmp-comparison-table__cell-us">
+                          The AI writes them from your prompt, PDF or image
+                        </td>
+                        <td>You write each question yourself</td>
                       </tr>
                       <tr>
-                        <td class="fmstr-cmp-comparison-table__row-label">Bias-trap detection</td>
-                        <td class="fmstr-cmp-comparison-table__cell-us">
-                          Flags leading, double-barrel, absolute, and prescriptive phrasing before launch
-                        </td>
-                        <td>None</td>
+                        <td class="fmstr-cmp-comparison-table__row-label">Time to a first draft</td>
+                        <td class="fmstr-cmp-comparison-table__cell-us">Usually under a minute</td>
+                        <td>As long as it takes you to write it</td>
                       </tr>
                       <tr>
-                        <td class="fmstr-cmp-comparison-table__row-label">Question-type variety</td>
+                        <td class="fmstr-cmp-comparison-table__row-label">Question types</td>
                         <td class="fmstr-cmp-comparison-table__cell-us">
-                          Multi-choice, single, dropdown, scale, rating, NPS, true/false, open-ended
+                          Picked for you from your prompt, and you can change any of them
                         </td>
-                        <td>Same set, manually configured per question</td>
+                        <td>You pick and set up each one</td>
                       </tr>
                       <tr>
                         <td class="fmstr-cmp-comparison-table__row-label">Logic and branching</td>
                         <td class="fmstr-cmp-comparison-table__cell-us">
-                          Suggested conditional logic auto-applied (route detractors and promoters separately)
+                          Describe the rule in the editor and the AI sets it up
                         </td>
                         <td>Built by hand, rule by rule</td>
                       </tr>
                       <tr>
-                        <td class="fmstr-cmp-comparison-table__row-label">Brand consistency</td>
+                        <td class="fmstr-cmp-comparison-table__row-label">Matching your brand</td>
                         <td class="fmstr-cmp-comparison-table__cell-us">
-                          AI rewrites in your tone of voice once your brand kit is uploaded
+                          Add your website and Formester picks up your logo, colors and fonts
                         </td>
-                        <td>Manual edit per question</td>
+                        <td>You set the logo, colors and fonts yourself</td>
                       </tr>
                       <tr>
-                        <td class="fmstr-cmp-comparison-table__row-label">Multi-language</td>
-                        <td class="fmstr-cmp-comparison-table__cell-us">
-                          180+ languages via AI translation, kept in sync as you edit
-                        </td>
-                        <td>Translate manually or pay per language</td>
+                        <td class="fmstr-cmp-comparison-table__row-label">Translation</td>
+                        <td class="fmstr-cmp-comparison-table__cell-us">AI translation into 80+ languages</td>
+                        <td>Translate each question yourself</td>
                       </tr>
                       <tr>
-                        <td class="fmstr-cmp-comparison-table__row-label">Source-grounded drafting</td>
-                        <td class="fmstr-cmp-comparison-table__cell-us">
-                          Reads a PDF brief and drafts questions from your own source material
-                        </td>
-                        <td>Cannot draft from a brief</td>
+                        <td class="fmstr-cmp-comparison-table__row-label">Using your own document</td>
+                        <td class="fmstr-cmp-comparison-table__cell-us">Reads your PDF and writes questions from it</td>
+                        <td>You copy the details across yourself</td>
                       </tr>
                       <tr>
-                        <td class="fmstr-cmp-comparison-table__row-label">When traditional wins</td>
-                        <td class="fmstr-cmp-comparison-table__cell-us">None for everyday survey work</td>
-                        <td>
-                          Highly regulated questionnaires (clinical, legal disclosures) where literal phrasing is
-                          mandated
+                        <td class="fmstr-cmp-comparison-table__row-label">Best for</td>
+                        <td class="fmstr-cmp-comparison-table__cell-us">
+                          Everyday surveys where you want a quick start
                         </td>
+                        <td>Clinical or legal questionnaires where the exact wording is fixed</td>
                       </tr>
                     </tbody>
                   </table>
                 </div>
               </div>
 
-              <p class="fmstr-cmp-comparison-table__caption">The AI is the editor. You are still the strategist.</p>
+              <p class="fmstr-cmp-comparison-table__caption">You decide what to ask. The AI helps you write it.</p>
             </div>
           </section>
         </div>
@@ -649,7 +639,7 @@
     </section>
 
     <FeatureShowcase
-      description="Same flow whether you start from a prompt, a PDF brief, or one of the 100+ templates."
+      description="It works the same way from a prompt, a PDF or a template."
       steps
       :title="c7_title"
       :itemList="c7_itemList"
@@ -664,11 +654,10 @@
               <header class="fmstr-cmp-benefits__header">
                 <span class="fmstr-cmp-benefits__eyebrow">Why our generator</span>
                 <h2 id="fmstr-cmp-benefits-heading" class="fmstr-cmp-benefits__heading">
-                  Three things our survey generator does that a blank canvas cannot.
+                  Why start with an AI survey maker?
                 </h2>
                 <p class="fmstr-cmp-benefits__sub">
-                  Create surveys instantly with an AI survey maker that generates relevant questions from your prompt,
-                  reducing manual effort.
+                  It helps when you know what you want to learn but aren't sure how to ask it.
                 </p>
               </header>
 
@@ -693,11 +682,10 @@
                       <path d="M15 17l2 4-4-1"></path>
                     </svg>
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Skips the blank-canvas tax.</h3>
+                  <h3 class="fmstr-cmp-benefits__title">You don't start from a blank page</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    Most surveys eat 90 minutes of writing time, not because the questions are hard but because choosing
-                    a starting point is. Paste your idea, get a draft, edit. The first useful question lands in under 30
-                    seconds.
+                    Deciding what to ask first is often the slowest part. Describe your idea, get a draft, and change
+                    what doesn't fit.
                   </p>
                 </article>
 
@@ -718,11 +706,10 @@
                       <path d="M14 8h6v6"></path>
                     </svg>
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Borrows from the questions that actually work.</h3>
+                  <h3 class="fmstr-cmp-benefits__title">It knows common survey types</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    The generator is grounded in CSAT, NPS, eNPS, and pulse-survey patterns that earn 20 to 30% response
-                    rates in customer surveys and 76% on the average employee survey, per 2025 industry benchmarks. Use
-                    the patterns, rewrite the questions, ship the survey.
+                    Ask for a CSAT, NPS, eNPS or pulse survey by name. For example, ask for an NPS survey with one
+                    follow-up question about the score.
                   </p>
                 </article>
 
@@ -742,12 +729,10 @@
                       <path d="m9 12 2 2 4-4"></path>
                     </svg>
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Catch the bias before launch.</h3>
+                  <h3 class="fmstr-cmp-benefits__title">You have the final say</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    Leading, double-barrel, absolute, and prescriptive phrasing get flagged before you send. The
-                    generator does not pretend to be perfect. About one third of AI-drafted survey items pass
-                    psychometric checks without edits, per a 2025 Current Psychology study, which is why every draft
-                    lands in the editor before it ships.
+                    Nothing is shared until you publish it. Read the draft, fix any wording you don't like, and remove
+                    questions you don't need.
                   </p>
                 </article>
               </div>
@@ -766,12 +751,9 @@
             <div class="fmstr-cmp-persona-grid__container">
               <header class="fmstr-cmp-persona-grid__header">
                 <span class="fmstr-cmp-persona-grid__eyebrow">Who uses Formester</span>
-                <h2 id="fmstr-cmp-persona-grid-title" class="fmstr-cmp-persona-grid__title">
-                  Built for the team that has to send the survey on Monday.
-                </h2>
+                <h2 id="fmstr-cmp-persona-grid-title" class="fmstr-cmp-persona-grid__title">Surveys for every team.</h2>
                 <p class="fmstr-cmp-persona-grid__intro">
-                  Six teams pull this generator open every week. Each one starts somewhere different. Each one ships in
-                  the same flow.
+                  Here's what each team can ask, with a template to start from.
                 </p>
               </header>
 
@@ -793,8 +775,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-persona-grid__heading">HR teams</h3>
                   <p class="fmstr-cmp-persona-grid__body">
-                    Run quarterly engagement pulses, eNPS, exit interviews, and onboarding check-ins. Drop a job
-                    description or a values doc as the PDF and the AI keeps the language consistent across the cycle.
+                    Run quarterly engagement pulses, eNPS, exit interviews, and onboarding check-ins. Upload your
+                    company values as a PDF and ask for questions based on them.
                   </p>
                   <a
                     class="fmstr-cmp-persona-grid__link"
@@ -821,8 +803,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-persona-grid__heading">Marketers</h3>
                   <p class="fmstr-cmp-persona-grid__body">
-                    Validate positioning and messaging, run brand-awareness checks, gather post-campaign feedback. The
-                    AI rewrites questions to match your brand tone instead of sounding like a market-research vendor.
+                    Validate positioning and messaging, run brand-awareness checks, gather post-campaign feedback. Add
+                    your logo and colors so the survey looks like your brand.
                   </p>
                   <a
                     class="fmstr-cmp-persona-grid__link"
@@ -850,8 +832,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-persona-grid__heading">Product managers</h3>
                   <p class="fmstr-cmp-persona-grid__body">
-                    Test feature usefulness before you build, validate naming, find the question your roadmap already
-                    needs. Paste a PRD and the survey lands on the right respondents inside an hour.
+                    Test feature usefulness before you build, validate naming, and find out what to build next. Upload
+                    your product plan as a PDF to get questions about it.
                   </p>
                   <a
                     class="fmstr-cmp-persona-grid__link"
@@ -877,8 +859,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-persona-grid__heading">Customer success</h3>
                   <p class="fmstr-cmp-persona-grid__body">
-                    NPS, CSAT, churn-risk scoring, post-resolution surveys. Conditional logic routes detractors and
-                    promoters into the right follow-up automatically.
+                    Send NPS, CSAT and support follow-up surveys. Use conditional logic to ask unhappy customers what
+                    went wrong.
                   </p>
                   <a
                     class="fmstr-cmp-persona-grid__link"
@@ -904,9 +886,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-persona-grid__heading">Researchers</h3>
                   <p class="fmstr-cmp-persona-grid__body">
-                    Run market-research studies, screener surveys, and longitudinal cohort tracking. The AI helps you
-                    avoid the four most common bias traps (leading, double-barrel, absolute, and prescriptive) before
-                    you launch.
+                    Run market-research studies, screener surveys, and longitudinal cohort tracking. Start from a draft,
+                    then adjust the wording to fit your method.
                   </p>
                   <a
                     class="fmstr-cmp-persona-grid__link"
@@ -932,8 +913,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-persona-grid__heading">Educators and trainers</h3>
                   <p class="fmstr-cmp-persona-grid__body">
-                    Course feedback, instructor evaluation, post-training assessment, end-of-term reflection. Convert
-                    the same survey into a quiz with one click when you need to score answers.
+                    Course feedback, instructor evaluation, post-training assessment, end-of-term reflection. Add scores
+                    to the questions when you need a quiz instead.
                   </p>
                   <a
                     class="fmstr-cmp-persona-grid__link"
@@ -956,12 +937,9 @@
               <header class="fmstr-cmp-templates-grid__header">
                 <span class="fmstr-cmp-templates-grid__eyebrow">Templates</span>
                 <h2 id="fmstr-cmp-templates-grid-title" class="fmstr-cmp-templates-grid__title">
-                  100+ survey templates that already pass the bias check.
+                  Start from a free survey template.
                 </h2>
-                <p class="fmstr-cmp-templates-grid__intro">
-                  Every template is a real survey we have shipped or modeled on a published benchmark. Pick one, paste a
-                  prompt to localize it, send it.
-                </p>
+                <p class="fmstr-cmp-templates-grid__intro">Pick one, change the questions to fit, and share it.</p>
               </header>
 
               <div class="fmstr-cmp-templates-grid__grid">
@@ -1093,7 +1071,7 @@
               </div>
 
               <div class="fmstr-cmp-templates-grid__footer">
-                <a href="https://formester.com/templates/categories/survey-forms/">See all 100+ survey templates →</a>
+                <a href="https://formester.com/templates/categories/survey-forms/">See all survey templates →</a>
               </div>
             </div>
           </section>
@@ -1114,30 +1092,26 @@
                   </h2>
                   <div class="fmstr-cmp-privacy-data-trust__body">
                     <p>
-                      Customer Data submitted to Formester is not used to train AI models, run advertising, run
-                      analytics, or feed marketing. That is written into our Data Processing Addendum, Section 4.4, not
-                      buried in a help article. The AI engine that drafts your questions is Google Gemini, named in our
-                      DPA's sub-processor list so you can audit it in 30 seconds.
+                      We don't use your survey data for training, advertising, analytics or marketing. That's written in
+                      our Data Processing Agreement. AI requests go through OpenRouter, which is on the sub-processor
+                      list in the same agreement.
                     </p>
                     <p>
-                      Your account is encrypted at rest, your responses move over TLS, and payment data carries an
-                      additional AES-256 layer through Stripe. We are GDPR, UK GDPR, and CCPA compliant. We are not SOC
-                      2 or ISO 27001 certified yet, and we say so on the security page rather than implying otherwise.
-                      For HIPAA workloads, we sign a BAA on the
-                      <a href="https://formester.com/enterprise/">Enterprise plan</a>.
+                      Your data is encrypted at rest and sent over TLS, and Stripe handles payment details. We are GDPR,
+                      UK GDPR, and CCPA compliant. We are not SOC 2 or ISO 27001 certified yet, and our security page
+                      says so. For HIPAA workloads, we sign a BAA.
+                      <a href="https://formester.com/enterprise/">Talk to us about HIPAA</a>.
                     </p>
                   </div>
                 </div>
 
                 <aside class="fmstr-cmp-privacy-data-trust__card">
-                  <span class="fmstr-cmp-privacy-data-trust__pill">DPA §4.4</span>
+                  <span class="fmstr-cmp-privacy-data-trust__pill">From our DPA</span>
                   <blockquote class="fmstr-cmp-privacy-data-trust__quote">
-                    "Formester shall not use Customer Data for purposes of analytics, advertising, marketing, or
-                    training of artificial intelligence or machine learning models, except as strictly necessary to
-                    provide the Services."
+                    "Formester does not use Customer Data for analytics, advertising, marketing, or product training."
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-trust__divider" />
-                  <p class="fmstr-cmp-privacy-data-trust__cite">Formester Data Processing Addendum.</p>
+                  <p class="fmstr-cmp-privacy-data-trust__cite">Formester Data Processing Agreement.</p>
                   <div class="fmstr-cmp-privacy-data-trust__links">
                     <a href="https://formester.com/dpa/">Read the DPA →</a>
                     <a href="https://formester.com/security/">Security overview →</a>
@@ -1161,9 +1135,8 @@
                   Your survey responses, ready for the AI you already use.
                 </h2>
                 <p class="fmstr-cmp-api-mcp__intro">
-                  Every Formester survey ships with a REST API and an MCP server, so the answers do not stop at a CSV.
-                  Pipe NPS into your customer-success agent. Stream eNPS into your HR copilot. Nobody else on this list
-                  ships MCP.
+                  Connect your surveys to other AI tools through our MCP server, or to your own systems through the REST
+                  API.
                 </p>
               </header>
 
@@ -1180,8 +1153,7 @@
                   </div>
                   <p class="fmstr-cmp-api-mcp__body">
                     Connect Formester to any MCP-compatible model and let it read your responses directly. Ask Claude
-                    "what did detractors say last quarter?", or have a custom agent flag low-CSAT responses for the
-                    on-call account manager. The same integration powers HR copilots watching eNPS in real time.
+                    "what did detractors say last quarter?", or ask it to list the customers who gave a low score.
                   </p>
                   <a class="fmstr-cmp-api-mcp__cta" href="https://docs.formester.com/formester-mcp-server.html"
                     >Read the MCP docs →</a
@@ -1194,12 +1166,10 @@
                   <div class="fmstr-cmp-api-mcp__chips">
                     <span class="fmstr-cmp-api-mcp__chip">Self-service token</span>
                     <span class="fmstr-cmp-api-mcp__chip">Org-level scope</span>
-                    <span class="fmstr-cmp-api-mcp__chip">Business plan +</span>
                   </div>
                   <p class="fmstr-cmp-api-mcp__body">
                     Pull responses into your data warehouse, push pre-filled survey URLs back from your CRM, or build a
-                    custom analytics workflow. Self-service token at app.formester.com/api in two clicks. No support
-                    ticket, no waiting.
+                    custom analytics workflow. You can create your own API token.
                   </p>
                   <a class="fmstr-cmp-api-mcp__cta" href="https://docs.formester.com/formester-api.html"
                     >Read the API docs →</a
@@ -1232,9 +1202,7 @@
                 <h2 id="fmstr-cmp-cross-sell-title" class="fmstr-cmp-cross-sell__title">
                   More AI tools from Formester.
                 </h2>
-                <p class="fmstr-cmp-cross-sell__intro">
-                  The same drafting engine, applied to four other things you probably also need to build today.
-                </p>
+                <p class="fmstr-cmp-cross-sell__intro">Use AI to build forms, quizzes, translations and logic too.</p>
               </header>
 
               <div class="fmstr-cmp-cross-sell__grid">
@@ -1298,7 +1266,7 @@
                       <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path></svg
                   ></span>
                   <h3 class="fmstr-cmp-cross-sell__name">AI Multilingual Forms</h3>
-                  <p class="fmstr-cmp-cross-sell__body">One source form, 180+ languages, kept in sync.</p>
+                  <p class="fmstr-cmp-cross-sell__body">Translate one form into 80+ languages.</p>
                   <span class="fmstr-cmp-cross-sell__link">Explore →</span>
                 </a>
 
@@ -1349,7 +1317,7 @@ import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_description =
-  "Paste a prompt, upload a PDF, or pick a template. Formester's AI survey maker drafts question logic, response scales, and branching, then hands you a survey you can send in two clicks.\n"
+  "Describe what you want to learn, or upload a PDF or image. Formester's AI survey maker writes the questions, answer choices and rating scales. You edit the draft, then share it."
 const c0_title = [
   {
     id: 4936,
@@ -1360,15 +1328,8 @@ const c0_title = [
   },
   {
     id: 4937,
-    text: 'drafts your questions',
+    text: 'writes your first draft',
     highlight: true,
-    color: '#000000',
-    bold: true,
-  },
-  {
-    id: 4938,
-    text: ', not your job description.',
-    highlight: false,
     color: '#000000',
     bold: true,
   },
@@ -1413,7 +1374,7 @@ const c0_footerItems = [
   },
   {
     id: 2660,
-    text: '✓ 100+ survey templates ',
+    text: '✓ 650+ free templates',
   },
   {
     id: 2661,
@@ -1466,7 +1427,7 @@ const c1_logos = [
 const c2_title = [
   {
     id: 4941,
-    text: `Trusted by ${USER_COUNT} Businesses Across Globe`,
+    text: `Trusted by ${USER_COUNT} Users Around the World`,
     highlight: false,
     color: '#475467',
     bold: false,
@@ -1485,9 +1446,9 @@ const c7_title = [
 const c7_itemList = [
   {
     id: 2495,
-    title: 'Input Your Prompt',
+    title: 'Describe Your Survey',
     description:
-      'Type a prompt, drop a PDF brief, or pick a template. Be as specific as you want. "Quarterly engagement pulse for a 40-person sales team, 8 questions, Likert plus two open-ended" lands a better draft than "make me an employee survey',
+      'Type a prompt, upload a PDF or image, or pick a template. Say who the survey is for, what you want to learn and how many questions you want. The more you tell it, the less you have to edit.',
     description_markdown: '',
     icon: null,
     cardImage: {
@@ -1554,9 +1515,9 @@ const c7_itemList = [
   },
   {
     id: 2489,
-    title: 'Send it as a link, QR code, or embed',
+    title: 'Share by Link, QR Code or Embed',
     description:
-      'Drop a public link, scan a QR code, or embed the survey on any site in six layouts (Standard, Popup, Sidebar, Side Tab, Popover, Fullscreen). Native HubSpot, Google Sheets, Slack, Stripe, and Calendly trigger off each submission',
+      'Share a public link, print a QR code, or embed the survey on your website. You can also send each response to tools like HubSpot, Google Sheets and Slack.',
     description_markdown: '',
     icon: null,
     cardImage: {
@@ -1590,9 +1551,9 @@ const c7_itemList = [
     id: 2493,
     title: 'Analyze Results',
     description:
-      'Watch completion rate, drop-off rate, drop-off pages, and time-spent in real time. CSV export with one click. Partial submissions captured automatically so you see the questions that lost people, not just the ones that finished.',
+      'See how many people finished your survey, and where others stopped, in form analytics. Export the answers as a CSV when you want to look closer.',
     description_markdown:
-      'Track real-time responses in the **[form analytics](/features/form-analytics/)** dashboard. Export results as CSV or Google Sheets for deeper analysis. Use partial submissions to see incomplete or abandoned responses.',
+      'See how many people finished your survey, and where others stopped, in **[form analytics](/features/form-analytics/)**. Export the answers as a CSV when you want to look closer.',
     icon: null,
     cardImage: {
       id: 4091,
@@ -1625,7 +1586,7 @@ const c7_itemList = [
 const c9_title = [
   {
     id: 4939,
-    text: 'Advanced AI Survey Features',
+    text: 'More Survey Features',
     highlight: false,
     color: null,
     bold: null,
@@ -1635,10 +1596,9 @@ const c9_itemList = [
   {
     id: 2496,
     title: 'Offline Survey Collection',
-    description:
-      'No internet? No problem! Allow respondents to fill out surveys offline. Once back online, responses will sync automatically.',
+    description: 'People can fill out your survey offline. Their answers sync once they reconnect.',
     description_markdown:
-      'No internet? No problem! Allow respondents to **[fill out surveys offline](/features/offline-forms/)**. Once back online, responses will sync automatically.',
+      'People can **[fill out your survey offline](/features/offline-forms/)**. Their answers sync once they reconnect.',
     icon: null,
     cardImage: {
       id: 4092,
@@ -1671,9 +1631,9 @@ const c9_itemList = [
     id: 2492,
     title: 'QR Code Generator',
     description:
-      'Each survey gets a unique QR code, making it easy for participants to access and complete the survey with a simple scan.',
+      'Each survey gets its own QR code. Print it on a poster, receipt or handout, and people scan it to open the survey.',
     description_markdown:
-      'Each survey gets a **[unique QR code](/features/qr-code-generator/)**, making it easy for participants to access and complete the survey with a simple scan.',
+      'Each survey gets its own **[QR code](/features/qr-code-generator/)**. Print it on a poster, receipt or handout, and people scan it to open the survey.',
     icon: null,
     cardImage: {
       id: 4094,
@@ -1706,9 +1666,9 @@ const c9_itemList = [
     id: 2494,
     title: 'Email Autoresponder',
     description:
-      'Automatically send confirmation emails, thank-you messages, or follow-up emails to respondents using Formester’s email autoresponder. You can also receive instant notifications when new responses arrive.',
+      'Send a thank-you or confirmation email after each response with the email autoresponder. You can get an email for each new response too.',
     description_markdown:
-      'Automatically send confirmation emails, thank-you messages, or follow-up emails to respondents using the **[email autoresponder](/features/autoresponder-email/)**. You can also receive instant notifications when new responses arrive.',
+      'Send a thank-you or confirmation email after each response with the **[email autoresponder](/features/autoresponder-email/)**. You can get an email for each new response too.',
     icon: null,
     cardImage: {
       id: 4095,
@@ -1740,10 +1700,9 @@ const c9_itemList = [
   {
     id: 2491,
     title: 'Integrate with 1,000+ Apps',
-    description:
-      'Integrate with Google Sheets, Slack, HubSpot, Zapier, and more to automate workflows and gain insights effortlessly.',
+    description: 'Add each response to a Google Sheet, post it in Slack or create a contact in HubSpot.',
     description_markdown:
-      'Integrate with Google Sheets, Slack, HubSpot, Zapier, and more to **[automate workflows](/integrations/)** and gain insights effortlessly.',
+      'Add each response to a Google Sheet, post it in Slack or create a contact in HubSpot. **[See all integrations](/integrations/)**.',
     icon: null,
     cardImage: {
       id: 4093,
@@ -1958,7 +1917,7 @@ const c14_testimonials = [
 ]
 const c15_ctaValue = {
   id: 67,
-  description: 'Get access to advanced AI, unlimited forms & more. See pricing for more details.',
+  description: 'Describe what you want to learn, edit the draft and share it. It’s free, with no credit card.',
   type: 'default',
   createdAt: '2024-11-04T07:07:43.916Z',
   updatedAt: '2025-06-12T18:47:31.840Z',
@@ -1967,7 +1926,7 @@ const c15_ctaValue = {
   title: [
     {
       id: 393,
-      text: 'Ready to build your perfect form?',
+      text: 'Ready to create your survey?',
       highlight: false,
       color: null,
       bold: null,
@@ -1977,7 +1936,7 @@ const c15_ctaValue = {
     {
       id: 338,
       link: 'https://app.formester.com/users/sign_up',
-      text: 'Get Started–It’s Free!',
+      text: 'Create a Free Survey',
       type: 'Primary',
       showArrow: null,
     },
@@ -1997,7 +1956,7 @@ const c17_faqList = [
   {
     id: 2503,
     header: 'How does AI help in survey creation?',
-    body: 'Formester’s AI generates smart questions, improves structure, and creates ready-to-use surveys based on your input.',
+    body: 'You describe what you want to learn, and the AI writes the questions, answer choices and rating scales. You then edit the draft instead of writing every question yourself.',
     body_markdown: null,
     list: [],
   },
@@ -2009,86 +1968,86 @@ const c17_faqList = [
     list: [],
   },
   {
+    id: 90001,
+    header: 'Can I use it as an AI questionnaire generator?',
+    body: 'Yes. Ask for a questionnaire in your prompt and it writes one the same way. You can share it as a link or QR code, and the answers are collected in your dashboard.',
+    body_markdown: null,
+    list: [],
+  },
+  {
     id: 2504,
     header: 'Is Formester’s AI survey generator free?',
-    body: 'Yes. You can use basic AI survey features for free. Advanced tools are available in premium plans.',
+    body: 'Yes. You can create, share and collect responses for free, with no credit card. Some features need a paid plan, and the pricing page lists them.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2506,
     header: 'Can I convert my survey into a quiz or poll?',
-    body: 'Yes, both. A survey turns into a scored quiz with weighted points, pass/fail thresholds, and timer support in the same editor. A survey turns into a single-question poll with one click for embedding on social or in a side-tab popover.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2507,
-    header: 'How do I share my AI-generated survey?',
-    body: 'You get a shareable link and embed option to distribute via email, social media, or your website.',
+    body: 'Yes. Add scores to the questions to turn a survey into a quiz, with a timer if you need one. For a poll, keep one question and share it.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2508,
-    header: 'What inputs does the AI survey generator accept? ',
-    body: 'Three. A plain-text prompt (write what you need in your own words), a paste-list of questions (Formester re-orders, edits, and structures them), or a PDF brief (the AI reads the file and drafts questions from your own source material). DOCX, PowerPoint, image, and public-URL inputs are not supported today.',
+    header: 'What inputs does the AI survey generator accept?',
+    body: 'You can type a prompt, paste questions you already have, or upload a PDF or image. Word and PowerPoint files need to be saved as a PDF first.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2509,
-    header: 'Which question types does the AI generate? ',
-    body: 'Multiple choice, single choice, and dropdown. True/false ships as a single-choice with True and False as the two options. Open-ended, scale, rating, NPS, and date fields are added in the editor in one click.',
+    header: 'Which question types does the AI generate?',
+    body: 'Single choice, multiple choice, dropdown, rating scales, star ratings, ranking, grids, dates, and short or long open questions. You can change any question to another type in the editor.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2510,
-    header: 'What does the free plan actually include? ',
-    body: 'Unlimited forms, unlimited responses, the AI survey generator, all field types, drop-off analytics, and payment collection. Formester branding shows on free-plan surveys; brand removal starts on the Personal plan at $13/month.',
+    header: 'What does the free plan include?',
+    body: 'Unlimited forms and responses, the AI survey generator, all question types and drop-off analytics. Free surveys show Formester branding.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2511,
-    header: 'How does Formester handle the data I submit to the AI? ',
-    body: "Customer Data is not used to train AI models, run advertising, run marketing, or feed analytics, written into our DPA at section 4.4. The AI engine is Google Gemini, named in the same DPA's sub-processor list. We are GDPR, UK GDPR, and CCPA compliant. Data moves over TLS, sits encrypted at rest, and payment data carries an additional AES-256 layer via Stripe.",
+    header: 'How does Formester handle the data I submit to the AI?',
+    body: "We don't use your data for training, advertising, analytics or marketing, and our Data Processing Agreement says so. AI requests go through OpenRouter, which is on the sub-processor list in that agreement. Data is sent over TLS and encrypted at rest.",
     body_markdown: null,
     list: [],
   },
   {
     id: 2512,
-    header: 'How do I share an AI-generated survey? ',
-    body: 'Three options. A public link (with optional password protection), a QR code (downloadable as PNG, JPEG, or SVG and color-customizable), or an embed snippet in six layouts: Standard inline, Popup, Sidebar, Side Tab, Popover, and Fullscreen. The embed works on Webflow, WordPress, Wix, Shopify, Canva, or any custom HTML.',
+    header: 'How do I share an AI-generated survey?',
+    body: 'Share a public link, download a QR code as PNG, JPEG or SVG, or embed the survey on your website. The embed works on Webflow, WordPress, Wix, Shopify, Canva and any site that accepts custom HTML.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2513,
-    header: 'Can I run a survey in another language? ',
-    body: 'Yes. AI translation supports 180+ languages from a single source survey, and translations stay in sync if you edit the original. Manual translation is also supported field-by-field if you want full control over phrasing.',
+    header: 'Can I run a survey in another language?',
+    body: 'Yes. Write your prompt in your own language and the AI writes the questions in it. AI translation also covers 80+ languages, and you can edit any translated question yourself.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2514,
-    header: 'What integrations fire automatically on a new response? ',
-    body: 'Native: HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4, GTM. Webhooks fire on Submission Created, Updated, and Deleted. Zapier covers the long tail with 1,000+ apps. Auto-fill back from Google Sheets, Airtable, Notion, Excel, and most CRMs is also supported.',
+    header: 'What integrations fire automatically on a new response?',
+    body: 'Formester connects to HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4 and GTM. Webhooks can send new, updated and deleted responses to your own systems. Zapier connects 1,000+ more apps.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2516,
-    header: 'How accurate are AI-generated survey questions? ',
-    body: 'A 2025 BMC Medical Education study found that 22% of AI-drafted single-best-answer questions were usable as-is, 47% needed minor revisions, and 31% required full rework. A separate 2025 Current Psychology study found about two-thirds of AI-generated survey items showed good psychometric properties (factor loadings above 0.40), with one-third equivalent to established human-written measures. The honest framing: AI gets you a good draft fast. The editor gets you a survey worth fielding.',
+    header: 'How accurate are AI-generated survey questions?',
+    body: 'Treat them as a first draft. The AI can miss context or word a question in a way that pushes people toward an answer, so read each question before you share the survey.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2515,
-    header: 'Can a survey be filled offline? ',
-    body: 'Yes. Respondents can complete a survey without an internet connection on the Formester offline-form mode. Responses sync automatically when the device reconnects. Useful for field research, in-store surveys, conferences, and rural data collection.\n',
+    header: 'Can a survey be filled offline?',
+    body: 'Yes. People can fill out your survey without an internet connection, and their answers sync when the device reconnects. This helps with field research, in-store surveys and events with poor Wi-Fi.\n',
     body_markdown: null,
     list: [],
   },
@@ -2114,7 +2073,7 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'Paste a prompt or upload a PDF. The free AI survey maker drafts your questions in seconds, then ships the survey via link, QR code, or embed. 100+ templates, 1,000+ integrations',
+        'Free AI survey generator. Describe your survey or upload a PDF, get questions with rating scales and answer choices, then edit and share by link or QR code.',
     },
     {
       hid: 'og:site_name',
@@ -2140,7 +2099,7 @@ useHead({
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Paste a prompt or upload a PDF. The free AI survey maker drafts your questions in seconds, then ships the survey via link, QR code, or embed. 100+ templates, 1,000+ integrations',
+        'Free AI survey generator. Describe your survey or upload a PDF, get questions with rating scales and answer choices, then edit and share by link or QR code.',
     },
     {
       hid: 'og:image',
@@ -2170,7 +2129,7 @@ useHead({
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Paste a prompt or upload a PDF. The free AI survey maker drafts your questions in seconds, then ships the survey via link, QR code, or embed. 100+ templates, 1,000+ integrations',
+        'Free AI survey generator. Describe your survey or upload a PDF, get questions with rating scales and answer choices, then edit and share by link or QR code.',
     },
     {
       hid: 'twitter:image',
@@ -2324,7 +2283,7 @@ useJsonld([
           '@id': 'https://formester.com/#organization',
         },
         description:
-          'Free AI survey generator that turns a prompt, a PDF brief, or a paste-list of questions into a working survey. Edit before publishing, ship in 180+ languages, fill responses online or offline.',
+          'Free AI survey generator that turns a prompt, a PDF, an image or your own list of questions into a survey. Edit the questions, then share the survey by link, QR code or embed.',
         aggregateRating: {
           '@type': 'AggregateRating',
           bestRating: '5',
@@ -2343,7 +2302,7 @@ useJsonld([
             name: 'How does AI help in survey creation?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Formester’s AI generates smart questions, improves structure, and creates ready-to-use surveys based on your input.',
+              text: 'You describe what you want to learn, and the AI writes the questions, answer choices and rating scales. You then edit the draft instead of writing every question yourself.',
               '@type': 'Answer',
             },
           },
@@ -2356,10 +2315,18 @@ useJsonld([
             },
           },
           {
+            name: 'Can I use it as an AI questionnaire generator?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Yes. Ask for a questionnaire in your prompt and it writes one the same way. You can share it as a link or QR code, and the answers are collected in your dashboard.',
+              '@type': 'Answer',
+            },
+          },
+          {
             name: 'Is Formester’s AI survey generator free?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. You can use basic AI survey features for free. Advanced tools are available in premium plans.',
+              text: 'Yes. You can create, share and collect responses for free, with no credit card. Some features need a paid plan, and the pricing page lists them.',
               '@type': 'Answer',
             },
           },
@@ -2367,15 +2334,7 @@ useJsonld([
             name: 'Can I convert my survey into a quiz or poll?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, both. A survey turns into a scored quiz with weighted points, pass/fail thresholds, and timer support in the same editor. A survey turns into a single-question poll with one click for embedding on social or in a side-tab popover.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'How do I share my AI-generated survey?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'You get a shareable link and embed option to distribute via email, social media, or your website.',
+              text: 'Yes. Add scores to the questions to turn a survey into a quiz, with a timer if you need one. For a poll, keep one question and share it.',
               '@type': 'Answer',
             },
           },
@@ -2383,7 +2342,7 @@ useJsonld([
             name: 'What inputs does the AI survey generator accept?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Three. A plain-text prompt (write what you need in your own words), a paste-list of questions (Formester re-orders, edits, and structures them), or a PDF brief (the AI reads the file and drafts questions from your own source material). DOCX, PowerPoint, image, and public-URL inputs are not supported today.',
+              text: 'You can type a prompt, paste questions you already have, or upload a PDF or image. Word and PowerPoint files need to be saved as a PDF first.',
               '@type': 'Answer',
             },
           },
@@ -2391,15 +2350,15 @@ useJsonld([
             name: 'Which question types does the AI generate?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Multiple choice, single choice, and dropdown. True/false ships as a single-choice with True and False as the two options. Open-ended, scale, rating, NPS, and date fields are added in the editor in one click.',
+              text: 'Single choice, multiple choice, dropdown, rating scales, star ratings, ranking, grids, dates, and short or long open questions. You can change any question to another type in the editor.',
               '@type': 'Answer',
             },
           },
           {
-            name: 'What does the free plan actually include?',
+            name: 'What does the free plan include?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Unlimited forms, unlimited responses, the AI survey generator, all field types, drop-off analytics, and payment collection. Formester branding shows on free-plan surveys; brand removal starts on the Personal plan at $13/month.',
+              text: 'Unlimited forms and responses, the AI survey generator, all question types and drop-off analytics. Free surveys show Formester branding.',
               '@type': 'Answer',
             },
           },
@@ -2407,7 +2366,7 @@ useJsonld([
             name: 'How does Formester handle the data I submit to the AI?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Customer Data is not used to train AI models, run advertising, run marketing, or feed analytics, written into our DPA at section 4.4. The AI engine is Google Gemini, named in the same DPA's sub-processor list. We are GDPR, UK GDPR, and CCPA compliant. Data moves over TLS, sits encrypted at rest, and payment data carries an additional AES-256 layer via Stripe.",
+              text: "We don't use your data for training, advertising, analytics or marketing, and our Data Processing Agreement says so. AI requests go through OpenRouter, which is on the sub-processor list in that agreement. Data is sent over TLS and encrypted at rest.",
               '@type': 'Answer',
             },
           },
@@ -2415,7 +2374,7 @@ useJsonld([
             name: 'How do I share an AI-generated survey?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Three options. A public link (with optional password protection), a QR code (downloadable as PNG, JPEG, or SVG and color-customizable), or an embed snippet in six layouts: Standard inline, Popup, Sidebar, Side Tab, Popover, and Fullscreen. The embed works on Webflow, WordPress, Wix, Shopify, Canva, or any custom HTML.',
+              text: 'Share a public link, download a QR code as PNG, JPEG or SVG, or embed the survey on your website. The embed works on Webflow, WordPress, Wix, Shopify, Canva and any site that accepts custom HTML.',
               '@type': 'Answer',
             },
           },
@@ -2423,7 +2382,7 @@ useJsonld([
             name: 'Can I run a survey in another language?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. AI translation supports 180+ languages from a single source survey, and translations stay in sync if you edit the original. Manual translation is also supported field-by-field if you want full control over phrasing.',
+              text: 'Yes. Write your prompt in your own language and the AI writes the questions in it. AI translation also covers 80+ languages, and you can edit any translated question yourself.',
               '@type': 'Answer',
             },
           },
@@ -2431,7 +2390,7 @@ useJsonld([
             name: 'What integrations fire automatically on a new response?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Native: HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4, GTM. Webhooks fire on Submission Created, Updated, and Deleted. Zapier covers the long tail with 1,000+ apps. Auto-fill back from Google Sheets, Airtable, Notion, Excel, and most CRMs is also supported.',
+              text: 'Formester connects to HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4 and GTM. Webhooks can send new, updated and deleted responses to your own systems. Zapier connects 1,000+ more apps.',
               '@type': 'Answer',
             },
           },
@@ -2439,7 +2398,7 @@ useJsonld([
             name: 'How accurate are AI-generated survey questions?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'A 2025 BMC Medical Education study found that 22% of AI-drafted single-best-answer questions were usable as-is, 47% needed minor revisions, and 31% required full rework. A separate 2025 Current Psychology study found about two-thirds of AI-generated survey items showed good psychometric properties (factor loadings above 0.40), with one-third equivalent to established human-written measures. The honest framing: AI gets you a good draft fast. The editor gets you a survey worth fielding.',
+              text: 'Treat them as a first draft. The AI can miss context or word a question in a way that pushes people toward an answer, so read each question before you share the survey.',
               '@type': 'Answer',
             },
           },
@@ -2447,7 +2406,7 @@ useJsonld([
             name: 'Can a survey be filled offline?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Respondents can complete a survey without an internet connection on the Formester offline-form mode. Responses sync automatically when the device reconnects. Useful for field research, in-store surveys, conferences, and rural data collection.',
+              text: 'Yes. People can fill out your survey without an internet connection, and their answers sync when the device reconnects. This helps with field research, in-store surveys and events with poor Wi-Fi.',
               '@type': 'Answer',
             },
           },

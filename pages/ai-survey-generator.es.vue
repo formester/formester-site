@@ -23,11 +23,11 @@
               <header class="fmstr-cmp-survey-previews__header">
                 <span class="fmstr-cmp-survey-previews__eyebrow">Míralo en acción</span>
                 <h2 id="fmstr-cmp-survey-previews-title" class="fmstr-cmp-survey-previews__title">
-                  Tres encuestas reales que redactó en menos de un minuto
+                  Ejemplos de encuestas para empezar
                 </h2>
                 <p class="fmstr-cmp-survey-previews__intro">
-                  El mismo generador, tres puntos de partida: un prompt, un PDF y una plantilla. Desplázate dentro de
-                  cada tarjeta para ver las preguntas que salieron.
+                  Un generador de encuestas con IA escribe las preguntas a partir de una descripción corta. Así puede
+                  quedar una encuesta si empiezas con un prompt, un PDF o una plantilla.
                 </p>
               </header>
               <div class="fmstr-cmp-survey-previews__grid">
@@ -39,7 +39,7 @@
                       <p class="fmstr-cmp-survey-previews__meta">
                         <b>{{ card.sourceLabel }}:</b> {{ card.source }}
                       </p>
-                      <p class="fmstr-cmp-survey-previews__meta"><b>Resultado:</b> {{ card.output }}</p>
+                      <p class="fmstr-cmp-survey-previews__meta"><b>Sirve para:</b> {{ card.output }}</p>
                       <div class="fmstr-cmp-survey-previews__pills">
                         <span>{{ card.questions.length }} preguntas</span><span>{{ card.duration }}</span>
                       </div>
@@ -52,9 +52,7 @@
                     </div>
                     <div class="fmstr-cmp-survey-previews__foot">{{ card.foot }}</div>
                   </article>
-                  <a class="fmstr-cmp-survey-previews__cta" href="#ai-form-builder"
-                    >Abrir este borrador en el editor →</a
-                  >
+                  <a class="fmstr-cmp-survey-previews__cta" href="#ai-form-builder">Crear mi propia encuesta →</a>
                 </div>
               </div>
             </div>
@@ -71,11 +69,11 @@
               <header class="fmstr-cmp-attributes__header">
                 <span class="fmstr-cmp-attributes__eyebrow">Qué acepta</span>
                 <h2 id="fmstr-cmp-attributes-title" class="fmstr-cmp-attributes__title">
-                  Todo lo que el generador acepta, publica y conecta
+                  Qué puedes darle a la IA y qué recibes
                 </h2>
                 <p class="fmstr-cmp-attributes__intro">
-                  Tres puntos de partida, tres formatos de salida, seis formas de enviarla y una lista de integraciones
-                  nativas que puedes leer de un vistazo.
+                  Empieza con un prompt, un archivo o tus propias preguntas y recibe una encuesta que puedes editar y
+                  compartir.
                 </p>
               </header>
               <div class="fmstr-cmp-attributes__rows">
@@ -112,24 +110,22 @@
                 <div class="fmstr-cmp-asg-quality-control__text">
                   <span class="fmstr-cmp-asg-quality-control__eyebrow">Calidad de las preguntas</span>
                   <h2 id="fmstr-cmp-asg-quality-control-heading" class="fmstr-cmp-asg-quality-control__heading">
-                    Detecta el sesgo antes de publicar
+                    Revisa las preguntas antes de enviarlas
                   </h2>
                   <div class="fmstr-cmp-asg-quality-control__body">
                     <p>
-                      Las preguntas sugestivas, cargadas, dobles, absolutas o prescriptivas se señalan antes de enviar
-                      la encuesta. El generador no pretende ser perfecto. La última revisión se hace en el editor, con
-                      los avisos de sesgo junto a cada pregunta dudosa.
+                      La forma de redactar una pregunta puede cambiar la respuesta. La IA puede escribir una pregunta
+                      sesgada igual que una persona, así que lee el borrador una vez antes de compartirlo.
                     </p>
                     <p>
-                      Cada borrador llega al editor antes de publicarse. Reescribe la pregunta, cambia la escala, quita
-                      el campo o cambia el orden. La IA se encarga del 80% más obvio y tú dedicas tu tiempo al 20% que
-                      necesita criterio humano.
+                      Cada borrador se abre primero en el editor. Puedes cambiar la redacción o la escala de una
+                      pregunta, quitarla o moverla. También puedes decirle a la IA qué cambiar.
                     </p>
                   </div>
                 </div>
                 <aside class="fmstr-cmp-asg-quality-control__card">
-                  <span class="fmstr-cmp-asg-quality-control__pill">Qué señala el editor</span>
-                  <h3 class="fmstr-cmp-asg-quality-control__card-title">Cinco tipos de sesgo que detecta la IA</h3>
+                  <span class="fmstr-cmp-asg-quality-control__pill">En qué fijarte</span>
+                  <h3 class="fmstr-cmp-asg-quality-control__card-title">Redacción que sesga las respuestas</h3>
                   <ul class="fmstr-cmp-asg-quality-control__list">
                     <li v-for="pattern in biasPatterns" :key="pattern.name" class="fmstr-cmp-asg-quality-control__item">
                       <IconCheck class="fmstr-cmp-asg-quality-control__check" :size="20" :stroke-width="2.2" />
@@ -158,8 +154,7 @@
                   Generador de encuestas con IA o creador de encuestas tradicional
                 </h2>
                 <p class="fmstr-cmp-comparison-table__intro">
-                  Con los dos puedes publicar encuestas. Solo uno distingue una escala de Likert de una pregunta
-                  sugestiva. Ocho filas sobre cuándo vale la pena cada uno.
+                  Con los dos terminas con una encuesta. La diferencia es cuánto escribes tú.
                 </p>
               </header>
               <div class="fmstr-cmp-comparison-table__wrap">
@@ -184,7 +179,7 @@
                   </table>
                 </div>
               </div>
-              <p class="fmstr-cmp-comparison-table__caption">La IA es quien edita. La estrategia sigue siendo tuya.</p>
+              <p class="fmstr-cmp-comparison-table__caption">Tú decides qué preguntar. La IA te ayuda a redactarlo.</p>
             </div>
           </section>
         </div>
@@ -192,7 +187,7 @@
     </section>
 
     <FeatureShowcase
-      description="El proceso es el mismo si empiezas con un prompt, un PDF o una de las más de 100 plantillas."
+      description="El proceso es el mismo con un prompt, un PDF o una plantilla."
       steps
       :title="stepsTitle"
       :itemList="steps"
@@ -207,11 +202,10 @@
               <header class="fmstr-cmp-benefits__header">
                 <span class="fmstr-cmp-benefits__eyebrow">Por qué nuestro generador</span>
                 <h2 id="fmstr-cmp-benefits-heading" class="fmstr-cmp-benefits__heading">
-                  Tres cosas que hace nuestro generador de encuestas y una hoja en blanco no
+                  ¿Por qué usar IA para crear encuestas?
                 </h2>
                 <p class="fmstr-cmp-benefits__sub">
-                  Crea encuestas al instante con una IA que genera preguntas relevantes a partir de tu prompt y te
-                  ahorra trabajo manual.
+                  Te ayuda cuando sabes qué quieres averiguar, pero no cómo preguntarlo.
                 </p>
               </header>
               <div class="fmstr-cmp-benefits__grid">
@@ -219,34 +213,30 @@
                   <span class="fmstr-cmp-benefits__icon fmstr-cmp-benefits__icon--blue" aria-hidden="true">
                     <IconRocket :size="22" />
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Te ahorra la hoja en blanco</h3>
+                  <h3 class="fmstr-cmp-benefits__title">No empiezas con una hoja en blanco</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    La mayoría de las encuestas se llevan 90 minutos de redacción, no porque las preguntas sean
-                    difíciles, sino porque lo difícil es elegir por dónde empezar. Pega tu idea, recibe un borrador y
-                    edítalo. La primera pregunta útil llega en menos de 30 segundos.
+                    Decidir qué preguntar primero suele ser lo más lento. Describe tu idea, recibe un borrador y cambia
+                    lo que no encaje.
                   </p>
                 </article>
                 <article class="fmstr-cmp-benefits__card">
                   <span class="fmstr-cmp-benefits__icon fmstr-cmp-benefits__icon--violet" aria-hidden="true">
                     <IconChartTrend :size="22" />
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Toma como base las preguntas que funcionan</h3>
+                  <h3 class="fmstr-cmp-benefits__title">Conoce los tipos de encuesta más comunes</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    El generador se basa en patrones de CSAT, NPS, eNPS y encuestas de pulso que logran tasas de
-                    respuesta del 20 al 30% en encuestas a clientes y del 76% en la encuesta promedio a empleados, según
-                    referencias del sector de 2025. Usa los patrones, reescribe las preguntas y publica la encuesta.
+                    Pide por su nombre una encuesta CSAT, NPS, eNPS o de pulso. Por ejemplo, una encuesta NPS con una
+                    pregunta de seguimiento sobre la calificación.
                   </p>
                 </article>
                 <article class="fmstr-cmp-benefits__card">
                   <span class="fmstr-cmp-benefits__icon fmstr-cmp-benefits__icon--rose" aria-hidden="true">
                     <IconShieldTick :size="22" :stroke-width="2" />
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Detecta el sesgo antes de publicar</h3>
+                  <h3 class="fmstr-cmp-benefits__title">Tú tienes la última palabra</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    Las preguntas sugestivas, dobles, absolutas o prescriptivas se señalan antes de enviar la encuesta.
-                    El generador no pretende ser perfecto. Cerca de un tercio de las preguntas de encuesta redactadas
-                    con IA pasa los controles psicométricos sin cambios, según un estudio de 2025 en Current Psychology.
-                    Por eso cada borrador llega al editor antes de publicarse.
+                    Nada se comparte hasta que lo publicas. Lee el borrador, corrige la redacción que no te guste y
+                    quita las preguntas que no necesites.
                   </p>
                 </article>
               </div>
@@ -266,11 +256,11 @@
               <header class="fmstr-cmp-persona-grid__header">
                 <span class="fmstr-cmp-persona-grid__eyebrow">Quién usa Formester</span>
                 <h2 id="fmstr-cmp-persona-grid-title" class="fmstr-cmp-persona-grid__title">
-                  Hecho para el equipo que tiene que enviar la encuesta el lunes
+                  Encuestas para cada equipo
                 </h2>
                 <p class="fmstr-cmp-persona-grid__intro">
-                  Seis tipos de equipos abren este generador cada semana. Cada uno empieza desde un punto distinto y
-                  todos publican con el mismo proceso. Las plantillas están en inglés.
+                  Esto es lo que puede preguntar cada equipo, con una plantilla para empezar. Las plantillas están en
+                  inglés.
                 </p>
               </header>
               <div class="fmstr-cmp-persona-grid__grid">
@@ -297,11 +287,10 @@
               <header class="fmstr-cmp-templates-grid__header">
                 <span class="fmstr-cmp-templates-grid__eyebrow">Plantillas</span>
                 <h2 id="fmstr-cmp-templates-grid-title" class="fmstr-cmp-templates-grid__title">
-                  Más de 100 plantillas de encuestas que ya pasan el control de sesgo
+                  Empieza con una plantilla de encuesta gratis
                 </h2>
                 <p class="fmstr-cmp-templates-grid__intro">
-                  Cada plantilla es una encuesta real que hemos publicado o que sigue una referencia publicada. Elige
-                  una, pega un prompt para adaptarla y envíala. Las plantillas están en inglés.
+                  Elige una, cambia las preguntas y compártela. Las plantillas están en inglés.
                 </p>
               </header>
               <div class="fmstr-cmp-templates-grid__grid">
@@ -319,7 +308,7 @@
                 </a>
               </div>
               <div class="fmstr-cmp-templates-grid__footer">
-                <a :href="lp('/templates/categories/survey-forms/')">Ver las más de 100 plantillas de encuestas →</a>
+                <a :href="lp('/templates/categories/survey-forms/')">Ver todas las plantillas de encuestas →</a>
               </div>
             </div>
           </section>
@@ -340,31 +329,27 @@
                   </h2>
                   <div class="fmstr-cmp-privacy-data-trust__body">
                     <p>
-                      Los Datos del Cliente que envías a Formester no se usan para entrenar modelos de IA, mostrar
-                      anuncios, hacer analítica ni alimentar acciones de marketing. Está escrito en la sección 4.4 de
-                      nuestro Data Processing Addendum (DPA), no escondido en un artículo de ayuda. El motor de IA que
-                      redacta tus preguntas es Google Gemini, y aparece en la lista de subencargados de nuestro DPA para
-                      que puedas comprobarlo en 30 segundos.
+                      No usamos los datos de tus encuestas para entrenamiento, publicidad, analítica ni marketing. Está
+                      escrito en nuestro Data Processing Agreement (DPA). Las solicitudes de IA pasan por OpenRouter,
+                      que aparece en la lista de subencargados del mismo acuerdo.
                     </p>
                     <p>
-                      Tu cuenta está cifrada en reposo, tus respuestas viajan por TLS y los datos de pago tienen una
-                      capa adicional de AES-256 a través de Stripe. Cumplimos con el RGPD, el RGPD del Reino Unido y la
-                      CCPA. Todavía no tenemos las certificaciones SOC 2 ni ISO 27001, y lo decimos en la página de
-                      seguridad en lugar de insinuar lo contrario. Para trabajos que requieren HIPAA, firmamos un BAA en
-                      el <a :href="lp('/enterprise/')">plan Enterprise</a>.
+                      Tus datos están cifrados en reposo y viajan por TLS, y Stripe se encarga de los datos de pago.
+                      Cumplimos con el RGPD, el RGPD del Reino Unido y la CCPA. Todavía no tenemos las certificaciones
+                      SOC 2 ni ISO 27001, y así lo dice nuestra página de seguridad. Para trabajos que requieren HIPAA,
+                      firmamos un BAA. <a :href="lp('/enterprise/')">Habla con nosotros sobre HIPAA</a>.
                     </p>
                   </div>
                 </div>
                 <aside class="fmstr-cmp-privacy-data-trust__card">
-                  <span class="fmstr-cmp-privacy-data-trust__pill">Sección 4.4 del DPA</span>
+                  <span class="fmstr-cmp-privacy-data-trust__pill">De nuestro DPA</span>
                   <blockquote class="fmstr-cmp-privacy-data-trust__quote">
-                    “Formester no usará los Datos del Cliente con fines de analítica, publicidad, marketing ni
-                    entrenamiento de modelos de inteligencia artificial o aprendizaje automático, salvo en lo
-                    estrictamente necesario para prestar los Servicios.”
+                    “Formester no usa los Datos del Cliente para analítica, publicidad, marketing ni entrenamiento de
+                    productos.”
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-trust__divider" />
                   <p class="fmstr-cmp-privacy-data-trust__cite">
-                    Formester Data Processing Addendum (DPA). Traducido del inglés.
+                    Formester Data Processing Agreement (DPA). Traducido del inglés.
                   </p>
                   <div class="fmstr-cmp-privacy-data-trust__links">
                     <a :href="lp('/dpa/')">Leer el DPA →</a>
@@ -389,9 +374,8 @@
                   Las respuestas de tus encuestas, listas para la IA que ya usas
                 </h2>
                 <p class="fmstr-cmp-api-mcp__intro">
-                  Cada encuesta de Formester incluye una API REST y un servidor MCP, así que las respuestas no se quedan
-                  en un CSV. Lleva el NPS a tu agente de éxito del cliente. Envía el eNPS a tu copiloto de RR. HH. Nadie
-                  más en esta lista ofrece MCP.
+                  Conecta tus encuestas con otras herramientas de IA mediante nuestro servidor MCP, o con tus propios
+                  sistemas mediante la API REST.
                 </p>
               </header>
               <div class="fmstr-cmp-api-mcp__grid">
@@ -407,9 +391,8 @@
                   </div>
                   <p class="fmstr-cmp-api-mcp__body">
                     Conecta Formester con cualquier modelo compatible con MCP y deja que lea tus respuestas
-                    directamente. Pregúntale a Claude “¿qué dijeron los detractores el trimestre pasado?”, o haz que un
-                    agente propio avise al ejecutivo de cuenta de turno cuando llega un CSAT bajo. La misma integración
-                    sirve para copilotos de RR. HH. que siguen el eNPS en tiempo real.
+                    directamente. Pregúntale a Claude “¿qué dijeron los detractores el trimestre pasado?”, o pídele una
+                    lista de los clientes que dieron una calificación baja.
                   </p>
                   <a class="fmstr-cmp-api-mcp__cta" href="https://docs.formester.com/formester-mcp-server.html"
                     >Leer la documentación de MCP (en inglés) →</a
@@ -421,12 +404,10 @@
                   <div class="fmstr-cmp-api-mcp__chips">
                     <span class="fmstr-cmp-api-mcp__chip">Token de autoservicio</span>
                     <span class="fmstr-cmp-api-mcp__chip">Acceso por organización</span>
-                    <span class="fmstr-cmp-api-mcp__chip">Plan Business o superior</span>
                   </div>
                   <p class="fmstr-cmp-api-mcp__body">
                     Lleva las respuestas a tu almacén de datos, envía desde tu CRM enlaces a encuestas prellenadas o
-                    crea tu propio proceso de analítica. Obtén tu token en app.formester.com/api en dos clics. Sin
-                    tickets de soporte y sin esperas.
+                    crea tu propio proceso de analítica. Puedes crear tu propio token de la API.
                   </p>
                   <a class="fmstr-cmp-api-mcp__cta" href="https://docs.formester.com/formester-api.html"
                     >Leer la documentación de la API (en inglés) →</a
@@ -459,7 +440,7 @@
                   Más herramientas de IA de Formester
                 </h2>
                 <p class="fmstr-cmp-cross-sell__intro">
-                  El mismo motor, aplicado a otras cuatro cosas que seguramente también necesitas crear hoy.
+                  Usa la IA también para crear formularios, quizzes, traducciones y lógica.
                 </p>
               </header>
               <div class="fmstr-cmp-cross-sell__grid">
@@ -511,24 +492,23 @@ import IconSmile from '@/components/icons/IconSmile.vue'
 import IconStar from '@/components/icons/IconStar.vue'
 import IconUser from '@/components/icons/IconUser.vue'
 import { USER_COUNT } from '@/constants/userCount.es'
-import { personalMonthly } from '@/constants/plan.es'
 import * as englishPlans from '@/constants/plan'
 
 const lp = useLocalePath()
 
 const PAGE_URL = 'https://formester.com/es/encuestas-con-ia/'
-const TITLE = 'Encuestas con IA, desde un prompt o un PDF | Formester'
+const TITLE = 'Creador de encuestas con IA gratis | Formester'
 const DESCRIPTION =
-  'Crea encuestas con IA gratis: pega un prompt o sube un PDF y recibe las preguntas en segundos. Compártelas con un enlace, un código QR o insertadas en tu sitio.'
+  'Crea encuestas con IA gratis: pega un prompt o sube un PDF y recibe las preguntas. Compártelas con un enlace, un código QR o insertadas en tu sitio.'
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 const heroTitle = [
-  { text: 'Encuestas con IA:', highlight: false, color: '#000000' },
-  { text: 'la IA redacta tus preguntas', highlight: true, color: '#000000' },
+  { text: 'Creador de encuestas con IA:', highlight: false, color: '#000000' },
+  { text: 'redacta tus preguntas', highlight: true, color: '#000000' },
   { text: 'a partir de un prompt o un PDF', highlight: false, color: '#000000' },
 ]
 const heroDescription =
-  'Pega un prompt, sube un PDF o elige una plantilla. El generador de encuestas con IA de Formester prepara la lógica de las preguntas, las escalas de respuesta y los recorridos, y te entrega una encuesta que puedes enviar en dos clics.'
+  'Crea encuestas con IA: describe lo que quieres saber o sube un PDF o una imagen. El generador de encuestas con IA de Formester escribe las preguntas, las opciones de respuesta y las escalas de calificación. Tú editas el borrador y lo compartes.'
 // The suggestions are prompts the AI receives, so they're written as short briefs.
 const heroSuggestions = [
   {
@@ -550,13 +530,13 @@ const heroFooterItems = [
   { text: `Más de ${USER_COUNT} usuarios confían en nosotros` },
   { text: 'Gratis para siempre' },
   { text: 'Respuestas ilimitadas' },
-  { text: 'Más de 100 plantillas de encuestas' },
+  { text: 'Más de 650 plantillas gratis' },
   { text: 'Más de 1.000 integraciones' },
 ]
 
 const trustbadgesTitle = [
   {
-    text: `Más de ${USER_COUNT} empresas de todo el mundo confían en nosotros`,
+    text: `Más de ${USER_COUNT} usuarios de todo el mundo confían en nosotros`,
     highlight: false,
     color: '#475467',
     bold: false,
@@ -567,13 +547,13 @@ const trustbadgesTitle = [
 const previewCards = [
   {
     cat: 'Desde un prompt',
-    name: 'CSAT trimestral, correo posterior a la compra',
+    name: 'Encuesta trimestral de satisfacción del cliente',
     sourceLabel: 'Prompt',
     source:
       '“Encuesta trimestral de satisfacción del cliente para un equipo de SaaS. Mezcla de escala de Likert y preguntas abiertas. 8 preguntas.”',
-    output: '8 preguntas, puntuación lista para CSAT, lógica condicional en la P6',
+    output: 'saber por qué un cliente dio una calificación baja',
     duration: '~3 min',
-    foot: 'Se ven las 8 preguntas. Desplázate para ver la lógica.',
+    foot: 'Desplázate para ver las 8 preguntas.',
     questions: [
       {
         type: 'Likert 1 a 5',
@@ -587,8 +567,8 @@ const previewCards = [
         text: '¿Qué tan probable es que nos recomiendes a un colega?',
       },
       {
-        type: 'Condicional',
-        text: '¿Qué habría hecho que hoy fuera un 10/10? (se muestra si la P1 es 3 o menos)',
+        type: 'Seguimiento',
+        text: '¿Qué habría hecho que hoy fuera un 10/10? (en el editor, pídele a la IA que la muestre solo si la P1 es 3 o menos)',
       },
       { type: 'Sí / No', text: '¿Nuestro equipo respondió con suficiente rapidez?' },
       { type: 'Opcional', text: '¿Hay algo más que quieras contarnos?' },
@@ -599,9 +579,9 @@ const previewCards = [
     name: 'Compromiso trimestral, área de ventas',
     sourceLabel: 'Fuente',
     source: 'Resumen de OKR del segundo trimestre (PDF, 4 páginas)',
-    output: '12 preguntas, puntuación eNPS, tres grupos de temas',
+    output: 'ver cómo se siente el equipo cada trimestre',
     duration: '~5 min',
-    foot: '12 preguntas, tres grupos de temas etiquetados automáticamente.',
+    foot: 'Desplázate para ver las 12 preguntas.',
     questions: [
       {
         type: 'eNPS 0 a 10',
@@ -621,7 +601,7 @@ const previewCards = [
         type: 'Abierta',
         text: 'Si pudieras cambiar una cosa de cómo manejamos las ventas, ¿cuál sería?',
       },
-      { type: 'Opción múltiple', text: '¿Con qué frecuencia colaboras con otros equipos cercanos?' },
+      { type: 'Opción múltiple', text: '¿Con qué frecuencia trabajas con otros equipos?' },
       {
         type: 'Likert',
         text: 'Entiendo cómo mi trabajo contribuye a las prioridades de la empresa.',
@@ -637,9 +617,9 @@ const previewCards = [
     name: 'Validación de una función nueva, grupo beta',
     sourceLabel: 'Plantilla',
     source: 'Opiniones de clientes (biblioteca de Formester)',
-    output: '10 preguntas, recorridos según la frecuencia de uso',
+    output: 'decidir qué corregir antes del lanzamiento completo',
     duration: '~4 min',
-    foot: '10 preguntas, con recorridos según la frecuencia de uso.',
+    foot: 'Desplázate para ver las 10 preguntas.',
     questions: [
       {
         type: 'Opción múltiple',
@@ -652,8 +632,8 @@ const previewCards = [
       },
       { type: 'Likert 1 a 5', text: '¿Qué tan satisfecho o satisfecha estás hoy con la función?' },
       {
-        type: 'Condicional',
-        text: '¿Qué parte te resultó incómoda? (se muestra si la P4 es 3 o menos)',
+        type: 'Seguimiento',
+        text: '¿Qué parte te resultó incómoda? (en el editor, pídele a la IA que la muestre solo si la P4 es 3 o menos)',
       },
       { type: 'Selección múltiple', text: '¿En qué flujos de trabajo la usaste?' },
       { type: 'Abierta', text: '¿Qué haría que la usaras todos los días?' },
@@ -672,27 +652,28 @@ const attributeRows = [
     icon: IconFileFold,
     label: 'Material de partida',
     sub: 'Qué acepta la IA',
-    text: 'Un prompt en texto simple, una lista de preguntas que ya tienes o un PDF con el brief. La IA lee el archivo y redacta una encuesta a partir de él, en lugar de devolvértelo copiado.',
-    chips: ['Prompt', 'Pegar preguntas', 'Subir PDF'],
+    text: 'Escribe un prompt, pega preguntas que ya tienes o sube un PDF o una imagen. La IA lee el archivo y escribe las preguntas de la encuesta a partir de él.',
+    chips: ['Prompt', 'Pegar preguntas', 'Subir PDF', 'Subir imagen'],
   },
   {
     icon: IconCircleLines,
     label: 'Tipos de preguntas',
     sub: 'Qué genera la IA',
-    text: 'Opción múltiple, opción única y lista desplegable. Verdadero o falso se crea como opción única con Verdadero y Falso como las dos opciones. Las preguntas abiertas, las escalas, las calificaciones, el NPS y las fechas se agregan en el editor con un clic.',
+    text: 'Opción única, opción múltiple, lista desplegable, escalas de calificación, estrellas, clasificación, matriz, fechas y preguntas abiertas. Si quieres un tipo en particular, pídelo en el prompt.',
     chips: [
       'Opción múltiple',
       'Opción única',
       'Lista desplegable',
-      'Verdadero o falso',
-      'Abierta (editor)',
-      'Escala NPS / CSAT',
+      'Clasificación',
+      'Matriz',
+      'Preguntas abiertas',
+      'Escala de calificación',
     ],
   },
   {
     icon: IconShareUp,
     label: 'Compartir',
-    sub: 'Dónde se publica la encuesta',
+    sub: 'Dónde puedes compartirla',
     text: 'Enlace público, código QR (PNG, JPEG o SVG, con color personalizable) o insertada con seis diseños. Funciona en Webflow, WordPress, Wix, Shopify, Canva y cualquier HTML propio.',
     chips: [
       'Enlace',
@@ -709,7 +690,7 @@ const attributeRows = [
     icon: IconChartLine,
     label: 'Integraciones',
     sub: 'A dónde van los datos',
-    text: 'Integraciones nativas con HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly y n8n, además de webhooks (envío creado, actualizado o eliminado) y Zapier para todo lo demás. Activa flujos de trabajo con cada envío, manda las respuestas directo a un CRM o redirige automáticamente según la respuesta.',
+    text: 'Conecta HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly y n8n, y más de 1.000 apps más con Zapier. Envía cada respuesta a tu CRM o usa webhooks para pasarla a tus propios sistemas.',
     chips: [
       'HubSpot',
       'Google Sheets',
@@ -725,65 +706,55 @@ const attributeRows = [
 ]
 
 const biasPatterns = [
-  {
-    name: 'Preguntas sugestivas',
-    text: ' que empujan a la persona hacia una respuesta concreta (“¿No crees que…?”).',
-  },
+  { name: 'Preguntas sugestivas', text: ' que empujan a la persona hacia una respuesta concreta (“¿No crees que…?”).' },
   {
     name: 'Preguntas cargadas',
-    text: ' que dan por hecho algo que la persona no ha confirmado (“¿Con qué frecuencia…?”).',
+    text: ' que dan por hecho algo que la persona no ha confirmado (“¿Qué es lo que más te gusta de nuestra app?”).',
   },
   { name: 'Preguntas dobles', text: ' que preguntan dos cosas a la vez (“¿Fue rápido y fácil?”).' },
   {
     name: 'Términos absolutos',
-    text: ' como “siempre”, “nunca” o “todos”, que obligan a responder blanco o negro.',
+    text: ' como “siempre”, “nunca” o “todos”, con los que casi nadie está totalmente de acuerdo.',
   },
-  {
-    name: 'Escalas prescriptivas',
-    text: ' en las que las propias etiquetas llevan un juicio de valor (“excelente / malo”).',
-  },
+  { name: 'Escalas desequilibradas', text: ' con más opciones buenas que malas (“bueno, muy bueno, excelente”).' },
 ]
 
 const comparisonRows = [
   {
+    label: 'Escribir las preguntas',
+    ai: 'La IA las escribe a partir de tu prompt, PDF o imagen',
+    manual: 'Escribes cada pregunta por tu cuenta',
+  },
+  {
     label: 'Tiempo hasta el primer borrador',
-    ai: '~30 segundos con un prompt o un PDF',
-    manual: 'De 60 a 90 minutos escribiendo a mano',
+    ai: 'Por lo general, menos de un minuto',
+    manual: 'Lo que tardes en escribirlo',
   },
   {
-    label: 'Detección de sesgos',
-    ai: 'Señala preguntas sugestivas, dobles, absolutas y prescriptivas antes de publicar',
-    manual: 'Ninguna',
-  },
-  {
-    label: 'Variedad de tipos de preguntas',
-    ai: 'Opción múltiple, opción única, lista desplegable, escala, calificación, NPS, verdadero o falso, abierta',
-    manual: 'Los mismos, configurados a mano en cada pregunta',
+    label: 'Tipos de preguntas',
+    ai: 'Se eligen según tu prompt y puedes cambiar cualquiera',
+    manual: 'Eliges y configuras cada una',
   },
   {
     label: 'Lógica y recorridos',
-    ai: 'La lógica condicional sugerida se aplica sola (lleva a detractores y promotores por caminos distintos)',
+    ai: 'Describes la regla en el editor y la IA la configura',
     manual: 'Se crea a mano, regla por regla',
   },
   {
-    label: 'Coherencia con tu marca',
-    ai: 'La IA reescribe con tu tono de voz cuando subes tu kit de marca',
-    manual: 'Edición manual en cada pregunta',
+    label: 'Adaptarla a tu marca',
+    ai: 'Agrega tu sitio web y Formester toma tu logo, tus colores y tus fuentes',
+    manual: 'Configuras el logo, los colores y las fuentes por tu cuenta',
+  },
+  { label: 'Traducción', ai: 'Traducción con IA a más de 80 idiomas', manual: 'Traduces cada pregunta por tu cuenta' },
+  {
+    label: 'Usar tu propio documento',
+    ai: 'Lee tu PDF y escribe preguntas a partir de él',
+    manual: 'Copias los detalles por tu cuenta',
   },
   {
-    label: 'Varios idiomas',
-    ai: 'Más de 180 idiomas con traducción con IA, que se mantiene al día cuando editas',
-    manual: 'Traducir a mano o pagar por idioma',
-  },
-  {
-    label: 'Borradores basados en tu material',
-    ai: 'Lee un PDF con el brief y redacta preguntas a partir de tu propio material',
-    manual: 'No puede redactar a partir de un brief',
-  },
-  {
-    label: 'Cuándo gana el tradicional',
-    ai: 'Nunca en encuestas del día a día',
-    manual: 'Cuestionarios muy regulados (clínicos, avisos legales) en los que la redacción exacta es obligatoria',
+    label: 'Ideal para',
+    ai: 'Encuestas del día a día en las que quieres empezar rápido',
+    manual: 'Cuestionarios clínicos o legales en los que la redacción exacta es fija',
   },
 ]
 
@@ -799,9 +770,9 @@ const stepsTitle = [{ text: 'Cómo crear una encuesta con IA en cuatro pasos', h
 const steps = [
   {
     id: 1,
-    title: 'Escribe tu prompt',
+    title: 'Describe tu encuesta',
     description_markdown:
-      'Escribe un prompt, sube un PDF con el brief o elige una plantilla. Sé tan específico como quieras. “Encuesta trimestral de compromiso para un equipo de ventas de 40 personas, 8 preguntas, escala de Likert y dos abiertas” da un mejor borrador que “hazme una encuesta para empleados”.',
+      'Escribe un prompt, sube un PDF o una imagen, o elige una plantilla. Di para quién es la encuesta, qué quieres saber y cuántas preguntas necesitas. Cuanto más le cuentes, menos tendrás que editar.',
     cardImage: strapiImage(
       'ai_survey1_d2f9d4b592.svg',
       'Captura del generador de encuestas con IA de Formester',
@@ -825,23 +796,23 @@ const steps = [
     id: 3,
     title: 'Envíala como enlace, código QR o insertada en tu sitio',
     description_markdown:
-      'Comparte un enlace público, un código QR para escanear o inserta la encuesta en cualquier sitio con seis diseños (estándar, ventana emergente, barra lateral, pestaña lateral, popover y pantalla completa). Las integraciones nativas con HubSpot, Google Sheets, Slack, Stripe y Calendly se activan con cada envío.',
+      'Comparte un enlace público, imprime un código QR o inserta la encuesta en tu sitio web. También puedes enviar cada respuesta a herramientas como HubSpot, Google Sheets y Slack.',
     cardImage: strapiImage('Component_926_734dda95ed.svg', 'Captura de los envíos parciales en Formester', 682, 522),
   },
   {
     id: 4,
     title: 'Analiza los resultados',
-    description_markdown: `Sigue las respuestas en tiempo real en el panel de **[analítica de formularios](${lp('/features/form-analytics/')})**. Exporta los resultados a CSV o Google Sheets para analizarlos más a fondo. Usa los envíos parciales para ver las respuestas incompletas o abandonadas.`,
+    description_markdown: `Mira en la **[analítica de formularios](${lp('/features/form-analytics/')})** cuántas personas terminaron tu encuesta y dónde la dejaron las demás. Exporta las respuestas en CSV cuando quieras revisarlas a fondo.`,
     cardImage: strapiImage('Component_925_1_ee09d93084.svg', 'Captura de los envíos parciales en Formester', 682, 522),
   },
 ]
 
-const extrasTitle = [{ text: 'Funciones avanzadas para tus encuestas con IA', highlight: false }]
+const extrasTitle = [{ text: 'Más funciones para tus encuestas', highlight: false }]
 const extras = [
   {
     id: 1,
     title: 'Encuestas sin conexión',
-    description_markdown: `¿Sin internet? No hay problema. Las personas pueden **[completar encuestas sin conexión](${lp('/features/offline-forms/')})**. Cuando vuelve la conexión, las respuestas se sincronizan automáticamente.`,
+    description_markdown: `Las personas pueden **[completar tu encuesta sin conexión](${lp('/features/offline-forms/')})**. Sus respuestas se sincronizan cuando se vuelven a conectar.`,
     cardImage: strapiImage(
       'offiline_forms_hero_illustration_d85eb96a5d.svg',
       'Captura de los formularios sin conexión de Formester',
@@ -852,7 +823,7 @@ const extras = [
   {
     id: 2,
     title: 'Generador de códigos QR',
-    description_markdown: `Cada encuesta tiene un **[código QR único](${lp('/features/qr-code-generator/')})**, así las personas pueden abrirla y completarla con solo escanearlo.`,
+    description_markdown: `Cada encuesta tiene su propio **[código QR](${lp('/features/qr-code-generator/')})**. Imprímelo en un cartel, un recibo o un folleto, y las personas lo escanean para abrir la encuesta.`,
     cardImage: strapiImage(
       'Component_925_3_35ae251d81.svg',
       'Captura de cómo compartir un código QR personalizado en Formester',
@@ -863,7 +834,7 @@ const extras = [
   {
     id: 3,
     title: 'Respuesta automática por correo',
-    description_markdown: `Envía automáticamente correos de confirmación, de agradecimiento o de seguimiento a quienes responden con la **[respuesta automática por correo](${lp('/features/autoresponder-email/')})**. También puedes recibir avisos al instante cuando llegan respuestas nuevas.`,
+    description_markdown: `Envía un correo de agradecimiento o de confirmación después de cada respuesta con la **[respuesta automática por correo](${lp('/features/autoresponder-email/')})**. Tú también puedes recibir un correo por cada respuesta nueva.`,
     cardImage: strapiImage(
       'easy_email_builder_illus_f925072ee7.svg',
       'Captura de la respuesta automática por correo de Formester',
@@ -874,7 +845,7 @@ const extras = [
   {
     id: 4,
     title: 'Conéctate con más de 1.000 apps',
-    description_markdown: `Conecta Google Sheets, Slack, HubSpot, Zapier y más para **[automatizar flujos de trabajo](${lp('/integrations/')})** y sacar conclusiones sin esfuerzo.`,
+    description_markdown: `Agrega cada respuesta a una hoja de Google Sheets, publícala en Slack o crea un contacto en HubSpot. **[Ver todas las integraciones](${lp('/integrations/')})**.`,
     cardImage: strapiImage(
       'Component_925_14616b0736.svg',
       'Captura de la pantalla para publicar un formulario en Formester',
@@ -888,42 +859,42 @@ const personas = [
   {
     icon: IconLock,
     title: 'Equipos de RR. HH.',
-    body: 'Haz encuestas trimestrales de compromiso, eNPS, entrevistas de salida y seguimiento de la incorporación. Sube como PDF una descripción de puesto o el documento de valores, y la IA mantiene el mismo lenguaje durante todo el ciclo.',
+    body: 'Haz encuestas trimestrales de compromiso, eNPS, entrevistas de salida y seguimiento de la incorporación. Sube los valores de tu empresa en PDF y pide preguntas basadas en ellos.',
     link: 'Plantilla de compromiso de empleados',
     path: '/templates/employee-engagement-survey-template-17645/',
   },
   {
     icon: IconCardSplit,
     title: 'Marketing',
-    body: 'Valida tu posicionamiento y tus mensajes, mide el reconocimiento de marca y reúne opiniones después de una campaña. La IA reescribe las preguntas con el tono de tu marca para que no suenen a empresa de estudios de mercado.',
+    body: 'Valida tu posicionamiento y tus mensajes, mide el reconocimiento de marca y reúne opiniones después de una campaña. Agrega tu logo y tus colores para que la encuesta se vea como tu marca.',
     link: 'Plantilla de reconocimiento de marca',
     path: '/templates/brand-awareness-survey-template-1659/',
   },
   {
     icon: IconGridFour,
     title: 'Gerentes de producto',
-    body: 'Comprueba si una función es útil antes de crearla, valida nombres y encuentra la pregunta que tu hoja de ruta ya necesita. Pega un PRD y la encuesta llega a las personas correctas en menos de una hora.',
+    body: 'Comprueba si una función es útil antes de crearla, valida nombres y averigua qué crear después. Sube tu plan de producto en PDF para recibir preguntas sobre él.',
     link: 'Plantilla de opiniones de clientes',
     path: '/templates/customer-feedback-survey-17647/',
   },
   {
     icon: IconUser,
     title: 'Éxito del cliente',
-    body: 'NPS, CSAT, puntuación de riesgo de cancelación y encuestas después de resolver un caso. La lógica condicional lleva automáticamente a detractores y promotores al seguimiento correcto.',
+    body: 'Envía encuestas NPS, CSAT y de seguimiento de soporte. Usa la lógica condicional para preguntar a los clientes insatisfechos qué salió mal.',
     link: 'Plantilla de satisfacción del cliente',
     path: '/templates/customer-satisfaction-survey-696/',
   },
   {
     icon: IconSearch,
     title: 'Investigación',
-    body: 'Haz estudios de mercado, encuestas de selección de participantes y seguimiento de grupos a lo largo del tiempo. La IA te ayuda a evitar los cuatro sesgos más comunes (preguntas sugestivas, dobles, absolutas y prescriptivas) antes de publicar.',
+    body: 'Haz estudios de mercado, encuestas de selección de participantes y seguimiento de grupos a lo largo del tiempo. Empieza con un borrador y ajusta la redacción a tu método.',
     link: 'Plantilla de comportamiento del consumidor',
     path: '/templates/consumer-behavior-survey-20056/',
   },
   {
     icon: IconGradCap,
     title: 'Docentes y capacitadores',
-    body: 'Opiniones sobre el curso, evaluación de docentes, evaluación después de una capacitación y reflexión de fin de período. Convierte la misma encuesta en un quiz con un clic cuando necesites puntuar las respuestas.',
+    body: 'Opiniones sobre el curso, evaluación de docentes, evaluación después de una capacitación y reflexión de fin de período. Agrega puntos a las preguntas cuando necesites un quiz.',
     link: 'Plantilla de evaluación de cursos',
     path: '/templates/detailed-course-evaluation-survey-69254/',
   },
@@ -1019,7 +990,7 @@ const moreTools = [
   {
     icon: IconGlobeLines,
     name: 'Formularios multilingües con IA',
-    desc: 'Un formulario de origen, más de 180 idiomas, siempre al día.',
+    desc: 'Traduce un formulario a más de 80 idiomas.',
     path: '/ai-powered-multilingual-forms/',
   },
   {
@@ -1035,63 +1006,67 @@ const faqTitle = [{ text: 'Preguntas frecuentes', highlight: false }]
 const faqList = [
   {
     header: '¿Cómo ayuda la IA a crear encuestas?',
-    body: 'La IA de Formester genera preguntas adecuadas, mejora la estructura y crea encuestas listas para usar a partir de lo que le das.',
+    body: 'Describes lo que quieres saber y la IA escribe las preguntas, las opciones de respuesta y las escalas de calificación. Después editas el borrador en lugar de escribir cada pregunta por tu cuenta.',
   },
   {
     header: '¿Puedo editar las preguntas de la encuesta que genera la IA?',
     body: 'Sí. Puedes personalizar las preguntas por completo, agregar otras y ajustar el diseño en cualquier momento.',
   },
   {
+    header: '¿Puedo usarla para crear un cuestionario con IA?',
+    body: 'Sí. Pide un cuestionario en tu prompt y lo escribe de la misma forma. Puedes compartirlo con un enlace o un código QR, y las respuestas se guardan en tu panel.',
+  },
+  {
     header: '¿Es gratis crear encuestas con la IA de Formester?',
-    body: 'Sí. Puedes usar gratis las funciones básicas de encuestas con IA. Las herramientas avanzadas están en los planes de pago.',
+    body: 'Sí. Puedes crear, compartir y recibir respuestas gratis, sin tarjeta de crédito. Algunas funciones requieren un plan de pago, y la página de precios indica cuáles.',
   },
   {
     header: '¿Puedo convertir mi encuesta en un quiz o una votación?',
-    body: 'Sí, las dos cosas. En el mismo editor, una encuesta se convierte en un quiz con puntuación, con puntos ponderados, nota mínima y temporizador. Con un clic, se convierte en una votación de una sola pregunta para insertar en redes sociales o en un popover con pestaña lateral.',
+    body: 'Sí. Agrega puntos a las preguntas para convertir la encuesta en un quiz, con temporizador si lo necesitas. Para una votación, deja una sola pregunta y compártela.',
   },
   {
     header: '¿Qué acepta el generador de encuestas con IA?',
-    body: 'Tres cosas. Un prompt en texto simple (escribe lo que necesitas con tus palabras), una lista de preguntas (Formester las reordena, edita y estructura) o un PDF con el brief (la IA lee el archivo y redacta preguntas a partir de tu propio material). Hoy no acepta DOCX, PowerPoint, imágenes ni URL públicas.',
+    body: 'Puedes escribir un prompt, pegar preguntas que ya tienes o subir un PDF o una imagen. Los archivos de Word y PowerPoint se deben guardar antes como PDF.',
   },
   {
     header: '¿Qué tipos de preguntas genera la IA?',
-    body: 'Opción múltiple, opción única y lista desplegable. Verdadero o falso se crea como opción única con Verdadero y Falso como las dos opciones. Las preguntas abiertas, las escalas, las calificaciones, el NPS y las fechas se agregan en el editor con un clic.',
+    body: 'Opción única, opción múltiple, lista desplegable, escalas de calificación, estrellas, clasificación, matriz, fechas y preguntas abiertas cortas o largas. En el editor puedes cambiar cualquier pregunta a otro tipo.',
   },
   {
-    header: '¿Qué incluye realmente el plan gratuito?',
-    body: 'Formularios ilimitados, respuestas ilimitadas, el generador de encuestas con IA, todos los tipos de campo, análisis de abandono y cobro de pagos. Las encuestas del plan gratuito muestran la marca de Formester. Puedes quitarla desde el plan Personal, por US$13 al mes (dólares estadounidenses).',
+    header: '¿Qué incluye el plan gratuito?',
+    body: 'Formularios y respuestas ilimitados, el generador de encuestas con IA, todos los tipos de preguntas y el análisis de abandono. Las encuestas gratuitas muestran la marca de Formester.',
   },
   {
     header: '¿Qué hace Formester con los datos que le doy a la IA?',
-    body: 'Los Datos del Cliente no se usan para entrenar modelos de IA, mostrar anuncios, hacer marketing ni alimentar analítica, según la sección 4.4 de nuestro DPA. El motor de IA es Google Gemini, que aparece en la lista de subencargados del mismo DPA. Cumplimos con el RGPD, el RGPD del Reino Unido y la CCPA. Los datos viajan por TLS, están cifrados en reposo y los de pago tienen una capa adicional de AES-256 a través de Stripe.',
+    body: 'No usamos tus datos para entrenamiento, publicidad, analítica ni marketing, y así lo dice nuestro Data Processing Agreement (DPA). Las solicitudes de IA pasan por OpenRouter, que aparece en la lista de subencargados de ese acuerdo. Los datos viajan por TLS y están cifrados en reposo.',
   },
   {
     header: '¿Cómo comparto una encuesta creada con IA?',
-    body: 'Tienes tres opciones: un enlace público (con contraseña opcional), un código QR (se descarga en PNG, JPEG o SVG y puedes cambiar el color) o un código para insertarla con seis diseños: estándar, ventana emergente, barra lateral, pestaña lateral, popover y pantalla completa. El enlace lo puedes enviar por correo, redes sociales o tu sitio web. La encuesta insertada funciona en Webflow, WordPress, Wix, Shopify, Canva o cualquier HTML propio.',
+    body: 'Comparte un enlace público, descarga un código QR en PNG, JPEG o SVG, o inserta la encuesta en tu sitio web. Se puede insertar en Webflow, WordPress, Wix, Shopify, Canva y cualquier sitio que acepte HTML propio.',
   },
   {
     header: '¿Puedo hacer una encuesta en otro idioma?',
-    body: 'Sí. La traducción con IA admite más de 180 idiomas a partir de una sola encuesta, y las traducciones se mantienen al día si editas la original. También puedes traducir a mano campo por campo si quieres controlar por completo la redacción.',
+    body: 'Sí. Escribe tu prompt en tu idioma y la IA escribe las preguntas en ese idioma. La traducción con IA también admite más de 80 idiomas, y puedes editar cualquier pregunta traducida.',
   },
   {
     header: '¿Qué integraciones se activan automáticamente con cada respuesta nueva?',
-    body: 'Nativas: HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4 y GTM. Los webhooks se activan cuando un envío se crea, se actualiza o se elimina. Zapier cubre todo lo demás con más de 1.000 apps. También puedes prellenar encuestas con datos de Google Sheets, Airtable, Notion, Excel y la mayoría de los CRM.',
+    body: 'Formester se conecta con HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4 y GTM. Los webhooks pueden enviar las respuestas nuevas, actualizadas y eliminadas a tus propios sistemas. Zapier conecta más de 1.000 apps más.',
   },
   {
     header: '¿Qué tan precisas son las preguntas de encuesta generadas con IA?',
-    body: 'Un estudio de 2025 en BMC Medical Education encontró que el 22% de las preguntas redactadas con IA en las que hay que elegir la mejor respuesta se podía usar tal cual, el 47% necesitaba cambios menores y el 31% había que rehacerlo por completo. Otro estudio de 2025, en Current Psychology, encontró que cerca de dos tercios de las preguntas de encuesta generadas con IA mostraban buenas propiedades psicométricas (cargas factoriales superiores a 0,40) y que un tercio equivalía a instrumentos establecidos escritos por personas. Dicho con honestidad: la IA te da rápido un buen borrador. El editor te da una encuesta que vale la pena enviar.',
+    body: 'Tómalas como un primer borrador. A la IA se le puede escapar el contexto o puede redactar una pregunta que empuje hacia una respuesta, así que lee cada una antes de compartir la encuesta.',
   },
   {
     header: '¿Se puede completar una encuesta sin conexión?',
-    body: 'Sí. Con el modo sin conexión de Formester, las personas pueden completar una encuesta sin internet. Las respuestas se sincronizan automáticamente cuando el dispositivo se vuelve a conectar. Útil para trabajo de campo, encuestas en tiendas, congresos y recolección de datos en zonas rurales.',
+    body: 'Sí. Las personas pueden completar tu encuesta sin internet, y sus respuestas se sincronizan cuando el dispositivo se vuelve a conectar. Es útil para trabajo de campo, encuestas en tiendas y eventos con mal wifi.',
   },
 ]
 
 const cta = {
   title: [{ text: '¿Quieres crear tu próxima encuesta?' }],
-  description: 'Accede a IA avanzada, formularios ilimitados y más. Consulta los detalles en la página de precios.',
+  description: 'Describe lo que quieres saber, edita el borrador y compártelo. Es gratis y sin tarjeta de crédito.',
   // Without a link the button opens the Spanish sign-up.
-  buttons: [{ text: 'Empezar gratis' }],
+  buttons: [{ text: 'Crear una encuesta gratis' }],
 }
 
 // "$13" -> "13", for the structured data.
@@ -1108,7 +1083,7 @@ useHead({
       hid: 'keywords',
       name: 'keywords',
       content:
-        'encuestas con IA, IA para crear encuestas, crear encuesta con IA, generador de encuestas con IA, preguntas para encuestas',
+        'creador de encuestas, creador de encuestas con IA, encuestas con IA, IA para crear encuestas, crear encuesta con IA, generador de encuestas con IA, preguntas para encuestas',
     },
     { hid: 'og:site_name', property: 'og:site_name', content: 'Formester' },
     { hid: 'og:type', property: 'og:type', content: 'website' },
@@ -1190,7 +1165,7 @@ useJsonld({
       name: 'Generador de encuestas con IA de Formester',
       inLanguage: 'es',
       description:
-        'Generador de encuestas con IA gratuito que convierte un prompt, un PDF o una lista de preguntas en una encuesta que funciona. Edítala antes de publicar, envíala en más de 180 idiomas y recibe respuestas con o sin conexión.',
+        'Generador de encuestas con IA gratuito que convierte un prompt, un PDF, una imagen o tu propia lista de preguntas en una encuesta. Edita las preguntas y comparte la encuesta con un enlace, un código QR o insertada en tu sitio.',
       publisher: { '@id': 'https://formester.com/#organization' },
       offers: [englishPlans.free, englishPlans.personalMonthly, englishPlans.businessMonthly].map((plan, i) => ({
         '@type': 'Offer',
