@@ -366,7 +366,7 @@ const featureCards = [
     title: 'Speichern und fortfahren',
     body: 'Befragte speichern ein langes Formular und füllen es später fertig aus.',
     link: lp('/features/save-and-continue/'),
-    linkText: 'Speichern und fortfahren (Englisch)',
+    linkText: 'Formular zwischenspeichern',
   },
   {
     tag: 'Business-Tarif',

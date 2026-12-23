@@ -119,9 +119,7 @@
                   <p>
                     Ajustez les mises en page, les couleurs et les polices pour que le formulaire s’intègre parfaitement
                     à votre site Canva. Ajoutez des fonctions avancées comme la logique conditionnelle, les formulaires
-                    en plusieurs étapes et l’<a :href="lp('/features/file-upload-forms/')"
-                      >import de fichiers (en anglais)</a
-                    >.
+                    en plusieurs étapes et l’<a :href="lp('/features/file-upload-forms/')">import de fichiers</a>.
                   </p>
                 </div>
                 <div class="fpl-fs-media">
@@ -193,8 +191,8 @@
                   <p>
                     Transformez vos formulaires Canva en bons de commande, pages de dons ou formulaires d’inscription en
                     acceptant des
-                    <a :href="lp('/features/online-payments/')">paiements sécurisés par PayPal et Stripe (en anglais)</a
-                    >. Aucune configuration supplémentaire : activez les paiements et commencez à encaisser.
+                    <a :href="lp('/features/online-payments/')">paiements sécurisés par PayPal et Stripe</a>. Aucune
+                    configuration supplémentaire : activez les paiements et commencez à encaisser.
                   </p>
                 </div>
                 <div class="fpl-card">
@@ -207,9 +205,9 @@
                   <p>
                     Envoyez automatiquement un e-mail de confirmation aux personnes qui remplissent un formulaire, grâce
                     à la
-                    <a :href="lp('/features/autoresponder-email/')">réponse automatique par e-mail (en anglais)</a>.
-                    Vous pouvez personnaliser ces e-mails avec des messages sur mesure, des pièces jointes ou des
-                    consignes de suivi.
+                    <a :href="lp('/features/autoresponder-email/')">réponse automatique par e-mail</a>. Vous pouvez
+                    personnaliser ces e-mails avec des messages sur mesure, des pièces jointes ou des consignes de
+                    suivi.
                   </p>
                 </div>
                 <div class="fpl-card">

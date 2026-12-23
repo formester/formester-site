@@ -12,16 +12,16 @@
     "constants/plan.js": "e1686c2a1afa37273cec71dec7dd63dbfe6226db"
   },
   "i18n/messages/de.js": {
-    "i18n/messages/en.js": "ece3dc3deb0c644bff98fed540a8505b1ab22983"
+    "i18n/messages/en.js": "0e462620ef9ec1e35b5a5599b201d1325a922c15"
   },
   "i18n/messages/es.js": {
-    "i18n/messages/en.js": "ece3dc3deb0c644bff98fed540a8505b1ab22983"
+    "i18n/messages/en.js": "0e462620ef9ec1e35b5a5599b201d1325a922c15"
   },
   "i18n/messages/fr.js": {
-    "i18n/messages/en.js": "ece3dc3deb0c644bff98fed540a8505b1ab22983"
+    "i18n/messages/en.js": "0e462620ef9ec1e35b5a5599b201d1325a922c15"
   },
   "i18n/messages/pt.js": {
-    "i18n/messages/en.js": "ece3dc3deb0c644bff98fed540a8505b1ab22983"
+    "i18n/messages/en.js": "0e462620ef9ec1e35b5a5599b201d1325a922c15"
   },
   "pages/ai-form-generator.de.vue": {
     "pages/ai-form-generator.vue": "e4b708bc8c9da086361636bd741f8a1878db9827"
@@ -106,6 +106,18 @@
   },
   "pages/contract-generator.pt.vue": {
     "pages/contract-generator.vue": "3cc6352f978d0470156508f5380c018e53525462"
+  },
+  "pages/features/approvals.de.vue": {
+    "pages/features/approvals.vue": "6d9053fa9a973d2119cf7a9cebc215fbba70f5ba"
+  },
+  "pages/features/approvals.es.vue": {
+    "pages/features/approvals.vue": "6d9053fa9a973d2119cf7a9cebc215fbba70f5ba"
+  },
+  "pages/features/approvals.fr.vue": {
+    "pages/features/approvals.vue": "6d9053fa9a973d2119cf7a9cebc215fbba70f5ba"
+  },
+  "pages/features/approvals.pt.vue": {
+    "pages/features/approvals.vue": "6d9053fa9a973d2119cf7a9cebc215fbba70f5ba"
   },
   "pages/features/autoresponder-email.de.vue": {
     "pages/features/autoresponder-email.vue": "5da93779ddc02e2768402af44200c4a47f77297c"
@@ -227,6 +239,18 @@
   "pages/features/qr-code-generator.pt.vue": {
     "pages/features/qr-code-generator.vue": "00a3456d8928c2849757162a6d786f7047749c24"
   },
+  "pages/features/save-and-continue.de.vue": {
+    "pages/features/save-and-continue.vue": "5cc6eb41be85d1c4e2ce64fcc745e3c6810817b2"
+  },
+  "pages/features/save-and-continue.es.vue": {
+    "pages/features/save-and-continue.vue": "5cc6eb41be85d1c4e2ce64fcc745e3c6810817b2"
+  },
+  "pages/features/save-and-continue.fr.vue": {
+    "pages/features/save-and-continue.vue": "5cc6eb41be85d1c4e2ce64fcc745e3c6810817b2"
+  },
+  "pages/features/save-and-continue.pt.vue": {
+    "pages/features/save-and-continue.vue": "5cc6eb41be85d1c4e2ce64fcc745e3c6810817b2"
+  },
   "pages/formstack-alternative.de.vue": {
     "pages/formstack-alternative.vue": "f4ecc717fff53cacfe6b3f018ab825637c74c60b"
   },
@@ -286,6 +310,78 @@
   },
   "pages/inspection-form-builder.pt.vue": {
     "pages/inspection-form-builder.vue": "b56caa717df0dbace54fcc98a498202cc736e376"
+  },
+  "pages/integrations/google-sheets.de.vue": {
+    "pages/integrations/google-sheets.vue": "8e4e71cd0115442860c75235abca8959a1333533"
+  },
+  "pages/integrations/google-sheets.es.vue": {
+    "pages/integrations/google-sheets.vue": "8e4e71cd0115442860c75235abca8959a1333533"
+  },
+  "pages/integrations/google-sheets.fr.vue": {
+    "pages/integrations/google-sheets.vue": "8e4e71cd0115442860c75235abca8959a1333533"
+  },
+  "pages/integrations/google-sheets.pt.vue": {
+    "pages/integrations/google-sheets.vue": "8e4e71cd0115442860c75235abca8959a1333533"
+  },
+  "pages/integrations/hubspot.de.vue": {
+    "pages/integrations/hubspot.vue": "c9671b224a3f5734c28f059578295555f4be2344"
+  },
+  "pages/integrations/hubspot.es.vue": {
+    "pages/integrations/hubspot.vue": "c9671b224a3f5734c28f059578295555f4be2344"
+  },
+  "pages/integrations/hubspot.fr.vue": {
+    "pages/integrations/hubspot.vue": "c9671b224a3f5734c28f059578295555f4be2344"
+  },
+  "pages/integrations/hubspot.pt.vue": {
+    "pages/integrations/hubspot.vue": "c9671b224a3f5734c28f059578295555f4be2344"
+  },
+  "pages/integrations/index.de.vue": {
+    "pages/integrations/index.vue": "7ad5d6cb88f5cdca36fcfda67a877ab62fca775c"
+  },
+  "pages/integrations/index.es.vue": {
+    "pages/integrations/index.vue": "7ad5d6cb88f5cdca36fcfda67a877ab62fca775c"
+  },
+  "pages/integrations/index.fr.vue": {
+    "pages/integrations/index.vue": "7ad5d6cb88f5cdca36fcfda67a877ab62fca775c"
+  },
+  "pages/integrations/index.pt.vue": {
+    "pages/integrations/index.vue": "7ad5d6cb88f5cdca36fcfda67a877ab62fca775c"
+  },
+  "pages/integrations/mailchimp.de.vue": {
+    "pages/integrations/mailchimp.vue": "f194d67e1731e3fe1e2211b27d351bc8f030c850"
+  },
+  "pages/integrations/mailchimp.es.vue": {
+    "pages/integrations/mailchimp.vue": "f194d67e1731e3fe1e2211b27d351bc8f030c850"
+  },
+  "pages/integrations/mailchimp.fr.vue": {
+    "pages/integrations/mailchimp.vue": "f194d67e1731e3fe1e2211b27d351bc8f030c850"
+  },
+  "pages/integrations/mailchimp.pt.vue": {
+    "pages/integrations/mailchimp.vue": "f194d67e1731e3fe1e2211b27d351bc8f030c850"
+  },
+  "pages/integrations/slack.de.vue": {
+    "pages/integrations/slack.vue": "28e35b41c0c1478afbc8416099f0b4443f16dcd1"
+  },
+  "pages/integrations/slack.es.vue": {
+    "pages/integrations/slack.vue": "28e35b41c0c1478afbc8416099f0b4443f16dcd1"
+  },
+  "pages/integrations/slack.fr.vue": {
+    "pages/integrations/slack.vue": "28e35b41c0c1478afbc8416099f0b4443f16dcd1"
+  },
+  "pages/integrations/slack.pt.vue": {
+    "pages/integrations/slack.vue": "28e35b41c0c1478afbc8416099f0b4443f16dcd1"
+  },
+  "pages/integrations/stripe.de.vue": {
+    "pages/integrations/stripe.vue": "5d8637b920cc2da6db72f08c53413bbbae00b7a8"
+  },
+  "pages/integrations/stripe.es.vue": {
+    "pages/integrations/stripe.vue": "5d8637b920cc2da6db72f08c53413bbbae00b7a8"
+  },
+  "pages/integrations/stripe.fr.vue": {
+    "pages/integrations/stripe.vue": "5d8637b920cc2da6db72f08c53413bbbae00b7a8"
+  },
+  "pages/integrations/stripe.pt.vue": {
+    "pages/integrations/stripe.vue": "5d8637b920cc2da6db72f08c53413bbbae00b7a8"
   },
   "pages/jotform-alternative.de.vue": {
     "pages/jotform-alternative.vue": "69440f8d85e9a64152b5eeafe8227511684c87ac"

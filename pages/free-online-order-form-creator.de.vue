@@ -1299,7 +1299,7 @@
                   >stripe</span
                 >
                 <div>
-                  <h3 class="fmstr-cmp-foof-rel__title">Stripe-Integration (Englisch)</h3>
+                  <h3 class="fmstr-cmp-foof-rel__title">Stripe-Integration</h3>
                   <p class="fmstr-cmp-foof-rel__copy">So sieht die Verbindung mit Stripe aus.</p>
                 </div></a
               >
