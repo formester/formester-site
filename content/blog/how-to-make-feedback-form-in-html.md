@@ -992,7 +992,7 @@ outline-offset: 1px;
 
 </div>
 
-<p class="fmstr-cmp-ffh-a11y__foot">For edge cases (fieldsets, error summaries, custom controls), the <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form">MDN <code>&lt;form&gt;</code> reference</a> is the canonical source.</p>
+<p class="fmstr-cmp-ffh-a11y__foot">For edge cases (fieldsets, error summaries, custom controls), the <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form">MDN <code>&lt;form&gt;</code> reference</a> is the canonical source. Once your form is live, run the page through a free <a href="https://thefrontkit.com/tools/accessibility-checker">website accessibility checker</a> to catch missing labels and other common problems before people run into them.</p>
 </div>
 </section>
 
