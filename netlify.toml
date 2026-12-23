@@ -4,5 +4,5 @@
 
 [build.environment]
   NODE_VERSION = "20"
-  NODE_OPTIONS = "--max-old-space-size=6144"
+  NODE_OPTIONS = "--max-old-space-size=3072"
   PRERENDER_CONCURRENCY = "16"

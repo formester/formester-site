@@ -1,4 +1,5 @@
 import getTemplatesAndCategories, { getCategorieRoutes } from '@/utils/getTemplatesAndCategories'
+import { slimTemplateCategories, toTemplateCard } from '@/utils/listingData'
 
 const POPULAR_CATEGORY_ROUTE = '/templates/categories/popular'
 
@@ -23,8 +24,8 @@ export const useTemplateData = async () => {
       const totalPages = Math.ceil(totalTemplates / itemsPerPage)
 
       return {
-        templates,
-        categories,
+        templates: templates.map(toTemplateCard),
+        categories: slimTemplateCategories(categories),
         totalPages,
         itemsPerPage,
       }

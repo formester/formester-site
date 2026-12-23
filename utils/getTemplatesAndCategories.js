@@ -2,6 +2,7 @@ import { APP_URL } from '../constants/urls.js'
 import { pdfTemplates } from '../constants/pdf-templates.js'
 import fetchWithRetry from './fetchWithRetry.js'
 import { adaptTemplateToV2 } from './adaptTemplateToV2.js'
+import { toTemplateCard } from './listingData.js'
 
 let cachePromise = null
 let categorieRoutesPromise = null
@@ -59,6 +60,12 @@ async function _fetchTemplatesAndCategories(options = {}) {
     adaptTemplateToV2({
       ...template,
       description: template.description || dummyDescription,
+      // The app sends the category's whole landing page here; template pages only name and link it.
+      category: template.category && {
+        id: template.category.id,
+        slug: template.category.slug,
+        name: template.category.name,
+      },
     })
   )
 
@@ -127,7 +134,7 @@ export async function getCategorieRoutes() {
  * @param {number} count - Number of random templates to return (default: 6)
  * @param {string} categorySlug - Optional category slug to filter by
  * @param {Array} specificSlugs - Optional array of specific template slugs to filter by
- * @returns {Array} Array of random templates
+ * @returns {Array} Array of random templates, with only the fields TemplateCard.vue shows
  */
 export const getRandomTemplates = async (count = 6, categorySlug = null, specificSlugs = null) => {
   const { templates } = await getTemplatesAndCategories()
@@ -136,7 +143,7 @@ export const getRandomTemplates = async (count = 6, categorySlug = null, specifi
 
   // Filter by specific slugs if provided (takes priority)
   if (specificSlugs && specificSlugs.length > 0) {
-    return templates.filter((template) => specificSlugs.includes(template.slug))
+    return templates.filter((template) => specificSlugs.includes(template.slug)).map(toTemplateCard)
   }
 
   // Filter by category if provided
@@ -151,7 +158,7 @@ export const getRandomTemplates = async (count = 6, categorySlug = null, specifi
 
   // If requesting more templates than available, return all
   if (count >= filteredTemplates.length) {
-    return filteredTemplates
+    return filteredTemplates.map(toTemplateCard)
   }
 
   // Get random templates using Fisher-Yates shuffle
@@ -161,5 +168,5 @@ export const getRandomTemplates = async (count = 6, categorySlug = null, specifi
     ;[shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]]
   }
 
-  return shuffled.slice(0, count)
+  return shuffled.slice(0, count).map(toTemplateCard)
 }
