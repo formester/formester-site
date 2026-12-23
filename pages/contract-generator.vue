@@ -49,7 +49,7 @@
     <CardGrid
       id="templates"
       eyebrow="Contract templates"
-      description="Each template comes with the form and its contract PDF already connected. Open one, change the wording and branding, and share the link."
+      description="Each template comes with the form and its contract PDF already connected. Open one, change the wording and branding, and share the link. The form is free to use, and the filled PDF needs a paid plan."
       columns="4"
       background="var(--gray-25, #fcfcfd)"
       :title="templatesTitle"
@@ -57,6 +57,15 @@
       class="cg-templates page-component-item"
     />
     <div class="cg-more">
+      <p class="cg-more__list">
+        More templates with a PDF: <NuxtLink to="/templates/business-quote-agreement-57744/">business quote</NuxtLink>,
+        <NuxtLink to="/templates/construction-quote-agreement-57742/">construction quote</NuxtLink>,
+        <NuxtLink to="/templates/roofing-quote-agreement-57743/">roofing quote</NuxtLink>,
+        <NuxtLink to="/templates/landscaping-quote-agreement-58317/">landscaping quote</NuxtLink>,
+        <NuxtLink to="/templates/painting-quote-agreement-58334/">painting quote</NuxtLink>,
+        <NuxtLink to="/templates/cleaning-quote-agreement-58333/">cleaning quote</NuxtLink> and
+        <NuxtLink to="/templates/prenuptial-agreement-pdf-form-template-49910/">prenuptial agreement</NuxtLink>.
+      </p>
       <NuxtLink to="/templates/categories/contract/" class="cg-more__link">
         Browse all contract templates <span aria-hidden="true">&rarr;</span>
       </NuxtLink>
@@ -148,7 +157,7 @@
     </p>
 
     <CtaDark
-      badge="Business plan, from $45/mo"
+      badge="Free to start"
       heading="Turn your next client agreement into a signed PDF"
       description="Build the contract form for free, connect your contract PDF on the Business plan, and share one link."
       :buttons="ctaButtons"
@@ -170,10 +179,10 @@ import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const SIGN_UP_URL = 'https://app.formester.com/users/sign_up'
 const PAGE_URL = 'https://formester.com/contract-generator/'
-const META_TITLE = 'Create a Contract Online Free: Contract Maker | Formester'
+const META_TITLE = 'Online Contract Maker & Generator: Free to Start | Formester'
 const META_DESCRIPTION =
-  'Create a contract online in minutes. Pick a template, let AI build the form, collect e-signatures and get a signed PDF. Build free; signed PDFs on Business.'
-const DATE_MODIFIED = '2026-10-23'
+  'Create a contract online from a template, or let AI build the form. Collect e-signatures for free. Signed contract PDFs are on a paid plan.'
+const DATE_MODIFIED = '2026-12-23'
 const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/4912c71a14006d76_blank-vs-filled-contract.webp'
 
 const BRAND = '#6434d0'
@@ -186,7 +195,7 @@ const mockBox = (label, detail) =>
 
 // Hero: the live AI form generator. It builds the contract form; the PDF is set up in the PDF Editor (Business).
 const heroTitle = [
-  { text: 'Contract generator that turns a simple form into ', highlight: false, color: '#000000', bold: false },
+  { text: 'Online contract maker: turn a form into ', highlight: false, color: '#000000', bold: false },
   { text: 'a signed contract PDF', highlight: true, color: '#000000', bold: false },
 ]
 const heroDescription =
@@ -302,7 +311,7 @@ const exampleDescription =
 
 // Section: contract templates that ship with a connected PDF (constants/pdf-templates.js).
 const templatesTitle = [
-  { text: 'Contract templates with ', highlight: false, color: '#475467', bold: false },
+  { text: 'Free contract templates with ', highlight: false, color: '#475467', bold: false },
   { text: 'the PDF ready', highlight: true, color: '#475467', bold: false },
 ]
 const S3 = 'https://formester-strapi.s3.ap-south-1.amazonaws.com'
@@ -403,6 +412,54 @@ const templateCards = [
       'First page of the service quote agreement PDF that comes with the template',
     ),
     link: '/templates/service-quote-agreement-57745/',
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Construction',
+    tagColor: 'amber',
+    title: 'Construction contract',
+    body: 'Scope, price, payment schedule and deadlines for a building or renovation job.',
+    mockHtml: pdfPreview(
+      'small_construction_contract1_page_0001_aab4848c50.jpg',
+      'First page of the construction contract PDF that comes with the template',
+    ),
+    link: '/templates/construction-contract-agreement-pdf-form-50101/',
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Company',
+    tagColor: 'violet',
+    title: 'LLC operating agreement',
+    body: 'Member roles, ownership shares and how decisions are made.',
+    mockHtml: pdfPreview(
+      'small_operating_agreement_page_0001_7d630d49e0.jpg',
+      'First page of the LLC operating agreement PDF that comes with the template',
+    ),
+    link: '/templates/llc-operating-agreement-pdf-form-50096/',
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Sales',
+    tagColor: 'rose',
+    title: 'Sales quote agreement',
+    body: 'Prices, delivery dates and payment terms for your customer to review.',
+    mockHtml: pdfPreview(
+      'small_sales_quote_page_0001_d838a87e52.jpg',
+      'First page of the sales quote agreement PDF that comes with the template',
+    ),
+    link: '/templates/sales-quote-agreement-58328/',
+    linkText: 'Use this template',
+  },
+  {
+    tag: 'Catering',
+    tagColor: 'green',
+    title: 'Catering quote agreement',
+    body: 'Menu options, price per person and staff charges for an event.',
+    mockHtml: pdfPreview(
+      'small_caterign_page_0001_55f8d412c1.jpg',
+      'First page of the catering quote agreement PDF that comes with the template',
+    ),
+    link: '/templates/catering-quote-agreement-58330/',
     linkText: 'Use this template',
   },
 ]
@@ -630,12 +687,12 @@ const faqList = [
   {
     id: 3,
     header: 'Can I make a contract for free?',
-    body: 'You can start for free. On the free plan, the contract generator lets you build the contract form, generate it with AI, and collect e-signatures. Turning each signed submission into a filled contract PDF needs the Business plan, which costs $45 a month billed yearly or $49 billed monthly.',
+    body: 'Yes, you can start for free. You can build the contract form, generate it with AI and collect e-signatures on the free plan. Turning each signed response into a filled contract PDF needs the Business plan. The pricing page has the current price.',
   },
   {
     id: 4,
     header: 'What types of contracts can I make?',
-    body: 'Any agreement where the other person adds their details and signs: freelance and web design contracts, NDAs, service and business agreements, lease agreements, employment agreements, photography contracts, and service quotes. Each of these has a ready template with the contract PDF already connected.',
+    body: 'Any agreement where the other person adds their details and signs. There are templates with the PDF ready for freelance work, web design, NDAs, partnerships, employment, photography, construction and quotes. For a lease, upload your own PDF and connect it to a form.',
   },
   {
     id: 5,

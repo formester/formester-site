@@ -58,7 +58,7 @@ This can save a lot of time and reduce mistakes by the client.
 
 **4. Allow Digital Signatures**
 Instead of asking clients to print, sign, and scan documents, let them sign forms online. 
-Use the e-signature field, so clients can sign agreements instantly within the form. You can also use the file upload field to collect a picture of the signature.
+Use the e-signature field, so clients can sign agreements instantly within the form. If you need a signed copy as a PDF, a [contract maker](/contract-generator/) fills in your agreement from their answers. You can also use the file upload field to collect a picture of the signature.
 
 **5. Connect Forms to Your CRM**
 Manually entering client details into your system can be a headache. Instead, use a **[workflow automation tool](/blog/best-workflow-automation-tools/)** to connect your form to tools such as HubSpot, Salesforce, or Zoho CRM. This way, every new client’s info is saved automatically.
