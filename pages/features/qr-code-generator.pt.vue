@@ -2,7 +2,7 @@
   <div>
     <HeroV2
       :description="c0_description"
-      trustText="Gere QR codes para seus formulários, grátis para começar"
+      trustText="Grátis para começar. O gerador de QR code está em todos os planos."
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
       blobColorC="#f4efff"
@@ -23,28 +23,46 @@
       class="page-component-item"
     />
 
+    <StickyStepsSection
+      badge="QR code de RSVP"
+      heading="Como fazer um QR code de RSVP"
+      description="Digitar um link longo de um convite em papel é demorado, e alguns convidados não vão fazer isso. Com um QR code, o formulário de confirmação de presença abre assim que eles escaneiam. Os mesmos passos servem para uma pesquisa, uma inscrição ou um formulário de feedback."
+      background="#f9fafb"
+      :steps="c3_steps"
+      :buttons="c3_buttons"
+      class="page-component-item"
+    >
+      <template #body="{ step }">
+        <template v-if="step.link">
+          {{ step.before }}<NuxtLink :to="lp(step.link)" class="qr-step-link">{{ step.linkText }}</NuxtLink
+          >{{ step.description }}
+        </template>
+        <template v-else>{{ step.description }}</template>
+      </template>
+    </StickyStepsSection>
+
+    <CardGrid
+      eyebrow="Impressão"
+      description="Não dá para mudar um código que já está no papel, então confira isto antes."
+      columns="4"
+      :title="printTitle"
+      :cards="printCards"
+      class="page-component-item"
+    />
+
     <CardGrid
       eyebrow="O que você recebe"
       :description="c2_description"
-      columns="3"
+      columns="4"
+      background="var(--bg-grey-50)"
       :title="c2_title"
       :cards="c2_cards"
       class="page-component-item"
     />
 
-    <StickyStepsSection
-      badge="Como funciona"
-      heading="Gere o QR code do seu formulário em quatro passos"
-      description="Crie o formulário, gere o QR code, personalize e compartilhe. As pessoas escaneiam para abrir o formulário, e cada resposta chega direto ao Formester."
-      background="#f9fafb"
-      :steps="c3_steps"
-      :buttons="c3_buttons"
-      class="page-component-item"
-    />
-
     <CardGrid
       eyebrow="Onde funciona melhor"
-      description="Um QR code encontra as pessoas no mundo físico, em um cartaz, em uma mesa ou em uma embalagem, e abre seu formulário no aparelho que já está na mão delas."
+      description="As pessoas escaneiam o código em um cartaz, em uma mesa ou em uma embalagem, e o seu formulário abre no celular delas."
       columns="2"
       :title="c4_title"
       :cards="c4_cards"
@@ -63,7 +81,7 @@
 
     <CtaDark
       badge="Grátis para começar"
-      heading="Compartilhe seu formulário com um scan"
+      heading="Crie seu QR code de RSVP"
       :description="c7_description"
       :buttons="c7_buttons"
       class="page-component-item"
@@ -83,21 +101,24 @@ import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const lp = useLocalePath()
 
+const HERO_QR =
+  "<svg viewBox='0 0 21 21' width='100%' height='100%' shape-rendering='crispEdges' style='display:block;'><rect x='0' y='0' width='1' height='1' fill='#101828'/><rect x='1' y='0' width='1' height='1' fill='#101828'/><rect x='2' y='0' width='1' height='1' fill='#101828'/><rect x='3' y='0' width='1' height='1' fill='#101828'/><rect x='4' y='0' width='1' height='1' fill='#101828'/><rect x='5' y='0' width='1' height='1' fill='#101828'/><rect x='6' y='0' width='1' height='1' fill='#101828'/><rect x='11' y='0' width='1' height='1' fill='#6434d0'/><rect x='12' y='0' width='1' height='1' fill='#101828'/><rect x='14' y='0' width='1' height='1' fill='#101828'/><rect x='15' y='0' width='1' height='1' fill='#101828'/><rect x='16' y='0' width='1' height='1' fill='#101828'/><rect x='17' y='0' width='1' height='1' fill='#101828'/><rect x='18' y='0' width='1' height='1' fill='#101828'/><rect x='19' y='0' width='1' height='1' fill='#101828'/><rect x='20' y='0' width='1' height='1' fill='#101828'/><rect x='0' y='1' width='1' height='1' fill='#101828'/><rect x='6' y='1' width='1' height='1' fill='#101828'/><rect x='10' y='1' width='1' height='1' fill='#6434d0'/><rect x='14' y='1' width='1' height='1' fill='#101828'/><rect x='20' y='1' width='1' height='1' fill='#101828'/><rect x='0' y='2' width='1' height='1' fill='#101828'/><rect x='2' y='2' width='1' height='1' fill='#101828'/><rect x='3' y='2' width='1' height='1' fill='#101828'/><rect x='4' y='2' width='1' height='1' fill='#101828'/><rect x='6' y='2' width='1' height='1' fill='#101828'/><rect x='8' y='2' width='1' height='1' fill='#101828'/><rect x='9' y='2' width='1' height='1' fill='#6434d0'/><rect x='14' y='2' width='1' height='1' fill='#101828'/><rect x='16' y='2' width='1' height='1' fill='#101828'/><rect x='17' y='2' width='1' height='1' fill='#101828'/><rect x='18' y='2' width='1' height='1' fill='#101828'/><rect x='20' y='2' width='1' height='1' fill='#101828'/><rect x='0' y='3' width='1' height='1' fill='#101828'/><rect x='2' y='3' width='1' height='1' fill='#101828'/><rect x='3' y='3' width='1' height='1' fill='#101828'/><rect x='4' y='3' width='1' height='1' fill='#101828'/><rect x='6' y='3' width='1' height='1' fill='#101828'/><rect x='11' y='3' width='1' height='1' fill='#101828'/><rect x='12' y='3' width='1' height='1' fill='#101828'/><rect x='14' y='3' width='1' height='1' fill='#101828'/><rect x='16' y='3' width='1' height='1' fill='#101828'/><rect x='17' y='3' width='1' height='1' fill='#101828'/><rect x='18' y='3' width='1' height='1' fill='#101828'/><rect x='20' y='3' width='1' height='1' fill='#101828'/><rect x='0' y='4' width='1' height='1' fill='#101828'/><rect x='2' y='4' width='1' height='1' fill='#101828'/><rect x='3' y='4' width='1' height='1' fill='#101828'/><rect x='4' y='4' width='1' height='1' fill='#101828'/><rect x='6' y='4' width='1' height='1' fill='#101828'/><rect x='8' y='4' width='1' height='1' fill='#101828'/><rect x='10' y='4' width='1' height='1' fill='#101828'/><rect x='11' y='4' width='1' height='1' fill='#101828'/><rect x='14' y='4' width='1' height='1' fill='#101828'/><rect x='16' y='4' width='1' height='1' fill='#101828'/><rect x='17' y='4' width='1' height='1' fill='#101828'/><rect x='18' y='4' width='1' height='1' fill='#101828'/><rect x='20' y='4' width='1' height='1' fill='#101828'/><rect x='0' y='5' width='1' height='1' fill='#101828'/><rect x='6' y='5' width='1' height='1' fill='#101828'/><rect x='8' y='5' width='1' height='1' fill='#101828'/><rect x='9' y='5' width='1' height='1' fill='#101828'/><rect x='10' y='5' width='1' height='1' fill='#101828'/><rect x='14' y='5' width='1' height='1' fill='#101828'/><rect x='20' y='5' width='1' height='1' fill='#101828'/><rect x='0' y='6' width='1' height='1' fill='#101828'/><rect x='1' y='6' width='1' height='1' fill='#101828'/><rect x='2' y='6' width='1' height='1' fill='#101828'/><rect x='3' y='6' width='1' height='1' fill='#101828'/><rect x='4' y='6' width='1' height='1' fill='#101828'/><rect x='5' y='6' width='1' height='1' fill='#101828'/><rect x='6' y='6' width='1' height='1' fill='#101828'/><rect x='8' y='6' width='1' height='1' fill='#101828'/><rect x='10' y='6' width='1' height='1' fill='#101828'/><rect x='12' y='6' width='1' height='1' fill='#101828'/><rect x='14' y='6' width='1' height='1' fill='#101828'/><rect x='15' y='6' width='1' height='1' fill='#101828'/><rect x='16' y='6' width='1' height='1' fill='#101828'/><rect x='17' y='6' width='1' height='1' fill='#101828'/><rect x='18' y='6' width='1' height='1' fill='#101828'/><rect x='19' y='6' width='1' height='1' fill='#101828'/><rect x='20' y='6' width='1' height='1' fill='#101828'/><rect x='10' y='7' width='1' height='1' fill='#101828'/><rect x='11' y='7' width='1' height='1' fill='#101828'/><rect x='12' y='7' width='1' height='1' fill='#101828'/><rect x='2' y='8' width='1' height='1' fill='#101828'/><rect x='3' y='8' width='1' height='1' fill='#6434d0'/><rect x='6' y='8' width='1' height='1' fill='#101828'/><rect x='8' y='8' width='1' height='1' fill='#101828'/><rect x='9' y='8' width='1' height='1' fill='#101828'/><rect x='13' y='8' width='1' height='1' fill='#101828'/><rect x='14' y='8' width='1' height='1' fill='#6434d0'/><rect x='15' y='8' width='1' height='1' fill='#101828'/><rect x='16' y='8' width='1' height='1' fill='#101828'/><rect x='19' y='8' width='1' height='1' fill='#101828'/><rect x='20' y='8' width='1' height='1' fill='#101828'/><rect x='1' y='9' width='1' height='1' fill='#101828'/><rect x='5' y='9' width='1' height='1' fill='#101828'/><rect x='7' y='9' width='1' height='1' fill='#101828'/><rect x='12' y='9' width='1' height='1' fill='#101828'/><rect x='13' y='9' width='1' height='1' fill='#6434d0'/><rect x='14' y='9' width='1' height='1' fill='#101828'/><rect x='17' y='9' width='1' height='1' fill='#101828'/><rect x='18' y='9' width='1' height='1' fill='#101828'/><rect x='19' y='9' width='1' height='1' fill='#101828'/><rect x='0' y='10' width='1' height='1' fill='#101828'/><rect x='4' y='10' width='1' height='1' fill='#101828'/><rect x='5' y='10' width='1' height='1' fill='#101828'/><rect x='6' y='10' width='1' height='1' fill='#101828'/><rect x='7' y='10' width='1' height='1' fill='#101828'/><rect x='11' y='10' width='1' height='1' fill='#101828'/><rect x='12' y='10' width='1' height='1' fill='#6434d0'/><rect x='16' y='10' width='1' height='1' fill='#101828'/><rect x='17' y='10' width='1' height='1' fill='#101828'/><rect x='18' y='10' width='1' height='1' fill='#101828'/><rect x='19' y='10' width='1' height='1' fill='#101828'/><rect x='0' y='11' width='1' height='1' fill='#6434d0'/><rect x='3' y='11' width='1' height='1' fill='#101828'/><rect x='4' y='11' width='1' height='1' fill='#101828'/><rect x='8' y='11' width='1' height='1' fill='#101828'/><rect x='9' y='11' width='1' height='1' fill='#101828'/><rect x='10' y='11' width='1' height='1' fill='#101828'/><rect x='15' y='11' width='1' height='1' fill='#101828'/><rect x='16' y='11' width='1' height='1' fill='#101828'/><rect x='19' y='11' width='1' height='1' fill='#101828'/><rect x='20' y='11' width='1' height='1' fill='#101828'/><rect x='1' y='12' width='1' height='1' fill='#101828'/><rect x='2' y='12' width='1' height='1' fill='#101828'/><rect x='3' y='12' width='1' height='1' fill='#101828'/><rect x='6' y='12' width='1' height='1' fill='#101828'/><rect x='7' y='12' width='1' height='1' fill='#101828'/><rect x='9' y='12' width='1' height='1' fill='#101828'/><rect x='11' y='12' width='1' height='1' fill='#101828'/><rect x='12' y='12' width='1' height='1' fill='#101828'/><rect x='13' y='12' width='1' height='1' fill='#101828'/><rect x='14' y='12' width='1' height='1' fill='#101828'/><rect x='18' y='12' width='1' height='1' fill='#101828'/><rect x='19' y='12' width='1' height='1' fill='#101828'/><rect x='20' y='12' width='1' height='1' fill='#101828'/><rect x='10' y='13' width='1' height='1' fill='#101828'/><rect x='11' y='13' width='1' height='1' fill='#101828'/><rect x='12' y='13' width='1' height='1' fill='#101828'/><rect x='13' y='13' width='1' height='1' fill='#101828'/><rect x='16' y='13' width='1' height='1' fill='#101828'/><rect x='17' y='13' width='1' height='1' fill='#101828'/><rect x='18' y='13' width='1' height='1' fill='#101828'/><rect x='0' y='14' width='1' height='1' fill='#101828'/><rect x='1' y='14' width='1' height='1' fill='#101828'/><rect x='2' y='14' width='1' height='1' fill='#101828'/><rect x='3' y='14' width='1' height='1' fill='#101828'/><rect x='4' y='14' width='1' height='1' fill='#101828'/><rect x='5' y='14' width='1' height='1' fill='#101828'/><rect x='6' y='14' width='1' height='1' fill='#101828'/><rect x='10' y='14' width='1' height='1' fill='#101828'/><rect x='11' y='14' width='1' height='1' fill='#101828'/><rect x='15' y='14' width='1' height='1' fill='#101828'/><rect x='16' y='14' width='1' height='1' fill='#101828'/><rect x='20' y='14' width='1' height='1' fill='#101828'/><rect x='0' y='15' width='1' height='1' fill='#101828'/><rect x='6' y='15' width='1' height='1' fill='#101828'/><rect x='8' y='15' width='1' height='1' fill='#101828'/><rect x='9' y='15' width='1' height='1' fill='#101828'/><rect x='13' y='15' width='1' height='1' fill='#101828'/><rect x='14' y='15' width='1' height='1' fill='#101828'/><rect x='15' y='15' width='1' height='1' fill='#101828'/><rect x='19' y='15' width='1' height='1' fill='#101828'/><rect x='0' y='16' width='1' height='1' fill='#101828'/><rect x='2' y='16' width='1' height='1' fill='#101828'/><rect x='3' y='16' width='1' height='1' fill='#101828'/><rect x='4' y='16' width='1' height='1' fill='#101828'/><rect x='6' y='16' width='1' height='1' fill='#101828'/><rect x='10' y='16' width='1' height='1' fill='#101828'/><rect x='11' y='16' width='1' height='1' fill='#101828'/><rect x='12' y='16' width='1' height='1' fill='#101828'/><rect x='17' y='16' width='1' height='1' fill='#6434d0'/><rect x='18' y='16' width='1' height='1' fill='#101828'/><rect x='19' y='16' width='1' height='1' fill='#101828'/><rect x='0' y='17' width='1' height='1' fill='#101828'/><rect x='2' y='17' width='1' height='1' fill='#101828'/><rect x='3' y='17' width='1' height='1' fill='#101828'/><rect x='4' y='17' width='1' height='1' fill='#101828'/><rect x='6' y='17' width='1' height='1' fill='#101828'/><rect x='9' y='17' width='1' height='1' fill='#101828'/><rect x='10' y='17' width='1' height='1' fill='#101828'/><rect x='12' y='17' width='1' height='1' fill='#101828'/><rect x='15' y='17' width='1' height='1' fill='#101828'/><rect x='16' y='17' width='1' height='1' fill='#6434d0'/><rect x='17' y='17' width='1' height='1' fill='#101828'/><rect x='20' y='17' width='1' height='1' fill='#101828'/><rect x='0' y='18' width='1' height='1' fill='#101828'/><rect x='2' y='18' width='1' height='1' fill='#101828'/><rect x='3' y='18' width='1' height='1' fill='#101828'/><rect x='4' y='18' width='1' height='1' fill='#101828'/><rect x='6' y='18' width='1' height='1' fill='#101828'/><rect x='8' y='18' width='1' height='1' fill='#101828'/><rect x='9' y='18' width='1' height='1' fill='#101828'/><rect x='12' y='18' width='1' height='1' fill='#101828'/><rect x='13' y='18' width='1' height='1' fill='#101828'/><rect x='14' y='18' width='1' height='1' fill='#101828'/><rect x='15' y='18' width='1' height='1' fill='#6434d0'/><rect x='19' y='18' width='1' height='1' fill='#101828'/><rect x='20' y='18' width='1' height='1' fill='#101828'/><rect x='0' y='19' width='1' height='1' fill='#101828'/><rect x='6' y='19' width='1' height='1' fill='#101828'/><rect x='11' y='19' width='1' height='1' fill='#101828'/><rect x='12' y='19' width='1' height='1' fill='#101828'/><rect x='13' y='19' width='1' height='1' fill='#101828'/><rect x='17' y='19' width='1' height='1' fill='#101828'/><rect x='18' y='19' width='1' height='1' fill='#101828'/><rect x='0' y='20' width='1' height='1' fill='#101828'/><rect x='1' y='20' width='1' height='1' fill='#101828'/><rect x='2' y='20' width='1' height='1' fill='#101828'/><rect x='3' y='20' width='1' height='1' fill='#101828'/><rect x='4' y='20' width='1' height='1' fill='#101828'/><rect x='5' y='20' width='1' height='1' fill='#101828'/><rect x='6' y='20' width='1' height='1' fill='#101828'/><rect x='8' y='20' width='1' height='1' fill='#101828'/><rect x='10' y='20' width='1' height='1' fill='#101828'/><rect x='11' y='20' width='1' height='1' fill='#101828'/><rect x='12' y='20' width='1' height='1' fill='#101828'/><rect x='15' y='20' width='1' height='1' fill='#101828'/><rect x='16' y='20' width='1' height='1' fill='#101828'/><rect x='17' y='20' width='1' height='1' fill='#101828'/><rect x='18' y='20' width='1' height='1' fill='#101828'/></svg>"
+
 const c0_description =
-  'Com o gerador de QR code, crie um código para qualquer formulário, pesquisa ou página de RSVP do Formester. Personalize estilo, cor e formato, baixe e coloque em cartazes, panfletos ou embalagens. As pessoas escaneiam com o celular e o formulário abre na hora, sem digitar link.'
+  'Você vai convidar pessoas para um evento e precisa saber quem vai. Crie um formulário de RSVP no Formester e transforme-o em um QR code para o seu convite. Os convidados escaneiam, o formulário abre no celular e você vê todas as respostas em um só lugar. Funciona do mesmo jeito com pesquisas e formulários de feedback.'
 const c0_mockupHtml =
-  "\u003Cstyle>@keyframes qr-scan{0%,8%{top:6%;opacity:0}14%{opacity:1}50%{top:88%;opacity:1}56%{opacity:0}100%{top:88%;opacity:0}}@keyframes qr-phone{0%,52%{opacity:0;transform:translateY(10px) scale(.97)}66%,100%{opacity:1;transform:translateY(0) scale(1)}}@keyframes qr-beam{0%,52%{opacity:0}66%,100%{opacity:1}}@keyframes qr-blank{0%,60%{opacity:1}70%,100%{opacity:0}}.qr-line{animation:qr-scan 5.5s ease-in-out infinite}.qr-phoneform{animation:qr-phone 5.5s ease-in-out infinite}.qr-beam{animation:qr-beam 5.5s ease-in-out infinite}.qr-blank{animation:qr-blank 5.5s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.qr-line{animation:none;opacity:0}.qr-phoneform{animation:none;opacity:1;transform:none}.qr-beam{animation:none;opacity:1}.qr-blank{animation:none;opacity:0}}\u003C/style><div style='display:grid;grid-template-columns:auto auto auto;gap:14px;align-items:center;justify-content:center;max-width:560px;margin:0 auto;'><div style='background:#fff;border:1px solid #eaecf0;border-radius:16px;box-shadow:0 24px 80px rgba(15,14,26,.14),0 8px 24px rgba(15,14,26,.06);padding:16px;'><div style='font-size:9px;line-height:1;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6434d0;margin-bottom:10px;text-align:center;'>Escaneie para abrir</div><div style='position:relative;width:140px;height:140px;margin:0 auto;background:#fff;border-radius:8px;overflow:hidden;'><div style='position:absolute;inset:9px;'><svg viewBox='0 0 21 21' width='100%' height='100%' shape-rendering='crispEdges' style='display:block;'><rect x='0' y='0' width='1' height='1' fill='#101828'/><rect x='1' y='0' width='1' height='1' fill='#101828'/><rect x='2' y='0' width='1' height='1' fill='#101828'/><rect x='3' y='0' width='1' height='1' fill='#101828'/><rect x='4' y='0' width='1' height='1' fill='#101828'/><rect x='5' y='0' width='1' height='1' fill='#101828'/><rect x='6' y='0' width='1' height='1' fill='#101828'/><rect x='11' y='0' width='1' height='1' fill='#6434d0'/><rect x='12' y='0' width='1' height='1' fill='#101828'/><rect x='14' y='0' width='1' height='1' fill='#101828'/><rect x='15' y='0' width='1' height='1' fill='#101828'/><rect x='16' y='0' width='1' height='1' fill='#101828'/><rect x='17' y='0' width='1' height='1' fill='#101828'/><rect x='18' y='0' width='1' height='1' fill='#101828'/><rect x='19' y='0' width='1' height='1' fill='#101828'/><rect x='20' y='0' width='1' height='1' fill='#101828'/><rect x='0' y='1' width='1' height='1' fill='#101828'/><rect x='6' y='1' width='1' height='1' fill='#101828'/><rect x='10' y='1' width='1' height='1' fill='#6434d0'/><rect x='14' y='1' width='1' height='1' fill='#101828'/><rect x='20' y='1' width='1' height='1' fill='#101828'/><rect x='0' y='2' width='1' height='1' fill='#101828'/><rect x='2' y='2' width='1' height='1' fill='#101828'/><rect x='3' y='2' width='1' height='1' fill='#101828'/><rect x='4' y='2' width='1' height='1' fill='#101828'/><rect x='6' y='2' width='1' height='1' fill='#101828'/><rect x='8' y='2' width='1' height='1' fill='#101828'/><rect x='9' y='2' width='1' height='1' fill='#6434d0'/><rect x='14' y='2' width='1' height='1' fill='#101828'/><rect x='16' y='2' width='1' height='1' fill='#101828'/><rect x='17' y='2' width='1' height='1' fill='#101828'/><rect x='18' y='2' width='1' height='1' fill='#101828'/><rect x='20' y='2' width='1' height='1' fill='#101828'/><rect x='0' y='3' width='1' height='1' fill='#101828'/><rect x='2' y='3' width='1' height='1' fill='#101828'/><rect x='3' y='3' width='1' height='1' fill='#101828'/><rect x='4' y='3' width='1' height='1' fill='#101828'/><rect x='6' y='3' width='1' height='1' fill='#101828'/><rect x='11' y='3' width='1' height='1' fill='#101828'/><rect x='12' y='3' width='1' height='1' fill='#101828'/><rect x='14' y='3' width='1' height='1' fill='#101828'/><rect x='16' y='3' width='1' height='1' fill='#101828'/><rect x='17' y='3' width='1' height='1' fill='#101828'/><rect x='18' y='3' width='1' height='1' fill='#101828'/><rect x='20' y='3' width='1' height='1' fill='#101828'/><rect x='0' y='4' width='1' height='1' fill='#101828'/><rect x='2' y='4' width='1' height='1' fill='#101828'/><rect x='3' y='4' width='1' height='1' fill='#101828'/><rect x='4' y='4' width='1' height='1' fill='#101828'/><rect x='6' y='4' width='1' height='1' fill='#101828'/><rect x='8' y='4' width='1' height='1' fill='#101828'/><rect x='10' y='4' width='1' height='1' fill='#101828'/><rect x='11' y='4' width='1' height='1' fill='#101828'/><rect x='14' y='4' width='1' height='1' fill='#101828'/><rect x='16' y='4' width='1' height='1' fill='#101828'/><rect x='17' y='4' width='1' height='1' fill='#101828'/><rect x='18' y='4' width='1' height='1' fill='#101828'/><rect x='20' y='4' width='1' height='1' fill='#101828'/><rect x='0' y='5' width='1' height='1' fill='#101828'/><rect x='6' y='5' width='1' height='1' fill='#101828'/><rect x='8' y='5' width='1' height='1' fill='#101828'/><rect x='9' y='5' width='1' height='1' fill='#101828'/><rect x='10' y='5' width='1' height='1' fill='#101828'/><rect x='14' y='5' width='1' height='1' fill='#101828'/><rect x='20' y='5' width='1' height='1' fill='#101828'/><rect x='0' y='6' width='1' height='1' fill='#101828'/><rect x='1' y='6' width='1' height='1' fill='#101828'/><rect x='2' y='6' width='1' height='1' fill='#101828'/><rect x='3' y='6' width='1' height='1' fill='#101828'/><rect x='4' y='6' width='1' height='1' fill='#101828'/><rect x='5' y='6' width='1' height='1' fill='#101828'/><rect x='6' y='6' width='1' height='1' fill='#101828'/><rect x='8' y='6' width='1' height='1' fill='#101828'/><rect x='10' y='6' width='1' height='1' fill='#101828'/><rect x='12' y='6' width='1' height='1' fill='#101828'/><rect x='14' y='6' width='1' height='1' fill='#101828'/><rect x='15' y='6' width='1' height='1' fill='#101828'/><rect x='16' y='6' width='1' height='1' fill='#101828'/><rect x='17' y='6' width='1' height='1' fill='#101828'/><rect x='18' y='6' width='1' height='1' fill='#101828'/><rect x='19' y='6' width='1' height='1' fill='#101828'/><rect x='20' y='6' width='1' height='1' fill='#101828'/><rect x='10' y='7' width='1' height='1' fill='#101828'/><rect x='11' y='7' width='1' height='1' fill='#101828'/><rect x='12' y='7' width='1' height='1' fill='#101828'/><rect x='2' y='8' width='1' height='1' fill='#101828'/><rect x='3' y='8' width='1' height='1' fill='#6434d0'/><rect x='6' y='8' width='1' height='1' fill='#101828'/><rect x='8' y='8' width='1' height='1' fill='#101828'/><rect x='9' y='8' width='1' height='1' fill='#101828'/><rect x='13' y='8' width='1' height='1' fill='#101828'/><rect x='14' y='8' width='1' height='1' fill='#6434d0'/><rect x='15' y='8' width='1' height='1' fill='#101828'/><rect x='16' y='8' width='1' height='1' fill='#101828'/><rect x='19' y='8' width='1' height='1' fill='#101828'/><rect x='20' y='8' width='1' height='1' fill='#101828'/><rect x='1' y='9' width='1' height='1' fill='#101828'/><rect x='5' y='9' width='1' height='1' fill='#101828'/><rect x='7' y='9' width='1' height='1' fill='#101828'/><rect x='12' y='9' width='1' height='1' fill='#101828'/><rect x='13' y='9' width='1' height='1' fill='#6434d0'/><rect x='14' y='9' width='1' height='1' fill='#101828'/><rect x='17' y='9' width='1' height='1' fill='#101828'/><rect x='18' y='9' width='1' height='1' fill='#101828'/><rect x='19' y='9' width='1' height='1' fill='#101828'/><rect x='0' y='10' width='1' height='1' fill='#101828'/><rect x='4' y='10' width='1' height='1' fill='#101828'/><rect x='5' y='10' width='1' height='1' fill='#101828'/><rect x='6' y='10' width='1' height='1' fill='#101828'/><rect x='7' y='10' width='1' height='1' fill='#101828'/><rect x='11' y='10' width='1' height='1' fill='#101828'/><rect x='12' y='10' width='1' height='1' fill='#6434d0'/><rect x='16' y='10' width='1' height='1' fill='#101828'/><rect x='17' y='10' width='1' height='1' fill='#101828'/><rect x='18' y='10' width='1' height='1' fill='#101828'/><rect x='19' y='10' width='1' height='1' fill='#101828'/><rect x='0' y='11' width='1' height='1' fill='#6434d0'/><rect x='3' y='11' width='1' height='1' fill='#101828'/><rect x='4' y='11' width='1' height='1' fill='#101828'/><rect x='8' y='11' width='1' height='1' fill='#101828'/><rect x='9' y='11' width='1' height='1' fill='#101828'/><rect x='10' y='11' width='1' height='1' fill='#101828'/><rect x='15' y='11' width='1' height='1' fill='#101828'/><rect x='16' y='11' width='1' height='1' fill='#101828'/><rect x='19' y='11' width='1' height='1' fill='#101828'/><rect x='20' y='11' width='1' height='1' fill='#101828'/><rect x='1' y='12' width='1' height='1' fill='#101828'/><rect x='2' y='12' width='1' height='1' fill='#101828'/><rect x='3' y='12' width='1' height='1' fill='#101828'/><rect x='6' y='12' width='1' height='1' fill='#101828'/><rect x='7' y='12' width='1' height='1' fill='#101828'/><rect x='9' y='12' width='1' height='1' fill='#101828'/><rect x='11' y='12' width='1' height='1' fill='#101828'/><rect x='12' y='12' width='1' height='1' fill='#101828'/><rect x='13' y='12' width='1' height='1' fill='#101828'/><rect x='14' y='12' width='1' height='1' fill='#101828'/><rect x='18' y='12' width='1' height='1' fill='#101828'/><rect x='19' y='12' width='1' height='1' fill='#101828'/><rect x='20' y='12' width='1' height='1' fill='#101828'/><rect x='10' y='13' width='1' height='1' fill='#101828'/><rect x='11' y='13' width='1' height='1' fill='#101828'/><rect x='12' y='13' width='1' height='1' fill='#101828'/><rect x='13' y='13' width='1' height='1' fill='#101828'/><rect x='16' y='13' width='1' height='1' fill='#101828'/><rect x='17' y='13' width='1' height='1' fill='#101828'/><rect x='18' y='13' width='1' height='1' fill='#101828'/><rect x='0' y='14' width='1' height='1' fill='#101828'/><rect x='1' y='14' width='1' height='1' fill='#101828'/><rect x='2' y='14' width='1' height='1' fill='#101828'/><rect x='3' y='14' width='1' height='1' fill='#101828'/><rect x='4' y='14' width='1' height='1' fill='#101828'/><rect x='5' y='14' width='1' height='1' fill='#101828'/><rect x='6' y='14' width='1' height='1' fill='#101828'/><rect x='10' y='14' width='1' height='1' fill='#101828'/><rect x='11' y='14' width='1' height='1' fill='#101828'/><rect x='15' y='14' width='1' height='1' fill='#101828'/><rect x='16' y='14' width='1' height='1' fill='#101828'/><rect x='20' y='14' width='1' height='1' fill='#101828'/><rect x='0' y='15' width='1' height='1' fill='#101828'/><rect x='6' y='15' width='1' height='1' fill='#101828'/><rect x='8' y='15' width='1' height='1' fill='#101828'/><rect x='9' y='15' width='1' height='1' fill='#101828'/><rect x='13' y='15' width='1' height='1' fill='#101828'/><rect x='14' y='15' width='1' height='1' fill='#101828'/><rect x='15' y='15' width='1' height='1' fill='#101828'/><rect x='19' y='15' width='1' height='1' fill='#101828'/><rect x='0' y='16' width='1' height='1' fill='#101828'/><rect x='2' y='16' width='1' height='1' fill='#101828'/><rect x='3' y='16' width='1' height='1' fill='#101828'/><rect x='4' y='16' width='1' height='1' fill='#101828'/><rect x='6' y='16' width='1' height='1' fill='#101828'/><rect x='10' y='16' width='1' height='1' fill='#101828'/><rect x='11' y='16' width='1' height='1' fill='#101828'/><rect x='12' y='16' width='1' height='1' fill='#101828'/><rect x='17' y='16' width='1' height='1' fill='#6434d0'/><rect x='18' y='16' width='1' height='1' fill='#101828'/><rect x='19' y='16' width='1' height='1' fill='#101828'/><rect x='0' y='17' width='1' height='1' fill='#101828'/><rect x='2' y='17' width='1' height='1' fill='#101828'/><rect x='3' y='17' width='1' height='1' fill='#101828'/><rect x='4' y='17' width='1' height='1' fill='#101828'/><rect x='6' y='17' width='1' height='1' fill='#101828'/><rect x='9' y='17' width='1' height='1' fill='#101828'/><rect x='10' y='17' width='1' height='1' fill='#101828'/><rect x='12' y='17' width='1' height='1' fill='#101828'/><rect x='15' y='17' width='1' height='1' fill='#101828'/><rect x='16' y='17' width='1' height='1' fill='#6434d0'/><rect x='17' y='17' width='1' height='1' fill='#101828'/><rect x='20' y='17' width='1' height='1' fill='#101828'/><rect x='0' y='18' width='1' height='1' fill='#101828'/><rect x='2' y='18' width='1' height='1' fill='#101828'/><rect x='3' y='18' width='1' height='1' fill='#101828'/><rect x='4' y='18' width='1' height='1' fill='#101828'/><rect x='6' y='18' width='1' height='1' fill='#101828'/><rect x='8' y='18' width='1' height='1' fill='#101828'/><rect x='9' y='18' width='1' height='1' fill='#101828'/><rect x='12' y='18' width='1' height='1' fill='#101828'/><rect x='13' y='18' width='1' height='1' fill='#101828'/><rect x='14' y='18' width='1' height='1' fill='#101828'/><rect x='15' y='18' width='1' height='1' fill='#6434d0'/><rect x='19' y='18' width='1' height='1' fill='#101828'/><rect x='20' y='18' width='1' height='1' fill='#101828'/><rect x='0' y='19' width='1' height='1' fill='#101828'/><rect x='6' y='19' width='1' height='1' fill='#101828'/><rect x='11' y='19' width='1' height='1' fill='#101828'/><rect x='12' y='19' width='1' height='1' fill='#101828'/><rect x='13' y='19' width='1' height='1' fill='#101828'/><rect x='17' y='19' width='1' height='1' fill='#101828'/><rect x='18' y='19' width='1' height='1' fill='#101828'/><rect x='0' y='20' width='1' height='1' fill='#101828'/><rect x='1' y='20' width='1' height='1' fill='#101828'/><rect x='2' y='20' width='1' height='1' fill='#101828'/><rect x='3' y='20' width='1' height='1' fill='#101828'/><rect x='4' y='20' width='1' height='1' fill='#101828'/><rect x='5' y='20' width='1' height='1' fill='#101828'/><rect x='6' y='20' width='1' height='1' fill='#101828'/><rect x='8' y='20' width='1' height='1' fill='#101828'/><rect x='10' y='20' width='1' height='1' fill='#101828'/><rect x='11' y='20' width='1' height='1' fill='#101828'/><rect x='12' y='20' width='1' height='1' fill='#101828'/><rect x='15' y='20' width='1' height='1' fill='#101828'/><rect x='16' y='20' width='1' height='1' fill='#101828'/><rect x='17' y='20' width='1' height='1' fill='#101828'/><rect x='18' y='20' width='1' height='1' fill='#101828'/></svg></div><div class='qr-line' style='position:absolute;left:6%;right:6%;height:3px;border-radius:3px;background:#6434d0;box-shadow:0 0 10px 2px rgba(100,52,208,.5);'></div></div></div><div class='qr-beam' style='display:flex;flex-direction:column;align-items:center;gap:5px;color:#6434d0;'><svg width='34' height='18' viewBox='0 0 34 18' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M2 9h28M22 3l8 6-8 6'/></svg><span style='font-size:8.5px;line-height:1;font-weight:600;'>abre</span></div><div style='width:118px;background:#14121f;border-radius:20px;padding:8px;box-shadow:0 24px 80px rgba(15,14,26,.2),0 8px 24px rgba(15,14,26,.1);'><div style='background:#fff;border-radius:13px;overflow:hidden;'><div style='height:14px;background:#f9fafb;border-bottom:1px solid #eaecf0;display:flex;align-items:center;justify-content:center;'><span style='width:30px;height:4px;border-radius:3px;background:#d0d5dd;'></span></div><div style='padding:11px 11px 13px;position:relative;min-height:118px;'><div class='qr-blank' style='position:absolute;left:11px;right:11px;top:11px;'><div style='height:7px;width:64%;background:#e4e7ec;border-radius:3px;margin-bottom:7px;'></div><div style='height:5px;width:42%;background:#eef0f3;border-radius:3px;'></div></div><div class='qr-phoneform'><div style='font-size:10px;line-height:1.2;font-weight:700;color:#101828;margin-bottom:2px;'>RSVP do evento</div><div style='font-size:7px;line-height:1.3;color:#697586;margin-bottom:10px;'>formester.com / rsvp</div><div style='font-size:7px;line-height:1;color:#475467;margin-bottom:3px;'>Seu nome</div><div style='height:15px;border:1px solid #d0d5dd;border-radius:5px;margin-bottom:8px;'></div><div style='font-size:7px;line-height:1;color:#475467;margin-bottom:3px;'>Vai comparecer?</div><div style='display:flex;gap:5px;margin-bottom:10px;'><div style='flex:1;height:15px;border-radius:5px;background:#6434d0;'></div><div style='flex:1;height:15px;border:1px solid #d0d5dd;border-radius:5px;'></div></div><div style='background:#6434d0;color:#fff;font-size:8px;line-height:1;font-weight:600;text-align:center;border-radius:5px;padding:7px 0;'>Confirmar</div></div></div></div></div></div>"
+  "\u003Cstyle>@keyframes qr-scan{0%,8%{top:6%;opacity:0}14%{opacity:1}50%{top:88%;opacity:1}56%{opacity:0}100%{top:88%;opacity:0}}@keyframes qr-phone{0%,52%{opacity:0;transform:translateY(10px) scale(.97)}66%,100%{opacity:1;transform:translateY(0) scale(1)}}@keyframes qr-beam{0%,52%{opacity:0}66%,100%{opacity:1}}@keyframes qr-blank{0%,60%{opacity:1}70%,100%{opacity:0}}.qr-line{animation:qr-scan 5.5s ease-in-out infinite}.qr-phoneform{animation:qr-phone 5.5s ease-in-out infinite}.qr-beam{animation:qr-beam 5.5s ease-in-out infinite}.qr-blank{animation:qr-blank 5.5s ease-in-out infinite}@media (max-width:400px){.qr-hero{zoom:.85}}@media (prefers-reduced-motion:reduce){.qr-line{animation:none;opacity:0}.qr-phoneform{animation:none;opacity:1;transform:none}.qr-beam{animation:none;opacity:1}.qr-blank{animation:none;opacity:0}}\u003C/style><div class='qr-hero' style='display:grid;grid-template-columns:auto auto auto;gap:14px;align-items:center;justify-content:center;max-width:560px;margin:0 auto;'><div style='background:#fff;border:1px solid #eaecf0;border-radius:16px;box-shadow:0 24px 80px rgba(15,14,26,.14),0 8px 24px rgba(15,14,26,.06);padding:16px;'><div style='font-size:9px;line-height:1;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6434d0;margin-bottom:10px;text-align:center;'>Escaneie para abrir</div><div style='position:relative;width:140px;height:140px;margin:0 auto;background:#fff;border-radius:8px;overflow:hidden;'><div style='position:absolute;inset:9px;'><svg viewBox='0 0 21 21' width='100%' height='100%' shape-rendering='crispEdges' style='display:block;'><rect x='0' y='0' width='1' height='1' fill='#101828'/><rect x='1' y='0' width='1' height='1' fill='#101828'/><rect x='2' y='0' width='1' height='1' fill='#101828'/><rect x='3' y='0' width='1' height='1' fill='#101828'/><rect x='4' y='0' width='1' height='1' fill='#101828'/><rect x='5' y='0' width='1' height='1' fill='#101828'/><rect x='6' y='0' width='1' height='1' fill='#101828'/><rect x='11' y='0' width='1' height='1' fill='#6434d0'/><rect x='12' y='0' width='1' height='1' fill='#101828'/><rect x='14' y='0' width='1' height='1' fill='#101828'/><rect x='15' y='0' width='1' height='1' fill='#101828'/><rect x='16' y='0' width='1' height='1' fill='#101828'/><rect x='17' y='0' width='1' height='1' fill='#101828'/><rect x='18' y='0' width='1' height='1' fill='#101828'/><rect x='19' y='0' width='1' height='1' fill='#101828'/><rect x='20' y='0' width='1' height='1' fill='#101828'/><rect x='0' y='1' width='1' height='1' fill='#101828'/><rect x='6' y='1' width='1' height='1' fill='#101828'/><rect x='10' y='1' width='1' height='1' fill='#6434d0'/><rect x='14' y='1' width='1' height='1' fill='#101828'/><rect x='20' y='1' width='1' height='1' fill='#101828'/><rect x='0' y='2' width='1' height='1' fill='#101828'/><rect x='2' y='2' width='1' height='1' fill='#101828'/><rect x='3' y='2' width='1' height='1' fill='#101828'/><rect x='4' y='2' width='1' height='1' fill='#101828'/><rect x='6' y='2' width='1' height='1' fill='#101828'/><rect x='8' y='2' width='1' height='1' fill='#101828'/><rect x='9' y='2' width='1' height='1' fill='#6434d0'/><rect x='14' y='2' width='1' height='1' fill='#101828'/><rect x='16' y='2' width='1' height='1' fill='#101828'/><rect x='17' y='2' width='1' height='1' fill='#101828'/><rect x='18' y='2' width='1' height='1' fill='#101828'/><rect x='20' y='2' width='1' height='1' fill='#101828'/><rect x='0' y='3' width='1' height='1' fill='#101828'/><rect x='2' y='3' width='1' height='1' fill='#101828'/><rect x='3' y='3' width='1' height='1' fill='#101828'/><rect x='4' y='3' width='1' height='1' fill='#101828'/><rect x='6' y='3' width='1' height='1' fill='#101828'/><rect x='11' y='3' width='1' height='1' fill='#101828'/><rect x='12' y='3' width='1' height='1' fill='#101828'/><rect x='14' y='3' width='1' height='1' fill='#101828'/><rect x='16' y='3' width='1' height='1' fill='#101828'/><rect x='17' y='3' width='1' height='1' fill='#101828'/><rect x='18' y='3' width='1' height='1' fill='#101828'/><rect x='20' y='3' width='1' height='1' fill='#101828'/><rect x='0' y='4' width='1' height='1' fill='#101828'/><rect x='2' y='4' width='1' height='1' fill='#101828'/><rect x='3' y='4' width='1' height='1' fill='#101828'/><rect x='4' y='4' width='1' height='1' fill='#101828'/><rect x='6' y='4' width='1' height='1' fill='#101828'/><rect x='8' y='4' width='1' height='1' fill='#101828'/><rect x='10' y='4' width='1' height='1' fill='#101828'/><rect x='11' y='4' width='1' height='1' fill='#101828'/><rect x='14' y='4' width='1' height='1' fill='#101828'/><rect x='16' y='4' width='1' height='1' fill='#101828'/><rect x='17' y='4' width='1' height='1' fill='#101828'/><rect x='18' y='4' width='1' height='1' fill='#101828'/><rect x='20' y='4' width='1' height='1' fill='#101828'/><rect x='0' y='5' width='1' height='1' fill='#101828'/><rect x='6' y='5' width='1' height='1' fill='#101828'/><rect x='8' y='5' width='1' height='1' fill='#101828'/><rect x='9' y='5' width='1' height='1' fill='#101828'/><rect x='10' y='5' width='1' height='1' fill='#101828'/><rect x='14' y='5' width='1' height='1' fill='#101828'/><rect x='20' y='5' width='1' height='1' fill='#101828'/><rect x='0' y='6' width='1' height='1' fill='#101828'/><rect x='1' y='6' width='1' height='1' fill='#101828'/><rect x='2' y='6' width='1' height='1' fill='#101828'/><rect x='3' y='6' width='1' height='1' fill='#101828'/><rect x='4' y='6' width='1' height='1' fill='#101828'/><rect x='5' y='6' width='1' height='1' fill='#101828'/><rect x='6' y='6' width='1' height='1' fill='#101828'/><rect x='8' y='6' width='1' height='1' fill='#101828'/><rect x='10' y='6' width='1' height='1' fill='#101828'/><rect x='12' y='6' width='1' height='1' fill='#101828'/><rect x='14' y='6' width='1' height='1' fill='#101828'/><rect x='15' y='6' width='1' height='1' fill='#101828'/><rect x='16' y='6' width='1' height='1' fill='#101828'/><rect x='17' y='6' width='1' height='1' fill='#101828'/><rect x='18' y='6' width='1' height='1' fill='#101828'/><rect x='19' y='6' width='1' height='1' fill='#101828'/><rect x='20' y='6' width='1' height='1' fill='#101828'/><rect x='10' y='7' width='1' height='1' fill='#101828'/><rect x='11' y='7' width='1' height='1' fill='#101828'/><rect x='12' y='7' width='1' height='1' fill='#101828'/><rect x='2' y='8' width='1' height='1' fill='#101828'/><rect x='3' y='8' width='1' height='1' fill='#6434d0'/><rect x='6' y='8' width='1' height='1' fill='#101828'/><rect x='8' y='8' width='1' height='1' fill='#101828'/><rect x='9' y='8' width='1' height='1' fill='#101828'/><rect x='13' y='8' width='1' height='1' fill='#101828'/><rect x='14' y='8' width='1' height='1' fill='#6434d0'/><rect x='15' y='8' width='1' height='1' fill='#101828'/><rect x='16' y='8' width='1' height='1' fill='#101828'/><rect x='19' y='8' width='1' height='1' fill='#101828'/><rect x='20' y='8' width='1' height='1' fill='#101828'/><rect x='1' y='9' width='1' height='1' fill='#101828'/><rect x='5' y='9' width='1' height='1' fill='#101828'/><rect x='7' y='9' width='1' height='1' fill='#101828'/><rect x='12' y='9' width='1' height='1' fill='#101828'/><rect x='13' y='9' width='1' height='1' fill='#6434d0'/><rect x='14' y='9' width='1' height='1' fill='#101828'/><rect x='17' y='9' width='1' height='1' fill='#101828'/><rect x='18' y='9' width='1' height='1' fill='#101828'/><rect x='19' y='9' width='1' height='1' fill='#101828'/><rect x='0' y='10' width='1' height='1' fill='#101828'/><rect x='4' y='10' width='1' height='1' fill='#101828'/><rect x='5' y='10' width='1' height='1' fill='#101828'/><rect x='6' y='10' width='1' height='1' fill='#101828'/><rect x='7' y='10' width='1' height='1' fill='#101828'/><rect x='11' y='10' width='1' height='1' fill='#101828'/><rect x='12' y='10' width='1' height='1' fill='#6434d0'/><rect x='16' y='10' width='1' height='1' fill='#101828'/><rect x='17' y='10' width='1' height='1' fill='#101828'/><rect x='18' y='10' width='1' height='1' fill='#101828'/><rect x='19' y='10' width='1' height='1' fill='#101828'/><rect x='0' y='11' width='1' height='1' fill='#6434d0'/><rect x='3' y='11' width='1' height='1' fill='#101828'/><rect x='4' y='11' width='1' height='1' fill='#101828'/><rect x='8' y='11' width='1' height='1' fill='#101828'/><rect x='9' y='11' width='1' height='1' fill='#101828'/><rect x='10' y='11' width='1' height='1' fill='#101828'/><rect x='15' y='11' width='1' height='1' fill='#101828'/><rect x='16' y='11' width='1' height='1' fill='#101828'/><rect x='19' y='11' width='1' height='1' fill='#101828'/><rect x='20' y='11' width='1' height='1' fill='#101828'/><rect x='1' y='12' width='1' height='1' fill='#101828'/><rect x='2' y='12' width='1' height='1' fill='#101828'/><rect x='3' y='12' width='1' height='1' fill='#101828'/><rect x='6' y='12' width='1' height='1' fill='#101828'/><rect x='7' y='12' width='1' height='1' fill='#101828'/><rect x='9' y='12' width='1' height='1' fill='#101828'/><rect x='11' y='12' width='1' height='1' fill='#101828'/><rect x='12' y='12' width='1' height='1' fill='#101828'/><rect x='13' y='12' width='1' height='1' fill='#101828'/><rect x='14' y='12' width='1' height='1' fill='#101828'/><rect x='18' y='12' width='1' height='1' fill='#101828'/><rect x='19' y='12' width='1' height='1' fill='#101828'/><rect x='20' y='12' width='1' height='1' fill='#101828'/><rect x='10' y='13' width='1' height='1' fill='#101828'/><rect x='11' y='13' width='1' height='1' fill='#101828'/><rect x='12' y='13' width='1' height='1' fill='#101828'/><rect x='13' y='13' width='1' height='1' fill='#101828'/><rect x='16' y='13' width='1' height='1' fill='#101828'/><rect x='17' y='13' width='1' height='1' fill='#101828'/><rect x='18' y='13' width='1' height='1' fill='#101828'/><rect x='0' y='14' width='1' height='1' fill='#101828'/><rect x='1' y='14' width='1' height='1' fill='#101828'/><rect x='2' y='14' width='1' height='1' fill='#101828'/><rect x='3' y='14' width='1' height='1' fill='#101828'/><rect x='4' y='14' width='1' height='1' fill='#101828'/><rect x='5' y='14' width='1' height='1' fill='#101828'/><rect x='6' y='14' width='1' height='1' fill='#101828'/><rect x='10' y='14' width='1' height='1' fill='#101828'/><rect x='11' y='14' width='1' height='1' fill='#101828'/><rect x='15' y='14' width='1' height='1' fill='#101828'/><rect x='16' y='14' width='1' height='1' fill='#101828'/><rect x='20' y='14' width='1' height='1' fill='#101828'/><rect x='0' y='15' width='1' height='1' fill='#101828'/><rect x='6' y='15' width='1' height='1' fill='#101828'/><rect x='8' y='15' width='1' height='1' fill='#101828'/><rect x='9' y='15' width='1' height='1' fill='#101828'/><rect x='13' y='15' width='1' height='1' fill='#101828'/><rect x='14' y='15' width='1' height='1' fill='#101828'/><rect x='15' y='15' width='1' height='1' fill='#101828'/><rect x='19' y='15' width='1' height='1' fill='#101828'/><rect x='0' y='16' width='1' height='1' fill='#101828'/><rect x='2' y='16' width='1' height='1' fill='#101828'/><rect x='3' y='16' width='1' height='1' fill='#101828'/><rect x='4' y='16' width='1' height='1' fill='#101828'/><rect x='6' y='16' width='1' height='1' fill='#101828'/><rect x='10' y='16' width='1' height='1' fill='#101828'/><rect x='11' y='16' width='1' height='1' fill='#101828'/><rect x='12' y='16' width='1' height='1' fill='#101828'/><rect x='17' y='16' width='1' height='1' fill='#6434d0'/><rect x='18' y='16' width='1' height='1' fill='#101828'/><rect x='19' y='16' width='1' height='1' fill='#101828'/><rect x='0' y='17' width='1' height='1' fill='#101828'/><rect x='2' y='17' width='1' height='1' fill='#101828'/><rect x='3' y='17' width='1' height='1' fill='#101828'/><rect x='4' y='17' width='1' height='1' fill='#101828'/><rect x='6' y='17' width='1' height='1' fill='#101828'/><rect x='9' y='17' width='1' height='1' fill='#101828'/><rect x='10' y='17' width='1' height='1' fill='#101828'/><rect x='12' y='17' width='1' height='1' fill='#101828'/><rect x='15' y='17' width='1' height='1' fill='#101828'/><rect x='16' y='17' width='1' height='1' fill='#6434d0'/><rect x='17' y='17' width='1' height='1' fill='#101828'/><rect x='20' y='17' width='1' height='1' fill='#101828'/><rect x='0' y='18' width='1' height='1' fill='#101828'/><rect x='2' y='18' width='1' height='1' fill='#101828'/><rect x='3' y='18' width='1' height='1' fill='#101828'/><rect x='4' y='18' width='1' height='1' fill='#101828'/><rect x='6' y='18' width='1' height='1' fill='#101828'/><rect x='8' y='18' width='1' height='1' fill='#101828'/><rect x='9' y='18' width='1' height='1' fill='#101828'/><rect x='12' y='18' width='1' height='1' fill='#101828'/><rect x='13' y='18' width='1' height='1' fill='#101828'/><rect x='14' y='18' width='1' height='1' fill='#101828'/><rect x='15' y='18' width='1' height='1' fill='#6434d0'/><rect x='19' y='18' width='1' height='1' fill='#101828'/><rect x='20' y='18' width='1' height='1' fill='#101828'/><rect x='0' y='19' width='1' height='1' fill='#101828'/><rect x='6' y='19' width='1' height='1' fill='#101828'/><rect x='11' y='19' width='1' height='1' fill='#101828'/><rect x='12' y='19' width='1' height='1' fill='#101828'/><rect x='13' y='19' width='1' height='1' fill='#101828'/><rect x='17' y='19' width='1' height='1' fill='#101828'/><rect x='18' y='19' width='1' height='1' fill='#101828'/><rect x='0' y='20' width='1' height='1' fill='#101828'/><rect x='1' y='20' width='1' height='1' fill='#101828'/><rect x='2' y='20' width='1' height='1' fill='#101828'/><rect x='3' y='20' width='1' height='1' fill='#101828'/><rect x='4' y='20' width='1' height='1' fill='#101828'/><rect x='5' y='20' width='1' height='1' fill='#101828'/><rect x='6' y='20' width='1' height='1' fill='#101828'/><rect x='8' y='20' width='1' height='1' fill='#101828'/><rect x='10' y='20' width='1' height='1' fill='#101828'/><rect x='11' y='20' width='1' height='1' fill='#101828'/><rect x='12' y='20' width='1' height='1' fill='#101828'/><rect x='15' y='20' width='1' height='1' fill='#101828'/><rect x='16' y='20' width='1' height='1' fill='#101828'/><rect x='17' y='20' width='1' height='1' fill='#101828'/><rect x='18' y='20' width='1' height='1' fill='#101828'/></svg></div><div class='qr-line' style='position:absolute;left:6%;right:6%;height:3px;border-radius:3px;background:#6434d0;box-shadow:0 0 10px 2px rgba(100,52,208,.5);'></div></div></div><div class='qr-beam' style='display:flex;flex-direction:column;align-items:center;gap:5px;color:#6434d0;'><svg width='34' height='18' viewBox='0 0 34 18' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M2 9h28M22 3l8 6-8 6'/></svg><span style='font-size:8.5px;line-height:1;font-weight:600;'>abre</span></div><div style='width:118px;background:#14121f;border-radius:20px;padding:8px;box-shadow:0 24px 80px rgba(15,14,26,.2),0 8px 24px rgba(15,14,26,.1);'><div style='background:#fff;border-radius:13px;overflow:hidden;'><div style='height:14px;background:#f9fafb;border-bottom:1px solid #eaecf0;display:flex;align-items:center;justify-content:center;'><span style='width:30px;height:4px;border-radius:3px;background:#d0d5dd;'></span></div><div style='padding:11px 11px 13px;position:relative;min-height:118px;'><div class='qr-blank' style='position:absolute;left:11px;right:11px;top:11px;'><div style='height:7px;width:64%;background:#e4e7ec;border-radius:3px;margin-bottom:7px;'></div><div style='height:5px;width:42%;background:#eef0f3;border-radius:3px;'></div></div><div class='qr-phoneform'><div style='font-size:10px;line-height:1.2;font-weight:700;color:#101828;margin-bottom:2px;'>RSVP do evento</div><div style='font-size:7px;line-height:1.3;color:#697586;margin-bottom:10px;'>formester.com / rsvp</div><div style='font-size:7px;line-height:1;color:#475467;margin-bottom:3px;'>Seu nome</div><div style='height:15px;border:1px solid #d0d5dd;border-radius:5px;margin-bottom:8px;'></div><div style='font-size:7px;line-height:1;color:#475467;margin-bottom:3px;'>Vai comparecer?</div><div style='display:flex;gap:5px;margin-bottom:10px;'><div style='flex:1;height:15px;border-radius:5px;background:#6434d0;'></div><div style='flex:1;height:15px;border:1px solid #d0d5dd;border-radius:5px;'></div></div><div style='background:#6434d0;color:#fff;font-size:8px;line-height:1;font-weight:600;text-align:center;border-radius:5px;padding:7px 0;'>Confirmar</div></div></div></div></div></div>"
 const c0_title = [
   {
     id: 4850,
-    text: 'Gerador de QR code para ',
+    text: 'Gerador de QR code grátis ',
     highlight: false,
     color: '#475467',
     bold: false,
   },
   {
     id: 4851,
-    text: 'abrir seu formulário com um scan',
+    text: 'para RSVP, formulários e pesquisas',
     highlight: true,
     color: '#475467',
     bold: false,
@@ -129,18 +150,18 @@ const c0_tabCardContent = []
 const c1_title = []
 const c1_logos = []
 const c2_description =
-  'Gere um QR code para qualquer formulário em segundos, ajuste o estilo ao seu design e baixe pronto para imprimir ou exibir na tela. As pessoas escaneiam e o formulário abre, sem link para digitar e sem atrito.'
+  'Cada formulário do Formester pode ter o próprio QR code. Você cria, escolhe o estilo e baixa no mesmo lugar onde compartilha o formulário.'
 const c2_title = [
   {
     id: 4846,
-    text: 'Tudo o que você precisa para ',
+    text: 'Crie um QR code ',
     highlight: false,
     color: '#475467',
     bold: false,
   },
   {
     id: 4845,
-    text: 'compartilhar um formulário por scan',
+    text: 'para qualquer formulário ou pesquisa',
     highlight: true,
     color: '#475467',
     bold: false,
@@ -152,7 +173,7 @@ const c2_cards = [
     tag: 'Um scan',
     tagColor: 'violet',
     title: 'QR code na hora para qualquer formulário',
-    body: 'Transforme qualquer formulário, pesquisa ou página de RSVP do Formester em um QR code com um clique. As pessoas apontam a câmera do celular e seu formulário abre na hora, sem app e sem digitar link.',
+    body: 'Transforme qualquer formulário publicado em um QR code. As pessoas apontam a câmera do celular e o formulário abre, sem instalar app.',
     mockHtml:
       "<div style='display:flex;align-items:center;gap:12px;'><div style='display:grid;grid-template-columns:repeat(5,7px);grid-template-rows:repeat(5,7px);gap:2px;flex-shrink:0;'><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div></div><div style='background:#6434d0;'></div><div></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div></div><svg width='18' height='14' viewBox='0 0 28 16' fill='none' stroke='#6434d0' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M2 8h22M18 3l6 5-6 5'/></svg><div style='font-size:11px;line-height:1.2;font-weight:600;color:#101828;'>Formulário abre</div></div>",
     icon: null,
@@ -161,92 +182,101 @@ const c2_cards = [
     id: 654,
     tag: 'Com a sua marca',
     tagColor: 'blue',
-    title: 'Personalize estilo, cor e formato',
-    body: 'Combine o QR code com a sua marca ou peça impressa: ajuste estilo e cor e baixe no formato de que você precisa, para ele ficar bem em um panfleto, um cartaz ou na tela.',
+    title: 'Escolha estilo, cor e formato',
+    body: 'Escolha entre dois estilos, use preto ou a cor principal do seu formulário e baixe em PNG, JPEG, WebP ou SVG.',
     mockHtml:
-      "<div style='display:flex;align-items:center;gap:10px;'><div style='display:flex;gap:6px;'><span style='width:18px;height:18px;border-radius:50%;background:#6434d0;border:2px solid #fff;box-shadow:0 0 0 1px #d6ccf2;'></span><span style='width:18px;height:18px;border-radius:50%;background:#101828;'></span><span style='width:18px;height:18px;border-radius:50%;background:#0e7090;'></span></div><span style='width:1px;height:20px;background:#eaecf0;'></span><div style='display:flex;gap:5px;'><span style='font-size:9.5px;line-height:1;font-weight:700;color:#472594;background:#f0ebfa;border-radius:6px;padding:4px 7px;'>PNG</span><span style='font-size:9.5px;line-height:1;font-weight:700;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:6px;padding:4px 7px;'>SVG</span></div></div>",
-    icon: null,
-  },
-  {
-    id: 653,
-    tag: 'Pronto para imprimir',
-    tagColor: 'green',
-    title: 'Baixe e imprima onde quiser',
-    body: 'Baixe o QR code e coloque em cartazes, panfletos, convites, embalagens ou displays de mesa. Ele continua nítido em qualquer tamanho, então é lido sem problemas, seja em um cartão ou em um banner.',
-    mockHtml:
-      "<div style='display:flex;align-items:center;gap:8px;border:1px solid #eaecf0;border-radius:9px;padding:9px 11px;background:#fff;'><span style='width:24px;height:24px;border-radius:7px;background:#ecfdf3;color:#027a48;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;'><svg width='13' height='13' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M12 3v12m0 0l-4-4m4 4l4-4M5 21h14'/></svg></span><span style='font-size:11px;line-height:1.2;font-weight:600;color:#101828;'>qr-rsvp.png · baixado</span></div>",
+      "<div style='display:flex;align-items:center;gap:10px;'><div style='display:flex;gap:6px;'><span style='width:18px;height:18px;border-radius:50%;background:#6434d0;border:2px solid #fff;box-shadow:0 0 0 1px #d6ccf2;'></span><span style='width:18px;height:18px;border-radius:50%;background:#101828;'></span></div><span style='width:1px;height:20px;background:#eaecf0;'></span><div style='display:flex;gap:5px;'><span style='font-size:9.5px;line-height:1;font-weight:700;color:#472594;background:#f0ebfa;border-radius:6px;padding:4px 7px;'>PNG</span><span style='font-size:9.5px;line-height:1;font-weight:700;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:6px;padding:4px 7px;'>SVG</span></div></div>",
     icon: null,
   },
   {
     id: 655,
     tag: 'Sem configuração',
     tagColor: 'amber',
-    title: 'Nenhum trabalho técnico',
-    body: 'Sem programar, sem ferramenta de QR code separada e sem precisar saber de design. O código fica junto do seu formulário, então atualizar o formulário nunca muda o código que você já imprimiu.',
+    title: 'Nenhuma ferramenta a mais',
+    body: 'O QR code faz parte do seu formulário, então você não precisa de outra ferramenta de QR code.',
     mockHtml:
       "<div style='display:flex;flex-wrap:wrap;gap:6px;'><span style='font-size:10px;line-height:1;font-weight:600;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:7px;padding:5px 9px;'>Sem código</span><span style='font-size:10px;line-height:1;font-weight:600;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:7px;padding:5px 9px;'>Sem outra ferramenta</span><span style='font-size:10px;line-height:1;font-weight:600;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:7px;padding:5px 9px;'>Um clique</span></div>",
     icon: null,
   },
   {
-    id: 656,
-    tag: 'Qualquer celular',
-    tagColor: 'rose',
-    title: 'Funciona em todo aparelho',
-    body: 'A câmera de qualquer smartphone ou um app leitor de QR code abre o formulário: iPhone, Android ou tablet. O próprio formulário é totalmente responsivo, então fica certo assim que carrega na tela da pessoa.',
-    mockHtml:
-      "<div style='display:flex;align-items:flex-end;gap:8px;'><div style='width:22px;height:38px;border:1px solid #6434d0;border-radius:5px;background:#faf8ff;'></div><div style='width:34px;height:30px;border:1px solid #d0d5dd;border-radius:5px;'></div><div style='width:46px;height:26px;border:1px solid #d0d5dd;border-radius:5px;'></div></div>",
-    icon: null,
-  },
-  {
     id: 652,
-    tag: 'Respostas mais rápidas',
+    tag: 'Análises',
     tagColor: 'violet',
-    title: 'Colete respostas na hora',
-    body: 'As pessoas respondem no momento em que veem o código, em um evento, na saída de uma loja ou em uma embalagem, em vez de lembrar de um endereço depois. Cada scan que vira resposta aparece no seu painel.',
+    title: 'Veja scans e respostas',
+    body: 'As pessoas podem responder enquanto ainda estão no seu evento ou na sua loja. As análises do seu formulário contam os scans do QR code, ao lado das visualizações e das respostas.',
     mockHtml:
-      "<div style='display:flex;align-items:center;gap:10px;border:1px solid #eaecf0;border-radius:10px;padding:10px 12px;background:#fff;'><div style='width:40px;height:40px;border-radius:50%;background:conic-gradient(#6434d0 0 76%,#e9e4f5 76% 100%);display:flex;align-items:center;justify-content:center;flex-shrink:0;'><div style='width:27px;height:27px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:9px;line-height:1;font-weight:700;color:#6434d0;'>1.284</div></div><div style='font-size:11px;line-height:1.4;color:#475467;'>scans viraram <span style='font-weight:700;color:#101828;'>respostas</span></div></div>",
+      "<div style='display:flex;align-items:center;gap:10px;border:1px solid #eaecf0;border-radius:10px;padding:10px 12px;background:#fff;'><div style='width:40px;height:40px;border-radius:50%;background:conic-gradient(#6434d0 0 76%,#e9e4f5 76% 100%);display:flex;align-items:center;justify-content:center;flex-shrink:0;'><div style='width:27px;height:27px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:9px;line-height:1;font-weight:700;color:#6434d0;'>48</div></div><div style='font-size:11px;line-height:1.4;color:#475467;'><span style='font-weight:700;color:#101828;'>Scans do QR code</span></div></div>",
     icon: null,
   },
 ]
 const c3_steps = [
   {
     id: 154,
-    title: 'Crie seu formulário, pesquisa ou página de RSVP',
+    title: 'Crie seu formulário de RSVP',
+    before: 'Comece com o ',
+    link: '/templates/rsvp-form-21586/',
+    linkText: 'modelo de formulário de RSVP (em inglês)',
     description:
-      'Crie no Formester o que você quer que as pessoas preencham: um RSVP de evento, uma pesquisa de feedback, uma página de doação ou qualquer formulário.',
-    rawHtml:
-      "<div style='display:flex;align-items:center;gap:9px;background:#fff;border:1px solid #eaecf0;border-radius:10px;padding:10px 12px;'><span style='width:24px;height:24px;border-radius:7px;background:#f0ebfa;color:#6434d0;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;'><svg width='13' height='13' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M4 4h16v16H4z'/><path d='M8 9h8M8 13h5'/></svg></span><div style='font-size:12px;line-height:1.2;font-weight:600;color:#101828;'>Formulário de RSVP · pronto</div></div>",
-    image: null,
+      '. Ele pergunta o nome, se a pessoa vai, quantas pessoas vêm no grupo e se há restrições alimentares. Você pode incluir a escolha do prato ou tirar o que não precisa.',
+    rawHtml: `<div style='background:#fff;border:1px solid #eaecf0;border-radius:12px;padding:14px;margin-top:14px;max-width:360px;'><div style='font-size:14px;font-weight:700;color:#101828;margin-bottom:10px;'>Formulário de RSVP</div><div style='margin-bottom:9px;'><div style='font-size:11px;color:#475467;margin-bottom:4px;'>Nome</div><div style='border:1px solid #d0d5dd;border-radius:7px;padding:7px 9px;font-size:12px;color:#101828;'>Priya Shah</div></div><div style='margin-bottom:9px;'><div style='font-size:11px;color:#475467;margin-bottom:4px;'>Você vai?</div><div style='border:1px solid #d0d5dd;border-radius:7px;padding:7px 9px;font-size:12px;color:#101828;'>Sim, estarei lá</div></div><div style='margin-bottom:9px;'><div style='font-size:11px;color:#475467;margin-bottom:4px;'>Número de convidados</div><div style='border:1px solid #d0d5dd;border-radius:7px;padding:7px 9px;font-size:12px;color:#101828;'>2</div></div></div>`,
   },
   {
     id: 155,
     title: 'Gere o QR code',
-    description:
-      'Com o formulário pronto, clique em Gerar QR code e o Formester cria na hora um código ligado direto a ele.',
-    rawHtml:
-      "<div style='display:flex;align-items:center;gap:11px;'><span style='display:flex;align-items:center;gap:7px;background:#6434d0;color:#fff;font-size:11.5px;line-height:1;font-weight:600;border-radius:8px;padding:9px 12px;box-shadow:0 4px 12px rgba(100,52,208,.18);'><svg width='13' height='13' viewBox='0 0 24 24' fill='none' stroke='#fff' stroke-width='2.4'><path d='M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h3v3h-3zM20 14v6M14 20h6'/></svg>Gerar QR code</span><svg width='20' height='14' viewBox='0 0 28 16' fill='none' stroke='#b9a6ec' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M2 8h22M18 3l6 5-6 5'/></svg><div style='display:grid;grid-template-columns:repeat(5,5px);grid-template-rows:repeat(5,5px);gap:2px;'><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div></div><div style='background:#6434d0;'></div><div></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div><div></div><div style='background:#14121f;'></div><div style='background:#14121f;'></div></div></div>",
-    image: null,
+    description: 'Publique o formulário e clique em Gerar QR code. O código leva direto ao seu formulário.',
+    rawHtml: `<div style='background:#fff;border:1px solid #eaecf0;border-radius:12px;padding:14px;margin-top:14px;max-width:360px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;'><div><div style='font-size:13px;font-weight:600;color:#101828;'>QR code</div><div style='font-size:11.5px;color:#475467;margin-top:3px;line-height:1.4;'>Baixe um QR code que leva ao seu formulário.</div></div><span style='display:inline-block;white-space:nowrap;background:#6434d0;color:#fff;font-size:12px;font-weight:600;border-radius:8px;padding:9px 13px;'>Gerar QR code</span></div>`,
   },
   {
     id: 156,
-    title: 'Personalize estilo, cor e formato',
-    description:
-      'Ajuste o estilo e a cor do QR code para combinar com a sua marca e escolha o formato de download de que você precisa para impressão ou tela.',
-    rawHtml:
-      "<div style='display:flex;flex-direction:column;gap:8px;'><div style='display:flex;align-items:center;gap:9px;'><span style='font-size:11.5px;line-height:1;font-weight:600;color:#101828;width:46px;'>Cor</span><span style='display:flex;gap:6px;'><span style='width:18px;height:18px;border-radius:50%;background:#6434d0;border:2px solid #fff;box-shadow:0 0 0 1.5px #6434d0;'></span><span style='width:18px;height:18px;border-radius:50%;background:#101828;'></span><span style='width:18px;height:18px;border-radius:50%;background:#0e7090;'></span></span></div><div style='display:flex;align-items:center;gap:9px;'><span style='font-size:11.5px;line-height:1;font-weight:600;color:#101828;width:46px;'>Formato</span><span style='display:flex;gap:5px;'><span style='font-size:9.5px;line-height:1;font-weight:700;color:#472594;background:#f0ebfa;border-radius:6px;padding:4px 8px;'>PNG</span><span style='font-size:9.5px;line-height:1;font-weight:700;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:6px;padding:4px 8px;'>SVG</span></span></div></div>",
-    image: null,
+    title: 'Combine com o seu convite',
+    description: 'Escolha um dos dois estilos. Ative Usar cor principal se quiser o código na cor do seu formulário.',
+    rawHtml: `<div style='background:#fff;border:1px solid #eaecf0;border-radius:12px;padding:14px;margin-top:14px;max-width:360px;'><div style='font-size:12px;font-weight:600;color:#101828;margin-bottom:8px;'>Estilos</div><div style='display:flex;gap:10px;'><div style='padding:9px;border-radius:9px;background:#fff;border:2px solid #6434d0;'><div style='width:54px;height:54px;filter:none;'>${HERO_QR}</div></div><div style='padding:9px;border-radius:9px;background:#101828;border:2px solid #eaecf0;'><div style='width:54px;height:54px;filter:grayscale(1) invert(1);'>${HERO_QR}</div></div></div><div style='display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:13px;'><div><div style='font-size:12px;font-weight:600;color:#101828;'>Usar cor principal</div><div style='font-size:11px;color:#475467;'>Adiciona a cor principal ao estilo do QR code.</div></div><span style='width:32px;height:18px;border-radius:999px;background:#d0d5dd;position:relative;flex-shrink:0;'><span style='position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff;'></span></span></div></div>`,
   },
   {
     id: 157,
-    title: 'Baixe e compartilhe onde quiser',
+    title: 'Baixe para imprimir',
     description:
-      'Baixe seu QR code e coloque em panfletos, cartazes, convites, embalagens ou e-mails. As pessoas escaneiam para abrir o formulário e as respostas chegam ao Formester.',
-    rawHtml:
-      "<div style='display:flex;align-items:center;gap:9px;background:#fff;border:1px solid #eaecf0;border-radius:10px;padding:10px 12px;'><span style='width:24px;height:24px;border-radius:50%;background:#ecfdf3;color:#027a48;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;'><svg width='13' height='13' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.4'><path d='M5 12l4 4L19 6'/></svg></span><div style='font-size:12px;line-height:1.2;font-weight:600;color:#101828;'>Em cartazes, panfletos e embalagens</div></div>",
-    image: null,
+      'Escolha SVG em Formato de exportação se o código for para o papel, porque ele fica nítido em qualquer tamanho. Também há PNG, JPEG e WebP.',
+    rawHtml: `<div style='background:#fff;border:1px solid #eaecf0;border-radius:12px;padding:14px;margin-top:14px;max-width:360px;'><div style='display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;'><span style='font-size:12px;font-weight:600;color:#101828;'>Formato de exportação</span><span style='border:1px solid #d0d5dd;border-radius:7px;padding:6px 12px;font-size:12px;color:#101828;'>SVG</span></div><span style='display:inline-block;background:#6434d0;color:#fff;font-size:12px;font-weight:600;border-radius:8px;padding:9px 13px;'>Baixar QR code</span></div>`,
+  },
+  {
+    id: 158,
+    title: 'Imprima um convite e escaneie',
+    description:
+      'Teste um convite impresso com o seu próprio celular antes de imprimir o resto. Depois envie os convites, e as respostas aparecem nos resultados do seu formulário.',
+    rawHtml: `<div style='background:#fff;border:1px solid #eaecf0;border-radius:12px;padding:14px;margin-top:14px;max-width:360px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:#fffdf8;'><div style='width:78px;height:78px;flex-shrink:0;'>${HERO_QR}</div><div><div style='font-size:15px;font-weight:600;color:#101828;font-family:Georgia,serif;'>Priya &amp; Sam</div><div style='font-size:11.5px;color:#475467;margin-top:4px;line-height:1.5;'>Escaneie e confirme até 1º de março</div></div></div>`,
   },
 ]
-const c3_buttons = []
+const c3_buttons = [
+  {
+    id: 1600,
+    link: 'https://app.formester.com/users/sign_up?locale=pt',
+    text: 'Criar meu QR code de RSVP',
+    type: 'Primary',
+  },
+]
+
+const printTitle = [{ text: 'Antes de imprimir seu QR code de RSVP', highlight: false, color: '#475467', bold: false }]
+const printCards = [
+  {
+    title: 'Mantenha o mesmo formulário',
+    body: 'O código guarda o link do seu formulário. Você ainda pode editar as perguntas depois de imprimir, desde que use o mesmo formulário e ele continue publicado.',
+  },
+  {
+    title: 'Imprima o link também',
+    body: 'Alguns convidados não conseguem escanear um código, ou não querem. Coloque o link do formulário em letras pequenas embaixo para que possam digitar.',
+  },
+  {
+    title: 'Defina uma data de encerramento',
+    body: 'O seu buffet precisa de um número final. Encerre o formulário de RSVP em uma data ou quando as vagas acabarem. Isso está no plano gratuito.',
+    link: lp('/features/form-limiter/'),
+    linkText: 'Ver o limite de respostas',
+  },
+  {
+    title: 'Deixe fácil de escanear',
+    body: 'Deixe um espaço vazio em volta do código e não o coloque em cima de uma dobra. Se a cor do seu formulário for clara, use a versão preta.',
+  },
+]
 const c4_title = [
   {
     id: 4844,
@@ -266,10 +296,10 @@ const c4_title = [
 const c4_cards = [
   {
     id: 657,
-    tag: 'Eventos e RSVPs',
+    tag: 'Eventos',
     tagColor: 'violet',
-    title: 'RSVP em convites e cartazes',
-    body: 'Casamentos, workshops e eventos corporativos tornam a confirmação de presença trabalhosa. Coloque um QR code de RSVP em convites ou cartazes e os convidados confirmam presença em segundos, pelo celular.',
+    title: 'Registro na entrada',
+    body: 'Coloque o código na porta para que as pessoas se registrem no próprio celular ao chegar.',
     mockHtml: null,
     icon: null,
   },
@@ -278,7 +308,7 @@ const c4_cards = [
     tag: 'Feedback',
     tagColor: 'blue',
     title: 'Feedback no momento da experiência',
-    body: 'Coloque o QR code de uma pesquisa de feedback na saída da loja, em recibos, em mesas ou em embalagens. Os clientes escaneiam e dão a opinião na hora, e você recebe muito mais respostas.',
+    body: 'Coloque o QR code de uma pesquisa de feedback na saída da loja, em recibos, em mesas ou em embalagens. Os clientes escaneiam e respondem enquanto a visita ainda está fresca na memória.',
     mockHtml: null,
     icon: null,
   },
@@ -287,7 +317,7 @@ const c4_cards = [
     tag: 'Arrecadação',
     tagColor: 'green',
     title: 'Doações com um único scan',
-    body: 'Ligue um formulário de doação a um QR code e imprima em panfletos, banners ou programas de eventos. Os apoiadores escaneiam e doam na hora, ideal para arrecadações e campanhas offline.',
+    body: 'Ligue um formulário de doação a um QR code e imprima em panfletos, banners ou programas de eventos. Os apoiadores escaneiam e doam pelo celular.',
     mockHtml: null,
     icon: null,
   },
@@ -296,7 +326,7 @@ const c4_cards = [
     tag: 'Educação',
     tagColor: 'amber',
     title: 'Pesquisas em sala de aula ou em um workshop',
-    body: 'Distribua uma pesquisa por QR code durante uma aula, uma sessão ou um workshop. Os participantes escaneiam e respondem na hora, no próprio aparelho, o que aumenta a participação e acelera a coleta de dados.',
+    body: 'Compartilhe uma pesquisa por QR code durante uma aula, uma sessão ou um workshop. Todos escaneiam e respondem no próprio aparelho.',
     mockHtml: null,
     icon: null,
   },
@@ -526,50 +556,53 @@ const c6_title = [
 ]
 const c6_faqList = [
   {
-    id: 2418,
-    header: 'Como criar um QR code para o meu formulário?',
-    body: 'Crie seu formulário, pesquisa ou página de RSVP no Formester e use a opção Gerar QR code para criar um QR code ligado a ele. Personalize o estilo, baixe e coloque onde as pessoas possam escanear para abrir seu formulário.',
-    body_markdown: null,
-    list: [],
+    id: 1,
+    header: 'Como fazer um QR code para RSVP?',
+    body: 'Crie um formulário de RSVP no Formester e publique. Clique em Gerar QR code, escolha um estilo e baixe o código. Coloque-o no convite, e os convidados podem escanear para responder.',
   },
   {
-    id: 2423,
+    id: 2,
     header: 'Posso criar um QR code de RSVP grátis para eventos?',
-    body: 'Sim. Você pode criar um QR code de RSVP grátis para inscrições em eventos, casamentos ou encontros. Os convidados escaneiam com a câmera do celular e confirmam presença em segundos, sem digitar link e sem instalar app.',
-    body_markdown: null,
-    list: [],
+    body: 'Sim. No plano gratuito você pode criar o formulário de RSVP, gerar o QR code e baixá-lo. Serve para casamentos, workshops, encontros e qualquer outro evento.',
   },
   {
-    id: 2420,
-    header: 'Onde posso usar meu QR code depois de criá-lo?',
-    body: 'Em qualquer lugar onde as pessoas possam vê-lo. Coloque em cartazes, panfletos, convites, embalagens, displays de mesa, e-mails, sites ou redes sociais. Quem escanear vai direto para o seu formulário ou página.',
-    body_markdown: null,
-    list: [],
+    id: 3,
+    header: 'Um QR code de RSVP expira?',
+    body: 'O código não tem data de validade. Ele abre o link do seu formulário, então funciona enquanto o formulário estiver publicado nesse link.',
   },
   {
-    id: 2421,
+    id: 4,
+    header: 'Posso ver quantas pessoas escanearam o código?',
+    body: 'Sim. As análises do seu formulário mostram quantas vezes ele foi aberto pelo QR code, ao lado das visualizações e das respostas.',
+  },
+  {
+    id: 5,
     header: 'Posso personalizar o design do meu QR code?',
-    body: 'Sim. Você pode ajustar o estilo, a cor e o formato do QR code e baixá-lo para combinar com a sua marca ou com o design da peça impressa.',
-    body_markdown: null,
-    list: [],
+    body: 'Sim. Escolha um dos dois estilos e use preto ou a cor principal do seu formulário. Você pode baixar em PNG, JPEG, WebP ou SVG.',
   },
   {
-    id: 2422,
+    id: 6,
+    header: 'Como criar um QR code para o meu formulário?',
+    body: 'Abra o formulário publicado e clique em Gerar QR code. Escolha um estilo e um formato de arquivo e baixe.',
+  },
+  {
+    id: 7,
+    header: 'Onde posso usar meu QR code depois de criá-lo?',
+    body: 'Em qualquer lugar onde as pessoas possam vê-lo. Coloque em cartazes, panfletos, convites, embalagens, displays de mesa, e-mails, sites ou redes sociais. Quem escanear vai direto para o seu formulário.',
+  },
+  {
+    id: 8,
     header: 'O gerador de QR code é grátis?',
-    body: 'Sim. Você pode gerar e baixar QR codes para seus formulários, pesquisas e páginas de RSVP de graça.',
-    body_markdown: null,
-    list: [],
+    body: 'Sim. Você pode gerar e baixar QR codes para seus formulários, pesquisas e formulários de RSVP de graça.',
   },
   {
-    id: 2419,
+    id: 9,
     header: 'O QR code funciona em todos os aparelhos?',
-    body: 'Sim. Os QR codes podem ser lidos pela câmera de qualquer smartphone ou por um app leitor de QR code e funcionam bem em iPhone, Android e tablets.',
-    body_markdown: null,
-    list: [],
+    body: 'Sim. As pessoas podem escanear com a câmera do celular ou com um app leitor de QR code em iPhone, Android e tablets.',
   },
 ]
 const c7_description =
-  'Gere um QR code para seu formulário, pesquisa ou RSVP, personalize e baixe para cartazes, panfletos ou embalagens. As pessoas escaneiam para abrir o formulário e responder na hora.'
+  'Crie seu formulário de RSVP, baixe o QR code e coloque no convite. Os convidados escaneiam e respondem pelo celular.'
 const c7_buttons = [
   {
     id: 1596,
@@ -592,7 +625,7 @@ useLocalizedHead()
 const PAGE_URL = 'https://formester.com/pt/gerador-de-qr-code/'
 const TITLE = 'Gerador de QR code grátis para formulários | Formester'
 const DESCRIPTION =
-  'Gerador de QR code: transforme qualquer formulário em um código que abre no celular. Personalize estilo, cor e formato e use em cartazes e panfletos.'
+  'Gerador de QR code grátis para RSVP, formulários e pesquisas. Os convidados escaneiam e respondem pelo celular. Baixe em SVG para imprimir.'
 const META_IMAGE =
   'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_s_qr_code_generator_feature_page_hero_image_7965672c7a.png'
 
@@ -600,7 +633,7 @@ useHead({
   title: TITLE,
   link: [{ hid: 'canonical', rel: 'canonical', href: PAGE_URL }],
   meta: [
-    { property: 'article:modified_time', content: '2026-06-15T10:45:45.017Z' },
+    { property: 'article:modified_time', content: '2026-12-23T00:00:00.000Z' },
     { hid: 'description', name: 'description', content: DESCRIPTION },
     { hid: 'og:site_name', name: 'og:site_name', content: TITLE },
     { hid: 'og:type', property: 'og:type', content: 'website' },
@@ -636,56 +669,18 @@ useJsonld([
   {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: [
-      {
-        name: 'Como criar um QR code para o meu formulário?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: 'Crie seu formulário, pesquisa ou página de RSVP no Formester e use a opção Gerar QR code para criar um QR code ligado a ele. Personalize o estilo, baixe e coloque onde as pessoas possam escanear para abrir seu formulário.',
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'Posso criar um QR code de RSVP grátis para eventos?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: 'Sim. Você pode criar um QR code de RSVP grátis para inscrições em eventos, casamentos ou encontros. Os convidados escaneiam com a câmera do celular e confirmam presença em segundos, sem digitar link e sem instalar app.',
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'Onde posso usar meu QR code depois de criá-lo?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: 'Em qualquer lugar onde as pessoas possam vê-lo. Coloque em cartazes, panfletos, convites, embalagens, displays de mesa, e-mails, sites ou redes sociais. Quem escanear vai direto para o seu formulário ou página.',
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'Posso personalizar o design do meu QR code?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: 'Sim. Você pode ajustar o estilo, a cor e o formato do QR code e baixá-lo para combinar com a sua marca ou com o design da peça impressa.',
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'O gerador de QR code é grátis?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: 'Sim. Você pode gerar e baixar QR codes para seus formulários, pesquisas e páginas de RSVP de graça.',
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'O QR code funciona em todos os aparelhos?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: 'Sim. Os QR codes podem ser lidos pela câmera de qualquer smartphone ou por um app leitor de QR code e funcionam bem em iPhone, Android e tablets.',
-          '@type': 'Answer',
-        },
-      },
-    ],
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
 ])
 </script>
+
+<style scoped>
+.qr-step-link {
+  color: var(--violet-500);
+  text-decoration: underline;
+}
+</style>
