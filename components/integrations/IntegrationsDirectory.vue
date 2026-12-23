@@ -40,7 +40,7 @@
       <div class="dir__header">
         <SectionHeader
           :eyebrow="directoryEyebrow"
-          :title="directoryTitle?.length ? directoryTitle : 'All integrations'"
+          :title="directoryTitle?.length ? directoryTitle : m.integrationsDirectory.heading"
           :description="directoryDescription"
           spacing="none"
         />
@@ -49,11 +49,11 @@
           <input
             v-model="query"
             type="text"
-            :placeholder="searchPlaceholder || 'Search integrations…'"
-            aria-label="Search integrations"
+            :placeholder="searchPlaceholder || m.integrationsDirectory.searchPlaceholder"
+            :aria-label="m.integrationsDirectory.searchLabel"
           />
         </div>
-        <span class="dir__count">Showing {{ shown.length }} integration{{ shown.length === 1 ? '' : 's' }}</span>
+        <span class="dir__count">{{ m.integrationsDirectory.showing(shown.length) }}</span>
       </div>
 
       <div v-if="shown.length" class="dir__grid">
@@ -62,12 +62,10 @@
 
       <div v-else class="dir__empty">
         <span class="dir__empty-icon"><IconSearch size="22" /></span>
-        <h3 class="dir__empty-title">No integrations match your search</h3>
-        <p class="dir__empty-body">
-          Try a different name, or connect it through Zapier and webhooks — they cover 8,000+ apps.
-        </p>
+        <h3 class="dir__empty-title">{{ m.integrationsDirectory.emptyTitle }}</h3>
+        <p class="dir__empty-body">{{ m.integrationsDirectory.emptyBody }}</p>
         <a v-if="requestLink" :href="requestLink" target="_blank" rel="noopener" class="dir__empty-link"
-          >Request an integration <ArrowRightIcon
+          >{{ m.integrationsDirectory.request }} <ArrowRightIcon
         /></a>
       </div>
 
@@ -125,19 +123,22 @@ const props = defineProps({
   wedgeButtons: { type: Array, default: () => [] },
 })
 
+const m = useMessages()
 const query = ref('')
 
 const iconSrc = (app) => integrationIconSrc(app.name, app.iconUrl)
 
-// reuse the wedge's request button as the empty-state action
-const requestLink = computed(() => props.wedgeButtons?.find((b) => /request/i.test(b.text || ''))?.link || '')
+// Reuse the wedge's request button as the empty-state action. Its link is checked too, since the text is translated.
+const requestLink = computed(() => props.wedgeButtons?.find((b) => /request/i.test(`${b.text} ${b.link}`))?.link || '')
 
 const shown = computed(() => {
   const q = query.value.trim().toLowerCase()
   if (!q) return sortIntegrationsByName(props.integrations)
-  return sortIntegrationsByName(props.integrations.filter((app) =>
-    `${app.name} ${app.description || ''} ${app.category || ''}`.toLowerCase().includes(q),
-  ))
+  return sortIntegrationsByName(
+    props.integrations.filter((app) =>
+      `${app.name} ${app.description || ''} ${app.category || ''}`.toLowerCase().includes(q),
+    ),
+  )
 })
 
 // hub shows the most recognizable logos: badged ones first, then list order

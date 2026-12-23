@@ -256,6 +256,7 @@ const SHORT_COLUMNS = [
       { key: 'questionnaires', path: '/questionnaire-maker/' },
       { key: 'quizzes', path: '/ai-quiz-maker/' },
       { key: 'tests', path: '/test-creator/' },
+      { key: 'integrations', path: '/integrations/' },
       { key: 'pricing', path: '/pricing/' },
     ],
   },
@@ -286,6 +287,8 @@ const SHORT_COLUMNS = [
       { key: 'eSignature', path: '/features/electronic-signature/' },
       { key: 'qrCodes', path: '/features/qr-code-generator/' },
       { key: 'formLimiter', path: '/features/form-limiter/' },
+      { key: 'saveAndContinue', path: '/features/save-and-continue/' },
+      { key: 'approvals', path: '/features/approvals/' },
     ],
   },
   {
@@ -412,7 +415,6 @@ const SOCIAL_ICON_SIZE = 30
   color: var(--fg-strong);
   text-decoration: none;
   transition: color 0.15s;
-  white-space: nowrap;
 }
 
 .site-footer__link:hover {
@@ -476,7 +478,7 @@ const SOCIAL_ICON_SIZE = 30
 @media (max-width: 1200px) {
   .site-footer__inner {
     grid-template-columns: 1.5fr auto auto auto auto auto;
-    gap: var(--space-8);
+    gap: var(--space-8) var(--space-6);
     padding: var(--space-14) var(--space-8) var(--space-10);
   }
 }
@@ -515,11 +517,6 @@ const SOCIAL_ICON_SIZE = 30
 }
 
 @media (max-width: 640px) {
-  /* Translated labels such as "Alternativa a Google Forms" wrap instead of widening the page. */
-  .site-footer__link {
-    white-space: normal;
-  }
-
   .site-footer__inner {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     padding: var(--space-10) var(--space-5) var(--space-6);

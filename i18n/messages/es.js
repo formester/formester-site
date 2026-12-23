@@ -75,6 +75,9 @@ export default {
       eSignature: 'Firma electrónica',
       qrCodes: 'Generador de QR',
       formLimiter: 'Limitar respuestas',
+      integrations: 'Integraciones',
+      saveAndContinue: 'Guardar y continuar',
+      approvals: 'Flujo de aprobación',
       inspection: 'App de inspección',
       grading: 'Corregir exámenes con IA',
       tallyAlternative: 'Alternativa a Tally',
@@ -139,6 +142,16 @@ export default {
     description:
       'Conexiones nativas con más de 50 herramientas, además de webhooks y una API tipada para todo lo demás.',
     browseAll: 'Ver todas las integraciones',
+  },
+
+  integrationsDirectory: {
+    heading: 'Todas las integraciones',
+    searchPlaceholder: 'Buscar integraciones…',
+    searchLabel: 'Buscar integraciones',
+    showing: (n) => `${n} ${n === 1 ? 'integración' : 'integraciones'}`,
+    emptyTitle: 'Ninguna integración coincide con tu búsqueda',
+    emptyBody: 'Prueba con otro nombre o conéctala con Zapier y webhooks, que cubren más de 8.000 apps.',
+    request: 'Solicitar una integración',
   },
 
   cardCarousel: {
