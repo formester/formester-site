@@ -27,11 +27,14 @@
             <span class="step-num">{{ String(idx + 1).padStart(2, '0') }}</span>
             <div>
               <h3 class="step-title">{{ step.title }}</h3>
-              <p class="step-body">{{ step.description }}</p>
+              <p class="step-body">
+                <slot name="body" :step="step">{{ step.description }}</slot>
+              </p>
               <div v-if="step.image?.url" class="step-img-wrap">
                 <img :src="step.image.url" :alt="step.title" class="step-img" />
               </div>
               <div v-if="step.rawHtml" v-html="step.rawHtml" />
+              <slot name="visual" :step="step" />
             </div>
           </div>
         </div>

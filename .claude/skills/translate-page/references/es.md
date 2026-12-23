@@ -72,7 +72,7 @@ DPA for details.
 | `/ai-form-generator/`   | `/es/formularios-con-ia/`    | formularios con IA                |
 | `/questionnaire-maker/` | `/es/crear-encuestas/`       | crear encuesta                    |
 | `/test-creator/`        | `/es/generador-de-examenes/` | generador de exámenes, crear test |
-| `/ai-survey-generator/` | `/es/encuestas-con-ia/`      | encuestas con IA                  |
+| `/ai-survey-generator/` | `/es/encuestas-con-ia/`      | creador de encuestas              |
 | `/ai-quiz-maker/`       | `/es/crear-quiz/`            | crear quiz                        |
 
 ## App labels

@@ -86,9 +86,35 @@
             </a>
 
             <a
-              href="https://www.capterra.com/p/formester/reviews/"
+              href="https://www.capterra.com/p/166904/Formester/"
               class="fmstr-cmp-jvf-trust__seal"
-              aria-label="Formester on Capterra: 4.7 stars"
+              aria-label="Formester on Capterra: 5.0 stars"
+            >
+              <span class="fmstr-cmp-jvf-trust__stars" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                </svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                </svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                </svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                </svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                </svg>
+              </span>
+              <span class="fmstr-cmp-jvf-trust__rating">5.0</span>
+              <span class="fmstr-cmp-jvf-trust__platform">Capterra</span>
+            </a>
+
+            <a
+              href="https://www.trustpilot.com/review/formester.com"
+              class="fmstr-cmp-jvf-trust__seal"
+              aria-label="Formester on Trustpilot: 4.7 stars"
             >
               <span class="fmstr-cmp-jvf-trust__stars" aria-hidden="true">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -108,32 +134,6 @@
                 </svg>
               </span>
               <span class="fmstr-cmp-jvf-trust__rating">4.7</span>
-              <span class="fmstr-cmp-jvf-trust__platform">Capterra</span>
-            </a>
-
-            <a
-              href="https://www.trustpilot.com/review/formester.com"
-              class="fmstr-cmp-jvf-trust__seal"
-              aria-label="Formester on Trustpilot: 4.8 stars"
-            >
-              <span class="fmstr-cmp-jvf-trust__stars" aria-hidden="true">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-              </span>
-              <span class="fmstr-cmp-jvf-trust__rating">4.8</span>
               <span class="fmstr-cmp-jvf-trust__platform">Trustpilot</span>
             </a>
 
@@ -633,7 +633,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-jvf-glance__note-inline">(Personal $13/mo)</span>
+                      <span class="fmstr-cmp-jvf-glance__note-inline">(Personal $12/mo, billed yearly)</span>
                     </td>
                     <td data-label="Jotform" class="fmstr-cmp-jvf-glance__cell">
                       <svg
@@ -813,7 +813,7 @@
               <div class="fmstr-cmp-jvf-pricing__card fmstr-cmp-jvf-pricing__card--formester">
                 <span class="fmstr-cmp-jvf-pricing__tag">Our pick</span>
                 <h3 class="fmstr-cmp-jvf-pricing__card-brand">Formester</h3>
-                <p class="fmstr-cmp-jvf-pricing__card-note"></p>
+                <p class="fmstr-cmp-jvf-pricing__card-note">Paid plans billed yearly</p>
                 <div class="fmstr-cmp-jvf-pricing__tiers">
                   <div class="fmstr-cmp-jvf-pricing__tier">
                     <div class="fmstr-cmp-jvf-pricing__tier-head">
@@ -828,7 +828,7 @@
                   <div class="fmstr-cmp-jvf-pricing__tier">
                     <div class="fmstr-cmp-jvf-pricing__tier-head">
                       <span class="fmstr-cmp-jvf-pricing__tier-name">Personal</span>
-                      <span class="fmstr-cmp-jvf-pricing__tier-cost">$13/mo</span>
+                      <span class="fmstr-cmp-jvf-pricing__tier-cost">$12/mo</span>
                     </div>
                     <p class="fmstr-cmp-jvf-pricing__tier-body">
                       Everything in Free, plus remove branding, conditional logic + rules, redirect on completion,
@@ -838,7 +838,7 @@
                   <div class="fmstr-cmp-jvf-pricing__tier">
                     <div class="fmstr-cmp-jvf-pricing__tier-head">
                       <span class="fmstr-cmp-jvf-pricing__tier-name">Business</span>
-                      <span class="fmstr-cmp-jvf-pricing__tier-cost">$49/mo</span>
+                      <span class="fmstr-cmp-jvf-pricing__tier-cost">$45/mo</span>
                     </div>
                     <p class="fmstr-cmp-jvf-pricing__tier-body">
                       Everything in Personal, plus API access, PDF exports, 25 team members, real-time collaboration, 50
@@ -860,7 +860,7 @@
               </div>
               <div class="fmstr-cmp-jvf-pricing__card">
                 <h3 class="fmstr-cmp-jvf-pricing__card-brand">Jotform</h3>
-                <p class="fmstr-cmp-jvf-pricing__card-note"></p>
+                <p class="fmstr-cmp-jvf-pricing__card-note">Paid plans billed yearly</p>
                 <div class="fmstr-cmp-jvf-pricing__tiers">
                   <div class="fmstr-cmp-jvf-pricing__tier">
                     <div class="fmstr-cmp-jvf-pricing__tier-head">
@@ -2046,7 +2046,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-jvf-paid__note-inline">(Personal $13/mo)</span>
+                      <span class="fmstr-cmp-jvf-paid__note-inline">(Personal $12/mo, billed yearly)</span>
                     </td>
                     <td data-label="Jotform" class="fmstr-cmp-jvf-paid__cell">
                       <svg
@@ -2100,7 +2100,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-jvf-paid__note-inline">(Personal $13/mo)</span>
+                      <span class="fmstr-cmp-jvf-paid__note-inline">(Personal $12/mo, billed yearly)</span>
                     </td>
                     <td data-label="Jotform" class="fmstr-cmp-jvf-paid__cell">
                       <svg
@@ -2154,7 +2154,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-jvf-paid__note-inline">(Business $49/mo)</span>
+                      <span class="fmstr-cmp-jvf-paid__note-inline">(Business $45/mo, billed yearly)</span>
                     </td>
                     <td data-label="Jotform" class="fmstr-cmp-jvf-paid__cell">
                       <svg
@@ -2208,7 +2208,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-jvf-paid__note-inline">(Business $49/mo)</span>
+                      <span class="fmstr-cmp-jvf-paid__note-inline">(Business $45/mo, billed yearly)</span>
                     </td>
                     <td data-label="Jotform" class="fmstr-cmp-jvf-paid__cell">
                       <svg
@@ -3327,7 +3327,7 @@
                   Jotform's Bronze at $34/month gives you 1,000 monthly submissions. Formstack's entry Forms plan is
                   $83/month billed annually ($99/month monthly) with 25 forms. Formester's free plan gives unlimited
                   responses at $0, so cost is only a factor when you need paid Formester features like removing branding
-                  ($13/mo Personal) or API access ($49/mo Business).
+                  ($12/mo Personal) or API access ($45/mo Business), both billed yearly.
                 </div>
               </details>
               <details class="fmstr-cmp-jvf-faqs__item">
@@ -3403,7 +3403,7 @@
                 Try Formester before you renew Formstack
               </h2>
               <p class="fmstr-cmp-jvf-cta__sub">
-                Free includes the AI form creator, 100 responses a month, and offline forms. Two minutes to sign up, no
+                Free includes the AI form creator, unlimited responses, and offline forms. Two minutes to sign up, no
                 credit card.
               </p>
 
@@ -3432,7 +3432,7 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-07-17T02:41:58.513Z',
+      content: '2026-12-22T00:00:00.000Z',
     },
     {
       hid: 'description',
@@ -3557,7 +3557,7 @@ useJsonld([
         inLanguage: 'en-US',
         description:
           'Honest 2026 comparison of Jotform vs Formstack by pricing, HIPAA, integrations, and when each wins. Plus a third option worth knowing about.',
-        dateModified: '2026-07-15',
+        dateModified: '2026-12-22',
         datePublished: '2026-07-15',
       },
       {
@@ -3594,7 +3594,7 @@ useJsonld([
             name: 'Is Jotform cheaper than Formstack?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Yes for single-user use ($34 vs $50 starter). Formstack's 3-user minimum on Teams makes it more expensive at team scale.",
+              text: "Yes. Jotform Bronze is $34 a month billed yearly, and Formstack's entry Forms plan is $83 a month billed yearly.",
               '@type': 'Answer',
             },
           },
@@ -3642,7 +3642,7 @@ useJsonld([
             url: 'https://formester.com/pricing/',
             name: 'Personal',
             '@type': 'Offer',
-            price: '13',
+            price: '12',
             availability: 'https://schema.org/InStock',
             priceCurrency: 'USD',
           },
