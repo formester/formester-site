@@ -29,7 +29,7 @@ Different industries use intake forms for different purposes. Here are some comm
 
 **Business & Client Intake Forms**: Used by agencies, freelancers, and service providers to understand a client’s project, budget, and expectations before starting work.
 
-**Medical Intake Forms**: Doctors and therapists use these forms to collect patient history, symptoms, and insurance details before appointments.
+**Medical Intake Forms**: Doctors and therapists use an [intake form with appointment booking](/features/appointment-scheduler/) to collect patient history, symptoms, and insurance details alongside the booked time slot.
 
 **Legal Intake Forms**: Law firms use intake forms to gather case details, client history, and legal concerns before consultations.
 

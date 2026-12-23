@@ -83,7 +83,7 @@ One key tip when creating a survey form is to objectively make them anonymous an
 ### Appointment/Booking Form
 **[An appointment or booking form](/templates/categories/booking-forms/)** is a tool for service providers to schedule appointments with their customers. In its simple form, an appointment form features several fields that include contact details and desired appointment times.
  
-If you’re a service provider, specifically one that leverages face-to-face service delivery, consider appointment forms on your site. Businesses that typically offer appointment forms on their sites include healthcare providers such as physiotherapists and psychologists, spas, salons, and tutoring services.
+If you’re a service provider, specifically one that leverages face-to-face service delivery, consider appointment forms on your site. Businesses that typically offer appointment forms on their sites include healthcare providers such as physiotherapists and psychologists, spas, salons, and tutoring services. Before picking a calendar add-on, you can [compare booking tools](/blog/best-appointment-booking-software/) to see free limits and sync options.
  
 One key tip to consider when building appointment forms for your site is to offer reminders to customers before their appointments to reduce no-shows. Additionally, it's also important to factor in security. Using the **<a href="https://www.aikido.dev/blog/top-dynamic-application-security-testing-dast-tools">best DAST tools</a>** can help identify and fix vulnerabilities in your appointment forms before they become a threat, and storing backups in a **<a href="https://objectfirst.com/blog/veeam-hardened-repository/">Veeam hardened repository</a>** can add an extra layer of protection against data breaches.
  

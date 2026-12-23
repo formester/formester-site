@@ -121,7 +121,7 @@ You don’t have to upload CSVs or remember to “add to list.” Everything hap
 - Review unsubscribes monthly, not to “reduce churn” but to see what is not working.
 
 ### 3. Calendar & Scheduling Integrations
-Calendar integrations remove the scheduling ping-pong. A prospect picks a time that suits them right inside the form, and **your calendar updates instantly**. The form collects context. The calendar books the call. You show up knowing exactly what they need.
+Calendar integrations remove the scheduling ping-pong. With an [appointment scheduling form](/features/appointment-scheduler/), a prospect picks a time that suits them right inside the form, and **your calendar updates instantly**. The form collects context. The calendar books the call. You show up knowing exactly what they need.
 
 **Works Best For:** Consulting | Recruitment | Healthcare
 
