@@ -430,11 +430,26 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the GTM integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It adds your Google Tag Manager container to your forms, enabling submission tracking, retargeting audiences, behavior analytics, and any other tag GTM supports."}}, {"@type": "Question", "name": "How do I add GTM to a form?", "acceptedAnswer": {"@type": "Answer", "text": "Copy the head script from your GTM container, then open your form, go to the Advanced section → Scripts → Add Script, paste it, choose the target page, and publish."}}, {"@type": "Question", "name": "Can tags fire only after submission?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — choose the thank-you page as the script\'s target so tags fire only after a successful submission."}}, {"@type": "Question", "name": "How do I test that tags fire?", "acceptedAnswer": {"@type": "Answer", "text": "Use GTM Preview mode and Google Tag Assistant: submit a test response and verify your tags fire before publishing the GTM version."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Google Tag Manager", "item": "https://formester.com/integrations/google-tag-manager/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: 'Google Tag Manager',
+        item: 'https://formester.com/integrations/google-tag-manager/',
+      },
+    ],
   },
 ])
 </script>

@@ -656,11 +656,21 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a form builder for SharePoint?","acceptedAnswer":{"@type":"Answer","text":"A form builder that sends responses into SharePoint for you, with no Power Automate flow or manual export. Formester writes every submission to the Excel workbook or SharePoint List you pick."}},{"@type":"Question","name":"How do I send form responses to SharePoint?","acceptedAnswer":{"@type":"Answer","text":"Open your form\'s Automate tab, choose SharePoint, connect your Microsoft account, select the site, and then choose an Excel workbook or a SharePoint List as the destination."}},{"@type":"Question","name":"How do I connect a form to a SharePoint list?","acceptedAnswer":{"@type":"Answer","text":"In your form\'s Automate tab, add the SharePoint integration, connect your Microsoft account and pick the site. Choose SharePoint List as the destination, select an existing list or create a new one, and map its columns to your form fields."}},{"@type":"Question","name":"Do I need Power Automate to send form responses to SharePoint?","acceptedAnswer":{"@type":"Answer","text":"No. Formester writes to SharePoint directly, so there\'s no Power Automate flow or custom script to build and maintain."}},{"@type":"Question","name":"Can I send submissions to an Excel workbook?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose a document library, use an existing workbook or create a new one, and set the worksheet name your submissions are written to."}},{"@type":"Question","name":"How do I save form responses to Excel in SharePoint?","acceptedAnswer":{"@type":"Answer","text":"Pick Excel workbook as the destination, choose the document library that holds it, select the workbook, and set the worksheet name. Each new response is added as a row in that sheet."}},{"@type":"Question","name":"Can I write to a SharePoint List instead?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pick SharePoint List as the destination, use an existing list or create a new one, and map each list column to a form field."}},{"@type":"Question","name":"How does column mapping work?","acceptedAnswer":{"@type":"Answer","text":"You match each SharePoint column to a form field. Values are converted to the column\'s type, and anything that doesn\'t fit is left blank — the row is never dropped."}},{"@type":"Question","name":"Can I use this instead of Microsoft Forms?","acceptedAnswer":{"@type":"Answer","text":"Yes. If you want more from your forms than Microsoft Forms offers but still want the data to live in SharePoint, build the form in Formester and send its responses to a list or workbook on your site."}},{"@type":"Question","name":"Can I connect more than one form to the same list or workbook?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can connect several forms and point them at the same destination, or give each form its own workbook or list."}},{"@type":"Question","name":"Which plan includes the SharePoint integration?","acceptedAnswer":{"@type":"Answer","text":"You can see which plans include the SharePoint integration on our pricing page."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://formester.com/"},{"@type":"ListItem","position":2,"name":"Integrations","item":"https://formester.com/integrations/"},{"@type":"ListItem","position":3,"name":"SharePoint","item":"https://formester.com/integrations/sharepoint/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      { '@type': 'ListItem', position: 3, name: 'SharePoint', item: 'https://formester.com/integrations/sharepoint/' },
+    ],
   },
 ])
 </script>

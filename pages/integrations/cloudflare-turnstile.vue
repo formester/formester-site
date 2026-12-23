@@ -615,11 +615,26 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the Cloudflare Turnstile integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It verifies that submissions come from real people, blocking automated bot and spam entries so your form data stays clean and reliable."}}, {"@type": "Question", "name": "How do I add Cloudflare Turnstile to a form?", "acceptedAnswer": {"@type": "Answer", "text": "Click Add Elements in the form builder, select Turnstile, and publish. Test it by submitting in preview mode."}}, {"@type": "Question", "name": "How is Turnstile different from a CAPTCHA?", "acceptedAnswer": {"@type": "Answer", "text": "Turnstile verifies most visitors invisibly — no image puzzles or checkboxes — so real users almost never see a challenge."}}, {"@type": "Question", "name": "Does it work on surveys and quizzes too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — the protection works on forms, surveys, and quizzes alike."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Cloudflare Turnstile", "item": "https://formester.com/integrations/cloudflare-turnstile/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: 'Cloudflare Turnstile',
+        item: 'https://formester.com/integrations/cloudflare-turnstile/',
+      },
+    ],
   },
 ])
 </script>

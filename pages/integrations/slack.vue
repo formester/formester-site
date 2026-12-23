@@ -632,11 +632,21 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the Slack integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It posts a message to a Slack channel or direct message of your choice every time someone submits your form, so your team can react immediately."}}, {"@type": "Question", "name": "How do I connect Slack to my form?", "acceptedAnswer": {"@type": "Answer", "text": "From your dashboard, open Integrations → Messaging and click Add integration under Slack. Choose your Formester organization, allow access in Slack, then open the Formester app inside Slack and add a notification — pick the form and the chat or channel that should receive it."}}, {"@type": "Question", "name": "Can I send different forms to different channels?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — each notification pairs one form with a chat or channel, and you can add as many notifications as you need from the Formester app in Slack."}}, {"@type": "Question", "name": "What if alerts stop appearing?", "acceptedAnswer": {"@type": "Answer", "text": "Check your notifications in the Formester app inside Slack, or reconnect the integration from your dashboard\'s Integrations page. Your submissions are always stored safely in Formester either way."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Slack", "item": "https://formester.com/integrations/slack/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      { '@type': 'ListItem', position: 3, name: 'Slack', item: 'https://formester.com/integrations/slack/' },
+    ],
   },
 ])
 </script>

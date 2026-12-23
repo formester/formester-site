@@ -444,11 +444,26 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the Pabbly Connect integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It connects your forms to Pabbly Connect via webhooks, so submission events — created, updated, or deleted — trigger automated workflows in your other apps."}}, {"@type": "Question", "name": "How do I connect Pabbly Connect?", "acceptedAnswer": {"@type": "Answer", "text": "Create a workflow in Pabbly Connect with Formester as the trigger and copy its webhook URL, then paste it into your form\'s Automate → Webhook with the matching event type."}}, {"@type": "Question", "name": "Which events can trigger workflows?", "acceptedAnswer": {"@type": "Answer", "text": "Submission Created, Submission Updated, and Submission Deleted — choose the one your workflow needs."}}, {"@type": "Question", "name": "What if the workflow stops running?", "acceptedAnswer": {"@type": "Answer", "text": "Check the workflow\'s run history in Pabbly Connect and confirm the webhook is saved and published in Formester. Submissions always stay stored in Formester."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Pabbly Connect", "item": "https://formester.com/integrations/pabbly-connect/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: 'Pabbly Connect',
+        item: 'https://formester.com/integrations/pabbly-connect/',
+      },
+    ],
   },
 ])
 </script>

@@ -655,11 +655,21 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a form builder for Databricks?", "acceptedAnswer": {"@type": "Answer", "text": "A form builder that automatically streams responses into Databricks, so you don\'t have to build a pipeline by hand. Formester writes every submission straight into your chosen Delta table."}}, {"@type": "Question", "name": "How do I send form data to Databricks?", "acceptedAnswer": {"@type": "Answer", "text": "Use Formester\'s Databricks integration to link your form to a table: open the form\'s Automate tab, choose Databricks, connect your workspace, and pick a catalog, schema, and table."}}, {"@type": "Question", "name": "Which plan is the Databricks integration on?", "acceptedAnswer": {"@type": "Answer", "text": "The Databricks integration is a Business plan feature. You can see what each plan includes on our pricing page."}}, {"@type": "Question", "name": "Does this write to Delta Lake?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Submissions are appended as structured rows to a Delta table in your Unity Catalog, ready to query in SQL or notebooks."}}, {"@type": "Question", "name": "Can I sync multiple forms to the same table?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can connect multiple forms and route their responses into the same table or separate tables within the same schema."}}, {"@type": "Question", "name": "Can I sync submissions manually?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Submissions sync automatically, but you can also run a manual sync whenever you need to push responses on demand or retry ones that didn\'t go through."}}, {"@type": "Question", "name": "Can I see why a sync failed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The integration keeps sync logs, so you can see which submissions synced, which failed, and the reason each one failed, then retry them with a manual sync."}}, {"@type": "Question", "name": "What happens if I delete a row in Databricks?", "acceptedAnswer": {"@type": "Answer", "text": "The submission stays safe in Formester, but it won\'t be restored in Databricks. Your Formester dashboard remains the source of truth."}}, {"@type": "Question", "name": "What if my form stops sending data to Databricks?", "acceptedAnswer": {"@type": "Answer", "text": "Check the sync logs to see what failed and why, then run a manual sync to retry. If it keeps failing, reconnect the integration from the form\'s Automate tab, and contact our support team if you still need help."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Databricks, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Databricks", "item": "https://formester.com/integrations/databricks/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      { '@type': 'ListItem', position: 3, name: 'Databricks', item: 'https://formester.com/integrations/databricks/' },
+    ],
   },
 ])
 </script>

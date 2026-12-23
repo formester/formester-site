@@ -545,11 +545,20 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I create interactive forms in Canva using Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With Formester\\u2019s Canva form builder, you can create interactive and fillable forms for your Canva website without any coding. Setup takes only a few minutes."}}, {"@type": "Question", "name": "How do I connect Canva forms to Google Sheets?", "acceptedAnswer": {"@type": "Answer", "text": "You can connect your Canva forms to Google Sheets using Formester integrations. Once enabled, all form submissions are saved automatically in your spreadsheet."}}, {"@type": "Question", "name": "Does Formester support file uploads in Canva forms?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your visitors can upload files such as images, resumes, and PDFs directly through your Canva forms using Formester."}}, {"@type": "Question", "name": "Are Formester Canva forms mobile-friendly?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All forms created with our Canva form builder online work smoothly on desktop, tablet, and mobile devices."}}, {"@type": "Question", "name": "Do I need coding skills to add forms to my Canva website?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can build your form, copy the embed code, and paste it into your Canva website. No technical skills are required."}}, {"@type": "Question", "name": "How does Formester prevent spam in Canva forms?", "acceptedAnswer": {"@type": "Answer", "text": "Formester protects your Canva forms with built-in tools like reCAPTCHA and Turnstile to block bots and reduce unwanted submissions."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c7_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Plugins", "item": "https://formester.com/plugins/"}, {"@type": "ListItem", "position": 2, "name": "Canva", "item": "https://formester.com/plugins/canva-form-builder/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Plugins', item: 'https://formester.com/plugins/' },
+      { '@type': 'ListItem', position: 2, name: 'Canva', item: 'https://formester.com/plugins/canva-form-builder/' },
+    ],
   },
 ])
 </script>

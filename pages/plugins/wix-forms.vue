@@ -663,11 +663,20 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best form builder for Wix?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is one of the best form builders for Wix to create customizable and secure Wix forms. You can easily build forms, collect submissions, accept payments, and manage responses without any coding."}}, {"@type": "Question", "name": "Can I create Wix forms using Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can easily create Wix forms using Formester and embed them on your Wix website. Build contact forms, registration forms, payment forms, and more in just a few minutes."}}, {"@type": "Question", "name": "Why use Formester instead of Wix default form builder?", "acceptedAnswer": {"@type": "Answer", "text": "Formester offers more customization, higher submission limits, integrations, payment collection, and team collaboration features compared to the default Wix form builder. It gives you more control and flexibility for managing forms."}}, {"@type": "Question", "name": "Can I collect payments through Wix forms?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Formester allows you to collect payments through Wix forms using secure integrations like Stripe and PayPal. You can create order forms, donation forms, or registration forms with payment options."}}, {"@type": "Question", "name": "Are Wix forms created with Formester secure?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All Wix forms created with Formester are protected with SSL encryption and secure data handling. Your form submissions and customer data remain safe and private."}}, {"@type": "Question", "name": "Can I customize my Wix forms fully?", "acceptedAnswer": {"@type": "Answer", "text": "Formester allows full customization of Wix forms. You can change form fields, layouts, colors, logic, and design to match your website and brand."}}, {"@type": "Question", "name": "Does Formester support integrations with other tools?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can connect your Wix forms with tools like Google Sheets, Mailchimp, and other apps to automate workflows, manage leads, and track submissions easily."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c7_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Plugins", "item": "https://formester.com/plugins/"}, {"@type": "ListItem", "position": 2, "name": "Wix", "item": "https://formester.com/plugins/wix-forms/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Plugins', item: 'https://formester.com/plugins/' },
+      { '@type': 'ListItem', position: 2, name: 'Wix', item: 'https://formester.com/plugins/wix-forms/' },
+    ],
   },
 ])
 </script>
