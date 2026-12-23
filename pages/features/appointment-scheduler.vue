@@ -27,8 +27,8 @@
                   Build an appointment scheduling form in minutes
                 </h1>
                 <p class="fmstr-cmp-apt-hero__sub">
-                  One form does the whole job. The client fills out intake details, picks a slot, uploads anything you
-                  need, and pays if you charge. The booking lands in your calendar, the intake lands in your CRM.
+                  One appointment scheduling form handles intake and booking together. Clients answer your questions,
+                  pick a time slot, and upload files while Formester syncs the event to Google Calendar.
                 </p>
                 <div class="fmstr-cmp-apt-hero__checks">
                   <span class="fmstr-cmp-apt-hero__check"
@@ -59,7 +59,7 @@
                     >
                       <polyline points="20 6 9 17 4 12"></polyline>
                     </svg>
-                    Calendly sync built in</span
+                    Two-way Google Calendar sync</span
                   >
                   <span class="fmstr-cmp-apt-hero__check"
                     ><svg
@@ -186,7 +186,10 @@
                 <h2 class="fmstr-cmp-apt-ben__h2" id="fmstr-cmp-apt-ben-h2">
                   What an appointment form does that a Calendly link cannot
                 </h2>
-                <p class="fmstr-cmp-apt-ben__sub">Pick a slot is the easy part. The work happens around the slot.</p>
+                <p class="fmstr-cmp-apt-ben__sub">
+                  Picking a slot is only part of the workflow. Most teams also need intake details, files, or payment
+                  before the meeting.
+                </p>
               </header>
 
               <div class="fmstr-cmp-apt-ben__grid">
@@ -207,11 +210,10 @@
                       <line x1="9" y1="13" x2="15" y2="13"></line>
                       <line x1="9" y1="17" x2="15" y2="17"></line></svg
                   ></span>
-                  <h3 class="fmstr-cmp-apt-ben__h3">Collect the intake before the booking is confirmed</h3>
+                  <h3 class="fmstr-cmp-apt-ben__h3">Collect intake before Formester confirms the booking</h3>
                   <p class="fmstr-cmp-apt-ben__body">
-                    New-patient history, project brief, support context, dietary needs. Anything you would normally
-                    email about after the slot is booked, ask for in the form. The slot only confirms when the form is
-                    complete.
+                    Ask for patient history, a project brief, support context, or dietary needs right inside your
+                    Formester form. The time slot only confirms after the form is complete.
                   </p>
                   <div class="fmstr-cmp-apt-ben__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-ben__field">
@@ -283,10 +285,10 @@
                       <circle cx="11" cy="11" r="8"></circle>
                       <line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg
                   ></span>
-                  <h3 class="fmstr-cmp-apt-ben__h3">Qualify before you spend a calendar slot</h3>
+                  <h3 class="fmstr-cmp-apt-ben__h3">Qualify leads before they see your calendar</h3>
                   <p class="fmstr-cmp-apt-ben__body">
-                    Add a conditional question that hides the slot picker until the prospect meets a baseline (location,
-                    budget, role, urgency). The unqualified ones never reach your calendar.
+                    Add conditional logic in Formester to hide the Scheduler field until a prospect meets your criteria
+                    (location, budget, role, or urgency). Unqualified leads never reach your calendar.
                   </p>
                   <div class="fmstr-cmp-apt-ben__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-ben__cond">
@@ -313,10 +315,11 @@
                       <rect x="2" y="5" width="20" height="14" rx="2"></rect>
                       <line x1="2" y1="10" x2="22" y2="10"></line></svg
                   ></span>
-                  <h3 class="fmstr-cmp-apt-ben__h3">Charge for the booking when it matters</h3>
+                  <h3 class="fmstr-cmp-apt-ben__h3">Collect payment alongside the booking</h3>
                   <p class="fmstr-cmp-apt-ben__body">
-                    Stripe and PayPal built in. Take a deposit for a session, a no-show fee for consultations, a full
-                    payment for paid coaching. The slot books only when the charge clears.
+                    Connect Stripe, PayPal, or Authorize.Net inside your Formester appointment scheduling form. Take a
+                    deposit, a consultation fee, or full session payment without sending clients to a separate checkout
+                    link.
                   </p>
                   <div class="fmstr-cmp-apt-ben__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-ben__pay">
@@ -336,7 +339,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      Slot reserved · charge cleared
+                      Paid via Stripe · Booking recorded
                     </div>
                   </div>
                 </article>
@@ -359,8 +362,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-apt-ben__h3">Capture files at booking</h3>
                   <p class="fmstr-cmp-apt-ben__body">
-                    A photo of the issue, an X-ray, a contract draft, a reference. Upload alongside the booking; the
-                    file shows up in your dashboard before you walk into the room.
+                    Let clients upload a photo, X-ray, contract draft, or reference inside your Formester appointment
+                    form. Every file shows up in your dashboard before the meeting starts.
                   </p>
                   <div class="fmstr-cmp-apt-ben__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-ben__file">
@@ -417,11 +420,11 @@
                       <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                       <polyline points="22,6 12,13 2,6"></polyline></svg
                   ></span>
-                  <h3 class="fmstr-cmp-apt-ben__h3">Send a custom confirmation, not the generic Calendly email</h3>
+                  <h3 class="fmstr-cmp-apt-ben__h3">Send a custom confirmation email with form details</h3>
                   <p class="fmstr-cmp-apt-ben__body">
-                    The autoresponder uses the form data: "Hi Maya, your dermatology consult on June 4 at 2 PM is
-                    confirmed. Bring the photo you uploaded and your insurance card." Real personalization, no template
-                    fishing.
+                    Formester autoresponders pull each answer into the confirmation email, including the client name,
+                    service type, booked slot, and prep notes. Clients get one clear message instead of a generic
+                    calendar receipt.
                   </p>
                   <div class="fmstr-cmp-apt-ben__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-ben__email">
@@ -453,10 +456,11 @@
                       <circle cx="12" cy="12" r="10"></circle>
                       <polyline points="12 6 12 12 16 14"></polyline></svg
                   ></span>
-                  <h3 class="fmstr-cmp-apt-ben__h3">Sync the slot to Calendly automatically</h3>
+                  <h3 class="fmstr-cmp-apt-ben__h3">Sync two-way with Google Calendar and Google Meet</h3>
                   <p class="fmstr-cmp-apt-ben__body">
-                    If you already run Calendly for your team calendar, the appointment-scheduling form respects your
-                    existing availability, syncs the booked slot back, and keeps double-bookings impossible.
+                    Connect Google Calendar to Formester so busy times stay blocked and every new booking creates a
+                    calendar event. Formester can also generate Google Meet links and send calendar invites
+                    automatically.
                   </p>
                   <div class="fmstr-cmp-apt-ben__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-ben__sync">
@@ -467,7 +471,7 @@
                       <span class="fmstr-cmp-apt-ben__sync-arrow">⇄</span>
                       <span class="fmstr-cmp-apt-ben__sync-tile fmstr-cmp-apt-ben__sync-tile--cal">
                         <span class="fmstr-cmp-apt-ben__sync-tile-label">Calendar</span>
-                        <span class="fmstr-cmp-apt-ben__sync-tile-name">Calendly</span>
+                        <span class="fmstr-cmp-apt-ben__sync-tile-name">Google Calendar</span>
                       </span>
                     </div>
                     <div class="fmstr-cmp-apt-ben__sync-status">
@@ -483,7 +487,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      Synced
+                      Two-way sync + Meet
                     </div>
                   </div>
                 </article>
@@ -501,19 +505,19 @@
             <div class="fmstr-cmp-apt-hiw__container">
               <header class="fmstr-cmp-apt-hiw__header">
                 <h2 class="fmstr-cmp-apt-hiw__h2" id="fmstr-cmp-apt-hiw-h2">
-                  Three steps to a working appointment scheduling form
+                  How to build an appointment scheduling form in Formester
                 </h2>
                 <p class="fmstr-cmp-apt-hiw__sub">
-                  No code. No second tool. Five minutes from sign-up to first booking.
+                  Build an online scheduling form in Formester without writing code or stitching two apps together.
                 </p>
               </header>
               <div class="fmstr-cmp-apt-hiw__grid">
                 <article class="fmstr-cmp-apt-hiw__card">
                   <span class="fmstr-cmp-apt-hiw__num" aria-hidden="true">1</span>
-                  <h3 class="fmstr-cmp-apt-hiw__h3">Drop the Scheduler field into your form</h3>
+                  <h3 class="fmstr-cmp-apt-hiw__h3">Add the Scheduler field in Formester</h3>
                   <p class="fmstr-cmp-apt-hiw__body">
-                    Open the form builder, find the Scheduler field, drag it in. Add the intake questions you need above
-                    the scheduler: name, contact, reason for the visit, file uploads, anything else.
+                    Open the Formester form builder on the Business plan and drag the Scheduler field into your form.
+                    Place your intake questions, dropdowns, and file upload fields above the calendar.
                   </p>
                   <div class="fmstr-cmp-apt-hiw__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-hiw__pal-label">Field palette</div>
@@ -586,19 +590,19 @@
 
                 <article class="fmstr-cmp-apt-hiw__card">
                   <span class="fmstr-cmp-apt-hiw__num" aria-hidden="true">2</span>
-                  <h3 class="fmstr-cmp-apt-hiw__h3">Connect your calendar</h3>
+                  <h3 class="fmstr-cmp-apt-hiw__h3">Set availability and connect Google Calendar</h3>
                   <p class="fmstr-cmp-apt-hiw__body">
-                    Paste your Calendly link into the Scheduler field. Formester syncs your availability and surfaces
-                    only the slots you have open. If you do not use Calendly today, you can still publish the form; the
-                    scheduler shows fixed time slots you define directly.
+                    Set your working hours, slot length, one-to-one or group slots, breaks, blocked dates, daily limits,
+                    and minimum notice right inside Formester. Connect Google Calendar for two-way sync and Google Meet
+                    links.
                   </p>
                   <div class="fmstr-cmp-apt-hiw__visual" aria-hidden="true">
-                    <div class="fmstr-cmp-apt-hiw__connect-label">Calendly link</div>
+                    <div class="fmstr-cmp-apt-hiw__connect-label">Google Calendar</div>
                     <div class="fmstr-cmp-apt-hiw__connect-input">
                       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                         <circle cx="12" cy="12" r="10"></circle>
                       </svg>
-                      calendly.com/your-team/30min
+                      Google Calendar · Two-way sync
                     </div>
                     <div class="fmstr-cmp-apt-hiw__connect-status">
                       <svg
@@ -613,18 +617,18 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      Availability synced
+                      Availability synced + Meet enabled
                     </div>
                   </div>
                 </article>
 
                 <article class="fmstr-cmp-apt-hiw__card">
                   <span class="fmstr-cmp-apt-hiw__num" aria-hidden="true">3</span>
-                  <h3 class="fmstr-cmp-apt-hiw__h3">Publish and share</h3>
+                  <h3 class="fmstr-cmp-apt-hiw__h3">Publish and share your booking form</h3>
                   <p class="fmstr-cmp-apt-hiw__body">
-                    Publish the form to its own URL or embed it on your site. Share the link. Every booking lands in
-                    your Formester dashboard with the full intake, the booked slot, and any files attached. Your
-                    existing calendar picks up the booked slot at the same time.
+                    Publish the appointment form to its own URL or embed it on your site. Every booking appears in your
+                    Formester dashboard with the intake answers and uploaded files, and syncs directly to Google
+                    Calendar.
                   </p>
                   <div class="fmstr-cmp-apt-hiw__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-hiw__pub-url">
@@ -682,16 +686,18 @@
                 <h2 class="fmstr-cmp-apt-uc__h2" id="fmstr-cmp-apt-uc-h2">
                   When a form-based appointment beats a bare booking link
                 </h2>
-                <p class="fmstr-cmp-apt-uc__sub">Six scenarios where the difference shows up in the first week.</p>
+                <p class="fmstr-cmp-apt-uc__sub">
+                  Real workflows where collecting intake with the booking saves time from day one.
+                </p>
               </header>
               <div class="fmstr-cmp-apt-uc__grid">
                 <article class="fmstr-cmp-apt-uc__card">
                   <span class="fmstr-cmp-apt-uc__chip">Healthcare</span>
                   <h3 class="fmstr-cmp-apt-uc__h3">New-patient intake at a clinic</h3>
                   <p class="fmstr-cmp-apt-uc__body">
-                    Without a form: patient books the slot, receptionist emails them an intake form, half of patients
-                    show up without filling it. With the form: intake is the booking step. The clinic walks into every
-                    appointment fully briefed.
+                    Without an appointment form, patients book a slot and often arrive without filling out the emailed
+                    intake form. With a Formester appointment form, intake is part of booking, so your clinic has every
+                    detail before the visit.
                   </p>
                   <div class="fmstr-cmp-apt-uc__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-uc__row">
@@ -708,9 +714,9 @@
                   <span class="fmstr-cmp-apt-uc__chip">Sales</span>
                   <h3 class="fmstr-cmp-apt-uc__h3">Service-business consultations</h3>
                   <p class="fmstr-cmp-apt-uc__body">
-                    The consultant needs to know the project type, budget, and timeline before saying yes to a 30-minute
-                    call. A bare booking link gives them nothing. A form filters out the unqualified leads and books the
-                    qualified ones.
+                    Consultants need the project type, budget, and timeline before taking a 30-minute call. A bare
+                    booking link collects none of that, while a Formester scheduling form filters out unqualified leads
+                    and books the right ones.
                   </p>
                   <div class="fmstr-cmp-apt-uc__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-uc__row">
@@ -728,8 +734,8 @@
                   <span class="fmstr-cmp-apt-uc__chip">Multi-step</span>
                   <h3 class="fmstr-cmp-apt-uc__h3">Routing to the right slot type</h3>
                   <p class="fmstr-cmp-apt-uc__body">
-                    "Phone screen first, then in-person if it goes well." A form routes the booker to the right slot
-                    type based on their first answer. No second booking link.
+                    Route new inquiries to a short phone screen and qualified clients to an in-person slot based on
+                    their first answer inside one Formester scheduling form.
                   </p>
                   <div class="fmstr-cmp-apt-uc__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-uc__row">
@@ -749,13 +755,17 @@
                   <span class="fmstr-cmp-apt-uc__chip">Paid</span>
                   <h3 class="fmstr-cmp-apt-uc__h3">Paid bookings</h3>
                   <p class="fmstr-cmp-apt-uc__body">
-                    Coaching sessions, premium consultations, deposit-required services. A bare booking link routes to a
-                    separate payment tool. A form does both in one step.
+                    Coaches, consultants, and clinics can take a deposit or session fee inside the same Formester
+                    booking form, keeping client intake, slot selection, and checkout in one place.
                   </p>
                   <div class="fmstr-cmp-apt-uc__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-uc__row">
+                      <span class="fmstr-cmp-apt-uc__pill">Intake + Slot</span>
+                      <span class="fmstr-cmp-apt-uc__arrow">+</span>
                       <span class="fmstr-cmp-apt-uc__pill" style="font-weight: 800; color: #635bff">Stripe</span>
-                      <span class="fmstr-cmp-apt-uc__arrow">→</span>
+                    </div>
+                    <div class="fmstr-cmp-apt-uc__row">
+                      <span class="fmstr-cmp-apt-uc__tag">Total</span>
                       <span class="fmstr-cmp-apt-uc__pill fmstr-cmp-apt-uc__pill--green"
                         ><svg
                           width="10"
@@ -768,12 +778,8 @@
                           stroke-linejoin="round"
                         >
                           <polyline points="20 6 9 17 4 12"></polyline></svg
-                        >$149 cleared</span
+                        >$149 · One form</span
                       >
-                    </div>
-                    <div class="fmstr-cmp-apt-uc__row">
-                      <span class="fmstr-cmp-apt-uc__tag">Then</span>
-                      <span class="fmstr-cmp-apt-uc__pill">Slot reserved</span>
                     </div>
                   </div>
                 </article>
@@ -782,8 +788,8 @@
                   <span class="fmstr-cmp-apt-uc__chip">Global</span>
                   <h3 class="fmstr-cmp-apt-uc__h3">Time-zone-sensitive bookings</h3>
                   <p class="fmstr-cmp-apt-uc__body">
-                    The form asks the booker's location first, then shows the scheduler in their time zone. No "what
-                    time zone is that?" confusion in the confirmation email.
+                    Formester detects each visitor's local time zone automatically and shows available slots in their
+                    own time, preventing confusion across regions.
                   </p>
                   <div class="fmstr-cmp-apt-uc__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-uc__row">
@@ -803,8 +809,8 @@
                   <span class="fmstr-cmp-apt-uc__chip">Files</span>
                   <h3 class="fmstr-cmp-apt-uc__h3">Bookings that need a file</h3>
                   <p class="fmstr-cmp-apt-uc__body">
-                    Tax consult (last year's return), legal intake (the contract), creative review (the brief). A form
-                    captures the file at booking; the booker is never asked to "reply with attachments" afterward.
+                    Tax consults, legal intake, and creative reviews often need documents beforehand. Formester collects
+                    uploaded files alongside the booked slot so everything is ready in your dashboard before the call.
                   </p>
                   <div class="fmstr-cmp-apt-uc__visual" aria-hidden="true">
                     <div class="fmstr-cmp-apt-uc__row">
@@ -922,10 +928,10 @@
                       <td><span class="fmstr-cmp-apt-vs__yes">Personalized autoresponder</span></td>
                     </tr>
                     <tr>
-                      <td>Sync to Calendly</td>
-                      <td>—</td>
+                      <td>Two-way Google Calendar sync</td>
                       <td><span class="fmstr-cmp-apt-vs__yes">Yes</span></td>
-                      <td><span class="fmstr-cmp-apt-vs__yes">Yes</span></td>
+                      <td><span class="fmstr-cmp-apt-vs__partial">Via Calendly</span></td>
+                      <td><span class="fmstr-cmp-apt-vs__yes">Yes (+ Google Meet links)</span></td>
                     </tr>
                     <tr>
                       <td>One link instead of two</td>
@@ -937,9 +943,9 @@
                 </table>
               </div>
               <p class="fmstr-cmp-apt-vs__takeaway">
-                <strong>Takeaway:</strong> If the booking is "just pick a slot, that is enough," a bare Calendly link is
-                fine. If the booking comes with intake data, qualification, files, or payment, a form-based appointment
-                beats both Calendly alone and the Google Forms + Calendly hack.
+                <strong>Takeaway:</strong> If you only need a bare booking link, Calendly works well. If your bookings
+                need intake details, qualification rules, file uploads, or payment, a Formester appointment scheduling
+                form handles the full workflow in one place.
               </p>
             </div>
           </section>
@@ -957,8 +963,8 @@
                   Appointment form templates, ready to publish
                 </h2>
                 <p class="fmstr-cmp-apt-tpl__sub">
-                  Start from a built-out template instead of a blank form. Eight common appointment-form jobs, ready to
-                  customize.
+                  Start from a built-out layout in our appointment form builder instead of a blank page. Pick a common
+                  booking workflow and customize it for your team.
                 </p>
               </header>
 
@@ -1069,8 +1075,8 @@
                   ></span>
                   <h3 class="fmstr-cmp-apt-tpl__h3">Consulting discovery</h3>
                   <p class="fmstr-cmp-apt-tpl__body">
-                    Company, role, budget range, project brief, slot picker. Qualification hides scheduler until
-                    baseline.
+                    Company, role, budget range, project brief, and slot picker. Conditional logic hides the Scheduler
+                    field until the prospect meets your budget or scope criteria.
                   </p>
                   <div class="fmstr-cmp-apt-tpl__card-link-row">
                     <span class="fmstr-cmp-apt-tpl__card-link-label">Use template</span
@@ -1393,7 +1399,7 @@
                     </div>
                   </article>
 
-                  <!-- Trustpilot — Apr 21, 2026 -->
+                  <!-- Trustpilot, Apr 21, 2026 -->
                   <article class="fmstr-cmp-testimonials__card">
                     <div class="fmstr-cmp-testimonials__card-top">
                       <span class="fmstr-cmp-testimonials__stars" aria-label="5 out of 5">
@@ -1444,7 +1450,7 @@
                     </div>
                   </article>
 
-                  <!-- Justin C. — G2 -->
+                  <!-- Justin C., G2 -->
                   <article class="fmstr-cmp-testimonials__card">
                     <div class="fmstr-cmp-testimonials__card-top">
                       <span class="fmstr-cmp-testimonials__stars" aria-label="5 out of 5">
@@ -1494,7 +1500,7 @@
                     </div>
                   </article>
 
-                  <!-- Trustpilot — Judy, Apr 1, 2026 -->
+                  <!-- Trustpilot, Judy, Apr 1, 2026 -->
                   <article class="fmstr-cmp-testimonials__card">
                     <div class="fmstr-cmp-testimonials__card-top">
                       <span class="fmstr-cmp-testimonials__stars" aria-label="5 out of 5">
@@ -1544,7 +1550,7 @@
                     </div>
                   </article>
 
-                  <!-- Deepika K. — G2 -->
+                  <!-- Deepika K., G2 -->
                   <article class="fmstr-cmp-testimonials__card">
                     <div class="fmstr-cmp-testimonials__card-top">
                       <span class="fmstr-cmp-testimonials__stars" aria-label="4.5 out of 5">
@@ -1593,7 +1599,7 @@
                     </div>
                   </article>
 
-                  <!-- Duplicate set A for seamless loop -->
+                  <!-- Duplicate set A for continuous loop -->
                   <article class="fmstr-cmp-testimonials__card" aria-hidden="true">
                     <div class="fmstr-cmp-testimonials__card-top">
                       <span class="fmstr-cmp-testimonials__stars"
@@ -1865,7 +1871,7 @@
                     </div>
                   </article>
 
-                  <!-- Guibril D. — G2 -->
+                  <!-- Guibril D., G2 -->
                   <article class="fmstr-cmp-testimonials__card">
                     <div class="fmstr-cmp-testimonials__card-top">
                       <span class="fmstr-cmp-testimonials__stars" aria-label="4.5 out of 5">
@@ -1914,7 +1920,7 @@
                     </div>
                   </article>
 
-                  <!-- Joo, Banghyun — Product Hunt -->
+                  <!-- Joo, Banghyun, Product Hunt -->
                   <article class="fmstr-cmp-testimonials__card">
                     <div class="fmstr-cmp-testimonials__card-top">
                       <span class="fmstr-cmp-testimonials__stars" aria-label="5 out of 5">
@@ -1963,7 +1969,7 @@
                     </div>
                   </article>
 
-                  <!-- Aashika S. — G2 -->
+                  <!-- Aashika S., G2 -->
                   <article class="fmstr-cmp-testimonials__card">
                     <div class="fmstr-cmp-testimonials__card-top">
                       <span class="fmstr-cmp-testimonials__stars" aria-label="4.5 out of 5">
@@ -2013,7 +2019,7 @@
                     </div>
                   </article>
 
-                  <!-- Trustpilot — Jan 28 -->
+                  <!-- Trustpilot, Jan 28 -->
                   <article class="fmstr-cmp-testimonials__card">
                     <div class="fmstr-cmp-testimonials__card-top">
                       <span class="fmstr-cmp-testimonials__stars" aria-label="5 out of 5">
@@ -2062,7 +2068,7 @@
                     </div>
                   </article>
 
-                  <!-- Duplicate set B for seamless loop -->
+                  <!-- Duplicate set B for continuous loop -->
                   <article class="fmstr-cmp-testimonials__card" aria-hidden="true">
                     <div class="fmstr-cmp-testimonials__card-top">
                       <span class="fmstr-cmp-testimonials__stars"
@@ -2295,11 +2301,12 @@
                 builder</span
               >
               <h2 class="fmstr-cmp-apt-cta__h2" id="fmstr-cmp-apt-cta-h2">
-                Build your first appointment form in five minutes
+                Build your first appointment scheduling form
               </h2>
               <p class="fmstr-cmp-apt-cta__sub">
-                Free to start. Drag in the Scheduler field, add your intake questions, paste your Calendly link,
-                publish. The next booking that lands has the data, the slot, and the file already attached.
+                Start with a free Formester account to build forms or embed a Calendly link. Upgrade to the Business
+                plan ($45/mo billed yearly, or $49/mo billed monthly) for the native Appointment Scheduler with two-way
+                Google Calendar sync and Google Meet links.
               </p>
               <div class="fmstr-cmp-apt-cta__ctas">
                 <a class="fmstr-cmp-apt-cta__cta-primary" href="https://app.formester.com/users/sign_up">
@@ -2326,19 +2333,22 @@
                   >See booking form templates</a
                 >
               </div>
-              <p class="fmstr-cmp-apt-cta__meta">Free plan. No credit card. Sync with Calendly built in.</p>
+              <p class="fmstr-cmp-apt-cta__meta">
+                Free account to start building. Native Scheduler, two-way Google Calendar sync, and Google Meet links
+                included on Business.
+              </p>
               <div class="fmstr-cmp-apt-cta__stats">
                 <div class="fmstr-cmp-apt-cta__stat">
-                  <span class="fmstr-cmp-apt-cta__stat-value">5 min</span
-                  ><span class="fmstr-cmp-apt-cta__stat-label">From signup to first booking</span>
+                  <span class="fmstr-cmp-apt-cta__stat-value">$0</span
+                  ><span class="fmstr-cmp-apt-cta__stat-label">Free account to start</span>
                 </div>
                 <div class="fmstr-cmp-apt-cta__stat">
                   <span class="fmstr-cmp-apt-cta__stat-value">8</span
                   ><span class="fmstr-cmp-apt-cta__stat-label">Built-in templates</span>
                 </div>
                 <div class="fmstr-cmp-apt-cta__stat">
-                  <span class="fmstr-cmp-apt-cta__stat-value">$0</span
-                  ><span class="fmstr-cmp-apt-cta__stat-label">To start</span>
+                  <span class="fmstr-cmp-apt-cta__stat-value">2-way</span
+                  ><span class="fmstr-cmp-apt-cta__stat-label">Google Calendar sync</span>
                 </div>
               </div>
             </div>
@@ -2356,7 +2366,7 @@ import TrustSeals from '@/components/v2/TrustSeals.vue'
 const c1_title = []
 const c1_logos = []
 const c8_markup =
-  '<div class="raw-html-embed">\u003Cstyle>\n.fmstr-cmp-apt-faq a { text-decoration: none !important; }\n.fmstr-cmp-apt-faq { --c-card:#fff; --c-soft:#f9fafb; --c-fg-1:#101828; --c-fg-2:#475467; --c-violet-600:#6941c6; --c-tint:#f7f3ff; --c-edge:#e4d7ff; --c-border:#eaecf0; --c-chip-bg:#f4f4f7; --c-shadow-sm:0 1px 3px rgba(16,24,40,.05); background:var(--c-soft); padding:88px 24px; font-family:inherit; overflow-x:hidden; color:var(--c-fg-1); }\n.fmstr-cmp-apt-faq *, .fmstr-cmp-apt-faq *::before, .fmstr-cmp-apt-faq *::after { box-sizing:border-box; }\n.fmstr-cmp-apt-faq > *, .fmstr-cmp-apt-faq > * > * { min-width:0; }\n.fmstr-cmp-apt-faq__container { max-width:820px; margin:0 auto; }\n.fmstr-cmp-apt-faq__header { max-width:760px; margin:0 auto 40px; text-align:center; }\n.fmstr-cmp-apt-faq__h2 { margin:0; font-size:clamp(28px,3.5vw,40px); line-height:1.15; letter-spacing:-0.02em; font-weight:700; }\n.fmstr-cmp-apt-faq__list { display:flex; flex-direction:column; gap:12px; }\n.fmstr-cmp-apt-faq__item { background:var(--c-card); border:1px solid var(--c-border); border-radius:14px; box-shadow:var(--c-shadow-sm); overflow:hidden; }\n.fmstr-cmp-apt-faq__item > summary { padding:18px 22px; cursor:pointer; font-weight:600; font-size:16.5px; color:var(--c-fg-1); display:flex; align-items:center; gap:14px; list-style:none; }\n.fmstr-cmp-apt-faq__item > summary::-webkit-details-marker { display:none; }\n.fmstr-cmp-apt-faq__item > summary::before { content:""; width:28px; height:28px; border-radius:8px; flex-shrink:0; background-color:var(--c-chip-bg); background-image:url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'14\' height=\'14\' viewBox=\'0 0 14 14\' fill=\'none\' stroke=\'%2375747f\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\'%3E%3Cpath d=\'M3 5l4 4 4-4\'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:center; transition:transform .15s ease, background-color .15s ease; }\n.fmstr-cmp-apt-faq__item[open] > summary::before { transform:rotate(180deg); background-color:var(--c-tint); }\n.fmstr-cmp-apt-faq__item[open] > summary { color:var(--c-violet-600) !important; }\n.fmstr-cmp-apt-faq__h3 { margin:0; font-size:inherit; font-weight:inherit; line-height:inherit; color:inherit; flex:1; }\n.fmstr-cmp-apt-faq__answer { padding:0 22px 22px 64px; color:var(--c-fg-2); font-size:15.5px; line-height:1.7; }\n.fmstr-cmp-apt-faq__answer p { margin:0 0 10px; }\n.fmstr-cmp-apt-faq__answer p:last-child { margin-bottom:0; }\n.fmstr-cmp-apt-faq__answer a { color:var(--c-violet-600) !important; text-decoration:none !important; }\n.fmstr-cmp-apt-faq__answer a:hover { text-decoration:underline !important; }\n@media (max-width:760px) { .fmstr-cmp-apt-faq { padding:64px 16px; } .fmstr-cmp-apt-faq__item > summary { padding:16px; font-size:15.5px; gap:12px; } .fmstr-cmp-apt-faq__answer { padding:0 16px 18px 16px; font-size:15px; } }\n\u003C/style>\n\n<section class="fmstr-cmp-apt-faq" aria-labelledby="fmstr-cmp-apt-faq-h2">\n<div class="fmstr-cmp-apt-faq__container">\n<header class="fmstr-cmp-apt-faq__header"><h2 class="fmstr-cmp-apt-faq__h2" id="fmstr-cmp-apt-faq-h2">Common questions</h2></header>\n<div class="fmstr-cmp-apt-faq__list">\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">Should I use this or just send a Calendly link?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>Use a Calendly link if all you need is the slot. Use an appointment form if you also need intake data, qualifying questions, file uploads, payment, or a custom confirmation email. The form layers everything around the slot in one step.</p></div>\n</details>\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">Do I need a Calendly account?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>No. The Scheduler field can show fixed time slots you define directly in Formester. Connect Calendly if you already use it for team calendar management and want availability synced automatically.</p></div>\n</details>\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">Can the booking only confirm after payment clears?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>Yes. Add Stripe or PayPal to the form. The slot books and the confirmation email fires only when the charge succeeds. Useful for deposit-required services, paid consultations, premium coaching.</p></div>\n</details>\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">What does the booker see in their confirmation email?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>By default, a clean confirmation with the slot details. Edit the autoresponder to use any form field: "Hi {{first-name}}, your {{service-type}} on {{slot-date}} is confirmed. {{custom-instructions}}." Variables pull from the actual submission.</p></div>\n</details>\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">Can the form handle different appointment types?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>Yes. Add a "What kind of appointment?" question at the top with conditional logic. Each answer can show a different scheduler with different available slots, different intake questions, and a different price.</p></div>\n</details>\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">What time zones does the scheduler support?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>The scheduler shows the booker\'s local time automatically. Detect the time zone from the browser, or ask the booker explicitly at the top of the form for a more controlled experience (recommended for high-stakes bookings).</p></div>\n</details>\n\n</div>\n</div>\n</section>\n</div>'
+  '<div class="raw-html-embed">\u003Cstyle>\n.fmstr-cmp-apt-faq a { text-decoration: none !important; }\n.fmstr-cmp-apt-faq { --c-card:#fff; --c-soft:#f9fafb; --c-fg-1:#101828; --c-fg-2:#475467; --c-violet-600:#6941c6; --c-tint:#f7f3ff; --c-edge:#e4d7ff; --c-border:#eaecf0; --c-chip-bg:#f4f4f7; --c-shadow-sm:0 1px 3px rgba(16,24,40,.05); background:var(--c-soft); padding:88px 24px; font-family:inherit; overflow-x:hidden; color:var(--c-fg-1); }\n.fmstr-cmp-apt-faq *, .fmstr-cmp-apt-faq *::before, .fmstr-cmp-apt-faq *::after { box-sizing:border-box; }\n.fmstr-cmp-apt-faq > *, .fmstr-cmp-apt-faq > * > * { min-width:0; }\n.fmstr-cmp-apt-faq__container { max-width:820px; margin:0 auto; }\n.fmstr-cmp-apt-faq__header { max-width:760px; margin:0 auto 40px; text-align:center; }\n.fmstr-cmp-apt-faq__h2 { margin:0; font-size:clamp(28px,3.5vw,40px); line-height:1.15; letter-spacing:-0.02em; font-weight:700; }\n.fmstr-cmp-apt-faq__list { display:flex; flex-direction:column; gap:12px; }\n.fmstr-cmp-apt-faq__item { background:var(--c-card); border:1px solid var(--c-border); border-radius:14px; box-shadow:var(--c-shadow-sm); overflow:hidden; }\n.fmstr-cmp-apt-faq__item > summary { padding:18px 22px; cursor:pointer; font-weight:600; font-size:16.5px; color:var(--c-fg-1); display:flex; align-items:center; gap:14px; list-style:none; }\n.fmstr-cmp-apt-faq__item > summary::-webkit-details-marker { display:none; }\n.fmstr-cmp-apt-faq__item > summary::before { content:""; width:28px; height:28px; border-radius:8px; flex-shrink:0; background-color:var(--c-chip-bg); background-image:url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'14\' height=\'14\' viewBox=\'0 0 14 14\' fill=\'none\' stroke=\'%2375747f\' stroke-width=\'2\' stroke-linecap=\'round\' stroke-linejoin=\'round\'%3E%3Cpath d=\'M3 5l4 4 4-4\'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:center; transition:transform .15s ease, background-color .15s ease; }\n.fmstr-cmp-apt-faq__item[open] > summary::before { transform:rotate(180deg); background-color:var(--c-tint); }\n.fmstr-cmp-apt-faq__item[open] > summary { color:var(--c-violet-600) !important; }\n.fmstr-cmp-apt-faq__h3 { margin:0; font-size:inherit; font-weight:inherit; line-height:inherit; color:inherit; flex:1; }\n.fmstr-cmp-apt-faq__answer { padding:0 22px 22px 64px; color:var(--c-fg-2); font-size:15.5px; line-height:1.7; }\n.fmstr-cmp-apt-faq__answer p { margin:0 0 10px; }\n.fmstr-cmp-apt-faq__answer p:last-child { margin-bottom:0; }\n.fmstr-cmp-apt-faq__answer a { color:var(--c-violet-600) !important; text-decoration:none !important; }\n.fmstr-cmp-apt-faq__answer a:hover { text-decoration:underline !important; }\n@media (max-width:760px) { .fmstr-cmp-apt-faq { padding:64px 16px; } .fmstr-cmp-apt-faq__item > summary { padding:16px; font-size:15.5px; gap:12px; } .fmstr-cmp-apt-faq__answer { padding:0 16px 18px 16px; font-size:15px; } }\n\u003C/style>\n\n<section class="fmstr-cmp-apt-faq" aria-labelledby="fmstr-cmp-apt-faq-h2">\n<div class="fmstr-cmp-apt-faq__container">\n<header class="fmstr-cmp-apt-faq__header"><h2 class="fmstr-cmp-apt-faq__h2" id="fmstr-cmp-apt-faq-h2">Appointment scheduler questions</h2></header>\n<div class="fmstr-cmp-apt-faq__list">\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">Should I use a Formester appointment form or a Calendly link?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>Use a bare Calendly link if you only need someone to pick a time slot. Use a Formester appointment scheduling form when you also need intake questions, qualification logic, file uploads, payment, or a custom confirmation email in the same flow.</p></div>\n</details>\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">Do I need a Calendly account to use Formester\'s appointment scheduler?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>No. Formester includes a built-in Scheduler field where you set working hours, slot length, one-to-one or group slots, breaks, blocked dates, daily limits, and minimum notice. Connect Google Calendar for two-way availability sync, automatic Google Meet links, and calendar invites. Native Calendly sync is coming soon.</p></div>\n</details>\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">Which Formester plan includes appointment scheduling?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>You can start with a free Formester account to build unlimited forms or embed a Calendly link. Formester\'s native Appointment Scheduler field with two-way Google Calendar sync and Google Meet links is included on the Business plan at $45 per month billed yearly, or $49 per month billed monthly.</p></div>\n</details>\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">Can I collect payments on a Formester appointment scheduling form?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>Yes. Connect Stripe, PayPal, or Authorize.Net in Formester to collect deposits, consultation fees, or full session payments inside the same appointment form alongside your Scheduler field and intake questions.</p></div>\n</details>\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">What does a client see in the Formester confirmation email?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>Formester sends a confirmation email containing the booked slot details, and you can customize the autoresponder with any form field such as client name, service type, appointment time, and preparation notes.</p></div>\n</details>\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">Can a Formester booking form handle different appointment types?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>Yes. Add an appointment type question at the top of your Formester form and use conditional logic to show different Scheduler fields, intake questions, or prices for each selection.</p></div>\n</details>\n\n<details class="fmstr-cmp-apt-faq__item">\n<summary><h3 class="fmstr-cmp-apt-faq__h3">How does the Formester appointment scheduler handle time zones?</h3></summary>\n<div class="fmstr-cmp-apt-faq__answer"><p>The Formester Scheduler field detects each visitor\'s local time zone automatically so clients see open slots in their own time. Clients can also reschedule from their edit link if their availability changes.</p></div>\n</details>\n\n</div>\n</div>\n</section>\n</div>'
 
 useHead({
   title: 'Appointment Scheduling Form Builder: Book + Collect Data in One Form',
@@ -2370,13 +2380,13 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-06-15T10:45:35.193Z',
+      content: '2026-12-23T00:00:00.000Z',
     },
     {
       hid: 'description',
       name: 'description',
       content:
-        'Build an appointment scheduling form your clients book through in one step. Collect intake data, qualify the request, sync the booked slot to Calendly, charge if you need to. No back-and-forth, no separate booking link.',
+        'Build an appointment scheduling form with intake questions, conditional logic, file uploads, and two-way Google Calendar sync with Google Meet links. Included on the Formester Business plan.',
     },
     {
       hid: 'og:site_name',
@@ -2402,7 +2412,7 @@ useHead({
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Build an appointment scheduling form your clients book through in one step. Collect intake data, qualify the request, sync the booked slot to Calendly, charge if you need to. No back-and-forth, no separate booking link.',
+        'Build an appointment scheduling form with intake questions, conditional logic, file uploads, and two-way Google Calendar sync with Google Meet links. Included on the Formester Business plan.',
     },
     {
       hid: 'og:image',
@@ -2432,7 +2442,7 @@ useHead({
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Build an appointment scheduling form your clients book through in one step. Collect intake data, qualify the request, sync the booked slot to Calendly, charge if you need to. No back-and-forth, no separate booking link.',
+        'Build an appointment scheduling form with intake questions, conditional logic, file uploads, and two-way Google Calendar sync with Google Meet links. Included on the Formester Business plan.',
     },
     {
       hid: 'twitter:image',
@@ -2471,25 +2481,25 @@ useJsonld([
   {
     '@graph': [
       {
-        '@id': 'https://acornglobus.com',
+        '@id': 'https://formester.com/#organization',
         url: 'https://formester.com',
         logo: 'https://formester.com/logo.png',
-        name: 'Online Forms With Appointment Scheduler | Formester',
-        '@type': 'Corporation',
+        name: 'Formester',
+        '@type': 'Organization',
         address: {
           '@type': 'PostalAddress',
           addressCountry: 'United States',
           addressLocality: 'Delaware',
         },
         description:
-          'Manage bookings easily with online appointment booking forms. Add the appointment scheduler, sync with Calendly, and let users schedule appointments.',
+          'Build online appointment scheduling forms with Formester. Collect intake details, sync availability two-way with Google Calendar, add Google Meet links, and accept payments on the Business plan.',
       },
       {
-        '@id': 'https://acornglobus.com',
+        '@id': 'https://formester.com/features/appointment-scheduler/#breadcrumb',
         '@type': 'BreadcrumbList',
         itemListElement: [
           {
-            item: 'https://formester.com/features',
+            item: 'https://formester.com/features/',
             name: 'Features',
             '@type': 'ListItem',
             position: 1,
@@ -2502,8 +2512,69 @@ useJsonld([
           },
         ],
       },
+      {
+        '@type': 'FAQPage',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'Should I use a Formester appointment form or a Calendly link?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Use a bare Calendly link if you only need someone to pick a time slot. Use a Formester appointment scheduling form when you also need intake questions, qualification logic, file uploads, payment, or a custom confirmation email in the same flow.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: "Do I need a Calendly account to use Formester's appointment scheduler?",
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'No. Formester includes a built-in Scheduler field where you set working hours, slot length, one-to-one or group slots, breaks, blocked dates, daily limits, and minimum notice. Connect Google Calendar for two-way availability sync, automatic Google Meet links, and calendar invites. Native Calendly sync is coming soon.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Which Formester plan includes appointment scheduling?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: "You can start with a free Formester account to build unlimited forms or embed a Calendly link. Formester's native Appointment Scheduler field with two-way Google Calendar sync and Google Meet links is included on the Business plan at $45 per month billed yearly, or $49 per month billed monthly.",
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Can I collect payments on a Formester appointment scheduling form?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes. Connect Stripe, PayPal, or Authorize.Net in Formester to collect deposits, consultation fees, or full session payments inside the same appointment form alongside your Scheduler field and intake questions.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'What does a client see in the Formester confirmation email?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Formester sends a confirmation email containing the booked slot details, and you can customize the autoresponder with any form field such as client name, service type, appointment time, and preparation notes.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Can a Formester booking form handle different appointment types?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes. Add an appointment type question at the top of your Formester form and use conditional logic to show different Scheduler fields, intake questions, or prices for each selection.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'How does the Formester appointment scheduler handle time zones?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: "The Formester Scheduler field detects each visitor's local time zone automatically so clients see open slots in their own time. Clients can also reschedule from their edit link if their availability changes.",
+            },
+          },
+        ],
+      },
     ],
-    '@context': 'http://schema.org',
+    '@context': 'https://schema.org',
   },
 ])
 </script>
