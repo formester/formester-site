@@ -83,7 +83,10 @@
         <p class="mc-note">
           Competitor details come from each tool's public help pages and can change:
           <a href="https://mailchimp.com/help/connect-disconnect-typeform/" target="_blank" rel="noopener">Typeform</a>,
-          <a href="https://support.formsite.com/hc/en-us/articles/47127190418579-Mailchimp" target="_blank" rel="noopener"
+          <a
+            href="https://support.formsite.com/hc/en-us/articles/47127190418579-Mailchimp"
+            target="_blank"
+            rel="noopener"
             >Formsite</a
           >. Google Forms has no Mailchimp option of its own, so what you get depends on the tool you add. For a
           walkthrough of the Typeform route, read
@@ -97,8 +100,8 @@
         <SectionHeader title="Google Forms to Mailchimp" />
         <p class="mc-text">
           Google Forms has no Mailchimp setting. To get responses into an audience, you link the form to a Google Sheet
-          and connect that sheet to Mailchimp with Zapier, an Apps Script, or an add-on. That is another tool to set
-          up, and another thing that can stop working.
+          and connect that sheet to Mailchimp with Zapier, an Apps Script, or an add-on. That is another tool to set up,
+          and another thing that can stop working.
         </p>
         <p class="mc-text">
           If you build the form in Formester, you connect Mailchimp from the form's Automate tab. Each response adds or
@@ -555,6 +558,7 @@ const ctaButtons = [
   { id: 2104, link: '/pricing/', text: 'See pricing', type: 'White', showArrow: false },
 ]
 
+useLocalizedHead()
 useHead({
   title: pageTitle,
   link: [{ hid: 'canonical', rel: 'canonical', href: pageUrl }],
@@ -603,7 +607,8 @@ useJsonld([
       '@context': 'https://schema.org',
       '@type': 'HowTo',
       name: 'How to connect a form to Mailchimp with Formester',
-      description: 'Connect a Formester form to a Mailchimp audience, map fields, and send form submissions automatically.',
+      description:
+        'Connect a Formester form to a Mailchimp audience, map fields, and send form submissions automatically.',
       step: setupSteps.map((step, index) => ({
         '@type': 'HowToStep',
         position: index + 1,
@@ -628,90 +633,4 @@ useJsonld([
 ])
 </script>
 
-<style scoped>
-.mc-section {
-  padding: var(--space-16) var(--space-6);
-}
-.mc-section--alt {
-  background: #f9fafb;
-}
-.mc-inner {
-  max-width: 1000px;
-  margin: 0 auto;
-}
-.mc-inner--narrow {
-  max-width: 720px;
-}
-.mc-scroll {
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  border-radius: var(--r-xl);
-}
-@media (max-width: 768px) {
-  .mc-scroll::after {
-    content: 'Swipe sideways to see all columns \2192';
-    display: block;
-    position: sticky;
-    left: 0;
-    width: 342px;
-    max-width: 100vw;
-    padding: 10px 0 2px;
-    text-align: center;
-    font-size: 12px;
-    color: #697586;
-  }
-}
-.mc-table {
-  width: 100%;
-  min-width: 720px;
-  border-collapse: separate;
-  border-spacing: 0;
-  background: #fff;
-  border: 1px solid var(--gray-200);
-  border-radius: var(--r-xl);
-  overflow: hidden;
-}
-.mc-table th,
-.mc-table td {
-  padding: var(--space-4);
-  border-bottom: 1px solid var(--gray-200);
-  font-size: var(--fs-sm);
-  text-align: left;
-  vertical-align: top;
-  color: var(--fg-1);
-}
-.mc-table thead th {
-  font-weight: var(--fw-semibold);
-  color: var(--fg-2);
-}
-.mc-table tbody th {
-  font-weight: var(--fw-medium);
-}
-.mc-table tbody tr:last-child th,
-.mc-table tbody tr:last-child td {
-  border-bottom: none;
-}
-.mc-us {
-  background: var(--violet-50);
-}
-.mc-table thead th.mc-us {
-  color: var(--violet-600);
-}
-.mc-note {
-  margin-top: var(--space-5);
-  font-size: var(--fs-sm);
-  line-height: 1.6;
-  color: var(--fg-2);
-}
-.mc-text {
-  font-size: 1.0625rem;
-  line-height: 1.7;
-  color: var(--fg-1);
-  margin-bottom: var(--space-4);
-}
-.mc-actions {
-  margin-top: var(--space-6);
-  display: flex;
-  justify-content: center;
-}
-</style>
+<style scoped src="../../assets/css/pages/mailchimp.css"></style>

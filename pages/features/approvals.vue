@@ -489,6 +489,7 @@ const faqList = [
 
 const ctaButtons = [{ link: SIGN_UP_URL, text: 'Start free', type: 'Primary', showArrow: true }]
 
+useLocalizedHead()
 useHead({
   title: META_TITLE,
   link: [{ rel: 'canonical', href: PAGE_URL }],
@@ -539,20 +540,4 @@ useJsonld([
 ])
 </script>
 
-<style scoped>
-.ap-more {
-  padding: var(--space-10, 40px) var(--space-6, 24px) 0;
-  text-align: center;
-  font-size: 15px;
-  color: #475467;
-}
-.ap-more--after-faq {
-  padding-bottom: var(--space-10, 40px);
-}
-.ap-more a {
-  color: #6434d0;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-</style>
+<style scoped src="../../assets/css/pages/approvals.css"></style>

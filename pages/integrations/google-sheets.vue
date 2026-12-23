@@ -417,7 +417,7 @@ const c5_integrations = [
   {
     id: 218,
     name: 'Zapier',
-    description: 'Send form responses to 5,000+ apps with automated Zapier workflows.',
+    description: 'Send form responses to 8,000+ apps with automated Zapier workflows.',
     link: '/integrations/zapier/',
   },
   {
@@ -522,6 +522,7 @@ const c7_buttons = [
   },
 ]
 
+useLocalizedHead()
 useHead({
   title: 'Google Sheets Integration for Forms | Formester',
   link: [

@@ -330,6 +330,7 @@ const c7_buttons = [
   },
 ]
 
+useLocalizedHead()
 useHead({
   title: 'Stripe Payment Forms — Stripe Integration | Formester',
   link: [

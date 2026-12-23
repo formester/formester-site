@@ -659,6 +659,7 @@ const c7_buttons = [
   },
 ]
 
+useLocalizedHead()
 useHead({
   title: 'Save and Continue Forms & Surveys | Let Users Resume Anytime',
   link: [

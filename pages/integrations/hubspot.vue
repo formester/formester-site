@@ -513,6 +513,7 @@ const c7_buttons = [
   },
 ]
 
+useLocalizedHead()
 useHead({
   title: 'HubSpot CRM Integration for Online Forms | Formester',
   link: [
