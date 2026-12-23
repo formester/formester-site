@@ -56,7 +56,7 @@
     <CardGrid
       id="templates"
       eyebrow="Modelos de contrato"
-      description="Cada modelo já vem com o formulário e o PDF do contrato conectados. Abra um, mude o texto e a marca e compartilhe o link. Os modelos estão em inglês."
+      description="Cada modelo já vem com o formulário e o PDF do contrato conectados. Abra um, mude o texto e a marca e compartilhe o link. O formulário é grátis, e o PDF preenchido exige um plano pago. Os modelos estão em inglês."
       columns="4"
       background="var(--gray-25, #fcfcfd)"
       :title="templatesTitle"
@@ -64,6 +64,16 @@
       class="cg-templates page-component-item"
     />
     <div class="cg-more">
+      <p class="cg-more__list">
+        Mais modelos com PDF (em inglês):
+        <NuxtLink :to="lp('/templates/business-quote-agreement-57744/')">orçamento comercial</NuxtLink>,
+        <NuxtLink :to="lp('/templates/construction-quote-agreement-57742/')">orçamento de construção</NuxtLink>,
+        <NuxtLink :to="lp('/templates/roofing-quote-agreement-57743/')">orçamento de telhado</NuxtLink>,
+        <NuxtLink :to="lp('/templates/landscaping-quote-agreement-58317/')">orçamento de paisagismo</NuxtLink>,
+        <NuxtLink :to="lp('/templates/painting-quote-agreement-58334/')">orçamento de pintura</NuxtLink>,
+        <NuxtLink :to="lp('/templates/cleaning-quote-agreement-58333/')">orçamento de limpeza</NuxtLink> e
+        <NuxtLink :to="lp('/templates/prenuptial-agreement-pdf-form-template-49910/')">acordo pré-nupcial</NuxtLink>.
+      </p>
       <NuxtLink :to="lp('/templates/categories/contract/')" class="cg-more__link">
         Ver todos os modelos de contrato (em inglês) <span aria-hidden="true">&rarr;</span>
       </NuxtLink>
@@ -160,7 +170,7 @@
     </p>
 
     <CtaDark
-      :badge="`Plano Business, a partir de ${BUSINESS_PRICE}/mês`"
+      badge="Grátis para começar"
       heading="Transforme seu próximo contrato com um cliente em um PDF assinado"
       description="Crie o formulário do contrato de graça, conecte o PDF do seu contrato no plano Business e compartilhe um único link."
       :buttons="ctaButtons"
@@ -171,7 +181,7 @@
 
 <script setup>
 import { TEAM_COUNT } from '@/constants/userCount.pt'
-import { businessMonthly, businessYearly } from '@/constants/plan'
+import { businessYearly } from '@/constants/plan'
 import AiHero from '@/components/features/AiHero.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'
@@ -188,13 +198,8 @@ const PAGE_URL = 'https://formester.com/pt/gerador-de-contratos/'
 const META_TITLE = 'Gerador de contratos online grátis | Formester'
 const META_DESCRIPTION =
   'Gerador de contratos online: escolha um modelo, deixe a IA criar o formulário, colete assinaturas e receba o PDF assinado. Grátis para criar; PDF no Business.'
-const DATE_MODIFIED = '2026-10-23'
+const DATE_MODIFIED = '2026-12-23'
 const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/4912c71a14006d76_blank-vs-filled-contract.webp'
-
-// "$45" -> "US$ 45" (no-break space). Same amounts as the English page, from plan.js.
-const usd = (plan) => `US$ ${plan.price.replace('$', '')}`
-const BUSINESS_PRICE = usd(businessYearly)
-const BUSINESS_MONTHLY_PRICE = usd(businessMonthly)
 
 const BRAND = '#6434d0'
 const BRAND_BG = '#f0ebfa'
@@ -327,7 +332,7 @@ const exampleDescription =
 
 // Section: contract templates that ship with a connected PDF (constants/pdf-templates.js).
 const templatesTitle = [
-  { text: 'Modelos de contrato com ', highlight: false, color: '#475467', bold: false },
+  { text: 'Modelos de contrato grátis com ', highlight: false, color: '#475467', bold: false },
   { text: 'o PDF pronto', highlight: true, color: '#475467', bold: false },
 ]
 const S3 = 'https://formester-strapi.s3.ap-south-1.amazonaws.com'
@@ -428,6 +433,54 @@ const templateCards = [
       'Primeira página do PDF do contrato de orçamento de serviços que acompanha o modelo',
     ),
     link: lp('/templates/service-quote-agreement-57745/'),
+    linkText: 'Usar este modelo',
+  },
+  {
+    tag: 'Construção',
+    tagColor: 'amber',
+    title: 'Contrato de construção',
+    body: 'Escopo, preço, cronograma de pagamento e prazos para uma obra ou reforma.',
+    mockHtml: pdfPreview(
+      'small_construction_contract1_page_0001_aab4848c50.jpg',
+      'Primeira página do PDF que acompanha o modelo: Contrato de construção',
+    ),
+    link: lp('/templates/construction-contract-agreement-pdf-form-50101/'),
+    linkText: 'Usar este modelo',
+  },
+  {
+    tag: 'Empresa',
+    tagColor: 'violet',
+    title: 'Acordo operacional de LLC',
+    body: 'Funções dos sócios, participações e como as decisões são tomadas.',
+    mockHtml: pdfPreview(
+      'small_operating_agreement_page_0001_7d630d49e0.jpg',
+      'Primeira página do PDF que acompanha o modelo: Acordo operacional de LLC',
+    ),
+    link: lp('/templates/llc-operating-agreement-pdf-form-50096/'),
+    linkText: 'Usar este modelo',
+  },
+  {
+    tag: 'Vendas',
+    tagColor: 'rose',
+    title: 'Orçamento de vendas',
+    body: 'Preços, datas de entrega e condições de pagamento para o seu cliente analisar.',
+    mockHtml: pdfPreview(
+      'small_sales_quote_page_0001_d838a87e52.jpg',
+      'Primeira página do PDF que acompanha o modelo: Orçamento de vendas',
+    ),
+    link: lp('/templates/sales-quote-agreement-58328/'),
+    linkText: 'Usar este modelo',
+  },
+  {
+    tag: 'Buffet',
+    tagColor: 'green',
+    title: 'Orçamento de buffet',
+    body: 'Opções de cardápio, preço por pessoa e custo da equipe para um evento.',
+    mockHtml: pdfPreview(
+      'small_caterign_page_0001_55f8d412c1.jpg',
+      'Primeira página do PDF que acompanha o modelo: Orçamento de buffet',
+    ),
+    link: lp('/templates/catering-quote-agreement-58330/'),
     linkText: 'Usar este modelo',
   },
 ]
@@ -655,12 +708,12 @@ const faqList = [
   {
     id: 3,
     header: 'Posso fazer um contrato de graça?',
-    body: `Você pode começar de graça. No plano gratuito, o gerador de contratos permite criar o formulário do contrato, gerá-lo com a IA e coletar assinaturas eletrônicas. Transformar cada envio assinado em um PDF de contrato preenchido exige o plano Business, que custa ${BUSINESS_PRICE} por mês no plano anual ou ${BUSINESS_MONTHLY_PRICE} no plano mensal.`,
+    body: 'Sim, você pode começar de graça. No plano gratuito, você pode criar o formulário do contrato, gerá-lo com a IA e coletar assinaturas eletrônicas. Transformar cada resposta assinada em um PDF de contrato preenchido exige o plano Business. O preço atual está na página de preços.',
   },
   {
     id: 4,
     header: 'Que tipos de contrato posso fazer?',
-    body: 'Qualquer contrato em que a outra pessoa preenche os dados e assina: contratos de freelancer e de web design, NDAs, contratos de serviços e de negócios, contratos de aluguel, contratos de trabalho, contratos de fotografia e orçamentos de serviços. Cada um desses tem um modelo pronto, com o PDF do contrato já conectado.',
+    body: 'Qualquer contrato em que a outra pessoa preenche os dados e assina. Há modelos com o PDF pronto para trabalho freelancer, web design, NDAs, parcerias, emprego, fotografia, construção e orçamentos. Para um contrato de aluguel, envie o seu próprio PDF e conecte-o a um formulário.',
   },
   {
     id: 5,

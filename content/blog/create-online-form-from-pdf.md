@@ -129,7 +129,7 @@ Converting to an online form wins whenever the PDF is just a container for quest
 
 - **Recurring internal paperwork.** Requests, checklists, approvals.
 
-- **Contracts and agreements.** Collect details plus a legally binding signature in one pass.
+- **Contracts and agreements.** Collect details plus a legally binding signature in one pass. To reuse one agreement for many clients, use a [contract maker](/contract-generator/).
 
 The common thread: many respondents, repeated use, and you care about the data. If the form runs once a year and must be filed as a document, keep it a PDF.
 

@@ -84,7 +84,7 @@ publishedAt: "2026-08-20T05:15:01.954Z"
 <li>An <a href="/features/autoresponder-email/">autoresponder email</a> goes out the moment a client submits, sent from your own Gmail, Outlook or SMTP address, with their answers pulled in. It is on the free plan.</li>
 <li><a href="/features/workflows/">Workflows</a> run after each submission: send emails, wait, branch on answers, or pause for a teammate's approval. The free plan includes 100 workflow runs a month.</li>
 <li><a href="/features/online-payments/">Payments</a> through Stripe, PayPal or Authorize.net take a deposit or consultation fee inside the form.</li>
-<li>An <a href="/features/electronic-signature/">e-signature field</a> captures a signed agreement in the same submission, including on the free plan.</li>
+<li>An <a href="/features/electronic-signature/">e-signature field</a> captures a signed agreement in the same submission, including on the free plan. On the Business plan, the <a href="/contract-generator/">contract generator</a> turns it into a signed PDF.</li>
 <li>The <a href="/integrations/google-sheets/">Google Sheets integration</a> adds each new client as a row, and <a href="/integrations/hubspot/">HubSpot</a>, Slack and Zapier connect intake to the rest of your stack.</li>
 <li><a href="/features/document-generation/">Document generation</a> turns each submission into a custom PDF, such as a client summary or welcome pack, on the Business plan.</li>
 <li><a href="/hipaa-compliant-form-builder/">HIPAA-compliant intake</a> on the Enterprise plan: Formester signs a Business Associate Agreement (BAA) with you, encrypts PHI in transit and at rest, and keeps a log of who accessed each submission. Its HIPAA compliance program is verified by Accountable.</li>
