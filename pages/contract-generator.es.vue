@@ -56,7 +56,7 @@
     <CardGrid
       id="templates"
       eyebrow="Plantillas de contratos"
-      description="Cada plantilla trae el formulario y su PDF del contrato ya conectados. Abre una, cambia el texto y la marca, y comparte el enlace. Las plantillas están en inglés."
+      description="Cada plantilla trae el formulario y su PDF del contrato ya conectados. Abre una, cambia el texto y la marca, y comparte el enlace. El formulario es gratis y el PDF completado requiere un plan de pago. Las plantillas están en inglés."
       columns="4"
       background="var(--gray-25, #fcfcfd)"
       :title="templatesTitle"
@@ -64,6 +64,16 @@
       class="cg-templates page-component-item"
     />
     <div class="cg-more">
+      <p class="cg-more__list">
+        Más plantillas con PDF (en inglés):
+        <NuxtLink :to="lp('/templates/business-quote-agreement-57744/')">cotización comercial</NuxtLink>,
+        <NuxtLink :to="lp('/templates/construction-quote-agreement-57742/')">cotización de construcción</NuxtLink>,
+        <NuxtLink :to="lp('/templates/roofing-quote-agreement-57743/')">cotización de techos</NuxtLink>,
+        <NuxtLink :to="lp('/templates/landscaping-quote-agreement-58317/')">cotización de jardinería</NuxtLink>,
+        <NuxtLink :to="lp('/templates/painting-quote-agreement-58334/')">cotización de pintura</NuxtLink>,
+        <NuxtLink :to="lp('/templates/cleaning-quote-agreement-58333/')">cotización de limpieza</NuxtLink> y
+        <NuxtLink :to="lp('/templates/prenuptial-agreement-pdf-form-template-49910/')">acuerdo prenupcial</NuxtLink>.
+      </p>
       <NuxtLink :to="lp('/templates/categories/contract/')" class="cg-more__link">
         Ver todas las plantillas de contratos (en inglés) <span aria-hidden="true">&rarr;</span>
       </NuxtLink>
@@ -160,7 +170,7 @@
     </p>
 
     <CtaDark
-      :badge="`Plan Business, desde ${businessYearly.price}/mes`"
+      badge="Gratis para empezar"
       heading="Convierte tu próximo acuerdo con un cliente en un PDF firmado"
       description="Crea gratis el formulario del contrato, conecta el PDF de tu contrato en el plan Business y comparte un solo enlace."
       :buttons="ctaButtons"
@@ -171,7 +181,6 @@
 
 <script setup>
 import { TEAM_COUNT } from '@/constants/userCount.es'
-import { businessMonthly, businessYearly } from '@/constants/plan.es'
 import * as englishPlans from '@/constants/plan'
 import AiHero from '@/components/features/AiHero.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
@@ -189,7 +198,7 @@ const PAGE_URL = 'https://formester.com/es/generador-de-contratos/'
 const META_TITLE = 'Generador de contratos online gratis | Formester'
 const META_DESCRIPTION =
   'Generador de contratos online: elige una plantilla, la IA crea el formulario, recoge firmas electrónicas y obtén el PDF firmado. Gratis; PDF firmado en Business'
-const DATE_MODIFIED = '2026-10-23'
+const DATE_MODIFIED = '2026-12-23'
 const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/4912c71a14006d76_blank-vs-filled-contract.webp'
 
 const BRAND = '#6434d0'
@@ -326,7 +335,7 @@ const exampleDescription =
 
 // Section: contract templates that ship with a connected PDF (constants/pdf-templates.js).
 const templatesTitle = [
-  { text: 'Plantillas de contratos con ', highlight: false, color: '#475467', bold: false },
+  { text: 'Plantillas de contratos gratis con ', highlight: false, color: '#475467', bold: false },
   { text: 'el PDF listo', highlight: true, color: '#475467', bold: false },
 ]
 const S3 = 'https://formester-strapi.s3.ap-south-1.amazonaws.com'
@@ -427,6 +436,54 @@ const templateCards = [
       'Primera página del PDF del contrato de cotización de servicios que viene con la plantilla',
     ),
     link: lp('/templates/service-quote-agreement-57745/'),
+    linkText: 'Usar esta plantilla',
+  },
+  {
+    tag: 'Construcción',
+    tagColor: 'amber',
+    title: 'Contrato de construcción',
+    body: 'Alcance, precio, calendario de pagos y plazos para una obra o una remodelación.',
+    mockHtml: pdfPreview(
+      'small_construction_contract1_page_0001_aab4848c50.jpg',
+      'Primera página del PDF que viene con la plantilla: Contrato de construcción',
+    ),
+    link: lp('/templates/construction-contract-agreement-pdf-form-50101/'),
+    linkText: 'Usar esta plantilla',
+  },
+  {
+    tag: 'Empresa',
+    tagColor: 'violet',
+    title: 'Acuerdo operativo de LLC',
+    body: 'Funciones de los socios, participaciones y cómo se toman las decisiones.',
+    mockHtml: pdfPreview(
+      'small_operating_agreement_page_0001_7d630d49e0.jpg',
+      'Primera página del PDF que viene con la plantilla: Acuerdo operativo de LLC',
+    ),
+    link: lp('/templates/llc-operating-agreement-pdf-form-50096/'),
+    linkText: 'Usar esta plantilla',
+  },
+  {
+    tag: 'Ventas',
+    tagColor: 'rose',
+    title: 'Cotización de venta',
+    body: 'Precios, fechas de entrega y condiciones de pago para que tu cliente los revise.',
+    mockHtml: pdfPreview(
+      'small_sales_quote_page_0001_d838a87e52.jpg',
+      'Primera página del PDF que viene con la plantilla: Cotización de venta',
+    ),
+    link: lp('/templates/sales-quote-agreement-58328/'),
+    linkText: 'Usar esta plantilla',
+  },
+  {
+    tag: 'Catering',
+    tagColor: 'green',
+    title: 'Cotización de catering',
+    body: 'Opciones de menú, precio por persona y costo del personal para un evento.',
+    mockHtml: pdfPreview(
+      'small_caterign_page_0001_55f8d412c1.jpg',
+      'Primera página del PDF que viene con la plantilla: Cotización de catering',
+    ),
+    link: lp('/templates/catering-quote-agreement-58330/'),
     linkText: 'Usar esta plantilla',
   },
 ]
@@ -656,12 +713,12 @@ const faqList = [
   {
     id: 3,
     header: '¿Puedo hacer un contrato gratis?',
-    body: `Puedes empezar gratis. En el plan Free, el generador de contratos te permite crear el formulario del contrato, generarlo con IA y recoger firmas electrónicas. Convertir cada envío firmado en un PDF de contrato completado requiere el plan Business, que cuesta ${businessYearly.price} al mes con facturación anual o ${businessMonthly.price} con facturación mensual.`,
+    body: 'Sí, puedes empezar gratis. En el plan Free puedes crear el formulario del contrato, generarlo con IA y recoger firmas electrónicas. Convertir cada respuesta firmada en un PDF de contrato completado requiere el plan Business. El precio actual está en la página de precios.',
   },
   {
     id: 4,
     header: '¿Qué tipos de contratos puedo crear?',
-    body: 'Cualquier acuerdo en el que la otra persona agrega sus datos y firma: contratos freelance y de diseño web, NDA, contratos de servicios y comerciales, contratos de arrendamiento, contratos de trabajo, contratos de fotografía y cotizaciones de servicios. Cada uno tiene una plantilla lista con el PDF del contrato ya conectado.',
+    body: 'Cualquier acuerdo en el que la otra persona agrega sus datos y firma. Hay plantillas con el PDF listo para trabajo freelance, diseño web, NDA, sociedades, empleo, fotografía, construcción y cotizaciones. Para un contrato de arrendamiento, sube tu propio PDF y conéctalo a un formulario.',
   },
   {
     id: 5,

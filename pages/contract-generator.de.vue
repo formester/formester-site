@@ -53,7 +53,7 @@
     <CardGrid
       id="templates"
       eyebrow="Vertragsvorlagen"
-      description="Jede Vorlage enthält das Formular und das dazugehörige Vertrags-PDF, bereits miteinander verbunden. Öffnen Sie eine Vorlage, ändern Sie Wortlaut und Branding und teilen Sie den Link. Die Vorlagen sind auf Englisch."
+      description="Jede Vorlage enthält das Formular und das dazugehörige Vertrags-PDF, bereits miteinander verbunden. Öffnen Sie eine Vorlage, ändern Sie Wortlaut und Branding und teilen Sie den Link. Das Formular ist kostenlos, für das ausgefüllte PDF brauchen Sie einen kostenpflichtigen Tarif. Die Vorlagen sind auf Englisch."
       columns="4"
       background="var(--gray-25, #fcfcfd)"
       :title="templatesTitle"
@@ -61,6 +61,16 @@
       class="cg-templates page-component-item"
     />
     <div class="cg-more">
+      <p class="cg-more__list">
+        Weitere Vorlagen mit PDF (Englisch):
+        <NuxtLink :to="lp('/templates/business-quote-agreement-57744/')">Geschäftsangebot</NuxtLink>,
+        <NuxtLink :to="lp('/templates/construction-quote-agreement-57742/')">Bauangebot</NuxtLink>,
+        <NuxtLink :to="lp('/templates/roofing-quote-agreement-57743/')">Dachdecker-Angebot</NuxtLink>,
+        <NuxtLink :to="lp('/templates/landscaping-quote-agreement-58317/')">Gartenbau-Angebot</NuxtLink>,
+        <NuxtLink :to="lp('/templates/painting-quote-agreement-58334/')">Maler-Angebot</NuxtLink>,
+        <NuxtLink :to="lp('/templates/cleaning-quote-agreement-58333/')">Reinigungsangebot</NuxtLink> und
+        <NuxtLink :to="lp('/templates/prenuptial-agreement-pdf-form-template-49910/')">Ehevertrag</NuxtLink>.
+      </p>
       <NuxtLink :to="lp('/templates/categories/contract/')" class="cg-more__link">
         Alle Vertragsvorlagen ansehen (Englisch) <span aria-hidden="true">&rarr;</span>
       </NuxtLink>
@@ -157,7 +167,7 @@
     </p>
 
     <CtaDark
-      :badge="`Business-Tarif, ab ${businessYearly.price} pro Monat`"
+      badge="Kostenlos starten"
       heading="Machen Sie aus Ihrer nächsten Kundenvereinbarung ein signiertes PDF"
       description="Erstellen Sie das Vertragsformular kostenlos, verbinden Sie Ihr Vertrags-PDF im Business-Tarif und teilen Sie einen einzigen Link."
       :buttons="ctaButtons"
@@ -168,7 +178,6 @@
 
 <script setup>
 import { TEAM_COUNT } from '@/constants/userCount.de'
-import { businessMonthly, businessYearly } from '@/constants/plan.de'
 import AiHero from '@/components/features/AiHero.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'
@@ -185,7 +194,7 @@ const PAGE_URL = 'https://formester.com/de/vertrag-erstellen/'
 const META_TITLE = 'Vertrag erstellen online: Vertragsgenerator | Formester'
 const META_DESCRIPTION =
   'Vertrag online erstellen: Vorlage wählen, Formular per KI bauen, E-Signaturen sammeln, signiertes PDF erhalten. Gratis, signierte PDFs im Business-Tarif.'
-const DATE_MODIFIED = '2026-10-23'
+const DATE_MODIFIED = '2026-12-23'
 const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/4912c71a14006d76_blank-vs-filled-contract.webp'
 
 const BRAND = '#6434d0'
@@ -315,7 +324,7 @@ const exampleDescription =
 
 // Section: contract templates that ship with a connected PDF (constants/pdf-templates.js).
 const templatesTitle = [
-  { text: 'Vertragsvorlagen ', highlight: false, color: '#475467', bold: false },
+  { text: 'Kostenlose Vertragsvorlagen ', highlight: false, color: '#475467', bold: false },
   { text: 'mit fertigem PDF', highlight: true, color: '#475467', bold: false },
 ]
 const S3 = 'https://formester-strapi.s3.ap-south-1.amazonaws.com'
@@ -416,6 +425,54 @@ const templateCards = [
       'Erste Seite des Dienstleistungsangebot-PDFs, das zur Vorlage gehört',
     ),
     link: lp('/templates/service-quote-agreement-57745/'),
+    linkText: 'Vorlage verwenden',
+  },
+  {
+    tag: 'Bau',
+    tagColor: 'amber',
+    title: 'Bauvertrag',
+    body: 'Umfang, Preis, Zahlungsplan und Fristen für ein Bau- oder Renovierungsprojekt.',
+    mockHtml: pdfPreview(
+      'small_construction_contract1_page_0001_aab4848c50.jpg',
+      'Erste Seite des PDFs, das zur Vorlage gehört: Bauvertrag',
+    ),
+    link: lp('/templates/construction-contract-agreement-pdf-form-50101/'),
+    linkText: 'Vorlage verwenden',
+  },
+  {
+    tag: 'Firma',
+    tagColor: 'violet',
+    title: 'Gesellschaftsvertrag (LLC)',
+    body: 'Aufgaben der Gesellschafter, Anteile und wie Entscheidungen getroffen werden.',
+    mockHtml: pdfPreview(
+      'small_operating_agreement_page_0001_7d630d49e0.jpg',
+      'Erste Seite des PDFs, das zur Vorlage gehört: Gesellschaftsvertrag (LLC)',
+    ),
+    link: lp('/templates/llc-operating-agreement-pdf-form-50096/'),
+    linkText: 'Vorlage verwenden',
+  },
+  {
+    tag: 'Verkauf',
+    tagColor: 'rose',
+    title: 'Verkaufsangebot',
+    body: 'Preise, Liefertermine und Zahlungsbedingungen, die Ihr Kunde prüft.',
+    mockHtml: pdfPreview(
+      'small_sales_quote_page_0001_d838a87e52.jpg',
+      'Erste Seite des PDFs, das zur Vorlage gehört: Verkaufsangebot',
+    ),
+    link: lp('/templates/sales-quote-agreement-58328/'),
+    linkText: 'Vorlage verwenden',
+  },
+  {
+    tag: 'Catering',
+    tagColor: 'green',
+    title: 'Catering-Angebot',
+    body: 'Menüauswahl, Preis pro Person und Personalkosten für eine Veranstaltung.',
+    mockHtml: pdfPreview(
+      'small_caterign_page_0001_55f8d412c1.jpg',
+      'Erste Seite des PDFs, das zur Vorlage gehört: Catering-Angebot',
+    ),
+    link: lp('/templates/catering-quote-agreement-58330/'),
     linkText: 'Vorlage verwenden',
   },
 ]
@@ -644,12 +701,12 @@ const faqList = [
   {
     id: 3,
     header: 'Kann ich einen Vertrag kostenlos erstellen?',
-    body: `Sie können kostenlos starten. Im Free-Tarif können Sie mit dem Vertragsgenerator das Vertragsformular erstellen, es mit der KI generieren und E-Signaturen einsammeln. Um aus jeder signierten Einreichung ein ausgefülltes Vertrags-PDF zu machen, brauchen Sie den Business-Tarif. Er kostet ${businessYearly.price} pro Monat bei jährlicher Zahlung oder ${businessMonthly.price} bei monatlicher Zahlung. Alle Preise in US-Dollar.`,
+    body: 'Ja, Sie können kostenlos starten. Im Free-Tarif können Sie das Vertragsformular erstellen, es mit der KI generieren und E-Signaturen einsammeln. Um aus jeder signierten Antwort ein ausgefülltes Vertrags-PDF zu machen, brauchen Sie den Business-Tarif. Den aktuellen Preis finden Sie auf der Preisseite.',
   },
   {
     id: 4,
     header: 'Welche Arten von Verträgen kann ich erstellen?',
-    body: 'Jede Vereinbarung, bei der die andere Person ihre Angaben einträgt und unterschreibt: Freelancer- und Webdesign-Verträge, NDAs, Dienstleistungs- und Geschäftsverträge, Mietverträge, Arbeitsverträge, Fotografie-Verträge und Dienstleistungsangebote. Für jede dieser Arten gibt es eine fertige Vorlage mit bereits verbundenem Vertrags-PDF.',
+    body: 'Jede Vereinbarung, bei der die andere Person ihre Angaben einträgt und unterschreibt. Vorlagen mit fertigem PDF gibt es für Freelancer-Aufträge, Webdesign, NDAs, Partnerschaften, Arbeitsverträge, Fotografie, Bauprojekte und Angebote. Für einen Mietvertrag laden Sie Ihr eigenes PDF hoch und verbinden es mit einem Formular.',
   },
   {
     id: 5,
