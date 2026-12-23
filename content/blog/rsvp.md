@@ -137,7 +137,7 @@ A simple 3-step process to get started fast
 
 - Copy the form link and send it by email or **[social media](/blog/how-to-rsvp-via-text-or-email/)**
 
-- Download a QR code to print on invites
+- Make an [RSVP QR code](/features/qr-code-generator/) and print it on your invites
 
 - Or **[embed the form](/features/embed-forms/)** directly on your website or landing page
 

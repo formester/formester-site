@@ -264,6 +264,8 @@ If you're wondering how many people can RSVP to your Evite event, that depends o
 
 - Publish the form and get a shareable link to send out.
 
+- Sending paper invitations too? Turn the same form into an [RSVP QR code](/features/qr-code-generator/) guests can scan.
+
 Here is a sample RSVP form template to help you get started:
 <iframe src="https://bevdkbdf.formester.com/f/3acf3e23-17a5-40e9-91c7-b910ed4f1329" width="100%" height="592.5"></iframe>
 
