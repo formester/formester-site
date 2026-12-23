@@ -423,7 +423,12 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this a contact form plugin?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can use Formester to create contact forms, feedback forms, registration forms, and more."}}, {"@type": "Question", "name": "Is there a form plugin for WordPress?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Formester offers a dedicated form plugin for WordPress. It\'s beginner-friendly and takes just minutes to set up."}}, {"@type": "Question", "name": "Can I customize the form design?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. You can style your form to match your website\\u2014change colors, fields, fonts, and more."}}, {"@type": "Question", "name": "Are forms mobile-ready?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All Formester forms are fully responsive and work great on phones and tablets."}}, {"@type": "Question", "name": "Do I need to know how to code?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every plugin is designed for non-tech users. Setup takes just a few clicks."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c5_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
 ])
 </script>

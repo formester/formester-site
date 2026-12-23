@@ -634,11 +634,25 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best form builder app for Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is one of the best form builder apps for Shopify to create custom forms without coding. You can build contact forms, order forms, registration forms, and payment forms easily and manage all submissions in one place."}}, {"@type": "Question", "name": "Does Shopify have a built-in form builder?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Shopify has a basic form builder for simple contact forms. But for advanced features like custom fields, payments, integrations, and automation, many store owners use Formester to create more flexible Shopify forms."}}, {"@type": "Question", "name": "Why use Formester instead of Shopify\\u2019s default form builder?", "acceptedAnswer": {"@type": "Answer", "text": "Formester offers more customization, integrations, payment collection, conditional logic, and automation compared to Shopify\\u2019s default form builder. It gives you full control to create forms that match your store\\u2019s needs."}}, {"@type": "Question", "name": "Do I need coding skills to create Shopify forms with Formester?", "acceptedAnswer": {"@type": "Answer", "text": "No. Formester is a no-code Shopify form builder. You can create and customize forms using a simple drag and drop builder without any technical skills."}}, {"@type": "Question", "name": "Can I create different types of Shopify forms?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can create contact forms, order forms, registration forms, payment forms, feedback forms, and more using Formester. All forms can be customized based on your store\\u2019s needs."}}, {"@type": "Question", "name": "Can I collect payments through Shopify forms?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Formester allows you to collect payments directly through Shopify forms using secure integrations like Stripe and PayPal. You can create order forms, booking forms, or donation forms easily."}}, {"@type": "Question", "name": "Are Shopify forms created with Formester secure?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Formester uses SSL encryption, spam protection, and GDPR compliance to keep your Shopify form data safe and secure."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c7_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Plugins", "item": "https://formester.com/plugins/"}, {"@type": "ListItem", "position": 2, "name": "Shopify", "item": "https://formester.com/plugins/shopify-form-builder/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Plugins', item: 'https://formester.com/plugins/' },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Shopify',
+        item: 'https://formester.com/plugins/shopify-form-builder/',
+      },
+    ],
   },
 ])
 </script>

@@ -433,11 +433,26 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the Authorize.net integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It lets your forms accept card payments through Authorize.net\'s hosted checkout, so buyers pay securely as part of submitting the form."}}, {"@type": "Question", "name": "How do I connect Authorize.net?", "acceptedAnswer": {"@type": "Answer", "text": "Add it from Integrations → Payment, log in with your Authorize.net account to connect, then add the payment step to your form and publish."}}, {"@type": "Question", "name": "Is card data stored in my form?", "acceptedAnswer": {"@type": "Answer", "text": "No — payment details are entered on Authorize.net\'s hosted checkout and handled entirely by the gateway."}}, {"@type": "Question", "name": "What if payments stop working?", "acceptedAnswer": {"@type": "Answer", "text": "Check that your Authorize.net credentials are valid and reconnect the integration. Our support team can help if the issue continues."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Authorize.net", "item": "https://formester.com/integrations/authorize-net/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: 'Authorize.net',
+        item: 'https://formester.com/integrations/authorize-net/',
+      },
+    ],
   },
 ])
 </script>

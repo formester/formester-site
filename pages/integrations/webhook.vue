@@ -616,11 +616,21 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the webhook integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It sends form data to any URL you choose the moment a submission is created, updated, or deleted — so you can connect Formester to virtually any tool or internal system."}}, {"@type": "Question", "name": "How do I create a webhook?", "acceptedAnswer": {"@type": "Answer", "text": "Open the form\'s Automate tab → Webhooks → Add Webhook, paste your endpoint URL, select the events to listen to, save, and publish."}}, {"@type": "Question", "name": "What events can trigger a webhook?", "acceptedAnswer": {"@type": "Answer", "text": "Three event types — Submission Created, Submission Updated, and Submission Deleted — and you can listen to any combination of them."}}, {"@type": "Question", "name": "What if my endpoint goes down?", "acceptedAnswer": {"@type": "Answer", "text": "Submissions are always stored safely in Formester first — fix the endpoint and future events will deliver again."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Webhook", "item": "https://formester.com/integrations/webhook/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      { '@type': 'ListItem', position: 3, name: 'Webhook', item: 'https://formester.com/integrations/webhook/' },
+    ],
   },
 ])
 </script>

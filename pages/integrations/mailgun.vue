@@ -619,11 +619,21 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the Mailgun integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It routes the emails your forms send — confirmations, notifications, and auto-replies — through your own Mailgun account, so they come from your domain with Mailgun\'s deliverability."}}, {"@type": "Question", "name": "How do I connect Mailgun to Formester?", "acceptedAnswer": {"@type": "Answer", "text": "From your dashboard, open Integrations and click Add integration under Custom SMTP. In the Add SMTP Account modal, select Mailgun as the service and enter your username, integration password, and from name and address — the port and SMTP server fill in for you."}}, {"@type": "Question", "name": "Which emails will use this integration?", "acceptedAnswer": {"@type": "Answer", "text": "Any form email you configure — respondent confirmations, internal alerts to your team, and automated replies."}}, {"@type": "Question", "name": "What if emails stop sending?", "acceptedAnswer": {"@type": "Answer", "text": "Check that your Mailgun credentials are still valid and re-save the integration. If the issue continues, our support team can help."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Mailgun", "item": "https://formester.com/integrations/mailgun/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      { '@type': 'ListItem', position: 3, name: 'Mailgun', item: 'https://formester.com/integrations/mailgun/' },
+    ],
   },
 ])
 </script>

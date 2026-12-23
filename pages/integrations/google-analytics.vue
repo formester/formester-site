@@ -618,11 +618,26 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the Google Analytics integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It tracks your form submissions as events in GA4 — so you can measure conversions, identify lead sources, and optimize campaigns."}}, {"@type": "Question", "name": "How does the GA4 connection work?", "acceptedAnswer": {"@type": "Answer", "text": "It runs through Google Tag Manager: add your GTM container script under the form\'s Advanced section → Scripts, create a GA4 Event tag with your Measurement ID, and trigger it on submission."}}, {"@type": "Question", "name": "Do I need a GTM container?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — the GA4 setup uses Google Tag Manager, so you\'ll need a GTM container connected to your form first."}}, {"@type": "Question", "name": "How do I verify tracking works?", "acceptedAnswer": {"@type": "Answer", "text": "Use GTM Preview mode and GA4\'s Debug View: submit a test form and watch the form_submission event arrive, then mark it as a key event in GA4 Admin."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Google Analytics", "item": "https://formester.com/integrations/google-analytics/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: 'Google Analytics',
+        item: 'https://formester.com/integrations/google-analytics/',
+      },
+    ],
   },
 ])
 </script>

@@ -618,11 +618,21 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the PayPal integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It adds PayPal checkout to your forms so you can collect payments for products, services, donations, and event registrations through PayPal\'s secure gateway."}}, {"@type": "Question", "name": "What do I need to connect PayPal?", "acceptedAnswer": {"@type": "Answer", "text": "Just a PayPal business account — add the integration from Integrations → Payment and log in to connect it."}}, {"@type": "Question", "name": "Can the amount change based on answers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — reference a calculation field with the @ symbol in the Amount field and the total updates with quantities and options."}}, {"@type": "Question", "name": "How do I test before going live?", "acceptedAnswer": {"@type": "Answer", "text": "Use PayPal\'s sandbox mode to run test payments with different product combinations before enabling live checkout."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "PayPal", "item": "https://formester.com/integrations/paypal/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      { '@type': 'ListItem', position: 3, name: 'PayPal', item: 'https://formester.com/integrations/paypal/' },
+    ],
   },
 ])
 </script>

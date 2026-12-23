@@ -83,7 +83,10 @@
         <p class="mc-note">
           Competitor details come from each tool's public help pages and can change:
           <a href="https://mailchimp.com/help/connect-disconnect-typeform/" target="_blank" rel="noopener">Typeform</a>,
-          <a href="https://support.formsite.com/hc/en-us/articles/47127190418579-Mailchimp" target="_blank" rel="noopener"
+          <a
+            href="https://support.formsite.com/hc/en-us/articles/47127190418579-Mailchimp"
+            target="_blank"
+            rel="noopener"
             >Formsite</a
           >. Google Forms has no Mailchimp option of its own, so what you get depends on the tool you add. For a
           walkthrough of the Typeform route, read
@@ -97,8 +100,8 @@
         <SectionHeader title="Google Forms to Mailchimp" />
         <p class="mc-text">
           Google Forms has no Mailchimp setting. To get responses into an audience, you link the form to a Google Sheet
-          and connect that sheet to Mailchimp with Zapier, an Apps Script, or an add-on. That is another tool to set
-          up, and another thing that can stop working.
+          and connect that sheet to Mailchimp with Zapier, an Apps Script, or an add-on. That is another tool to set up,
+          and another thing that can stop working.
         </p>
         <p class="mc-text">
           If you build the form in Formester, you connect Mailchimp from the form's Automate tab. Each response adds or
@@ -587,43 +590,35 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: faqs.map((faq) => ({
-        '@type': 'Question',
-        name: faq.header,
-        acceptedAnswer: { '@type': 'Answer', text: faq.body },
-      })),
-    }),
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'HowTo',
-      name: 'How to connect a form to Mailchimp with Formester',
-      description: 'Connect a Formester form to a Mailchimp audience, map fields, and send form submissions automatically.',
-      step: setupSteps.map((step, index) => ({
-        '@type': 'HowToStep',
-        position: index + 1,
-        name: step.title,
-        text: step.description,
-        url: `${pageUrl}#setup`,
-      })),
-    }),
+    '@type': 'HowTo',
+    name: 'How to connect a form to Mailchimp with Formester',
+    description:
+      'Connect a Formester form to a Mailchimp audience, map fields, and send form submissions automatically.',
+    step: setupSteps.map((step, index) => ({
+      '@type': 'HowToStep',
+      position: index + 1,
+      name: step.title,
+      text: step.description,
+      url: `${pageUrl}#setup`,
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
-        { '@type': 'ListItem', position: 3, name: 'Mailchimp', item: pageUrl },
-      ],
-    }),
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      { '@type': 'ListItem', position: 3, name: 'Mailchimp', item: pageUrl },
+    ],
   },
 ])
 </script>

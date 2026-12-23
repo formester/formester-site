@@ -625,11 +625,21 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the HubSpot CRM integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It sends every form submission to your HubSpot account, creating or updating a contact with your form fields mapped to HubSpot properties."}}, {"@type": "Question", "name": "How do I connect HubSpot to my form?", "acceptedAnswer": {"@type": "Answer", "text": "Open the form\'s Automate tab, go to Integrations → HubSpot, click Connect and authenticate, choose what to create, map your fields, then save, sync, and publish."}}, {"@type": "Question", "name": "Can I control which fields go where?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — you map each form field to a HubSpot property during setup, so records land exactly how your team expects."}}, {"@type": "Question", "name": "Will it create duplicate contacts?", "acceptedAnswer": {"@type": "Answer", "text": "Contacts are created or updated based on your mapping, so existing contacts get updated rather than duplicated."}}, {"@type": "Question", "name": "What if syncing stops working?", "acceptedAnswer": {"@type": "Answer", "text": "Reconnect the integration from the Automate tab. Your submissions always stay safely stored in Formester."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "HubSpot CRM", "item": "https://formester.com/integrations/hubspot/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      { '@type': 'ListItem', position: 3, name: 'HubSpot CRM', item: 'https://formester.com/integrations/hubspot/' },
+    ],
   },
 ])
 </script>
