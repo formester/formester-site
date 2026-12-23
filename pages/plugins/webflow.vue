@@ -505,11 +505,20 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How can I integrate Formester forms with my Webflow website or blog?", "acceptedAnswer": {"@type": "Answer", "text": "You can add any Formester form in your Webflow sites by copying the embed code and pasting it to any web page in Webflow. The form integrates seamlessly into the website. You can add any type of online form for data collection, for ex: Contact Form, Feedback Form, Etc."}}, {"@type": "Question", "name": "What types of forms can I add to my Webflow site with Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester boasts a vast form toolbox for your Webflow site, letting you build anything from simple contact forms and newsletter signups to complex multi-step surveys, payment forms, and even quizzes. You can customize field types, design them beautifully, and connect them to various integrations, all without touching code."}}, {"@type": "Question", "name": "Why should I integrate Formester forms with my Webflow website?", "acceptedAnswer": {"@type": "Answer", "text": "Integrating Formester forms with Webflow helps you save valuable time and resources that can be invested somewhere else. You can create a form with our No-Code Form Builder and directly embed it in your Webflow site to optimize user experience."}}, {"@type": "Question", "name": "How can Formester and Webflow work together to improve my website workflow?", "acceptedAnswer": {"@type": "Answer", "text": "Embedding formster forms in Webflow helps you automate data collection without having to worry about maintaining a backend database. Apart from that, Formester has advanced spam protection powered by AI that secures your form submissions and adapts itself based on the submissions."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c8_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Plugins", "item": "https://formester.com/plugins/"}, {"@type": "ListItem", "position": 2, "name": "Webflow", "item": "https://formester.com/plugins/webflow/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Plugins', item: 'https://formester.com/plugins/' },
+      { '@type': 'ListItem', position: 2, name: 'Webflow', item: 'https://formester.com/plugins/webflow/' },
+    ],
   },
 ])
 </script>

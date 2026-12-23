@@ -601,11 +601,20 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How can I integrate Formester forms with my WordPress website or blog?", "acceptedAnswer": {"@type": "Answer", "text": "Integrating Formester forms with WordPress is quick and easy. Use our WordPress plugin to embed a Contact Form, Feedback Form, or Lead Generation Form on your WordPress site without any coding skills. Simply create a new form on Formester or customize a pre-designed template using the intuitive drag and drop form builder."}}, {"@type": "Question", "name": "What types of forms can I add to my WordPress blog or site with Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester offers a versatile template library, allowing you to add various forms like Contact Forms, Feedback Forms, or Lead Generation Forms to your WordPress blog or site. Choose from our pre-designed templates and customize them to suit your needs."}}, {"@type": "Question", "name": "Why should I integrate Formester forms with my WordPress site?", "acceptedAnswer": {"@type": "Answer", "text": "Integrating Formester forms with WordPress enhances user interaction on your website. Users can upload media, submit feedback, or provide personal details through contact forms. This integration streamlines data collection and improves user engagement."}}, {"@type": "Question", "name": "How can Formester and WordPress work together to improve my website workflow?", "acceptedAnswer": {"@type": "Answer", "text": "WordPress users can leverage Formester to streamline their workflow by managing website content effectively and integrating powerful forms seamlessly. Collecting payments, preventing spam, and analysing form submissions become hassle-free with this integration."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c9_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Plugins", "item": "https://formester.com/plugins/"}, {"@type": "ListItem", "position": 2, "name": "WordPress", "item": "https://formester.com/plugins/wordpress/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Plugins', item: 'https://formester.com/plugins/' },
+      { '@type': 'ListItem', position: 2, name: 'WordPress', item: 'https://formester.com/plugins/wordpress/' },
+    ],
   },
 ])
 </script>

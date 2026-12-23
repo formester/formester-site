@@ -434,11 +434,21 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the Zapier integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It uses Formester as a Zapier trigger, so every new form submission can start workflows in 8,000+ connected apps — CRMs, spreadsheets, email tools, and more."}}, {"@type": "Question", "name": "How do I set up a Zap with Formester?", "acceptedAnswer": {"@type": "Answer", "text": "From the Automate tab, choose Zapier and your destination app, then in Zapier create a Zap with Formester as trigger, select your form, map fields, test, and turn it on."}}, {"@type": "Question", "name": "Can one submission trigger multiple actions?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — multi-step Zaps can run several actions from one submission, like creating a lead, sending an email, and adding a spreadsheet row."}}, {"@type": "Question", "name": "What if my Zap stops running?", "acceptedAnswer": {"@type": "Answer", "text": "Check the Zap\'s status and history in Zapier, and confirm the form\'s integration is published in Formester. Submissions always stay stored in Formester."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Zapier", "item": "https://formester.com/integrations/zapier/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      { '@type': 'ListItem', position: 3, name: 'Zapier', item: 'https://formester.com/integrations/zapier/' },
+    ],
   },
 ])
 </script>

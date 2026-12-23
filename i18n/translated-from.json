@@ -312,76 +312,76 @@
     "pages/inspection-form-builder.vue": "b56caa717df0dbace54fcc98a498202cc736e376"
   },
   "pages/integrations/google-sheets.de.vue": {
-    "pages/integrations/google-sheets.vue": "8e4e71cd0115442860c75235abca8959a1333533"
+    "pages/integrations/google-sheets.vue": "f1f4854b2b735baac89e98d141844c1152fbd904"
   },
   "pages/integrations/google-sheets.es.vue": {
-    "pages/integrations/google-sheets.vue": "8e4e71cd0115442860c75235abca8959a1333533"
+    "pages/integrations/google-sheets.vue": "f1f4854b2b735baac89e98d141844c1152fbd904"
   },
   "pages/integrations/google-sheets.fr.vue": {
-    "pages/integrations/google-sheets.vue": "8e4e71cd0115442860c75235abca8959a1333533"
+    "pages/integrations/google-sheets.vue": "f1f4854b2b735baac89e98d141844c1152fbd904"
   },
   "pages/integrations/google-sheets.pt.vue": {
-    "pages/integrations/google-sheets.vue": "8e4e71cd0115442860c75235abca8959a1333533"
+    "pages/integrations/google-sheets.vue": "f1f4854b2b735baac89e98d141844c1152fbd904"
   },
   "pages/integrations/hubspot.de.vue": {
-    "pages/integrations/hubspot.vue": "c9671b224a3f5734c28f059578295555f4be2344"
+    "pages/integrations/hubspot.vue": "0c737f20c2f81b3e943d290f984f46d835caf2f6"
   },
   "pages/integrations/hubspot.es.vue": {
-    "pages/integrations/hubspot.vue": "c9671b224a3f5734c28f059578295555f4be2344"
+    "pages/integrations/hubspot.vue": "0c737f20c2f81b3e943d290f984f46d835caf2f6"
   },
   "pages/integrations/hubspot.fr.vue": {
-    "pages/integrations/hubspot.vue": "c9671b224a3f5734c28f059578295555f4be2344"
+    "pages/integrations/hubspot.vue": "0c737f20c2f81b3e943d290f984f46d835caf2f6"
   },
   "pages/integrations/hubspot.pt.vue": {
-    "pages/integrations/hubspot.vue": "c9671b224a3f5734c28f059578295555f4be2344"
+    "pages/integrations/hubspot.vue": "0c737f20c2f81b3e943d290f984f46d835caf2f6"
   },
   "pages/integrations/index.de.vue": {
-    "pages/integrations/index.vue": "7ad5d6cb88f5cdca36fcfda67a877ab62fca775c"
+    "pages/integrations/index.vue": "bf32d3cdadccd0feaea9ff180a114de3a8507cd0"
   },
   "pages/integrations/index.es.vue": {
-    "pages/integrations/index.vue": "7ad5d6cb88f5cdca36fcfda67a877ab62fca775c"
+    "pages/integrations/index.vue": "bf32d3cdadccd0feaea9ff180a114de3a8507cd0"
   },
   "pages/integrations/index.fr.vue": {
-    "pages/integrations/index.vue": "7ad5d6cb88f5cdca36fcfda67a877ab62fca775c"
+    "pages/integrations/index.vue": "bf32d3cdadccd0feaea9ff180a114de3a8507cd0"
   },
   "pages/integrations/index.pt.vue": {
-    "pages/integrations/index.vue": "7ad5d6cb88f5cdca36fcfda67a877ab62fca775c"
+    "pages/integrations/index.vue": "bf32d3cdadccd0feaea9ff180a114de3a8507cd0"
   },
   "pages/integrations/mailchimp.de.vue": {
-    "pages/integrations/mailchimp.vue": "f194d67e1731e3fe1e2211b27d351bc8f030c850"
+    "pages/integrations/mailchimp.vue": "e2be79ed42f187688c64d8941e3b92e37e762b99"
   },
   "pages/integrations/mailchimp.es.vue": {
-    "pages/integrations/mailchimp.vue": "f194d67e1731e3fe1e2211b27d351bc8f030c850"
+    "pages/integrations/mailchimp.vue": "e2be79ed42f187688c64d8941e3b92e37e762b99"
   },
   "pages/integrations/mailchimp.fr.vue": {
-    "pages/integrations/mailchimp.vue": "f194d67e1731e3fe1e2211b27d351bc8f030c850"
+    "pages/integrations/mailchimp.vue": "e2be79ed42f187688c64d8941e3b92e37e762b99"
   },
   "pages/integrations/mailchimp.pt.vue": {
-    "pages/integrations/mailchimp.vue": "f194d67e1731e3fe1e2211b27d351bc8f030c850"
+    "pages/integrations/mailchimp.vue": "e2be79ed42f187688c64d8941e3b92e37e762b99"
   },
   "pages/integrations/slack.de.vue": {
-    "pages/integrations/slack.vue": "28e35b41c0c1478afbc8416099f0b4443f16dcd1"
+    "pages/integrations/slack.vue": "16a10735acab806e2a0d279d8cbb69b645a38564"
   },
   "pages/integrations/slack.es.vue": {
-    "pages/integrations/slack.vue": "28e35b41c0c1478afbc8416099f0b4443f16dcd1"
+    "pages/integrations/slack.vue": "16a10735acab806e2a0d279d8cbb69b645a38564"
   },
   "pages/integrations/slack.fr.vue": {
-    "pages/integrations/slack.vue": "28e35b41c0c1478afbc8416099f0b4443f16dcd1"
+    "pages/integrations/slack.vue": "16a10735acab806e2a0d279d8cbb69b645a38564"
   },
   "pages/integrations/slack.pt.vue": {
-    "pages/integrations/slack.vue": "28e35b41c0c1478afbc8416099f0b4443f16dcd1"
+    "pages/integrations/slack.vue": "16a10735acab806e2a0d279d8cbb69b645a38564"
   },
   "pages/integrations/stripe.de.vue": {
-    "pages/integrations/stripe.vue": "5d8637b920cc2da6db72f08c53413bbbae00b7a8"
+    "pages/integrations/stripe.vue": "f0366c29090a850fd58650df6f4a92b9f3e8b63b"
   },
   "pages/integrations/stripe.es.vue": {
-    "pages/integrations/stripe.vue": "5d8637b920cc2da6db72f08c53413bbbae00b7a8"
+    "pages/integrations/stripe.vue": "f0366c29090a850fd58650df6f4a92b9f3e8b63b"
   },
   "pages/integrations/stripe.fr.vue": {
-    "pages/integrations/stripe.vue": "5d8637b920cc2da6db72f08c53413bbbae00b7a8"
+    "pages/integrations/stripe.vue": "f0366c29090a850fd58650df6f4a92b9f3e8b63b"
   },
   "pages/integrations/stripe.pt.vue": {
-    "pages/integrations/stripe.vue": "5d8637b920cc2da6db72f08c53413bbbae00b7a8"
+    "pages/integrations/stripe.vue": "f0366c29090a850fd58650df6f4a92b9f3e8b63b"
   },
   "pages/jotform-alternative.de.vue": {
     "pages/jotform-alternative.vue": "ca9ed6008e4d0b98fce763915b8070c73657f89c"
@@ -396,16 +396,16 @@
     "pages/jotform-alternative.vue": "ca9ed6008e4d0b98fce763915b8070c73657f89c"
   },
   "pages/plugins/canva-form-builder.de.vue": {
-    "pages/plugins/canva-form-builder.vue": "1c499604c4f6d65a4888df91e784c68052108b44"
+    "pages/plugins/canva-form-builder.vue": "12d58df8caf5fb7f7431eda36ef68dedfc3d6241"
   },
   "pages/plugins/canva-form-builder.es.vue": {
-    "pages/plugins/canva-form-builder.vue": "1c499604c4f6d65a4888df91e784c68052108b44"
+    "pages/plugins/canva-form-builder.vue": "12d58df8caf5fb7f7431eda36ef68dedfc3d6241"
   },
   "pages/plugins/canva-form-builder.fr.vue": {
-    "pages/plugins/canva-form-builder.vue": "1c499604c4f6d65a4888df91e784c68052108b44"
+    "pages/plugins/canva-form-builder.vue": "12d58df8caf5fb7f7431eda36ef68dedfc3d6241"
   },
   "pages/plugins/canva-form-builder.pt.vue": {
-    "pages/plugins/canva-form-builder.vue": "1c499604c4f6d65a4888df91e784c68052108b44"
+    "pages/plugins/canva-form-builder.vue": "12d58df8caf5fb7f7431eda36ef68dedfc3d6241"
   },
   "pages/poll-maker.de.vue": {
     "pages/poll-maker.vue": "34d19b79166754f86f48e0ae542e2aeccc34f239"

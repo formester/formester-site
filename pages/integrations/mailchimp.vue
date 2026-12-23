@@ -591,44 +591,35 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: faqs.map((faq) => ({
-        '@type': 'Question',
-        name: faq.header,
-        acceptedAnswer: { '@type': 'Answer', text: faq.body },
-      })),
-    }),
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'HowTo',
-      name: 'How to connect a form to Mailchimp with Formester',
-      description:
-        'Connect a Formester form to a Mailchimp audience, map fields, and send form submissions automatically.',
-      step: setupSteps.map((step, index) => ({
-        '@type': 'HowToStep',
-        position: index + 1,
-        name: step.title,
-        text: step.description,
-        url: `${pageUrl}#setup`,
-      })),
-    }),
+    '@type': 'HowTo',
+    name: 'How to connect a form to Mailchimp with Formester',
+    description:
+      'Connect a Formester form to a Mailchimp audience, map fields, and send form submissions automatically.',
+    step: setupSteps.map((step, index) => ({
+      '@type': 'HowToStep',
+      position: index + 1,
+      name: step.title,
+      text: step.description,
+      url: `${pageUrl}#setup`,
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
-        { '@type': 'ListItem', position: 3, name: 'Mailchimp', item: pageUrl },
-      ],
-    }),
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      { '@type': 'ListItem', position: 3, name: 'Mailchimp', item: pageUrl },
+    ],
   },
 ])
 </script>

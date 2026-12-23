@@ -434,11 +434,26 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the TrustedForm integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It generates a TrustedForm certificate for every form submission — capturing IP, device, timestamp, and consent — as independent proof of lead origin and authenticity."}}, {"@type": "Question", "name": "How do I enable it?", "acceptedAnswer": {"@type": "Answer", "text": "Open Automation → Integrations in your form, toggle on TrustedForm Certificates, and publish. Formester injects the script automatically."}}, {"@type": "Question", "name": "Where do I see the certificates?", "acceptedAnswer": {"@type": "Answer", "text": "In the form\'s Results tab — each submission shows its certificate, and the URL opens full details in your ActiveProspect account."}}, {"@type": "Question", "name": "Do I need an ActiveProspect account?", "acceptedAnswer": {"@type": "Answer", "text": "Viewing full certificate details requires a separate ActiveProspect account — the capture itself happens automatically in Formester."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Trustedform", "item": "https://formester.com/integrations/trustedform/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: 'Trustedform',
+        item: 'https://formester.com/integrations/trustedform/',
+      },
+    ],
   },
 ])
 </script>

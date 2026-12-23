@@ -640,11 +640,21 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does the Salesforce integration do?", "acceptedAnswer": {"@type": "Answer", "text": "It sends every form submission to your Salesforce org, creating or updating a record with your form fields mapped to Salesforce fields."}}, {"@type": "Question", "name": "How do I connect Salesforce to my form?", "acceptedAnswer": {"@type": "Answer", "text": "Open the form\'s Automate tab, go to Integrations → Salesforce, click Connect and authenticate with your org, choose the object to create, map your fields, then save, sync, and publish."}}, {"@type": "Question", "name": "Can it sync to objects other than Leads?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — pick from Lead, Contact, Account, Opportunity, Case, Campaign, Contract, or any custom object your org exposes."}}, {"@type": "Question", "name": "Will it create duplicate records?", "acceptedAnswer": {"@type": "Answer", "text": "No — you can set a match key during setup, so existing records get updated instead of duplicated."}}, {"@type": "Question", "name": "Is the Salesforce integration available on my plan?", "acceptedAnswer": {"@type": "Answer", "text": "Salesforce is available on select plans. If it isn’t included on yours, you’ll see an upgrade prompt when you try to connect it."}}, {"@type": "Question", "name": "What if syncing stops working?", "acceptedAnswer": {"@type": "Answer", "text": "Reconnect the integration from the Automate tab. Your submissions always stay safely stored in Formester."}}, {"@type": "Question", "name": "What is Formester?", "acceptedAnswer": {"@type": "Answer", "text": "Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, Salesforce, Zapier, and more — so your form data flows wherever you need it."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}, {"@type": "ListItem", "position": 3, "name": "Salesforce", "item": "https://formester.com/integrations/salesforce/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+      { '@type': 'ListItem', position: 3, name: 'Salesforce', item: 'https://formester.com/integrations/salesforce/' },
+    ],
   },
 ])
 </script>

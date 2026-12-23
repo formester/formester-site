@@ -648,11 +648,20 @@ useHead({
 useJsonld([
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What do form integrations actually do?", "acceptedAnswer": {"@type": "Answer", "text": "They connect your forms to the software you already use — CRMs, spreadsheets, email tools, payment gateways. When someone submits a form, the data is sent to your connected tools automatically, so there\'s no manual export or copy-paste."}}, {"@type": "Question", "name": "Do I need to know how to code?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every native integration is set up in a few clicks from your form\'s Automate tab — sign in, authorize, done. Webhooks and the API are there if your team wants something custom."}}, {"@type": "Question", "name": "Are integrations free?", "acceptedAnswer": {"@type": "Answer", "text": "Core integrations like Google Sheets, Slack, and webhooks are available on the Free plan. A few advanced integrations are part of paid plans — each integration page lists which plan it needs."}}, {"@type": "Question", "name": "What happens if an integration stops working?", "acceptedAnswer": {"@type": "Answer", "text": "Your submissions are always stored safely in Formester first, so nothing is lost. Reconnect the integration from the Automate tab; if the issue continues, our support team is available 24/7."}}]}',
+    '@type': 'FAQPage',
+    mainEntity: c2_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
   {
     '@context': 'https://schema.org',
-    type: '{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://formester.com/"}, {"@type": "ListItem", "position": 2, "name": "Integrations", "item": "https://formester.com/integrations/"}]}',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://formester.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Integrations', item: 'https://formester.com/integrations/' },
+    ],
   },
 ])
 </script>
