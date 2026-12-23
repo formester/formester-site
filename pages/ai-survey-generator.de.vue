@@ -23,11 +23,11 @@
               <header class="fmstr-cmp-survey-previews__header">
                 <span class="fmstr-cmp-survey-previews__eyebrow">So funktioniert es</span>
                 <h2 id="fmstr-cmp-survey-previews-title" class="fmstr-cmp-survey-previews__title">
-                  Drei echte Umfragen, in unter einer Minute erstellt
+                  Beispielumfragen für den Start
                 </h2>
                 <p class="fmstr-cmp-survey-previews__intro">
-                  Derselbe Generator, drei verschiedene Ausgangspunkte: ein Prompt, ein PDF und eine Vorlage. Scrollen
-                  Sie in den Karten, um die erstellten Fragen zu sehen.
+                  Ein KI-Umfragegenerator schreibt Fragen aus einer kurzen Beschreibung. So kann eine Umfrage aussehen,
+                  wenn Sie mit einem Prompt, einem PDF oder einer Vorlage beginnen.
                 </p>
               </header>
               <div class="fmstr-cmp-survey-previews__grid">
@@ -39,7 +39,7 @@
                       <p class="fmstr-cmp-survey-previews__meta">
                         <b>{{ card.sourceLabel }}:</b> {{ card.source }}
                       </p>
-                      <p class="fmstr-cmp-survey-previews__meta"><b>Ergebnis:</b> {{ card.output }}</p>
+                      <p class="fmstr-cmp-survey-previews__meta"><b>Geeignet für:</b> {{ card.output }}</p>
                       <div class="fmstr-cmp-survey-previews__pills">
                         <span>{{ card.questions.length }} Fragen</span><span>{{ card.duration }}</span>
                       </div>
@@ -52,9 +52,7 @@
                     </div>
                     <div class="fmstr-cmp-survey-previews__foot">{{ card.foot }}</div>
                   </article>
-                  <a class="fmstr-cmp-survey-previews__cta" href="#ai-form-builder"
-                    >Diesen Entwurf im Editor öffnen →</a
-                  >
+                  <a class="fmstr-cmp-survey-previews__cta" href="#ai-form-builder">Eigene Umfrage erstellen →</a>
                 </div>
               </div>
             </div>
@@ -71,11 +69,11 @@
               <header class="fmstr-cmp-attributes__header">
                 <span class="fmstr-cmp-attributes__eyebrow">Was die KI annimmt</span>
                 <h2 id="fmstr-cmp-attributes-title" class="fmstr-cmp-attributes__title">
-                  Was der KI-Umfragegenerator annimmt, erstellt und verbindet
+                  Was Sie eingeben und was Sie bekommen
                 </h2>
                 <p class="fmstr-cmp-attributes__intro">
-                  Drei Wege zum Start, drei Formate, die entstehen, sechs Arten zu teilen und eine Liste nativer
-                  Integrationen auf einen Blick.
+                  Starten Sie mit einem Prompt, einer Datei oder eigenen Fragen. Sie bekommen eine Umfrage, die Sie
+                  bearbeiten und teilen können.
                 </p>
               </header>
               <div class="fmstr-cmp-attributes__rows">
@@ -112,27 +110,22 @@
                 <div class="fmstr-cmp-asg-quality-control__text">
                   <span class="fmstr-cmp-asg-quality-control__eyebrow">Qualität der Fragen</span>
                   <h2 id="fmstr-cmp-asg-quality-control-heading" class="fmstr-cmp-asg-quality-control__heading">
-                    Verzerrte Fragen erkennen, bevor die Umfrage startet
+                    Prüfen Sie die Fragen vor dem Versand
                   </h2>
                   <div class="fmstr-cmp-asg-quality-control__body">
                     <p>
-                      Suggestive, unterstellende, doppelte, absolute und wertende Formulierungen werden vor dem Versand
-                      markiert. Der Generator gibt nicht vor, perfekt zu sein. Die letzte Prüfung findet im Editor
-                      statt, mit Hinweisen auf Verzerrungen direkt neben der betroffenen Frage.
+                      Wie Sie eine Frage formulieren, kann die Antwort verändern. Auch eine KI kann eine verzerrte Frage
+                      schreiben, genau wie ein Mensch. Lesen Sie den Entwurf deshalb einmal durch, bevor Sie ihn teilen.
                     </p>
                     <p>
-                      Jeder Entwurf landet im Editor, bevor er verschickt wird. Formulieren Sie die Frage um, ändern Sie
-                      die Skala, entfernen Sie das Feld oder tauschen Sie die Reihenfolge. Die KI übernimmt die
-                      offensichtlichen 80&nbsp;Prozent, und Sie kümmern sich um die 20&nbsp;Prozent, die menschliches
-                      Urteilsvermögen brauchen.
+                      Jeder Entwurf öffnet sich zuerst im Editor. Dort formulieren Sie Fragen um, ändern die Skala,
+                      löschen oder verschieben sie. Sie können auch der KI sagen, was sie ändern soll.
                     </p>
                   </div>
                 </div>
                 <aside class="fmstr-cmp-asg-quality-control__card">
-                  <span class="fmstr-cmp-asg-quality-control__pill">Was der Editor markiert</span>
-                  <h3 class="fmstr-cmp-asg-quality-control__card-title">
-                    Fünf Arten von Verzerrung, die die KI erkennt
-                  </h3>
+                  <span class="fmstr-cmp-asg-quality-control__pill">Worauf Sie achten sollten</span>
+                  <h3 class="fmstr-cmp-asg-quality-control__card-title">Formulierungen, die Antworten verzerren</h3>
                   <ul class="fmstr-cmp-asg-quality-control__list">
                     <li v-for="pattern in biasPatterns" :key="pattern.name" class="fmstr-cmp-asg-quality-control__item">
                       <IconCheck class="fmstr-cmp-asg-quality-control__check" :size="20" :stroke-width="2.2" />
@@ -161,8 +154,8 @@
                   KI-Umfragegenerator oder klassisches Umfragetool?
                 </h2>
                 <p class="fmstr-cmp-comparison-table__intro">
-                  Mit beiden erstellen Sie Umfragen. Nur eines kennt den Unterschied zwischen einer Likert-Skala und
-                  einer Suggestivfrage. Acht Zeilen dazu, wo welches Tool seine Stärken hat.
+                  Mit beiden bekommen Sie am Ende eine Umfrage. Der Unterschied ist, wie viel Sie davon selbst
+                  schreiben.
                 </p>
               </header>
               <div class="fmstr-cmp-comparison-table__wrap">
@@ -186,7 +179,7 @@
                 </div>
               </div>
               <p class="fmstr-cmp-comparison-table__caption">
-                Die KI übernimmt die Redaktion. Die Strategie bleibt bei Ihnen.
+                Sie entscheiden, was Sie fragen. Die KI hilft beim Formulieren.
               </p>
             </div>
           </section>
@@ -195,7 +188,7 @@
     </section>
 
     <FeatureShowcase
-      description="Der Ablauf ist immer derselbe, ob Sie mit einem Prompt, einem PDF-Briefing oder einer der über 100 Vorlagen starten."
+      description="Der Ablauf ist derselbe, ob mit Prompt, PDF oder Vorlage."
       steps
       :title="stepsTitle"
       :itemList="steps"
@@ -210,11 +203,10 @@
               <header class="fmstr-cmp-benefits__header">
                 <span class="fmstr-cmp-benefits__eyebrow">Warum unser Generator</span>
                 <h2 id="fmstr-cmp-benefits-heading" class="fmstr-cmp-benefits__heading">
-                  Drei Dinge, die unser Umfragetool kann und ein leeres Blatt nicht
+                  Warum mit einem KI-Umfragetool starten?
                 </h2>
                 <p class="fmstr-cmp-benefits__sub">
-                  Erstellen Sie Umfragen sofort: Der KI-Umfragegenerator macht aus Ihrem Prompt passende Fragen und
-                  spart Ihnen Handarbeit.
+                  Es hilft, wenn Sie wissen, was Sie herausfinden möchten, aber nicht, wie Sie danach fragen sollen.
                 </p>
               </header>
               <div class="fmstr-cmp-benefits__grid">
@@ -222,35 +214,30 @@
                   <span class="fmstr-cmp-benefits__icon fmstr-cmp-benefits__icon--blue" aria-hidden="true">
                     <IconRocket :size="22" />
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Kein leeres Formular am Anfang</h3>
+                  <h3 class="fmstr-cmp-benefits__title">Sie beginnen nicht mit einem leeren Blatt</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    Die meisten Umfragen kosten 90 Minuten Schreibzeit. Nicht, weil die Fragen schwierig sind, sondern
-                    weil der Einstieg es ist. Fügen Sie Ihre Idee ein, erhalten Sie einen Entwurf und bearbeiten Sie
-                    ihn. Die erste brauchbare Frage steht in unter 30 Sekunden.
+                    Oft dauert es am längsten, die erste Frage zu finden. Beschreiben Sie Ihre Idee, lassen Sie sich
+                    einen Entwurf schreiben und ändern Sie, was nicht passt.
                   </p>
                 </article>
                 <article class="fmstr-cmp-benefits__card">
                   <span class="fmstr-cmp-benefits__icon fmstr-cmp-benefits__icon--violet" aria-hidden="true">
                     <IconChartTrend :size="22" />
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Fragen, die sich bewährt haben</h3>
+                  <h3 class="fmstr-cmp-benefits__title">Es kennt gängige Umfragearten</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    Der Generator stützt sich auf Muster aus CSAT-, NPS-, eNPS- und Pulsbefragungen. Sie erreichen laut
-                    Branchen-Benchmarks von 2025 Rücklaufquoten von 20 bis 30&nbsp;% bei Kundenumfragen und 76&nbsp;%
-                    bei der durchschnittlichen Mitarbeiterumfrage. Nutzen Sie die Muster, formulieren Sie die Fragen um
-                    und verschicken Sie die Umfrage.
+                    Fragen Sie direkt nach einer CSAT-, NPS-, eNPS- oder Pulsbefragung. Zum Beispiel nach einer
+                    NPS-Umfrage mit einer Folgefrage zur Bewertung.
                   </p>
                 </article>
                 <article class="fmstr-cmp-benefits__card">
                   <span class="fmstr-cmp-benefits__icon fmstr-cmp-benefits__icon--rose" aria-hidden="true">
                     <IconShieldTick :size="22" :stroke-width="2" />
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Verzerrungen vor dem Start erkennen</h3>
+                  <h3 class="fmstr-cmp-benefits__title">Sie haben das letzte Wort</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    Suggestive, doppelte, absolute und wertende Formulierungen werden vor dem Versand markiert. Der
-                    Generator gibt nicht vor, perfekt zu sein. Etwa ein Drittel der von KI entworfenen Umfragefragen
-                    besteht psychometrische Prüfungen ohne Änderungen, so eine Studie in Current Psychology von 2025.
-                    Deshalb landet jeder Entwurf im Editor, bevor er verschickt wird.
+                    Die Umfrage geht erst online, wenn Sie sie veröffentlichen. Lesen Sie den Entwurf, ändern Sie
+                    Formulierungen und entfernen Sie Fragen, die Sie nicht brauchen.
                   </p>
                 </article>
               </div>
@@ -269,12 +256,9 @@
             <div class="fmstr-cmp-persona-grid__container">
               <header class="fmstr-cmp-persona-grid__header">
                 <span class="fmstr-cmp-persona-grid__eyebrow">Wer Formester nutzt</span>
-                <h2 id="fmstr-cmp-persona-grid-title" class="fmstr-cmp-persona-grid__title">
-                  Für das Team, das die Umfrage am Montag verschicken muss
-                </h2>
+                <h2 id="fmstr-cmp-persona-grid-title" class="fmstr-cmp-persona-grid__title">Umfragen für jedes Team</h2>
                 <p class="fmstr-cmp-persona-grid__intro">
-                  Sechs Teams nutzen diesen Generator jede Woche. Jedes startet woanders, und alle nutzen denselben
-                  Ablauf.
+                  Das kann jedes Team fragen, mit einer passenden Vorlage für den Start.
                 </p>
               </header>
               <div class="fmstr-cmp-persona-grid__grid">
@@ -301,12 +285,11 @@
               <header class="fmstr-cmp-templates-grid__header">
                 <span class="fmstr-cmp-templates-grid__eyebrow">Vorlagen</span>
                 <h2 id="fmstr-cmp-templates-grid-title" class="fmstr-cmp-templates-grid__title">
-                  Über 100 Umfragevorlagen mit bereits bestandener Prüfung auf Verzerrungen
+                  Mit einer kostenlosen Umfragevorlage starten
                 </h2>
                 <p class="fmstr-cmp-templates-grid__intro">
-                  Jede Vorlage ist eine echte Umfrage, die wir selbst verschickt oder nach einem veröffentlichten
-                  Benchmark erstellt haben. Wählen Sie eine aus, passen Sie sie per Prompt an und verschicken Sie sie.
-                  Die Vorlagen sind auf Englisch.
+                  Wählen Sie eine aus, passen Sie die Fragen an und teilen Sie die Umfrage. Die Vorlagen sind auf
+                  Englisch.
                 </p>
               </header>
               <div class="fmstr-cmp-templates-grid__grid">
@@ -324,7 +307,7 @@
                 </a>
               </div>
               <div class="fmstr-cmp-templates-grid__footer">
-                <a :href="lp('/templates/categories/survey-forms/')">Alle über 100 Umfragevorlagen ansehen →</a>
+                <a :href="lp('/templates/categories/survey-forms/')">Alle Umfragevorlagen ansehen →</a>
               </div>
             </div>
           </section>
@@ -345,31 +328,26 @@
                   </h2>
                   <div class="fmstr-cmp-privacy-data-trust__body">
                     <p>
-                      Kundendaten, die Sie an Formester übermitteln, werden nicht für das Training von KI-Modellen, für
-                      Werbung, Analysen oder Marketing verwendet. Das steht in Abschnitt 4.4 unseres
-                      Auftragsverarbeitungsvertrags (AVV) und nicht versteckt in einem Hilfeartikel. Die KI, die Ihre
-                      Fragen entwirft, ist Google Gemini. Sie steht in der Liste der Unterauftragsverarbeiter im AVV,
-                      sodass Sie das in 30 Sekunden prüfen können.
+                      Wir verwenden Ihre Umfragedaten nicht für Training, Werbung, Analysen oder Marketing. Das steht in
+                      unserem Auftragsverarbeitungsvertrag (AVV). KI-Anfragen laufen über OpenRouter. Der Dienst steht
+                      in der Liste der Unterauftragsverarbeiter im selben Vertrag.
                     </p>
                     <p>
-                      Ihr Konto ist bei der Speicherung verschlüsselt, Ihre Antworten werden per TLS übertragen, und
-                      Zahlungsdaten sind über Stripe zusätzlich mit AES-256 geschützt. Wir erfüllen DSGVO, UK GDPR und
-                      CCPA. Nach SOC 2 oder ISO 27001 sind wir noch nicht zertifiziert, und das sagen wir auf der
-                      Sicherheitsseite offen, statt etwas anderes anzudeuten. Für HIPAA unterzeichnen wir im
-                      <a :href="lp('/enterprise/')">Enterprise-Tarif</a> ein BAA.
+                      Ihre Daten werden verschlüsselt gespeichert und per TLS übertragen, und Zahlungsdaten verarbeitet
+                      Stripe. Wir erfüllen DSGVO, UK GDPR und CCPA. Nach SOC 2 oder ISO 27001 sind wir noch nicht
+                      zertifiziert, und das steht auch auf unserer Sicherheitsseite. Für HIPAA unterzeichnen wir ein
+                      BAA. <a :href="lp('/enterprise/')">Sprechen Sie uns zu HIPAA an</a>.
                     </p>
                   </div>
                 </div>
                 <aside class="fmstr-cmp-privacy-data-trust__card">
-                  <span class="fmstr-cmp-privacy-data-trust__pill">AVV §4.4</span>
+                  <span class="fmstr-cmp-privacy-data-trust__pill">Aus unserem AVV</span>
                   <blockquote class="fmstr-cmp-privacy-data-trust__quote">
-                    „Formester verwendet Kundendaten nicht für Analysen, Werbung, Marketing oder das Training von
-                    Modellen der künstlichen Intelligenz oder des maschinellen Lernens, es sei denn, dies ist für die
-                    Erbringung der Dienste unbedingt erforderlich.“
+                    „Formester verwendet Kundendaten nicht für Analysen, Werbung, Marketing oder Produkttraining.“
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-trust__divider" />
                   <p class="fmstr-cmp-privacy-data-trust__cite">
-                    Formester Data Processing Addendum (AVV). Aus dem Englischen übersetzt.
+                    Formester Data Processing Agreement (AVV). Aus dem Englischen übersetzt.
                   </p>
                   <div class="fmstr-cmp-privacy-data-trust__links">
                     <a :href="lp('/dpa/')">AVV lesen →</a>
@@ -394,9 +372,8 @@
                   Ihre Umfrageantworten, bereit für die KI, die Sie schon nutzen
                 </h2>
                 <p class="fmstr-cmp-api-mcp__intro">
-                  Jede Formester-Umfrage bringt eine REST-API und einen MCP-Server mit, damit Ihre Antworten nicht in
-                  einer CSV-Datei enden. Übertragen Sie NPS-Werte an Ihren Agenten für die Kundenbetreuung oder
-                  eNPS-Werte an Ihren HR-Copiloten. Kein anderer Anbieter auf dieser Liste bietet MCP.
+                  Verbinden Sie Ihre Umfragen über unseren MCP-Server mit anderen KI-Tools oder über die REST-API mit
+                  Ihren eigenen Systemen.
                 </p>
               </header>
               <div class="fmstr-cmp-api-mcp__grid">
@@ -412,9 +389,8 @@
                   </div>
                   <p class="fmstr-cmp-api-mcp__body">
                     Verbinden Sie Formester mit einem MCP-fähigen Modell und lassen Sie es Ihre Antworten direkt lesen.
-                    Fragen Sie Claude „Was haben Kritiker im letzten Quartal gesagt?“ oder lassen Sie einen eigenen
-                    Agenten Antworten mit niedrigem CSAT an die zuständige Kundenbetreuung melden. Über dieselbe
-                    Integration beobachten HR-Copiloten den eNPS in Echtzeit.
+                    Fragen Sie Claude „Was haben Kritiker im letzten Quartal gesagt?“ oder lassen Sie sich die Kunden
+                    auflisten, die schlecht bewertet haben.
                   </p>
                   <a class="fmstr-cmp-api-mcp__cta" href="https://docs.formester.com/formester-mcp-server.html"
                     >MCP-Anleitung lesen (Englisch) →</a
@@ -426,12 +402,10 @@
                   <div class="fmstr-cmp-api-mcp__chips">
                     <span class="fmstr-cmp-api-mcp__chip">Token per Self-Service</span>
                     <span class="fmstr-cmp-api-mcp__chip">Zugriff auf Organisationsebene</span>
-                    <span class="fmstr-cmp-api-mcp__chip">Ab Business-Tarif</span>
                   </div>
                   <p class="fmstr-cmp-api-mcp__body">
                     Holen Sie Antworten in Ihr Data Warehouse, schicken Sie vorausgefüllte Umfrage-URLs aus Ihrem CRM
-                    zurück oder bauen Sie eine eigene Auswertung. Ihr Token erstellen Sie unter app.formester.com/api
-                    mit zwei Klicks selbst. Kein Support-Ticket, keine Wartezeit.
+                    zurück oder bauen Sie eine eigene Auswertung. Ihren API-Token erstellen Sie selbst.
                   </p>
                   <a class="fmstr-cmp-api-mcp__cta" href="https://docs.formester.com/formester-api.html"
                     >API-Dokumentation lesen (Englisch) →</a
@@ -464,7 +438,7 @@
                   Weitere KI-Tools von Formester
                 </h2>
                 <p class="fmstr-cmp-cross-sell__intro">
-                  Dieselbe KI für vier weitere Dinge, die Sie heute wahrscheinlich auch noch erstellen müssen.
+                  Erstellen Sie mit KI auch Formulare, Quizze, Übersetzungen und Logik.
                 </p>
               </header>
               <div class="fmstr-cmp-cross-sell__grid">
@@ -516,7 +490,6 @@ import IconSmile from '@/components/icons/IconSmile.vue'
 import IconStar from '@/components/icons/IconStar.vue'
 import IconUser from '@/components/icons/IconUser.vue'
 import { USER_COUNT } from '@/constants/userCount.de'
-import { personalMonthly } from '@/constants/plan.de'
 import * as englishPlans from '@/constants/plan'
 
 const lp = useLocalePath()
@@ -532,7 +505,7 @@ const heroTitle = [
   { text: 'kostenlos und online', highlight: true, color: '#000000' },
 ]
 const heroDescription =
-  'Beschreiben Sie Ihre Umfrage, laden Sie ein PDF hoch oder wählen Sie eine Vorlage. Der KI-Umfragegenerator von Formester entwirft Fragenlogik, Antwortskalen und Verzweigungen und liefert Ihnen eine Umfrage, die Sie mit zwei Klicks verschicken.'
+  'Umfrage online erstellen: Beschreiben Sie, was Sie herausfinden möchten, oder laden Sie ein PDF oder Bild hoch. Der KI-Umfragegenerator von Formester schreibt Fragen, Antwortoptionen und Bewertungsskalen. Sie bearbeiten den Entwurf und teilen ihn.'
 // The suggestions are prompts the AI receives, so they're written as short briefs.
 const heroSuggestions = [
   {
@@ -554,13 +527,13 @@ const heroFooterItems = [
   { text: `Von über ${USER_COUNT} Nutzern verwendet` },
   { text: 'Dauerhaft kostenlos' },
   { text: 'Unbegrenzte Antworten' },
-  { text: 'Über 100 Umfragevorlagen' },
+  { text: 'Über 650 kostenlose Vorlagen' },
   { text: 'Über 1.000 Integrationen' },
 ]
 
 const trustbadgesTitle = [
   {
-    text: `Über ${USER_COUNT} Unternehmen weltweit vertrauen Formester`,
+    text: `Über ${USER_COUNT} Nutzer weltweit vertrauen Formester`,
     highlight: false,
     color: '#475467',
     bold: false,
@@ -571,13 +544,13 @@ const trustbadgesTitle = [
 const previewCards = [
   {
     cat: 'Aus einem Prompt',
-    name: 'Vierteljährliche Kundenzufriedenheit (CSAT), E-Mail nach dem Kauf',
+    name: 'Vierteljährliche Umfrage zur Kundenzufriedenheit',
     sourceLabel: 'Prompt',
     source:
       '„Vierteljährliche Umfrage zur Kundenzufriedenheit für ein SaaS-Team. Likert-Skalen und offene Fragen gemischt. 8 Fragen.“',
-    output: '8 Fragen, Bewertung nach CSAT, bedingte Logik bei Frage 6',
+    output: 'herausfinden, warum Kunden schlecht bewertet haben',
     duration: 'ca. 3 Min.',
-    foot: 'Alle 8 Fragen sichtbar. Scrollen Sie, um die Logik zu sehen.',
+    foot: 'Scrollen Sie, um alle 8 Fragen zu sehen.',
     questions: [
       {
         type: 'Likert 1 bis 5',
@@ -591,8 +564,8 @@ const previewCards = [
         text: 'Wie wahrscheinlich ist es, dass Sie uns einer Kollegin oder einem Kollegen empfehlen?',
       },
       {
-        type: 'Bedingt',
-        text: 'Was hätte Ihre Erfahrung heute zu einer 10 von 10 gemacht? (erscheint, wenn Frage 1 mit 3 oder weniger bewertet wurde)',
+        type: 'Folgefrage',
+        text: 'Was hätte Ihre Erfahrung heute zu einer 10 von 10 gemacht? (Bitten Sie die KI im Editor, diese Frage nur zu zeigen, wenn Frage 1 mit 3 oder weniger bewertet wurde.)',
       },
       { type: 'Ja oder nein', text: 'Hat unser Team schnell genug reagiert?' },
       { type: 'Optional', text: 'Möchten Sie uns noch etwas mitteilen?' },
@@ -603,9 +576,9 @@ const previewCards = [
     name: 'Vierteljährliche Pulsbefragung im Vertrieb',
     sourceLabel: 'Quelle',
     source: 'OKR-Briefing für Q2 (PDF, 4 Seiten)',
-    output: '12 Fragen, Bewertung nach eNPS, drei Themengruppen',
+    output: 'erfahren, wie es dem Team in jedem Quartal geht',
     duration: 'ca. 5 Min.',
-    foot: '12 Fragen, drei Themengruppen automatisch zugeordnet.',
+    foot: 'Scrollen Sie, um alle 12 Fragen zu sehen.',
     questions: [
       {
         type: 'eNPS 0 bis 10',
@@ -625,7 +598,7 @@ const previewCards = [
         type: 'Offene Frage',
         text: 'Wenn Sie eine Sache an der Arbeitsweise im Vertrieb ändern könnten, welche wäre das?',
       },
-      { type: 'Multiple Choice', text: 'Wie oft arbeiten Sie mit angrenzenden Teams zusammen?' },
+      { type: 'Multiple Choice', text: 'Wie oft arbeiten Sie mit anderen Teams zusammen?' },
       {
         type: 'Likert',
         text: 'Ich verstehe, wie meine Arbeit zu den Prioritäten des Unternehmens beiträgt.',
@@ -641,9 +614,9 @@ const previewCards = [
     name: 'Validierung einer neuen Funktion in der Beta-Gruppe',
     sourceLabel: 'Vorlage',
     source: 'Kundenfeedback (Formester-Vorlagen)',
-    output: '10 Fragen, Verzweigung nach Nutzungshäufigkeit',
+    output: 'entscheiden, was vor dem Start noch verbessert werden soll',
     duration: 'ca. 4 Min.',
-    foot: '10 Fragen, verzweigt nach Nutzungshäufigkeit.',
+    foot: 'Scrollen Sie, um alle 10 Fragen zu sehen.',
     questions: [
       {
         type: 'Multiple Choice',
@@ -656,8 +629,8 @@ const previewCards = [
       },
       { type: 'Likert 1 bis 5', text: 'Wie zufrieden sind Sie aktuell mit der Funktion?' },
       {
-        type: 'Bedingt',
-        text: 'Was hat nicht gut funktioniert? (erscheint, wenn Frage 4 mit 3 oder weniger bewertet wurde)',
+        type: 'Folgefrage',
+        text: 'Was hat nicht gut funktioniert? (Bitten Sie die KI im Editor, diese Frage nur zu zeigen, wenn Frage 4 mit 3 oder weniger bewertet wurde.)',
       },
       { type: 'Mehrfachauswahl', text: 'In welchen Abläufen haben Sie die Funktion genutzt?' },
       { type: 'Offene Frage', text: 'Was müsste sich ändern, damit Sie die Funktion täglich nutzen?' },
@@ -676,27 +649,20 @@ const attributeRows = [
     icon: IconFileFold,
     label: 'Eingaben',
     sub: 'Was die KI annimmt',
-    text: 'Ein Prompt in eigenen Worten, eine Liste vorhandener Fragen oder ein Briefing als PDF. Die KI liest die Datei und entwirft aus dem Inhalt eine Umfrage, statt ihn nur wiederzugeben.',
-    chips: ['Prompt', 'Fragen einfügen', 'PDF-Upload'],
+    text: 'Geben Sie einen Prompt ein, fügen Sie vorhandene Fragen ein oder laden Sie ein PDF oder Bild hoch. Die KI liest die Datei und schreibt daraus Umfragefragen.',
+    chips: ['Prompt', 'Fragen einfügen', 'PDF-Upload', 'Bild-Upload'],
   },
   {
     icon: IconCircleLines,
     label: 'Fragetypen',
     sub: 'Was die KI erstellt',
-    text: 'Mehrfachauswahl, Einfachauswahl und Dropdown. Wahr-oder-falsch-Fragen werden als Einfachauswahl mit den beiden Optionen „Wahr“ und „Falsch“ erstellt. Offene Fragen, Skalen, Bewertungen, NPS und Datumsfelder fügen Sie im Editor mit einem Klick hinzu.',
-    chips: [
-      'Mehrfachauswahl',
-      'Einfachauswahl',
-      'Dropdown',
-      'Wahr oder falsch',
-      'Offene Fragen (Editor)',
-      'NPS- und CSAT-Skala',
-    ],
+    text: 'Einfachauswahl, Mehrfachauswahl, Dropdown, Bewertungsskalen, Sternebewertung, Rangfolge, Matrix, Datum und offene Fragen. Wenn Sie einen bestimmten Fragetyp möchten, nennen Sie ihn im Prompt.',
+    chips: ['Mehrfachauswahl', 'Einfachauswahl', 'Dropdown', 'Rangfolge', 'Matrix', 'Offene Fragen', 'Bewertungsskala'],
   },
   {
     icon: IconShareUp,
     label: 'Teilen',
-    sub: 'Wo die Umfrage erscheint',
+    sub: 'Wo Sie die Umfrage teilen',
     text: 'Öffentlicher Link, QR-Code (PNG, JPEG oder SVG, Farbe anpassbar) oder Einbettung in sechs Layouts. Die Einbettung funktioniert auf Webflow, WordPress, Wix, Shopify, Canva und mit eigenem HTML.',
     chips: ['Link', 'QR-Code', 'Standard', 'Popup', 'Sidebar', 'Seitentab', 'Popover', 'Vollbild'],
   },
@@ -704,7 +670,7 @@ const attributeRows = [
     icon: IconChartLine,
     label: 'Integrationen',
     sub: 'Wohin die Antworten gehen',
-    text: 'Nativ mit HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly und n8n, dazu Webhooks (Einreichung erstellt, aktualisiert, gelöscht) und Zapier für alles Weitere. Starten Sie Workflows beim Absenden, übertragen Sie Antworten direkt in ein CRM oder leiten Sie je nach Antwort automatisch weiter.',
+    text: 'Verbinden Sie HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly und n8n sowie über 1.000 weitere Apps über Zapier. Senden Sie jede Antwort an Ihr CRM oder per Webhook an Ihre eigenen Systeme.',
     chips: [
       'HubSpot',
       'Google Sheets',
@@ -726,60 +692,52 @@ const biasPatterns = [
   },
   {
     name: 'Unterstellende Fragen',
-    text: ', die etwas voraussetzen, das Befragte nicht bestätigt haben („Wie oft machen Sie …“).',
+    text: ', die etwas voraussetzen, das Befragte nicht bestätigt haben („Was gefällt Ihnen an unserer App am besten?“).',
   },
   { name: 'Doppelfragen', text: ', die zwei Dinge auf einmal abfragen („War es schnell und einfach?“).' },
   {
     name: 'Absolute Formulierungen',
-    text: ' mit Wörtern wie „immer“, „nie“ oder „jeder“, die nur Ja oder Nein zulassen.',
+    text: ' mit Wörtern wie „immer“, „nie“ oder „jeder“, denen kaum jemand ganz zustimmen kann.',
   },
-  {
-    name: 'Wertende Skalen',
-    text: ', deren Antwortoptionen selbst schon ein Urteil enthalten („ausgezeichnet / schlecht“).',
-  },
+  { name: 'Unausgewogene Skalen', text: ' mit mehr guten als schlechten Optionen („gut, sehr gut, ausgezeichnet“).' },
 ]
 
 const comparisonRows = [
   {
+    label: 'Fragen schreiben',
+    ai: 'Die KI schreibt sie aus Ihrem Prompt, PDF oder Bild',
+    manual: 'Sie schreiben jede Frage selbst',
+  },
+  {
     label: 'Zeit bis zum ersten Entwurf',
-    ai: 'ca. 30 Sekunden aus einem Prompt oder PDF',
-    manual: '60 bis 90 Minuten Schreibarbeit',
+    ai: 'Meist unter einer Minute',
+    manual: 'So lange, wie Sie zum Schreiben brauchen',
   },
   {
-    label: 'Verzerrungen erkennen',
-    ai: 'Markiert suggestive, doppelte, absolute und wertende Formulierungen vor dem Start',
-    manual: 'Nicht vorhanden',
-  },
-  {
-    label: 'Auswahl an Fragetypen',
-    ai: 'Mehrfachauswahl, Einfachauswahl, Dropdown, Skala, Bewertung, NPS, wahr oder falsch, offene Fragen',
-    manual: 'Dieselbe Auswahl, für jede Frage von Hand eingestellt',
+    label: 'Fragetypen',
+    ai: 'Passend zu Ihrem Prompt ausgewählt, und Sie können jeden Typ ändern',
+    manual: 'Sie wählen und konfigurieren jeden Typ selbst',
   },
   {
     label: 'Logik und Verzweigungen',
-    ai: 'Vorgeschlagene bedingte Logik wird automatisch angewendet (Kritiker und Promotoren getrennt weiterleiten)',
+    ai: 'Sie beschreiben die Regel im Editor, und die KI richtet sie ein',
     manual: 'Von Hand erstellt, Regel für Regel',
   },
   {
-    label: 'Einheitlicher Markenauftritt',
-    ai: 'Die KI formuliert in Ihrer Tonalität, sobald Ihr Branding-Kit hochgeladen ist',
-    manual: 'Jede Frage von Hand bearbeiten',
+    label: 'Passend zu Ihrer Marke',
+    ai: 'Geben Sie Ihre Website an, und Formester übernimmt Logo, Farben und Schriftarten',
+    manual: 'Sie stellen Logo, Farben und Schriftarten selbst ein',
+  },
+  { label: 'Übersetzung', ai: 'KI-Übersetzung in über 80 Sprachen', manual: 'Sie übersetzen jede Frage selbst' },
+  {
+    label: 'Eigenes Dokument nutzen',
+    ai: 'Liest Ihr PDF und schreibt daraus Fragen',
+    manual: 'Sie übertragen die Inhalte selbst',
   },
   {
-    label: 'Mehrsprachigkeit',
-    ai: 'Über 180 Sprachen per KI-Übersetzung, auch nach Änderungen synchron',
-    manual: 'Von Hand übersetzen oder pro Sprache bezahlen',
-  },
-  {
-    label: 'Entwurf aus eigenem Material',
-    ai: 'Liest ein Briefing als PDF und entwirft Fragen aus Ihrem eigenen Material',
-    manual: 'Kann keinen Entwurf aus einem Briefing erstellen',
-  },
-  {
-    label: 'Wann das klassische Tool besser ist',
-    ai: 'Bei alltäglichen Umfragen nie',
-    manual:
-      'Bei stark regulierten Fragebögen (klinische Studien, rechtliche Angaben), deren Wortlaut vorgeschrieben ist',
+    label: 'Am besten für',
+    ai: 'Alltägliche Umfragen, mit denen Sie schnell starten möchten',
+    manual: 'Klinische oder rechtliche Fragebögen, deren Wortlaut feststeht',
   },
 ]
 
@@ -797,7 +755,7 @@ const steps = [
     id: 1,
     title: 'Umfrage beschreiben',
     description_markdown:
-      'Geben Sie einen Prompt ein, laden Sie ein PDF-Briefing hoch oder wählen Sie eine Vorlage. Je genauer, desto besser: „Vierteljährliche Pulsbefragung für ein Vertriebsteam mit 40 Personen, 8 Fragen, Likert-Skala plus zwei offene Fragen“ ergibt einen besseren Entwurf als „Mach mir eine Mitarbeiterumfrage“.',
+      'Geben Sie einen Prompt ein, laden Sie ein PDF oder Bild hoch oder wählen Sie eine Vorlage. Schreiben Sie, für wen die Umfrage ist, was Sie herausfinden möchten und wie viele Fragen Sie brauchen. Je mehr Sie angeben, desto weniger müssen Sie nacharbeiten.',
     cardImage: strapiImage('ai_survey1_d2f9d4b592.svg', 'Screenshot des KI-Umfragegenerators in Formester', 450, 384),
   },
   {
@@ -816,7 +774,7 @@ const steps = [
     id: 3,
     title: 'Per Link, QR-Code oder Einbettung teilen',
     description_markdown:
-      'Teilen Sie einen öffentlichen Link, lassen Sie einen QR-Code scannen oder betten Sie die Umfrage in sechs Layouts auf jeder Website ein (Standard, Popup, Sidebar, Seitentab, Popover, Vollbild). Jede Einreichung löst die nativen Integrationen mit HubSpot, Google Sheets, Slack, Stripe und Calendly aus.',
+      'Teilen Sie einen öffentlichen Link, drucken Sie einen QR-Code oder betten Sie die Umfrage auf Ihrer Website ein. Jede Antwort können Sie außerdem an Tools wie HubSpot, Google Sheets und Slack senden.',
     cardImage: strapiImage(
       'Component_926_734dda95ed.svg',
       'Screenshot des Bereichs zum Veröffentlichen eines Formulars in Formester',
@@ -827,7 +785,7 @@ const steps = [
   {
     id: 4,
     title: 'Ergebnisse auswerten',
-    description_markdown: `Verfolgen Sie Antworten in Echtzeit im Dashboard der [Formularanalyse](${lp('/features/form-analytics/')}). Exportieren Sie die Ergebnisse als CSV oder nach Google Sheets, um sie genauer auszuwerten. Unvollständige Einreichungen zeigen Ihnen abgebrochene Antworten.`,
+    description_markdown: `In der [Formularanalyse](${lp('/features/form-analytics/')}) sehen Sie, wie viele Personen Ihre Umfrage abgeschlossen haben und wo andere abgebrochen haben. Für eine genauere Auswertung exportieren Sie die Antworten als CSV.`,
     cardImage: strapiImage(
       'Component_925_1_ee09d93084.svg',
       'Screenshot der unvollständigen Einreichungen in Formester',
@@ -837,12 +795,12 @@ const steps = [
   },
 ]
 
-const extrasTitle = [{ text: 'Erweiterte KI-Funktionen für Ihre Umfragen', highlight: false }]
+const extrasTitle = [{ text: 'Weitere Funktionen für Ihre Umfragen', highlight: false }]
 const extras = [
   {
     id: 1,
     title: 'Umfragen offline ausfüllen',
-    description_markdown: `Kein Internet? Kein Problem! Befragte können [Umfragen offline ausfüllen](${lp('/features/offline-forms/')}). Sobald wieder eine Verbindung besteht, werden die Antworten automatisch synchronisiert.`,
+    description_markdown: `Befragte können Ihre [Umfrage offline ausfüllen](${lp('/features/offline-forms/')}). Die Antworten werden synchronisiert, sobald sie wieder online sind.`,
     cardImage: strapiImage(
       'offiline_forms_hero_illustration_d85eb96a5d.svg',
       'Illustration von Offline-Formularen in Formester',
@@ -853,7 +811,7 @@ const extras = [
   {
     id: 2,
     title: 'QR-Code für jede Umfrage',
-    description_markdown: `Jede Umfrage bekommt einen [eigenen QR-Code](${lp('/features/qr-code-generator/')}). Befragte scannen ihn und füllen die Umfrage direkt aus.`,
+    description_markdown: `Jede Umfrage bekommt einen [eigenen QR-Code](${lp('/features/qr-code-generator/')}). Drucken Sie ihn auf ein Plakat, einen Kassenbon oder ein Handout. Wer ihn scannt, öffnet die Umfrage.`,
     cardImage: strapiImage(
       'Component_925_3_35ae251d81.svg',
       'Screenshot des QR-Code-Generators in Formester',
@@ -864,7 +822,7 @@ const extras = [
   {
     id: 3,
     title: 'Automatische E-Mails',
-    description_markdown: `Mit dem [Autoresponder](${lp('/features/autoresponder-email/')}) schicken Sie Befragten automatisch Bestätigungen, Dankesnachrichten oder Folge-E-Mails. Außerdem können Sie sich bei neuen Antworten sofort benachrichtigen lassen.`,
+    description_markdown: `Mit dem [Autoresponder](${lp('/features/autoresponder-email/')}) schicken Sie nach jeder Antwort eine Dankes- oder Bestätigungsmail. Auch Sie können bei jeder neuen Antwort eine E-Mail bekommen.`,
     cardImage: strapiImage(
       'easy_email_builder_illus_f925072ee7.svg',
       'Illustration des Autoresponders in Formester',
@@ -875,7 +833,7 @@ const extras = [
   {
     id: 4,
     title: 'Mit über 1.000 Apps verbinden',
-    description_markdown: `Verbinden Sie Google Sheets, Slack, HubSpot, Zapier und weitere Apps, um [Workflows zu automatisieren](${lp('/integrations/')}) und mühelos Erkenntnisse zu gewinnen.`,
+    description_markdown: `Übertragen Sie jede Antwort in Google Sheets, posten Sie sie in Slack oder legen Sie einen Kontakt in HubSpot an. [Alle Integrationen ansehen](${lp('/integrations/')}).`,
     cardImage: strapiImage(
       'Component_925_14616b0736.svg',
       'Screenshot des Bereichs zum Veröffentlichen eines Formulars in Formester',
@@ -889,42 +847,42 @@ const personas = [
   {
     icon: IconLock,
     title: 'Personalabteilungen',
-    body: 'Führen Sie vierteljährliche Pulsbefragungen, eNPS, Austrittsgespräche und Onboarding-Check-ins durch. Laden Sie eine Stellenbeschreibung oder Ihre Unternehmenswerte als PDF hoch, und die KI hält die Sprache über den ganzen Zyklus einheitlich.',
+    body: 'Führen Sie vierteljährliche Pulsbefragungen, eNPS, Austrittsgespräche und Onboarding-Check-ins durch. Laden Sie Ihre Unternehmenswerte als PDF hoch und lassen Sie sich dazu passende Fragen schreiben.',
     link: 'Vorlage zum Mitarbeiterengagement',
     path: '/templates/employee-engagement-survey-template-17645/',
   },
   {
     icon: IconCardSplit,
     title: 'Marketing',
-    body: 'Testen Sie Positionierung und Botschaften, messen Sie die Markenbekanntheit und holen Sie Feedback nach Kampagnen ein. Die KI formuliert Fragen in der Tonalität Ihrer Marke, statt wie ein Marktforschungsinstitut zu klingen.',
+    body: 'Testen Sie Positionierung und Botschaften, messen Sie die Markenbekanntheit und holen Sie Feedback nach Kampagnen ein. Fügen Sie Logo und Farben hinzu, damit die Umfrage zu Ihrer Marke passt.',
     link: 'Vorlage zur Markenbekanntheit',
     path: '/templates/brand-awareness-survey-template-1659/',
   },
   {
     icon: IconGridFour,
     title: 'Produktmanagement',
-    body: 'Testen Sie, ob eine Funktion nützlich ist, bevor Sie sie bauen, prüfen Sie Namen und finden Sie die Frage, die Ihre Roadmap längst braucht. Fügen Sie ein PRD ein, und die Umfrage erreicht innerhalb einer Stunde die richtigen Befragten.',
+    body: 'Testen Sie, ob eine Funktion nützlich ist, bevor Sie sie bauen, prüfen Sie Namen und finden Sie heraus, was Sie als Nächstes bauen sollten. Laden Sie Ihren Produktplan als PDF hoch, um Fragen dazu zu bekommen.',
     link: 'Vorlage für Kundenfeedback',
     path: '/templates/customer-feedback-survey-17647/',
   },
   {
     icon: IconUser,
     title: 'Kundenbetreuung',
-    body: 'NPS, CSAT, Scoring des Abwanderungsrisikos und Umfragen nach gelösten Support-Fällen. Bedingte Logik leitet Kritiker und Promotoren automatisch zur passenden Nachverfolgung weiter.',
+    body: 'Verschicken Sie NPS-, CSAT- und Support-Umfragen. Mit bedingter Logik fragen Sie unzufriedene Kunden, was schiefgelaufen ist.',
     link: 'Vorlage zur Kundenzufriedenheit',
     path: '/templates/customer-satisfaction-survey-696/',
   },
   {
     icon: IconSearch,
     title: 'Forschung',
-    body: 'Führen Sie Marktforschung, Screening-Umfragen und Langzeitbefragungen von Gruppen durch. Die KI hilft Ihnen, die vier häufigsten Verzerrungen (suggestiv, doppelt, absolut und wertend) vor dem Start zu vermeiden.',
+    body: 'Führen Sie Marktforschung, Screening-Umfragen und Langzeitbefragungen von Gruppen durch. Beginnen Sie mit einem Entwurf und passen Sie die Formulierungen an Ihre Methode an.',
     link: 'Vorlage zum Konsumverhalten',
     path: '/templates/consumer-behavior-survey-20056/',
   },
   {
     icon: IconGradCap,
     title: 'Schulen, Hochschulen und Training',
-    body: 'Kursfeedback, Bewertung von Lehrenden, Tests nach Schulungen und Reflexion zum Semesterende. Wenn Sie Antworten bewerten möchten, wandeln Sie dieselbe Umfrage mit einem Klick in ein Quiz um.',
+    body: 'Kursfeedback, Bewertung von Lehrenden, Tests nach Schulungen und Reflexion zum Semesterende. Wenn Sie ein Quiz brauchen, vergeben Sie Punkte für die Antworten.',
     link: 'Vorlage zur Kursbewertung',
     path: '/templates/detailed-course-evaluation-survey-69254/',
   },
@@ -1000,7 +958,7 @@ const moreTools = [
   {
     icon: IconGlobeLines,
     name: 'Mehrsprachige Formulare mit KI',
-    desc: 'Ein Ausgangsformular, über 180 Sprachen, immer synchron.',
+    desc: 'Übersetzen Sie ein Formular in über 80 Sprachen.',
     path: '/ai-powered-multilingual-forms/',
   },
   {
@@ -1016,31 +974,35 @@ const faqTitle = [{ text: 'Häufig gestellte Fragen', highlight: false }]
 const faqList = [
   {
     header: 'Wie hilft KI beim Erstellen einer Umfrage?',
-    body: 'Die KI von Formester generiert kluge Fragen, verbessert den Aufbau und erstellt aus Ihren Eingaben einsatzbereite Umfragen.',
+    body: 'Sie beschreiben, was Sie herausfinden möchten, und die KI schreibt Fragen, Antwortoptionen und Bewertungsskalen. Danach bearbeiten Sie den Entwurf, statt jede Frage selbst zu schreiben.',
   },
   {
     header: 'Kann ich mit Formester kostenlos eine Umfrage erstellen?',
-    body: `Ja. Die grundlegenden KI-Funktionen für Umfragen sind kostenlos. Der Free-Tarif enthält unbegrenzte Formulare, unbegrenzte Antworten, den KI-Umfragegenerator, alle Feldtypen, die Abbruchanalyse und Zahlungen. Auf Umfragen im Free-Tarif erscheint das Formester-Branding. Ab dem Personal-Tarif (${personalMonthly.price} pro Monat) entfernen Sie es. Weitere Funktionen gibt es in den kostenpflichtigen Tarifen. Alle Preise in US-Dollar.`,
+    body: 'Ja. Sie können kostenlos und ohne Kreditkarte Umfragen erstellen, teilen und Antworten sammeln. Enthalten sind unbegrenzte Formulare und Antworten, der KI-Umfragegenerator, alle Fragetypen und die Abbruchanalyse. Kostenlose Umfragen zeigen das Formester-Branding. Einige Funktionen brauchen einen kostenpflichtigen Tarif. Welche das sind, steht auf der Preisseite.',
   },
   {
     header: 'Kann ich die Fragen der KI bearbeiten?',
     body: 'Ja. Sie können Fragen vollständig anpassen, neue hinzufügen und das Layout jederzeit ändern.',
   },
   {
+    header: 'Kann ich damit auch einen Fragebogen mit KI erstellen?',
+    body: 'Ja. Bitten Sie im Prompt um einen Fragebogen, und die KI schreibt ihn auf dieselbe Weise. Sie teilen ihn per Link oder QR-Code, und die Antworten finden Sie in Ihrem Dashboard.',
+  },
+  {
     header: 'Welche Eingaben akzeptiert der KI-Umfragegenerator?',
-    body: 'Drei: einen Prompt (schreiben Sie in eigenen Worten, was Sie brauchen), eine Liste vorhandener Fragen (Formester ordnet, überarbeitet und strukturiert sie) oder ein Briefing als PDF (die KI liest die Datei und entwirft Fragen aus Ihrem eigenen Material). DOCX, PowerPoint, Bilder und öffentliche URLs werden derzeit nicht unterstützt.',
+    body: 'Sie können einen Prompt eingeben, vorhandene Fragen einfügen oder ein PDF oder Bild hochladen. Word- und PowerPoint-Dateien speichern Sie vorher als PDF.',
   },
   {
     header: 'Welche Fragetypen erstellt die KI?',
-    body: 'Mehrfachauswahl, Einfachauswahl und Dropdown. Wahr-oder-falsch-Fragen werden als Einfachauswahl mit den beiden Optionen „Wahr“ und „Falsch“ erstellt. Offene Fragen, Skalen, Bewertungen, NPS und Datumsfelder fügen Sie im Editor mit einem Klick hinzu.',
+    body: 'Einfachauswahl, Mehrfachauswahl, Dropdown, Bewertungsskalen, Sternebewertung, Rangfolge, Matrix, Datum sowie kurze und lange offene Fragen. Im Editor können Sie jede Frage in einen anderen Typ ändern.',
   },
   {
     header: 'Kann ich aus meiner Umfrage ein Quiz oder eine Abstimmung machen?',
-    body: 'Ja, beides. Im selben Editor wird aus einer Umfrage ein Punkte-Quiz mit gewichteten Punkten, Bestehensgrenze und Zeitlimit. Mit einem Klick wird daraus eine Abstimmung mit einer einzigen Frage, die Sie in sozialen Netzwerken oder als Popover im Seitentab einbetten.',
+    body: 'Ja. Vergeben Sie Punkte für die Antworten, und aus der Umfrage wird ein Quiz, auf Wunsch mit Zeitlimit. Für eine Abstimmung behalten Sie nur eine Frage und teilen sie.',
   },
   {
     header: 'Wie teile ich meine Online-Umfrage?',
-    body: 'Sie haben drei Möglichkeiten: einen öffentlichen Link (auf Wunsch mit Passwortschutz), einen QR-Code (als PNG, JPEG oder SVG, Farbe anpassbar) oder einen Code zum Einbetten in sechs Layouts: Standard, Popup, Sidebar, Seitentab, Popover und Vollbild. Den Link verschicken Sie per E-Mail, in sozialen Netzwerken oder auf Ihrer Website. Die Einbettung funktioniert auf Webflow, WordPress, Wix, Shopify, Canva und mit eigenem HTML.',
+    body: 'Teilen Sie einen öffentlichen Link, laden Sie einen QR-Code als PNG, JPEG oder SVG herunter oder betten Sie die Umfrage auf Ihrer Website ein. Die Einbettung funktioniert auf Webflow, WordPress, Wix, Shopify, Canva und jeder Website, die eigenes HTML erlaubt.',
   },
   {
     header: 'Kann ich eine anonyme Umfrage erstellen?',
@@ -1048,32 +1010,32 @@ const faqList = [
   },
   {
     header: 'Wie geht Formester mit den Daten um, die ich an die KI sende?',
-    body: 'Kundendaten werden nicht für das Training von KI-Modellen, für Werbung, Marketing oder Analysen verwendet. Das steht in Abschnitt 4.4 unseres AVV. Die KI ist Google Gemini und wird in der Liste der Unterauftragsverarbeiter desselben AVV genannt. Wir erfüllen DSGVO, UK GDPR und CCPA. Die Daten werden per TLS übertragen und verschlüsselt gespeichert, und Zahlungsdaten sind über Stripe zusätzlich mit AES-256 geschützt.',
+    body: 'Wir verwenden Ihre Daten nicht für Training, Werbung, Analysen oder Marketing. Das steht in unserem Auftragsverarbeitungsvertrag (AVV). KI-Anfragen laufen über OpenRouter. Der Dienst steht in der Liste der Unterauftragsverarbeiter im selben Vertrag. Die Daten werden per TLS übertragen und verschlüsselt gespeichert.',
   },
   {
     header: 'Kann ich eine Umfrage in mehreren Sprachen durchführen?',
-    body: 'Ja. Die KI-Übersetzung unterstützt über 180 Sprachen aus einer einzigen Ausgangsumfrage, und die Übersetzungen bleiben synchron, wenn Sie das Original ändern. Wenn Sie jede Formulierung selbst bestimmen möchten, übersetzen Sie Feld für Feld von Hand.',
+    body: 'Ja. Schreiben Sie Ihren Prompt in Ihrer Sprache, und die KI schreibt die Fragen in dieser Sprache. Die KI-Übersetzung unterstützt außerdem über 80 Sprachen, und Sie können jede übersetzte Frage selbst bearbeiten.',
   },
   {
     header: 'Welche Integrationen werden bei einer neuen Antwort automatisch ausgelöst?',
-    body: 'Nativ: HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4 und GTM. Webhooks werden ausgelöst, wenn eine Einreichung erstellt, aktualisiert oder gelöscht wird. Zapier deckt mit über 1.000 Apps alles Weitere ab. Auch das automatische Ausfüllen aus Google Sheets, Airtable, Notion, Excel und den meisten CRMs wird unterstützt.',
+    body: 'Formester lässt sich mit HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4 und GTM verbinden. Webhooks senden neue, geänderte und gelöschte Antworten an Ihre eigenen Systeme. Über Zapier kommen mehr als 1.000 weitere Apps dazu.',
   },
   {
     header: 'Wie genau sind die Fragen, die die KI erstellt?',
-    body: 'Laut einer Studie in BMC Medical Education von 2025 waren 22 % der von KI entworfenen Fragen mit genau einer besten Antwort direkt verwendbar, 47 % brauchten kleinere Änderungen und 31 % mussten komplett überarbeitet werden. Eine weitere Studie in Current Psychology von 2025 ergab, dass etwa zwei Drittel der von KI erstellten Umfragefragen gute psychometrische Eigenschaften hatten (Faktorladungen über 0,40). Ein Drittel war gleichwertig mit etablierten, von Menschen geschriebenen Messinstrumenten. Ehrlich gesagt: Die KI liefert Ihnen schnell einen guten Entwurf. Mit dem Editor wird daraus eine Umfrage, die sich zu verschicken lohnt.',
+    body: 'Betrachten Sie sie als ersten Entwurf. Die KI kann den Zusammenhang übersehen oder eine Frage so formulieren, dass sie zu einer bestimmten Antwort drängt. Lesen Sie deshalb jede Frage, bevor Sie die Umfrage teilen.',
   },
   {
     header: 'Kann eine Umfrage offline ausgefüllt werden?',
-    body: 'Ja. Im Offline-Modus von Formester füllen Befragte eine Umfrage auch ohne Internetverbindung aus. Die Antworten werden automatisch synchronisiert, sobald das Gerät wieder online ist. Das hilft bei Feldforschung, Umfragen im Geschäft, Konferenzen und Datenerhebung in ländlichen Gebieten.',
+    body: 'Ja. Befragte können Ihre Umfrage ohne Internetverbindung ausfüllen, und die Antworten werden synchronisiert, sobald das Gerät wieder online ist. Das hilft bei Feldforschung, Umfragen im Geschäft und Veranstaltungen mit schlechtem WLAN.',
   },
 ]
 
 const cta = {
-  title: [{ text: 'Bereit, Ihr perfektes Formular zu erstellen?' }],
+  title: [{ text: 'Bereit, Ihre Umfrage zu erstellen?' }],
   description:
-    'Nutzen Sie fortschrittliche KI, unbegrenzte Formulare und mehr. Weitere Details finden Sie auf der Preisseite.',
+    'Beschreiben Sie, was Sie herausfinden möchten, bearbeiten Sie den Entwurf und teilen Sie ihn. Kostenlos und ohne Kreditkarte.',
   // Without a link the button opens the German sign-up.
-  buttons: [{ text: 'Jetzt kostenlos starten' }],
+  buttons: [{ text: 'Kostenlose Umfrage erstellen' }],
 }
 
 // "$13" -> "13", for the structured data.
@@ -1172,7 +1134,7 @@ useJsonld({
       name: 'Formester KI-Umfragegenerator',
       inLanguage: 'de',
       description:
-        'Kostenloser KI-Umfragegenerator, der aus einem Prompt, einem PDF-Briefing oder einer Fragenliste eine fertige Umfrage macht. Vor dem Veröffentlichen bearbeiten, in über 180 Sprachen verschicken und online oder offline ausfüllen lassen.',
+        'Kostenloser KI-Umfragegenerator, der aus einem Prompt, einem PDF, einem Bild oder Ihrer eigenen Fragenliste eine Umfrage macht. Bearbeiten Sie die Fragen und teilen Sie die Umfrage per Link, QR-Code oder Einbettung.',
       publisher: { '@id': 'https://formester.com/#organization' },
       offers: [englishPlans.free, englishPlans.personalMonthly, englishPlans.businessMonthly].map((plan, i) => ({
         '@type': 'Offer',

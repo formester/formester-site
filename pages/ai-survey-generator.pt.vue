@@ -23,11 +23,11 @@
               <header class="fmstr-cmp-survey-previews__header">
                 <span class="fmstr-cmp-survey-previews__eyebrow">Veja na prática</span>
                 <h2 id="fmstr-cmp-survey-previews-title" class="fmstr-cmp-survey-previews__title">
-                  Três pesquisas reais que ele escreveu em menos de um minuto
+                  Exemplos de pesquisas para começar
                 </h2>
                 <p class="fmstr-cmp-survey-previews__intro">
-                  O mesmo gerador, três pontos de partida: um prompt, um PDF e um modelo. Role dentro de cada cartão
-                  para ver as perguntas que saíram.
+                  Um gerador de pesquisas com IA escreve as perguntas a partir de uma descrição curta. Veja como uma
+                  pesquisa pode ficar quando você começa com um prompt, um PDF ou um modelo.
                 </p>
               </header>
               <div class="fmstr-cmp-survey-previews__grid">
@@ -39,7 +39,7 @@
                       <p class="fmstr-cmp-survey-previews__meta">
                         <b>{{ card.sourceLabel }}:</b> {{ card.source }}
                       </p>
-                      <p class="fmstr-cmp-survey-previews__meta"><b>Resultado:</b> {{ card.output }}</p>
+                      <p class="fmstr-cmp-survey-previews__meta"><b>Boa para:</b> {{ card.output }}</p>
                       <div class="fmstr-cmp-survey-previews__pills">
                         <span>{{ card.questions.length }} perguntas</span><span>{{ card.duration }}</span>
                       </div>
@@ -52,7 +52,7 @@
                     </div>
                     <div class="fmstr-cmp-survey-previews__foot">{{ card.foot }}</div>
                   </article>
-                  <a class="fmstr-cmp-survey-previews__cta" href="#ai-form-builder">Abrir este rascunho no editor →</a>
+                  <a class="fmstr-cmp-survey-previews__cta" href="#ai-form-builder">Criar minha própria pesquisa →</a>
                 </div>
               </div>
             </div>
@@ -69,11 +69,11 @@
               <header class="fmstr-cmp-attributes__header">
                 <span class="fmstr-cmp-attributes__eyebrow">O que ele aceita</span>
                 <h2 id="fmstr-cmp-attributes-title" class="fmstr-cmp-attributes__title">
-                  Tudo o que o gerador aceita, entrega e conecta
+                  O que você envia e o que recebe
                 </h2>
                 <p class="fmstr-cmp-attributes__intro">
-                  Três pontos de partida, três formatos de saída, seis formas de envio e uma lista de integrações
-                  nativas fácil de ler.
+                  Comece com um prompt, um arquivo ou suas próprias perguntas e receba uma pesquisa que você pode editar
+                  e compartilhar.
                 </p>
               </header>
               <div class="fmstr-cmp-attributes__rows">
@@ -110,24 +110,22 @@
                 <div class="fmstr-cmp-asg-quality-control__text">
                   <span class="fmstr-cmp-asg-quality-control__eyebrow">Qualidade das perguntas</span>
                   <h2 id="fmstr-cmp-asg-quality-control-heading" class="fmstr-cmp-asg-quality-control__heading">
-                    Identifique o viés antes de publicar
+                    Confira as perguntas antes de enviar
                   </h2>
                   <div class="fmstr-cmp-asg-quality-control__body">
                     <p>
-                      Formulações tendenciosas, carregadas, duplas, absolutas e prescritivas são sinalizadas antes do
-                      envio. O gerador não finge ser perfeito. A revisão final acontece no editor, com os alertas de
-                      viés ao lado de cada pergunta suspeita.
+                      O jeito de escrever uma pergunta pode mudar a resposta. A IA pode escrever uma pergunta enviesada,
+                      assim como uma pessoa, então leia o rascunho uma vez antes de compartilhar.
                     </p>
                     <p>
-                      Todo rascunho passa pelo editor antes de ser publicado. Reescreva a pergunta, troque a escala,
-                      remova o campo, mude a ordem. A IA resolve os 80% óbvios, e você dedica seu tempo aos 20% que
-                      pedem julgamento humano.
+                      Todo rascunho abre primeiro no editor. Você pode reescrever uma pergunta, mudar a escala, remover
+                      ou mover. Também pode dizer à IA o que mudar.
                     </p>
                   </div>
                 </div>
                 <aside class="fmstr-cmp-asg-quality-control__card">
-                  <span class="fmstr-cmp-asg-quality-control__pill">O que o editor sinaliza</span>
-                  <h3 class="fmstr-cmp-asg-quality-control__card-title">Cinco tipos de viés que a IA identifica</h3>
+                  <span class="fmstr-cmp-asg-quality-control__pill">O que observar</span>
+                  <h3 class="fmstr-cmp-asg-quality-control__card-title">Formulações que distorcem as respostas</h3>
                   <ul class="fmstr-cmp-asg-quality-control__list">
                     <li v-for="pattern in biasPatterns" :key="pattern.name" class="fmstr-cmp-asg-quality-control__item">
                       <IconCheck class="fmstr-cmp-asg-quality-control__check" :size="20" :stroke-width="2.2" />
@@ -156,8 +154,7 @@
                   Gerador de pesquisas com IA ou criador de pesquisas tradicional
                 </h2>
                 <p class="fmstr-cmp-comparison-table__intro">
-                  Os dois publicam pesquisas. Só um sabe a diferença entre uma escala Likert e uma pergunta tendenciosa.
-                  Veja em oito linhas onde cada um vale a pena.
+                  Com os dois, você termina com uma pesquisa. A diferença é quanto dela você mesmo escreve.
                 </p>
               </header>
               <div class="fmstr-cmp-comparison-table__wrap">
@@ -182,7 +179,7 @@
                   </table>
                 </div>
               </div>
-              <p class="fmstr-cmp-comparison-table__caption">A IA é a editora. A estratégia continua sendo sua.</p>
+              <p class="fmstr-cmp-comparison-table__caption">Você decide o que perguntar. A IA ajuda a escrever.</p>
             </div>
           </section>
         </div>
@@ -190,7 +187,7 @@
     </section>
 
     <FeatureShowcase
-      description="O fluxo é o mesmo, seja com um prompt, um briefing em PDF ou um dos mais de 100 modelos."
+      description="Funciona do mesmo jeito com um prompt, um PDF ou um modelo."
       steps
       :title="stepsTitle"
       :itemList="steps"
@@ -205,11 +202,10 @@
               <header class="fmstr-cmp-benefits__header">
                 <span class="fmstr-cmp-benefits__eyebrow">Por que o nosso gerador</span>
                 <h2 id="fmstr-cmp-benefits-heading" class="fmstr-cmp-benefits__heading">
-                  Três coisas que o nosso gerador de pesquisas faz e uma tela em branco não faz
+                  Por que criar pesquisa com IA?
                 </h2>
                 <p class="fmstr-cmp-benefits__sub">
-                  Crie pesquisas na hora com um gerador de pesquisas com IA que escreve perguntas relevantes a partir do
-                  seu prompt e reduz o trabalho manual.
+                  Ajuda quando você sabe o que quer descobrir, mas não sabe como perguntar.
                 </p>
               </header>
               <div class="fmstr-cmp-benefits__grid">
@@ -217,34 +213,30 @@
                   <span class="fmstr-cmp-benefits__icon fmstr-cmp-benefits__icon--blue" aria-hidden="true">
                     <IconRocket :size="22" />
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Elimina o custo da tela em branco</h3>
+                  <h3 class="fmstr-cmp-benefits__title">Você não começa com uma página em branco</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    A maioria das pesquisas leva 90 minutos para ser escrita. O difícil não são as perguntas, e sim
-                    escolher por onde começar. Cole sua ideia, receba um rascunho e edite. A primeira pergunta útil
-                    aparece em menos de 30 segundos.
+                    Decidir o que perguntar primeiro costuma ser a parte mais demorada. Descreva a ideia, receba um
+                    rascunho e mude o que não servir.
                   </p>
                 </article>
                 <article class="fmstr-cmp-benefits__card">
                   <span class="fmstr-cmp-benefits__icon fmstr-cmp-benefits__icon--violet" aria-hidden="true">
                     <IconChartTrend :size="22" />
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Parte das perguntas que funcionam de verdade</h3>
+                  <h3 class="fmstr-cmp-benefits__title">Ela conhece os tipos de pesquisa mais comuns</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    O gerador se baseia em padrões de CSAT, NPS, eNPS e pesquisas de pulso que alcançam de 20 a 30% de
-                    taxa de resposta em pesquisas com clientes e 76% na pesquisa média com funcionários, segundo
-                    benchmarks do setor de 2025. Use os padrões, reescreva as perguntas e publique a pesquisa.
+                    Peça pelo nome uma pesquisa CSAT, NPS, eNPS ou de pulso. Por exemplo, uma pesquisa NPS com uma
+                    pergunta de acompanhamento sobre a nota.
                   </p>
                 </article>
                 <article class="fmstr-cmp-benefits__card">
                   <span class="fmstr-cmp-benefits__icon fmstr-cmp-benefits__icon--rose" aria-hidden="true">
                     <IconShieldTick :size="22" :stroke-width="2" />
                   </span>
-                  <h3 class="fmstr-cmp-benefits__title">Identifique o viés antes de publicar</h3>
+                  <h3 class="fmstr-cmp-benefits__title">A palavra final é sua</h3>
                   <p class="fmstr-cmp-benefits__body">
-                    Formulações tendenciosas, duplas, absolutas e prescritivas são sinalizadas antes do envio. O gerador
-                    não finge ser perfeito. Cerca de um terço dos itens de pesquisa escritos por IA passa nos testes
-                    psicométricos sem edições, segundo um estudo de 2025 da revista Current Psychology, e é por isso que
-                    todo rascunho passa pelo editor antes de ser publicado.
+                    Nada é compartilhado até você publicar. Leia o rascunho, ajuste o texto de que não gostar e remova
+                    as perguntas de que não precisa.
                   </p>
                 </article>
               </div>
@@ -264,11 +256,10 @@
               <header class="fmstr-cmp-persona-grid__header">
                 <span class="fmstr-cmp-persona-grid__eyebrow">Quem usa o Formester</span>
                 <h2 id="fmstr-cmp-persona-grid-title" class="fmstr-cmp-persona-grid__title">
-                  Feito para a equipe que precisa enviar a pesquisa na segunda-feira
+                  Pesquisas para cada equipe
                 </h2>
                 <p class="fmstr-cmp-persona-grid__intro">
-                  Seis tipos de equipe abrem este gerador toda semana. Cada uma começa de um ponto diferente, e todas
-                  publicam pelo mesmo fluxo. Os modelos estão em inglês.
+                  Veja o que cada equipe pode perguntar, com um modelo para começar. Os modelos estão em inglês.
                 </p>
               </header>
               <div class="fmstr-cmp-persona-grid__grid">
@@ -295,11 +286,10 @@
               <header class="fmstr-cmp-templates-grid__header">
                 <span class="fmstr-cmp-templates-grid__eyebrow">Modelos</span>
                 <h2 id="fmstr-cmp-templates-grid-title" class="fmstr-cmp-templates-grid__title">
-                  Mais de 100 modelos de pesquisa que já passam na verificação de viés
+                  Comece com um modelo de pesquisa grátis
                 </h2>
                 <p class="fmstr-cmp-templates-grid__intro">
-                  Cada modelo é uma pesquisa real que já publicamos ou que segue um benchmark publicado. Escolha um,
-                  cole um prompt para adaptá-lo e envie. Os modelos estão em inglês.
+                  Escolha um, mude as perguntas e compartilhe. Os modelos estão em inglês.
                 </p>
               </header>
               <div class="fmstr-cmp-templates-grid__grid">
@@ -317,7 +307,7 @@
                 </a>
               </div>
               <div class="fmstr-cmp-templates-grid__footer">
-                <a :href="lp('/templates/categories/survey-forms/')">Ver todos os mais de 100 modelos de pesquisa →</a>
+                <a :href="lp('/templates/categories/survey-forms/')">Ver todos os modelos de pesquisa →</a>
               </div>
             </div>
           </section>
@@ -338,31 +328,27 @@
                   </h2>
                   <div class="fmstr-cmp-privacy-data-trust__body">
                     <p>
-                      Os Dados do Cliente enviados ao Formester não são usados para treinar modelos de IA, veicular
-                      publicidade, fazer análises ou alimentar ações de marketing. Isso está escrito na seção 4.4 do
-                      nosso Data Processing Addendum (DPA), não escondido em um artigo de ajuda. O mecanismo de IA que
-                      escreve suas perguntas é o Google Gemini, listado entre os subprocessadores do nosso DPA para que
-                      você possa verificar em 30 segundos.
+                      Não usamos os dados das suas pesquisas para treinamento, publicidade, análises ou marketing. Isso
+                      está escrito no nosso Data Processing Agreement (DPA). As solicitações de IA passam pelo
+                      OpenRouter, que está na lista de subprocessadores do mesmo acordo.
                     </p>
                     <p>
-                      Sua conta é criptografada em repouso, suas respostas trafegam por TLS e os dados de pagamento têm
-                      uma camada extra de AES-256 por meio do Stripe. Estamos em conformidade com o GDPR, o UK GDPR e a
-                      CCPA. Ainda não temos as certificações SOC 2 e ISO 27001, e dizemos isso na página de segurança em
-                      vez de dar a entender o contrário. Para dados sujeitos à HIPAA, assinamos um BAA no
-                      <a :href="lp('/enterprise/')">plano Enterprise</a>.
+                      Seus dados são criptografados em repouso e trafegam por TLS, e o Stripe cuida dos dados de
+                      pagamento. Estamos em conformidade com o GDPR, o UK GDPR e a CCPA. Ainda não temos as
+                      certificações SOC 2 e ISO 27001, e nossa página de segurança informa isso. Para dados sujeitos à
+                      HIPAA, assinamos um BAA. <a :href="lp('/enterprise/')">Fale com a gente sobre a HIPAA</a>.
                     </p>
                   </div>
                 </div>
                 <aside class="fmstr-cmp-privacy-data-trust__card">
-                  <span class="fmstr-cmp-privacy-data-trust__pill">Seção 4.4 do DPA</span>
+                  <span class="fmstr-cmp-privacy-data-trust__pill">Do nosso DPA</span>
                   <blockquote class="fmstr-cmp-privacy-data-trust__quote">
-                    “Formester não usará os Dados do Cliente para fins de análise, publicidade, marketing ou treinamento
-                    de modelos de inteligência artificial ou aprendizado de máquina, exceto quando estritamente
-                    necessário para prestar os Serviços.”
+                    “Formester não usa os Dados do Cliente para análises, publicidade, marketing ou treinamento de
+                    produtos.”
                   </blockquote>
                   <hr class="fmstr-cmp-privacy-data-trust__divider" />
                   <p class="fmstr-cmp-privacy-data-trust__cite">
-                    Data Processing Addendum (DPA) do Formester. Traduzido do inglês.
+                    Data Processing Agreement (DPA) do Formester. Traduzido do inglês.
                   </p>
                   <div class="fmstr-cmp-privacy-data-trust__links">
                     <a :href="lp('/dpa/')">Ler o DPA →</a>
@@ -387,9 +373,8 @@
                   As respostas da sua pesquisa, prontas para a IA que você já usa.
                 </h2>
                 <p class="fmstr-cmp-api-mcp__intro">
-                  Toda pesquisa do Formester vem com uma API REST e um servidor MCP, então as respostas não param em um
-                  CSV. Leve o NPS para o seu agente de sucesso do cliente. Envie o eNPS para o seu copiloto de RH.
-                  Nenhuma outra ferramenta desta lista oferece MCP.
+                  Conecte suas pesquisas a outras ferramentas de IA pelo nosso servidor MCP, ou aos seus próprios
+                  sistemas pela API REST.
                 </p>
               </header>
               <div class="fmstr-cmp-api-mcp__grid">
@@ -405,9 +390,8 @@
                   </div>
                   <p class="fmstr-cmp-api-mcp__body">
                     Conecte o Formester a qualquer modelo compatível com MCP e deixe que ele leia suas respostas
-                    diretamente. Pergunte ao Claude “o que os detratores disseram no último trimestre?” ou use um agente
-                    personalizado para sinalizar respostas com CSAT baixo para o gerente de contas de plantão. A mesma
-                    integração alimenta copilotos de RH que acompanham o eNPS em tempo real.
+                    diretamente. Pergunte ao Claude “o que os detratores disseram no último trimestre?” ou peça a lista
+                    dos clientes que deram nota baixa.
                   </p>
                   <a class="fmstr-cmp-api-mcp__cta" href="https://docs.formester.com/formester-mcp-server.html"
                     >Ler a documentação do MCP (em inglês) →</a
@@ -419,12 +403,10 @@
                   <div class="fmstr-cmp-api-mcp__chips">
                     <span class="fmstr-cmp-api-mcp__chip">Token self-service</span>
                     <span class="fmstr-cmp-api-mcp__chip">Escopo da organização</span>
-                    <span class="fmstr-cmp-api-mcp__chip">Plano Business ou superior</span>
                   </div>
                   <p class="fmstr-cmp-api-mcp__body">
                     Leve as respostas para o seu data warehouse, envie do seu CRM links de pesquisa pré-preenchidos ou
-                    monte um fluxo de análise sob medida. Gere seu token em app.formester.com/api em dois cliques, sem
-                    abrir chamado e sem esperar.
+                    monte um fluxo de análise sob medida. Você mesmo cria o seu token da API.
                   </p>
                   <a class="fmstr-cmp-api-mcp__cta" href="https://docs.formester.com/formester-api.html"
                     >Ler a documentação da API (em inglês) →</a
@@ -457,8 +439,7 @@
                   Mais ferramentas de IA do Formester
                 </h2>
                 <p class="fmstr-cmp-cross-sell__intro">
-                  O mesmo mecanismo de criação, aplicado a outras quatro coisas que você provavelmente também precisa
-                  criar hoje.
+                  Use a IA também para criar formulários, quizzes, traduções e lógica.
                 </p>
               </header>
               <div class="fmstr-cmp-cross-sell__grid">
@@ -510,7 +491,6 @@ import IconSmile from '@/components/icons/IconSmile.vue'
 import IconStar from '@/components/icons/IconStar.vue'
 import IconUser from '@/components/icons/IconUser.vue'
 import { USER_COUNT } from '@/constants/userCount.pt'
-import { personalMonthly } from '@/constants/plan.pt'
 import * as englishPlans from '@/constants/plan'
 
 const lp = useLocalePath()
@@ -518,7 +498,7 @@ const lp = useLocalePath()
 const PAGE_URL = 'https://formester.com/pt/criar-pesquisa/'
 const TITLE = 'Criar pesquisa online com IA grátis | Formester'
 const DESCRIPTION =
-  'Crie uma pesquisa online grátis com IA: cole um prompt ou envie um PDF e receba as perguntas em segundos. Compartilhe por link, QR code ou no seu site.'
+  'Crie uma pesquisa online grátis com IA: cole um prompt ou envie um PDF e receba as perguntas. Compartilhe por link, QR code ou no seu site.'
 const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
 
 const heroTitle = [
@@ -527,7 +507,7 @@ const heroTitle = [
   { text: 'a partir de um prompt ou PDF', highlight: false, color: '#000000' },
 ]
 const heroDescription =
-  'Cole um prompt, envie um PDF ou escolha um modelo. O gerador de pesquisas com IA do Formester prepara a lógica das perguntas, as escalas de resposta e as ramificações, e entrega uma pesquisa que você pode enviar em dois cliques.'
+  'Para criar uma pesquisa online, descreva o que você quer descobrir ou envie um PDF ou uma imagem. O gerador de pesquisas com IA do Formester escreve as perguntas, as opções de resposta e as escalas de avaliação. Você edita o rascunho e depois compartilha.'
 // The suggestions are prompts the AI receives, so they're written as short briefs.
 const heroSuggestions = [
   {
@@ -549,13 +529,13 @@ const heroFooterItems = [
   { text: `Mais de ${USER_COUNT} usuários confiam no Formester` },
   { text: 'Grátis para sempre' },
   { text: 'Respostas ilimitadas' },
-  { text: 'Mais de 100 modelos de pesquisa' },
+  { text: 'Mais de 650 modelos grátis' },
   { text: 'Mais de 1.000 integrações' },
 ]
 
 const trustbadgesTitle = [
   {
-    text: `Mais de ${USER_COUNT} empresas no mundo todo confiam no Formester`,
+    text: `Mais de ${USER_COUNT} usuários no mundo todo confiam no Formester`,
     highlight: false,
     color: '#475467',
     bold: false,
@@ -566,13 +546,13 @@ const trustbadgesTitle = [
 const previewCards = [
   {
     cat: 'A partir de um prompt',
-    name: 'CSAT trimestral, e-mail pós-compra',
+    name: 'Pesquisa trimestral de satisfação do cliente',
     sourceLabel: 'Prompt',
     source:
       '“Pesquisa trimestral de satisfação do cliente para uma equipe de SaaS. Escala Likert e perguntas abertas. 8 perguntas.”',
-    output: '8 perguntas, pontuação pronta para CSAT, lógica condicional na P6',
+    output: 'descobrir por que um cliente deu uma nota baixa',
     duration: '~3 min',
-    foot: 'As 8 perguntas estão visíveis. Role para ver a lógica.',
+    foot: 'Role para ver as 8 perguntas.',
     questions: [
       {
         type: 'Likert 1 a 5',
@@ -586,8 +566,8 @@ const previewCards = [
         text: 'Qual a probabilidade de você nos recomendar a um colega?',
       },
       {
-        type: 'Condicional',
-        text: 'O que teria feito o dia de hoje valer nota 10/10? (aparece quando a P1 é 3 ou menos)',
+        type: 'Acompanhamento',
+        text: 'O que teria feito o dia de hoje valer nota 10/10? (no editor, peça para a IA mostrar esta pergunta só quando a P1 for 3 ou menos)',
       },
       { type: 'Sim / Não', text: 'Nossa equipe respondeu rápido o bastante?' },
       { type: 'Opcional', text: 'Tem mais alguma coisa que você queira nos contar?' },
@@ -598,9 +578,9 @@ const previewCards = [
     name: 'Pesquisa trimestral de engajamento, área de vendas',
     sourceLabel: 'Fonte',
     source: 'Briefing de OKRs do 2º trimestre (PDF, 4 páginas)',
-    output: '12 perguntas, pontuação eNPS, três grupos de temas',
+    output: 'ver como a equipe se sente a cada trimestre',
     duration: '~5 min',
-    foot: '12 perguntas, com três grupos de temas marcados automaticamente.',
+    foot: 'Role para ver as 12 perguntas.',
     questions: [
       {
         type: 'eNPS 0 a 10',
@@ -620,7 +600,7 @@ const previewCards = [
         type: 'Aberta',
         text: 'Se você pudesse mudar uma coisa na forma como conduzimos as vendas, o que seria?',
       },
-      { type: 'Múltipla escolha', text: 'Com que frequência você colabora com equipes de áreas próximas?' },
+      { type: 'Múltipla escolha', text: 'Com que frequência você trabalha com outras equipes?' },
       {
         type: 'Likert',
         text: 'Entendo como o meu trabalho contribui para as prioridades da empresa.',
@@ -636,9 +616,9 @@ const previewCards = [
     name: 'Validação de novo recurso, grupo beta',
     sourceLabel: 'Modelo',
     source: 'Feedback de clientes (biblioteca do Formester)',
-    output: '10 perguntas, ramificação condicional por frequência de uso',
+    output: 'decidir o que corrigir antes do lançamento completo',
     duration: '~4 min',
-    foot: '10 perguntas, com ramificação por frequência de uso.',
+    foot: 'Role para ver as 10 perguntas.',
     questions: [
       {
         type: 'Múltipla escolha',
@@ -651,8 +631,8 @@ const previewCards = [
       },
       { type: 'Likert 1 a 5', text: 'Hoje, quão satisfeito você está com o recurso?' },
       {
-        type: 'Condicional',
-        text: 'Qual parte pareceu mal resolvida? (aparece quando a P4 é 3 ou menos)',
+        type: 'Acompanhamento',
+        text: 'Qual parte pareceu mal resolvida? (no editor, peça para a IA mostrar esta pergunta só quando a P4 for 3 ou menos)',
       },
       { type: 'Seleção múltipla', text: 'Em quais fluxos de trabalho você usou o recurso?' },
       { type: 'Aberta', text: 'O que faria você usar o recurso todos os dias?' },
@@ -671,27 +651,28 @@ const attributeRows = [
     icon: IconFileFold,
     label: 'Entradas',
     sub: 'O que a IA aceita',
-    text: 'Um prompt em texto, uma lista de perguntas que você já tem ou um briefing em PDF. A IA lê o arquivo e escreve uma pesquisa a partir do conteúdo, em vez de só copiá-lo.',
-    chips: ['Prompt', 'Colar perguntas', 'Upload de PDF'],
+    text: 'Digite um prompt, cole perguntas que você já tem ou envie um PDF ou uma imagem. A IA lê o arquivo e escreve as perguntas da pesquisa a partir dele.',
+    chips: ['Prompt', 'Colar perguntas', 'Upload de PDF', 'Upload de imagem'],
   },
   {
     icon: IconCircleLines,
     label: 'Tipos de pergunta',
     sub: 'O que a IA gera',
-    text: 'Múltipla escolha, escolha única e lista suspensa. Verdadeiro ou falso vem como escolha única, com Verdadeiro e Falso como as duas opções. Perguntas abertas, escalas, avaliações, NPS e campos de data são adicionados no editor com um clique.',
+    text: 'Escolha única, múltipla escolha, lista suspensa, escalas de avaliação, estrelas, classificação, matriz, datas e perguntas abertas. Se quiser um tipo específico, peça no prompt.',
     chips: [
       'Múltipla escolha',
       'Escolha única',
       'Lista suspensa',
-      'Verdadeiro / falso',
-      'Aberta (no editor)',
-      'Escala NPS / CSAT',
+      'Classificação',
+      'Matriz',
+      'Perguntas abertas',
+      'Escala de avaliação',
     ],
   },
   {
     icon: IconShareUp,
     label: 'Compartilhamento',
-    sub: 'Onde a pesquisa é publicada',
+    sub: 'Onde você pode compartilhar',
     text: 'Link público, QR code (PNG, JPEG ou SVG, com cores personalizáveis) ou incorporada no site em seis layouts. A incorporação funciona no Webflow, WordPress, Wix, Shopify, Canva e em qualquer HTML personalizado.',
     chips: ['Link', 'QR code', 'Incorporado padrão', 'Pop-up', 'Barra lateral', 'Aba lateral', 'Popover', 'Tela cheia'],
   },
@@ -699,7 +680,7 @@ const attributeRows = [
     icon: IconChartLine,
     label: 'Integrações',
     sub: 'Para onde vão os dados',
-    text: 'Integrações nativas com HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly e n8n, além de webhooks (envio criado, atualizado ou excluído) e o Zapier para todo o resto. Dispare fluxos de trabalho a cada envio, leve as respostas direto para um CRM ou encaminhe automaticamente de acordo com a resposta.',
+    text: 'Conecte HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly e n8n, além de mais de 1.000 outros apps pelo Zapier. Envie cada resposta para o seu CRM ou use webhooks para repassá-la aos seus próprios sistemas.',
     chips: [
       'HubSpot',
       'Google Sheets',
@@ -721,59 +702,52 @@ const biasPatterns = [
   },
   {
     name: 'Perguntas carregadas',
-    text: ', que partem de suposições que a pessoa não confirmou (“Com que frequência você...”).',
+    text: ', que partem de suposições que a pessoa não confirmou (“O que você mais ama no nosso app?”).',
   },
   { name: 'Perguntas duplas', text: ', que perguntam duas coisas ao mesmo tempo (“Foi rápido e fácil?”).' },
   {
     name: 'Termos absolutos',
-    text: ', com palavras como “sempre”, “nunca” e “todo” que forçam uma leitura de tudo ou nada.',
+    text: ', com palavras como “sempre”, “nunca” e “todo”, com as quais pouca gente concorda totalmente.',
   },
-  {
-    name: 'Escalas prescritivas',
-    text: ', em que os próprios rótulos das opções carregam um julgamento de valor (“excelente / ruim”).',
-  },
+  { name: 'Escalas desequilibradas', text: ', com mais opções boas do que ruins (“bom, ótimo, excelente”).' },
 ]
 
 const comparisonRows = [
   {
+    label: 'Escrever as perguntas',
+    ai: 'A IA escreve a partir do seu prompt, PDF ou imagem',
+    manual: 'Você escreve cada pergunta',
+  },
+  {
     label: 'Tempo até o primeiro rascunho',
-    ai: '~30 segundos a partir de um prompt ou PDF',
-    manual: 'De 60 a 90 minutos escrevendo à mão',
+    ai: 'Em geral, menos de um minuto',
+    manual: 'O tempo que você levar para escrever',
   },
   {
-    label: 'Detecção de armadilhas de viés',
-    ai: 'Sinaliza formulações tendenciosas, duplas, absolutas e prescritivas antes de publicar',
-    manual: 'Nenhuma',
-  },
-  {
-    label: 'Variedade de tipos de pergunta',
-    ai: 'Múltipla escolha, escolha única, lista suspensa, escala, avaliação, NPS, verdadeiro ou falso, aberta',
-    manual: 'Os mesmos tipos, configurados à mão pergunta por pergunta',
+    label: 'Tipos de pergunta',
+    ai: 'Escolhidos de acordo com o seu prompt, e você pode mudar qualquer um',
+    manual: 'Você escolhe e configura cada um',
   },
   {
     label: 'Lógica e ramificação',
-    ai: 'Lógica condicional sugerida e aplicada automaticamente (detratores e promotores seguem caminhos diferentes)',
+    ai: 'Você descreve a regra no editor e a IA configura',
     manual: 'Criada à mão, regra por regra',
   },
   {
-    label: 'Consistência da marca',
-    ai: 'A IA reescreve no tom de voz da sua marca depois que você envia o seu kit de marca',
-    manual: 'Edição manual pergunta por pergunta',
+    label: 'Combinar com a sua marca',
+    ai: 'Adicione o seu site, e o Formester usa seu logo, suas cores e suas fontes',
+    manual: 'Você configura o logo, as cores e as fontes',
+  },
+  { label: 'Tradução', ai: 'Tradução com IA para mais de 80 idiomas', manual: 'Você traduz cada pergunta' },
+  {
+    label: 'Usar seu próprio documento',
+    ai: 'Lê o seu PDF e escreve perguntas a partir dele',
+    manual: 'Você copia as informações',
   },
   {
-    label: 'Vários idiomas',
-    ai: 'Mais de 180 idiomas com tradução por IA, sincronizados enquanto você edita',
-    manual: 'Tradução manual ou pagamento por idioma',
-  },
-  {
-    label: 'Rascunho baseado na fonte',
-    ai: 'Lê um briefing em PDF e escreve as perguntas a partir do seu próprio material',
-    manual: 'Não cria rascunhos a partir de um briefing',
-  },
-  {
-    label: 'Quando o tradicional é melhor',
-    ai: 'Em nenhum caso no dia a dia das pesquisas',
-    manual: 'Questionários altamente regulados (clínicos, avisos legais) em que a redação literal é obrigatória',
+    label: 'Ideal para',
+    ai: 'Pesquisas do dia a dia em que você quer começar rápido',
+    manual: 'Questionários clínicos ou jurídicos em que o texto exato é fixo',
   },
 ]
 
@@ -789,9 +763,9 @@ const stepsTitle = [{ text: 'Como o gerador de pesquisas com IA funciona em quat
 const steps = [
   {
     id: 1,
-    title: 'Digite seu prompt',
+    title: 'Descreva sua pesquisa',
     description_markdown:
-      'Digite um prompt, envie um briefing em PDF ou escolha um modelo. Seja tão específico quanto quiser. “Pesquisa trimestral de engajamento para uma equipe de vendas de 40 pessoas, 8 perguntas, Likert e duas abertas” gera um rascunho melhor que “faça uma pesquisa com funcionários”.',
+      'Digite um prompt, envie um PDF ou uma imagem, ou escolha um modelo. Diga para quem é a pesquisa, o que você quer descobrir e quantas perguntas quer. Quanto mais você contar, menos vai precisar editar.',
     cardImage: strapiImage(
       'ai_survey1_d2f9d4b592.svg',
       'Captura de tela do gerador de pesquisas com IA do Formester',
@@ -815,7 +789,7 @@ const steps = [
     id: 3,
     title: 'Envie por link, QR code ou no seu site',
     description_markdown:
-      'Compartilhe um link público, um QR code ou incorpore a pesquisa em qualquer site em seis layouts (padrão, pop-up, barra lateral, aba lateral, popover, tela cheia). As integrações nativas com HubSpot, Google Sheets, Slack, Stripe e Calendly são acionadas a cada envio',
+      'Compartilhe um link público, imprima um QR code ou incorpore a pesquisa no seu site. Você também pode enviar cada resposta para ferramentas como HubSpot, Google Sheets e Slack.',
     cardImage: strapiImage(
       'Component_926_734dda95ed.svg',
       'Captura de tela dos envios parciais no Formester',
@@ -826,7 +800,7 @@ const steps = [
   {
     id: 4,
     title: 'Analise os resultados',
-    description_markdown: `Acompanhe as respostas em tempo real no painel de **[análise de formulários](${lp('/features/form-analytics/')})**. Exporte os resultados em CSV ou para o Google Sheets para uma análise mais profunda. Use os envios parciais para ver respostas incompletas ou abandonadas.`,
+    description_markdown: `Veja na **[análise de formulários](${lp('/features/form-analytics/')})** quantas pessoas terminaram a sua pesquisa e onde as outras pararam. Exporte as respostas em CSV quando quiser analisar com mais calma.`,
     cardImage: strapiImage(
       'Component_925_1_ee09d93084.svg',
       'Captura de tela dos envios parciais no Formester',
@@ -836,12 +810,12 @@ const steps = [
   },
 ]
 
-const extrasTitle = [{ text: 'Recursos avançados de pesquisa com IA', highlight: false }]
+const extrasTitle = [{ text: 'Mais recursos para suas pesquisas', highlight: false }]
 const extras = [
   {
     id: 1,
     title: 'Coleta de pesquisas offline',
-    description_markdown: `Sem internet? Sem problema! Permita que as pessoas **[respondam pesquisas offline](${lp('/features/offline-forms/')})**. Quando a conexão voltar, as respostas são sincronizadas automaticamente.`,
+    description_markdown: `As pessoas podem **[responder à sua pesquisa offline](${lp('/features/offline-forms/')})**. As respostas são sincronizadas quando elas se reconectam.`,
     cardImage: strapiImage(
       'offiline_forms_hero_illustration_d85eb96a5d.svg',
       'Captura de tela do recurso de formulários offline do Formester',
@@ -852,7 +826,7 @@ const extras = [
   {
     id: 2,
     title: 'Gerador de QR code',
-    description_markdown: `Cada pesquisa ganha um **[QR code exclusivo](${lp('/features/qr-code-generator/')})**, para que os participantes acessem e respondam a pesquisa com uma simples leitura.`,
+    description_markdown: `Cada pesquisa ganha o seu próprio **[QR code](${lp('/features/qr-code-generator/')})**. Imprima em um cartaz, recibo ou folheto, e as pessoas escaneiam para abrir a pesquisa.`,
     cardImage: strapiImage(
       'Component_925_3_35ae251d81.svg',
       'Captura de tela do compartilhamento de um QR code personalizado no Formester',
@@ -863,7 +837,7 @@ const extras = [
   {
     id: 3,
     title: 'Resposta automática por e-mail',
-    description_markdown: `Envie automaticamente e-mails de confirmação, agradecimento ou acompanhamento para quem respondeu com a **[resposta automática por e-mail](${lp('/features/autoresponder-email/')})**. Você também pode receber notificações na hora quando chegam novas respostas.`,
+    description_markdown: `Envie um e-mail de agradecimento ou confirmação depois de cada resposta com a **[resposta automática por e-mail](${lp('/features/autoresponder-email/')})**. Você também pode receber um e-mail a cada nova resposta.`,
     cardImage: strapiImage(
       'easy_email_builder_illus_f925072ee7.svg',
       'Captura de tela da resposta automática por e-mail do Formester',
@@ -874,7 +848,7 @@ const extras = [
   {
     id: 4,
     title: 'Integração com mais de 1.000 apps',
-    description_markdown: `Integre com Google Sheets, Slack, HubSpot, Zapier e outros para **[automatizar fluxos de trabalho](${lp('/integrations/')})** e obter insights sem esforço.`,
+    description_markdown: `Adicione cada resposta a uma planilha do Google Sheets, publique no Slack ou crie um contato no HubSpot. **[Ver todas as integrações](${lp('/integrations/')})**.`,
     cardImage: strapiImage('Component_925_14616b0736.svg', 'Tela de publicação de formulários do Formester', 682, 521),
   },
 ]
@@ -883,42 +857,42 @@ const personas = [
   {
     icon: IconLock,
     title: 'Equipes de RH',
-    body: 'Faça pesquisas trimestrais de engajamento, eNPS, entrevistas de desligamento e acompanhamento de onboarding. Envie uma descrição de vaga ou um documento de valores em PDF, e a IA mantém a linguagem consistente em todo o ciclo.',
+    body: 'Faça pesquisas trimestrais de engajamento, eNPS, entrevistas de desligamento e acompanhamento de onboarding. Envie os valores da empresa em PDF e peça perguntas baseadas neles.',
     link: 'Modelo de engajamento de funcionários',
     path: '/templates/employee-engagement-survey-template-17645/',
   },
   {
     icon: IconCardSplit,
     title: 'Marketing',
-    body: 'Valide posicionamento e mensagens, faça pesquisas de reconhecimento de marca e colete feedback pós-campanha. A IA reescreve as perguntas no tom da sua marca, em vez de soar como um instituto de pesquisa de mercado.',
+    body: 'Valide posicionamento e mensagens, faça pesquisas de reconhecimento de marca e colete feedback pós-campanha. Adicione seu logo e suas cores para a pesquisa ficar com a cara da sua marca.',
     link: 'Modelo de reconhecimento de marca',
     path: '/templates/brand-awareness-survey-template-1659/',
   },
   {
     icon: IconGridFour,
     title: 'Gerentes de produto',
-    body: 'Teste a utilidade de um recurso antes de construí-lo, valide nomes e encontre a pergunta de que o seu roadmap já precisa. Cole um PRD e a pesquisa chega às pessoas certas em menos de uma hora.',
+    body: 'Teste a utilidade de um recurso antes de construí-lo, valide nomes e descubra o que construir em seguida. Envie seu plano de produto em PDF para receber perguntas sobre ele.',
     link: 'Modelo de feedback de clientes',
     path: '/templates/customer-feedback-survey-17647/',
   },
   {
     icon: IconUser,
     title: 'Sucesso do cliente',
-    body: 'NPS, CSAT, pontuação de risco de cancelamento e pesquisas pós-atendimento. A lógica condicional encaminha detratores e promotores para o acompanhamento certo automaticamente.',
+    body: 'Envie pesquisas NPS, CSAT e de acompanhamento do suporte. Use a lógica condicional para perguntar aos clientes insatisfeitos o que deu errado.',
     link: 'Modelo de satisfação do cliente',
     path: '/templates/customer-satisfaction-survey-696/',
   },
   {
     icon: IconSearch,
     title: 'Pesquisadores',
-    body: 'Conduza estudos de pesquisa de mercado, pesquisas de triagem e acompanhamento longitudinal de grupos. A IA ajuda você a evitar as quatro armadilhas de viés mais comuns (perguntas tendenciosas, duplas, absolutas e prescritivas) antes de publicar.',
+    body: 'Conduza estudos de pesquisa de mercado, pesquisas de triagem e acompanhamento longitudinal de grupos. Comece com um rascunho e ajuste o texto ao seu método.',
     link: 'Modelo de comportamento do consumidor',
     path: '/templates/consumer-behavior-survey-20056/',
   },
   {
     icon: IconGradCap,
     title: 'Professores e instrutores',
-    body: 'Feedback de cursos, avaliação de professores, avaliação pós-treinamento e reflexão de fim de semestre. Transforme a mesma pesquisa em um quiz com um clique quando precisar dar nota às respostas.',
+    body: 'Feedback de cursos, avaliação de professores, avaliação pós-treinamento e reflexão de fim de semestre. Adicione pontos às perguntas quando precisar de um quiz.',
     link: 'Modelo de avaliação de curso',
     path: '/templates/detailed-course-evaluation-survey-69254/',
   },
@@ -1014,7 +988,7 @@ const moreTools = [
   {
     icon: IconGlobeLines,
     name: 'Formulários multilíngues com IA',
-    desc: 'Um formulário de origem, mais de 180 idiomas, sempre sincronizados.',
+    desc: 'Traduza um formulário para mais de 80 idiomas.',
     path: '/ai-powered-multilingual-forms/',
   },
   {
@@ -1030,63 +1004,67 @@ const faqTitle = [{ text: 'Perguntas frequentes', highlight: false }]
 const faqList = [
   {
     header: 'Como a IA ajuda a criar uma pesquisa?',
-    body: 'A IA do Formester gera perguntas inteligentes, melhora a estrutura e cria pesquisas prontas para uso com base no que você informar.',
+    body: 'Você descreve o que quer descobrir, e a IA escreve as perguntas, as opções de resposta e as escalas de avaliação. Depois você edita o rascunho em vez de escrever cada pergunta.',
   },
   {
     header: 'Posso editar as perguntas da pesquisa geradas pela IA?',
     body: 'Sim. Você pode personalizar as perguntas por completo, adicionar novas e ajustar o layout quando quiser.',
   },
   {
+    header: 'Posso usar para criar um questionário com IA?',
+    body: 'Sim. Peça um questionário no prompt e a IA escreve do mesmo jeito. Você pode compartilhar por link ou QR code, e as respostas ficam reunidas no seu painel.',
+  },
+  {
     header: 'Criar pesquisa com a IA do Formester é grátis?',
-    body: 'Sim. Você pode usar os recursos básicos de pesquisa com IA de graça. As ferramentas avançadas estão nos planos pagos.',
+    body: 'Sim. Você pode criar, compartilhar e receber respostas de graça, sem cartão de crédito. Alguns recursos exigem um plano pago, e a página de preços mostra quais.',
   },
   {
     header: 'Posso transformar minha pesquisa em um quiz ou uma enquete?',
-    body: 'Sim, nos dois casos. No mesmo editor, uma pesquisa vira um quiz com pontuação, com pesos por pergunta, nota mínima para aprovação e limite de tempo. Com um clique, uma pesquisa vira uma enquete de uma pergunta só, para incorporar em redes sociais ou em um popover de aba lateral.',
+    body: 'Sim. Adicione pontos às perguntas para transformar a pesquisa em um quiz, com limite de tempo se precisar. Para uma enquete, deixe só uma pergunta e compartilhe.',
   },
   {
     header: 'O que o gerador de pesquisas com IA aceita?',
-    body: 'Três coisas. Um prompt em texto (escreva o que você precisa com as suas palavras), uma lista de perguntas (o Formester reordena, edita e estrutura as perguntas) ou um briefing em PDF (a IA lê o arquivo e escreve as perguntas a partir do seu próprio material). Arquivos DOCX, PowerPoint, imagens e URLs públicas não são aceitos hoje.',
+    body: 'Você pode digitar um prompt, colar perguntas que já tem ou enviar um PDF ou uma imagem. Arquivos do Word e do PowerPoint precisam ser salvos em PDF antes.',
   },
   {
     header: 'Quais tipos de pergunta a IA gera?',
-    body: 'Múltipla escolha, escolha única e lista suspensa. Verdadeiro ou falso vem como escolha única, com Verdadeiro e Falso como as duas opções. Perguntas abertas, escalas, avaliações, NPS e campos de data são adicionados no editor com um clique.',
+    body: 'Escolha única, múltipla escolha, lista suspensa, escalas de avaliação, estrelas, classificação, matriz, datas e perguntas abertas curtas ou longas. No editor, você pode mudar qualquer pergunta para outro tipo.',
   },
   {
-    header: 'O que o plano gratuito inclui de verdade?',
-    body: 'Formulários ilimitados, respostas ilimitadas, o gerador de pesquisas com IA, todos os tipos de campo, análise de abandono e cobrança de pagamentos. A marca do Formester aparece nas pesquisas do plano gratuito. A remoção da marca começa no plano Personal, por US$ 13/mês.',
+    header: 'O que o plano gratuito inclui?',
+    body: 'Formulários e respostas ilimitados, o gerador de pesquisas com IA, todos os tipos de pergunta e a análise de abandono. As pesquisas gratuitas mostram a marca do Formester.',
   },
   {
     header: 'O que o Formester faz com os dados que eu envio para a IA?',
-    body: 'Os Dados do Cliente não são usados para treinar modelos de IA, veicular publicidade, fazer marketing ou alimentar análises, conforme a seção 4.4 do nosso DPA. O mecanismo de IA é o Google Gemini, listado entre os subprocessadores do mesmo DPA. Estamos em conformidade com o GDPR, o UK GDPR e a CCPA. Os dados trafegam por TLS, ficam criptografados em repouso e os dados de pagamento têm uma camada extra de AES-256 por meio do Stripe.',
+    body: 'Não usamos seus dados para treinamento, publicidade, análises ou marketing, e o nosso Data Processing Agreement (DPA) diz isso. As solicitações de IA passam pelo OpenRouter, que está na lista de subprocessadores desse acordo. Os dados trafegam por TLS e são criptografados em repouso.',
   },
   {
     header: 'Como compartilho uma pesquisa criada com IA?',
-    body: 'Há três opções. Um link público (com proteção por senha opcional), um QR code (que pode ser baixado em PNG, JPEG ou SVG, com cores personalizáveis) ou um código de incorporação em seis layouts: padrão, pop-up, barra lateral, aba lateral, popover e tela cheia. A incorporação funciona no Webflow, WordPress, Wix, Shopify, Canva ou em qualquer HTML personalizado.',
+    body: 'Compartilhe um link público, baixe um QR code em PNG, JPEG ou SVG, ou incorpore a pesquisa no seu site. A incorporação funciona no Webflow, WordPress, Wix, Shopify, Canva e em qualquer site que aceite HTML personalizado.',
   },
   {
     header: 'Posso fazer uma pesquisa em outro idioma?',
-    body: 'Sim. A tradução com IA oferece mais de 180 idiomas a partir de uma única pesquisa de origem, e as traduções continuam sincronizadas se você editar o original. Também é possível traduzir manualmente, campo por campo, se você quiser controle total sobre a redação.',
+    body: 'Sim. Escreva o prompt no seu idioma, e a IA escreve as perguntas nesse idioma. A tradução com IA também cobre mais de 80 idiomas, e você pode editar qualquer pergunta traduzida.',
   },
   {
     header: 'Quais integrações são acionadas automaticamente a cada nova resposta?',
-    body: 'Nativas: HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4 e GTM. Os webhooks são acionados quando um envio é criado, atualizado ou excluído. O Zapier cobre o resto, com mais de 1.000 apps. O preenchimento automático a partir do Google Sheets, Airtable, Notion, Excel e da maioria dos CRMs também é suportado.',
+    body: 'O Formester se conecta a HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit, GA4 e GTM. Os webhooks podem enviar respostas novas, atualizadas e excluídas para os seus próprios sistemas. O Zapier conecta mais de 1.000 outros apps.',
   },
   {
     header: 'As perguntas de pesquisa geradas por IA são precisas?',
-    body: 'Um estudo de 2025 da BMC Medical Education concluiu que 22% das questões geradas por IA em que se escolhe a melhor resposta podiam ser usadas sem alterações, 47% precisavam de pequenas revisões e 31% tiveram de ser refeitas. Outro estudo de 2025, da Current Psychology, concluiu que cerca de dois terços dos itens de pesquisa gerados por IA tinham boas propriedades psicométricas (cargas fatoriais acima de 0,40), e um terço equivalia a medidas consagradas escritas por pessoas. Resumindo: a IA entrega um bom rascunho rápido. O editor transforma esse rascunho em uma pesquisa que vale a pena aplicar.',
+    body: 'Trate-as como um primeiro rascunho. A IA pode não entender o contexto ou escrever uma pergunta que empurra a pessoa para uma resposta, então leia cada pergunta antes de compartilhar a pesquisa.',
   },
   {
     header: 'É possível responder uma pesquisa offline?',
-    body: 'Sim. Com o modo de formulário offline do Formester, as pessoas podem responder uma pesquisa sem conexão com a internet. As respostas são sincronizadas automaticamente quando o aparelho volta a se conectar. É útil para pesquisa de campo, pesquisas em lojas, eventos e coleta de dados em áreas rurais.',
+    body: 'Sim. As pessoas podem responder à sua pesquisa sem conexão com a internet, e as respostas são sincronizadas quando o aparelho volta a se conectar. Isso ajuda em pesquisas de campo, pesquisas em lojas e eventos com Wi-Fi ruim.',
   },
 ]
 
 const cta = {
-  title: [{ text: 'Pronto para criar o formulário perfeito?' }],
-  description: 'Tenha acesso à IA avançada, formulários ilimitados e muito mais. Veja os preços para mais detalhes.',
+  title: [{ text: 'Pronto para criar sua pesquisa?' }],
+  description: 'Descreva o que você quer descobrir, edite o rascunho e compartilhe. É grátis e sem cartão de crédito.',
   // Without a link the button opens the Portuguese sign-up.
-  buttons: [{ text: 'Comece grátis' }],
+  buttons: [{ text: 'Criar uma pesquisa grátis' }],
 }
 
 // "$13" -> "13", for the structured data.
@@ -1185,7 +1163,7 @@ useJsonld({
       name: 'Gerador de pesquisas com IA do Formester',
       inLanguage: 'pt',
       description:
-        'Gerador de pesquisas com IA gratuito que transforma um prompt, um PDF ou uma lista de perguntas em uma pesquisa pronta para uso. Edite antes de publicar, envie em mais de 180 idiomas e receba respostas online ou offline.',
+        'Gerador de pesquisas com IA gratuito que transforma um prompt, um PDF, uma imagem ou sua própria lista de perguntas em uma pesquisa. Edite as perguntas e compartilhe a pesquisa por link, QR code ou no seu site.',
       publisher: { '@id': 'https://formester.com/#organization' },
       offers: [englishPlans.free, englishPlans.personalMonthly, englishPlans.businessMonthly].map((plan, i) => ({
         '@type': 'Offer',
