@@ -267,7 +267,7 @@ const freeItems = [
     title: 'Integrações',
     icon: 'blocks',
     title_url: lp('/integrations/'),
-    description_markdown: `Conecte Google Sheets, [Slack](${lp('/integrations/slack/')}), [Notion](${lp('/integrations/notion/')}), Mailchimp, Zapier e webhooks. O HubSpot está disponível a partir do plano Personal; o Salesforce e a API REST v2, a partir do plano Business.`,
+    description_markdown: `Conecte Google Sheets, [Slack](${lp('/integrations/slack/')}), [Notion](${lp('/integrations/notion/')}), Mailchimp, Zapier e webhooks. O HubSpot, o Salesforce e a API REST v2 estão disponíveis a partir do plano Business.`,
   },
   {
     id: 9106,
@@ -334,7 +334,7 @@ const inputRows = [
     desc: [
       'Acompanhe as pontuações dos quizzes, o tempo gasto por campo, a taxa de conclusão e o abandono por página em um só painel. Conecte Google Sheets, Slack, Mailchimp, Notion, Zapier e webhooks pelas ',
       { text: 'integrações do Formester', path: '/integrations/' },
-      ', além do HubSpot no plano Personal e do Salesforce, dos ',
+      ', além do HubSpot, do Salesforce, dos ',
       { text: 'envios parciais', path: '/features/partial-submissions/' },
       ', dos certificados em PDF personalizados e da API REST v2 no plano Business. O conteúdo dos seus quizzes não é usado para treinar modelos de IA. Veja todos os detalhes na nossa ',
       { text: 'visão geral de segurança (em inglês)', path: '/security/' },
@@ -411,7 +411,7 @@ const personas = [
     tag: 'Marketing',
     tagColor: 'blue',
     title: 'Quizzes para captar leads e recomendar produtos',
-    body: 'Crie quizzes de resultados que levam os visitantes a recomendações personalizadas e captam leads, com respostas ilimitadas grátis. Aplique o seu kit de marca, sincronize os leads com o HubSpot a partir do plano Personal ou conecte o Salesforce no plano Business, e veja o abandono por página nas análises.',
+    body: 'Crie quizzes de resultados que levam os visitantes a recomendações personalizadas e captam leads, com respostas ilimitadas grátis. Aplique o seu kit de marca, sincronize os leads com o HubSpot ou o Salesforce no plano Business, e veja o abandono por página nas análises.',
   },
   {
     id: 728,
@@ -531,7 +531,7 @@ const faqList = [
   },
   {
     header: 'O criador de quiz com IA do Formester é grátis? Quais são os limites do plano Free?',
-    body: `Sim. O plano Free (${free.price} por mês) inclui quizzes ilimitados, respostas ilimitadas, 2 gerações de quiz com IA por dia, envios de PDF ou imagem para a IA de até 10 MB, pontuação automática, quizzes de resultados, links públicos, QR codes, incorporação e exportação em CSV. O Personal (${personalMonthly.price} por mês, ou ${personalYearly.price} por mês no plano anual) remove a marca do Formester e adiciona cronômetros de contagem regressiva, lógica condicional, kit de marca e HubSpot. O Business (${businessMonthly.price} por mês) adiciona envios parciais, tradução para 109 idiomas, Salesforce, certificados em PDF personalizados e a API REST v2.`,
+    body: `Sim. O plano Free (${free.price} por mês) inclui quizzes ilimitados, respostas ilimitadas, 2 gerações de quiz com IA por dia, envios de PDF ou imagem para a IA de até 10 MB, pontuação automática, quizzes de resultados, links públicos, QR codes, incorporação e exportação em CSV. O Personal (${personalMonthly.price} por mês, ou ${personalYearly.price} por mês no plano anual) remove a marca do Formester e adiciona cronômetros de contagem regressiva, lógica condicional e kit de marca. O Business (${businessMonthly.price} por mês) adiciona envios parciais, tradução para 109 idiomas, HubSpot, Salesforce, certificados em PDF personalizados e a API REST v2.`,
   },
   {
     header: 'Quais arquivos e tipos de pergunta o gerador de perguntas com IA aceita?',
@@ -674,7 +674,7 @@ useJsonld({
       headline: heroTitle.map((segment) => segment.text).join(' '),
       description: DESCRIPTION,
       inLanguage: 'pt',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-22',
       isPartOf: { '@id': 'https://formester.com/#website' },
       breadcrumb: { '@id': `${PAGE_URL}#breadcrumb` },
     },

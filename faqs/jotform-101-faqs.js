@@ -121,7 +121,7 @@ const jotformFaqs = [
       },
       {
         question:
-          'Does Jotform comply with data protection regulations like GDPR?Can I collect payments through Jotform forms?',
+          'Does Jotform comply with data protection regulations like GDPR?',
         answer:
           'Yes, Jotform is GDPR compliant. It provides features and tools to help you comply with data protection regulations, such as obtaining consent, managing data access and retention, and enabling data subject rights.',
       },

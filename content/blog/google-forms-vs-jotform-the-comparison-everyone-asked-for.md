@@ -15,7 +15,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/google_fo
 metaImage: []
 jsonld: []
 createdAt: "2024-04-07T10:04:37.827Z"
-updatedAt: "2026-01-28T11:39:47.560Z"
+updatedAt: "2026-12-22T00:00:00.000Z"
 publishedAt: "2023-07-05T19:07:52.420Z"
 ---
 
@@ -516,5 +516,7 @@ Arrives Formester! A [no-code, intuitive and user-friendly form-builder, with a 
 It empowers you to create forms that not only look professional but also function flawlessly, catering to even the most [complex requirements](/features/). 
 
 Whether you need [conditional logic](/features/conditional-logic/), [advanced reporting](/features/form-analytics/), [payment integration](/features/online-payments/), or [custom branding](/features/branding-kit/), Formester delivers it all while ensuring it fits within your [economic budget](/pricing/).
+
+If you already use Jotform and want to move, see how Formester works as [a free Jotform alternative](/jotform-alternative/).
 
 [Sign-up on Formester for free](https://app.formester.com/users/sign_up) and strike the balance today!

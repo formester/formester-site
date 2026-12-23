@@ -231,7 +231,7 @@
                     <p class="fmstr-cmp-inputs-question-types__desc">
                       Track quiz scores, field time spent, completion rate, and page drop-off in one dashboard. Connect
                       with Google Sheets, Slack, Mailchimp, Notion, Zapier, and webhooks via
-                      <a href="/integrations/">Formester integrations</a>, plus HubSpot on Personal and Salesforce,
+                      <a href="/integrations/">Formester integrations</a>, plus HubSpot, Salesforce,
                       <a href="/features/partial-submissions/">partial submissions</a>, custom PDF certificates, and
                       REST API v2 on Business. Your quiz content is not used to train AI models; review our
                       <a href="/security/">security overview</a> and <a href="/dpa/">data processing agreement</a> for
@@ -683,9 +683,9 @@ const c3_itemList = [
     icon: 'blocks',
     title_url: '/integrations/',
     description:
-      'Connect Google Sheets, Slack, Notion, Mailchimp, Zapier, and webhooks. HubSpot starts on Personal; Salesforce and REST API v2 start on Business.',
+      'Connect Google Sheets, Slack, Notion, Mailchimp, Zapier, and webhooks. HubSpot, Salesforce, and REST API v2 start on Business.',
     description_markdown:
-      'Connect Google Sheets, [Slack](/integrations/slack/), [Notion](/integrations/notion/), Mailchimp, Zapier, and webhooks. HubSpot starts on Personal; Salesforce and REST API v2 start on Business.',
+      'Connect Google Sheets, [Slack](/integrations/slack/), [Notion](/integrations/notion/), Mailchimp, Zapier, and webhooks. HubSpot, Salesforce, and REST API v2 start on Business.',
   },
   {
     id: 9106,
@@ -728,7 +728,7 @@ const c7_cards = [
     tag: 'Marketers',
     tagColor: 'blue',
     title: 'Lead-capture and product-match quizzes',
-    body: 'Build outcome quizzes that route visitors to tailored recommendations and capture leads with unlimited free responses. Apply your branding kit and sync leads to HubSpot on Personal, or connect Salesforce on Business, and review page drop-off in analytics.',
+    body: 'Build outcome quizzes that route visitors to tailored recommendations and capture leads with unlimited free responses. Apply your branding kit and sync leads to HubSpot or Salesforce on Business, and review page drop-off in analytics.',
     mockHtml: null,
     icon: null,
   },
@@ -1315,7 +1315,7 @@ const c16_faqList = [
   {
     id: 2487,
     header: 'Is Formester AI quiz maker free, and what are the free limits?',
-    body: 'Yes. The Free plan ($0/month) includes unlimited quizzes, unlimited responses, 2 AI quiz generations per day, up to 10 MB AI PDF or image uploads, auto-scoring, outcome quizzes, public links, QR codes, embeds, and CSV exports. Personal ($13/month, or $12/month yearly) removes Formester branding and adds countdown timers, conditional logic, branding kit, and HubSpot. Business ($49/month) adds partial submissions, 109-language translation, Salesforce, custom PDF certificates, and REST API v2.',
+    body: 'Yes. The Free plan ($0/month) includes unlimited quizzes, unlimited responses, 2 AI quiz generations per day, up to 10 MB AI PDF or image uploads, auto-scoring, outcome quizzes, public links, QR codes, embeds, and CSV exports. Personal ($13/month, or $12/month yearly) removes Formester branding and adds countdown timers, conditional logic, and branding kit. Business ($49/month) adds partial submissions, 109-language translation, HubSpot, Salesforce, custom PDF certificates, and REST API v2.',
     body_markdown: null,
     list: [],
   },
@@ -1374,7 +1374,7 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-12-18T03:00:00.000Z',
+      content: '2026-12-22T00:00:00.000Z',
     },
     {
       hid: 'description',
@@ -1518,7 +1518,7 @@ useJsonld([
         breadcrumb: {
           '@id': 'https://formester.com/ai-quiz-maker/#breadcrumb',
         },
-        dateModified: '2026-12-18',
+        dateModified: '2026-12-22',
         datePublished: '2024-06-07',
         primaryImageOfPage: {
           '@id': 'https://formester.com/#organization',

@@ -87,9 +87,35 @@
             </a>
 
             <a
-              href="https://www.capterra.com/p/formester/reviews/"
+              href="https://www.capterra.com/p/166904/Formester/"
               class="fmstr-cmp-tvg-trust__seal"
-              aria-label="Formester on Capterra: 4.7 stars"
+              aria-label="Formester on Capterra: 5.0 stars"
+            >
+              <span class="fmstr-cmp-tvg-trust__stars" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                </svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                </svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                </svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                </svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                </svg>
+              </span>
+              <span class="fmstr-cmp-tvg-trust__rating">5.0</span>
+              <span class="fmstr-cmp-tvg-trust__platform">Capterra</span>
+            </a>
+
+            <a
+              href="https://www.trustpilot.com/review/formester.com"
+              class="fmstr-cmp-tvg-trust__seal"
+              aria-label="Formester on Trustpilot: 4.7 stars"
             >
               <span class="fmstr-cmp-tvg-trust__stars" aria-hidden="true">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -109,32 +135,6 @@
                 </svg>
               </span>
               <span class="fmstr-cmp-tvg-trust__rating">4.7</span>
-              <span class="fmstr-cmp-tvg-trust__platform">Capterra</span>
-            </a>
-
-            <a
-              href="https://www.trustpilot.com/review/formester.com"
-              class="fmstr-cmp-tvg-trust__seal"
-              aria-label="Formester on Trustpilot: 4.8 stars"
-            >
-              <span class="fmstr-cmp-tvg-trust__stars" aria-hidden="true">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-              </span>
-              <span class="fmstr-cmp-tvg-trust__rating">4.8</span>
               <span class="fmstr-cmp-tvg-trust__platform">Trustpilot</span>
             </a>
 
@@ -3417,7 +3417,7 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-07-17T02:41:56.875Z',
+      content: '2026-12-22T00:00:00.000Z',
     },
     {
       hid: 'description',
@@ -3547,7 +3547,7 @@ useJsonld([
         inLanguage: 'en-US',
         description:
           'Honest 2026 comparison of Typeform vs Google Forms by pricing, features, completion rate, and when each wins. Plus a third option worth knowing about.',
-        dateModified: '2026-07-15',
+        dateModified: '2026-12-22',
         datePublished: '2026-07-15',
       },
       {

@@ -15,7 +15,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/jotform_v
 metaImage: []
 jsonld: []
 createdAt: "2024-04-07T10:04:46.139Z"
-updatedAt: "2025-10-29T01:59:21.509Z"
+updatedAt: "2026-12-22T00:00:00.000Z"
 publishedAt: "2023-08-17T17:40:52.317Z"
 ---
 
@@ -472,6 +472,8 @@ Formester is a newer form builder that addresses some of the limitations of Jotf
 [Formester is easy to use, even for beginners](/), and it offers a [wide range of features](/features/) and [integrations](/integrations/). 
 
 If you are looking for a powerful, versatile, and easy-to-use form builder, Formester is a good option to consider.
+
+If Jotform is the one you want to replace, and Forms.app does not cover what you need, see how Formester compares as [another Jotform alternative](/jotform-alternative/).
 
 Here are some of the benefits of using Formester:
 

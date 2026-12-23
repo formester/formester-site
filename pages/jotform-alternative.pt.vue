@@ -1,1808 +1,499 @@
 <template>
   <div>
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-hero" aria-labelledby="fmstr-cmp-jot-hero-heading">
-            <div class="fmstr-cmp-jot-hero__inner">
-              <span class="fmstr-cmp-jot-hero__eyebrow">Alternativa ao Jotform grátis</span>
-
-              <h1 id="fmstr-cmp-jot-hero-heading" class="fmstr-cmp-jot-hero__heading">
-                A alternativa ao Jotform com um
-                <span class="fmstr-cmp-jot-hero__heading-accent">gerador de formulários com IA</span> no plano grátis
-              </h1>
-
-              <p class="fmstr-cmp-jot-hero__sub">
-                O Formester é a alternativa ao Jotform que oferece geração de formulários com IA, PWAs offline e
-                pagamentos no plano grátis, com formulários e respostas ilimitados. O plano grátis do Jotform termina em
-                5 formulários e 100 respostas por mês, e o plano Gold custa US$ 99 por mês no plano anual.
-              </p>
-
-              <div class="fmstr-cmp-jot-hero__cta-row">
-                <a
-                  href="https://app.formester.com/users/sign_up?locale=pt"
-                  class="fmstr-cmp-jot-hero__btn fmstr-cmp-jot-hero__btn--primary"
-                  >Experimente o Formester grátis</a
-                >
-                <a :href="lp('/pricing/')" class="fmstr-cmp-jot-hero__btn fmstr-cmp-jot-hero__btn--ghost">Ver preços</a>
-              </div>
-
-              <div class="fmstr-cmp-jot-hero__meta">
-                <svg
-                  class="fmstr-cmp-jot-hero__meta-check"
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <polyline points="20 6 9 17 4 12"></polyline>
-                </svg>
-                <span>Grátis para sempre</span>
-                <span class="fmstr-cmp-jot-hero__meta-dot" aria-hidden="true"></span>
-                <span>Sem cartão de crédito</span>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section
-          class="fmstr-cmp-jot-trust"
-          :aria-label="`Mais de ${TEAM_COUNT} equipes escolheram a alternativa ao Jotform`"
-        >
-          <div class="fmstr-cmp-jot-trust__inner">
-            <span class="fmstr-cmp-jot-trust__line">Mais de {{ TEAM_COUNT }} equipes confiam no Formester</span>
-
-            <a
-              href="https://www.g2.com/products/formester/reviews"
-              class="fmstr-cmp-jot-trust__seal"
-              aria-label="Formester no G2: 4,8 estrelas"
-            >
-              <span class="fmstr-cmp-jot-trust__stars" aria-hidden="true">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-              </span>
-              <span class="fmstr-cmp-jot-trust__rating">4,8</span>
-              <span class="fmstr-cmp-jot-trust__platform">G2</span>
-            </a>
-
-            <a
-              href="https://www.capterra.com/p/formester/reviews/"
-              class="fmstr-cmp-jot-trust__seal"
-              aria-label="Formester no Capterra: 4,7 estrelas"
-            >
-              <span class="fmstr-cmp-jot-trust__stars" aria-hidden="true">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-              </span>
-              <span class="fmstr-cmp-jot-trust__rating">4,7</span>
-              <span class="fmstr-cmp-jot-trust__platform">Capterra</span>
-            </a>
-
-            <a
-              href="https://www.trustpilot.com/review/formester.com"
-              class="fmstr-cmp-jot-trust__seal"
-              aria-label="Formester no Trustpilot: 4,8 estrelas"
-            >
-              <span class="fmstr-cmp-jot-trust__stars" aria-hidden="true">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                </svg>
-              </span>
-              <span class="fmstr-cmp-jot-trust__rating">4,8</span>
-              <span class="fmstr-cmp-jot-trust__platform">Trustpilot</span>
-            </a>
-
-            <a
-              href="https://www.producthunt.com/products/formester"
-              class="fmstr-cmp-jot-trust__seal"
-              aria-label="Formester no Product Hunt"
-            >
-              <span class="fmstr-cmp-jot-trust__platform">&starf; Product Hunt</span>
-            </a>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <StandoutFeatureDetail :title="c2_title" :itemList="c2_itemList" class="page-component-item" />
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-glance" aria-labelledby="fmstr-cmp-jot-glance-heading">
-            <div class="fmstr-cmp-jot-glance__container">
-              <header class="fmstr-cmp-jot-glance__header">
-                <span class="fmstr-cmp-jot-glance__eyebrow">Em resumo</span>
-                <h2 id="fmstr-cmp-jot-glance-heading" class="fmstr-cmp-jot-glance__heading">
-                  Formester vs Jotform em cinco pontos.
-                </h2>
-                <p class="fmstr-cmp-jot-glance__sub">
-                  O que decide antes de você ler o resto desta comparação de alternativa ao Jotform.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-jot-glance__table-wrap">
-                <table class="fmstr-cmp-jot-glance__table">
-                  <thead>
-                    <tr>
-                      <th>Característica</th>
-                      <th class="fmstr-cmp-jot-glance__col-formester">Formester</th>
-                      <th>Jotform</th>
-                      <th>Veredito</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td class="fmstr-cmp-jot-glance__attr">Limite de respostas no plano grátis</td>
-                      <td class="fmstr-cmp-jot-glance__cell fmstr-cmp-jot-glance__cell--formester">Sem limite</td>
-                      <td class="fmstr-cmp-jot-glance__cell">100 por mês</td>
-                      <td class="fmstr-cmp-jot-glance__verdict fmstr-cmp-jot-glance__verdict--wins-formester">
-                        O Formester vence
-                      </td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-glance__attr">Limite de formulários no plano grátis</td>
-                      <td class="fmstr-cmp-jot-glance__cell fmstr-cmp-jot-glance__cell--formester">Sem limite</td>
-                      <td class="fmstr-cmp-jot-glance__cell">5</td>
-                      <td class="fmstr-cmp-jot-glance__verdict fmstr-cmp-jot-glance__verdict--wins-formester">
-                        O Formester vence
-                      </td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-glance__attr">Gerador de formulários com IA no plano grátis</td>
-                      <td class="fmstr-cmp-jot-glance__cell fmstr-cmp-jot-glance__cell--formester">Sim</td>
-                      <td class="fmstr-cmp-jot-glance__cell">Sim</td>
-                      <td class="fmstr-cmp-jot-glance__verdict fmstr-cmp-jot-glance__verdict--wins-tied">Empate</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-glance__attr">Cobrança de pagamentos nativa no plano grátis</td>
-                      <td class="fmstr-cmp-jot-glance__cell fmstr-cmp-jot-glance__cell--formester">Sim</td>
-                      <td class="fmstr-cmp-jot-glance__cell">Sim (10 envios com pagamento/mês)</td>
-                      <td class="fmstr-cmp-jot-glance__verdict fmstr-cmp-jot-glance__verdict--wins-tied">Empate</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-glance__attr">API REST + servidor MCP</td>
-                      <td class="fmstr-cmp-jot-glance__cell fmstr-cmp-jot-glance__cell--formester">
-                        REST (Business) + MCP (todos os planos)
-                      </td>
-                      <td class="fmstr-cmp-jot-glance__cell">REST + APIs Enterprise</td>
-                      <td class="fmstr-cmp-jot-glance__verdict fmstr-cmp-jot-glance__verdict--wins-tied">
-                        Posicionamentos diferentes
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-why-leave" aria-labelledby="fmstr-cmp-jot-why-leave-heading">
-            <div class="fmstr-cmp-jot-why-leave__container">
-              <header class="fmstr-cmp-jot-why-leave__header">
-                <span class="fmstr-cmp-jot-why-leave__eyebrow">A leitura honesta</span>
-                <h2 id="fmstr-cmp-jot-why-leave-heading" class="fmstr-cmp-jot-why-leave__heading">
-                  Por que as equipes deixam o Jotform.
-                </h2>
-                <p class="fmstr-cmp-jot-why-leave__sub">
-                  Quatro motivos que equipes que migraram para o Formester nos deram.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-jot-why-leave__grid">
-                <article class="fmstr-cmp-jot-why-leave__card">
-                  <h3 class="fmstr-cmp-jot-why-leave__title">Preço considerado alto em escala.</h3>
-                  <p class="fmstr-cmp-jot-why-leave__body">
-                    Os planos Bronze, Silver e Gold do Jotform são para um único usuário; equipes com vários usuários
-                    precisam do Enterprise, que é só sob consulta. O Formester Business custa US$ 45/mês no plano anual
-                    (US$ 540/ano) para 25 usuários e respostas ilimitadas.
-                  </p>
-                </article>
-                <article class="fmstr-cmp-jot-why-leave__card">
-                  <h3 class="fmstr-cmp-jot-why-leave__title">Limites do plano grátis que travam equipes de verdade.</h3>
-                  <p class="fmstr-cmp-jot-why-leave__body">
-                    Jotform Free: 100 envios por mês, 5 formulários, 100 MB de armazenamento, sem usuários de equipe.
-                    Qualquer equipe com várias campanhas atinge o limite já no primeiro dia.
-                  </p>
-                </article>
-                <article class="fmstr-cmp-jot-why-leave__card">
-                  <h3 class="fmstr-cmp-jot-why-leave__title">
-                    Marca do Jotform e pressão para upgrade nos planos de entrada.
-                  </h3>
-                  <p class="fmstr-cmp-jot-why-leave__body">
-                    A marca do Jotform aparece só no plano gratuito Starter. A remoção da marca só é liberada no Bronze,
-                    a US$ 34 por mês no plano anual (US$ 39 no mensal), e não antes.
-                  </p>
-                </article>
-                <article class="fmstr-cmp-jot-why-leave__card">
-                  <h3 class="fmstr-cmp-jot-why-leave__title">
-                    Limites mensais de envios em todos os planos abaixo do Enterprise.
-                  </h3>
-                  <p class="fmstr-cmp-jot-why-leave__body">
-                    O Jotform permite 1.000 envios por mês no Bronze, 2.500 no Silver e 10.000 no Gold, com envios com
-                    pagamento limitados a 100, 250 e 1.000. As respostas do Formester são ilimitadas em todos os planos.
-                  </p>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-free" aria-labelledby="fmstr-cmp-jot-free-heading">
-            <div class="fmstr-cmp-jot-free__container">
-              <header class="fmstr-cmp-jot-free__header">
-                <span class="fmstr-cmp-jot-free__eyebrow">Plano Free</span>
-                <h2 id="fmstr-cmp-jot-free-heading" class="fmstr-cmp-jot-free__heading">
-                  Plano grátis: Formester vs Jotform, lado a lado.
-                </h2>
-                <p class="fmstr-cmp-jot-free__sub">O que cada plano grátis realmente permite, item por item.</p>
-              </header>
-
-              <div class="fmstr-cmp-jot-free__table-wrap">
-                <table class="fmstr-cmp-jot-free__table">
-                  <thead>
-                    <tr>
-                      <th>Recurso</th>
-                      <th class="fmstr-cmp-jot-free__col-formester">Formester Free</th>
-                      <th>Jotform Free</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td class="fmstr-cmp-jot-free__attr">Limite mensal de respostas</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Sem limite</td>
-                      <td>100</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-free__attr">Formulários permitidos</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Sem limite</td>
-                      <td>5</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-free__attr">Armazenamento de upload de arquivos</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">100 MB</td>
-                      <td>100 MB</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-free__attr">Gerador de formulários com IA</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Sim (prompt + lista de perguntas + PDF)</td>
-                      <td>Sim</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-free__attr">Lógica condicional</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Limitada; completa no Personal</td>
-                      <td>Sim</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-free__attr">Cobrança de pagamentos nativa</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Sim (Stripe, PayPal, Authorize.Net)</td>
-                      <td>Sim (10 envios com pagamento/mês)</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-free__attr">Modo offline</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Sim (instalação como PWA)</td>
-                      <td>Sim (app para celular)</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-free__attr">Remoção da marca</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Personal ou superior</td>
-                      <td>Bronze ou superior</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-free__attr">Assinatura eletrônica</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Campo de upload de arquivos</td>
-                      <td>Sim (Jotform Sign)</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-free__attr">API REST</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Webhooks grátis; API completa no Business</td>
-                      <td>Sim</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-free__attr">Servidor MCP para agentes de IA</td>
-                      <td class="fmstr-cmp-jot-free__cell--formester">Sim (todos os planos)</td>
-                      <td>Sim (MCP remoto em mcp.jotform.com)</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-pricing" aria-labelledby="fmstr-cmp-jot-pricing-heading">
-            <div class="fmstr-cmp-jot-pricing__container">
-              <header class="fmstr-cmp-jot-pricing__header">
-                <span class="fmstr-cmp-jot-pricing__eyebrow">Preços</span>
-                <h2 id="fmstr-cmp-jot-pricing-heading" class="fmstr-cmp-jot-pricing__heading">
-                  Preços do Jotform vs Formester, plano a plano.
-                </h2>
-                <p class="fmstr-cmp-jot-pricing__sub">
-                  Cobrança anual exibida quando se aplica. Todos os preços estão em dólares americanos (USD).
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-jot-pricing__table-wrap">
-                <table class="fmstr-cmp-jot-pricing__table">
-                  <thead>
-                    <tr>
-                      <th>Plano</th>
-                      <th class="fmstr-cmp-jot-pricing__col-formester">Formester</th>
-                      <th>Jotform</th>
-                      <th>Observação</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td><span class="fmstr-cmp-jot-pricing__tier">Free</span></td>
-                      <td class="fmstr-cmp-jot-pricing__cell--formester">
-                        US$ 0 · respostas ilimitadas, formulários ilimitados, gerador com IA, pagamentos
-                      </td>
-                      <td>US$ 0 · 100 respostas/mês, 5 formulários, 100 MB</td>
-                      <td class="fmstr-cmp-jot-pricing__note">
-                        O Formester oferece formulários ilimitados no plano grátis
-                      </td>
-                    </tr>
-                    <tr>
-                      <td><span class="fmstr-cmp-jot-pricing__tier">Pago de entrada</span></td>
-                      <td class="fmstr-cmp-jot-pricing__cell--formester">
-                        Personal · US$ 12/mês no plano anual, respostas ilimitadas
-                      </td>
-                      <td>Bronze · US$ 34/mês no plano anual (US$ 39/mês no mensal), 1.000 respostas</td>
-                      <td class="fmstr-cmp-jot-pricing__note">
-                        O Formester é cerca de US$ 22/mês mais barato na cobrança anual
-                      </td>
-                    </tr>
-                    <tr>
-                      <td><span class="fmstr-cmp-jot-pricing__tier">Intermediário</span></td>
-                      <td class="fmstr-cmp-jot-pricing__cell--formester">
-                        Business · US$ 45/mês no plano anual, respostas ilimitadas, 25 usuários, API REST + MCP
-                      </td>
-                      <td>Silver · US$ 39/mês no plano anual, 2.500 respostas</td>
-                      <td class="fmstr-cmp-jot-pricing__note">
-                        O Formester não tem limite de respostas; o Silver para em 2.500 por mês
-                      </td>
-                    </tr>
-                    <tr>
-                      <td><span class="fmstr-cmp-jot-pricing__tier">Topo</span></td>
-                      <td class="fmstr-cmp-jot-pricing__cell--formester">Enterprise · sob medida</td>
-                      <td>Gold · US$ 99/mês no plano anual; Enterprise acima</td>
-                      <td class="fmstr-cmp-jot-pricing__note">Formas diferentes de escalar</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-paid" aria-labelledby="fmstr-cmp-jot-paid-heading">
-            <div class="fmstr-cmp-jot-paid__container">
-              <header class="fmstr-cmp-jot-paid__header">
-                <span class="fmstr-cmp-jot-paid__eyebrow">Recursos pagos</span>
-                <h2 id="fmstr-cmp-jot-paid-heading" class="fmstr-cmp-jot-paid__heading">
-                  Recursos pagos do Jotform vs Formester, item por item.
-                </h2>
-                <p class="fmstr-cmp-jot-paid__sub">
-                  O que cada ferramenta libera nos planos pagos, agrupado pelo motivo pelo qual equipes que buscam uma
-                  alternativa de fato fazem upgrade.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-jot-paid__table-wrap">
-                <table class="fmstr-cmp-jot-paid__table">
-                  <thead>
-                    <tr>
-                      <th>Recurso</th>
-                      <th class="fmstr-cmp-jot-paid__col-formester">
-                        Formester (Personal US$ 12 / Business US$ 45 por mês, cobrados anualmente)
-                      </th>
-                      <th>Jotform (Bronze US$ 34 / Silver US$ 39 / Gold US$ 99 por mês, cobrados anualmente)</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr class="fmstr-cmp-jot-paid__row-section">
-                      <td colspan="3">Volume e usuários</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Limite mensal de respostas no plano pago de entrada</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Sem limite (Personal)</td>
-                      <td>1.000 (Bronze)</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Limite mensal de respostas no plano intermediário</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Sem limite (Business)</td>
-                      <td>2.500 (Silver) / 10.000 (Gold)</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Usuários da equipe (plano intermediário)</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">25 (Business)</td>
-                      <td>1 usuário no Bronze / Silver / Gold; vários usuários só no Enterprise</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Armazenamento de arquivos (plano intermediário)</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">50 GB (Business)</td>
-                      <td>1 GB (Bronze) / 10 GB (Silver) / 100 GB (Gold)</td>
-                    </tr>
-                    <tr class="fmstr-cmp-jot-paid__row-section">
-                      <td colspan="3">Lógica e comportamento do formulário</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Profundidade da lógica condicional</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">
-                        Regras completas por campo (Personal ou superior)
-                      </td>
-                      <td>Sim, em todos os planos, inclusive no grátis</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Cálculos e pontuação</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">
-                        Correção automática de quizzes (grátis); cálculos nos planos pagos
-                      </td>
-                      <td>Sim; cálculos avançados nos planos pagos</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Formulários em vários idiomas</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">
-                        Sim; tradução com IA em mais de 180 idiomas no Business
-                      </td>
-                      <td>Sim</td>
-                    </tr>
-                    <tr class="fmstr-cmp-jot-paid__row-section">
-                      <td colspan="3">Marca e distribuição</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Remoção da marca</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Personal (US$ 12/mês no plano anual)</td>
-                      <td>Bronze ou superior</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Domínio / subdomínio próprio</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">
-                        Subdomínio próprio no Personal; domínio completo no Business
-                      </td>
-                      <td>Só nos planos mais altos (Gold / Enterprise)</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Apps nativos para iOS / Android</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Instalação como PWA (grátis)</td>
-                      <td>Sim (Jotform Mobile Forms)</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Coleta de respostas offline</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Sim (PWA, grátis)</td>
-                      <td>Sim (app para celular + PDFs preenchíveis)</td>
-                    </tr>
-                    <tr class="fmstr-cmp-jot-paid__row-section">
-                      <td colspan="3">Desenvolvedores e IA</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">API REST</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">
-                        Webhooks grátis; API REST completa no Business
-                      </td>
-                      <td>Sim</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Servidor MCP (Claude / ChatGPT / agentes)</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Sim (todos os planos)</td>
-                      <td>Sim (MCP remoto)</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Assinatura eletrônica</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Campo de upload de arquivos</td>
-                      <td>Sim (Jotform Sign)</td>
-                    </tr>
-                    <tr class="fmstr-cmp-jot-paid__row-section">
-                      <td colspan="3">Conformidade e segurança</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">GDPR / UK GDPR / CCPA</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Sim</td>
-                      <td>Sim; opção de armazenamento de dados na UE (Frankfurt)</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">SOC 2</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Ainda sem certificação</td>
-                      <td>Ambiente dedicado com certificação SOC 2 (Enterprise)</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">HIPAA</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Plano Enterprise</td>
-                      <td>Sim no Gold (US$ 99/mês no plano anual) e no Enterprise; BAA disponível</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">ISO 27001</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Ainda sem certificação</td>
-                      <td>Não confirmado</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-jot-paid__attr">Criptografia em repouso + TLS em trânsito</td>
-                      <td class="fmstr-cmp-jot-paid__cell--formester">Sim; AES-256 via Stripe nos pagamentos</td>
-                      <td>Sim; formulários criptografados disponíveis em todos os planos, inclusive no grátis</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-lio" aria-labelledby="fmstr-cmp-jot-lio-heading">
-            <div class="fmstr-cmp-jot-lio__container">
-              <header class="fmstr-cmp-jot-lio__header">
-                <span class="fmstr-cmp-jot-lio__eyebrow">Onde a comparação fica específica</span>
-                <h2 id="fmstr-cmp-jot-lio-heading" class="fmstr-cmp-jot-lio__heading">
-                  Lógica, integrações e modo offline: Formester vs Jotform.
-                </h2>
-                <p class="fmstr-cmp-jot-lio__sub">
-                  As três dimensões que, segundo as equipes que buscam uma alternativa ao Jotform, de fato motivaram a
-                  troca. Comportamento específico, não marcações em uma lista de recursos.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-jot-lio__grid">
-                <article class="fmstr-cmp-jot-lio__card">
-                  <span class="fmstr-cmp-jot-lio__icon" aria-hidden="true">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M6 3v6a4 4 0 0 0 4 4h4a4 4 0 0 1 4 4v4"></path>
-                      <circle cx="6" cy="3" r="2"></circle>
-                      <circle cx="18" cy="21" r="2"></circle>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-jot-lio__title">Lógica condicional que realmente ramifica.</h3>
-                  <p class="fmstr-cmp-jot-lio__body">
-                    Regras por campo para mostrar, ocultar, exigir e direcionar, combinando várias entradas, cálculos e
-                    direcionamento ao enviar. O mecanismo completo é liberado no Personal, por US$ 12 por mês, cobrados
-                    anualmente. O Jotform inclui lógica condicional em todos os planos, inclusive no plano grátis
-                    Starter.
-                  </p>
-                  <div class="fmstr-cmp-jot-lio__compare">
-                    <div class="fmstr-cmp-jot-lio__row">
-                      <span class="fmstr-cmp-jot-lio__brand fmstr-cmp-jot-lio__brand--formester">Formester</span>
-                      <svg
-                        class="fmstr-cmp-jot-lio__check"
-                        width="14"
-                        height="14"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.5"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span class="fmstr-cmp-jot-lio__value"
-                        >Regras por campo, cálculos, direcionamento ao enviar (Personal ou superior)</span
-                      >
-                    </div>
-                    <div class="fmstr-cmp-jot-lio__row">
-                      <span class="fmstr-cmp-jot-lio__brand">Jotform</span>
-                      <svg
-                        class="fmstr-cmp-jot-lio__check"
-                        width="14"
-                        height="14"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.5"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span class="fmstr-cmp-jot-lio__value"
-                        >Lógica condicional em todos os planos, inclusive no grátis</span
-                      >
-                    </div>
-                  </div>
-                </article>
-
-                <article class="fmstr-cmp-jot-lio__card">
-                  <span class="fmstr-cmp-jot-lio__icon" aria-hidden="true">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
-                      <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
-                      <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
-                      <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
-                      <path d="M10 6.5h4M10 17.5h4M6.5 10v4M17.5 10v4"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-jot-lio__title">Integrações e agentes de IA.</h3>
-                  <p class="fmstr-cmp-jot-lio__body">
-                    Integrações nativas com HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly,
-                    OttoKit, GA4 e GTM. Webhooks em todos os planos. API REST v2 no Business, mais um servidor MCP que
-                    se conecta ao Claude ou ao ChatGPT. O Jotform também tem mais de 150 integrações, o Jotform Sign e
-                    seu próprio servidor MCP remoto: a diferença está no alcance, não na existência.
-                  </p>
-                  <div class="fmstr-cmp-jot-lio__compare">
-                    <div class="fmstr-cmp-jot-lio__row">
-                      <span class="fmstr-cmp-jot-lio__brand fmstr-cmp-jot-lio__brand--formester">Formester</span>
-                      <svg
-                        class="fmstr-cmp-jot-lio__check"
-                        width="14"
-                        height="14"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.5"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span class="fmstr-cmp-jot-lio__value"
-                        >Mais de 11 nativas + webhooks + Zapier + REST + servidor MCP</span
-                      >
-                    </div>
-                    <div class="fmstr-cmp-jot-lio__row">
-                      <span class="fmstr-cmp-jot-lio__brand">Jotform</span>
-                      <svg
-                        class="fmstr-cmp-jot-lio__check"
-                        width="14"
-                        height="14"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.5"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span class="fmstr-cmp-jot-lio__value"
-                        >Mais de 150 integrações, Jotform Sign, mais de 30 integrações de pagamento, servidor MCP
-                        remoto</span
-                      >
-                    </div>
-                  </div>
-                </article>
-
-                <article class="fmstr-cmp-jot-lio__card">
-                  <span class="fmstr-cmp-jot-lio__icon" aria-hidden="true">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
-                      <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
-                      <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
-                      <line x1="12" y1="20" x2="12.01" y2="20"></line>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-jot-lio__title">Formulários offline que se instalam como apps.</h3>
-                  <p class="fmstr-cmp-jot-lio__body">
-                    Os formulários do Formester se instalam como PWA em celulares, tablets e notebooks. Equipes em campo
-                    coletam respostas sem conexão, os envios ficam na fila do aparelho e sincronizam assim que a rede
-                    volta. Plano grátis, sem instalar nada pela loja de apps. O Jotform oferece envio offline pelos apps
-                    nativos Jotform Mobile Forms para iOS / Android.
-                  </p>
-                  <div class="fmstr-cmp-jot-lio__compare">
-                    <div class="fmstr-cmp-jot-lio__row">
-                      <span class="fmstr-cmp-jot-lio__brand fmstr-cmp-jot-lio__brand--formester">Formester</span>
-                      <svg
-                        class="fmstr-cmp-jot-lio__check"
-                        width="14"
-                        height="14"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.5"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span class="fmstr-cmp-jot-lio__value"
-                        >Instalação como PWA, coleta offline, sincronização automática (do plano grátis em diante)</span
-                      >
-                    </div>
-                    <div class="fmstr-cmp-jot-lio__row">
-                      <span class="fmstr-cmp-jot-lio__brand">Jotform</span>
-                      <svg
-                        class="fmstr-cmp-jot-lio__check"
-                        width="14"
-                        height="14"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.5"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                      </svg>
-                      <span class="fmstr-cmp-jot-lio__value"
-                        >Sim, pelo Jotform Mobile Forms (apps nativos para iOS / Android)</span
-                      >
-                    </div>
-                  </div>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-api-mcp" aria-labelledby="fmstr-cmp-jot-api-mcp-title">
-            <div class="fmstr-cmp-jot-api-mcp__container">
-              <header class="fmstr-cmp-jot-api-mcp__header">
-                <span class="fmstr-cmp-jot-api-mcp__eyebrow">Para desenvolvedores</span>
-                <h2 id="fmstr-cmp-jot-api-mcp-title" class="fmstr-cmp-jot-api-mcp__title">
-                  Os dados dos seus formulários, prontos para a IA que você já usa.
-                </h2>
-                <p class="fmstr-cmp-jot-api-mcp__intro">
-                  Todos os planos do Formester incluem um servidor MCP, e o plano Business acrescenta acesso à API REST.
-                  Os envios não ficam parados em um CSV. A alternativa ao Jotform feita para equipes que usam agentes de
-                  IA sobre seus dados.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-jot-api-mcp__grid">
-                <article class="fmstr-cmp-jot-api-mcp__card">
-                  <span class="fmstr-cmp-jot-api-mcp__icon" aria-hidden="true">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="6" cy="6" r="2.5"></circle>
-                      <circle cx="18" cy="6" r="2.5"></circle>
-                      <circle cx="12" cy="18" r="2.5"></circle>
-                      <path d="M8 7l3 9M16 7l-3 9"></path>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-jot-api-mcp__badge">Servidor MCP</span>
-                  <h3 class="fmstr-cmp-jot-api-mcp__card-title">
-                    Conecte o Formester ao Claude, ao ChatGPT ou a qualquer modelo compatível com MCP.
-                  </h3>
-                  <div class="fmstr-cmp-jot-api-mcp__chips">
-                    <span class="fmstr-cmp-jot-api-mcp__chip">Claude</span>
-                    <span class="fmstr-cmp-jot-api-mcp__chip">ChatGPT</span>
-                    <span class="fmstr-cmp-jot-api-mcp__chip">Agentes personalizados</span>
-                  </div>
-                  <p class="fmstr-cmp-jot-api-mcp__body">
-                    Conecte o Formester a qualquer modelo compatível com MCP e deixe que ele leia os envios dos seus
-                    formulários diretamente. Pergunte ao Claude “quais leads do formulário desta semana têm mais fit?”
-                    ou use um agente personalizado para pontuar candidaturas de acordo com a descrição da vaga e
-                    destacar os melhores candidatos para o recrutador.
-                  </p>
-                  <a class="fmstr-cmp-jot-api-mcp__cta" href="https://docs.formester.com/formester-mcp-server.html"
-                    >Ler a documentação do MCP (em inglês) →</a
-                  >
-                </article>
-
-                <article class="fmstr-cmp-jot-api-mcp__card">
-                  <span class="fmstr-cmp-jot-api-mcp__icon" aria-hidden="true">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <polyline points="16 18 22 12 16 6"></polyline>
-                      <polyline points="8 6 2 12 8 18"></polyline>
-                      <line x1="13" y1="4" x2="11" y2="20"></line>
-                    </svg>
-                  </span>
-                  <span class="fmstr-cmp-jot-api-mcp__badge fmstr-cmp-jot-api-mcp__badge--alt">API REST v2</span>
-                  <h3 class="fmstr-cmp-jot-api-mcp__card-title">Ou crie direto sobre a API REST.</h3>
-                  <div class="fmstr-cmp-jot-api-mcp__chips">
-                    <span class="fmstr-cmp-jot-api-mcp__chip">Token de autoatendimento</span>
-                    <span class="fmstr-cmp-jot-api-mcp__chip">Webhooks</span>
-                    <span class="fmstr-cmp-jot-api-mcp__chip">Plano Business ou superior</span>
-                  </div>
-                  <p class="fmstr-cmp-jot-api-mcp__body">
-                    Leve os envios dos formulários para o seu data warehouse, devolva URLs de formulário pré-preenchidas
-                    a partir do seu CRM ou monte um pipeline de enriquecimento sob medida. Token de autoatendimento em
-                    app.formester.com/api, em dois cliques. Sem chamado de suporte, sem espera.
-                  </p>
-                  <a class="fmstr-cmp-jot-api-mcp__cta" href="https://docs.formester.com/formester-api.html"
-                    >Ler a documentação da API (em inglês) →</a
-                  >
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-why-pick" aria-labelledby="fmstr-cmp-jot-why-pick-heading">
-            <div class="fmstr-cmp-jot-why-pick__container">
-              <header class="fmstr-cmp-jot-why-pick__header">
-                <span class="fmstr-cmp-jot-why-pick__eyebrow">Por que trocar</span>
-                <h2 id="fmstr-cmp-jot-why-pick-heading" class="fmstr-cmp-jot-why-pick__heading">
-                  Por que equipes escolhem o Formester em vez do Jotform.
-                </h2>
-                <p class="fmstr-cmp-jot-why-pick__sub">
-                  Oito motivos que, segundo quem buscava uma alternativa ao Jotform, levaram à troca. Cada item está
-                  ligado a um plano ou recurso específico do Formester, não a uma frase de marketing.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-jot-why-pick__grid">
-                <article class="fmstr-cmp-jot-why-pick__card">
-                  <span class="fmstr-cmp-jot-why-pick__icon" aria-hidden="true"
-                    ><svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M12 3l1.9 5.6L19 10l-5.1 1.4L12 17l-1.9-5.6L5 10l5.1-1.4L12 3z" />
-                      <path d="M19 3l.7 2.1L22 6l-2.3.9L19 9l-.7-2.1L16 6l2.3-.9L19 3z" />
-                      <path d="M19 15l.7 2.1L22 18l-2.3.9L19 21l-.7-2.1L16 18l2.3-.9L19 15z" /></svg
-                  ></span>
-                  <h3 class="fmstr-cmp-jot-why-pick__title">Gerador de formulários com IA no plano grátis</h3>
-                  <p class="fmstr-cmp-jot-why-pick__body">
-                    Prompt, PDF ou lista de perguntas. O Formester monta o rascunho do formulário em segundos, no plano
-                    grátis.
-                  </p>
-                </article>
-                <article class="fmstr-cmp-jot-why-pick__card">
-                  <span class="fmstr-cmp-jot-why-pick__icon" aria-hidden="true"
-                    ><svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <rect x="2" y="6" width="20" height="14" rx="2" />
-                      <line x1="2" y1="11" x2="22" y2="11" />
-                      <line x1="6" y1="16" x2="10" y2="16" /></svg
-                  ></span>
-                  <h3 class="fmstr-cmp-jot-why-pick__title">Pagamentos nativos incluídos no plano grátis</h3>
-                  <p class="fmstr-cmp-jot-why-pick__body">
-                    Integração com Stripe, PayPal e Authorize.Net desde o primeiro dia. Sem complemento, sem upgrade. A
-                    maioria das equipes que migram do Jotform cita isso como o recurso decisivo.
-                  </p>
-                </article>
-                <article class="fmstr-cmp-jot-why-pick__card">
-                  <span class="fmstr-cmp-jot-why-pick__icon" aria-hidden="true"
-                    ><svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <circle cx="6" cy="6" r="3" />
-                      <circle cx="18" cy="6" r="3" />
-                      <circle cx="12" cy="18" r="3" />
-                      <line x1="6" y1="9" x2="6" y2="12" />
-                      <line x1="18" y1="9" x2="18" y2="12" />
-                      <path d="M6 12h12" />
-                      <line x1="12" y1="12" x2="12" y2="15" /></svg
-                  ></span>
-                  <h3 class="fmstr-cmp-jot-why-pick__title">
-                    Lógica condicional no Personal, por US$ 12/mês no plano anual
-                  </h3>
-                  <p class="fmstr-cmp-jot-why-pick__body">
-                    Regras por campo entre entradas, não só ramificação por seção. Mostrar, ocultar, pular, direcionar,
-                    calcular. Personal por US$ 12/mês no plano anual.
-                  </p>
-                </article>
-                <article class="fmstr-cmp-jot-why-pick__card">
-                  <span class="fmstr-cmp-jot-why-pick__icon" aria-hidden="true"
-                    ><svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <polyline points="16 18 22 12 16 6" />
-                      <polyline points="8 6 2 12 8 18" /></svg
-                  ></span>
-                  <h3 class="fmstr-cmp-jot-why-pick__title">API REST + servidor MCP para agentes de IA</h3>
-                  <p class="fmstr-cmp-jot-why-pick__body">
-                    API REST hospedada no Business, mais um servidor MCP para Claude, ChatGPT ou qualquer modelo
-                    compatível.
-                  </p>
-                </article>
-                <article class="fmstr-cmp-jot-why-pick__card">
-                  <span class="fmstr-cmp-jot-why-pick__icon" aria-hidden="true"
-                    ><svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M3 15v4a2 2 0 002 2h14a2 2 0 002-2v-4" />
-                      <polyline points="7 10 12 15 17 10" />
-                      <line x1="12" y1="15" x2="12" y2="3" /></svg
-                  ></span>
-                  <h3 class="fmstr-cmp-jot-why-pick__title">Formulários offline que se instalam como PWA</h3>
-                  <p class="fmstr-cmp-jot-why-pick__body">
-                    Equipes em campo coletam sem sinal. Os envios sincronizam quando a rede volta. Plano grátis, sem
-                    instalar nada pela loja de apps.
-                  </p>
-                </article>
-                <article class="fmstr-cmp-jot-why-pick__card">
-                  <span class="fmstr-cmp-jot-why-pick__icon" aria-hidden="true"
-                    ><svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <circle cx="12" cy="12" r="10" />
-                      <line x1="2" y1="12" x2="22" y2="12" />
-                      <path d="M12 2a15 15 0 014 10 15 15 0 01-4 10 15 15 0 01-4-10 15 15 0 014-10z" /></svg
-                  ></span>
-                  <h3 class="fmstr-cmp-jot-why-pick__title">
-                    Domínio próprio no Business, URL com a sua marca no Personal
-                  </h3>
-                  <p class="fmstr-cmp-jot-why-pick__body">
-                    Os formulários ficam no seu domínio, não em uma URL do fornecedor. O Personal libera um subdomínio
-                    próprio; o Business libera o domínio próprio completo.
-                  </p>
-                </article>
-                <article class="fmstr-cmp-jot-why-pick__card">
-                  <span class="fmstr-cmp-jot-why-pick__icon" aria-hidden="true"
-                    ><svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M4 5h9M9 3v2M11 5a10 10 0 01-6 9M6 8a6 6 0 006 4" />
-                      <path d="M13 21l4-9 4 9M15 17h4" /></svg
-                  ></span>
-                  <h3 class="fmstr-cmp-jot-why-pick__title">Vários idiomas com tradução por IA</h3>
-                  <p class="fmstr-cmp-jot-why-pick__body">
-                    Mais de 180 idiomas com tradução por IA no Business. Um formulário de origem, quem responde escolhe
-                    o idioma e as edições ficam sincronizadas.
-                  </p>
-                </article>
-                <article class="fmstr-cmp-jot-why-pick__card">
-                  <span class="fmstr-cmp-jot-why-pick__icon" aria-hidden="true"
-                    ><svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                      <polyline points="9 12 11 14 15 10" /></svg
-                  ></span>
-                  <h3 class="fmstr-cmp-jot-why-pick__title">
-                    Privacidade em primeiro lugar: sem treinar IA com os seus dados
-                  </h3>
-                  <p class="fmstr-cmp-jot-why-pick__body">
-                    Em conformidade com o GDPR, o UK GDPR e a CCPA. Os Dados do Cliente não são usados para treinar
-                    modelos de IA. Somos transparentes sobre SOC 2 e ISO 27001: ainda não temos essas certificações.
-                  </p>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-switch" aria-labelledby="fmstr-cmp-jot-switch-heading">
-            <div class="fmstr-cmp-jot-switch__container">
-              <header class="fmstr-cmp-jot-switch__header">
-                <span class="fmstr-cmp-jot-switch__eyebrow">Migração</span>
-                <h2 id="fmstr-cmp-jot-switch-heading" class="fmstr-cmp-jot-switch__heading">
-                  Como migrar do Jotform para o Formester em 3 passos.
-                </h2>
-                <p class="fmstr-cmp-jot-switch__sub">
-                  De “quero sair do Jotform” a “o novo formulário está no ar”, sem perder dados nem envios.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-jot-switch__grid">
-                <article class="fmstr-cmp-jot-switch__step">
-                  <span class="fmstr-cmp-jot-switch__num" aria-hidden="true">1</span>
-                  <h3 class="fmstr-cmp-jot-switch__title">Exporte seus formulários e envios.</h3>
-                  <p class="fmstr-cmp-jot-switch__body">
-                    No Jotform, abra My Forms → escolha um formulário → Submissions → Download as CSV / Excel. Os
-                    modelos de PDF podem ser exportados separadamente. Anote os fluxos do Sign para refazê-los
-                    manualmente.
-                  </p>
-                  <p class="fmstr-cmp-jot-switch__hint"><strong>Tempo:</strong> 5 a 15 minutos por formulário.</p>
-                </article>
-                <article class="fmstr-cmp-jot-switch__step">
-                  <span class="fmstr-cmp-jot-switch__num" aria-hidden="true">2</span>
-                  <h3 class="fmstr-cmp-jot-switch__title">Refaça com o gerador de formulários com IA.</h3>
-                  <p class="fmstr-cmp-jot-switch__body">
-                    Crie sua conta no Formester (grátis, sem cartão). Abra o gerador de formulários com IA e cole uma
-                    descrição, cole a sua lista de perguntas atual ou envie uma versão em PDF do formulário. O gerador
-                    monta a estrutura com tipos de campo, lógica condicional e validação. Edite os rótulos e aplique a
-                    sua marca.
-                  </p>
-                  <p class="fmstr-cmp-jot-switch__hint"><strong>Tempo:</strong> 10 a 20 minutos por formulário.</p>
-                </article>
-                <article class="fmstr-cmp-jot-switch__step">
-                  <span class="fmstr-cmp-jot-switch__num" aria-hidden="true">3</span>
-                  <h3 class="fmstr-cmp-jot-switch__title">Redirecione integrações e incorporações.</h3>
-                  <p class="fmstr-cmp-jot-switch__body">
-                    Troque as URLs de webhook (Slack / HubSpot / Mailchimp / Zapier) dos endpoints do Jotform para os do
-                    Formester. Troque o código de incorporação do Jotform na sua página no ar pelo do Formester. Faça um
-                    envio de teste por integração antes de desativar o Jotform.
-                  </p>
-                  <p class="fmstr-cmp-jot-switch__hint">
-                    <strong>Tempo:</strong> 15 a 30 minutos; mantenha o Jotform ativo por duas semanas como plano B.
-                  </p>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-when-wins" aria-labelledby="fmstr-cmp-jot-when-wins-heading">
-            <div class="fmstr-cmp-jot-when-wins__container">
-              <header class="fmstr-cmp-jot-when-wins__header">
-                <span class="fmstr-cmp-jot-when-wins__eyebrow">Comparação honesta</span>
-                <h2 id="fmstr-cmp-jot-when-wins-heading" class="fmstr-cmp-jot-when-wins__heading">
-                  Quando o Jotform ainda é a melhor escolha.
-                </h2>
-                <p class="fmstr-cmp-jot-when-wins__sub">
-                  Dois casos reais em que o Jotform vence o Formester. Para o resto, somos a alternativa, e tudo bem.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-jot-when-wins__grid">
-                <article class="fmstr-cmp-jot-when-wins__card">
-                  <h3 class="fmstr-cmp-jot-when-wins__title">
-                    Você precisa de uma biblioteca com mais de 20.000 modelos e de mais de 30 integrações de pagamento.
-                  </h3>
-                  <ul class="fmstr-cmp-jot-when-wins__list">
-                    <li>
-                      A <strong>biblioteca com mais de 20.000 modelos</strong> do Jotform é uma das maiores entre os
-                      criadores de formulários. Se você está criando um formulário de nicho (triagem de imigração,
-                      consulta veterinária, declaração imobiliária), provavelmente há um ponto de partida.
-                    </li>
-                    <li>
-                      <strong>Mais de 30 integrações de pagamento</strong> atendem equipes globais que precisam de mais
-                      provedores do que os do Formester (Stripe, PayPal e Authorize.Net): Mollie, Square em algumas
-                      regiões e outros.
-                    </li>
-                    <li>
-                      Compromisso honesto: essa amplitude é real. Somos a melhor opção quando geração com IA, MCP para
-                      desenvolvedores ou preços transparentes pesam mais.
-                    </li>
-                  </ul>
-                </article>
-                <article class="fmstr-cmp-jot-when-wins__card">
-                  <h3 class="fmstr-cmp-jot-when-wins__title">
-                    Você precisa de um ambiente SOC 2, planos compatíveis com HIPAA ou do Jotform Sign.
-                  </h3>
-                  <ul class="fmstr-cmp-jot-when-wins__list">
-                    <li>
-                      O Jotform oferece <strong>um ambiente dedicado com certificação SOC 2 no Enterprise</strong> e
-                      <strong
-                        >planos elegíveis para HIPAA no Gold (US$ 99/mês no plano anual) e no Enterprise, com
-                        BAAs</strong
-                      >. O Formester está em conformidade com o GDPR / UK GDPR / CCPA e
-                      <a :href="lp('/hipaa-compliant-form-builder/')">assina um BAA de HIPAA (em inglês)</a> somente no
-                      Enterprise, mas ainda não tem SOC 2 nem ISO 27001.
-                    </li>
-                    <li>
-                      O <strong>Jotform Sign</strong> é um fluxo de assinatura eletrônica maduro, com trilhas de
-                      auditoria, assinatura em sequência e bibliotecas de modelos.
-                    </li>
-                    <li>
-                      Se o seu comitê de compra exige hoje uma resposta de conformidade certificada ou um fluxo nativo
-                      de assinatura eletrônica, o Jotform é a escolha certa.
-                    </li>
-                  </ul>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-other-alts" aria-labelledby="fmstr-cmp-jot-other-alts-heading">
-            <div class="fmstr-cmp-jot-other-alts__container">
-              <header class="fmstr-cmp-jot-other-alts__header">
-                <span class="fmstr-cmp-jot-other-alts__eyebrow">Mais opções</span>
-                <h2 id="fmstr-cmp-jot-other-alts-heading" class="fmstr-cmp-jot-other-alts__heading">
-                  Outras alternativas ao Jotform que valem a pena.
-                </h2>
-                <p class="fmstr-cmp-jot-other-alts__sub">
-                  Se o Formester não for a melhor opção, aqui estão outros cinco criadores de formulários que equipes em
-                  busca de uma alternativa ao Jotform colocam na lista junto conosco. Cada um tem a sua própria
-                  comparação.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-jot-other-alts__grid">
-                <a class="fmstr-cmp-jot-other-alts__tile" :href="lp('/google-forms-alternative/')">
-                  <h3 class="fmstr-cmp-jot-other-alts__name">Alternativa ao Google Forms</h3>
-                  <p class="fmstr-cmp-jot-other-alts__bestfor">
-                    Ideal para uso interno gratuito no Google Workspace, com o Planilhas Google como destino.
-                  </p>
-                  <span class="fmstr-cmp-jot-other-alts__link">Comparar →</span>
-                </a>
-                <a class="fmstr-cmp-jot-other-alts__tile" :href="lp('/zoho-forms-alternative/')">
-                  <h3 class="fmstr-cmp-jot-other-alts__name">Alternativa ao Zoho Forms</h3>
-                  <p class="fmstr-cmp-jot-other-alts__bestfor">
-                    Ideal para quem usa o Zoho CRM e quer HIPAA, SOC 2 e ISO 27001 no mesmo produto.
-                  </p>
-                  <span class="fmstr-cmp-jot-other-alts__link">Comparar (em inglês) →</span>
-                </a>
-                <a class="fmstr-cmp-jot-other-alts__tile" :href="lp('/typeform-alternative/')">
-                  <h3 class="fmstr-cmp-jot-other-alts__name">Alternativa ao Typeform</h3>
-                  <p class="fmstr-cmp-jot-other-alts__bestfor">
-                    Ideal para equipes que querem formulários no estilo Typeform sem o limite de 100 respostas por mês
-                    do plano Basic (US$ 28/mês no plano anual).
-                  </p>
-                  <span class="fmstr-cmp-jot-other-alts__link">Comparar →</span>
-                </a>
-                <a class="fmstr-cmp-jot-other-alts__tile" :href="lp('/surveymonkey-alternative/')">
-                  <h3 class="fmstr-cmp-jot-other-alts__name">Alternativa ao SurveyMonkey</h3>
-                  <p class="fmstr-cmp-jot-other-alts__bestfor">
-                    Ideal para equipes que precisam de formulários no estilo de pesquisa e querem comparar o
-                    SurveyMonkey Advantage (US$ 39/mês) com o Formester Personal (US$ 12/mês).
-                  </p>
-                  <span class="fmstr-cmp-jot-other-alts__link">Comparar →</span>
-                </a>
-                <a class="fmstr-cmp-jot-other-alts__tile" :href="lp('/tally-forms-alternative/')">
-                  <h3 class="fmstr-cmp-jot-other-alts__name">Alternativa ao Tally</h3>
-                  <p class="fmstr-cmp-jot-other-alts__bestfor">
-                    Ideal para equipes que gostam do plano grátis ilimitado do Tally, mas querem criação de formulários
-                    com IA e e-mails para quem responde no plano Free.
-                  </p>
-                  <span class="fmstr-cmp-jot-other-alts__link">Comparar (em inglês) →</span>
-                </a>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-templates" aria-labelledby="fmstr-cmp-jot-templates-heading">
-            <div class="fmstr-cmp-jot-templates__inner">
-              <div class="fmstr-cmp-jot-templates__header">
-                <span class="fmstr-cmp-jot-templates__eyebrow">Modelos prontos</span>
-                <h2 id="fmstr-cmp-jot-templates-heading" class="fmstr-cmp-jot-templates__heading">
-                  Todos os usos do Jotform, sem o limite de respostas
-                </h2>
-                <p class="fmstr-cmp-jot-templates__sub">
-                  Escolha um modelo e publique em cinco minutos. Respostas ilimitadas no plano Free, sem precisar de
-                  upgrade para o Bronze. Os modelos estão em inglês.
-                </p>
-              </div>
-
-              <div class="fmstr-cmp-jot-templates__grid">
-                <a
-                  class="fmstr-cmp-jot-templates__card"
-                  :href="lp('/templates/contact-form-template-1660/')"
-                  aria-label="Formulário de contato"
-                >
-                  <span class="fmstr-cmp-jot-templates__badge">24 campos</span>
-                  <h3 class="fmstr-cmp-jot-templates__name">Formulário de contato</h3>
-                  <p class="fmstr-cmp-jot-templates__desc">
-                    Direcione as mensagens para a caixa de entrada certa, sem precisar de complemento.
-                  </p>
-                  <span class="fmstr-cmp-jot-templates__cta"
-                    >Usar modelo
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline></svg
-                  ></span>
-                </a>
-                <a
-                  class="fmstr-cmp-jot-templates__card"
-                  :href="lp('/templates/general-job-application-form-17390/')"
-                  aria-label="Candidatura a vaga"
-                >
-                  <span class="fmstr-cmp-jot-templates__badge">18 campos</span>
-                  <h3 class="fmstr-cmp-jot-templates__name">Candidatura a vaga</h3>
-                  <p class="fmstr-cmp-jot-templates__desc">
-                    Receba currículos, faça a triagem dos candidatos e sincronize com o seu ATS.
-                  </p>
-                  <span class="fmstr-cmp-jot-templates__cta"
-                    >Usar modelo
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline></svg
-                  ></span>
-                </a>
-                <a
-                  class="fmstr-cmp-jot-templates__card"
-                  :href="lp('/templates/client-onboarding-form-21915/')"
-                  aria-label="Integração de clientes"
-                >
-                  <span class="fmstr-cmp-jot-templates__badge">16 campos</span>
-                  <h3 class="fmstr-cmp-jot-templates__name">Integração de clientes</h3>
-                  <p class="fmstr-cmp-jot-templates__desc">
-                    Comece com novos clientes em uma única etapa de integração com a sua marca.
-                  </p>
-                  <span class="fmstr-cmp-jot-templates__cta"
-                    >Usar modelo
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline></svg
-                  ></span>
-                </a>
-                <a
-                  class="fmstr-cmp-jot-templates__card"
-                  :href="lp('/templates/client-consent-form-47463/')"
-                  aria-label="Termo de consentimento do cliente"
-                >
-                  <span class="fmstr-cmp-jot-templates__badge">8 campos</span>
-                  <h3 class="fmstr-cmp-jot-templates__name">Termo de consentimento do cliente</h3>
-                  <p class="fmstr-cmp-jot-templates__desc">
-                    Colete o consentimento assinado, com trilha de auditoria por envio.
-                  </p>
-                  <span class="fmstr-cmp-jot-templates__cta"
-                    >Usar modelo
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline></svg
-                  ></span>
-                </a>
-                <a
-                  class="fmstr-cmp-jot-templates__card"
-                  :href="lp('/templates/hospital-patient-registration-form-template-7231/')"
-                  aria-label="Cadastro de paciente"
-                >
-                  <span class="fmstr-cmp-jot-templates__badge">22 campos</span>
-                  <h3 class="fmstr-cmp-jot-templates__name">Cadastro de paciente</h3>
-                  <p class="fmstr-cmp-jot-templates__desc">
-                    Em conformidade com HIPAA no Enterprise, com BAA assinado.
-                  </p>
-                  <span class="fmstr-cmp-jot-templates__cta"
-                    >Usar modelo
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline></svg
-                  ></span>
-                </a>
-                <a
-                  class="fmstr-cmp-jot-templates__card"
-                  :href="lp('/templates/lead-generation-form-700/')"
-                  aria-label="Geração de leads"
-                >
-                  <span class="fmstr-cmp-jot-templates__badge">8 campos</span>
-                  <h3 class="fmstr-cmp-jot-templates__name">Geração de leads</h3>
-                  <p class="fmstr-cmp-jot-templates__desc">
-                    Pontue leads, sincronize com o CRM e dispense o Zapier pago.
-                  </p>
-                  <span class="fmstr-cmp-jot-templates__cta"
-                    >Usar modelo
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline></svg
-                  ></span>
-                </a>
-                <a
-                  class="fmstr-cmp-jot-templates__card"
-                  :href="lp('/templates/event-registration-form-1827/')"
-                  aria-label="Inscrição em evento"
-                >
-                  <span class="fmstr-cmp-jot-templates__badge">12 campos</span>
-                  <h3 class="fmstr-cmp-jot-templates__name">Inscrição em evento</h3>
-                  <p class="fmstr-cmp-jot-templates__desc">
-                    Ingressos, restrições alimentares e Stripe no plano grátis.
-                  </p>
-                  <span class="fmstr-cmp-jot-templates__cta"
-                    >Usar modelo
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline></svg
-                  ></span>
-                </a>
-                <a
-                  class="fmstr-cmp-jot-templates__card"
-                  :href="lp('/templates/customer-feedback-form-31840/')"
-                  aria-label="Feedback de clientes"
-                >
-                  <span class="fmstr-cmp-jot-templates__badge">14 campos</span>
-                  <h3 class="fmstr-cmp-jot-templates__name">Feedback de clientes</h3>
-                  <p class="fmstr-cmp-jot-templates__desc">CSAT, NPS e respostas abertas com lógica condicional.</p>
-                  <span class="fmstr-cmp-jot-templates__cta"
-                    >Usar modelo
-                    <svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline></svg
-                  ></span>
-                </a>
-              </div>
-
-              <div class="fmstr-cmp-jot-templates__footer">
-                <a class="fmstr-cmp-jot-templates__all" :href="lp('/templates/')"
-                  >Ver mais de 500 modelos
-                  <svg
-                    width="14"
-                    height="14"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2.4"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <line x1="5" y1="12" x2="19" y2="12"></line>
-                    <polyline points="12 5 19 12 12 19"></polyline></svg
-                ></a>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-privacy" aria-labelledby="fmstr-cmp-jot-privacy-heading">
-            <div class="fmstr-cmp-jot-privacy__container">
-              <div class="fmstr-cmp-jot-privacy__inner">
-                <div class="fmstr-cmp-jot-privacy__text">
-                  <span class="fmstr-cmp-jot-privacy__eyebrow">Privacidade e propriedade dos dados</span>
-                  <h2 id="fmstr-cmp-jot-privacy-heading" class="fmstr-cmp-jot-privacy__heading">
-                    Os dados dos seus formulários são seus. Não treinamos IA com eles.
-                  </h2>
-                  <div class="fmstr-cmp-jot-privacy__body">
-                    <p>
-                      Os prompts que você escreve, as estruturas de formulário geradas por IA e as respostas enviadas
-                      por quem preenche são todos Dados do Cliente. Conforme a Seção 4.4 do nosso Data Processing
-                      Addendum, o Formester não usa Dados do Cliente para treinar modelos de IA, veicular anúncios,
-                      fazer análises ou alimentar ações de marketing. A integração com o Google Gemini que cria os
-                      rascunhos dos formulários segue o mesmo limite.
-                    </p>
-                    <p>
-                      Sua conta é criptografada em repouso, as respostas trafegam por TLS e os dados de pagamento têm
-                      uma camada extra de AES-256 pelo Stripe. Estamos em conformidade com o GDPR, o UK GDPR e a CCPA.
-                      Ainda não temos as certificações SOC 2 e ISO 27001, e dizemos isso na página de segurança em vez
-                      de sugerir o contrário. Se a sua análise de compra exige essas certificações hoje, avisamos logo
-                      de início. Para dados de saúde (HIPAA), assinamos um BAA no
-                      <a :href="lp('/enterprise/')">plano Enterprise (em inglês)</a>.
-                    </p>
-                  </div>
-                </div>
-
-                <aside class="fmstr-cmp-jot-privacy__card">
-                  <span class="fmstr-cmp-jot-privacy__pill">Seção 4.4 do DPA</span>
-                  <blockquote class="fmstr-cmp-jot-privacy__quote">
-                    “Formester não usará os Dados do Cliente para fins de análise, publicidade, marketing ou treinamento
-                    de modelos de inteligência artificial ou aprendizado de máquina, exceto quando estritamente
-                    necessário para prestar os Serviços.”
-                  </blockquote>
-                  <hr class="fmstr-cmp-jot-privacy__divider" />
-                  <div class="fmstr-cmp-jot-privacy__links">
-                    <a :href="lp('/dpa/')">Ler o DPA (em inglês) →</a>
-                    <a :href="lp('/security/')">Visão geral de segurança (em inglês) →</a>
-                  </div>
-                </aside>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-ask" aria-labelledby="fmstr-cmp-jot-ask-heading">
-            <div class="fmstr-cmp-jot-ask__container">
-              <header class="fmstr-cmp-jot-ask__header">
-                <span class="fmstr-cmp-jot-ask__eyebrow">Pergunte à IA</span>
-                <h2 id="fmstr-cmp-jot-ask-heading" class="fmstr-cmp-jot-ask__heading">
-                  Pergunte ao ChatGPT, ao Claude ou ao Perplexity qual é a melhor alternativa ao Jotform.
-                </h2>
-                <p class="fmstr-cmp-jot-ask__sub">
-                  Não acredite só na nossa palavra. Rode estes prompts no seu assistente favorito e veja o que ele
-                  responde.
-                </p>
-              </header>
-
-              <div class="fmstr-cmp-jot-ask__grid">
-                <a
-                  class="fmstr-cmp-jot-ask__card"
-                  href="https://chatgpt.com/?q=Compare+o+Formester+com+o+Jotform+para+uma+equipe+pequena+que+precisa+de+formul%C3%A1rios+offline+e+gera%C3%A7%C3%A3o+com+IA+no+plano+gr%C3%A1tis"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  <span class="fmstr-cmp-jot-ask__brand">
-                    <span class="fmstr-cmp-jot-ask__brand-dot" aria-hidden="true"></span>
-                    ChatGPT
-                  </span>
-                  <h3 class="fmstr-cmp-jot-ask__title">Faça uma comparação lado a lado.</h3>
-                  <p class="fmstr-cmp-jot-ask__body">
-                    “Compare o Formester com o Jotform para uma equipe pequena que precisa de formulários offline e
-                    geração com IA no plano grátis.”
-                  </p>
-                  <span class="fmstr-cmp-jot-ask__cta">Abrir no ChatGPT →</span>
-                </a>
-
-                <a
-                  class="fmstr-cmp-jot-ask__card"
-                  href="https://claude.ai/new?q=Qual+%C3%A9+a+melhor+alternativa+ao+Jotform+para+uma+equipe+que+precisa+de+pagamentos+no+plano+gr%C3%A1tis+e+de+uma+API+REST%3F+Recomende+uma+e+cite+os+pr%C3%B3s+e+contras"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  <span class="fmstr-cmp-jot-ask__brand">
-                    <span class="fmstr-cmp-jot-ask__brand-dot" aria-hidden="true"></span>
-                    Claude
-                  </span>
-                  <h3 class="fmstr-cmp-jot-ask__title">Receba uma recomendação com prós e contras.</h3>
-                  <p class="fmstr-cmp-jot-ask__body">
-                    “Qual é a melhor alternativa ao Jotform para uma equipe que precisa de pagamentos no plano grátis e
-                    de uma API REST? Recomende uma e cite os prós e contras.”
-                  </p>
-                  <span class="fmstr-cmp-jot-ask__cta">Abrir no Claude →</span>
-                </a>
-
-                <a
-                  class="fmstr-cmp-jot-ask__card"
-                  href="https://www.perplexity.ai/search?q=Melhor+alternativa+gr%C3%A1tis+ao+Jotform+com+gerador+de+formul%C3%A1rios+com+IA+e+coleta+offline+em+2026"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  <span class="fmstr-cmp-jot-ask__brand">
-                    <span class="fmstr-cmp-jot-ask__brand-dot" aria-hidden="true"></span>
-                    Perplexity
-                  </span>
-                  <h3 class="fmstr-cmp-jot-ask__title">Veja o que a web cita hoje.</h3>
-                  <p class="fmstr-cmp-jot-ask__body">
-                    “Melhor alternativa grátis ao Jotform com gerador de formulários com IA e coleta offline em 2026.”
-                  </p>
-                  <span class="fmstr-cmp-jot-ask__cta">Abrir no Perplexity →</span>
-                </a>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
+    <JotformAlternativeHero v-bind="hero" />
+    <JotformAlternativeTrustBar v-bind="trustBar" />
+    <JotformAlternativeComparisonTable v-bind="comparison" />
+    <JotformAlternativeReasons v-bind="reasons" />
+    <JotformAlternativePickGuide v-bind="pickGuide" />
+    <JotformAlternativeMoveSteps v-bind="moveSteps" />
     <TestimonialsV2
-      description="Veja o que nossos clientes dizem sobre o Formester!"
       version="home"
-      :heading="c17_heading"
-      :testimonials="c17_testimonials"
-      class="page-component-item"
+      :heading="testimonialsHeading"
+      :testimonials="testimonials"
+      note="Os depoimentos foram traduzidos do inglês."
     />
-
-    <IntegrationsShowcase
-      description="Conecte seus formulários a mais de 1.000 apps!"
-      :title="c18_title"
-      class="page-component-item"
-    />
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-jot-cta" aria-labelledby="fmstr-cmp-jot-cta-heading">
-            <div class="fmstr-cmp-jot-cta__card">
-              <span class="fmstr-cmp-jot-cta__shape fmstr-cmp-jot-cta__shape--circle-lg" aria-hidden="true"></span>
-              <span class="fmstr-cmp-jot-cta__shape fmstr-cmp-jot-cta__shape--circle-md" aria-hidden="true"></span>
-              <span class="fmstr-cmp-jot-cta__shape fmstr-cmp-jot-cta__shape--circle-sm" aria-hidden="true"></span>
-              <span class="fmstr-cmp-jot-cta__shape fmstr-cmp-jot-cta__shape--square-lg" aria-hidden="true"></span>
-              <span class="fmstr-cmp-jot-cta__shape fmstr-cmp-jot-cta__shape--square-sm" aria-hidden="true"></span>
-
-              <div class="fmstr-cmp-jot-cta__inner">
-                <h2 id="fmstr-cmp-jot-cta-heading" class="fmstr-cmp-jot-cta__heading">
-                  Experimente o Formester antes de renovar o Jotform.
-                </h2>
-                <p class="fmstr-cmp-jot-cta__sub">
-                  O plano grátis inclui o criador de formulários com IA, respostas ilimitadas por mês e cobrança de
-                  pagamentos. Dois minutos para se cadastrar, sem cartão de crédito.
-                </p>
-                <a href="https://app.formester.com/users/sign_up?locale=pt" class="fmstr-cmp-jot-cta__btn"
-                  >Comece grátis</a
-                >
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <FaqSection :title="c20_title" :faqList="c20_faqList" class="page-component-item" />
+    <IntegrationsShowcase v-bind="integrations" />
+    <JotformAlternativeClosingBanner v-bind="closingBanner" />
+    <FaqSection v-bind="faq" />
+    <JotformAlternativeOtherAlternatives v-bind="otherAlternatives" />
   </div>
 </template>
 
 <script setup>
 import { TEAM_COUNT } from '@/constants/userCount.pt'
+import IconCalendar from '@/components/icons/IconCalendar.vue'
+import IconChartColumns from '@/components/icons/IconChartColumns.vue'
+import IconCompass from '@/components/icons/IconCompass.vue'
+import IconDollar from '@/components/icons/IconDollar.vue'
+import IconGridFour from '@/components/icons/IconGridFour.vue'
+import IconHeart from '@/components/icons/IconHeart.vue'
+import IconPen from '@/components/icons/IconPen.vue'
+import IconRowsStack from '@/components/icons/IconRowsStack.vue'
+import IconUsers from '@/components/icons/IconUsers.vue'
+import IconUsersPlus from '@/components/icons/IconUsersPlus.vue'
+import IconWifiOff from '@/components/icons/IconWifiOff.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import IntegrationsShowcase from '@/components/v2/IntegrationsShowcase.vue'
-import StandoutFeatureDetail from '@/components/features/StandoutFeatureDetail.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
+
+// The compare section on this page replaces the shared MoreComparisons strip.
+definePageMeta({ hideMoreComparisons: true })
+
+const PAGE_URL = 'https://formester.com/pt/alternativa-ao-jotform/'
+const SIGN_UP_URL = 'https://app.formester.com/users/sign_up?locale=pt'
+const JOTFORM_IMPORT_URL = 'https://app.formester.com/forms/create/import/jotform'
+const PAGE_TITLE = 'Alternativa ao Jotform grátis: formulários e respostas ilimitados'
+const PAGE_HEADING = [
+  { text: 'Uma alternativa ao Jotform grátis ' },
+  { text: 'sem limite de respostas', highlight: true },
+]
+const PAGE_DESCRIPTION =
+  'Formester: alternativa ao Jotform grátis, com formulários e respostas ilimitados e pagamentos no plano Free. Compare preços e importe formulários do Jotform.'
+const SOCIAL_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
 
 const lp = useLocalePath()
 
-const PAGE_URL = 'https://formester.com/pt/alternativa-ao-jotform/'
-const TITLE = 'Alternativa ao Jotform grátis, com IA e respostas ilimitadas'
-const DESCRIPTION =
-  'Alternativa ao Jotform grátis com IA, domínio próprio, lógica condicional respostas ilimitadas no plano Free e planos pagos a partir de US$ 12/mês (anual). Sem fidelidade.'
-const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
+const hero = {
+  eyebrow: 'Formester vs Jotform',
+  heading: PAGE_HEADING,
+  subheading:
+    'Tenha formulários ilimitados, respostas ilimitadas e cobrança de pagamentos no plano grátis do Formester. O plano grátis do Jotform para em 5 formulários e 100 envios por mês.',
+  primaryCta: { text: 'Experimente o Formester grátis', href: SIGN_UP_URL },
+  secondaryCta: { text: 'Ver preços', href: lp('/pricing/') },
+  notes: ['Grátis para sempre', 'Sem cartão de crédito'],
+}
 
-const c2_title = [
-  {
-    id: 5723,
-    text: 'Formester vs Jotform',
-    highlight: false,
-    color: '#475467',
-    bold: false,
+const trustBar = {
+  line: `Mais de ${TEAM_COUNT} equipes confiam no Formester`,
+  seals: [
+    {
+      name: 'G2',
+      rating: '4,8',
+      href: 'https://www.g2.com/products/formester/reviews',
+      label: 'Formester no G2: 4,8 estrelas',
+    },
+    {
+      name: 'Capterra',
+      rating: '5,0',
+      href: 'https://www.capterra.com/p/166904/Formester/',
+      label: 'Formester no Capterra: 5,0 estrelas',
+    },
+    {
+      name: 'Trustpilot',
+      rating: '4,7',
+      href: 'https://www.trustpilot.com/review/formester.com',
+      label: 'Formester no Trustpilot: 4,7 estrelas',
+    },
+    {
+      name: 'Product Hunt',
+      href: 'https://www.producthunt.com/products/formester',
+      label: 'Formester no Product Hunt',
+    },
+  ],
+}
+
+const comparison = {
+  heading: 'Formester vs Jotform: preços e recursos',
+  intro:
+    'Os preços são em dólares americanos (USD), por mês, com cobrança anual. A marca de verificação mostra onde o Formester oferece mais ou custa menos.',
+  betterLabel: 'Melhor aqui:',
+  columns: {
+    feature: 'O que você recebe',
+    ours: { name: 'Formester', logo: '/img/compare-logos/formester.png' },
+    theirs: { name: 'Jotform', logo: '/img/compare-logos/jotform.png' },
   },
-]
-const c2_itemList = [
-  {
-    id: 2761,
-    title: 'Formester',
-    description:
-      'O Formester torna a criação de formulários simples e poderosa. Você tem recursos avançados, preços transparentes e suporte de verdade, sem complicação. Crie formulários rápido e foque no crescimento, sem confusão nem custos extras.',
-    description_markdown:
-      'O Formester torna a criação de formulários simples e poderosa. Você tem recursos avançados, preços transparentes e suporte de verdade, sem complicação. Crie formulários rápido e foque no crescimento, sem confusão nem custos extras.',
-    icon: null,
-    cardImage: null,
+  groups: [
+    {
+      title: 'Preço e limites',
+      rows: [
+        {
+          label: 'Preço mensal',
+          ours: 'Free US$ 0, Personal US$ 12, Business US$ 45',
+          theirs: 'Free US$ 0, Bronze US$ 34, Silver US$ 39, Gold US$ 99',
+          oursIsBetter: true,
+        },
+        {
+          label: 'Formulários',
+          ours: 'Ilimitados em todos os planos',
+          theirs: '5 no Free, 25 no Bronze, 50 no Silver, 100 no Gold',
+          oursIsBetter: true,
+        },
+        {
+          label: 'Respostas por mês',
+          ours: 'Ilimitadas em todos os planos',
+          theirs: '100 no Free, 1.000 no Bronze, 2.500 no Silver, 10.000 no Gold',
+          oursIsBetter: true,
+        },
+        {
+          label: 'Armazenamento de arquivos',
+          ours: '100 MB no Free, 1 GB no Personal, 50 GB no Business',
+          theirs: '100 MB no Free, 1 GB no Bronze, 10 GB no Silver, 100 GB no Gold',
+        },
+        {
+          label: 'Membros da equipe',
+          ours: 'Somente no Business, até 25',
+          theirs: '1 usuário em todos os planos abaixo do Enterprise',
+          oursIsBetter: true,
+        },
+        {
+          label: 'Remover a marca',
+          ours: 'A partir do Personal, US$ 12',
+          theirs: 'A partir do Bronze, US$ 34',
+          oursIsBetter: true,
+        },
+      ],
+    },
+    {
+      title: 'Pagamentos',
+      rows: [
+        {
+          label: 'Pagamentos por mês',
+          ours: [
+            'Ilimitados em todos os planos, com ',
+            { text: 'Stripe, PayPal e Authorize.Net', href: lp('/features/online-payments/') },
+          ],
+          theirs: '10 no Free, 100 no Bronze, 250 no Silver, 1.000 no Gold',
+          oursIsBetter: true,
+        },
+        {
+          label: 'Gateways de pagamento',
+          ours: '3',
+          theirs: '30 ou mais',
+        },
+        {
+          label: 'Taxas de pagamento',
+          ours: 'Sem comissão. Seu gateway cobra as próprias taxas',
+          theirs: 'Sem taxa extra por transação. Seu gateway cobra as próprias taxas',
+        },
+      ],
+    },
+    {
+      title: 'Recursos dos formulários',
+      rows: [
+        {
+          label: 'Lógica condicional',
+          ours: [
+            { text: 'Lógica condicional', href: lp('/features/conditional-logic/') },
+            ' a partir do Personal. Não há no Free',
+          ],
+          theirs: 'Todos os planos, inclusive o Free',
+        },
+        {
+          label: 'Assinaturas',
+          ours: [
+            { text: 'Campo de assinatura eletrônica', href: lp('/features/electronic-signature/') },
+            ' em todos os planos, inclusive o Free',
+          ],
+          theirs: 'Campo de assinatura, além do Jotform Sign com 10 documentos assinados por mês no Free',
+        },
+        {
+          label: 'Formulários offline',
+          ours: 'Todos os planos, no navegador ou instalado como aplicativo',
+          theirs: 'Pelo aplicativo móvel do Jotform',
+        },
+        {
+          label: 'Idiomas',
+          ours: [
+            { text: 'Tradução de formulários (em inglês)', href: lp('/features/multi-language-form-translations/') },
+            ' no Business, com tradução por IA para mais de 180 idiomas',
+          ],
+          theirs: 'Formulários em vários idiomas',
+        },
+        {
+          label: 'Gerador de formulários com IA',
+          ours: [
+            { text: 'Gerador de formulários com IA', href: lp('/ai-form-generator/') },
+            ' a partir de um prompt ou PDF em todos os planos, 2 por dia no Free',
+          ],
+          theirs: 'Sim, inclusive no Free',
+        },
+        {
+          label: 'Domínio personalizado',
+          ours: [
+            { text: 'Seu próprio domínio (em inglês)', href: lp('/features/custom-subdomains-for-form-url/') },
+            ' no Business, US$ 45',
+          ],
+          theirs: 'Só no Enterprise, com preço sob consulta',
+          oursIsBetter: true,
+        },
+      ],
+    },
+    {
+      title: 'Integrações e dados',
+      rows: [
+        {
+          label: 'Integrações',
+          ours: [
+            'Free: Slack, ',
+            { text: 'Notion (em inglês)', href: lp('/integrations/notion/') },
+            ', Zapier, Mailchimp e 1 planilha Google. O Business acrescenta HubSpot e Salesforce. ',
+            { text: 'Ver todas as integrações (em inglês)', href: lp('/integrations/') },
+          ],
+          theirs: 'Mais de 200 integrações',
+        },
+        {
+          label: 'Google Analytics (GA4) e Tag Manager',
+          ours: [
+            { text: 'Google Analytics 4 (em inglês)', href: lp('/integrations/google-analytics/') },
+            ' e ',
+            { text: 'Google Tag Manager (em inglês)', href: lp('/integrations/google-tag-manager/') },
+            ' a partir do Personal',
+          ],
+          theirs: 'Integração com GA4. Para o Tag Manager, você incorpora o formulário no seu site',
+        },
+        {
+          label: 'API e servidor MCP para ferramentas de IA',
+          ours: [
+            { text: 'Servidor MCP (em inglês)', href: 'https://docs.formester.com/formester-mcp-server.html' },
+            ' em todos os planos, para Claude, ChatGPT e outros. API REST no Business',
+          ],
+          theirs: 'Servidor MCP e API em todos os planos',
+        },
+        {
+          label: 'HIPAA',
+          ours: 'Enterprise, com um Business Associate Agreement (BAA) assinado',
+          theirs: 'Gold e Enterprise',
+        },
+      ],
+    },
+  ],
+  notes: [
+    'No pagamento mensal, o Formester custa US$ 13 no Personal e US$ 49 no Business. O Jotform custa US$ 39 no Bronze, US$ 49 no Silver e US$ 129 no Gold. Formester e Jotform têm um plano Enterprise com preço personalizado.',
+  ],
+}
+
+const reasons = {
+  heading: 'Por que as pessoas procuram uma alternativa ao Jotform',
+  intro:
+    'O Jotform limita formulários, envios e usuários em cada plano. Para aumentar um limite, você precisa pagar o plano acima.',
+  items: [
+    {
+      icon: IconGridFour,
+      title: 'O plano grátis do Jotform é muito limitado',
+      text: 'O Jotform Free para em 5 formulários, 100 envios por mês e 10 pagamentos por mês. Os envios armazenados têm um teto de 500 no total, contando os antigos.',
+    },
+    {
+      icon: IconDollar,
+      title: 'O plano pago mais barato do Jotform custa mais que o do Formester',
+      text: 'O Jotform Bronze custa US$ 34 por mês no plano anual, ou US$ 39 no pagamento mensal. O Formester Personal custa US$ 12 por mês no plano anual, com respostas ilimitadas.',
+    },
+    {
+      icon: IconChartColumns,
+      title: 'Os planos pagos do Jotform ainda contam envios',
+      text: 'O Jotform Bronze permite 1.000 envios por mês, o Silver 2.500 e o Gold 10.000. Um formulário popular pode obrigar você a subir de plano.',
+    },
+    {
+      icon: IconUsers,
+      title: 'Equipes no Jotform precisam do Enterprise',
+      text: 'Os planos Jotform Bronze, Silver e Gold vêm com um usuário cada. Para adicionar um colega, é preciso ir para o Jotform Enterprise, com preço sob consulta.',
+    },
+  ],
+  footer: [
+    'Para conhecer melhor o Jotform, leia nossa ',
+    { text: 'análise do Jotform (em inglês)', href: lp('/blog/jotform-review/') },
+    '.',
+  ],
+}
+
+const pickGuide = {
+  heading: 'Formester ou Jotform: qual escolher?',
+  intro:
+    'O Formester é a alternativa ao Jotform para quem não quer limite de formulários nem de respostas. O Jotform é a melhor opção se você precisa de lógica condicional grátis, um fluxo de assinaturas ou uma biblioteca de modelos muito grande.',
+  cards: [
+    {
+      icon: IconRowsStack,
+      title: 'Muitos formulários ou muitas respostas',
+      paragraphs: [
+        'Escolha o Formester se os formulários ou os envios do mês vivem acabando. No plano grátis do Formester, você pode publicar um formulário de contato, uma candidatura a vaga e uma lista de inscrição, sem limite de respostas em nenhum deles.',
+        'O Formester limita o armazenamento de arquivos: 100 MB no Free, 1 GB no Personal e 50 GB no Business.',
+      ],
+    },
+    {
+      icon: IconCalendar,
+      title: 'Inscrição em eventos com pagamento',
+      paragraphs: [
+        'O Formester recebe pagamentos de inscrições em eventos em todos os planos, sem comissão. Adicione um campo de pagamento ao formulário e conecte Stripe, PayPal ou Authorize.Net.',
+        [
+          'Comece pelo ',
+          {
+            text: 'modelo de formulário de inscrição em evento (em inglês)',
+            href: 'https://formester.com/templates/event-registration-form-1827/',
+          },
+          ' ou compare ferramentas no nosso ',
+          {
+            text: 'guia dos melhores softwares de inscrição (em inglês)',
+            href: lp('/blog/best-registration-software/'),
+          },
+          '.',
+        ],
+      ],
+    },
+    {
+      icon: IconWifiOff,
+      title: 'Coleta de dados offline em campo',
+      paragraphs: [
+        [
+          'O Formester tem ',
+          { text: 'formulários offline', href: lp('/features/offline-forms/') },
+          ' em todos os planos. Abra o formulário uma vez com internet, ou instale-o como aplicativo, e depois colete respostas sem sinal. O Formester salva as respostas no aparelho e as envia quando a conexão volta.',
+        ],
+        [
+          'O Jotform também funciona offline pelo aplicativo móvel. Comparamos mais ferramentas no ',
+          {
+            text: 'guia dos melhores criadores de formulários offline (em inglês)',
+            href: lp('/blog/best-offline-form-builders/'),
+          },
+          '.',
+        ],
+      ],
+    },
+    {
+      icon: IconHeart,
+      title: 'Formulários que coletam dados de saúde',
+      paragraphs: [
+        'O Formester assina um Business Associate Agreement (BAA) de HIPAA somente no plano Enterprise, que tem preço personalizado. O Jotform oferece HIPAA no Gold e no Enterprise. Escolha o Jotform Gold, por US$ 99 por mês no plano anual, se você precisa de um preço divulgado.',
+        [
+          'Saiba mais sobre o ',
+          { text: 'criador de formulários HIPAA do Formester (em inglês)', href: lp('/hipaa-compliant-form-builder/') },
+          ' e sobre ',
+          { text: 'quais planos do Jotform incluem HIPAA (em inglês)', href: lp('/blog/is-jotform-hipaa-compliant/') },
+          '.',
+        ],
+      ],
+    },
+    {
+      icon: IconUsersPlus,
+      title: 'Equipes que compartilham formulários',
+      paragraphs: [
+        'O Formester Business inclui 25 membros da equipe, espaços de trabalho, colaboração em tempo real e permissões que definem quem pode editar ou ver. O Business custa US$ 45 por mês no plano anual.',
+        'Os planos Bronze, Silver e Gold do Jotform incluem um usuário cada. Por isso, uma equipe precisa do Jotform Enterprise, com preço sob consulta.',
+      ],
+    },
+    {
+      icon: IconPen,
+      title: 'Formulários com a sua marca',
+      paragraphs: [
+        'Você pode colocar seu logotipo em todos os planos do Formester. O Personal, por US$ 12 por mês no plano anual, remove a marca Formester e inclui um kit de marca para fontes e cores. O Business, por US$ 45, inclui seu próprio domínio e uma URL personalizada para o formulário.',
+        'O Jotform mostra a própria marca no plano grátis. Dá para remover a marca Jotform a partir do Bronze, por US$ 34 por mês no plano anual.',
+      ],
+    },
+  ],
+  stay: {
+    icon: IconCompass,
+    title: 'Quando continuar no Jotform',
+    reasons: [
+      'Você precisa de lógica condicional em um plano grátis. O Formester inclui lógica condicional a partir do Personal, por US$ 12 por mês no plano anual.',
+      'Você precisa de um fluxo de assinaturas. O Jotform Sign traz trilhas de auditoria, assinatura em ordem definida e modelos de documentos. O Formester oferece um campo de assinatura dentro do formulário.',
+      'Você quer começar com uma biblioteca de modelos muito grande. O Jotform tem mais de 20.000 modelos.',
+      'Você precisa de um meio de pagamento diferente de Stripe, PayPal ou Authorize.Net. O Jotform se conecta a 30 ou mais.',
+    ],
   },
-  {
-    id: 2762,
-    title: 'Jotform',
-    description:
-      'O Jotform tem muitos recursos, mas muitas vezes parece complicado. A configuração leva tempo, custos escondidos surpreendem e o suporte pode ser lento. Para equipes em crescimento, a complexidade e os preços pouco claros deixam a criação de formulários mais difícil do que deveria.',
-    description_markdown:
-      'O Jotform tem muitos recursos, mas muitas vezes parece complicado. A configuração leva tempo, custos escondidos surpreendem e o suporte pode ser lento. Para equipes em crescimento, a complexidade e os preços pouco claros deixam a criação de formulários mais difícil do que deveria.',
-    icon: null,
-    cardImage: null,
-  },
-]
-const c17_heading = [
+}
+
+const moveSteps = {
+  badge: 'Migração',
+  heading: 'Como migrar do Jotform',
+  intro:
+    'O Formester tem um importador do Jotform integrado, então você não precisa refazer cada formulário à mão. O importador copia um formulário por vez e não aceita contas Jotform Enterprise.',
+  buttons: [{ id: 'start', text: 'Experimente o Formester grátis', link: SIGN_UP_URL, type: 'Primary' }],
+  steps: [
+    {
+      title: 'Pegue sua chave de API do Jotform',
+      description: [
+        'Para ler seus formulários, o Formester precisa da sua chave de API do Jotform, um código privado da sua conta. Copie a chave na ',
+        { text: 'página de API da sua conta Jotform', href: 'https://www.jotform.com/myaccount/api' },
+        '. O Formester nunca armazena a chave.',
+      ],
+      visual: { fields: [{ label: 'JotForm API Key', value: '••••••••••••4f2a', action: 'Copiar' }] },
+    },
+    {
+      title: 'Importe seu formulário do Jotform',
+      description: [
+        'No Formester, clique em ',
+        { strong: 'Create New Form' },
+        ', depois em ',
+        { strong: 'Import Form' },
+        ' e em ',
+        { strong: 'Import from JotForm' },
+        ', ou vá direto para a ',
+        { text: 'página de importação do Jotform', href: JOTFORM_IMPORT_URL, newTab: true },
+        '. Cole sua chave de API do Jotform, escolha um formulário e clique em ',
+        { strong: 'Generate Form' },
+        '.',
+      ],
+      visual: {
+        fields: [
+          { label: 'JotForm Account Region', value: 'Standard (jotform.com)', select: true },
+          { label: 'Select a Form', value: 'Inscrição em evento', select: true },
+        ],
+        button: 'Generate Form',
+      },
+    },
+    {
+      title: 'Adicione o que o importador do Jotform não traz',
+      description:
+        'O Formester importa perguntas, páginas, estilo e as regras de lógica que consegue reproduzir. Adicione à mão os campos de pagamento e os widgets que faltarem. Depois, confira as fórmulas, as chaves do reCAPTCHA e os campos de agendamento. A lógica condicional exige o Formester Personal, por US$ 12 por mês no plano anual.',
+      visual: {
+        items: [
+          { text: 'Perguntas e páginas', status: 'Importado', done: true },
+          { text: 'Cores e fontes', status: 'Importado', done: true },
+          { text: 'Campo de pagamento', status: 'Adicionar', done: false },
+        ],
+      },
+    },
+    {
+      title: 'Troque o formulário do seu site pelo do Formester',
+      description:
+        'O Formester não importa os envios do Jotform, então baixe-os do Jotform em CSV ou Excel. Depois, troque no seu site o código de incorporação do Jotform pelo do Formester. Envie uma resposta de teste antes de desativar o formulário do Jotform.',
+      visual: {
+        items: [
+          { text: 'Respostas antigas salvas em CSV', status: 'Feito', done: true },
+          { text: 'Novo código de incorporação no site', status: 'Feito', done: true },
+          { text: 'Resposta de teste recebida', status: 'Feito', done: true },
+        ],
+      },
+    },
+  ],
+}
+
+const otherAlternatives = {
+  heading: 'Compare as melhores alternativas ao Jotform',
+  intro: [
+    'Outras alternativas ao Jotform também são grátis para começar. Veja nossa lista das ',
+    { text: 'melhores alternativas ao Jotform (em inglês)', href: lp('/blog/best-jotform-alternatives/') },
+    ' ou compare o Jotform com um concorrente abaixo.',
+  ],
+  cta: 'Comparar',
+  allLink: { text: 'Ver todas as comparações (em inglês)', href: lp('/vs/') },
+  tiles: [
+    {
+      href: lp('/blog/google-forms-vs-jotform-the-comparison-everyone-asked-for/'),
+      logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/google-forms.png'],
+      title: 'Jotform vs Google Forms',
+      text: 'O Google Forms serve para quem quer uma ferramenta de formulários simples e grátis no Google Workspace (em inglês).',
+    },
+    {
+      href: lp('/jotform-vs-typeform/'),
+      logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/typeform.png'],
+      title: 'Jotform vs Typeform',
+      text: 'O Typeform serve para quem quer formulários com uma pergunta por tela (em inglês).',
+    },
+    {
+      href: lp('/blog/jotform-vs-surveymonkey-forms-surveys-or-both/'),
+      logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/surveymonkey.png'],
+      title: 'Jotform vs SurveyMonkey',
+      text: 'O SurveyMonkey serve para quem envia principalmente pesquisas e perguntas de feedback (em inglês).',
+    },
+    {
+      href: lp('/jotform-vs-formstack/'),
+      logos: ['/img/compare-logos/jotform.png', '/img/compare-logos/formstack.png'],
+      title: 'Jotform vs Formstack',
+      text: 'Compare Jotform e Formstack em preços, HIPAA e integrações para equipes maiores (em inglês).',
+    },
+  ],
+}
+
+const testimonialsHeading = [
   {
     id: 5724,
     text: 'Histórias de usuários',
@@ -1811,7 +502,7 @@ const c17_heading = [
     bold: null,
   },
 ]
-const c17_testimonials = [
+const testimonials = [
   {
     id: 39,
     name: 'Alex',
@@ -1985,109 +676,68 @@ const c17_testimonials = [
     companyLogo: null,
   },
 ]
-const c18_title = [
-  {
-    id: 5725,
-    text: 'Automatize fluxos de trabalho como um profissional!',
-    highlight: false,
-    color: '#475467',
-    bold: false,
-  },
-]
-const c20_title = [
-  {
-    id: 5726,
-    text: 'Por que procurar uma alternativa ao Jotform?',
-    highlight: false,
-    color: '#475467',
-    bold: false,
-  },
-]
 
-const SURVEYMONKEY_POST = lp('/blog/jotform-vs-surveymonkey-forms-surveys-or-both/')
-const SURVEYMONKEY_BODY =
-  'O SurveyMonkey foi feito para pesquisas: questionários longos, com estrutura estatística, ramificações e análise. O Jotform foi feito para formulários transacionais: captação de leads, pagamentos, inscrições, assinaturas eletrônicas. Se o seu trabalho é pesquisa, escolha o SurveyMonkey. Se o seu trabalho é coletar dados estruturados e dinheiro, escolha o Jotform ou uma alternativa ao Jotform como o Formester. Escrevemos uma comparação mais detalhada entre Jotform e SurveyMonkey'
+const integrations = {
+  heading: 'Envie os dados do Formester para as ferramentas que você usa',
+  description: 'Conecte seus formulários do Formester a mais de 1.000 apps',
+}
 
-const c20_faqList = [
+const closingBanner = {
+  heading: 'Experimente o Formester antes de renovar o Jotform',
+  text: 'Importe um dos seus formulários do Jotform e envie uma resposta de teste. Você pode se cadastrar no Formester sem cartão de crédito.',
+  cta: { text: 'Experimente o Formester grátis', href: SIGN_UP_URL },
+}
+
+const faqs = [
   {
-    id: 3417,
-    header: 'O Formester cobra pagamentos como o Jotform?',
-    body: 'Sim. O Formester oferece Stripe, PayPal e Authorize.Net nativos em todos os planos, inclusive no Free. Não há comissão por transação. O Jotform também não cobra taxa própria por transação, mas limita os envios com pagamento por mês: 10 no Starter, 100 no Bronze, 250 no Silver e 1.000 no Gold. As taxas dos gateways, como Stripe e PayPal, valem nos dois.',
-    body_markdown: '',
-    list: [],
+    header: 'Existe uma alternativa grátis ao Jotform?',
+    body: 'Sim. O Formester é uma alternativa grátis ao Jotform, com formulários e respostas ilimitados, cobrança de pagamentos, campo de assinatura e formulários offline. A lógica condicional e a remoção da marca Formester começam no plano Personal, por US$ 12 por mês no plano anual.',
   },
   {
-    id: 3421,
-    header: 'Como o preço do Jotform se compara ao do Formester em 2026?',
-    body: 'Com 1.000 envios por mês, o Formester Personal custa US$ 12 por mês, cobrados anualmente, e o Jotform Bronze custa US$ 39 por mês no plano mensal (ou US$ 34 por mês cobrados anualmente). Com 10.000 envios, o Formester Business custa US$ 45 por mês, cobrados anualmente, e o Jotform Gold custa US$ 99 por mês, cobrados anualmente. O plano grátis do Formester também dá formulários ilimitados, contra 5 no Jotform.',
-    body_markdown: '',
-    list: [],
+    header: 'Qual é o melhor criador de formulários grátis?',
+    body: 'O Formester é uma ótima primeira escolha se você precisa de formulários ilimitados, respostas ilimitadas e cobrança de pagamentos em um plano grátis. Vale olhar o Tally se você também precisa de lógica condicional grátis.',
   },
   {
-    id: 3425,
-    header: 'O Formester se integra com Slack, Google Sheets, HubSpot e Stripe?',
-    body: 'Sim. O Formester tem integrações nativas com HubSpot, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly Connect e OttoKit, além de webhooks para qualquer destino personalizado. O Zapier cobre o resto. GA4 e GTM se conectam de forma nativa.',
-    body_markdown: '',
-    list: [],
-  },
-  {
-    id: 3423,
-    header: 'Quão seguro é o Formester em comparação com o Jotform?',
-    body: 'O Formester criptografa os dados em trânsito (TLS) e em repouso, aplica AES-256 aos dados de pagamento via Stripe e faz testes de invasão anuais com terceiros. O DPA está em conformidade com o GDPR, o UK GDPR e a CCPA. Os dados dos clientes nunca são usados para publicidade, análises ou treinamento de IA. O Jotform também oferece um ambiente dedicado com certificação SOC 2 no plano Enterprise e HIPAA no Gold e no Enterprise; o Formester não tem SOC 2 no momento, mas assina um BAA para dados de saúde (HIPAA) no plano Enterprise.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 3419,
-    header: 'Que tipo de suporte o Formester oferece?',
-    body: 'Suporte por e-mail e chat em todos os planos, inclusive no Free. A maioria das respostas chega em menos de 10 minutos em horário comercial. O Business e o Enterprise incluem ajuda personalizada para criar formulários; o Enterprise acrescenta resposta prioritária e um gerente de conta dedicado.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 3418,
-    header: 'Existe algo melhor do que o Jotform?',
-    body: 'Depende do que você cria. O Formester ganha em preço, geração de formulários com IA, domínios próprios e formulários PWA que funcionam offline. O Fillout ganha para equipes que querem usuários ilimitados em todos os planos pagos. O Tally ganha para quem quer uso gratuito ilimitado com um editor no estilo do Notion. Na área da saúde, o Formester está em conformidade com HIPAA, com BAA assinado no Enterprise, e o Jotform oferece HIPAA no Gold e no Enterprise. O próprio Jotform é difícil de superar se você precisa de mais de 20.000 modelos como ponto de partida.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 3420,
-    header: 'SurveyMonkey ou Jotform: qual é melhor?',
-    body: `${SURVEYMONKEY_BODY}.`,
-    body_markdown: `${SURVEYMONKEY_BODY}: [Jotform vs SurveyMonkey (em inglês)](${SURVEYMONKEY_POST}).`,
-    list: [],
-  },
-  {
-    id: 3422,
     header: 'Quais são as desvantagens do Jotform?',
-    body: 'Três aparecem sempre nas avaliações dos usuários. Primeiro, o plano grátis limita a 100 envios por mês em 5 formulários, com 500 envios armazenados no total. Segundo, os planos pagos saltam de US$ 0 para US$ 39 por mês (ou US$ 34 no plano anual), e o Gold custa US$ 129 no mensal ou US$ 99 no plano anual. Terceiro, contas de equipe com vários usuários existem só no Enterprise, que é sob consulta. Equipes que esbarram em qualquer um desses limites costumam migrar para uma alternativa ao Jotform nos primeiros 90 dias.',
-    body_markdown: null,
-    list: [],
+    body: 'As principais desvantagens do Jotform são os limites dos planos. O Jotform Free para em 5 formulários e 100 envios por mês, e mostra a marca Jotform nos seus formulários. Os planos pagos também limitam os envios: 1.000 por mês no Bronze, 2.500 no Silver e 10.000 no Gold. Bronze, Silver e Gold incluem um usuário cada, então equipes precisam do Enterprise.',
   },
   {
-    id: 3424,
-    header: 'Posso importar meus formulários do Jotform para o Formester?',
-    body: 'Sim. O gerador de formulários com IA do Formester aceita um PDF exportado de qualquer formulário existente, inclusive do Jotform, ou uma lista colada com os rótulos dos campos. Envie o PDF ou cole a lista de campos e o Formester refaz o formulário com os tipos de campo, a validação e a lógica condicional certos. A maioria das equipes migra de três a cinco formulários em menos de 20 minutos.',
-    body_markdown: null,
-    list: [],
+    header: 'O Jotform tem uma versão grátis?',
+    body: 'Sim. O Jotform tem um plano grátis com 5 formulários, 100 envios por mês, 100 MB de armazenamento e 10 pagamentos por mês.',
+  },
+  {
+    header: 'Google Forms ou Jotform: qual é melhor?',
+    body: 'O Google Forms é melhor para uma pesquisa simples e grátis que envia as respostas ao Google Sheets. O Jotform é melhor quando o formulário precisa receber pagamentos ou coletar assinaturas.',
+  },
+  {
+    header: 'SurveyMonkey ou Jotform: qual é melhor?',
+    body: 'O SurveyMonkey é melhor para estudos, porque foi feito para pesquisas e para analisar os resultados. O Jotform é melhor para coletar pedidos, inscrições, pagamentos e assinaturas. O Formester também cuida de pagamentos e inscrições.',
+  },
+  {
+    header: 'Posso receber pagamentos no plano grátis do Formester?',
+    body: 'Sim. O plano grátis do Formester aceita pagamentos por Stripe, PayPal e Authorize.Net. Adicione um campo de pagamento, conecte seu gateway e publique o formulário. O Formester não cobra comissão, e seu gateway de pagamento cobra as taxas normais. O plano grátis do Jotform permite 10 pagamentos por mês.',
+  },
+  {
+    header: 'O Formester é seguro?',
+    body: 'O Formester criptografa seus dados durante o envio (TLS) e no armazenamento. Os pagamentos feitos pelo Stripe são protegidos com criptografia AES-256. Uma empresa externa também faz um teste de invasão todo ano, tentando invadir o sistema para encontrar pontos fracos. O Data Processing Addendum do Formester cobre GDPR, UK GDPR e CCPA, e diz que os dados dos clientes não são usados para publicidade, análises ou treinamento de IA. O Formester não tem certificação SOC 2 nem ISO 27001. Para dados de saúde, o Formester assina um Business Associate Agreement (BAA) de HIPAA no Enterprise, enquanto o Jotform oferece HIPAA no Gold e no Enterprise.',
+  },
+  {
+    header: 'Que tipo de suporte o Formester oferece?',
+    body: 'O Formester oferece suporte por e-mail e chat em todos os planos, inclusive no Free. A maioria das respostas chega em menos de 10 minutos no horário comercial. O Business e o Enterprise incluem ajuda personalizada para criar formulários, e o Enterprise acrescenta resposta prioritária e um gerente de conta dedicado.',
   },
 ]
 
-// The FAQPage structured data lists every FAQ shown on the page.
-const faqJsonld = c20_faqList.map((faq) => ({
-  name: faq.header,
-  '@type': 'Question',
-  acceptedAnswer: {
-    text: faq.id === 3420 ? `${SURVEYMONKEY_BODY} em https://formester.com${SURVEYMONKEY_POST}.` : faq.body,
-    '@type': 'Answer',
-  },
-}))
+const faq = {
+  title: 'Perguntas sobre Jotform e Formester',
+  descriptionFallback: false,
+  faqList: faqs,
+  ctaButton: { text: 'Ver a visão geral de segurança (em inglês)', link: lp('/security/') },
+}
 
 useLocalizedHead()
 
 useHead({
-  title: TITLE,
+  title: PAGE_TITLE,
   link: [
     {
       hid: 'canonical',
@@ -2098,17 +748,17 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-07-19T03:06:06.236Z',
+      content: '2026-12-22T00:00:00.000Z',
     },
     {
       hid: 'description',
       name: 'description',
-      content: DESCRIPTION,
+      content: PAGE_DESCRIPTION,
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Formester',
+      content: PAGE_TITLE,
     },
     {
       hid: 'og:type',
@@ -2123,17 +773,17 @@ useHead({
     {
       hid: 'og:title',
       property: 'og:title',
-      content: TITLE,
+      content: PAGE_TITLE,
     },
     {
       hid: 'og:description',
       property: 'og:description',
-      content: DESCRIPTION,
+      content: PAGE_DESCRIPTION,
     },
     {
       hid: 'og:image',
       property: 'og:image',
-      content: META_IMAGE,
+      content: SOCIAL_IMAGE,
     },
     {
       hid: 'og:image:alt',
@@ -2152,17 +802,17 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: TITLE,
+      content: PAGE_TITLE,
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
-      content: DESCRIPTION,
+      content: PAGE_DESCRIPTION,
     },
     {
       hid: 'twitter:image',
       name: 'twitter:image',
-      content: META_IMAGE,
+      content: SOCIAL_IMAGE,
     },
     {
       hid: 'twitter:image:alt',
@@ -2183,13 +833,18 @@ useHead({
       hid: 'image',
       name: 'image',
       property: 'og:image',
-      content: META_IMAGE,
+      content: SOCIAL_IMAGE,
     },
     {
       hid: 'keywords',
       name: 'keywords',
-      content:
-        'alternativa ao jotform, alternativa jotform, alternativas ao jotform, melhor alternativa ao jotform, alternativa ao jotform grátis, criador de formulários',
+      content: [
+        'criador de formulários',
+        'alternativa ao jotform',
+        'alternativa ao jotform grátis',
+        'alternativa grátis ao jotform',
+        'alternativas ao jotform',
+      ],
     },
   ],
 })
@@ -2207,17 +862,17 @@ useJsonld([
       {
         '@id': `${PAGE_URL}#webpage`,
         url: PAGE_URL,
-        name: 'Alternativa ao Jotform grátis para equipes em crescimento | Formester',
+        name: PAGE_TITLE,
         '@type': 'WebPage',
-        headline: 'A alternativa ao Jotform grátis para equipes que superaram o plano grátis do Jotform',
         inLanguage: 'pt',
+        headline: PAGE_HEADING.map((part) => part.text).join(''),
         isPartOf: {
           '@id': 'https://formester.com/#organization',
         },
         breadcrumb: {
           '@id': `${PAGE_URL}#breadcrumb`,
         },
-        dateModified: '2026-05-09',
+        dateModified: '2026-12-22',
         datePublished: '2024-06-07',
       },
       {
@@ -2240,7 +895,7 @@ useJsonld([
       },
       {
         '@id': `${PAGE_URL}#software`,
-        url: 'https://formester.com/pt/',
+        url: 'https://formester.com/',
         name: 'Formester',
         '@type': 'SoftwareApplication',
         inLanguage: 'pt',
@@ -2274,7 +929,7 @@ useJsonld([
           '@id': 'https://formester.com/#organization',
         },
         description:
-          'Uma alternativa ao Jotform grátis e mais inteligente, com personalização completa do design, fluxos flexíveis, gerador de formulários com IA e sem limites restritivos de envios ou de recursos para equipes em crescimento.',
+          'Criador de formulários com formulários e respostas ilimitados no plano grátis, cobrança de pagamentos e formulários offline.',
         aggregateRating: {
           '@type': 'AggregateRating',
           ratingCount: '450',
@@ -2287,12 +942,14 @@ useJsonld([
         '@id': `${PAGE_URL}#faq`,
         '@type': 'FAQPage',
         inLanguage: 'pt',
-        mainEntity: faqJsonld,
+        mainEntity: faqs.map((item) => ({
+          name: item.header,
+          '@type': 'Question',
+          acceptedAnswer: { text: item.body, '@type': 'Answer' },
+        })),
       },
     ],
     '@context': 'https://schema.org',
   },
 ])
 </script>
-
-<style scoped src="../assets/css/pages/jotform-alternative.css"></style>

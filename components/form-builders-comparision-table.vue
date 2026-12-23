@@ -7,21 +7,21 @@
       <table class="table text-start comparision__table mx-auto">
         <thead class="comparsion__table-header">
           <tr>
-            <th scope="col"></th>
+            <th scope="col"><span class="visually-hidden">Feature</span></th>
             <th scope="col">
-              <nuxt-img src="/form-building-platforms/jotform.svg" />
+              <nuxt-img src="/form-building-platforms/jotform.svg" alt="Jotform" />
             </th>
             <th scope="col">
-              <nuxt-img src="/form-building-platforms/typeform.svg" />
+              <nuxt-img src="/form-building-platforms/typeform.svg" alt="Typeform" />
             </th>
             <th scope="col">
-              <nuxt-img src="/form-building-platforms/formester.svg" />
+              <nuxt-img src="/form-building-platforms/formester.svg" alt="Formester" />
             </th>
             <th scope="col">
-              <nuxt-img src="/form-building-platforms/formstack.svg" />
+              <nuxt-img src="/form-building-platforms/formstack.svg" alt="Formstack" />
             </th>
             <th scope="col">
-              <nuxt-img src="/form-building-platforms/paperform.svg" />
+              <nuxt-img src="/form-building-platforms/paperform.svg" alt="Paperform" />
             </th>
           </tr>
         </thead>

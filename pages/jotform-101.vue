@@ -28,6 +28,11 @@
     <PopularUseCase heading="Popular Use-Cases of Jotform" :useCases="jotformUseCases" />
     <Limitations heading="Limitations of Jotform" :limitations="jotformLimitations" />
     <FormBuilderComparisionTable heading="Comparing Jotform with Other Leading Form Builders" />
+    <p class="container text-center">
+      Ready to move? See how to
+      <NuxtLink to="/jotform-alternative/" class="jotform-101__link">switch from Jotform</NuxtLink>
+      to Formester.
+    </p>
     <WhyChooseFormester />
     <FAQwithCategories :faqQuestions="jotformFaqs" />
     <CallToActionSection
@@ -211,7 +216,7 @@ const jotformKeyFeatures = [
   {
     title: 'Collaboration and Sharing',
     description:
-      "Jotform's forms are mobile-friendly and adapt to different screen sizes, providing an optimal user experience.",
+      'Team members can work on Jotform forms together with roles, permissions and comments, and you can share a form by link or embed it on a website.',
     img: '/jotform101/key-features/collaboration-and-sharing.svg',
   },
   {
@@ -232,7 +237,7 @@ const jotformStandOutFeatures = [
   {
     title: 'Form Templates',
     description:
-      'Access professionally designed templates for various industries and customize them to fit your needs. As of now, Jotform has a collection of over 10K Templates!',
+      'Access professionally designed templates for various industries and customize them to fit your needs. As of now, Jotform has a collection of 20,000+ templates.',
     img: '/jotform101/what-makes-jotform-stand-out/form.svg',
   },
   {
@@ -271,7 +276,7 @@ const jotformStandOutFeatures = [
   {
     title: 'Excellent Customer Support',
     description:
-      'Jotform provides reliable customer support through various channels, including a help center, community forum, an extensive blog resource and a responsive support team.!',
+      'Jotform provides reliable customer support through various channels, including a help center, community forum, an extensive blog resource and a responsive support team.',
     img: '/jotform101/what-makes-jotform-stand-out/support.svg',
   },
 ]
@@ -297,7 +302,8 @@ const jotformUseCases = [
   },
   {
     title: 'Online Orders and Payments',
-    description: "Simplify event planning and streamline the registration process with Jotform's user-friendly forms.",
+    description:
+      'Take orders with Jotform order forms that list your products and collect payment through a built-in gateway.',
     points: ['Set up Order Forms ', 'Manage Product Catalogues', 'Process Payments Securely'],
     img: '/jotform101/popular-use-case/online-orders-and-payments.svg',
   },
@@ -346,6 +352,15 @@ const jotformLimitations = [
 <style>
 .upper-margin {
   margin-top: 8rem;
+}
+
+.jotform-101__link {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.jotform-101__link:hover {
+  color: var(--violet-500);
 }
 
 @media (max-width: 992px) {
