@@ -1,0 +1,123 @@
+/* Images sit in v-html blocks of child components. */
+.if-page :deep(.if-shot) {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  background: var(--bg-primary);
+}
+.if-page :deep(.step-card .if-shot) {
+  margin-top: var(--space-4);
+}
+
+.if-sample,
+.if-pdf {
+  padding: var(--space-16) var(--space-6);
+}
+.if-sample {
+  background: var(--gray-25, #fcfcfd);
+}
+.if-pdf {
+  background: var(--bg-primary);
+}
+.if-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.if-sample__grid {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: var(--space-12);
+  align-items: start;
+}
+.if-sample__form {
+  box-sizing: border-box;
+  padding: var(--space-6);
+  border: 1px solid var(--border-light);
+  border-radius: var(--r-2xl);
+  background: var(--violet-50);
+}
+.if-sample__form img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+}
+.if-sample__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.if-sample__item {
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--border-light);
+}
+.if-sample__item:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+.if-sample__question {
+  margin: 0 0 var(--space-1);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--fg-1);
+}
+.if-sample__why {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--fg-2);
+}
+
+.if-pdf__grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+.if-pdf__figure {
+  margin: 0;
+}
+.if-pdf__figure figcaption {
+  margin-top: var(--space-3);
+  text-align: center;
+  font-size: 14px;
+  color: var(--fg-2);
+}
+.if-pdf__arrow {
+  color: var(--violet-500);
+}
+.if-pdf__action {
+  margin-top: var(--space-8);
+  text-align: center;
+}
+
+.if-note {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 var(--space-6) var(--space-16);
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--fg-2);
+}
+.if-note a {
+  color: var(--violet-500);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 800px) {
+  .if-sample__grid,
+  .if-pdf__grid {
+    grid-template-columns: 1fr;
+  }
+  .if-pdf__arrow {
+    justify-self: center;
+    transform: rotate(90deg);
+  }
+}
