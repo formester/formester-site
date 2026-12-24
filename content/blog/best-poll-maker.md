@@ -185,7 +185,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_99e2a99609.png" alt="Formester homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>Formester is not a live-polling tool, and it earns its place here for the other half of the category: polls you send as a link and collect over time.</p>
+<p>Formester is not a live-polling tool, and it earns its place here for the other half of the category: polls you send as a link and collect over time. You can build one on our <a href="/poll-maker/">free poll maker</a> page before you sign up.</p>
 
 <p>Nothing is metered. Unlimited forms and unlimited responses come with the free plan, so a poll that gets shared more widely than expected costs the same as one that does not.</p>
 
