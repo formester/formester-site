@@ -255,7 +255,7 @@ publishedAt: "2022-08-22T00:00:00.000Z"
 
 <ul>
 <li><strong>Let visitors use their own phone.</strong> Print a <a href="/features/qr-code-generator/">QR code for your form</a> and put it on your booth.</li>
-<li><strong>Plan for bad Wi-Fi.</strong> Formester's <a href="/features/offline-forms/">offline forms</a> save answers on the device and send them when the connection is back. Open the form once while you are online, before the event starts.</li>
+<li><strong>Plan for bad Wi-Fi.</strong> Formester's <a href="/features/offline-forms/">offline forms</a> save answers on the device and send them when the connection is back. Turn on <strong>Work offline</strong> in the form's settings, then open the form from its own link once while you are online, before the event starts.</li>
 <li><strong>Name the event.</strong> Use a separate copy of the form for each event, so you can see which one brought the best leads.</li>
 </ul>
 
