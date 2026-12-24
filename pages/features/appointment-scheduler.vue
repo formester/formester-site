@@ -2386,7 +2386,7 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'Build an appointment scheduling form with intake questions, conditional logic, file uploads, and two-way Google Calendar sync with Google Meet links. Included on the Formester Business plan.',
+        "Build an appointment scheduling form with intake questions, file uploads, and two-way Google Calendar sync. Included on Formester's Business plan.",
     },
     {
       hid: 'og:site_name',
@@ -2412,7 +2412,7 @@ useHead({
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Build an appointment scheduling form with intake questions, conditional logic, file uploads, and two-way Google Calendar sync with Google Meet links. Included on the Formester Business plan.',
+        "Build an appointment scheduling form with intake questions, file uploads, and two-way Google Calendar sync. Included on Formester's Business plan.",
     },
     {
       hid: 'og:image',
@@ -2442,7 +2442,7 @@ useHead({
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Build an appointment scheduling form with intake questions, conditional logic, file uploads, and two-way Google Calendar sync with Google Meet links. Included on the Formester Business plan.',
+        "Build an appointment scheduling form with intake questions, file uploads, and two-way Google Calendar sync. Included on Formester's Business plan.",
     },
     {
       hid: 'twitter:image',
