@@ -226,7 +226,7 @@ const comparison = {
           ours: [
             'Free: Slack, ',
             { text: 'Notion (em inglês)', href: lp('/integrations/notion/') },
-            ', Zapier, Mailchimp e 1 planilha Google. O Business acrescenta HubSpot e Salesforce. ',
+            ', Zapier, Mailchimp e 1 planilha Google. O Personal acrescenta HubSpot e o Business acrescenta Salesforce. ',
             { text: 'Ver todas as integrações', href: lp('/integrations/') },
           ],
           theirs: 'Mais de 200 integrações',
