@@ -72,7 +72,7 @@ publishedAt: "2026-08-20T05:15:28.068Z"
 
 <h2>1. Formester, the best all-around lead form builder</h2>
 
-<p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/71c0213a7724bebd_lead-form-example-05-demo.webp" alt="Demo request form made in Formester, asking what problem the lead wants to solve, their budget and when they want to start" width="1520" height="1252" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
+<p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_13bcec91de.png" alt="Formester homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
 <p>Formester is a form builder with no cap on forms or responses on any plan, including the free one. When a campaign does well, the extra leads don't raise your price. You can start from a <a href="/templates/lead-generation-form-700/">ready-made lead generation form</a>, or describe the form you want and let AI draft it.</p>
 
