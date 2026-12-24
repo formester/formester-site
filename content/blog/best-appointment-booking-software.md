@@ -167,7 +167,7 @@ If you already live in Google Calendar and only book one type of 30-minute call,
 Formester is an online form builder with a native Appointment Scheduler field built directly into the form. Instead of sending a client one link to fill out an intake form and a second link to book a time, Formester puts intake questions, conditional logic, file uploads, payments, and calendar booking in one flow.
 
 - **Best for:** Clinics, law firms, consultants, agencies, and service teams that need intake data, file uploads, or lead qualification before someone picks a slot.
-- **Free plan:** Formester's Free ($0) and Personal ($12 per month billed yearly) plans include unlimited forms, responses, and a Calendly embed field, while Formester's native Appointment Scheduler field requires the Business plan.
+- **Free plan:** Formester's Free ($0) and Personal ($12 per month billed yearly) plans include unlimited forms and responses. Appointment scheduling, native or through Calendly, needs the Business plan.
 - **Paid pricing:** Business starts at $45 per month billed yearly ($49 per month billed monthly) and includes the native Scheduler field, 25 team members, 50 GB file storage, API access, PDF exports, and unlimited webhooks.
 - **Main limit:** There is no free tier for scheduling, Outlook calendar sync is marked coming soon, and Formester does not offer multi-staff round-robin calendars or a standalone booking storefront.
 
