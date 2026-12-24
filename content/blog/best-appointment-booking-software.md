@@ -34,18 +34,23 @@ Picking the best appointment scheduling software comes down to how your business
 
 An online booking system only saves time if its free tier or entry plan matches how you work. Check the free plan caps, starting paid prices, and calendar sync support across all 10 appointment scheduling tools before you commit.
 
-| Tool | Best for | Free plan limit | First paid price | Calendar sync |
-|---|---|---|---|---|
-| **Formester** | Intake forms, conditional logic, and booking in one form | Unlimited forms and responses; booking on Business | $45/mo (yearly) / $49/mo (Business) | Two-way Google Calendar + Google Meet |
-| **Calendly** | Quick 1:1 sales and client calls | 1 user, 1 event type, 1 calendar | $10/seat/mo (yearly) | Google, Outlook, Exchange |
-| **Setmore** | Small teams needing free seats | Up to 4 users, unlimited bookings (no 2-way sync or SMS) | $5/user/mo (yearly) | Google, Outlook (paid for 2-way) |
-| **Square Appointments** | Salons and in-person services | 1 location, unlimited bookings (card fees apply) | $49/location/mo | Google Calendar |
-| **Acuity Scheduling** | Service businesses needing intake and packages | None (7-day free trial) | $16/mo (yearly) / $20/mo | Google, Outlook, iCloud |
-| **Cal.com** | Solo users wanting unlimited free links | 1 user, unlimited event types and bookings | $12/user/mo (yearly) / $16/mo | Google, Outlook, Apple, CalDAV |
-| **Zoho Bookings** | Teams already using Zoho CRM or Zoho One | 1 user, 1 event type, 1 synced calendar | $6/user/mo (yearly) / $8/mo | Google, Outlook, Zoho |
-| **SimplyBook.me** | Service businesses wanting a booking website | 10 bookings/mo, 1 provider, 1 custom feature | €11.90/mo (yearly) / €13.90/mo | Google, Outlook |
-| **YouCanBookMe** | Solo professionals and educators | 30 bookings/mo, 1 calendar, 1 booking page | $9/mo (discounts on annual) | Google, Outlook, Fastmail |
-| **Google Calendar** | Gmail users wanting a basic free link | 1 booking page, no reminders or Stripe | ~$14/user/mo (Workspace Business Standard) | Google Calendar only |
+<div class="table-wrap">
+<table>
+<thead><tr><th>Tool</th><th>Best for</th><th>Free plan limit</th><th>First paid price</th><th>Calendar sync</th></tr></thead>
+<tbody>
+<tr><td><strong>Formester</strong></td><td>Intake forms, conditional logic, and booking in one form</td><td>Unlimited forms and responses; booking on Business</td><td>$45/mo (yearly) / $49/mo (Business)</td><td>Two-way Google Calendar + Google Meet</td></tr>
+<tr><td><strong>Calendly</strong></td><td>Quick 1:1 sales and client calls</td><td>1 user, 1 event type, 1 calendar</td><td>$10/seat/mo (yearly)</td><td>Google, Outlook, Exchange</td></tr>
+<tr><td><strong>Setmore</strong></td><td>Small teams needing free seats</td><td>Up to 4 users, unlimited bookings (no 2-way sync or SMS)</td><td>$5/user/mo (yearly)</td><td>Google, Outlook (paid for 2-way)</td></tr>
+<tr><td><strong>Square Appointments</strong></td><td>Salons and in-person services</td><td>1 location, unlimited bookings (card fees apply)</td><td>$49/location/mo</td><td>Google Calendar</td></tr>
+<tr><td><strong>Acuity Scheduling</strong></td><td>Service businesses needing intake and packages</td><td>None (7-day free trial)</td><td>$16/mo (yearly) / $20/mo</td><td>Google, Outlook, iCloud</td></tr>
+<tr><td><strong>Cal.com</strong></td><td>Solo users wanting unlimited free links</td><td>1 user, unlimited event types and bookings</td><td>$12/user/mo (yearly) / $16/mo</td><td>Google, Outlook, Apple, CalDAV</td></tr>
+<tr><td><strong>Zoho Bookings</strong></td><td>Teams already using Zoho CRM or Zoho One</td><td>1 user, 1 event type, 1 synced calendar</td><td>$6/user/mo (yearly) / $8/mo</td><td>Google, Outlook, Zoho</td></tr>
+<tr><td><strong>SimplyBook.me</strong></td><td>Service businesses wanting a booking website</td><td>10 bookings/mo, 1 provider, 1 custom feature</td><td>€11.90/mo (yearly) / €13.90/mo</td><td>Google, Outlook</td></tr>
+<tr><td><strong>YouCanBookMe</strong></td><td>Solo professionals and educators</td><td>30 bookings/mo, 1 calendar, 1 booking page</td><td>$9/mo (discounts on annual)</td><td>Google, Outlook, Fastmail</td></tr>
+<tr><td><strong>Google Calendar</strong></td><td>Gmail users wanting a basic free link</td><td>1 booking page, no reminders or Stripe</td><td>~$14/user/mo (Workspace Business Standard)</td><td>Google Calendar only</td></tr>
+</tbody>
+</table>
+</div>
 
 *Pricing reflects published entry tiers as of December 2026 and excludes payment processor fees.*
 
@@ -191,7 +196,7 @@ Choosing client booking software is much easier once you separate what you actua
 
 If you want clients to answer intake questions, upload documents, and book a time slot in one place, you can build an appointment scheduling form directly in Formester on the Business plan. Watch the walkthrough below to see the native Scheduler setup in action:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/JY2VZiUF-mo" title="How to Set Up Appointment Scheduling in Formester" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="100%" height="315" src="https://www.youtube.com/embed/JY2VZiUF-mo" title="How to Set Up Appointment Scheduling in Formester" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Follow these steps to create your booking form in Formester:
 
