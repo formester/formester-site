@@ -297,7 +297,7 @@ const readyPrompt = ({ question, answers, several }) =>
 
 // Real screenshots from the Formester app (demo data).
 const shot = (file, width, height, alt) =>
-  `<img src='/images/poll-maker/${file}.webp' alt='${alt}' width='${width}' height='${height}' loading='lazy' class='pm-shot' />`
+  `<img src='https://formester-strapi.s3.ap-south-1.amazonaws.com/${file}.webp' alt='${alt}' width='${width}' height='${height}' loading='lazy' class='pm-shot' />`
 
 const howButtons = [{ id: 1, link: SIGN_UP_URL, text: 'Create a free poll', type: 'Primary' }]
 const howSteps = [
@@ -307,7 +307,7 @@ const howSteps = [
     description:
       'Ask one thing, and keep the answers short. The poll generator above drafts both for you. In a blank form, add a Single Choice field and type them in.',
     rawHtml: shot(
-      'step-1-question',
+      '90a9656ce9b8e681_poll_maker_step_1_question',
       930,
       690,
       'A poll question in the Formester builder asking where to go for lunch on Friday, with the answers pizza, sushi, tacos and salad',
@@ -319,7 +319,7 @@ const howSteps = [
     description:
       'Let people pick one answer or several. You can cap how many they choose, and mix up the order so the first answer doesn’t get extra votes.',
     rawHtml: shot(
-      'step-2-options',
+      '19e34bd30451935f_poll_maker_step_2_options',
       790,
       625,
       'Multiple Choice settings in Formester with Randomize Options on and a selection limit of 2',
@@ -331,7 +331,7 @@ const howSteps = [
     description:
       'Set a closing date, or close the poll after a number of votes. This is also where you block repeat votes.',
     rawHtml: shot(
-      'step-3-settings',
+      '0369bdebe8d8ab79_poll_maker_step_3_settings',
       650,
       720,
       'Access settings in Formester: form open date, form close date, submission limit, and Prevent duplicate submissions turned on',
@@ -343,7 +343,7 @@ const howSteps = [
     description:
       'You need a free account to publish, so your votes are saved. Then open the Share tab to copy the link or make a QR code.',
     rawHtml: shot(
-      'step-4-share',
+      '69cf7638ebceeb23_poll_maker_step_4_share',
       1040,
       735,
       'The Share tab in Formester with the poll link, a Generate QR Code button, and social share icons',
@@ -408,7 +408,7 @@ const pictureRows = [
       { text: 'Let people pick one picture or several.' },
     ],
     mediaHtml: shot(
-      'picture-poll',
+      '43796169bcd5604c_poll_maker_picture_poll',
       1420,
       660,
       'A picture poll made in Formester asking which of three café logos to use, with the oak leaf logo selected',
@@ -476,7 +476,7 @@ const resultsRows = [
       { text: 'Download a chart as an image, or the full summary as a PDF.' },
     ],
     mediaHtml: shot(
-      'results-owner',
+      '119815a9a9dd23c8_poll_maker_results_owner',
       1660,
       890,
       'Poll results in Formester: sushi 36%, tacos 31%, pizza 23% and salad 10% of 39 votes',
@@ -490,7 +490,7 @@ const resultsRows = [
       { text: 'Keep it off when early results could sway later votes.' },
     ],
     mediaHtml: shot(
-      'results-voter',
+      'b1ee57be6893a6e7_poll_maker_results_voter',
       1360,
       1020,
       'The results page a voter sees in Formester, with their own answer, tacos, marked in a darker bar',

@@ -306,7 +306,7 @@ const readyPrompt = ({ question, answers, several }) =>
 
 // Real screenshots from the Formester app (demo data).
 const shot = (file, width, height, alt) =>
-  `<img src='/images/poll-maker/${file}.webp' alt='${alt}' width='${width}' height='${height}' loading='lazy' class='pm-shot' />`
+  `<img src='https://formester-strapi.s3.ap-south-1.amazonaws.com/${file}.webp' alt='${alt}' width='${width}' height='${height}' loading='lazy' class='pm-shot' />`
 
 const howButtons = [{ id: 1, link: SIGN_UP_URL, text: 'Crear una votación gratis', type: 'Primary' }]
 const howSteps = [
@@ -316,7 +316,7 @@ const howSteps = [
     description:
       'Pregunta una sola cosa y usa respuestas cortas. La IA de arriba escribe las dos cosas por ti. En un formulario en blanco, agrega un campo “Single Choice” y escríbelas.',
     rawHtml: shot(
-      'step-1-question',
+      '90a9656ce9b8e681_poll_maker_step_1_question',
       930,
       690,
       'Una pregunta de votación en el editor de Formester sobre a dónde ir a comer el viernes, con las respuestas pizza, sushi, tacos y ensalada',
@@ -328,7 +328,7 @@ const howSteps = [
     description:
       'Permite elegir una respuesta o varias. Puedes limitar cuántas se eligen y mezclar el orden para que la primera respuesta no reciba votos de más.',
     rawHtml: shot(
-      'step-2-options',
+      '19e34bd30451935f_poll_maker_step_2_options',
       790,
       625,
       'Ajustes de opción múltiple en Formester, con el orden aleatorio activado y un límite de 2 respuestas',
@@ -340,7 +340,7 @@ const howSteps = [
     description:
       'Define una fecha de cierre o cierra la votación al llegar a cierto número de votos. Aquí también bloqueas los votos repetidos.',
     rawHtml: shot(
-      'step-3-settings',
+      '0369bdebe8d8ab79_poll_maker_step_3_settings',
       650,
       720,
       'Ajustes de acceso en Formester: fecha de apertura, fecha de cierre, límite de envíos y el bloqueo de envíos duplicados activado',
@@ -352,7 +352,7 @@ const howSteps = [
     description:
       'Necesitas una cuenta gratis para publicar, así tus votos quedan guardados. Luego abre la pestaña “Share” para copiar el enlace o crear un código QR.',
     rawHtml: shot(
-      'step-4-share',
+      '69cf7638ebceeb23_poll_maker_step_4_share',
       1040,
       735,
       'La pestaña para compartir en Formester, con el enlace de la votación, un botón para generar el código QR e iconos de redes sociales',
@@ -422,7 +422,7 @@ const pictureRows = [
       { text: 'Permite elegir una imagen o varias.' },
     ],
     mediaHtml: shot(
-      'picture-poll',
+      '43796169bcd5604c_poll_maker_picture_poll',
       1420,
       660,
       'Una votación con imágenes hecha en Formester que pregunta cuál de tres logos de café usar, con el logo de la hoja de roble elegido',
@@ -490,7 +490,7 @@ const resultsRows = [
       { text: 'Descarga un gráfico como imagen o todo el resumen como PDF.' },
     ],
     mediaHtml: shot(
-      'results-owner',
+      '119815a9a9dd23c8_poll_maker_results_owner',
       1660,
       890,
       'Resultados de una votación en Formester: sushi 36%, tacos 31%, pizza 23% y ensalada 10% de 39 votos',
@@ -504,7 +504,7 @@ const resultsRows = [
       { text: 'Déjalo desactivado cuando los primeros resultados puedan influir en los votos siguientes.' },
     ],
     mediaHtml: shot(
-      'results-voter',
+      'b1ee57be6893a6e7_poll_maker_results_voter',
       1360,
       1020,
       'La página de resultados que ve quien vota en Formester, con su propia respuesta, tacos, marcada con una barra más oscura',

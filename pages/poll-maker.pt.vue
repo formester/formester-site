@@ -307,7 +307,7 @@ const readyPrompt = ({ question, answers, several }) =>
 
 // Real screenshots from the Formester app (demo data).
 const shot = (file, width, height, alt) =>
-  `<img src='/images/poll-maker/${file}.webp' alt='${alt}' width='${width}' height='${height}' loading='lazy' class='pm-shot' />`
+  `<img src='https://formester-strapi.s3.ap-south-1.amazonaws.com/${file}.webp' alt='${alt}' width='${width}' height='${height}' loading='lazy' class='pm-shot' />`
 
 const howButtons = [{ id: 1, link: SIGN_UP_URL, text: 'Criar enquete grátis', type: 'Primary' }]
 const howSteps = [
@@ -317,7 +317,7 @@ const howSteps = [
     description:
       'Pergunte uma coisa só e use respostas curtas. A IA acima escreve as duas coisas para você. Em um formulário em branco, adicione um campo “Single Choice” e digite as respostas.',
     rawHtml: shot(
-      'step-1-question',
+      '90a9656ce9b8e681_poll_maker_step_1_question',
       930,
       690,
       'Uma pergunta de enquete no editor do Formester sobre onde almoçar na sexta-feira, com as respostas pizza, sushi, tacos e salada',
@@ -329,7 +329,7 @@ const howSteps = [
     description:
       'Permita uma resposta ou várias. Você pode limitar quantas são escolhidas e misturar a ordem, para a primeira resposta não receber votos a mais.',
     rawHtml: shot(
-      'step-2-options',
+      '19e34bd30451935f_poll_maker_step_2_options',
       790,
       625,
       'Configurações de múltipla escolha no Formester, com a ordem aleatória ativada e limite de 2 respostas',
@@ -341,7 +341,7 @@ const howSteps = [
     description:
       'Defina uma data de encerramento ou feche a enquete depois de certo número de votos. Aqui você também bloqueia votos repetidos.',
     rawHtml: shot(
-      'step-3-settings',
+      '0369bdebe8d8ab79_poll_maker_step_3_settings',
       650,
       720,
       'Configurações de acesso no Formester: data de abertura, data de fechamento, limite de envios e o bloqueio de envios duplicados ativado',
@@ -353,7 +353,7 @@ const howSteps = [
     description:
       'Você precisa de uma conta grátis para publicar, assim seus votos ficam salvos. Depois, abra a aba “Share” para copiar o link ou criar um QR code.',
     rawHtml: shot(
-      'step-4-share',
+      '69cf7638ebceeb23_poll_maker_step_4_share',
       1040,
       735,
       'A aba de compartilhamento no Formester com o link da enquete, um botão para gerar o QR code e ícones de redes sociais',
@@ -423,7 +423,7 @@ const pictureRows = [
       { text: 'Permita escolher uma imagem ou várias.' },
     ],
     mediaHtml: shot(
-      'picture-poll',
+      '43796169bcd5604c_poll_maker_picture_poll',
       1420,
       660,
       'Uma enquete com imagens feita no Formester perguntando qual de três logos de café usar, com o logo da folha de carvalho selecionado',
@@ -495,7 +495,7 @@ const resultsRows = [
       { text: 'Baixe um gráfico como imagem ou o resumo inteiro em PDF.' },
     ],
     mediaHtml: shot(
-      'results-owner',
+      '119815a9a9dd23c8_poll_maker_results_owner',
       1660,
       890,
       'Resultados de uma enquete no Formester: sushi 36%, tacos 31%, pizza 23% e salada 10% de 39 votos',
@@ -509,7 +509,7 @@ const resultsRows = [
       { text: 'Deixe desativado quando os primeiros resultados puderem influenciar os próximos votos.' },
     ],
     mediaHtml: shot(
-      'results-voter',
+      'b1ee57be6893a6e7_poll_maker_results_voter',
       1360,
       1020,
       'A página de resultados que quem vota vê no Formester, com a própria resposta, tacos, marcada em uma barra mais escura',

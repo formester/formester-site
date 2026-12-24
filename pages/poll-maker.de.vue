@@ -303,7 +303,7 @@ const readyPrompt = ({ question, answers, several }) =>
 
 // Real screenshots from the Formester app (demo data).
 const shot = (file, width, height, alt) =>
-  `<img src='/images/poll-maker/${file}.webp' alt='${alt}' width='${width}' height='${height}' loading='lazy' class='pm-shot' />`
+  `<img src='https://formester-strapi.s3.ap-south-1.amazonaws.com/${file}.webp' alt='${alt}' width='${width}' height='${height}' loading='lazy' class='pm-shot' />`
 
 const howButtons = [{ id: 1, link: SIGN_UP_URL, text: 'Kostenlos Abstimmung erstellen', type: 'Primary' }]
 const howSteps = [
@@ -313,7 +313,7 @@ const howSteps = [
     description:
       'Fragen Sie nur eine Sache und halten Sie die Antworten kurz. Die KI oben schreibt beides für Sie. In einem leeren Formular fügen Sie ein Feld „Einfachauswahl“ hinzu und tippen die Antworten ein.',
     rawHtml: shot(
-      'step-1-question',
+      '90a9656ce9b8e681_poll_maker_step_1_question',
       930,
       690,
       'Eine Abstimmungsfrage im Formester-Editor: Wohin zum Mittagessen am Freitag, mit den Antworten Pizza, Sushi, Tacos und Salat',
@@ -325,7 +325,7 @@ const howSteps = [
     description:
       'Erlauben Sie eine Antwort oder mehrere. Sie können die Zahl der Antworten begrenzen und die Reihenfolge mischen, damit die erste Antwort keine zusätzlichen Stimmen bekommt.',
     rawHtml: shot(
-      'step-2-options',
+      '19e34bd30451935f_poll_maker_step_2_options',
       790,
       625,
       'Einstellungen für die Mehrfachauswahl in Formester, mit zufälliger Reihenfolge und höchstens 2 Antworten',
@@ -337,7 +337,7 @@ const howSteps = [
     description:
       'Legen Sie ein Enddatum fest oder schließen Sie die Abstimmung nach einer bestimmten Zahl von Stimmen. Hier verhindern Sie auch doppelte Stimmen.',
     rawHtml: shot(
-      'step-3-settings',
+      '0369bdebe8d8ab79_poll_maker_step_3_settings',
       650,
       720,
       'Zugriffseinstellungen in Formester: Öffnungsdatum, Schließungsdatum, Einreichungslimit und die eingeschaltete Sperre für doppelte Einreichungen',
@@ -349,7 +349,7 @@ const howSteps = [
     description:
       'Zum Veröffentlichen brauchen Sie ein kostenloses Konto, damit Ihre Stimmen gespeichert werden. Öffnen Sie dann den Tab „Teilen“, um den Link zu kopieren oder einen QR-Code zu erstellen.',
     rawHtml: shot(
-      'step-4-share',
+      '69cf7638ebceeb23_poll_maker_step_4_share',
       1040,
       735,
       'Der Tab zum Teilen in Formester mit dem Link zur Abstimmung, einem Button für den QR-Code und Symbolen für soziale Netzwerke',
@@ -423,7 +423,7 @@ const pictureRows = [
       { text: 'Erlauben Sie ein Bild oder mehrere.' },
     ],
     mediaHtml: shot(
-      'picture-poll',
+      '43796169bcd5604c_poll_maker_picture_poll',
       1420,
       660,
       'Eine Abstimmung mit Bildern in Formester: Welches von drei Café-Logos soll es sein? Das Logo mit dem Eichenblatt ist ausgewählt',
@@ -491,7 +491,7 @@ const resultsRows = [
       { text: 'Laden Sie ein Diagramm als Bild oder die ganze Zusammenfassung als PDF herunter.' },
     ],
     mediaHtml: shot(
-      'results-owner',
+      '119815a9a9dd23c8_poll_maker_results_owner',
       1660,
       890,
       'Ergebnisse einer Abstimmung in Formester: Sushi 36 %, Tacos 31 %, Pizza 23 % und Salat 10 % von 39 Stimmen',
@@ -505,7 +505,7 @@ const resultsRows = [
       { text: 'Lassen Sie ihn aus, wenn frühe Ergebnisse spätere Stimmen beeinflussen könnten.' },
     ],
     mediaHtml: shot(
-      'results-voter',
+      'b1ee57be6893a6e7_poll_maker_results_voter',
       1360,
       1020,
       'Die Ergebnisseite, wie Teilnehmende sie in Formester sehen. Ihre eigene Antwort, Tacos, ist mit einem dunkleren Balken markiert',
