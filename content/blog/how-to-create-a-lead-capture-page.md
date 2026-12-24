@@ -25,6 +25,16 @@ A lead capture page is a web page with one job: to collect contact details, such
 
 The steps below use Formester, an online form builder with a free plan. You don't need to write any code.
 
+<div class="tldr">
+<p>Quick answer</p>
+<ul>
+<li><strong>To create a lead capture page:</strong> make a simple web page, add a short form in your brand colors, publish and embed the form, test and publish the page, then share the link. <a href="#step-1-create-a-clean-web-page">Start with the web page</a>.</li>
+<li><strong>What to ask:</strong> a name and an email address are often enough. <a href="#step-2-create-your-lead-capture-form-in-formester">Create the form</a>.</li>
+<li><strong>If you don't have a website:</strong> put your headline and offer above the first question of a Formester form, then share the form's own link. <a href="#step-6-share-your-lead-capture-page">See where to share it</a>.</li>
+<li><strong>If your page gets visitors but few leads:</strong> look at your offer first, then at the number of questions. <a href="#why-lead-capture-pages-work">See why lead capture pages work</a>.</li>
+</ul>
+</div>
+
 ## Step 1: Create a Clean Web Page
 
 Start with a simple page in the website builder you already use. Visitors should see the offer and the form first, so leave out menus, extra links and long sections.

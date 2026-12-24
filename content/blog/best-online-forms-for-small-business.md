@@ -23,7 +23,17 @@ publishedAt: "2024-11-26T11:42:27.707Z"
 
 <p>You run a small business, so questions, orders and bookings reach you by phone, email and social media. Details go missing, and you type the same things twice. An online form asks for everything you need at once and keeps the answers together.</p>
 
-<p>You don't need every form on day one. The best online forms for your small business are the ones that replace a job you now do by hand. Start with a contact form and a lead form, then add an order or booking form if you sell that way.</p>
+<p>You don't need every form on day one. The best online forms for your small business are the ones that replace a job you now do by hand.</p>
+
+<div class="tldr">
+<p>Quick answer</p>
+<ul>
+<li><strong>Start with:</strong> a <a href="#1-contact-forms">contact form</a> for questions and a <a href="#2-lead-generation-forms">lead form</a> for people who may buy.</li>
+<li><strong>If you sell or take bookings:</strong> add an <a href="#3-order-forms">order form</a> or an <a href="#7-appointment-forms">appointment form</a>.</li>
+<li><strong>To hear from customers:</strong> send a <a href="#4-feedback-forms">feedback form</a> after a sale or visit, or a <a href="#6-survey-forms">survey</a> when you want to ask many customers the same questions. <a href="#best-online-forms-for-small-businesses">See all 10 forms</a>.</li>
+<li><strong>To choose a form builder:</strong> check its response limits, payment options and connections, and how a form works on your phone. <a href="#how-to-choose-a-form-builder-for-a-small-business">See what to look for</a>.</li>
+</ul>
+</div>
 
 <h2 id="why-are-online-forms-important-for-small-businesses">Why Are Online Forms Important for Small Businesses?</h2>
 

@@ -22,7 +22,15 @@ publishedAt: "2022-08-22T00:00:00.000Z"
 
 <p>Your website gets visitors, but many of them leave without telling you who they are. A lead generation form gives them a reason and a place to leave their details. A form that asks too much makes some people give up, but you still need enough detail to know who to call first.</p>
 
-<p>Open and copy any of the 10 lead generation form examples below, or follow the four steps after them to create your own.</p>
+<div class="tldr">
+<p>Quick answer</p>
+<ul>
+<li><strong>What it is:</strong> a lead generation form, also called a lead capture form, collects contact details from people who may want to buy from you. <a href="#what-is-a-lead-generation-form">Read the full definition</a>.</li>
+<li><strong>To copy one:</strong> choose from 10 free forms, from a two-question signup to a ten-question demo request. <a href="#lead-generation-form-examples">See the lead form examples</a>.</li>
+<li><strong>To create one:</strong> copy a template, keep only the questions you need, choose where new leads go, then publish the form and add it to your page. <a href="#how-to-create-a-lead-capture-form">Follow the lead form steps</a>.</li>
+<li><strong>After someone submits it:</strong> reply right away and send the lead to your CRM. <a href="#after-someone-submits-a-lead-form">See what to do with new leads</a>.</li>
+</ul>
+</div>
 
 <h2 id="what-is-a-lead-generation-form">What is a lead generation form?</h2>
 

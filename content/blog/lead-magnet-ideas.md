@@ -23,7 +23,16 @@ Someone may like your website but not be ready to hire a coach yet. If they leav
 
 A lead magnet is a free resource you offer in exchange for someone's contact details. For a coach, it could be a checklist, a short guide, a video or [a quiz](/blog/how-to-use-entertainment-quizzes-for-website-engagement-lead-generation/) that helps with one small problem.
 
-If you aren't sure where to start, make a one-page checklist or a short quiz. Both are quick to finish, for you and for the person who gets them.
+<div class="tldr">
+<p>Quick answer</p>
+<ul>
+<li><strong>If you aren't sure where to start:</strong> make a one-page <a href="#1-checklists-and-cheat-sheets">checklist</a> or a short <a href="#5-diagnostic-quizzes-and-assessments">quiz</a>. Both are quick to finish, for you and for the person who gets them.</li>
+<li><strong>To match your coaching:</strong> try templates or calculators for business clients, and short challenges or workout plans for fitness clients. <a href="#how-to-choose-the-right-lead-magnet-for-your-coaching-niche">See ideas for each type of coach</a>.</li>
+<li><strong>To deliver your lead magnet:</strong> build a page with a sign-up form, and set up an automatic email that sends the link. <a href="#how-to-create-and-deliver-your-lead-magnet">See how to set it up</a>.</li>
+<li><strong>To follow up:</strong> answer a common question a day later, and invite the person to book a call two days after that. <a href="#a-lead-magnet-email-sequence-for-coaches">See the email sequence</a>.</li>
+<li><strong>Tools you need:</strong> a form builder, an email tool and an online folder for the file. <a href="#tools-coaches-need-to-manage-lead-magnets">See the tools</a>.</li>
+</ul>
+</div>
 
 ## Why Lead Magnets Matter for Coaches
 

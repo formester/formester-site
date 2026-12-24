@@ -22,7 +22,15 @@ Someone on your website has a question. If they can't find a quick way to ask it
 
 A contact form lets visitors write to you without leaving the page, and every message reaches you with the same details. It can also bring you leads, and you can go further with a [lead capture page](/blog/how-to-create-a-lead-capture-page/).
 
-If you want to start from a finished form, copy a [contact form template](/templates/contact-form/).
+<div class="tldr">
+<p>Quick answer</p>
+<ul>
+<li><strong>What it is:</strong> a contact form is a short form on your website that sends you a visitor's message. <a href="#what-is-a-contact-form">Read the full definition</a>.</li>
+<li><strong>Which type you need:</strong> use an inquiry form for questions before a sale and a support form for customers who need help. <a href="#types-of-contact-forms">See all five types</a>.</li>
+<li><strong>To create one:</strong> copy a <a href="/templates/contact-form/">contact form template</a>, ask for a name, email address, subject and message, choose who gets an email about each message, then publish the form and embed it. <a href="#how-to-create-a-contact-form-using-formester">Follow the contact form steps</a>.</li>
+<li><strong>If you have your own HTML form:</strong> you need a contact form endpoint, the web address that receives the answers. <a href="#what-is-a-contact-form-endpoint">See how an endpoint works</a>.</li>
+</ul>
+</div>
 
 ## What is a Contact Form?
 

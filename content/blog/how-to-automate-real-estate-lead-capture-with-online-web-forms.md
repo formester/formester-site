@@ -22,6 +22,16 @@ publishedAt: "2025-02-06T07:12:53.745Z"
 
 <p>You need one online form and a CRM to set this up. The four steps below use Formester, and the free plan is enough to start.</p>
 
+<div class="tldr">
+<p>Quick answer</p>
+<ul>
+<li><strong>To automate real estate lead capture:</strong> create a short form, connect it to your CRM, add it to your website, then send a test lead. <a href="#how-to-automate-real-estate-lead-capture">Follow the automation steps</a>.</li>
+<li><strong>To pick a form:</strong> copy a free template for property enquiries, buyers, open houses or rentals. <a href="#real-estate-lead-capture-forms">Compare the real estate forms</a>.</li>
+<li><strong>To send each lead to the right agent:</strong> use a Formester workflow that checks the area or property type and emails the agent who covers it. <a href="#assign-real-estate-leads-to-agents">Set up the workflow</a>.</li>
+<li><strong>For rental applications:</strong> connect the application form to your CRM or a Google Sheet, so you get each new application there as soon as the applicant sends it. <a href="#automate-apartment-and-rental-leads">Automate rental leads</a>.</li>
+</ul>
+</div>
+
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/nwZ-g9lCtJQ?si=yi1PTwLiuvGl9-da" title="How to submit real estate leads to a CRM using online web forms" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <h2 id="real-estate-lead-capture-forms">Which lead capture forms do real estate agents need?</h2>

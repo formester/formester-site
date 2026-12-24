@@ -23,6 +23,16 @@ You can plan a good event and still struggle to fill the seats, or fill them and
 
 These 12 event marketing ideas work for conferences, trade shows, workshops and online events. Each one helps you get more [event registrations](/templates/categories/event-management/), keep people involved on the day, or turn them into customers afterwards.
 
+<div class="tldr">
+<p>Quick answer</p>
+<ul>
+<li><strong>To fill the seats:</strong> send emails, work with your speakers and partners, and offer a lower price to people who book early. <a href="#how-to-promote-your-event">See how to promote an event</a>.</li>
+<li><strong>To keep attendees involved:</strong> let them try your product, or run polls, live Q&amp;A and quizzes. <a href="#1-create-interactive-experiences">See interactive event ideas</a>.</li>
+<li><strong>To stay in touch afterwards:</strong> send a thank-you email with slides or recordings, then a survey and an offer for your next event. <a href="#10-follow-up-after-the-event">See what to send</a>.</li>
+<li><strong>To know what worked:</strong> compare registrations, attendance and new leads with your last event. <a href="#12-measure-what-worked">See what to measure</a>.</li>
+</ul>
+</div>
+
 ## What Is Event Marketing?
 Event marketing is the practice of promoting your products or services through live, virtual, or hybrid events. These events can be workshops, webinars, trade shows, networking meetups or big conferences.
 
