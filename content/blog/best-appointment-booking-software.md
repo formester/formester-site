@@ -55,6 +55,8 @@ Each appointment booking system below solves a different workflow, from bare mee
 
 ### 1. [Formester](/features/appointment-scheduler/)
 
+![a Formester booking form with intake questions, a calendar, and open time slots](https://formester-strapi.s3.ap-south-1.amazonaws.com/13253cf09ec18335_formester-appointment-booking-software.webp)
+
 Formester is an online form builder with a native Appointment Scheduler field built directly into the form. Instead of sending a client one link to fill out an intake form and a second link to book a time, Formester puts intake questions, conditional logic, file uploads, payments, and calendar booking in one flow.
 
 - **Best for:** Clinics, law firms, consultants, agencies, and service teams that need intake data, file uploads, or lead qualification before someone picks a slot.
