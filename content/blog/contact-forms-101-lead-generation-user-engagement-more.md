@@ -76,9 +76,9 @@ In essence, support forms are your [direct line to users who need help, ensuring
 
 Appointment forms are the virtual schedulers that bridge the gap between users and service-based businesses. 
 
-If you're in the business of offering services – be it medical consultations, beauty treatments, or professional coaching – appointment forms enable users to reach out and request time slots. 
+If you're in the business of offering services, whether medical consultations, beauty treatments, or professional coaching, appointment forms [let people pick a time inside the form](/features/appointment-scheduler/) without back-and-forth emails. 
 
-They [simplify the process of setting up appointments, allowing users to select preferred dates and times](/templates/online-doctors-appointment-form-1876/). This category facilitates hassle-free communication for users who want to engage in real-time interactions, making it convenient for both parties involved.
+They [simplify the process of setting up appointments, allowing users to select preferred dates and times](/templates/online-doctors-appointment-form/). This category facilitates hassle-free communication for users who want to engage in real-time interactions, making it convenient for both parties involved.
 
 ### 4. Feedback Forms
 
