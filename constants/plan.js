@@ -766,7 +766,7 @@ export const comparisonTableFeatures =
         "name": "HubSpot",
         "description": "Send leads and responses to your HubSpot CRM",
         "free": "-",
-        "pro": "-",
+        "pro": "Yes",
         "business": "Yes",
         "link": null
       },
