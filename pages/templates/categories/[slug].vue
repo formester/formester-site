@@ -53,7 +53,7 @@ const metaDescription = computed(() => {
 const meta = computed(() => {
   const metaData = {
     type: 'website',
-    url: `https://formester.com/templates/${slug.value}`,
+    url: `https://formester.com/templates/categories/${slug.value}/`,
     title: metaTitle.value,
     description: metaDescription.value,
     mainImage: 'https://formester.com/formester-logo-meta-image.png',
