@@ -184,7 +184,7 @@
             <div class="fmstr-cmp-apt-ben__container">
               <header class="fmstr-cmp-apt-ben__header">
                 <h2 class="fmstr-cmp-apt-ben__h2" id="fmstr-cmp-apt-ben-h2">
-                  What an appointment form does that a Calendly link cannot
+                  What a Formester appointment form adds to a booking link
                 </h2>
                 <p class="fmstr-cmp-apt-ben__sub">
                   Picking a slot is only part of the workflow. Most teams also need intake details, files, or payment
