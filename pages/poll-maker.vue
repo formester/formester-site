@@ -552,18 +552,18 @@ const faqTitle = plain('Poll maker questions')
 const faqList = [
   {
     id: 1,
-    header: 'Is this poll maker free?',
-    body: 'Yes. The free plan includes unlimited polls, unlimited responses, and every question type. Free polls show a small Made with Formester badge, which you can remove on a paid plan.',
+    header: 'Is Formester’s poll maker free?',
+    body: 'Yes. Formester’s free plan includes unlimited polls, unlimited responses, and every question type. Free polls show a small Made with Formester badge, which you can remove on a paid plan.',
   },
   {
     id: 2,
-    header: 'Can I create a poll without signing up?',
-    body: 'You can build and preview a poll on this page without an account. To publish it and collect votes, you need a free account. You don’t need a credit card.',
+    header: 'Can I create a poll on Formester without signing up?',
+    body: 'You can build and preview a poll on Formester’s poll maker page without an account. To publish it and collect votes, you need a free account. You don’t need a credit card.',
   },
   {
     id: 3,
-    header: 'Do voters need an account?',
-    body: 'No. Anyone with the link or QR code can vote from a phone or a computer, without signing in or installing an app.',
+    header: 'Do voters need a Formester account?',
+    body: 'No. Anyone with the link or QR code can vote in a Formester poll from a phone or a computer, without signing in or installing an app.',
   },
   {
     id: 4,
@@ -572,8 +572,8 @@ const faqList = [
   },
   {
     id: 5,
-    header: 'Can I use it for polls during a live talk?',
-    body: 'Yes, if you want people to vote from a link or QR code and look at the results afterwards. If you want the results to appear on your slides while people vote, use a presentation tool like Slido or Mentimeter.',
+    header: 'Can I use Formester for polls during a live talk?',
+    body: 'Yes, Formester works well if you want people to vote from a link or QR code and look at the results afterwards. If you want the results to appear on your slides while people vote, use a presentation tool like Slido or Mentimeter.',
   },
   {
     id: 6,

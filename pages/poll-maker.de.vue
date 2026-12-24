@@ -568,18 +568,18 @@ const faqTitle = plain('Fragen zu Online-Abstimmungen')
 const faqList = [
   {
     id: 1,
-    header: 'Ist die Online-Abstimmung kostenlos?',
-    body: 'Ja. Der Free-Tarif enthält unbegrenzt viele Abstimmungen, unbegrenzt viele Antworten und alle Fragetypen. Kostenlose Abstimmungen zeigen ein kleines Badge „Erstellt mit Formester“, das Sie in einem bezahlten Tarif entfernen können.',
+    header: 'Ist eine Online-Abstimmung mit Formester kostenlos?',
+    body: 'Ja. Der Free-Tarif von Formester enthält unbegrenzt viele Abstimmungen, unbegrenzt viele Antworten und alle Fragetypen. Kostenlose Abstimmungen zeigen ein kleines Badge „Erstellt mit Formester“, das Sie in einem bezahlten Tarif entfernen können.',
   },
   {
     id: 2,
-    header: 'Kann ich eine Abstimmung ohne Anmeldung erstellen?',
-    body: 'Sie können auf dieser Seite ohne Konto eine Abstimmung erstellen und in der Vorschau ansehen. Um sie zu veröffentlichen und Stimmen zu sammeln, brauchen Sie ein kostenloses Konto. Eine Kreditkarte ist nicht nötig.',
+    header: 'Kann ich mit Formester eine Abstimmung ohne Anmeldung erstellen?',
+    body: 'Sie können auf der Abstimmungsseite von Formester ohne Konto eine Abstimmung erstellen und in der Vorschau ansehen. Um sie zu veröffentlichen und Stimmen zu sammeln, brauchen Sie ein kostenloses Konto. Eine Kreditkarte ist nicht nötig.',
   },
   {
     id: 3,
-    header: 'Brauchen Teilnehmende ein Konto?',
-    body: 'Nein. Wer den Link oder den QR-Code hat, kann am Handy oder Computer abstimmen, ohne sich anzumelden oder eine App zu installieren.',
+    header: 'Brauchen Teilnehmende ein Formester-Konto?',
+    body: 'Nein. Wer den Link oder den QR-Code hat, kann bei einer Formester-Abstimmung am Handy oder Computer abstimmen, ohne sich anzumelden oder eine App zu installieren.',
   },
   {
     id: 4,
@@ -588,8 +588,8 @@ const faqList = [
   },
   {
     id: 5,
-    header: 'Kann ich damit während eines Vortrags abstimmen lassen?',
-    body: 'Ja, wenn die Leute per Link oder QR-Code abstimmen und Sie die Ergebnisse danach ansehen. Sollen die Ergebnisse schon während der Abstimmung auf Ihren Folien erscheinen, nehmen Sie ein Präsentationstool wie Slido oder Mentimeter.',
+    header: 'Kann ich mit Formester während eines Vortrags abstimmen lassen?',
+    body: 'Ja, Formester eignet sich gut, wenn die Leute per Link oder QR-Code abstimmen und Sie die Ergebnisse danach ansehen. Sollen die Ergebnisse schon während der Abstimmung auf Ihren Folien erscheinen, nehmen Sie ein Präsentationstool wie Slido oder Mentimeter.',
   },
   {
     id: 6,

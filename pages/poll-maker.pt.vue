@@ -571,18 +571,18 @@ const faqTitle = plain('Perguntas sobre como criar enquete')
 const faqList = [
   {
     id: 1,
-    header: 'Dá para criar enquete grátis?',
-    body: 'Sim. O plano Free inclui enquetes ilimitadas, respostas ilimitadas e todos os tipos de pergunta. As enquetes grátis mostram um pequeno selo “Made with Formester”, que você pode remover em um plano pago.',
+    header: 'Dá para criar enquete grátis no Formester?',
+    body: 'Sim. O plano Free do Formester inclui enquetes ilimitadas, respostas ilimitadas e todos os tipos de pergunta. As enquetes grátis mostram um pequeno selo “Made with Formester”, que você pode remover em um plano pago.',
   },
   {
     id: 2,
-    header: 'Posso criar uma enquete sem me cadastrar?',
-    body: 'Você pode criar uma enquete nesta página e ver a prévia sem conta. Para publicar e receber votos, precisa de uma conta grátis. Não é preciso cartão de crédito.',
+    header: 'Posso criar uma enquete no Formester sem me cadastrar?',
+    body: 'Você pode criar uma enquete na página de enquetes do Formester e ver a prévia sem conta. Para publicar e receber votos, precisa de uma conta grátis. Não é preciso cartão de crédito.',
   },
   {
     id: 3,
-    header: 'Quem vota precisa de uma conta?',
-    body: 'Não. Qualquer pessoa com o link ou o QR code pode votar pelo celular ou pelo computador, sem fazer login nem instalar um app.',
+    header: 'Quem vota precisa de uma conta no Formester?',
+    body: 'Não. Qualquer pessoa com o link ou o QR code pode votar em uma enquete do Formester pelo celular ou pelo computador, sem fazer login nem instalar um app.',
   },
   {
     id: 4,
@@ -591,8 +591,8 @@ const faqList = [
   },
   {
     id: 5,
-    header: 'Posso usar para enquetes durante uma palestra ao vivo?',
-    body: 'Sim, se você quer que as pessoas votem por um link ou QR code e ver os resultados depois. Se quer que os resultados apareçam nos seus slides durante a votação, use uma ferramenta de apresentação como Slido ou Mentimeter.',
+    header: 'Posso usar o Formester para enquetes durante uma palestra ao vivo?',
+    body: 'Sim, o Formester funciona bem se você quer que as pessoas votem por um link ou QR code e ver os resultados depois. Se quer que os resultados apareçam nos seus slides durante a votação, use uma ferramenta de apresentação como Slido ou Mentimeter.',
   },
   {
     id: 6,

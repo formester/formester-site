@@ -566,18 +566,18 @@ const faqTitle = plain('Preguntas sobre las votaciones online')
 const faqList = [
   {
     id: 1,
-    header: '¿Es gratis crear una votación online?',
-    body: 'Sí. El plan Free incluye votaciones ilimitadas, respuestas ilimitadas y todos los tipos de pregunta. Las votaciones gratis muestran una pequeña insignia “Made with Formester”, que puedes quitar en un plan de pago.',
+    header: '¿Es gratis crear una votación online con Formester?',
+    body: 'Sí. El plan Free de Formester incluye votaciones ilimitadas, respuestas ilimitadas y todos los tipos de pregunta. Las votaciones gratis muestran una pequeña insignia “Made with Formester”, que puedes quitar en un plan de pago.',
   },
   {
     id: 2,
-    header: '¿Puedo crear una votación sin registrarme?',
-    body: 'Puedes crear una votación en esta página y ver la vista previa sin cuenta. Para publicarla y recibir votos necesitas una cuenta gratis. No necesitas tarjeta de crédito.',
+    header: '¿Puedo crear una votación en Formester sin registrarme?',
+    body: 'Puedes crear una votación en la página de votaciones de Formester y ver la vista previa sin cuenta. Para publicarla y recibir votos necesitas una cuenta gratis. No necesitas tarjeta de crédito.',
   },
   {
     id: 3,
-    header: '¿Hace falta una cuenta para votar?',
-    body: 'No. Cualquier persona con el enlace o el código QR puede votar desde el celular o la computadora, sin iniciar sesión ni instalar una app.',
+    header: '¿Hace falta una cuenta de Formester para votar?',
+    body: 'No. Cualquier persona con el enlace o el código QR puede votar en una votación de Formester desde el celular o la computadora, sin iniciar sesión ni instalar una app.',
   },
   {
     id: 4,
@@ -586,8 +586,8 @@ const faqList = [
   },
   {
     id: 5,
-    header: '¿Puedo usarlo para votar durante una charla en vivo?',
-    body: 'Sí, si quieres que la gente vote con un enlace o un código QR y mirar los resultados después. Si quieres que los resultados aparezcan en tus diapositivas mientras votan, usa una herramienta de presentación como Slido o Mentimeter.',
+    header: '¿Puedo usar Formester para votar durante una charla en vivo?',
+    body: 'Sí, Formester funciona bien si quieres que la gente vote con un enlace o un código QR y mirar los resultados después. Si quieres que los resultados aparezcan en tus diapositivas mientras votan, usa una herramienta de presentación como Slido o Mentimeter.',
   },
   {
     id: 6,

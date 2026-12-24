@@ -571,18 +571,18 @@ const faqTitle = plain('Questions sur le vote en ligne')
 const faqList = [
   {
     id: 1,
-    header: 'Le vote en ligne est-il gratuit ?',
-    body: 'Oui. L’offre Free comprend des votes illimités, des réponses illimitées et tous les types de questions. Les votes gratuits affichent un petit badge « Made with Formester », que vous pouvez retirer avec une offre payante.',
+    header: 'Le vote en ligne avec Formester est-il gratuit ?',
+    body: 'Oui. L’offre Free de Formester comprend des votes illimités, des réponses illimitées et tous les types de questions. Les votes gratuits affichent un petit badge « Made with Formester », que vous pouvez retirer avec une offre payante.',
   },
   {
     id: 2,
-    header: 'Puis-je créer un vote sans m’inscrire ?',
-    body: 'Vous pouvez créer un vote sur cette page et en voir l’aperçu sans compte. Pour le publier et recevoir des votes, il vous faut un compte gratuit. Aucune carte bancaire n’est demandée.',
+    header: 'Puis-je créer un vote sur Formester sans m’inscrire ?',
+    body: 'Vous pouvez créer un vote sur la page de vote de Formester et en voir l’aperçu sans compte. Pour le publier et recevoir des votes, il vous faut un compte gratuit. Aucune carte bancaire n’est demandée.',
   },
   {
     id: 3,
-    header: 'Faut-il un compte pour voter ?',
-    body: 'Non. Toute personne qui a le lien ou le QR code peut voter depuis un téléphone ou un ordinateur, sans se connecter ni installer d’application.',
+    header: 'Faut-il un compte Formester pour voter ?',
+    body: 'Non. Toute personne qui a le lien ou le QR code peut participer à un vote Formester depuis un téléphone ou un ordinateur, sans se connecter ni installer d’application.',
   },
   {
     id: 4,
@@ -591,8 +591,8 @@ const faqList = [
   },
   {
     id: 5,
-    header: 'Puis-je faire voter le public pendant une présentation ?',
-    body: 'Oui, si vous voulez que les gens votent avec un lien ou un QR code, puis regarder les résultats ensuite. Si vous voulez que les résultats s’affichent sur vos diapositives pendant le vote, utilisez un outil de présentation comme Slido ou Mentimeter.',
+    header: 'Puis-je utiliser Formester pour faire voter le public pendant une présentation ?',
+    body: 'Oui, Formester convient bien si vous voulez que les gens votent avec un lien ou un QR code, puis regarder les résultats ensuite. Si vous voulez que les résultats s’affichent sur vos diapositives pendant le vote, utilisez un outil de présentation comme Slido ou Mentimeter.',
   },
   {
     id: 6,
