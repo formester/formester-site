@@ -344,6 +344,21 @@ const reset = () => {
   clearFiles()
 }
 
+/**
+ * Lets the page put a ready prompt in the box, e.g. from a list of examples further down.
+ * Does nothing while a form is being generated. It only fills the box; the visitor still has to press Create.
+ */
+function fillPrompt(text) {
+  if (isGenerating.value) return
+  if (surveyUrl.value) reset()
+  prompt.value = text
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' })
+  textareaRef.value?.focus({ preventScroll: true })
+}
+
+defineExpose({ fillPrompt })
+
 const pollStatus = async (processId) => {
   return new Promise((resolve, reject) => {
     const interval = setInterval(async () => {

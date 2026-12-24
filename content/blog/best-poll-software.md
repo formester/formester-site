@@ -348,7 +348,7 @@ publishedAt: "2026-08-20T05:14:51.518Z"
 
 <p>Formester is the flat-rate entry in a list where almost everything scales with people. There is no participant cap and no response meter on any plan, including the free one.</p>
 
-<p>It has no live presentation mode, so it covers the async half of enterprise polling: pulse checks, feedback rounds and internal votes collected over days rather than minutes.</p>
+<p>It has no live presentation mode, so it covers the async half of enterprise polling: pulse checks, feedback rounds and internal votes collected over days rather than minutes. You can try it with our <a href="/poll-maker/">online poll maker</a>, without an account.</p>
 
 <p>Business at $49 a month covers 25 team members with a custom domain, which is a different shape from paying per host or per presenter.</p>
 

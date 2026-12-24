@@ -1,2608 +1,661 @@
 <template>
-  <div>
+  <div class="pm-page">
     <AiHero
-      :description="c0_description"
+      ref="hero"
       type="Form"
-      :hideIcons="false"
-      buttonText="Abstimmung jetzt erstellen. Ohne Anmeldung starten."
-      placeholder="Beschreiben Sie die Abstimmung, die Sie brauchen …"
-      badgeText="JETZT AUSPROBIEREN. KEINE ANMELDUNG NÖTIG."
-      :title="c0_title"
-      :suggestions="c0_suggestions"
-      :footerItems="c0_footerItems"
+      buttonText="Abstimmung erstellen"
+      :title="heroTitle"
+      :description="heroDescription"
+      :placeholder="heroPlaceholder"
+      :suggestions="heroSuggestions"
+      :footerItems="heroFooterItems"
       class="page-component-item"
     />
 
-    <TrustSeals class="page-component-item" />
+    <TrustSeals :label="`Von über ${TEAM_COUNT} Teams weltweit genutzt`" showTrustBadges class="page-component-item" />
 
-    <Trustbadges :title="c2_title" :badges="c2_badges" class="page-component-item" />
+    <section id="ready-polls" class="pm-ready page-component-item">
+      <div class="pm-ready__inner">
+        <SectionHeader eyebrow="Fertige Abstimmungen" :title="readyTitle" :description="readyDescription" />
+        <ul class="pm-ready__list">
+          <li v-for="poll in readyPolls" :key="poll.question" class="pm-ready__item">
+            <span class="pm-ready__use">{{ poll.use }}</span>
+            <h3 class="pm-ready__question">{{ poll.question }}</h3>
+            <p class="pm-ready__answers">{{ poll.answers.join(' · ') }}</p>
+            <FButton
+              variant="secondary"
+              size="sm"
+              :aria-label="`Diese Abstimmung verwenden: ${poll.question}`"
+              @click="hero.fillPrompt(readyPrompt(poll))"
+            >
+              Verwenden
+            </FButton>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-    <ThreeColBenefits
-      :description="c3_description"
-      :title="c3_title"
-      :itemList="c3_itemList"
+    <StickyStepsSection
+      id="how-it-works"
+      badge="So funktioniert es"
+      heading="So erstellen Sie eine Online-Abstimmung"
+      description="Beschreiben Sie Ihre Abstimmung oben im Feld oder beginnen Sie mit einem leeren Formular und fügen Sie die Frage selbst hinzu. In beiden Fällen können Sie jedes Wort ändern, bevor jemand abstimmt."
+      :buttons="howButtons"
+      :steps="howSteps"
       class="page-component-item"
     />
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-why-teams-pick" aria-labelledby="fmstr-cmp-why-teams-pick-title">
-            <div class="fmstr-cmp-why-teams-pick__container">
-              <div class="fmstr-cmp-why-teams-pick__header">
-                <h2 id="fmstr-cmp-why-teams-pick-title" class="fmstr-cmp-why-teams-pick__title">
-                  Warum Teams diese Online-Abstimmung Google Forms vorziehen.
-                </h2>
-                <p class="fmstr-cmp-why-teams-pick__intro">
-                  Eine Abstimmung muss drei Dinge leisten: schnell Antworten liefern, sie von den richtigen Personen
-                  bekommen und sie dort bereitstellen, wo Sie damit arbeiten können. So sieht das der Reihe nach aus.
-                </p>
-              </div>
-
-              <div class="fmstr-cmp-why-teams-pick__grid">
-                <article class="fmstr-cmp-why-teams-pick__card">
-                  <div class="fmstr-cmp-why-teams-pick__icon" aria-hidden="true">
-                    <svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"></path>
-                      <circle cx="12" cy="12" r="4"></circle>
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-why-teams-pick__card-title">
-                    Live-Auswertung, die sich mit jeder Stimme aktualisiert.
-                  </h3>
-                  <p class="fmstr-cmp-why-teams-pick__card-body">
-                    Verfolgen Sie im Dashboard, wie sich das Ergebnisdiagramm verändert, während Menschen abstimmen.
-                    Ohne Neuladen, ohne Warten. Dieselbe Ansicht funktioniert auf einem Bildschirm bei einer
-                    Live-Veranstaltung, auf dem Smartphone der Veranstaltenden danach und in einem eingebetteten
-                    Bericht, den Sie an Beteiligte schicken.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-why-teams-pick__card">
-                  <div class="fmstr-cmp-why-teams-pick__icon" aria-hidden="true">
-                    <svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
-                      <polyline points="16 6 12 2 8 6"></polyline>
-                      <line x1="12" y1="2" x2="12" y2="15"></line>
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-why-teams-pick__card-title">
-                    Sechs Wege zum Teilen, auch der, den Ihr Publikum nutzt.
-                  </h3>
-                  <p class="fmstr-cmp-why-teams-pick__card-body">
-                    Öffentlicher Link, QR-Code, sechs Einbettungsarten (Inline, Popup, Seitenleiste, Seitenreiter,
-                    Popover, Vollbild) und native Freigaben für Website, E-Mail, Shopify, WordPress, Webflow, Canva und
-                    Wix. Wählen Sie den Weg, über den Ihr Publikum Links ohnehin öffnet.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-why-teams-pick__card">
-                  <div class="fmstr-cmp-why-teams-pick__icon" aria-hidden="true">
-                    <svg
-                      width="22"
-                      height="22"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="3" y="11" width="18" height="11" rx="2"></rect>
-                      <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-why-teams-pick__card-title">
-                    Antworten begrenzen, nach IP sperren oder zu einem Stichtag schließen.
-                  </h3>
-                  <p class="fmstr-cmp-why-teams-pick__card-body">
-                    Eine kostenlose Abstimmung ohne Kontrollen wird schnell manipuliert. Legen Sie ein festes
-                    Antwortlimit fest, beschränken Sie nach IP oder E-Mail, damit dieselbe Person nicht zweimal
-                    abstimmen kann, planen Sie Öffnungs- und Schließzeiten oder schützen Sie den Link per Passwort. Der
-                    Free-Tarif enthält alle vier.
-                  </p>
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <FeatureShowcase
-      :description="c5_description"
-      steps
-      :title="c5_title"
-      :itemList="c5_itemList"
+    <CardGrid
+      id="poll-types"
+      eyebrow="Arten von Abstimmungen"
+      description="Erstellen Sie eine schnelle Abstimmung unter Freunden oder eine Frage, die Sie an Ihre ganze Kundschaft schicken."
+      columns="3"
+      background="var(--gray-25, #fcfcfd)"
+      :title="typesTitle"
+      :cards="typeCards"
       class="page-component-item"
     />
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-personas" aria-labelledby="fmstr-cmp-personas-title">
-            <div class="fmstr-cmp-personas__container">
-              <div class="fmstr-cmp-personas__header">
-                <h2 id="fmstr-cmp-personas-title" class="fmstr-cmp-personas__title">
-                  Gemacht für die Abstimmungen, die Sie wirklich durchführen.
-                </h2>
-                <p class="fmstr-cmp-personas__intro">
-                  Eine kostenlose Online-Abstimmung ist nur nützlich, wenn sie zur Arbeitsweise Ihres Teams passt. Sechs
-                  häufige Muster, die wir sehen, und die Menschen, die sie nutzen.
+    <AlternatingRows
+      id="picture-polls"
+      eyebrow="Abstimmungen mit Bildern"
+      :title="pictureTitle"
+      :rows="pictureRows"
+      class="page-component-item"
+    />
+
+    <section id="anonymous-polls" class="pm-anon page-component-item">
+      <div class="pm-anon__inner">
+        <SectionHeader eyebrow="Anonyme Abstimmungen" :title="anonTitle" :description="anonDescription" />
+        <table class="pm-anon__table">
+          <thead>
+            <tr>
+              <th scope="col">Wird mit jeder Stimme gespeichert</th>
+              <th scope="col">Normale Abstimmung</th>
+              <th scope="col">Anonyme Abstimmung</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="row in anonRows" :key="row.what">
+              <th scope="row">{{ row.what }}</th>
+              <td>{{ row.normal }}</td>
+              <td>{{ row.anonymous }}</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="pm-anon__note">
+          Antworten werden immer so gespeichert, wie sie eingegeben wurden. Fragen Sie in einer anonymen Abstimmung
+          deshalb nicht nach Namen oder E-Mail-Adressen.
+        </p>
+
+        <h3 class="pm-fair__title">So verhindern Sie doppelte Stimmen</h3>
+        <p class="pm-fair__text">
+          Öffnen Sie <strong>Einstellungen</strong>, dann <strong>Zugriff &amp; Zeitplan</strong>, und schalten Sie
+          <strong>Doppelte Einreichungen verhindern</strong> ein. Wählen Sie danach, was geprüft werden soll:
+        </p>
+        <ul class="pm-fair__text pm-fair__list">
+          <li>
+            <strong>IP-Adresse:</strong> eine Stimme pro Internetanschluss. Im WLAN eines Büros oder einer Schule teilen
+            sich oft alle dieselbe Adresse. Dann kann nur die erste Person abstimmen.
+          </li>
+          <li>
+            <strong>Eine Frage nach der E-Mail-Adresse:</strong> eine Stimme pro E-Mail-Adresse. Sie sehen dann, wer
+            abgestimmt hat. Sagen Sie das den Leuten vorher.
+          </li>
+        </ul>
+        <p class="pm-fair__text">
+          Die IP-Prüfung braucht die Adresse, die der anonyme Modus verbirgt. Beides zusammen funktioniert deshalb
+          nicht. Entscheiden Sie, was für Ihre Abstimmung wichtiger ist.
+        </p>
+      </div>
+    </section>
+
+    <section id="share" class="pm-share page-component-item">
+      <div class="pm-share__inner">
+        <SectionHeader eyebrow="Abstimmung teilen" :title="shareTitle" :description="shareDescription" />
+        <div class="pm-share__grid">
+          <ul class="pm-share__list">
+            <li v-for="way in shareWays" :key="way.title" class="pm-share__item">
+              <span class="pm-share__icon"><LucideIcon :name="way.icon" :size="20" /></span>
+              <div>
+                <h3 class="pm-share__title">{{ way.title }}</h3>
+                <p class="pm-share__text">
+                  {{ way.body }}
+                  <NuxtLink v-if="way.link" :to="way.link">{{ way.linkText }}</NuxtLink>
                 </p>
               </div>
-
-              <div class="fmstr-cmp-personas__grid">
-                <article class="fmstr-cmp-personas__card">
-                  <div class="fmstr-cmp-personas__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M3 11l18-5v12L3 14v-3z"></path>
-                      <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"></path>
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-personas__card-title">Marketingteams mit schnellen Feedback-Abstimmungen.</h3>
-                  <p class="fmstr-cmp-personas__card-body">
-                    Testen Sie einen Slogan, einen Funktionsnamen oder welcher von drei Aufhängern für die Landingpage
-                    live gehen soll. Eine Frage, drei Optionen, ein Link in einem Tweet oder LinkedIn-Beitrag,
-                    Ergebnisse in einer Stunde.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-personas__card">
-                  <div class="fmstr-cmp-personas__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="3" y="4" width="18" height="18" rx="2"></rect>
-                      <path d="M16 2v4M8 2v4M3 10h18"></path>
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-personas__card-title">Veranstaltende mit Live-Publikumsabstimmungen.</h3>
-                  <p class="fmstr-cmp-personas__card-body">
-                    Projizieren Sie einen QR-Code auf die Leinwand, lassen Sie das Publikum per Smartphone abstimmen und
-                    zeigen Sie die Live-Auswertung, während sich die Folie aktualisiert. Funktioniert für
-                    Keynote-Fragerunden, Abstimmungen in Workshops und Feedback am Ende einer Session.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-personas__card">
-                  <div class="fmstr-cmp-personas__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path
-                        d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
-                      ></path>
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-personas__card-title">Customer-Success-Teams mit NPS- und CSAT-Abstimmungen.</h3>
-                  <p class="fmstr-cmp-personas__card-body">
-                    Senden Sie nach dem Abschluss eines Support-Tickets, nach dem Onboarding oder nach einem
-                    Verlängerungsgespräch einen Link, der mit einem Tipp beantwortet ist. Der Wert landet im Dashboard,
-                    eine optionale Nachfrage erscheint nur, wenn der Wert unter 7 fällt.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-personas__card">
-                  <div class="fmstr-cmp-personas__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-personas__card-title">Produktmanager mit Abstimmungen über neue Funktionen.</h3>
-                  <p class="fmstr-cmp-personas__card-body">
-                    Platzieren Sie eine Abstimmung in einer E-Mail mit Release Notes oder in einem Community-Forum. Fünf
-                    Funktionen stehen zur Wahl, die Abstimmenden bringen sie in eine Rangfolge, die Ergebnisse gehen per
-                    Webhooks direkt ins Planungsdokument.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-personas__card">
-                  <div class="fmstr-cmp-personas__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                      <circle cx="9" cy="7" r="4"></circle>
-                      <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path>
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-personas__card-title">
-                    Teams für interne Kommunikation mit Pulse-Abstimmungen.
-                  </h3>
-                  <p class="fmstr-cmp-personas__card-body">
-                    Zwei Fragen, anonym, jeden Freitag versendet. Betten Sie sie ins Intranet ein, beschränken Sie sie
-                    auf eine E-Mail-Domain und beobachten Sie im Analytics-Tab die Entwicklung über mehrere Wochen.
-                  </p>
-                </article>
-
-                <article class="fmstr-cmp-personas__card">
-                  <div class="fmstr-cmp-personas__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                      <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-personas__card-title">Lehrkräfte mit Abstimmungen im Unterricht.</h3>
-                  <p class="fmstr-cmp-personas__card-body">
-                    Eine Frage pro Folie, Multiple Choice oder Bewertung. Lernende scannen den QR-Code am Beamer,
-                    stimmen von jedem Gerät aus ab, und die Lehrkraft sieht die Verteilung der Antworten in Echtzeit.
-                  </p>
-                </article>
-              </div>
+            </li>
+          </ul>
+          <div class="pm-share__mock" aria-hidden="true">
+            <div class="pm-share__bar"><span></span><span></span><span></span></div>
+            <div class="pm-share__page">
+              <i style="width: 46%"></i>
+              <i style="width: 92%"></i>
+              <i style="width: 84%"></i>
+              <i style="width: 58%"></i>
+              <div class="pm-share__poll" v-html="shareMock"></div>
             </div>
-          </section>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-privacy" aria-labelledby="fmstr-cmp-privacy-heading">
-            <div class="fmstr-cmp-privacy__container">
-              <div class="fmstr-cmp-privacy__inner">
-                <div class="fmstr-cmp-privacy__text">
-                  <span class="fmstr-cmp-privacy__eyebrow">Ihre Abstimmungsdaten gehören Ihnen</span>
-                  <h2 id="fmstr-cmp-privacy-heading" class="fmstr-cmp-privacy__heading">
-                    Eine Abstimmung, die eine Abstimmung bleibt.
-                  </h2>
-                  <div class="fmstr-cmp-privacy__body">
-                    <p>
-                      Wenn Sie Stimmen sammeln, gehören die Stimmen Ihnen. Wir verwenden Kundendaten nicht, um
-                      KI-Modelle zu trainieren, Werbung auszurichten, Analysen durchzuführen oder unser Produkt zu
-                      verbessern. Diese Zusage steht in unserem Auftragsverarbeitungsvertrag (AVV), Abschnitt 4.4, und
-                      gilt für den KI-Fragengenerator genauso wie für Formular-Einreichungen.
-                    </p>
-                    <p>
-                      Abstimmungen werden bei der Übertragung per TLS verschlüsselt, Zahlungsdaten (wenn Sie für die
-                      Teilnahme an einer Abstimmung Geld verlangen) werden bei Stripe mit AES-256 verschlüsselt, und die
-                      Datenbank läuft auf Heroku mit Primär- und Standby-Failover und 90 Tage lang verschlüsselten
-                      Backups. Die Infrastruktur erfüllt DSGVO, UK GDPR und CCPA.
-                    </p>
-                  </div>
-                </div>
+    <AlternatingRows
+      id="results"
+      eyebrow="Ergebnisse"
+      background="var(--gray-25, #fcfcfd)"
+      :title="resultsTitle"
+      :rows="resultsRows"
+      class="page-component-item"
+    />
 
-                <aside class="fmstr-cmp-privacy__card">
-                  <span class="fmstr-cmp-privacy__pill">Kurz und verständlich</span>
-                  <blockquote class="fmstr-cmp-privacy__quote">
-                    „Kundendaten werden von Formester nicht für Analysen, Werbung, Marketing oder das Training von KI-
-                    und ML-Modellen verwendet. Unterauftragsverarbeiter arbeiten innerhalb derselben Grenze.“
-                  </blockquote>
-                  <hr class="fmstr-cmp-privacy__divider" />
-                  <p class="fmstr-cmp-privacy__cite">
-                    Formester Data Processing Agreement (AVV), Abschnitt 4.4. Aus dem Englischen übersetzt.
-                  </p>
-                  <div class="fmstr-cmp-privacy__links">
-                    <a :href="lp('/dpa/')">AVV lesen →</a>
-                    <a :href="lp('/security/')">Sicherheit im Überblick →</a>
-                  </div>
-                </aside>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-comparison-table" aria-labelledby="fmstr-cmp-comparison-table-title">
-            <div class="fmstr-cmp-comparison-table__container">
-              <div class="fmstr-cmp-comparison-table__header">
-                <h2 id="fmstr-cmp-comparison-table-title" class="fmstr-cmp-comparison-table__title">
-                  Kostenlose Online-Abstimmung im Vergleich zu einem kostenpflichtigen Umfrage-Tool.
-                </h2>
-                <p class="fmstr-cmp-comparison-table__intro">
-                  Die meisten „kostenlosen Abstimmungen“ in den Suchergebnissen sind entweder Widgets ohne Funktionen
-                  oder vollwertige Umfrage-Tools mit Bezahlschranke. Hier der ehrliche Vergleich.
-                </p>
-              </div>
-
-              <div class="fmstr-cmp-comparison-table__scroll">
-                <table class="fmstr-cmp-comparison-table__table">
-                  <thead>
-                    <tr>
-                      <th class="fmstr-cmp-comparison-table__row-label" scope="col">Was Sie brauchen</th>
-                      <th class="fmstr-cmp-comparison-table__th--us" scope="col">
-                        Kostenlose Online-Abstimmung (Formester)
-                      </th>
-                      <th scope="col">Reines Widget-Tool</th>
-                      <th scope="col">Kostenpflichtiges Umfrage-Tool, Gratis-Version</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td class="fmstr-cmp-comparison-table__row-label">
-                        Abstimmung ohne Anmeldung als Vorschau erstellen
-                      </td>
-                      <td class="fmstr-cmp-comparison-table__td--us">
-                        <span class="fmstr-cmp-comparison-table__check" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <polyline points="20 6 9 17 4 12"></polyline>
-                          </svg> </span
-                        >Ja, auf dieser Seite
-                      </td>
-                      <td>Ja</td>
-                      <td>Meist nein, erst anmelden</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-comparison-table__row-label">Kostenlose Antworten pro Monat</td>
-                      <td class="fmstr-cmp-comparison-table__td--us">
-                        <span class="fmstr-cmp-comparison-table__check" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <polyline points="20 6 9 17 4 12"></polyline>
-                          </svg> </span
-                        >Unbegrenzt, in allen Tarifen
-                      </td>
-                      <td>Typisch 100 bis 200</td>
-                      <td>Typisch 10 bis 50</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-comparison-table__row-label">KI-Fragengenerator im Gratis-Tarif</td>
-                      <td class="fmstr-cmp-comparison-table__td--us">
-                        <span class="fmstr-cmp-comparison-table__check" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <polyline points="20 6 9 17 4 12"></polyline>
-                          </svg> </span
-                        >Ja
-                      </td>
-                      <td>
-                        <span class="fmstr-cmp-comparison-table__cross" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <line x1="18" y1="6" x2="6" y2="18"></line>
-                            <line x1="6" y1="6" x2="18" y2="18"></line>
-                          </svg> </span
-                        >Nein
-                      </td>
-                      <td>Selten</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-comparison-table__row-label">Abstimmung in Ihre Website einbetten</td>
-                      <td class="fmstr-cmp-comparison-table__td--us">
-                        <span class="fmstr-cmp-comparison-table__check" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <polyline points="20 6 9 17 4 12"></polyline>
-                          </svg> </span
-                        >6 Modi (Inline, Popup, Seitenleiste, Seitenreiter, Popover, Vollbild)
-                      </td>
-                      <td>1 Modus</td>
-                      <td>1 bis 2 Modi</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-comparison-table__row-label">QR-Code pro Abstimmung (JPEG / SVG / PNG)</td>
-                      <td class="fmstr-cmp-comparison-table__td--us">
-                        <span class="fmstr-cmp-comparison-table__check" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <polyline points="20 6 9 17 4 12"></polyline>
-                          </svg> </span
-                        >Ja
-                      </td>
-                      <td>Manchmal</td>
-                      <td>Im Gratis-Tarif selten</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-comparison-table__row-label">
-                        Antworten begrenzen, nach IP beschränken, per Passwort schützen
-                      </td>
-                      <td class="fmstr-cmp-comparison-table__td--us">
-                        <span class="fmstr-cmp-comparison-table__check" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <polyline points="20 6 9 17 4 12"></polyline>
-                          </svg> </span
-                        >Alle drei im Free-Tarif
-                      </td>
-                      <td>
-                        <span class="fmstr-cmp-comparison-table__cross" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <line x1="18" y1="6" x2="6" y2="18"></line>
-                            <line x1="6" y1="6" x2="18" y2="18"></line>
-                          </svg> </span
-                        >Nein
-                      </td>
-                      <td>Meist kostenpflichtig</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-comparison-table__row-label">
-                        Live-Ergebnisse während der Abstimmung sichtbar
-                      </td>
-                      <td class="fmstr-cmp-comparison-table__td--us">
-                        <span class="fmstr-cmp-comparison-table__check" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <polyline points="20 6 9 17 4 12"></polyline>
-                          </svg> </span
-                        >Ja
-                      </td>
-                      <td>Ja</td>
-                      <td>Im Gratis-Tarif meist nein</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-comparison-table__row-label">
-                        Native Anbindung an HubSpot / Sheets / Slack / Stripe / Webhooks
-                      </td>
-                      <td class="fmstr-cmp-comparison-table__td--us">
-                        <span class="fmstr-cmp-comparison-table__check" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <polyline points="20 6 9 17 4 12"></polyline>
-                          </svg> </span
-                        >Ja, im Free-Tarif
-                      </td>
-                      <td>
-                        <span class="fmstr-cmp-comparison-table__cross" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <line x1="18" y1="6" x2="6" y2="18"></line>
-                            <line x1="6" y1="6" x2="18" y2="18"></line>
-                          </svg> </span
-                        >Nein
-                      </td>
-                      <td>Nur kostenpflichtig</td>
-                    </tr>
-                    <tr>
-                      <td class="fmstr-cmp-comparison-table__row-label">Zugriff für KI-Agenten / MCP-Server</td>
-                      <td class="fmstr-cmp-comparison-table__td--us">
-                        <span class="fmstr-cmp-comparison-table__check" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <polyline points="20 6 9 17 4 12"></polyline>
-                          </svg> </span
-                        >Ja, ab dem Business-Tarif
-                      </td>
-                      <td>
-                        <span class="fmstr-cmp-comparison-table__cross" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <line x1="18" y1="6" x2="6" y2="18"></line>
-                            <line x1="6" y1="6" x2="18" y2="18"></line>
-                          </svg> </span
-                        >Nein
-                      </td>
-                      <td>
-                        <span class="fmstr-cmp-comparison-table__cross" aria-hidden="true">
-                          <svg
-                            width="16"
-                            height="16"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                          >
-                            <line x1="18" y1="6" x2="6" y2="18"></line>
-                            <line x1="6" y1="6" x2="18" y2="18"></line>
-                          </svg> </span
-                        >Nein
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <FeatureShowcase :steps="false" :title="c9_title" :itemList="c9_itemList" class="page-component-item" />
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-real-polls" aria-labelledby="fmstr-cmp-real-polls-title">
-            <div class="fmstr-cmp-real-polls__container">
-              <div class="fmstr-cmp-real-polls__header">
-                <h2 id="fmstr-cmp-real-polls-title" class="fmstr-cmp-real-polls__title">
-                  Drei echte Abstimmungen im Einsatz.
-                </h2>
-                <p class="fmstr-cmp-real-polls__intro">
-                  Drei Teams, die im letzten Quartal eine Abstimmung mit Formester durchgeführt haben, und was dabei
-                  herauskam.
-                </p>
-              </div>
-
-              <div class="fmstr-cmp-real-polls__grid">
-                <div class="fmstr-cmp-real-polls__col">
-                  <article class="fmstr-cmp-real-polls__card">
-                    <div class="fmstr-cmp-real-polls__head">
-                      <span class="fmstr-cmp-real-polls__cat">Customer Success</span>
-                      <h3 class="fmstr-cmp-real-polls__card-title">CSAT nach der Vertragsverlängerung</h3>
-                      <p class="fmstr-cmp-real-polls__meta"><b>Quelle:</b> Customer-Success-Team, B2B-SaaS</p>
-                      <p class="fmstr-cmp-real-polls__meta"><b>Ergebnis:</b> 1 Frage, optionaler Kommentar, anonym</p>
-                      <div class="fmstr-cmp-real-polls__pills">
-                        <span class="fmstr-cmp-real-polls__pill">5 Fragen</span>
-                        <span class="fmstr-cmp-real-polls__pill">45 Sek. Ausfüllzeit</span>
-                      </div>
-                    </div>
-                    <div class="fmstr-cmp-real-polls__body">
-                      <div class="fmstr-cmp-real-polls__qa">
-                        <div class="fmstr-cmp-real-polls__qn">Q1</div>
-                        <div class="fmstr-cmp-real-polls__qt">
-                          Wie bewerten Sie das Verlängerungsgespräch? (Skala von 1 bis 5)
-                        </div>
-                      </div>
-                      <div class="fmstr-cmp-real-polls__qa">
-                        <div class="fmstr-cmp-real-polls__qn">Q2</div>
-                        <div class="fmstr-cmp-real-polls__qt">
-                          Hätten wir etwas anders machen sollen? (Freitext, optional)
-                        </div>
-                      </div>
-                      <div class="fmstr-cmp-real-polls__qa">
-                        <div class="fmstr-cmp-real-polls__qn">Q3</div>
-                        <div class="fmstr-cmp-real-polls__qt">
-                          Würden Sie uns Kolleginnen und Kollegen weiterempfehlen? (ja / nein / unsicher)
-                        </div>
-                      </div>
-                    </div>
-                    <div class="fmstr-cmp-real-polls__foot">2 weitere bedingte Fragen</div>
-                  </article>
-                  <a class="fmstr-cmp-real-polls__cta" :href="lp('/templates/customer-satisfaction-survey-696/')"
-                    >Vorlage verwenden →</a
-                  >
-                </div>
-
-                <div class="fmstr-cmp-real-polls__col">
-                  <article class="fmstr-cmp-real-polls__card">
-                    <div class="fmstr-cmp-real-polls__head">
-                      <span class="fmstr-cmp-real-polls__cat">Live-Event</span>
-                      <h3 class="fmstr-cmp-real-polls__card-title">Pulse-Abstimmung im Publikum</h3>
-                      <p class="fmstr-cmp-real-polls__meta">
-                        <b>Quelle:</b> Marketingteam, Veranstalter einer virtuellen Konferenz
-                      </p>
-                      <p class="fmstr-cmp-real-polls__meta">
-                        <b>Ergebnis:</b> QR-Code auf der Bühne projiziert, Live-Auswertung für den Saal sichtbar
-                      </p>
-                      <div class="fmstr-cmp-real-polls__pills">
-                        <span class="fmstr-cmp-real-polls__pill">3 Fragen</span>
-                        <span class="fmstr-cmp-real-polls__pill">30 Sek. Ausfüllzeit</span>
-                      </div>
-                    </div>
-                    <div class="fmstr-cmp-real-polls__body">
-                      <div class="fmstr-cmp-real-polls__qa">
-                        <div class="fmstr-cmp-real-polls__qn">Q1</div>
-                        <div class="fmstr-cmp-real-polls__qt">
-                          Welche dieser Funktionen ist Ihnen am wichtigsten? (3 Optionen, Mehrfachauswahl)
-                        </div>
-                      </div>
-                      <div class="fmstr-cmp-real-polls__qa">
-                        <div class="fmstr-cmp-real-polls__qn">Q2</div>
-                        <div class="fmstr-cmp-real-polls__qt">
-                          Wie wahrscheinlich ist es, dass Sie nutzen, was wir heute gezeigt haben? (Skala von 1 bis 10)
-                        </div>
-                      </div>
-                      <div class="fmstr-cmp-real-polls__qa">
-                        <div class="fmstr-cmp-real-polls__qn">Q3</div>
-                        <div class="fmstr-cmp-real-polls__qt">
-                          Möchten Sie eine Aufzeichnung? (ja / nein, erfasst die E-Mail-Adresse)
-                        </div>
-                      </div>
-                    </div>
-                    <div class="fmstr-cmp-real-polls__foot">Echtzeit-Diagramm auf dem Bildschirm</div>
-                  </article>
-                  <a class="fmstr-cmp-real-polls__cta" :href="lp('/templates/event-feedback-survey-698/')"
-                    >Vorlage verwenden →</a
-                  >
-                </div>
-
-                <div class="fmstr-cmp-real-polls__col">
-                  <article class="fmstr-cmp-real-polls__card">
-                    <div class="fmstr-cmp-real-polls__head">
-                      <span class="fmstr-cmp-real-polls__cat">Interne Kommunikation</span>
-                      <h3 class="fmstr-cmp-real-polls__card-title">Freitags-Pulse</h3>
-                      <p class="fmstr-cmp-real-polls__meta">
-                        <b>Quelle:</b> Team für interne Kommunikation, Entwicklungsabteilung mit 80 Personen
-                      </p>
-                      <p class="fmstr-cmp-real-polls__meta">
-                        <b>Ergebnis:</b> Im Intranet eingebettet, auf Firmen-E-Mail beschränkt
-                      </p>
-                      <div class="fmstr-cmp-real-polls__pills">
-                        <span class="fmstr-cmp-real-polls__pill">2 Fragen</span>
-                        <span class="fmstr-cmp-real-polls__pill">20 Sek. Ausfüllzeit</span>
-                      </div>
-                    </div>
-                    <div class="fmstr-cmp-real-polls__body">
-                      <div class="fmstr-cmp-real-polls__qa">
-                        <div class="fmstr-cmp-real-polls__qn">Q1</div>
-                        <div class="fmstr-cmp-real-polls__qt">
-                          Wie war Ihre Woche? (gut / neutral / schwierig, anonym)
-                        </div>
-                      </div>
-                      <div class="fmstr-cmp-real-polls__qa">
-                        <div class="fmstr-cmp-real-polls__qn">Q2</div>
-                        <div class="fmstr-cmp-real-polls__qt">Blockiert Sie etwas? (Freitext, optional)</div>
-                      </div>
-                    </div>
-                    <div class="fmstr-cmp-real-polls__foot">Trenddiagramm über 12 Wochen</div>
-                  </article>
-                  <a
-                    class="fmstr-cmp-real-polls__cta"
-                    :href="lp('/templates/employee-engagement-survey-template-17645/')"
-                    >Vorlage verwenden →</a
-                  >
-                </div>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-poll-attributes" aria-labelledby="fmstr-cmp-poll-attributes-title">
-            <div class="fmstr-cmp-poll-attributes__container">
-              <div class="fmstr-cmp-poll-attributes__header">
-                <h2 id="fmstr-cmp-poll-attributes-title" class="fmstr-cmp-poll-attributes__title">
-                  Was diese Online-Abstimmung annimmt, was sie liefert und wohin sie die Ergebnisse schickt.
-                </h2>
-                <p class="fmstr-cmp-poll-attributes__intro">
-                  Zum schnellen Nachschlagen. Nutzen Sie es, bevor Sie sich auf einen Gratis-Tarif festlegen, aus dem
-                  Sie herauswachsen.
-                </p>
-              </div>
-
-              <dl class="fmstr-cmp-poll-attributes__list">
-                <div class="fmstr-cmp-poll-attributes__row">
-                  <dt class="fmstr-cmp-poll-attributes__label">
-                    <span class="fmstr-cmp-poll-attributes__tile" aria-hidden="true">
-                      <svg
-                        width="20"
-                        height="20"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.8"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <path d="M14 3v5h5M21 8v13H3V3h11l7 5z"></path>
-                      </svg>
-                    </span>
-                    <span class="fmstr-cmp-poll-attributes__label-text">
-                      <strong>Eingaben</strong>
-                      <span>Was Sie hineingeben können</span>
-                    </span>
-                  </dt>
-                  <dd class="fmstr-cmp-poll-attributes__value">
-                    <p>
-                      Ein Text-Prompt für die KI, eine eingefügte Liste Ihrer eigenen Fragen, ein PDF (im Free-Tarif bis
-                      100 MB) oder eine Vorlage aus der Bibliothek.
-                    </p>
-                    <div class="fmstr-cmp-poll-attributes__chips">
-                      <span class="fmstr-cmp-poll-attributes__chip">Prompt</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Liste einfügen</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">PDF</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Vorlage</span>
-                    </div>
-                  </dd>
-                </div>
-
-                <div class="fmstr-cmp-poll-attributes__row">
-                  <dt class="fmstr-cmp-poll-attributes__label">
-                    <span class="fmstr-cmp-poll-attributes__tile" aria-hidden="true">
-                      <svg
-                        width="20"
-                        height="20"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.8"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <circle cx="12" cy="12" r="10"></circle>
-                        <path d="M9 12l2 2 4-4"></path>
-                      </svg>
-                    </span>
-                    <span class="fmstr-cmp-poll-attributes__label-text">
-                      <strong>Fragetypen</strong>
-                      <span>Was die Abstimmung fragen kann</span>
-                    </span>
-                  </dt>
-                  <dd class="fmstr-cmp-poll-attributes__value">
-                    <p>
-                      Einfachauswahl, Mehrfachauswahl, Dropdown, Wahr/Falsch (als Einfachauswahl umgesetzt), Bewertung
-                      (1 bis 5 / 1 bis 10), Rangfolge, Freitext. Bildauswahl und Matrix gibt es als manuelle Felder (die
-                      KI erzeugt sie nicht automatisch).
-                    </p>
-                    <div class="fmstr-cmp-poll-attributes__chips">
-                      <span class="fmstr-cmp-poll-attributes__chip">Einfach</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Mehrfach</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Dropdown</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Bewertung</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Rangfolge</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Freitext</span>
-                    </div>
-                  </dd>
-                </div>
-
-                <div class="fmstr-cmp-poll-attributes__row">
-                  <dt class="fmstr-cmp-poll-attributes__label">
-                    <span class="fmstr-cmp-poll-attributes__tile" aria-hidden="true">
-                      <svg
-                        width="20"
-                        height="20"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.8"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <circle cx="18" cy="5" r="3"></circle>
-                        <circle cx="6" cy="12" r="3"></circle>
-                        <circle cx="18" cy="19" r="3"></circle>
-                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-                        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-                      </svg>
-                    </span>
-                    <span class="fmstr-cmp-poll-attributes__label-text">
-                      <strong>Teilen</strong>
-                      <span>Wie Sie sie teilen</span>
-                    </span>
-                  </dt>
-                  <dd class="fmstr-cmp-poll-attributes__value">
-                    <p>
-                      Öffentlicher Link, QR-Code (JPEG / SVG / PNG), sechs Einbettungsarten (Inline, Popup,
-                      Seitenleiste, Seitenreiter, Popover, Vollbild) und native Freigaben für Website, E-Mail, Shopify,
-                      WordPress, Webflow, Canva und Wix.
-                    </p>
-                    <div class="fmstr-cmp-poll-attributes__chips">
-                      <span class="fmstr-cmp-poll-attributes__chip">Link</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">QR</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Einbettung x 6</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Nativ x 7</span>
-                    </div>
-                  </dd>
-                </div>
-
-                <div class="fmstr-cmp-poll-attributes__row">
-                  <dt class="fmstr-cmp-poll-attributes__label">
-                    <span class="fmstr-cmp-poll-attributes__tile" aria-hidden="true">
-                      <svg
-                        width="20"
-                        height="20"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1.8"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <polyline points="16 18 22 12 16 6"></polyline>
-                        <polyline points="8 6 2 12 8 18"></polyline>
-                      </svg>
-                    </span>
-                    <span class="fmstr-cmp-poll-attributes__label-text">
-                      <strong>Integrationen</strong>
-                      <span>Was Sie anbinden können</span>
-                    </span>
-                  </dt>
-                  <dd class="fmstr-cmp-poll-attributes__value">
-                    <p>
-                      Nativ: HubSpot, Salesforce, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, OttoKit,
-                      Webhooks (3 Ereignisse), GA4, GTM. Dazu Zapier für über 1.000 weitere Apps.
-                    </p>
-                    <div class="fmstr-cmp-poll-attributes__chips">
-                      <span class="fmstr-cmp-poll-attributes__chip">HubSpot</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Sheets</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Slack</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Stripe</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Webhooks</span>
-                      <span class="fmstr-cmp-poll-attributes__chip">Zapier</span>
-                    </div>
-                  </dd>
-                </div>
-              </dl>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-agents-api" aria-labelledby="fmstr-cmp-agents-api-title">
-            <div class="fmstr-cmp-agents-api__container">
-              <div class="fmstr-cmp-agents-api__header">
-                <span class="fmstr-cmp-agents-api__eyebrow">Agenten + API</span>
-                <h2 id="fmstr-cmp-agents-api-title" class="fmstr-cmp-agents-api__title">
-                  Ihre Abstimmungsdaten, bereit für die KI, die Sie schon nutzen.
-                </h2>
-                <p class="fmstr-cmp-agents-api__intro">
-                  Die meisten Abstimmungs-Tools enden beim Dashboard. Formester bietet einen MCP-Server und eine
-                  öffentliche REST-API, damit der Agent, dem Sie bereits vertrauen, Abstimmungsantworten lesen, neue
-                  Tickets anlegen oder Ergebnisse in Ihren restlichen Stack übertragen kann.
-                </p>
-              </div>
-
-              <div class="fmstr-cmp-agents-api__grid">
-                <article class="fmstr-cmp-agents-api__card">
-                  <span class="fmstr-cmp-agents-api__badge">MCP-Server</span>
-                  <h3 class="fmstr-cmp-agents-api__card-title">
-                    Verbinden Sie Claude oder ChatGPT mit Ihren Abstimmungsdaten.
-                  </h3>
-                  <div class="fmstr-cmp-agents-api__chips">
-                    <span class="fmstr-cmp-agents-api__chip">Claude</span>
-                    <span class="fmstr-cmp-agents-api__chip">ChatGPT</span>
-                    <span class="fmstr-cmp-agents-api__chip">Eigene Agenten</span>
-                  </div>
-                  <p class="fmstr-cmp-agents-api__body">
-                    Geben Sie dem Agenten ein Token mit den passenden Berechtigungen. Lassen Sie ihn die
-                    Pulse-Abstimmung der letzten Woche zusammenfassen, Kommentare markieren, die „Burnout“ erwähnen,
-                    oder CSAT-Werte zweier Segmente vergleichen. Der Agent liest über dieselben Berechtigungen wie die
-                    API, er sieht also nur, was Sie freigegeben haben.
-                  </p>
-                  <a class="fmstr-cmp-agents-api__cta" href="https://docs.formester.com/formester-mcp-server.html"
-                    >MCP-Dokumentation lesen (Englisch) →</a
-                  >
-                </article>
-
-                <article class="fmstr-cmp-agents-api__card">
-                  <span class="fmstr-cmp-agents-api__badge fmstr-cmp-agents-api__badge--alt">REST API v2</span>
-                  <h3 class="fmstr-cmp-agents-api__card-title">
-                    Abstimmungsantworten per Programm abrufen und senden.
-                  </h3>
-                  <div class="fmstr-cmp-agents-api__chips">
-                    <span class="fmstr-cmp-agents-api__chip">Self-Service-Token</span>
-                    <span class="fmstr-cmp-agents-api__chip">Scope auf Organisationsebene</span>
-                    <span class="fmstr-cmp-agents-api__chip">Ab dem Business-Tarif</span>
-                  </div>
-                  <p class="fmstr-cmp-agents-api__body">
-                    Rufen Sie Abstimmungseinreichungen ab, senden Sie vorausgefüllte Abstimmungs-URLs und lösen Sie
-                    Webhooks bei Einreichungen aus. Token stellen Sie selbst unter app.formester.com/api aus. v1 (auf
-                    Formularebene) ist veraltet, v2 (auf Organisationsebene) ist der Weg nach vorn.
-                  </p>
-                  <a class="fmstr-cmp-agents-api__cta" href="https://docs.formester.com/formester-api.html"
-                    >API-Dokumentation lesen (Englisch) →</a
-                  >
-                </article>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-templates-grid" aria-labelledby="fmstr-cmp-templates-grid-title">
-            <div class="fmstr-cmp-templates-grid__container">
-              <div class="fmstr-cmp-templates-grid__header">
-                <h2 id="fmstr-cmp-templates-grid-title" class="fmstr-cmp-templates-grid__title">
-                  Über 100 Vorlagen für Abstimmungen. Eine auswählen, in zwei Minuten live.
-                </h2>
-                <p class="fmstr-cmp-templates-grid__intro">
-                  Sechs der meistgenutzten Vorlagen für Abstimmungen aus der Formester-Bibliothek. CSAT, NPS,
-                  Engagement, Event-Feedback und Markenbekanntheit öffnen sich alle im Editor, mit fertig verknüpfter
-                  Fragenlogik. Die Vorlagen sind auf Englisch.
-                </p>
-              </div>
-
-              <div class="fmstr-cmp-templates-grid__grid">
-                <a :href="lp('/templates/customer-satisfaction-survey-696/')" class="fmstr-cmp-templates-grid__card">
-                  <span class="fmstr-cmp-templates-grid__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <polygon
-                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
-                      ></polygon>
-                    </svg>
-                  </span>
-                  <div>
-                    <h3 class="fmstr-cmp-templates-grid__card-title">Kundenzufriedenheit (CSAT)</h3>
-                    <div class="fmstr-cmp-templates-grid__card-sub">CSAT mit einer Frage und optionaler Nachfrage.</div>
-                  </div>
-                  <span class="fmstr-cmp-templates-grid__arrow" aria-hidden="true">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </span>
-                </a>
-
-                <a :href="lp('/templates/customer-feedback-survey-17647/')" class="fmstr-cmp-templates-grid__card">
-                  <span class="fmstr-cmp-templates-grid__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-                    </svg>
-                  </span>
-                  <div>
-                    <h3 class="fmstr-cmp-templates-grid__card-title">Kundenfeedback</h3>
-                    <div class="fmstr-cmp-templates-grid__card-sub">Fünf Fragen nach dem Kauf, bedingte Nachfrage.</div>
-                  </div>
-                  <span class="fmstr-cmp-templates-grid__arrow" aria-hidden="true">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </span>
-                </a>
-
-                <a
-                  :href="lp('/templates/employee-engagement-survey-template-17645/')"
-                  class="fmstr-cmp-templates-grid__card"
-                >
-                  <span class="fmstr-cmp-templates-grid__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                      <circle cx="9" cy="7" r="4"></circle>
-                      <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path>
-                    </svg>
-                  </span>
-                  <div>
-                    <h3 class="fmstr-cmp-templates-grid__card-title">Mitarbeiterengagement</h3>
-                    <div class="fmstr-cmp-templates-grid__card-sub">Anonym, zehn Fragen, wöchentlicher Rhythmus.</div>
-                  </div>
-                  <span class="fmstr-cmp-templates-grid__arrow" aria-hidden="true">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </span>
-                </a>
-
-                <a :href="lp('/templates/event-feedback-survey-698/')" class="fmstr-cmp-templates-grid__card">
-                  <span class="fmstr-cmp-templates-grid__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="3" y="4" width="18" height="18" rx="2"></rect>
-                      <path d="M16 2v4M8 2v4M3 10h18"></path>
-                    </svg>
-                  </span>
-                  <div>
-                    <h3 class="fmstr-cmp-templates-grid__card-title">Event-Feedback</h3>
-                    <div class="fmstr-cmp-templates-grid__card-sub">
-                      Drei Fragen, auf der Bühne per QR-Code teilbar.
-                    </div>
-                  </div>
-                  <span class="fmstr-cmp-templates-grid__arrow" aria-hidden="true">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </span>
-                </a>
-
-                <a :href="lp('/templates/conference-feedback-survey-27598/')" class="fmstr-cmp-templates-grid__card">
-                  <span class="fmstr-cmp-templates-grid__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M3 3h18v4H3zM3 11h12v4H3zM3 19h18v2H3z"></path>
-                    </svg>
-                  </span>
-                  <div>
-                    <h3 class="fmstr-cmp-templates-grid__card-title">Konferenz-Feedback</h3>
-                    <div class="fmstr-cmp-templates-grid__card-sub">Ranking mehrerer Sessions mit Freitext.</div>
-                  </div>
-                  <span class="fmstr-cmp-templates-grid__arrow" aria-hidden="true">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </span>
-                </a>
-
-                <a
-                  :href="lp('/templates/brand-awareness-survey-template-1659/')"
-                  class="fmstr-cmp-templates-grid__card"
-                >
-                  <span class="fmstr-cmp-templates-grid__icon" aria-hidden="true">
-                    <svg
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="12" cy="12" r="10"></circle>
-                      <path
-                        d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
-                      ></path>
-                    </svg>
-                  </span>
-                  <div>
-                    <h3 class="fmstr-cmp-templates-grid__card-title">Markenbekanntheit</h3>
-                    <div class="fmstr-cmp-templates-grid__card-sub">Bekanntheit, Erinnerung, Weiterempfehlung.</div>
-                  </div>
-                  <span class="fmstr-cmp-templates-grid__arrow" aria-hidden="true">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                    </svg>
-                  </span>
-                </a>
-              </div>
-
-              <div class="fmstr-cmp-templates-grid__footer">
-                <a class="fmstr-cmp-templates-grid__footer-link" :href="lp('/templates/categories/survey-forms/')"
-                  >Über 100 Vorlagen für Abstimmungen ansehen →</a
-                >
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+    <ComparisonTable
+      id="google-forms"
+      eyebrow="Formester oder Google Forms"
+      colThem="Google Forms"
+      :title="compareTitle"
+      :description="compareDescription"
+      :rows="compareRows"
+      class="page-component-item"
+    />
+    <p class="pm-more">
+      Sie bleiben bei Google? Lesen Sie,
+      <NuxtLink :to="lp('/blog/how-to-make-a-poll-on-google-forms/')"
+        >wie Sie eine Abstimmung in Google Forms erstellen (Englisch)</NuxtLink
+      >. Weitere Tools im Vergleich finden Sie in unserer Liste der
+      <NuxtLink :to="lp('/blog/best-poll-maker/')">besten Abstimmungstools (Englisch)</NuxtLink>.
+    </p>
 
     <TestimonialsV2
-      description="Lesen Sie, was unsere Kunden über ihre Erfahrungen mit uns sagen!"
+      version="feature"
+      :heading="testimonialsHeading"
+      :testimonials="testimonials"
       note="Die Kundenstimmen wurden aus dem Englischen übersetzt."
-      version="home"
-      :heading="c14_heading"
-      :testimonials="c14_testimonials"
       class="page-component-item"
     />
 
-    <CallToActionSection :ctaValue="c15_ctaValue" class="page-component-item" />
+    <FaqSection centered :title="faqTitle" :faqList="faqList" class="page-component-item" />
 
-    <FaqSection :title="c16_title" :faqList="c16_faqList" class="page-component-item" />
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-more-ai-tools" aria-labelledby="fmstr-cmp-more-ai-tools-title">
-            <div class="fmstr-cmp-more-ai-tools__container">
-              <div class="fmstr-cmp-more-ai-tools__header">
-                <h2 id="fmstr-cmp-more-ai-tools-title" class="fmstr-cmp-more-ai-tools__title">
-                  Weitere KI-Tools von Formester.
-                </h2>
-              </div>
-
-              <div class="fmstr-cmp-more-ai-tools__grid">
-                <a class="fmstr-cmp-more-ai-tools__tile" :href="lp('/ai-form-generator/')">
-                  <span class="fmstr-cmp-more-ai-tools__icon" aria-hidden="true">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="3" y="3" width="18" height="18" rx="2"></rect>
-                      <path d="M9 9h6M9 13h6M9 17h3"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-more-ai-tools__tile-title">KI-Formular-Generator</h3>
-                  <p class="fmstr-cmp-more-ai-tools__tile-body">
-                    Erstellen Sie jedes Web-Formular aus einem Prompt, PDF oder einer Vorlage.
-                  </p>
-                  <span class="fmstr-cmp-more-ai-tools__cta">Öffnen →</span>
-                </a>
-
-                <a class="fmstr-cmp-more-ai-tools__tile" :href="lp('/ai-survey-generator/')">
-                  <span class="fmstr-cmp-more-ai-tools__icon" aria-hidden="true">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <rect x="2" y="3" width="20" height="14" rx="2"></rect>
-                      <path d="M8 21h8M12 17v4"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-more-ai-tools__tile-title">KI-Umfragegenerator</h3>
-                  <p class="fmstr-cmp-more-ai-tools__tile-body">
-                    Erstellen Sie ausführliche Umfragen mit bedingter Logik.
-                  </p>
-                  <span class="fmstr-cmp-more-ai-tools__cta">Öffnen →</span>
-                </a>
-
-                <a class="fmstr-cmp-more-ai-tools__tile" :href="lp('/ai-quiz-maker/')">
-                  <span class="fmstr-cmp-more-ai-tools__icon" aria-hidden="true">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M9 11l3 3L22 4"></path>
-                      <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-more-ai-tools__tile-title">KI-Quiz-Generator</h3>
-                  <p class="fmstr-cmp-more-ai-tools__tile-body">
-                    Werten Sie Quizze automatisch aus, mit Bestehensgrenzen.
-                  </p>
-                  <span class="fmstr-cmp-more-ai-tools__cta">Öffnen →</span>
-                </a>
-
-                <a class="fmstr-cmp-more-ai-tools__tile" :href="lp('/build-conditional-logic-forms-with-ai/')">
-                  <span class="fmstr-cmp-more-ai-tools__icon" aria-hidden="true">
-                    <svg
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <circle cx="6" cy="6" r="3"></circle>
-                      <circle cx="18" cy="6" r="3"></circle>
-                      <circle cx="12" cy="18" r="3"></circle>
-                      <path d="M6 9v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9"></path>
-                    </svg>
-                  </span>
-                  <h3 class="fmstr-cmp-more-ai-tools__tile-title">KI für bedingte Logik (Englisch)</h3>
-                  <p class="fmstr-cmp-more-ai-tools__tile-body">Verzweigungslogik in einfachen Worten.</p>
-                  <span class="fmstr-cmp-more-ai-tools__cta">Öffnen →</span>
-                </a>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+    <CtaDark
+      badge="Kostenlos starten"
+      heading="Stellen Sie Ihre Frage und sammeln Sie Stimmen"
+      description="Erstellen Sie Ihre Abstimmung kostenlos, teilen Sie einen Link und sehen Sie alle Stimmen an einem Ort."
+      :buttons="ctaButtons"
+      class="page-component-item"
+    />
   </div>
 </template>
 
 <script setup>
-import { USER_COUNT, TEAM_COUNT } from '@/constants/userCount.de'
-import { personalMonthly } from '@/constants/plan.de'
+import { TEAM_COUNT } from '@/constants/userCount.de'
 import AiHero from '@/components/features/AiHero.vue'
-import CallToActionSection from '@/components/CallToActionSection.vue'
+import AlternatingRows from '@/components/v2/AlternatingRows.vue'
+import CardGrid from '@/components/v2/CardGrid.vue'
+import ComparisonTable from '@/components/v2/ComparisonTable.vue'
+import CtaDark from '@/components/v2/CtaDark.vue'
+import FButton from '@/components/UI/FButton.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
-import FeatureShowcase from '@/components/features/FeatureShowcase.vue'
+import LucideIcon from '@/components/LucideIcon.vue'
+import SectionHeader from '@/components/v2/SectionHeader.vue'
+import StickyStepsSection from '@/components/v2/StickyStepsSection.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
-import ThreeColBenefits from '@/components/features/ThreeColBenefits.vue'
-import Trustbadges from '@/components/strapi/Trustbadges.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const lp = useLocalePath()
 
-const c0_description =
-  'Erstellen Sie Ihre Online-Abstimmung in unter einer Minute: Frage eingeben, Antwortoptionen eintragen, veröffentlichen. Im Free-Tarif gibt es unbegrenzt viele Abstimmungen und unbegrenzt viele Antworten, ohne Limits, aus denen Sie herauswachsen. Live-Ergebnisse, Teilen per QR-Code und sechs Einbettungsarten sind ebenfalls kostenlos.'
-const c0_title = [
-  {
-    id: 4944,
-    text: 'Online-Abstimmung erstellen: ',
-    highlight: false,
-    color: '#000000',
-    bold: false,
-  },
-  {
-    id: 4946,
-    text: 'kostenlos',
-    highlight: true,
-    color: '#000000',
-    bold: false,
-  },
-  {
-    id: 4947,
-    text: ' und in Sekunden fertig.',
-    highlight: false,
-    color: '#000000',
-    bold: false,
-  },
+const SIGN_UP_URL = 'https://app.formester.com/users/sign_up?locale=de'
+const PAGE_URL = 'https://formester.com/de/online-abstimmung/'
+const META_TITLE = 'Online-Abstimmung erstellen: kostenlos in wenigen Minuten'
+const META_DESCRIPTION =
+  'Online-Abstimmung kostenlos erstellen: Die KI schreibt Frage und Antworten, Sie teilen den Link oder QR-Code. Abstimmen geht ohne Konto.'
+const DATE_MODIFIED = '2026-12-24'
+const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
+
+const hero = useTemplateRef('hero')
+
+const plain = (text) => [{ text, highlight: false, color: '#475467', bold: false }]
+
+// Hero: the live AI form generator. A poll is a form with one choice question.
+const heroTitle = [
+  { text: 'Kostenlos eine ', highlight: false, color: '#000000', bold: false },
+  { text: 'Online-Abstimmung', highlight: true, color: '#000000', bold: false },
+  { text: ' erstellen', highlight: false, color: '#000000', bold: false },
 ]
-const c0_suggestions = [
+const heroDescription =
+  'Beschreiben Sie Ihre Abstimmung, und die KI schreibt die Frage und die Antworten. Teilen Sie sie per Link oder QR-Code. Abstimmen geht auf jedem Gerät und ohne Konto.'
+const heroPlaceholder =
+  'Beschreiben Sie Ihre Abstimmung. Beispiel: Wo soll das Team am Freitag zu Mittag essen? Pizza, Sushi, Tacos oder Salat.'
+const heroSuggestions = [
   {
-    id: 44,
-    text: 'Erstelle eine Abstimmung mit 1 Frage und 3 Optionen, um einen Slogan für einen Tweet zu testen.',
-    label: 'Slogan-Abstimmung',
-  },
-  {
-    id: 43,
-    text: 'Erstelle eine Live-Publikumsabstimmung für eine Keynote-Fragerunde mit QR-Code und Ergebnissen in Echtzeit.',
-    label: 'Live-Publikumsabstimmung',
-  },
-  {
-    id: 45,
-    text: 'Erstelle eine Abstimmung über neue Funktionen mit 5 Kandidaten und Rangfolgewahl.',
-    label: 'Funktionsabstimmung',
-  },
-]
-const c0_footerItems = [
-  {
-    id: 2669,
-    text: '✓ Unbegrenzte Antworten, kostenlos',
-  },
-  {
-    id: 2670,
-    text: '✓ Live-Ergebnisse in Echtzeit',
-  },
-  {
-    id: 2671,
-    text: '✓ Sechs Einbettungsarten + QR-Code',
-  },
-  {
-    id: 2672,
-    text: `✓ Von über ${TEAM_COUNT} Teams genutzt`,
-  },
-]
-const c2_title = [
-  {
-    id: 4945,
-    text: `Über ${USER_COUNT} Unternehmen weltweit vertrauen Formester`,
-    highlight: false,
-    color: '#475467',
-    bold: false,
-  },
-]
-const c2_badges = []
-const c3_description =
-  'Erstellen und verwalten Sie ansprechende Online-Abstimmungen mit leistungsstarken KI-Funktionen, einfacher Anpassung und detaillierten Auswertungen. Der kostenlose KI-Abstimmungsgenerator von Formester hilft Ihnen, Abstimmungen mühelos zu gestalten, zu teilen und zu verfolgen, für mehr Beteiligung und bessere Entscheidungen.'
-const c3_title = [
-  {
-    id: 4949,
-    text: 'Vorteile unseres kostenlosen KI-Abstimmungsgenerators',
-    highlight: false,
-    color: null,
-    bold: null,
-  },
-]
-const c3_itemList = [
-  {
-    id: 2500,
-    title: 'Abstimmungen mit KI erstellen',
-    description:
-      'Erzeugen Sie mit unserem KI-Abstimmungsgenerator sofort passende Fragen. Sparen Sie Zeit und erstellen Sie relevante Online-Abstimmungen, ohne bei null anzufangen.',
-    description_markdown:
-      'Lassen Sie die KI Ihre Abstimmungsfragen sofort schreiben. Sie sparen Zeit und erstellen kluge, passende Abstimmungen, ohne bei null anzufangen.',
-    icon: null,
-    cardImage: {
-      id: 4107,
-      imageAlt: 'Stern-Symbol',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2318,
-        name: 'rocket icon.svg',
-        alternativeText: 'Raketen-Symbol',
-        caption: 'Raketen-Symbol',
-        width: 68,
-        height: 68,
-        formats: null,
-        hash: 'Rocket_3a244016f9',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 1.26,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Rocket_3a244016f9.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T18:39:38.688Z',
-        updatedAt: '2025-02-28T02:41:08.277Z',
-      },
-    },
-  },
-  {
-    id: 2511,
-    title: 'Eigenes Branding',
-    description:
-      'Gestalten Sie Ihre Online-Abstimmungen mit Ihrem Logo, Ihren Markenfarben und Stilen, damit sie einheitlich und professionell wirken.',
-    description_markdown: null,
-    icon: null,
-    cardImage: {
-      id: 4109,
-      imageAlt: 'Stern-Symbol',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2333,
-        name: 'form icon.svg',
-        alternativeText: 'Formular-Symbol',
-        caption: 'Formular-Symbol',
-        width: 68,
-        height: 68,
-        formats: null,
-        hash: 'robust_analytics_756dc56363',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 1.07,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_756dc56363.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T18:59:30.068Z',
-        updatedAt: '2025-01-20T09:59:11.286Z',
-      },
-    },
-  },
-  {
-    id: 2506,
-    title: 'Erweiterte Funktionen',
-    description:
-      'Erstellen Sie klügere Abstimmungen mit logikbasierter Verzweigung, Antwortlimits und voller Kontrolle über Ihre Abstimmungseinstellungen.\n',
-    description_markdown:
-      'Nutzen Sie logikbasierte Fragenverzweigung, Antwortlimits und Formularsteuerung, um klügere Abstimmungen zu erstellen.\n\n',
-    icon: null,
-    cardImage: {
-      id: 4108,
-      imageAlt: 'Workflow-Symbol',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2329,
-        name: 'lightning icon.svg',
-        alternativeText: 'Blitz-Symbol',
-        caption: 'Blitz-Symbol',
-        width: 68,
-        height: 68,
-        formats: null,
-        hash: 'robust_analytics_1_b405fd6170',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 1.01,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_1_b405fd6170.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T18:58:22.595Z',
-        updatedAt: '2025-01-20T09:58:53.385Z',
-      },
-    },
-  },
-  {
-    id: 2509,
-    title: 'Einfach teilen',
-    description:
-      'Teilen Sie Ihre kostenlose Online-Abstimmung per Link, in sozialen Medien, mit Einbettungscode oder QR-Code, um schnell mehr Teilnehmende zu erreichen.\n',
-    description_markdown:
-      'Teilen Sie Ihre KI-erstellten Abstimmungen per Link, in sozialen Medien, als Einbettung oder per QR-Code, für schnellere Antworten.\n\n',
-    icon: null,
-    cardImage: {
-      id: 4113,
-      imageAlt: 'Teilen-Symbol',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2316,
-        name: 'share icon.svg',
-        alternativeText: 'Teilen-Symbol',
-        caption: 'Teilen-Symbol',
-        width: 68,
-        height: 68,
-        formats: null,
-        hash: 'share_d2999e5244',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 1.17,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/share_d2999e5244.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T18:39:25.463Z',
-        updatedAt: '2025-02-28T02:40:50.459Z',
-      },
-    },
-  },
-  {
-    id: 2503,
-    title: 'Zusammenarbeit im Team',
-    description:
-      'Laden Sie Ihr Team ein, Abstimmungen gemeinsam zu erstellen, zu bearbeiten und zu verwalten. Ideal für Unternehmen, Agenturen und Marketingteams.\n',
-    description_markdown:
-      'Laden Sie andere ein, Abstimmungen gemeinsam zu erstellen, zu bearbeiten und zu prüfen. Ideal für Teams und Agenturen.\n\n',
-    icon: null,
-    cardImage: {
-      id: 4110,
-      imageAlt: 'Nutzer-Symbol',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2315,
-        name: 'users.svg',
-        alternativeText: 'Häkchen-Symbol',
-        caption: 'Häkchen-Symbol',
-        width: 68,
-        height: 68,
-        formats: null,
-        hash: 'users_5ce268193d',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 1.13,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/users_5ce268193d.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T18:39:18.034Z',
-        updatedAt: '2024-12-11T03:15:19.241Z',
-      },
-    },
-  },
-  {
-    id: 2504,
-    title: 'Detaillierte Auswertung der Abstimmungen',
-    description:
-      'Verfolgen Sie Antworten, Abschlussraten und Abbrüche, um die Leistung zu verbessern und mit der Zeit bessere Abstimmungen zu erstellen.\n',
-    description_markdown:
-      'Verfolgen Sie Antwortraten, Abbrüche und Abschlussdaten, um künftige Abstimmungen zu verbessern.',
-    icon: null,
-    cardImage: {
-      id: 4111,
-      imageAlt: 'Auswertungs-Symbol',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2312,
-        name: 'workflow icon.svg',
-        alternativeText: 'Workflow-Symbol',
-        caption: 'Workflow-Symbol',
-        width: 68,
-        height: 68,
-        formats: null,
-        hash: 'robust_analytics_2_1d92a30aa9',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 1.64,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/robust_analytics_2_1d92a30aa9.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T18:35:14.433Z',
-        updatedAt: '2025-03-04T03:25:35.730Z',
-      },
-    },
-  },
-]
-const c5_description =
-  'Erstellen und starten Sie in wenigen Minuten eine professionelle Online-Abstimmung mit dem KI-Abstimmungsgenerator von Formester. Starten Sie mit KI oder Vorlagen, passen Sie das Design an und sammeln Sie Antworten, ganz ohne Programmierung.'
-const c5_title = [
-  {
-    id: 4950,
-    text: 'So erstellen Sie eine Online-Abstimmung mit Formester in vier Schritten',
-    highlight: false,
-    color: null,
-    bold: null,
-  },
-]
-const c5_itemList = [
-  {
-    id: 2507,
-    title: 'Frage eingeben oder Thema einfügen',
-    description:
-      'Nutzen Sie den Builder oben auf der Seite, geben Sie der KI einen Prompt oder starten Sie mit einer Vorlage für Abstimmungen (CSAT, NPS, Event-Feedback, Team-Pulse, Markenbekanntheit). Die KI füllt Antwortoptionen aus, die Sie bearbeiten, umsortieren oder ersetzen können.',
-    description_markdown: null,
-    icon: null,
-    cardImage: {
-      id: 4114,
-      imageAlt: 'Zum Tab „Mit KI erstellen“ wechseln',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2010,
-        name: 'a screenshot of creating a form in formester.svg',
-        alternativeText: 'Screenshot der Formularerstellung in Formester',
-        caption: 'Screenshot der Formularerstellung in Formester',
-        width: 682,
-        height: 521,
-        formats: null,
-        hash: 'Component_925_406e118d52',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 61.51,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_925_406e118d52.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-06T10:56:20.713Z',
-        updatedAt: '2024-09-06T10:56:44.322Z',
-      },
-    },
-  },
-  {
-    id: 2505,
-    title: 'Regeln festlegen',
-    description:
-      'Wählen Sie den Fragetyp, entscheiden Sie, ob Antworten anonym sind, begrenzen Sie die Anzahl der Antworten, legen Sie ein Enddatum fest und bestimmen Sie, ob Abstimmende Live-Ergebnisse sehen. Dafür brauchen Sie keinen kostenpflichtigen Tarif.',
-    description_markdown: '',
-    icon: null,
-    cardImage: {
-      id: 4112,
-      imageAlt: 'Formular beschreiben',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2055,
-        name: 'Component 926 (1).svg',
-        alternativeText: null,
-        caption: null,
-        width: 682,
-        height: 521,
-        formats: null,
-        hash: 'Component_926_1_d3d6c9d4a9',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 134.64,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_926_1_d3d6c9d4a9.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-09T01:20:09.980Z',
-        updatedAt: '2024-09-09T01:20:09.980Z',
-      },
-    },
-  },
-  {
-    id: 2508,
-    title: 'Veröffentlichen und teilen per Link, QR-Code oder Einbettung',
-    description:
-      'Kopieren Sie den öffentlichen Link, laden Sie einen QR-Code als JPEG, SVG oder PNG herunter oder nehmen Sie einen von sechs Einbettungscodes für Ihre Website, Ihre Präsentation, Ihren Hilfeartikel oder Ihre E-Mail.',
-    description_markdown: null,
-    icon: null,
-    cardImage: {
-      id: 4115,
-      imageAlt: 'Formular anpassen',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2335,
-        name: 'Component 931.png',
-        alternativeText: 'Screenshot der Veröffentlichungsoptionen in Formester',
-        caption: 'Screenshot der Veröffentlichungsoptionen in Formester',
-        width: 682,
-        height: 521,
-        formats: {
-          small: {
-            ext: '.png',
-            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/small_Component_931_6d1d4e253f.png',
-            hash: 'small_Component_931_6d1d4e253f',
-            mime: 'image/png',
-            name: 'small_Component 931.png',
-            path: null,
-            size: 45.05,
-            width: 500,
-            height: 382,
-          },
-          thumbnail: {
-            ext: '.png',
-            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/thumbnail_Component_931_6d1d4e253f.png',
-            hash: 'thumbnail_Component_931_6d1d4e253f',
-            mime: 'image/png',
-            name: 'thumbnail_Component 931.png',
-            path: null,
-            size: 12.17,
-            width: 204,
-            height: 156,
-          },
-        },
-        hash: 'Component_931_6d1d4e253f',
-        ext: '.png',
-        mime: 'image/png',
-        size: 13.69,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_931_6d1d4e253f.png',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T19:02:06.083Z',
-        updatedAt: '2024-12-11T03:44:03.282Z',
-      },
-    },
-  },
-  {
-    id: 2510,
-    title: 'Ergebnisse auswerten und handeln',
-    description:
-      'Öffnen Sie das Dashboard, sehen Sie Antwortzahlen und für jede Option ein Diagramm, das sich in Echtzeit aktualisiert, filtern Sie nach Datum oder Referrer, markieren Sie Spam, exportieren Sie als CSV oder senden Sie die Daten per Webhooks an HubSpot, Google Sheets, Slack oder Ihr CRM.',
-    description_markdown: null,
-    icon: null,
-    cardImage: {
-      id: 4116,
-      imageAlt: 'Antworten teilen und sammeln',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2341,
-        name: 'Component 926.png',
-        alternativeText: null,
-        caption: null,
-        width: 1364,
-        height: 1042,
-        formats: {
-          large: {
-            ext: '.png',
-            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/large_Component_926_628193a9ba.png',
-            hash: 'large_Component_926_628193a9ba',
-            mime: 'image/png',
-            name: 'large_Component 926.png',
-            path: null,
-            size: 102.67,
-            width: 1000,
-            height: 764,
-          },
-          small: {
-            ext: '.png',
-            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/small_Component_926_628193a9ba.png',
-            hash: 'small_Component_926_628193a9ba',
-            mime: 'image/png',
-            name: 'small_Component 926.png',
-            path: null,
-            size: 38.5,
-            width: 500,
-            height: 382,
-          },
-          medium: {
-            ext: '.png',
-            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/medium_Component_926_628193a9ba.png',
-            hash: 'medium_Component_926_628193a9ba',
-            mime: 'image/png',
-            name: 'medium_Component 926.png',
-            path: null,
-            size: 68.34,
-            width: 750,
-            height: 573,
-          },
-          thumbnail: {
-            ext: '.png',
-            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/thumbnail_Component_926_628193a9ba.png',
-            hash: 'thumbnail_Component_926_628193a9ba',
-            mime: 'image/png',
-            name: 'thumbnail_Component 926.png',
-            path: null,
-            size: 11.63,
-            width: 204,
-            height: 156,
-          },
-        },
-        hash: 'Component_926_628193a9ba',
-        ext: '.png',
-        mime: 'image/png',
-        size: 22.19,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_926_628193a9ba.png',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T19:04:10.169Z',
-        updatedAt: '2024-11-05T19:04:10.169Z',
-      },
-    },
-  },
-]
-const c9_title = [
-  {
-    id: 4948,
-    text: 'Erweiterte Abstimmungen erstellen',
-    highlight: false,
-    color: null,
-    bold: null,
-  },
-]
-const c9_itemList = [
-  {
-    id: 2499,
-    title: 'Fragenverzweigung',
-    description:
-      'Nutzen Sie bedingte Logik, um Teilnehmende anhand ihrer Antworten zu führen. Erstellen Sie personalisierte Abstimmungspfade, zeigen Sie passende Fragen und gewinnen Sie mit klügeren Online-Abstimmungen aussagekräftigere Erkenntnisse.',
-    description_markdown: `Nutzen Sie **[bedingte Logik](${lp('/features/conditional-logic/')})**, um Teilnehmende anhand ihrer Antworten zu führen. Erstellen Sie personalisierte Abstimmungspfade, zeigen Sie passende Fragen und gewinnen Sie mit klügeren Online-Abstimmungen aussagekräftigere Erkenntnisse.`,
-    icon: null,
-    cardImage: {
-      id: 4103,
-      imageAlt: 'Oberfläche der bedingten Logik in Formester',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2336,
-        name: 'Component 942.png',
-        alternativeText: null,
-        caption: null,
-        width: 682,
-        height: 521,
-        formats: {
-          small: {
-            ext: '.png',
-            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/small_Component_942_1cfab7e277.png',
-            hash: 'small_Component_942_1cfab7e277',
-            mime: 'image/png',
-            name: 'small_Component 942.png',
-            path: null,
-            size: 32.92,
-            width: 500,
-            height: 382,
-          },
-          thumbnail: {
-            ext: '.png',
-            url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/thumbnail_Component_942_1cfab7e277.png',
-            hash: 'thumbnail_Component_942_1cfab7e277',
-            mime: 'image/png',
-            name: 'thumbnail_Component 942.png',
-            path: null,
-            size: 9.36,
-            width: 204,
-            height: 156,
-          },
-        },
-        hash: 'Component_942_1cfab7e277',
-        ext: '.png',
-        mime: 'image/png',
-        size: 11.22,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_942_1cfab7e277.png',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-05T19:02:15.599Z',
-        updatedAt: '2024-11-05T19:02:15.599Z',
-      },
-    },
-  },
-  {
-    id: 2498,
-    title: 'Unvollständige Einreichungen wiederherstellen',
-    description:
-      'Wenn Sie unvollständige Einreichungen aktivieren, sehen Sie die Antworten von Teilnehmenden auch dann, wenn sie die Abstimmung nicht abschließen. So gehen keine wertvollen Daten von denen verloren, die vorzeitig abspringen. Sie bekommen ein vollständigeres Bild davon, was die Leute denken, ohne Antworten zu verpassen.',
-    description_markdown: `Wenn Sie **[unvollständige Einreichungen](${lp('/features/partial-submissions/')})** aktivieren, sehen Sie die Antworten von Teilnehmenden auch dann, wenn sie die Abstimmung nicht abschließen. So gehen keine wertvollen Daten von denen verloren, die vorzeitig abspringen. Sie bekommen ein vollständigeres Bild davon, was die Leute denken, ohne Antworten zu verpassen.`,
-    icon: null,
-    cardImage: {
-      id: 4102,
-      imageAlt: 'Oberfläche der unvollständigen Einreichungen in Formester',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1998,
-        name: "a screenshot of formester's partial submission.svg",
-        alternativeText: 'Screenshot der unvollständigen Einreichungen in Formester',
-        caption: 'Screenshot der unvollständigen Einreichungen in Formester',
-        width: 682,
-        height: 522,
-        formats: null,
-        hash: 'Component_926_734dda95ed',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 170.65,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_926_734dda95ed.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-06T10:47:36.803Z',
-        updatedAt: '2024-09-06T10:48:14.042Z',
-      },
-    },
-  },
-  {
-    id: 2502,
-    title: 'E-Mail-Autoresponder',
-    description:
-      'Senden Sie automatische E-Mails, nachdem jemand an einer Abstimmung teilgenommen hat. Danken Sie für die Teilnahme oder teilen Sie weiterführende Informationen. So bleiben Sie auf einfache Weise in Kontakt und steigern die Beteiligung Ihres Publikums.',
-    description_markdown: `Senden Sie mit dem **[E-Mail-Autoresponder](${lp('/features/autoresponder-email/')})** automatische E-Mails, nachdem jemand an einer Abstimmung teilgenommen hat. Danken Sie für die Teilnahme oder teilen Sie weiterführende Informationen. So bleiben Sie auf einfache Weise in Kontakt und steigern die Beteiligung Ihres Publikums.`,
-    icon: null,
-    cardImage: {
-      id: 4104,
-      imageAlt: 'Oberfläche des E-Mail-Autoresponders in Formester',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2381,
-        name: "a screenshot of formester's email autoresponder ui.svg",
-        alternativeText: 'Screenshot des E-Mail-Autoresponders in Formester',
-        caption: 'Screenshot des E-Mail-Autoresponders in Formester',
-        width: 682,
-        height: 522,
-        formats: null,
-        hash: 'a_screenshot_of_formester_s_email_autoresponder_ui_d2039cda00',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 209.5,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/a_screenshot_of_formester_s_email_autoresponder_ui_d2039cda00.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-11-11T03:27:24.204Z',
-        updatedAt: '2024-11-11T04:25:47.541Z',
-      },
-    },
-  },
-  {
-    id: 2501,
-    title: 'Formular-Limit',
-    description:
-      'Begrenzen Sie die Anzahl der Antworten, legen Sie ein festes Enddatum fest und beschränken Sie nach IP oder E-Mail, damit niemand zweimal abstimmen kann. Nützlich für zeitlich begrenzte Abstimmungen (eine Markenabstimmung über 24 Stunden), für Abstimmungen mit begrenzter Kapazität (die ersten 200 Stimmen gewinnen das Gewinnspiel) und für Abstimmungen, bei denen die Integrität zählt (eine Stimme pro Person).',
-    description_markdown: `Legen Sie mit dem **[Formular-Limit](${lp('/features/form-limiter/')})** Zeit- und Antwortlimits für Ihre Online-Abstimmungen fest. Das hilft bei zeitkritischen oder exklusiven Abstimmungen. Mit einem Antwortlimit behalten Sie die Kontrolle und sammeln nur die Daten, die Sie brauchen.`,
-    icon: null,
-    cardImage: {
-      id: 4105,
-      imageAlt: 'Oberfläche des Formular-Limits in Formester',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2022,
-        name: 'a screenshot of setting form response limits in formester.svg',
-        alternativeText: 'Screenshot der Antwortlimits in Formester',
-        caption: 'Screenshot der Antwortlimits in Formester',
-        width: 682,
-        height: 521,
-        formats: null,
-        hash: 'Component_926_1_2340a59b8c',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 159.72,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_926_1_2340a59b8c.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-06T11:00:40.675Z',
-        updatedAt: '2024-09-06T11:02:38.112Z',
-      },
-    },
-  },
-  {
-    id: 2497,
-    title: 'QR-Codes erstellen',
-    description:
-      'Laden Sie einen QR-Code als JPEG, SVG oder PNG herunter, färben Sie ihn in Ihren Markenfarben um und platzieren Sie ihn auf einer Folie, einem gedruckten Flyer oder einer Verpackungsbeilage. Hinter jedem QR-Code steht dieselbe Abstimmungs-URL, daher sieht der Analytics-Tab, welche Version die Stimmen gebracht hat.',
-    description_markdown: null,
-    icon: null,
-    cardImage: {
-      id: 4106,
-      imageAlt: 'Oberfläche des QR-Code-Generators in Formester',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 2013,
-        name: 'a screenshot of sharing a custom qr code in formester.svg',
-        alternativeText: 'Screenshot eines eigenen QR-Codes in Formester',
-        caption: 'Screenshot eines eigenen QR-Codes in Formester',
-        width: 682,
-        height: 521,
-        formats: null,
-        hash: 'Component_925_3_35ae251d81',
-        ext: '.svg',
-        mime: 'image/svg+xml',
-        size: 110.6,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/Component_925_3_35ae251d81.svg',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-09-06T10:56:21.303Z',
-        updatedAt: '2024-09-06T10:58:02.629Z',
-      },
-    },
-  },
-]
-const c14_heading = [
-  {
-    id: 4951,
-    text: 'Das sagen die Kunden von Formester',
-    highlight: false,
-    color: null,
-    bold: null,
-  },
-]
-const c14_testimonials = [
-  {
-    id: 6,
-    name: 'Thibaud Martinez',
-    position: 'Organiser',
-    organization: 'Tedx',
-    comment:
-      'Ich nutze Formester wirklich gern. Es ist übersichtlich und unkompliziert und erfüllt gut, was es leisten soll.',
-    createdAt: '2024-06-18T03:53:38.957Z',
-    updatedAt: '2025-01-22T02:56:48.567Z',
-    publishedAt: '2024-06-18T03:53:40.693Z',
-    companyLogo: {
-      id: 229,
-      imageAlt: 'Tedx-Logo',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1684,
-        name: 'tedx.webp',
-        alternativeText: 'Tedx-Logo',
-        caption: 'Tedx-Logo',
-        width: 109,
-        height: 38,
-        formats: null,
-        hash: 'tedx_2fce0eee2e',
-        ext: '.webp',
-        mime: 'image/webp',
-        size: 1.09,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/tedx_2fce0eee2e.webp',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-08-01T14:38:23.941Z',
-        updatedAt: '2024-12-01T07:50:31.505Z',
-      },
-    },
+    id: 1,
+    label: 'Teamessen',
+    text: 'Erstelle eine Abstimmung mit einer Frage: Wo soll das Team am Freitag zu Mittag essen? Mit vier Antworten: Pizza, Sushi, Tacos und Salat.',
   },
   {
     id: 2,
-    name: 'Jilson',
-    position: 'Organiser',
-    organization: 'Vue Conference',
-    comment:
-      'Formester ist wirklich einfach zu bedienen und eine hervorragende Alternative zu Typeform. Wir nutzen es für Beitragseinreichungen, die Erfassung von Leads, Feedback und Umfragen. Einfacher geht es nicht.',
-    createdAt: '2024-06-18T03:48:46.610Z',
-    updatedAt: '2025-01-22T02:57:08.760Z',
-    publishedAt: '2024-06-18T03:48:50.595Z',
-    companyLogo: {
-      id: 228,
-      imageAlt: 'Logo der Vue Conference',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1680,
-        name: 'vueconf.webp',
-        alternativeText: 'Logo der Vue Conference',
-        caption: 'Logo der Vue Conference',
-        width: 80,
-        height: 80,
-        formats: null,
-        hash: 'vueconf_1bc3dc0827',
-        ext: '.webp',
-        mime: 'image/webp',
-        size: 1.07,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/vueconf_1bc3dc0827.webp',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-08-01T14:38:23.731Z',
-        updatedAt: '2024-12-01T07:47:11.024Z',
-      },
-    },
+    label: 'Nächste Funktion',
+    text: 'Erstelle eine Abstimmung, in der Kunden wählen, welche von fünf Funktionen wir als Nächstes entwickeln sollen. Bis zu zwei Antworten sind erlaubt. Füge eine optionale Frage nach dem Grund hinzu.',
+  },
+  {
+    id: 3,
+    label: 'Unterrichts-Check',
+    text: 'Erstelle eine Abstimmung für den Unterricht, wie gut die Klasse die heutige Stunde verstanden hat, mit vier Antworten von noch nicht bis sehr gut und einem optionalen Feld für Fragen.',
+  },
+]
+const heroFooterItems = [
+  { id: 1, text: 'Free-Tarif' },
+  { id: 2, text: 'Keine Kreditkarte' },
+  { id: 3, text: 'Abstimmen ohne Konto' },
+]
+
+// Ready polls: a click puts the poll in the box at the top. Nothing is generated until the visitor presses the button.
+const readyTitle = plain('Mit einer fertigen Abstimmung starten')
+const readyDescription =
+  'Wählen Sie eine aus, und sie erscheint oben im Feld. Ändern Sie die Frage oder die Antworten und erstellen Sie dann die Abstimmung.'
+const readyPolls = [
+  {
+    use: 'Team',
+    question: 'Was machen wir bei unserem nächsten Teamausflug?',
+    answers: ['Bowling', 'Escape Room', 'Picknick', 'Kochkurs'],
+  },
+  {
+    use: 'Arbeit',
+    question: 'An welchen Tagen möchten Sie im Büro arbeiten?',
+    answers: ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag'],
+    several: true,
+  },
+  {
+    use: 'Kundschaft',
+    question: 'Wie haben Sie von uns erfahren?',
+    answers: ['Suchmaschine', 'Soziale Medien', 'Empfehlung von Freunden', 'Veranstaltung'],
+  },
+  {
+    use: 'Produkt',
+    question: 'Was hält Sie davon ab, unsere App öfter zu nutzen?',
+    answers: ['Preis', 'Fehlende Funktionen', 'Schwer zu bedienen', 'Keine Zeit'],
+  },
+  {
+    use: 'Unterricht',
+    question: 'Welches Thema sollen wir vor dem Test noch einmal durchgehen?',
+    answers: ['Brüche', 'Dezimalzahlen', 'Prozentrechnung', 'Textaufgaben'],
+    several: true,
+  },
+  {
+    use: 'Events',
+    question: 'Wie fanden Sie die Länge der heutigen Veranstaltung?',
+    answers: ['Zu kurz', 'Genau richtig', 'Zu lang'],
+  },
+  {
+    use: 'Gemeinschaft',
+    question: 'Was soll die Nachbarschaftskasse zuerst bezahlen?',
+    answers: ['Spielplatz', 'Straßenlaternen', 'Gemeinschaftsgarten', 'Fahrradständer'],
+  },
+  {
+    use: 'Freunde',
+    question: 'Was machen wir am Samstagabend?',
+    answers: ['Brettspiele', 'Essen gehen', 'Karaoke', 'Zu Hause bleiben'],
+  },
+]
+const readyPrompt = ({ question, answers, several }) =>
+  `Erstelle eine Abstimmung mit einer Frage. Frage: ${question} Antworten: ${answers.join(', ')}. ${
+    several ? 'Mehrere Antworten sind erlaubt.' : 'Nur eine Antwort ist erlaubt.'
+  }`
+
+// Real screenshots from the Formester app (demo data).
+const shot = (file, width, height, alt) =>
+  `<img src='/images/poll-maker/${file}.webp' alt='${alt}' width='${width}' height='${height}' loading='lazy' class='pm-shot' />`
+
+const howButtons = [{ id: 1, link: SIGN_UP_URL, text: 'Kostenlos Abstimmung erstellen', type: 'Primary' }]
+const howSteps = [
+  {
+    id: 1,
+    title: 'Frage schreiben',
+    description:
+      'Fragen Sie nur eine Sache und halten Sie die Antworten kurz. Die KI oben schreibt beides für Sie. In einem leeren Formular fügen Sie ein Feld „Einfachauswahl“ hinzu und tippen die Antworten ein.',
+    rawHtml: shot(
+      'step-1-question',
+      930,
+      690,
+      'Eine Abstimmungsfrage im Formester-Editor: Wohin zum Mittagessen am Freitag, mit den Antworten Pizza, Sushi, Tacos und Salat',
+    ),
+  },
+  {
+    id: 2,
+    title: 'Festlegen, wie abgestimmt wird',
+    description:
+      'Erlauben Sie eine Antwort oder mehrere. Sie können die Zahl der Antworten begrenzen und die Reihenfolge mischen, damit die erste Antwort keine zusätzlichen Stimmen bekommt.',
+    rawHtml: shot(
+      'step-2-options',
+      790,
+      625,
+      'Einstellungen für die Mehrfachauswahl in Formester, mit zufälliger Reihenfolge und höchstens 2 Antworten',
+    ),
+  },
+  {
+    id: 3,
+    title: 'Ende der Abstimmung festlegen',
+    description:
+      'Legen Sie ein Enddatum fest oder schließen Sie die Abstimmung nach einer bestimmten Zahl von Stimmen. Hier verhindern Sie auch doppelte Stimmen.',
+    rawHtml: shot(
+      'step-3-settings',
+      650,
+      720,
+      'Zugriffseinstellungen in Formester: Öffnungsdatum, Schließungsdatum, Einreichungslimit und die eingeschaltete Sperre für doppelte Einreichungen',
+    ),
   },
   {
     id: 4,
-    name: 'Costanza Casullo',
-    position: 'Volunteer',
-    organization: 'Wato Coding Hub',
-    comment:
-      'Formester ist einfach genug für Nicht-Entwickler und ausgereift genug für Entwickler. Dass man zwischen Einfachheit und Komplexität wählen kann, ist für mich eine der großen Stärken des Produkts. Außerdem beantwortet der Gründer selbst Fragen und klärt Unklarheiten. Das erlebt man nicht alle Tage.',
-    createdAt: '2024-06-18T03:51:15.232Z',
-    updatedAt: '2025-01-22T02:58:03.674Z',
-    publishedAt: '2024-06-18T03:51:21.477Z',
-    companyLogo: {
-      id: 225,
-      imageAlt: 'Logo von Wato Coding Hub',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1681,
-        name: 'wato-coding-hub.webp',
-        alternativeText: 'Logo von Wato Coding Hub',
-        caption: 'Logo von Wato Coding Hub',
-        width: 80,
-        height: 81,
-        formats: null,
-        hash: 'wato_coding_hub_e054f0ea9d',
-        ext: '.webp',
-        mime: 'image/webp',
-        size: 1.88,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/wato_coding_hub_e054f0ea9d.webp',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-08-01T14:38:23.738Z',
-        updatedAt: '2024-12-01T07:49:13.371Z',
-      },
-    },
-  },
-  {
-    id: 5,
-    name: 'Deanna Bugalski',
-    position: 'Founder/CEO',
-    organization: 'Suggesterfy',
-    comment:
-      'Ich habe lange nach einem Produkt gesucht, mit dem ich Newsletter und Umfragen an meine Datenbank senden kann. Ich habe viele verschiedene Programme ausprobiert, und viele waren schwer zu bedienen und langsam zu erlernen. Formester dagegen war super einfach einzurichten, und die Bedienung ist nahtlos! Ich kann es nur empfehlen!',
-    createdAt: '2024-06-18T03:52:39.354Z',
-    updatedAt: '2025-01-22T02:57:47.756Z',
-    publishedAt: '2024-06-18T03:52:43.800Z',
-    companyLogo: {
-      id: 226,
-      imageAlt: 'Suggesterfy-Logo',
-      imageUrl: null,
-      width: null,
-      height: null,
-      image: {
-        id: 1683,
-        name: 'suggesterfy_logo.webp',
-        alternativeText: 'Suggesterfy-Logo',
-        caption: 'Suggesterfy-Logo',
-        width: 100,
-        height: 50,
-        formats: null,
-        hash: 'suggesterfy_logo_d1d7f996b9',
-        ext: '.webp',
-        mime: 'image/webp',
-        size: 1.91,
-        url: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/suggesterfy_logo_d1d7f996b9.webp',
-        previewUrl: null,
-        provider: 'aws-s3',
-        provider_metadata: null,
-        createdAt: '2024-08-01T14:38:23.921Z',
-        updatedAt: '2024-12-01T07:49:52.459Z',
-      },
-    },
-  },
-]
-const c15_ctaValue = {
-  id: 67,
-  description: 'Nutzen Sie erweiterte KI, unbegrenzte Formulare und mehr. Details finden Sie in der Preisübersicht.',
-  type: 'default',
-  createdAt: '2024-11-04T07:07:43.916Z',
-  updatedAt: '2025-06-12T18:47:31.840Z',
-  publishedAt: '2024-11-04T07:08:18.018Z',
-  locale: 'en',
-  title: [
-    {
-      id: 393,
-      text: 'Bereit für Ihr perfektes Formular?',
-      highlight: false,
-      color: null,
-      bold: null,
-    },
-  ],
-  buttons: [
-    {
-      id: 338,
-      text: 'Kostenlos starten',
-      type: 'Primary',
-      showArrow: null,
-    },
-  ],
-  localizations: [],
-}
-const c16_title = [
-  {
-    id: 4952,
-    text: 'Häufig gestellte Fragen',
-    highlight: false,
-    color: null,
-    bold: null,
-  },
-]
-const c16_faqList = [
-  {
-    id: 2519,
-    header: 'Ist die kostenlose Online-Abstimmung wirklich kostenlos?',
-    body: `Ja. Der Free-Tarif enthält unbegrenzt viele Formulare (Abstimmungen eingeschlossen) mit unbegrenzt vielen Antworten, alle Feldtypen, den KI-Fragengenerator und das Dashboard mit Live-Ergebnissen. Auf kostenlosen Abstimmungen erscheint das Formester-Branding. Das Entfernen des Brandings gibt es ab dem Personal-Tarif (${personalMonthly.price} pro Monat). Alle Preise in US-Dollar.`,
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2518,
-    header: 'Kann ich eine Abstimmung ohne Anmeldung erstellen?',
-    body: 'Sie können eine Abstimmung direkt auf dieser Seite ohne Konto erstellen und in der Vorschau ansehen. Zum Veröffentlichen (damit andere abstimmen können) brauchen Sie ein kostenloses Konto, damit wir die Antworten Ihrem Dashboard zuordnen können. Die Anmeldung dauert etwa 20 Sekunden und verlangt nie eine Kreditkarte.\n',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2523,
-    header: 'Gibt es im Free-Tarif ein Antwortlimit?',
-    body: 'Nein. Der Free-Tarif enthält unbegrenzt viele Antworten für alle Ihre Abstimmungen und Formulare zusammen, ohne Limit pro Abstimmung.\n',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2517,
-    header: 'Wie teile ich eine Abstimmung, sobald sie fertig ist?',
-    body: 'Auf sechs Wegen. Ein öffentlicher Link, ein herunterladbarer QR-Code (JPEG, SVG oder PNG), sechs Einbettungsarten (Inline, Popup, Seitenleiste, Seitenreiter, Popover, Vollbild) und native Freigaben für Website, E-Mail, Shopify, WordPress, Webflow, Canva und Wix.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2520,
-    header: 'Welche Fragetypen erzeugt die KI?',
-    body: 'Einfachauswahl, Mehrfachauswahl, Dropdown, Wahr/Falsch (als Einfachauswahl mit den Optionen „Wahr“ und „Falsch“), Bewertung (1 bis 5 oder 1 bis 10), Rangfolge und Freitext. Bildauswahl und Matrix gibt es als manuelle Felder, die Sie selbst hinzufügen.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2524,
-    header: 'Kann ich eine anonyme Abstimmung durchführen?',
-    body: 'Ja. Der anonyme Modus ist eine Einstellung mit einem Schalter. Weder IP-Adresse noch E-Mail-Adresse noch eine Kennung werden mit der Antwort gespeichert. Sie können die Abstimmung auch nicht anonym durchführen und ein E-Mail-Feld verlangen, wenn Sie nachfassen möchten.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2521,
-    header: 'Kann ich Abstimmenden die Live-Ergebnisse zeigen, während sie abstimmen?',
-    body: 'Ja. Mit dem Schalter für Live-Ergebnisse sieht jede abstimmende Person direkt nach ihrer Stimme den aktuellen Zwischenstand. Das Dashboard aktualisiert sich bei Ihnen in Echtzeit, ohne Neuladen.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2522,
-    header: 'Eignet sich die Abstimmung für Live-Publikumsabstimmungen bei Veranstaltungen?',
-    body: 'Sie eignet sich für asynchrone Publikumsabstimmungen (QR-Code veröffentlichen, Teilnehmende stimmen ab, die Ergebnisse landen im Dashboard). Ein Tool für Live-Präsentationen wie Slido ist sie nicht. Wenn die Abstimmungsergebnisse während eines Vortrags einen Folienwechsel auslösen sollen, sind Slido und Mentimeter die richtige Wahl. Wenn Sie eine schnelle Publikumsabstimmung brauchen, die der Veranstalter auf dem Smartphone ablesen kann, ist Formester die richtige.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2526,
-    header: 'Kann ich Abstimmungsergebnisse mit HubSpot, Slack oder Google Sheets verbinden?',
-    body: 'Ja. Native Integrationen für HubSpot, Salesforce, Google Sheets, Slack, Stripe, PayPal, Calendly, n8n, Pabbly, Webhooks (drei Ereignisse), GA4 und Google Tag Manager. Dazu Zapier für über 1.000 weitere Apps. Webhooks lösen bei jeder neuen Stimme aus.',
-    body_markdown: null,
-    list: [],
-  },
-  {
-    id: 2525,
-    header: 'Welche Sprachen unterstützt der Abstimmungsgenerator?',
-    body: 'Die KI-Übersetzung deckt über 180 Sprachen ab. Eine manuelle Übersetzung ist Feld für Feld möglich, wenn Sie wortgenauen Text möchten. Dieselbe Abstimmung, mehrere Sprachvarianten, ein Dashboard.',
-    body_markdown: null,
-    list: [],
+    title: 'Abstimmung veröffentlichen und teilen',
+    description:
+      'Zum Veröffentlichen brauchen Sie ein kostenloses Konto, damit Ihre Stimmen gespeichert werden. Öffnen Sie dann den Tab „Teilen“, um den Link zu kopieren oder einen QR-Code zu erstellen.',
+    rawHtml: shot(
+      'step-4-share',
+      1040,
+      735,
+      'Der Tab zum Teilen in Formester mit dem Link zur Abstimmung, einem Button für den QR-Code und Symbolen für soziale Netzwerke',
+    ),
   },
 ]
 
-const PAGE_URL = 'https://formester.com/de/online-abstimmung/'
-const TITLE = 'Online-Abstimmung erstellen: kostenlos in 30 Sekunden'
-const DESCRIPTION =
-  'Online-Abstimmung kostenlos erstellen: für Events, Kundenfeedback und Team-Pulse. In 30 Sekunden fertig, per Link oder QR-Code teilen, Ergebnisse live sehen.'
-const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
+// Small drawings of a poll, in the app's own field style.
+const option = (label, picked, square) =>
+  `<div style='display:flex;align-items:center;gap:9px;padding:8px 10px;border:1px solid ${picked ? '#6434d0' : '#eaecf0'};border-radius:8px;background:${picked ? '#f0ebfa' : '#fff'};font-size:12px;color:#101828;'><span style='flex:none;width:13px;height:13px;border-radius:${square ? '4px' : '50%'};box-sizing:border-box;border:${picked ? '4px solid #6434d0' : '1px solid #d0d5dd'};background:#fff;'></span>${label}</div>`
+const pollMock = (question, answers, picked, square = false) =>
+  `<div style='display:grid;gap:6px;text-align:left;'><div style='font-size:12.5px;font-weight:600;color:#101828;'>${question}</div>${answers.map((a, i) => option(a, picked.includes(i), square)).join('')}</div>`
+
+const typesTitle = plain('Abstimmungen für jeden Anlass')
+const typeCards = [
+  {
+    title: 'Eine Antwort wählen',
+    body: 'Alle haben eine Stimme, und die Antwort mit den meisten Stimmen gewinnt.',
+    mockHtml: pollMock('Welcher Tag passt für das Picknick?', ['Samstag', 'Sonntag', 'Beide Tage'], [1]),
+  },
+  {
+    title: 'Mehrere Antworten wählen',
+    body: 'Erlauben Sie mehr als eine Antwort und legen Sie die Höchstzahl fest. Das passt gut zu langen Listen.',
+    mockHtml: pollMock(
+      'Wählen Sie bis zu zwei Funktionen',
+      ['Dunkelmodus', 'Mobile App', 'Kalenderabgleich'],
+      [0, 2],
+      true,
+    ),
+  },
+  {
+    title: 'Abstimmungen im Unterricht',
+    body: 'Prüfen Sie, ob die Klasse mitgekommen ist. Die Lernenden öffnen den Link am Handy oder Laptop und antworten ohne Anmeldung.',
+    mockHtml: pollMock(
+      'Wie gut haben Sie die heutige Stunde verstanden?',
+      ['Noch nicht', 'Größtenteils', 'Sehr gut'],
+      [1],
+    ),
+  },
+  {
+    title: 'Abstimmungen bei Events',
+    body: 'Setzen Sie den QR-Code der Abstimmung auf eine Folie oder ein Plakat. Die Leute scannen ihn mit der Handykamera und stimmen ab.',
+    mockHtml: pollMock('Welches Thema sollen wir als Nächstes behandeln?', ['Preise', 'Recruiting', 'Marketing'], [2]),
+    link: lp('/features/qr-code-generator/'),
+    linkText: 'QR-Codes für Formulare',
+  },
+  {
+    title: 'Abstimmungen im Team',
+    body: 'Treffen Sie eine Entscheidung ohne weiteres Meeting. Schicken Sie den Link in den Chat und beenden Sie die Abstimmung an einem festen Datum.',
+    mockHtml: pollMock('Das wöchentliche Meeting auf Dienstag verschieben?', ['Ja', 'Nein', 'Beides passt'], [0]),
+    link: lp('/features/form-limiter/'),
+    linkText: 'Enddatum festlegen',
+  },
+  {
+    title: 'Abstimmungen mit Rückfrage',
+    body: 'Eine Stimme zeigt, was die Leute gewählt haben. Fügen Sie darunter eine Textfrage hinzu, um den Grund zu erfahren.',
+    mockHtml: `${pollMock('Würden Sie wiederkommen?', ['Ja', 'Nein'], [0])}<div style='margin-top:8px;padding:9px 10px;border:1px solid #eaecf0;border-radius:8px;background:#fff;font-size:12px;color:#697586;text-align:left;'>Was hat Ihnen am besten gefallen?</div>`,
+    link: lp('/ai-survey-generator/'),
+    linkText: 'Sie brauchen eine ganze Umfrage?',
+  },
+]
+
+const pictureTitle = plain('Abstimmung mit Bildern erstellen')
+const pictureRows = [
+  {
+    title: 'Über das abstimmen lassen, was man sieht',
+    body: 'Manches lässt sich schwer in Worte fassen, zum Beispiel zwei Logos oder drei Tortenentwürfe. Nehmen Sie ein Feld „Bildauswahl“ und fügen Sie jeder Antwort ein Bild hinzu.',
+    bullets: [
+      { text: 'Vergleichen Sie Logos, Produktfotos, Outfits oder Raumaufteilungen.' },
+      { text: 'Fügen Sie unter jedem Bild eine kurze Beschriftung hinzu.' },
+      { text: 'Erlauben Sie ein Bild oder mehrere.' },
+    ],
+    mediaHtml: shot(
+      'picture-poll',
+      1420,
+      660,
+      'Eine Abstimmung mit Bildern in Formester: Welches von drei Café-Logos soll es sein? Das Logo mit dem Eichenblatt ist ausgewählt',
+    ),
+  },
+]
+
+// Checked in the app: anonymous mode saves N/A for the IP address, browser and referrer.
+const anonTitle = plain('Anonyme Abstimmung durchführen')
+const anonDescription =
+  'Das hilft, wenn Leute sich zurückhalten, weil ihre Stimme zu ihnen führen könnte. Schalten Sie in den Einstellungen unter „Allgemein“ die Option „Anonyme Einreichung“ ein. Formester speichert dann die Angaben nicht mehr, die auf eine Person hinweisen.'
+const anonRows = [
+  { what: 'IP-Adresse', normal: 'Ja', anonymous: 'Nein' },
+  { what: 'Browser und Gerät', normal: 'Ja', anonymous: 'Nein' },
+  { what: 'Seite, von der sie kamen', normal: 'Ja', anonymous: 'Nein' },
+  { what: 'Zeitpunkt der Stimme', normal: 'Ja', anonymous: 'Ja' },
+  { what: 'Ihre Antworten', normal: 'Ja', anonymous: 'Ja' },
+]
+
+const shareTitle = plain('Teilen Sie Ihre Abstimmung dort, wo die Leute schon sind')
+const shareDescription =
+  'Je leichter die Abstimmung zu erreichen ist, desto mehr Leute machen mit. Nach dem Veröffentlichen können Sie einen dieser Wege nutzen oder alle.'
+const shareWays = [
+  {
+    icon: 'link',
+    title: 'Link verschicken',
+    body: 'Kopieren Sie ihn im Tab „Teilen“ und fügen Sie ihn in einen Gruppenchat, eine SMS oder eine Kalendereinladung ein.',
+  },
+  {
+    icon: 'qr-code',
+    title: 'QR-Code drucken oder zeigen',
+    body: 'Laden Sie ihn herunter und setzen Sie ihn auf ein Plakat, eine Tischkarte oder Ihre letzte Folie.',
+    link: lp('/features/qr-code-generator/'),
+    linkText: 'QR-Code erstellen',
+  },
+  {
+    icon: 'app-window',
+    title: 'Auf Ihrer Website einbinden',
+    body: 'Zeigen Sie die Abstimmung direkt auf einer Seite, als Pop-up oder in einer Seitenleiste.',
+    link: lp('/features/embed-forms/'),
+    linkText: 'Alle Optionen zum Einbetten',
+  },
+  {
+    icon: 'mail',
+    title: 'Frage in eine E-Mail setzen',
+    body: 'Fügen Sie den Code in ein E-Mail-Tool wie Mailchimp ein. Wer auf eine Antwort klickt, öffnet die Abstimmung, und die Antwort ist schon ausgewählt.',
+    link: lp('/features/embed-form-in-email/'),
+    linkText: 'Formular in E-Mail einbetten (Englisch)',
+  },
+  {
+    icon: 'share-2',
+    title: 'In sozialen Medien posten',
+    body: 'Im Tab „Teilen“ gibt es Buttons für Facebook, X und LinkedIn.',
+  },
+]
+const shareMock = pollMock('Worüber sollen wir als Nächstes schreiben?', ['Rezepte', 'Reisen', 'Heimwerken'], [1])
+
+const resultsTitle = plain('Ergebnisse ansehen und entscheiden, wer sie noch sieht')
+const resultsRows = [
+  {
+    title: 'Ein Diagramm für jede Auswahlfrage',
+    body: 'Öffnen Sie in den Ergebnissen Ihrer Abstimmung den Tab „Zusammenfassung“. Das Diagramm zeigt für jede Antwort die Zahl der Stimmen und den Anteil.',
+    bullets: [
+      { text: 'Filtern Sie die Zusammenfassung, um nur eine Gruppe von Stimmen zu sehen.' },
+      { text: 'Laden Sie ein Diagramm als Bild oder die ganze Zusammenfassung als PDF herunter.' },
+    ],
+    mediaHtml: shot(
+      'results-owner',
+      1660,
+      890,
+      'Ergebnisse einer Abstimmung in Formester: Sushi 36 %, Tacos 31 %, Pizza 23 % und Salat 10 % von 39 Stimmen',
+    ),
+  },
+  {
+    title: 'Auch die Teilnehmenden können die Ergebnisse sehen',
+    body: 'Das ist zunächst ausgeschaltet. Schalten Sie auf der Dankesseite „Ergebnis-Button anzeigen“ ein. Dann können die Leute nach dem Abstimmen die Ergebnisse öffnen.',
+    bullets: [
+      { text: 'Der Button erscheint, sobald 5 Personen abgestimmt haben. Sie können diese Zahl ändern.' },
+      { text: 'Lassen Sie ihn aus, wenn frühe Ergebnisse spätere Stimmen beeinflussen könnten.' },
+    ],
+    mediaHtml: shot(
+      'results-voter',
+      1360,
+      1020,
+      'Die Ergebnisseite, wie Teilnehmende sie in Formester sehen. Ihre eigene Antwort, Tacos, ist mit einem dunkleren Balken markiert',
+    ),
+  },
+]
+
+const compareTitle = plain('Formester und Google Forms für Abstimmungen im Vergleich')
+const compareDescription =
+  'Google Forms passt gut, wenn alle Teilnehmenden schon ein Google-Konto haben. Der größte Unterschied ist, wie die beiden Tools doppelte Stimmen verhindern.'
+const compareRows = [
+  {
+    feature: 'Doppelte Stimmen begrenzen',
+    us: 'Per IP-Adresse oder E-Mail, ohne Anmeldung',
+    them: 'Eine Antwort pro Person, und Teilnehmende müssen sich bei Google anmelden',
+  },
+  {
+    feature: 'Bilder als Antworten',
+    us: 'Feld „Bildauswahl“',
+    them: 'Ein Bild an jeder Option',
+  },
+  {
+    feature: 'Ergebnisse für Teilnehmende',
+    us: 'Ein Button nach dem Abstimmen, sobald genug Personen abgestimmt haben',
+    them: 'Ein Link zur Zusammenfassung nach dem Abstimmen',
+  },
+  {
+    feature: 'Aussehen',
+    us: 'Eigene Farben, Schriften und eigenes Logo',
+    them: 'Kopfbild, Designfarbe und Schriften',
+  },
+]
+
+const testimonialsHeading = plain('Das sagen andere über Formester')
+const testimonials = [
+  {
+    id: 1,
+    name: 'Jilson',
+    position: 'Organiser',
+    comment:
+      'Formester ist wirklich einfach zu bedienen und eine hervorragende Alternative zu Typeform. Wir nutzen es für Beitragseinreichungen, die Erfassung von Leads, Feedback und Umfragen. Einfacher geht es nicht.',
+  },
+  {
+    id: 2,
+    name: 'Deanna Bugalski',
+    position: 'Founder/CEO',
+    comment:
+      'Ich habe lange nach einem Produkt gesucht, mit dem ich Newsletter und Umfragen an meine Datenbank senden kann. Ich habe viele verschiedene Programme ausprobiert, und viele waren schwer zu bedienen und langsam zu erlernen. Formester dagegen war super einfach einzurichten, und die Bedienung ist nahtlos! Ich kann es nur empfehlen!',
+  },
+  {
+    id: 3,
+    name: 'Thibaud Martinez',
+    position: 'Organiser',
+    comment:
+      'Ich nutze Formester wirklich gern. Es ist übersichtlich und unkompliziert und erfüllt gut, was es leisten soll.',
+  },
+]
+
+const faqTitle = plain('Fragen zu Online-Abstimmungen')
+const faqList = [
+  {
+    id: 1,
+    header: 'Ist die Online-Abstimmung kostenlos?',
+    body: 'Ja. Der Free-Tarif enthält unbegrenzt viele Abstimmungen, unbegrenzt viele Antworten und alle Fragetypen. Kostenlose Abstimmungen zeigen ein kleines Badge „Erstellt mit Formester“, das Sie in einem bezahlten Tarif entfernen können.',
+  },
+  {
+    id: 2,
+    header: 'Kann ich eine Abstimmung ohne Anmeldung erstellen?',
+    body: 'Sie können auf dieser Seite ohne Konto eine Abstimmung erstellen und in der Vorschau ansehen. Um sie zu veröffentlichen und Stimmen zu sammeln, brauchen Sie ein kostenloses Konto. Eine Kreditkarte ist nicht nötig.',
+  },
+  {
+    id: 3,
+    header: 'Brauchen Teilnehmende ein Konto?',
+    body: 'Nein. Wer den Link oder den QR-Code hat, kann am Handy oder Computer abstimmen, ohne sich anzumelden oder eine App zu installieren.',
+  },
+  {
+    id: 4,
+    header: 'Kann ich ein schnelles Stimmungsbild einholen?',
+    body: 'Ja. Ein Stimmungsbild, auf Englisch Straw Poll, ist eine schnelle, informelle Abstimmung. Sie zeigt vor der eigentlichen Entscheidung, was eine Gruppe denkt. Stellen Sie eine Frage, fügen Sie ein paar Antworten hinzu und teilen Sie den Link.',
+  },
+  {
+    id: 5,
+    header: 'Kann ich damit während eines Vortrags abstimmen lassen?',
+    body: 'Ja, wenn die Leute per Link oder QR-Code abstimmen und Sie die Ergebnisse danach ansehen. Sollen die Ergebnisse schon während der Abstimmung auf Ihren Folien erscheinen, nehmen Sie ein Präsentationstool wie Slido oder Mentimeter.',
+  },
+  {
+    id: 6,
+    header: 'Kann ich Formester für eine offizielle Wahl nutzen?',
+    body: 'Formester eignet sich als Online-Abstimmungstool für informelle Entscheidungen, etwa im Team oder im Verein. Es prüft nicht, wer die einzelnen Teilnehmenden sind. Nehmen Sie für eine rechtlich bindende oder offizielle Wahl einen spezialisierten Wahldienst.',
+  },
+  {
+    id: 7,
+    header: 'Wie erstellt die KI eine Abstimmung?',
+    body: 'Sie beschreiben die Abstimmung in einem Satz, und die KI baut ein Formular mit Ihrer Frage und den Antworten. Vor dem Teilen können Sie den Text ändern, Antworten hinzufügen oder entfernen und eigene Farben wählen.',
+  },
+]
+
+const ctaButtons = [
+  { id: 1, link: SIGN_UP_URL, text: 'Kostenlos Abstimmung erstellen', type: 'Primary', showArrow: true },
+]
 
 useLocalizedHead()
 
 useHead({
-  title: TITLE,
-  link: [{ hid: 'canonical', rel: 'canonical', href: PAGE_URL }],
+  title: META_TITLE,
+  link: [{ rel: 'canonical', href: PAGE_URL }],
   meta: [
-    { hid: 'description', name: 'description', content: DESCRIPTION },
-    {
-      hid: 'keywords',
-      name: 'keywords',
-      content:
-        'Online-Abstimmung erstellen, Online-Abstimmung, Abstimmung erstellen, kostenlose Online-Abstimmung, Online-Abstimmung kostenlos, Umfrage, KI-Abstimmung',
-    },
-    { hid: 'og:site_name', property: 'og:site_name', content: 'Formester' },
-    { hid: 'og:type', property: 'og:type', content: 'website' },
-    { hid: 'og:url', property: 'og:url', content: PAGE_URL },
-    { hid: 'og:title', property: 'og:title', content: TITLE },
-    { hid: 'og:description', property: 'og:description', content: DESCRIPTION },
-    { hid: 'og:image', property: 'og:image', content: META_IMAGE },
-    { hid: 'og:image:alt', property: 'og:image:alt', content: 'Formester-Logo' },
-    { hid: 'twitter:url', name: 'twitter:url', content: PAGE_URL },
+    { name: 'description', content: META_DESCRIPTION },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:url', content: PAGE_URL },
+    { property: 'og:title', content: META_TITLE },
+    { property: 'og:description', content: META_DESCRIPTION },
+    { property: 'og:image', content: META_IMAGE },
+    { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:site', content: '@_formester_' },
-    { hid: 'twitter:title', name: 'twitter:title', content: TITLE },
-    { hid: 'twitter:description', name: 'twitter:description', content: DESCRIPTION },
-    { hid: 'twitter:image', name: 'twitter:image', content: META_IMAGE },
-    { hid: 'twitter:image:alt', name: 'twitter:image:alt', content: 'Formester-Logo' },
-    { hid: 'twitter:card', name: 'twitter:card', content: 'summary_large_image' },
+    { name: 'twitter:title', content: META_TITLE },
+    { name: 'twitter:description', content: META_DESCRIPTION },
+    { name: 'twitter:image', content: META_IMAGE },
   ],
 })
+
 useJsonld([
   {
-    '@graph': [
-      {
-        '@id': 'https://formester.com/#organization',
-        url: 'https://formester.com/',
-        logo: 'https://formester.com/logo.svg',
-        name: 'Formester',
-        '@type': 'Organization',
-        sameAs: [
-          'https://www.linkedin.com/company/formester-inc/',
-          'https://www.youtube.com/channel/UCVfBesiZINubCEC9Xu5Z6gQ',
-          'https://www.instagram.com/_formester_',
-          'https://www.facebook.com/formester',
-          'https://x.com/_Formester_',
-        ],
-        address: [
-          {
-            '@type': 'PostalAddress',
-            streetAddress: '49D, Jugsalai',
-            addressCountry: 'India',
-            addressLocality: 'Jamshedpur',
-          },
-          {
-            '@type': 'PostalAddress',
-            addressRegion: 'Delaware',
-            streetAddress: '2035 Sunset Lake',
-            addressCountry: 'USA',
-          },
-        ],
-        contactPoint: {
-          url: 'https://formester.com/contact',
-          '@type': 'ContactPoint',
-          email: 'support@formester.com',
-          contactType: 'customer support',
-        },
-      },
-      {
-        '@id': 'https://formester.com/de/online-abstimmung/#software',
-        url: 'https://formester.com/de/online-abstimmung/',
-        name: 'Formester KI-Abstimmungsgenerator',
-        '@type': 'SoftwareApplication',
-        description:
-          'Formester ist ein kostenloser KI-Abstimmungsgenerator, mit dem Sie Online-Abstimmungen ohne Programmierung erstellen, anpassen und teilen. Erzeugen Sie Fragen mit KI, sammeln Sie Antworten und werten Sie die Ergebnisse in einem Dashboard aus.',
-        operatingSystem: 'Web',
-        applicationCategory: 'BusinessApplication',
-      },
-      {
-        '@id': 'https://formester.com/de/online-abstimmung/#product',
-        name: 'Formester Abstimmungsgenerator',
-        '@type': 'Product',
-        brand: {
-          name: 'Formester',
-          '@type': 'Brand',
-        },
-        description:
-          'Erstellen Sie mit Formester kostenlose Online-Abstimmungen mit KI. Gestalten Sie ansprechende Abstimmungen, passen Sie das Design an, teilen Sie sie überall und werten Sie Antworten mit detaillierten Auswertungen aus.',
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          bestRating: '5',
-          ratingValue: '4.7',
-          reviewCount: '33',
-        },
-      },
-      {
-        '@id': 'https://formester.com/de/online-abstimmung/#faq',
-        '@type': 'FAQPage',
-        mainEntity: [
-          {
-            name: 'Was ist der beste kostenlose Abstimmungsgenerator für Online-Abstimmungen?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Formester ist ein kostenloser Generator für Online-Abstimmungen, mit dem Sie Abstimmungen ohne Programmierung erstellen und teilen. Sie können Fragen mit KI erzeugen, das Design Ihrer Abstimmung anpassen und Antworten in einem Dashboard sammeln.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Wie erstelle ich mit einem KI-Abstimmungsgenerator eine Abstimmung?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Melden Sie sich bei Formester an, wählen Sie den KI-Abstimmungsgenerator oder eine fertige Vorlage, geben Sie Ihr Thema ein, und das Tool erstellt die Fragen sofort. Passen Sie die Abstimmung an und veröffentlichen Sie sie, um Antworten zu sammeln.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Ist Formester ein kostenloser Generator für Online-Abstimmungen?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Ja. Mit Formester können Sie kostenlos Abstimmungen erstellen, teilen und Antworten sammeln. Erweiterte Funktionen wie Auswertungen, Branding und Integrationen gibt es in den kostenpflichtigen Tarifen.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Kann ich meine Online-Abstimmung überall teilen?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Ja. Nach dem Erstellen können Sie Ihre Abstimmung per Link teilen, auf Ihrer Website einbetten, in sozialen Medien posten oder einen QR-Code erzeugen, um Antworten von jedem Gerät zu sammeln.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Kann ich Design und Branding meiner Abstimmung anpassen?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Ja. Sie können Farben, Schriftarten, Logo, Layout und Fragenstile an Ihre Marke anpassen und so professionell wirkende Online-Abstimmungen erstellen.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Bietet der KI-Abstimmungsgenerator Auswertungen und Ergebnisse?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Ja. Formester bietet detaillierte Auswertungen für Abstimmungen, darunter Antwortzahl, Abschlussrate und Einblicke in das Teilnehmerverhalten, damit Sie Ergebnisse verstehen und künftige Abstimmungen verbessern.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Kann ich die Antworten in meiner Online-Abstimmung begrenzen?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Ja. Sie können Antwortlimits, Fristen und Zugriffskontrollen festlegen, um zu steuern, wie viele Personen an Ihrer Abstimmung teilnehmen können und wann sie endet.',
-              '@type': 'Answer',
-            },
-          },
-        ],
-      },
-      {
-        '@id': 'https://formester.com/de/online-abstimmung/#webpage',
-        url: 'https://formester.com/de/online-abstimmung/',
-        name: 'Der beste kostenlose KI-Abstimmungsgenerator für Online-Abstimmungen',
-        '@type': 'WebPage',
-        about: {
-          '@id': 'https://formester.com/de/online-abstimmung/#software',
-        },
-        isPartOf: {
-          '@id': 'https://formester.com/#organization',
-        },
-      },
-    ],
     '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'Formester Poll Maker',
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Web',
+    url: PAGE_URL,
+    description: META_DESCRIPTION,
+    dateModified: DATE_MODIFIED,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://formester.com/de/' },
+      { '@type': 'ListItem', position: 2, name: 'Online-Abstimmung', item: PAGE_URL },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    dateModified: DATE_MODIFIED,
+    mainEntity: faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
 ])
 </script>
