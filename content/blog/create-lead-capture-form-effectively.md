@@ -2,7 +2,7 @@
 slug: "create-lead-capture-form-effectively"
 title: "Lead Generation and Lead Capture Forms: 10 Examples and How to Create One"
 description: "10 lead generation form examples you can copy, why each one asks what it asks, and how to create a lead capture form for your own site."
-metaTitle: "10 Lead Generation Form Examples and How to Create One"
+metaTitle: "Lead Capture & Lead Generation Forms: 10 Examples to Copy"
 metaDescription: "See 10 lead generation form examples you can copy for free, why each one asks what it asks, and how to create a lead capture form in four steps."
 keywords: "lead generation form, lead capture form, lead generation form examples, lead capture forms, how to create a lead capture form"
 author: "Vivek Badani"
