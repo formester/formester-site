@@ -74,6 +74,13 @@ export const TRANSLATIONS = [
     fr: '/fr/vote-en-ligne/',
   },
   {
+    en: '/intake-form/',
+    es: '/es/ficha-de-cliente/',
+    de: '/de/anfrageformular/',
+    pt: '/pt/ficha-de-cadastro/',
+    fr: '/fr/fiche-client/',
+  },
+  {
     en: '/tools/fillable-pdf-creator/',
     es: '/es/pdf-rellenable/',
     de: '/de/ausfuellbares-pdf-erstellen/',

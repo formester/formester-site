@@ -102,3 +102,4 @@ Link to the DPA for details.
 | `/test-creator/`        | `/fr/generateur-de-qcm/`           | générateur de QCM           |
 | `/ai-survey-generator/` | `/fr/creer-un-sondage/`            | créer un sondage            |
 | `/ai-quiz-maker/`       | `/fr/creer-un-quiz/`               | créer un quiz               |
+| `/intake-form/`         | `/fr/fiche-client/`                | fiche client                |

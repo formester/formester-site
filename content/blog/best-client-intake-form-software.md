@@ -88,7 +88,7 @@ publishedAt: "2026-08-20T05:15:01.954Z"
 <li>The <a href="/integrations/google-sheets/">Google Sheets integration</a> adds each new client as a row, and <a href="/integrations/hubspot/">HubSpot</a>, Slack and Zapier connect intake to the rest of your stack.</li>
 <li><a href="/features/document-generation/">Document generation</a> turns each submission into a custom PDF, such as a client summary or welcome pack, on the Business plan.</li>
 <li><a href="/hipaa-compliant-form-builder/">HIPAA-compliant intake</a> on the Enterprise plan: Formester signs a Business Associate Agreement (BAA) with you, encrypts PHI in transit and at rest, and keeps a log of who accessed each submission. Its HIPAA compliance program is verified by Accountable.</li>
-<li><a href="/features/offline-forms/">Offline forms</a> keep in-person intake working without a connection, and the <a href="/ai-form-generator/">AI form generator</a> rebuilds an existing PDF questionnaire as an online form.</li>
+<li><a href="/features/offline-forms/">Offline forms</a> keep in-person intake working without a connection, and the <a href="/ai-form-generator/">AI form generator</a> rebuilds an existing PDF questionnaire as an <a href="/intake-form/">online form</a>.</li>
 </ul>
 
 <div class="table-wrap">
