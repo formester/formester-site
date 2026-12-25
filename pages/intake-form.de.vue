@@ -58,7 +58,7 @@
       id="how-it-works"
       badge="So funktioniert es"
       heading="So erstellen Sie ein Anfrageformular online"
-      description="Beschreiben Sie Ihr Formular oben im Feld, nutzen Sie eine Vorlage oder beginnen Sie mit einem leeren Formular. Sie können jede Frage ändern, bevor ein Kunde sie sieht."
+      description="Beschreiben Sie Ihr Formular im KI-Formular-Generator von Formester, nutzen Sie eine Vorlage oder beginnen Sie mit einem leeren Formular. Sie können jede Frage ändern, bevor ein Kunde sie sieht."
       :buttons="howButtons"
       :steps="howSteps"
       class="page-component-item"
@@ -353,13 +353,13 @@ const howSteps = [
 
 const pdfTitle = plain('Aus Ihrem PDF ein Online-Formular machen')
 const pdfDescription =
-  'Ein Papierformular muss gedruckt, ausgefüllt und wieder abgetippt werden. Hängen Sie Ihr PDF oder ein Foto des Formulars oben im Feld an, und die KI macht aus den Fragen Felder, die man am Handy ausfüllen kann.'
+  'Ein Papierformular muss gedruckt, ausgefüllt und wieder abgetippt werden. Hängen Sie Ihr PDF oder ein Foto des Formulars im KI-Formular-Generator von Formester an, und die KI macht aus den Fragen Felder, die man am Handy ausfüllen kann.'
 
 const answersTitle = plain('Die Antworten aller Kunden an einem Ort')
 const answersRows = [
   {
     title: 'Eine Zeile pro Kunde',
-    body: 'Unter „Ergebnisse“ sehen Sie alle, die das Formular ausgefüllt haben. Suchen Sie nach einem Namen, filtern Sie nach Leistung oder exportieren Sie die Liste als CSV-Datei.',
+    body: 'In Formester sehen Sie unter „Ergebnisse“ alle, die das Formular ausgefüllt haben. Suchen Sie nach einem Namen, filtern Sie nach Leistung oder exportieren Sie die Liste als CSV-Datei.',
     bullets: [
       { text: 'Senden Sie eine automatische Antwort, damit Kunden wissen, dass ihr Formular angekommen ist.' },
       { text: 'Senden Sie mit einem Workflow eine Willkommens-E-Mail und einen weiteren Fragebogen.' },
@@ -503,7 +503,7 @@ useJsonld([
   {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
-    name: 'Formester Intake Form Builder',
+    name: 'Formester Anfrageformular-Generator',
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     url: PAGE_URL,

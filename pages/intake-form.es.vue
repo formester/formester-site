@@ -63,7 +63,7 @@
       id="how-it-works"
       badge="Cómo funciona"
       heading="Cómo crear una ficha de cliente online"
-      description="Describe tu formulario en el cuadro de arriba, usa una plantilla o empieza con un formulario en blanco. Puedes cambiar cada pregunta antes de que la vea un cliente."
+      description="Describe tu formulario en el creador de formularios con IA de Formester, usa una plantilla o empieza con un formulario en blanco. Puedes cambiar cada pregunta antes de que la vea un cliente."
       :buttons="howButtons"
       :steps="howSteps"
       class="page-component-item"
@@ -357,13 +357,13 @@ const howSteps = [
 
 const pdfTitle = plain('Convierte tu ficha en PDF en un formulario online')
 const pdfDescription =
-  'Una ficha en papel hay que imprimirla, completarla y volver a pasarla a la computadora. Adjunta tu PDF o una foto de la ficha en el cuadro de arriba y la IA convierte las preguntas en campos que se pueden completar desde el celular.'
+  'Una ficha en papel hay que imprimirla, completarla y volver a pasarla a la computadora. Adjunta tu PDF o una foto de la ficha en el creador de formularios con IA de Formester y la IA convierte las preguntas en campos que se pueden completar desde el celular.'
 
 const answersTitle = plain('Guarda las respuestas de todos tus clientes en un solo lugar')
 const answersRows = [
   {
     title: 'Una fila para cada cliente',
-    body: 'Abre Resultados para ver a todos los que completaron la ficha. Busca un nombre, filtra por servicio o exporta la lista como archivo CSV.',
+    body: 'Abre Resultados en Formester para ver a todos los que completaron la ficha. Busca un nombre, filtra por servicio o exporta la lista como archivo CSV.',
     bullets: [
       { text: 'Envía una respuesta automática para que el cliente sepa que recibiste su ficha.' },
       { text: 'Usa un flujo de trabajo para enviar un correo de bienvenida y un cuestionario de seguimiento.' },
@@ -504,7 +504,7 @@ useJsonld([
   {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
-    name: 'Formester Intake Form Builder',
+    name: 'Creador de fichas de cliente de Formester',
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     url: PAGE_URL,

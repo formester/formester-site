@@ -56,7 +56,7 @@
       id="how-it-works"
       badge="How it works"
       heading="How to create an intake form online"
-      description="Describe your form in the box above, use a template, or start from a blank form. You can change every question before a client sees it."
+      description="Describe your form in Formester’s AI form builder, use a template, or start from a blank form. You can change every question before a client sees it."
       :buttons="howButtons"
       :steps="howSteps"
       class="page-component-item"
@@ -345,13 +345,13 @@ const howSteps = [
 
 const pdfTitle = plain('Turn your PDF intake form into an online form')
 const pdfDescription =
-  'A paper form has to be printed, filled in, and typed up again. Attach your PDF or a photo of the form to the box at the top, and AI rebuilds the questions as fields people can fill in on a phone.'
+  'A paper form has to be printed, filled in, and typed up again. Attach your PDF or a photo of the form to Formester’s AI form builder, and AI rebuilds the questions as fields people can fill in on a phone.'
 
 const answersTitle = plain('Keep every client’s answers in one place')
 const answersRows = [
   {
     title: 'One row for each client',
-    body: 'Open Results to see everyone who filled in the form. Search for a name, filter by service, or export the list as a CSV file.',
+    body: 'Open Results in Formester to see everyone who filled in the form. Search for a name, filter by service, or export the list as a CSV file.',
     bullets: [
       { text: 'Send an automatic reply, so clients know you got their form.' },
       { text: 'Use a workflow to send a welcome email and a follow-up questionnaire.' },

@@ -64,7 +64,7 @@
       id="how-it-works"
       badge="Como funciona"
       heading="Como criar uma ficha de cadastro online"
-      description="Descreva seu formulário na caixa acima, use um modelo ou comece com um formulário em branco. Você pode mudar cada pergunta antes que um cliente a veja."
+      description="Descreva seu formulário no gerador de formulários com IA do Formester, use um modelo ou comece com um formulário em branco. Você pode mudar cada pergunta antes que um cliente a veja."
       :buttons="howButtons"
       :steps="howSteps"
       class="page-component-item"
@@ -358,13 +358,13 @@ const howSteps = [
 
 const pdfTitle = plain('Transforme sua ficha de cadastro em PDF em um formulário online')
 const pdfDescription =
-  'Uma ficha em papel precisa ser impressa, preenchida e digitada de novo. Anexe seu PDF ou uma foto da ficha na caixa no topo, e a IA recria as perguntas como campos que dá para preencher no celular.'
+  'Uma ficha em papel precisa ser impressa, preenchida e digitada de novo. Anexe seu PDF ou uma foto da ficha no gerador de formulários com IA do Formester, e a IA recria as perguntas como campos que dá para preencher no celular.'
 
 const answersTitle = plain('Guarde as respostas de todos os clientes em um só lugar')
 const answersRows = [
   {
     title: 'Uma linha para cada cliente',
-    body: 'Abra Resultados para ver todos que preencheram a ficha. Busque um nome, filtre por serviço ou exporte a lista em um arquivo CSV.',
+    body: 'Abra Resultados no Formester para ver todos que preencheram a ficha. Busque um nome, filtre por serviço ou exporte a lista em um arquivo CSV.',
     bullets: [
       { text: 'Envie uma resposta automática, para o cliente saber que você recebeu a ficha.' },
       { text: 'Use um fluxo de trabalho para enviar um e-mail de boas-vindas e um questionário de acompanhamento.' },
@@ -505,7 +505,7 @@ useJsonld([
   {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
-    name: 'Formester Intake Form Builder',
+    name: 'Criador de ficha de cadastro do Formester',
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     url: PAGE_URL,

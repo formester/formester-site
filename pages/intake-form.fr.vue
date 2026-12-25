@@ -62,7 +62,7 @@
       id="how-it-works"
       badge="Comment ça marche"
       heading="Comment créer une fiche client en ligne"
-      description="Décrivez votre formulaire dans le champ en haut de la page, utilisez un modèle ou partez d’un formulaire vierge. Vous pouvez modifier chaque question avant qu’un client ne la voie."
+      description="Décrivez votre formulaire dans le générateur de formulaire IA de Formester, utilisez un modèle ou partez d’un formulaire vierge. Vous pouvez modifier chaque question avant qu’un client ne la voie."
       :buttons="howButtons"
       :steps="howSteps"
       class="page-component-item"
@@ -356,13 +356,13 @@ const howSteps = [
 
 const pdfTitle = plain('Transformez votre fiche client PDF en formulaire en ligne')
 const pdfDescription =
-  'Une fiche papier doit être imprimée, remplie, puis ressaisie. Joignez votre PDF ou une photo de la fiche dans le champ en haut de la page, et l’IA recrée les questions sous forme de champs à remplir sur un téléphone.'
+  'Une fiche papier doit être imprimée, remplie, puis ressaisie. Joignez votre PDF ou une photo de la fiche dans le générateur de formulaire IA de Formester, et l’IA recrée les questions sous forme de champs à remplir sur un téléphone.'
 
 const answersTitle = plain('Gardez les réponses de tous vos clients au même endroit')
 const answersRows = [
   {
     title: 'Une ligne par client',
-    body: 'Ouvrez les résultats pour voir toutes les personnes qui ont rempli la fiche. Cherchez un nom, filtrez par service ou exportez la liste en fichier CSV.',
+    body: 'Ouvrez les résultats dans Formester pour voir toutes les personnes qui ont rempli la fiche. Cherchez un nom, filtrez par service ou exportez la liste en fichier CSV.',
     bullets: [
       { text: 'Envoyez une réponse automatique, pour que le client sache que vous avez reçu sa fiche.' },
       { text: 'Utilisez un workflow pour envoyer un e-mail de bienvenue et un questionnaire de suivi.' },
@@ -503,7 +503,7 @@ useJsonld([
   {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
-    name: 'Formester Intake Form Builder',
+    name: 'Générateur de fiche client Formester',
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     url: PAGE_URL,
