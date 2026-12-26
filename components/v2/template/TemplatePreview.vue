@@ -256,7 +256,7 @@ function toPdfPage(item) {
   }
 }
 
-.preview__devices {
+.device-switcher.preview__devices {
   align-self: center;
   margin-left: auto;
   background: var(--bg-primary);
@@ -270,7 +270,7 @@ function toPdfPage(item) {
 
 /* Device sizes mean little on a small screen. */
 @media (max-width: 1024px) {
-  .preview__devices {
+  .device-switcher.preview__devices {
     display: none;
   }
 }
