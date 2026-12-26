@@ -57,7 +57,7 @@ Static files output to `.output/public`. Configured for AWS Amplify (amplify.yml
 
 ## Node Version
 
-Requires Node.js >=18.20.0 (see package.json engines).
+Requires Node.js 22.22.3+, 24.15+ or 26+ (see package.json engines).
 
 ## Component Style
 

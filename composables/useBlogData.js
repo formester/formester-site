@@ -1,5 +1,6 @@
 import readingTime from '@/utils/readingTime'
 import { getAllBlogs } from '@/utils/getAllBlogs'
+import { toBlogCard } from '@/utils/listingData'
 
 export const useBlogData = async () => {
   const itemsPerPage = 9
@@ -9,17 +10,7 @@ export const useBlogData = async () => {
     try {
       const data = await getAllBlogs()
 
-      let articles = data.map((item) => {
-        const cover = item.attributes.coverImg
-        return {
-          id: item.id,
-          ...item.attributes,
-          coverImg: cover?.url || '',
-          coverImgWidth: cover?.width || 1200,
-          coverImgHeight: cover?.height || 630,
-          readingStats: readingTime(item.attributes.body || ''),
-        }
-      })
+      let articles = data.map((item) => toBlogCard(item, readingTime))
 
       const heroArticles = articles.filter((item) => item.featured)
       articles = articles.filter((item) => !item.featured)

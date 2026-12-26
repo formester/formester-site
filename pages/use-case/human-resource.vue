@@ -40,6 +40,7 @@ import SeamlessIntegration from '@/components/hr-solution/SeamlessIntegration.vu
 import BlogCard from '@/components/blog/BlogCard.vue'
 import readingTime from '@/utils/readingTime'
 import { getAllBlogs } from '@/utils/getAllBlogs'
+import { toBlogCard } from '@/utils/listingData'
 
 const { data: blogsData } = await useAsyncData('hr-blogs', async () => {
   try {
@@ -52,12 +53,7 @@ const { data: blogsData } = await useAsyncData('hr-blogs', async () => {
         const title = item.attributes.title || ''
         return title.includes('HR') || /human resource/i.test(title)
       })
-      .map((item) => ({
-        id: item.id,
-        ...item.attributes,
-        coverImg: item.attributes.coverImg?.url,
-        readingStats: readingTime(item.attributes.body || ''),
-      }))
+      .map((item) => toBlogCard(item, readingTime))
       .filter((a) => a.coverImg)
 
     if (articles.length > 3) {

@@ -6,6 +6,7 @@ import { verifyPrerenderedPages } from './utils/verifyPrerenderedPages.js'
 import { verifyHreflang } from './utils/verifyHreflang.js'
 import { placeTranslatedPages } from './utils/translatedPages.js'
 import { verifyNoRateLimitedRequests } from './utils/fetchWithRetry.js'
+import fastBuild from './scripts/build/fastBuild.js'
 
 // Workflow template routes from the API, checked once the build is done.
 let requiredWorkflowTemplateRoutes = []
@@ -82,6 +83,9 @@ export default defineNuxtConfig({
   // Global CSS: https://go.nuxtjs.dev/config-css
   css: ['~/assets/css/design-tokens.css', '~/assets/css/bootstrap.min.css', '~/assets/css/main.css'],
 
+  // Vite already minifies the CSS (lightningcss); cssnano did the same work again, for ~15s a build.
+  postcss: { plugins: { cssnano: false } },
+
   // Plugins to run before rendering page
   plugins: [
     '~/plugins/jsonld',
@@ -107,7 +111,8 @@ export default defineNuxtConfig({
     'nuxt-gtag',
     '@vite-pwa/nuxt',
     '@nuxt/image',
-    'nuxt-jsonld'
+    'nuxt-jsonld',
+    fastBuild
   ],
 
   // GTM/Gtag configuration
@@ -263,7 +268,7 @@ export default defineNuxtConfig({
       // so fewer in flight at once directly lowers peak memory.
       // Set PRERENDER_CONCURRENCY=4 locally; leave unset in CI (more RAM).
       concurrency: Number(process.env.PRERENDER_CONCURRENCY) || 16,
-      interval: 10, // Reduced: minimal API I/O with batch caching
+      interval: 0,
       failOnError: false
     },
     // Nitro's prerender payload cache (internal:nuxt:prerender:payload) has no
