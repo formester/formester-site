@@ -17,7 +17,7 @@
     "postinstall": "nuxt prepare",
     "format:pages": "prettier --write \"pages/**/*.vue\"",
     "test:pdf": "npm test -w packages/pdf-core -w packages/pdf-canvas",
-    "test:i18n": "node --test tests/localized-routes.test.mjs tests/messages.test.mjs tests/language-bar.test.mjs tests/translated-plans.test.mjs tests/translations-record.test.mjs"
+    "test:i18n": "node --test tests/localized-routes.test.mjs tests/messages.test.mjs tests/language-bar.test.mjs tests/translated-plans.test.mjs tests/translations-record.test.mjs tests/listing-data.test.mjs tests/prerender-pool.test.mjs"
   },
   "dependencies": {
     "@builder.io/partytown": "^0.10.3",

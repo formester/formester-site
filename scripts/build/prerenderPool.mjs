@@ -1,3 +1,4 @@
+import { setFlagsFromString } from 'node:v8'
 import { Worker, isMainThread, parentPort, workerData } from 'node:worker_threads'
 
 // Renders pages in worker threads. Each worker loads its own copy of the built renderer; the main
@@ -20,6 +21,9 @@ export function createPrerenderPool(app, entry, size) {
 
   async function start() {
     const responses = await settledResponses()
+    // Set as a flag because --max-old-space-size in NODE_OPTIONS overrides a worker's resourceLimits. It only
+    // affects threads started from here on, so the main thread keeps its own limit.
+    setFlagsFromString(`--max-old-space-size=${WORKER_HEAP_MB}`)
     workers = Array.from({ length: size }, () => startWorker(entry, responses))
     await workers[0].render(WARM_UP_ROUTE, {})
   }
@@ -35,8 +39,9 @@ export function createPrerenderPool(app, entry, size) {
     async closePrerenderer() {
       // Nitro only logs a page that throws, so a crashed worker has to fail the build here or its pages go missing.
       await ready
-      for (const worker of workers) worker.throwIfCrashed()
+      const crash = workers.map((worker) => worker.failure()).find(Boolean)
       await Promise.all(workers.map((worker) => worker.stop()))
+      if (crash) throw new Error(`A prerender worker crashed: ${crash.message}`, { cause: crash })
       await app.closePrerenderer()
     },
   }
@@ -55,7 +60,11 @@ function oneAtATime(key, task) {
   const result = (lastTask.get(key) || Promise.resolve()).then(task)
   lastTask.set(
     key,
-    result.catch(() => {}),
+    // Resolves to nothing, so the map doesn't keep every page's response until the build ends.
+    result.then(
+      () => {},
+      () => {},
+    ),
   )
   return result
 }
@@ -73,7 +82,6 @@ async function settledResponses() {
 function startWorker(entry, responses) {
   const worker = new Worker(new URL(import.meta.url), {
     workerData: { prerenderEntry: entry, responses },
-    resourceLimits: { maxOldGenerationSizeMb: WORKER_HEAP_MB },
   })
   const pending = new Map()
   let nextId = 0
@@ -105,9 +113,7 @@ function startWorker(entry, responses) {
         worker.postMessage({ id, url, headers })
       })
     },
-    throwIfCrashed() {
-      if (failure) throw new Error(`A prerender worker crashed: ${failure.message}`, { cause: failure })
-    },
+    failure: () => failure,
     stop: () => worker.terminate(),
   }
 }

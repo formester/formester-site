@@ -45,8 +45,8 @@ export default defineNuxtModule({
   },
 })
 
-// Not awaited: the build carries on, and pages that need a list wait for it. A failed request isn't
-// kept, so the page that needs it asks again and reports the error.
+// Not awaited: the build carries on, and whatever needs a list waits for it. If a request still fails after its
+// retries, the main thread keeps that failure (cachePromise in getTemplatesAndCategories.js) and the build fails.
 function fetchTemplateLists() {
   globalThis.__buildResponses = new Map()
   // getCategorieRoutes fetches the templates and categories too.
