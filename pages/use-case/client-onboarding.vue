@@ -484,7 +484,7 @@ const c5_itemList = [
     title: 'Financial Planning Consultations',
     description: 'Prequalify clients with a detailed intake form and understand their goals before the first call.',
     description_markdown:
-      'Prequalify clients with a detailed intake form and understand their goals before the first call.',
+      'Prequalify clients with a detailed [intake form](/intake-form/) and understand their goals before the first call.',
     icon: null,
     cardImage: {
       id: 2219,

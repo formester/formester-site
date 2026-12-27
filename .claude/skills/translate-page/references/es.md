@@ -74,6 +74,7 @@ DPA for details.
 | `/test-creator/`        | `/es/generador-de-examenes/` | generador de exámenes, crear test |
 | `/ai-survey-generator/` | `/es/encuestas-con-ia/`      | creador de encuestas              |
 | `/ai-quiz-maker/`       | `/es/crear-quiz/`            | crear quiz                        |
+| `/intake-form/`         | `/es/ficha-de-cliente/`      | ficha de cliente                  |
 
 ## App labels
 

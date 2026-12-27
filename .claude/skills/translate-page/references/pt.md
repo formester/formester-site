@@ -68,6 +68,7 @@ names it. Don't add a hosting location or a certificate. Link to the DPA for det
 | `/test-creator/`        | `/pt/gerador-de-provas/`   | gerador de provas   |
 | `/ai-survey-generator/` | `/pt/criar-pesquisa/`      | criar pesquisa      |
 | `/ai-quiz-maker/`       | `/pt/criar-quiz/`          | criar quiz          |
+| `/intake-form/`         | `/pt/ficha-de-cadastro/`   | ficha de cadastro   |
 
 ## App labels
 

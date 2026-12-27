@@ -71,6 +71,7 @@ details.
 | `/test-creator/`        | `/de/test-erstellen/`        | Test erstellen             |
 | `/ai-survey-generator/` | `/de/umfrage-erstellen/`     | Umfrage erstellen          |
 | `/ai-quiz-maker/`       | `/de/quiz-erstellen/`        | Quiz erstellen             |
+| `/intake-form/`         | `/de/anfrageformular/`       | Anfrageformular            |
 
 ## App labels (English → German)
 

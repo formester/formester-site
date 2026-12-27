@@ -56,7 +56,7 @@ A good intake form should be clear, structured, and relevant to your needs. Here
 Creating an intake form should be simple, and you don’t need coding skills to do it. Here’s how you can create one easily:
 
 **Step 1: Choose the Right Tool**
-Use a form builder like **[Formester](/)**, **Google Forms**, or **JotForm** to create your intake form online. Formester offers **[AI-powered form creation](/ai-form-generator/)**, saving you time.
+Use a form builder like **[Formester](/)**, **Google Forms**, or **JotForm** to [create your intake form online](/intake-form/). Formester offers **[AI-powered form creation](/ai-form-generator/)**, saving you time.
 
 **Step 2: Keep It Simple & Clear**
 Avoid long, confusing questions. Ask only what’s necessary to get the right information.
