@@ -856,10 +856,10 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <span class="fmstr-cmp-tmpl-rel__arrow">Read</span>
 </a>
 
-<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/blog/how-to-pre-fill-forms-using-google-sheets-and-formester/">
+<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/blog/how-to-create-pre-filled-form-and-surveys/">
 <span class="fmstr-cmp-tmpl-rel__chip">How-to</span>
-<h3 class="fmstr-cmp-tmpl-rel__title">Pre-fill forms using Google Sheets and Formester</h3>
-<p class="fmstr-cmp-tmpl-rel__body">Reverse the flow: pull Sheet data into a form before it loads.</p>
+<h3 class="fmstr-cmp-tmpl-rel__title">How to create a pre-filled form or survey</h3>
+<p class="fmstr-cmp-tmpl-rel__body">Fill in the answers you already know before you send the form.</p>
 <span class="fmstr-cmp-tmpl-rel__arrow">Read</span>
 </a>
 
