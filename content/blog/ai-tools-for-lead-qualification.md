@@ -29,10 +29,10 @@ publishedAt: "2025-05-02T03:18:19.204Z"
 <ul>
 <li><strong>Leads come from forms:</strong> Formester, free to start</li>
 <li><strong>Large marketing team on HubSpot:</strong> HubSpot, from $3,600 a month</li>
-<li><strong>Already on Salesforce:</strong> Salesforce, from $395 per user a month</li>
+<li><strong>Already on Salesforce:</strong> Salesforce, from $395 per user a month, billed yearly</li>
 <li><strong>Already on Zoho CRM:</strong> Zoho CRM, on the Professional plan</li>
-<li><strong>Small sales team that needs a CRM:</strong> Freshsales, from $39 per user a month</li>
-<li><strong>Leads come from website chat:</strong> Tidio, from $33 a month</li>
+<li><strong>Small sales team that needs a CRM:</strong> Freshsales, from $39 per user a month, billed yearly</li>
+<li><strong>Leads come from website chat:</strong> Tidio, from $33 a month, billed yearly</li>
 </ul>
 </div>
 
@@ -64,10 +64,10 @@ publishedAt: "2025-05-02T03:18:19.204Z"
 <tbody>
 <tr><td>Formester</td><td>Form answers</td><td>Free for 100 workflow runs a month</td></tr>
 <tr><td>HubSpot</td><td>CRM contacts</td><td>$3,600 a month</td></tr>
-<tr><td>Salesforce</td><td>CRM leads</td><td>$395 per user a month</td></tr>
+<tr><td>Salesforce</td><td>CRM leads</td><td>$395 per user a month, billed yearly</td></tr>
 <tr><td>Zoho CRM</td><td>CRM leads</td><td>Professional plan</td></tr>
-<tr><td>Freshsales</td><td>CRM contacts</td><td>$39 per user a month</td></tr>
-<tr><td>Tidio</td><td>Website chats</td><td>$33 a month</td></tr>
+<tr><td>Freshsales</td><td>CRM contacts</td><td>$39 per user a month, billed yearly</td></tr>
+<tr><td>Tidio</td><td>Website chats</td><td>$33 a month, billed yearly</td></tr>
 </tbody>
 </table>
 </div>
