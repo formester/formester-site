@@ -83,7 +83,7 @@ publishedAt: "2026-08-20T05:15:24.875Z"
 
 <h2>1. Formester, the best all-around form builder for real estate</h2>
 
-<p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/5cea61971e9f883b_lead-form-example-09-solar.webp" alt="Formester form for homeowners asking whether they own the home, the property type and the roof condition" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
+<p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_13bcec91de.png" alt="Formester homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
 <p>Formester is a form builder that keeps working when an open house has no signal. <a href="/features/offline-forms/">Offline forms</a> save each sign-in on the phone or tablet and upload it when the connection returns. Turn on <strong>Work offline</strong> in the form's settings, then open the form from its own link once while you are online, before the visitors arrive.</p>
 
