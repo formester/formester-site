@@ -28,16 +28,16 @@ The steps below use Formester, an online form builder with a free plan. You don'
 <div class="tldr">
 <p>Quick answer</p>
 <ul>
-<li><strong>To create a lead capture page:</strong> make a simple web page, add a short form in your brand colors, publish and embed the form, test and publish the page, then share the link. <a href="#step-1-create-a-clean-web-page">Start with the web page</a>.</li>
+<li><strong>To create a lead capture page:</strong> make a simple web page, add a short form in your brand colors, publish and embed the form, test and publish the page, then share the link. <a href="#step-1-build-a-simple-lead-capture-page">Start with the web page</a>.</li>
 <li><strong>What to ask:</strong> a name and an email address are often enough. <a href="#step-2-create-your-lead-capture-form-in-formester">Create the form</a>.</li>
 <li><strong>If you don't have a website:</strong> put your headline and offer above the first question of a Formester form, then share the form's own link. <a href="#step-6-share-your-lead-capture-page">See where to share it</a>.</li>
 <li><strong>If your page gets visitors but few leads:</strong> look at your offer first, then at the number of questions. <a href="#why-lead-capture-pages-work">See why lead capture pages work</a>.</li>
 </ul>
 </div>
 
-## Step 1: Create a Clean Web Page
+## Step 1: Build a Simple Lead Capture Page
 
-Start with a simple page in the website builder you already use. Visitors should see the offer and the form first, so leave out menus, extra links and long sections.
+Start with a simple lead capture page in the website builder you already use. Visitors should see the offer and the form first, so leave out menus, extra links and long sections.
 
 A simple lead capture page needs a clear headline, a short explanation of your offer, and space for your form.
 
@@ -55,17 +55,17 @@ Log into your [Formester](/) account and click **Create New Form**. Then start i
 
 Keep your form short. A name and an email are often enough to send someone a guide or a discount. If you'd like to know more, add the question but leave it optional.
 
-## Step 3: Customize Your Form to Match Your Brand
+## Step 3: Match the Lead Capture Form to Your Brand
 
 The form should look like part of your page, so visitors know they are still dealing with you. Change the colors and fonts, and add your logo. Above the first question, say what people get, such as a free guide, a discount or a seat at a webinar.
 
 Forms on Formester's free plan show Formester's branding. You can remove it on the Personal plan, at $13 a month.
 
-## Step 4: Publish the Form and Embed It on Your Web Page
+## Step 4: Embed the Lead Capture Form on Your Page
 
 Click **Publish** in Formester, because visitors can't fill in the form until you do. Then open the **Embed** tab, copy the [embed code](/features/embed-forms/) and paste it into your web page.
 
-## Step 5: Test and Publish Your Lead Capture Page
+## Step 5: Test Your Lead Capture Page Before Publishing
 
 Preview the page on a computer and on a phone. Fill in the form yourself, and check that your answers show up in Formester and that the thank-you message is right.
 

@@ -57,7 +57,7 @@ publishedAt: "2025-04-08T19:21:29.942Z"
 
 <p>To generate leads from your website, give visitors a useful offer on a page they already read, and make the next step clear. Start with one page, so you can see what changes.</p>
 
-<h3>1. Choose a page that already gets visitors</h3>
+<h3>1. Choose a website page that already gets visitors</h3>
 
 <p>A new offer needs people to see it. Open your website statistics and find the page with the most visitors who could become customers. That is often a service, product or pricing page. A popular blog post can work too, if its topic is close to what you sell.</p>
 
@@ -93,9 +93,9 @@ publishedAt: "2025-04-08T19:21:29.942Z"
 
 <p>A lead who asked you for a price may have asked someone else too. Set up an <a href="/features/autoresponder-email/">automatic reply</a> that says when a person will be in touch, then keep to that time. Formester can send automatic replies on its free plan.</p>
 
-<h3>5. Test one change at a time</h3>
+<h3>5. Test one change on your lead page at a time</h3>
 
-<p>If the page gets visitors but few leads, change one thing, such as the offer or the number of questions. Leave it for a few weeks, then compare. If you change everything together, you won't know what helped.</p>
+<p>If your website page gets visitors but few leads, change one thing, such as the offer or the number of questions. Leave it for a few weeks, then compare. If you change everything together, you won't know what helped.</p>
 
 <h2 id="how-to-capture-leads-from-your-website">How to capture leads from your website</h2>
 

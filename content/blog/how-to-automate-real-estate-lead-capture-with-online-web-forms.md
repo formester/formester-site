@@ -111,7 +111,15 @@ publishedAt: "2025-02-06T07:12:53.745Z"
 
 ![Embed tab in Formester with website platforms on the left and embed modes such as Standard, Popup and Sidebar on the right](https://formester-strapi.s3.ap-south-1.amazonaws.com/07a7d9e7e86074a0_step-4-embed.webp)
 
-<p>You can also share the form's link in social posts, emails and ads. For open houses, print a <a href="/features/qr-code-generator/">QR code</a> and put it by the door. If the house has no Wi-Fi, use <a href="/features/offline-forms/">offline forms</a> on your own tablet. Open the form's <strong>Settings</strong>, choose <strong>Navigation and display</strong>, turn on <strong>Work offline</strong> and publish the form. Then open the form's link on the tablet once while you are online. The tablet saves each sign-in and sends it when the connection is back.</p>
+<p>You can also share the form's link in social posts, emails and ads. For open houses, print a <a href="/features/qr-code-generator/">QR code</a> and put it by the door.</p>
+
+<p>If the house has no Wi-Fi, use <a href="/features/offline-forms/">offline forms</a> on your own tablet:</p>
+
+<ol>
+<li>Open the form's <strong>Settings</strong>, choose <strong>Navigation and display</strong>, turn on <strong>Work offline</strong> and publish the form.</li>
+<li>Open the form's link on your tablet once while you are online.</li>
+<li>Collect sign-ins at the open house; the tablet saves each entry and sends it when the connection returns.</li>
+</ol>
 
 <h3>4. Test that form leads reach your CRM</h3>
 

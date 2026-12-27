@@ -354,23 +354,23 @@ If two ideas seem equally good, make the shorter one first.
 
 To share a lead magnet, you need the file or link, a page with a sign-up form, and an email that sends it.
 
-**1. Make the lead magnet easy to read**
+### 1. Make the lead magnet easy to read
 
 Use large text, clear headings and your own colors. Add your name, your website and one next step on the last page.
 
-**2. Build a sign-up page**
+### 2. Build a lead magnet sign-up page
 
 Say what people get, who it is for and how long it takes. Ask only for a name and an email address, plus one question if the answer will change what you send. You can follow this guide to [create a lead capture page](/blog/how-to-create-a-lead-capture-page/).
 
 If you plan to send other emails later, say so near the button and ask for permission.
 
-**3. Send the lead magnet by email**
+### 3. Send the lead magnet by email
 
 Set up an [autoresponder email](/features/autoresponder-email/) with the link, so people get it as soon as they sign up. You can also [connect the form to your email marketing tool](/blog/how-to-integrate-online-forms-with-email-marketing-platform/).
 
-**4. Tell people about it**
+### 4. Promote your lead magnet
 
-- Link to it from your homepage and your social media profiles
+- Link to your lead magnet from your homepage and your social media profiles
 
 - Mention it at the end of your blog posts, podcasts and videos
 
@@ -402,6 +402,6 @@ To compare form builders and pop-up tools, see our list of [lead capture tools](
 
 ## Start With One Lead Magnet
 
-Pick one idea from this list, make it this week and link to it from your homepage. After a month, look at how many people signed up and how many booked a call. Then decide whether to improve it or try another idea.
+Pick one lead magnet idea for your coaching niche, make it this week and link to it from your homepage. After a month, look at how many people signed up and how many booked a call. Then decide whether to improve it or try another idea.
 
 You can [create the sign-up form or quiz in Formester](https://app.formester.com/users/sign_up) for free.

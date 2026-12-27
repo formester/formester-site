@@ -165,7 +165,7 @@ publishedAt: "2024-08-09T04:21:50.031Z"
 
 <h2 id="how-to-choose-lead-generation-software">How to choose lead generation software</h2>
 
-<p>Start with the point where you lose people today:</p>
+<p>To choose lead generation software, start with the point where you lose people today:</p>
 
 <ul>
 <li><strong>Few people know about you:</strong> choose a tool that finds contacts, such as Apollo or Hunter.</li>

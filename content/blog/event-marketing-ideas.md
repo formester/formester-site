@@ -27,9 +27,9 @@ These 12 event marketing ideas work for conferences, trade shows, workshops and 
 <p>Quick answer</p>
 <ul>
 <li><strong>To fill the seats:</strong> send emails, work with your speakers and partners, and offer a lower price to people who book early. <a href="#how-to-promote-your-event">See how to promote an event</a>.</li>
-<li><strong>To keep attendees involved:</strong> let them try your product, or run polls, live Q&amp;A and quizzes. <a href="#1-create-interactive-experiences">See interactive event ideas</a>.</li>
+<li><strong>To keep attendees involved:</strong> let them try your product, or run polls, live Q&amp;A and quizzes. <a href="#1-create-interactive-event-experiences">See interactive event ideas</a>.</li>
 <li><strong>To stay in touch afterwards:</strong> send a thank-you email with slides or recordings, then a survey and an offer for your next event. <a href="#10-follow-up-after-the-event">See what to send</a>.</li>
-<li><strong>To know what worked:</strong> compare registrations, attendance and new leads with your last event. <a href="#12-measure-what-worked">See what to measure</a>.</li>
+<li><strong>To know what worked:</strong> compare registrations, attendance and new leads with your last event. <a href="#12-measure-what-worked-at-your-event">See what to measure</a>.</li>
 </ul>
 </div>
 
@@ -56,7 +56,7 @@ People can skip an ad in a second. At an event, they give you their time and can
 ## 12 Event Marketing Ideas to Try
 You don't need all 12 ideas for one event. Pick two or three that suit your audience and budget.
 
-### 1. Create Interactive Experiences
+### 1. Create Interactive Event Experiences
 People remember what they tried better than a slide they looked at. Give attendees something to do at your event.
 
 **For example:**
@@ -97,7 +97,7 @@ Attendees come for different reasons, so the same message won't suit everyone. A
 
 After the event, send a follow-up email about the sessions they went to.
 
-### 4. Collaborate with Micro-Influencers
+### 4. Collaborate with Micro-Influencers to Promote Your Event
 Micro-influencers have a small following that shares one interest. For an event about home baking, a local baker with a few thousand followers may bring more visitors than a celebrity.
 
 **Ask them to:**
@@ -121,7 +121,7 @@ When attendees post photos, their friends hear about your event too. Give them s
 
 Put the hashtag on badges and signs, so people know what to use.
 
-### 6. Mix Talks with Something Fun
+### 6. Mix Event Talks with Interactive Breaks
 A full day of talks is tiring. Break it up so people still have energy for the last session:
 
 - Short panel discussions followed by live polls.
@@ -146,7 +146,7 @@ AI can also help you read the results. For example, <a href="https://www.coupler
 ### 8. Go Hybrid to Reach More People
 A hybrid event has people in the room and people watching online. It helps those who can't travel or can't afford the trip. Stream the main sessions, and let online viewers send questions in the chat. Afterwards, put the recordings on your event website for anyone who missed them.
 
-### 9. Encourage Attendees to Create Content
+### 9. Encourage Event Attendees to Create Content
 A post from an attendee can feel more real than your own ad. Ask attendees to share a photo, a favorite session or something they learned on LinkedIn or Instagram.
 
 You can also run a contest with a small prize for the best post. Ask permission before you reuse someone's photo in your own marketing.
@@ -169,10 +169,10 @@ Use digital check-in instead of printed tickets. Work with local vendors, and re
 
 Tell people what you did on your event website, and only claim what you can show.
 
-### 12. Measure What Worked
-Without numbers, you can't tell which ideas to repeat.
+### 12. Measure What Worked at Your Event
+Tracking your event numbers shows which marketing ideas to repeat next time.
 
- **Keep track of:**
+**Keep track of:**
  
 - How many people registered, and how many came
 
