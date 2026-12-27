@@ -41,7 +41,7 @@ publishedAt: "2024-08-09T04:21:50.031Z"
 <table>
 <thead><tr><th>Tool</th><th>Best for</th><th>Price</th></tr></thead>
 <tbody>
-<tr><td>Formester</td><td>Lead forms on your website</td><td>Free, then $13 a month</td></tr>
+<tr><td>Formester</td><td>Capturing and verifying website leads with CRM sync</td><td>Free, then $13 a month</td></tr>
 <tr><td>HubSpot Marketing Hub</td><td>Lead forms with a CRM included</td><td>Free, then $20 per user a month</td></tr>
 <tr><td>OptinMonster</td><td>Popups on your website</td><td>$108 for the first year, then $210</td></tr>
 <tr><td>Apollo</td><td>Finding contacts and emailing them</td><td>Free, then $49 per user a month, billed yearly</td></tr>
