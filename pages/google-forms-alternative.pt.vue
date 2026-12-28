@@ -111,18 +111,18 @@
             <h3 class="gfa-step__title">Confira o formulário importado</h3>
             <p>
               Cada formulário abre no criador do Formester com suas perguntas, respostas obrigatórias, seções, saltos
-              entre seções, imagens, vídeos do YouTube e a pontuação de quiz das perguntas de escolha. Os saltos só
-              funcionam no plano Personal. Leia o formulário uma vez antes de compartilhar.
+              entre seções, imagens, vídeos do YouTube e a pontuação de quiz das perguntas de escolha. Os saltos
+              funcionam a partir do plano Personal. Leia o formulário uma vez antes de compartilhar.
             </p>
           </li>
           <li class="gfa-step">
             <h3 class="gfa-step__title">Adicione o que o Google Forms não fazia</h3>
             <p>
-              Adicione um <NuxtLink :to="lp('/features/online-payments/')">campo de pagamento</NuxtLink> (Free) ou ative
-              a verificação de e-mail e a lógica condicional (ambas no Personal). Depois, compartilhe o novo link ou
-              incorpore o formulário no seu site. Se a sua equipe ainda trabalha com uma planilha,
-              <NuxtLink :to="lp('/integrations/google-sheets/')">conecte o Google Sheets</NuxtLink> e as novas respostas
-              continuam chegando lá.
+              Adicione um <NuxtLink :to="lp('/features/online-payments/')">campo de pagamento</NuxtLink> ou regras que
+              mostram ou ocultam perguntas (ambos no Free) ou ative a verificação de e-mail (Personal). Depois,
+              compartilhe o novo link ou incorpore o formulário no seu site. Se a sua equipe ainda trabalha com uma
+              planilha, <NuxtLink :to="lp('/integrations/google-sheets/')">conecte o Google Sheets</NuxtLink> e as novas
+              respostas continuam chegando lá.
             </p>
           </li>
         </ol>
@@ -385,7 +385,7 @@ const compareGroups = [
       },
       {
         label: 'Lógica condicional',
-        us: 'Mostrar ou ocultar perguntas, torná-las obrigatórias, pular páginas e mudar totais. Personal, US$ 12/mês',
+        us: 'Mostrar ou ocultar perguntas, Free. Torná-las obrigatórias, pular páginas e mudar totais: Personal, US$ 12/mês',
         google: 'Ir para uma seção com base em uma resposta',
       },
       { label: 'Cálculos', us: 'Campo de cálculo, no Free', google: 'Não disponível' },
@@ -569,7 +569,7 @@ const faqList = [
   {
     id: 3,
     header: 'Posso importar meus Google Forms para o Formester?',
-    body: 'Sim, em todos os planos. Clique em Criar novo, depois em Importar formulário, escolha Google Forms, conecte sua conta Google e selecione os formulários no seletor de arquivos do Google. O Formester recria as perguntas, seções, saltos entre seções, imagens, vídeos do YouTube e a pontuação de quiz das perguntas de escolha. Os saltos entre seções são lógica condicional, então passam a funcionar quando você está no plano Personal. As respostas que você já recebeu continuam no Google Forms e no Google Sheets.',
+    body: 'Sim, em todos os planos. Clique em Criar novo, depois em Importar formulário, escolha Google Forms, conecte sua conta Google e selecione os formulários no seletor de arquivos do Google. O Formester recria as perguntas, seções, saltos entre seções, imagens, vídeos do YouTube e a pontuação de quiz das perguntas de escolha. Os saltos entre seções são lógica condicional avançada, então passam a funcionar quando você está no plano Personal. As respostas que você já recebeu continuam no Google Forms e no Google Sheets.',
   },
   {
     id: 4,

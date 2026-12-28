@@ -222,7 +222,7 @@
                     </tr>
                     <tr>
                       <th scope="row">Was der erste bezahlte Tarif bietet</th>
-                      <td>Kein Formester-Branding, bedingte Logik, GA4 und GTM</td>
+                      <td>Kein Formester-Branding, erweiterte bedingte Logik, GA4 und GTM</td>
                       <td>Höhere Grenzen: 1.000 Einreichungen, 25 Formulare</td>
                       <td>Höhere Grenzen: 2.000 Antworten pro Monat</td>
                       <td>Mehr Speicher und Admin-Funktionen</td>
@@ -627,7 +627,7 @@ const features = [
   {
     icon: IconGitBranch,
     title: 'Bedingte Logik mit KI',
-    body: 'Früher mussten Sie für Verzweigungen jeden Pfad von Hand anlegen. Sagen Sie der KI „Bei Nein zum Ende springen“, und sie richtet die Logik für Sie ein. So sehen Befragte nur die Fragen, die für sie gelten.',
+    body: 'Früher mussten Sie für Verzweigungen jeden Pfad von Hand anlegen. Ab dem Personal-Tarif sagen Sie der KI „Bei Nein zum Ende springen“, und sie richtet die Logik für Sie ein. So sehen Befragte nur die Fragen, die für sie gelten.',
     path: '/build-conditional-logic-forms-with-ai/',
   },
   {
@@ -721,7 +721,7 @@ const faqList = [
   {
     id: 1,
     header: 'Was ist ein KI-Formular-Generator?',
-    body: 'Ein KI-Formular-Generator macht aus einer Beschreibung in eigenen Worten, einem PDF, einem Bild oder einem Textblock ein strukturiertes, ausfüllbares Formular. Statt Felder auf eine Arbeitsfläche zu ziehen, beschreiben Sie das Formular, das Sie brauchen, zum Beispiel „ein Bewerbungsformular für eine Stelle im Frontend mit Lebenslauf-Upload und einem Feld für das LinkedIn-Profil“. Die KI schreibt die Fragen, wählt die Feldtypen und richtet die bedingte Logik für Sie ein.',
+    body: 'Ein KI-Formular-Generator macht aus einer Beschreibung in eigenen Worten, einem PDF, einem Bild oder einem Textblock ein strukturiertes, ausfüllbares Formular. Statt Felder auf eine Arbeitsfläche zu ziehen, beschreiben Sie das Formular, das Sie brauchen, zum Beispiel „ein Bewerbungsformular für eine Stelle im Frontend mit Lebenslauf-Upload und einem Feld für das LinkedIn-Profil“. Die KI schreibt die Fragen und wählt die Feldtypen. Ab dem Personal-Tarif kann sie auch die bedingte Logik für Sie einrichten.',
   },
   {
     id: 2,
@@ -731,7 +731,7 @@ const faqList = [
   {
     id: 3,
     header: 'Ist ein KI-Formular-Generator kostenlos?',
-    body: 'Ja. Bei der Registrierung brauchen Sie keine Kreditkarte, und der Free-Tarif hat keine Grenzen für Formulare oder Antworten. Kostenpflichtige Tarife bieten zusätzlich eigenes Branding, bedingte Logik und API-Zugriff. Details zu den Tarifen finden Sie auf unserer Preisseite.',
+    body: 'Ja. Bei der Registrierung brauchen Sie keine Kreditkarte, und der Free-Tarif hat keine Grenzen für Formulare oder Antworten. Kostenpflichtige Tarife bieten zusätzlich eigenes Branding, erweiterte bedingte Logik und API-Zugriff. Details zu den Tarifen finden Sie auf unserer Preisseite.',
   },
   {
     id: 4,

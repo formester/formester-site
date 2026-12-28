@@ -94,7 +94,7 @@ publishedAt: "2026-08-20T05:15:08.585Z"
 <thead><tr><th>Plan</th><th>What you get</th></tr></thead>
 <tbody>
 <tr><td>Free</td><td>$0. Unlimited forms and responses</td></tr>
-<tr><td>Personal</td><td>$13/mo ($12/mo billed yearly). Adds conditional logic</td></tr>
+<tr><td>Personal</td><td>$13/mo ($12/mo billed yearly). Adds advanced conditional logic</td></tr>
 <tr><td>Business</td><td>$49/mo ($45/mo billed yearly). 25 seats and a custom domain</td></tr>
 </tbody>
 </table>

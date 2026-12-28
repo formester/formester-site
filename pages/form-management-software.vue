@@ -1223,9 +1223,9 @@ const c12_faqList = [
   {
     id: 3734,
     header: 'Is there a free plan?',
-    body: "Yes. Formester's free plan has unlimited forms and unlimited responses. No trial. No credit card. Native payment collection, AI form generator, custom email notifications, quiz auto-scoring, and drop-off analytics all included on free. Paid plans (Personal $13/mo, Business $49/mo) unlock branding removal, conditional logic, API access, team seats, and PDF export.",
+    body: "Yes. Formester's free plan has unlimited forms and unlimited responses. No trial. No credit card. Native payment collection, AI form generator, custom email notifications, basic conditional logic, quiz auto-scoring, and drop-off analytics all included on free. Paid plans (Personal $13/mo, Business $49/mo) unlock branding removal, advanced conditional logic, API access, team seats, and PDF export.",
     body_markdown:
-      "Yes. Formester's free plan has unlimited forms and unlimited responses. No trial. No credit card. Native payment collection, AI form generator, custom email notifications, quiz auto-scoring, and drop-off analytics all included on free. Paid plans (Personal $13/mo, Business $49/mo) unlock branding removal, conditional logic, API access, team seats, and PDF export.",
+      "Yes. Formester's free plan has unlimited forms and unlimited responses. No trial. No credit card. Native payment collection, AI form generator, custom email notifications, basic conditional logic, quiz auto-scoring, and drop-off analytics all included on free. Paid plans (Personal $13/mo, Business $49/mo) unlock branding removal, advanced conditional logic, API access, team seats, and PDF export.",
     list: [],
   },
   {
@@ -1466,7 +1466,7 @@ useJsonld([
             name: 'Is there a free plan?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Yes. Formester's free plan has unlimited forms and unlimited responses. No trial. No credit card. Native payment collection, AI form generator, custom email notifications, quiz auto-scoring, and drop-off analytics all included on free. Paid plans (Personal $13/mo, Business $49/mo) unlock branding removal, conditional logic, API access, team seats, and PDF export.",
+              text: "Yes. Formester's free plan has unlimited forms and unlimited responses. No trial. No credit card. Native payment collection, AI form generator, custom email notifications, basic conditional logic, quiz auto-scoring, and drop-off analytics all included on free. Paid plans (Personal $13/mo, Business $49/mo) unlock branding removal, advanced conditional logic, API access, team seats, and PDF export.",
               '@type': 'Answer',
             },
           },

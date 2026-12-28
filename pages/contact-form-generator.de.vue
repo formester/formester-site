@@ -150,8 +150,8 @@
                   </div>
                   <h3 class="fmstr-cmp-cfg-3ways__title">Mit KI erstellen</h3>
                   <p class="fmstr-cmp-cfg-3ways__body">
-                    Schreiben Sie, was Ihr Kontaktformular abfragen soll. Unsere KI wählt die passenden Feldtypen,
-                    richtet die Validierung ein und ergänzt die Weiterleitungslogik. In 30 Sekunden fertig.
+                    Schreiben Sie, was Ihr Kontaktformular abfragen soll. Unsere KI wählt die passenden Feldtypen und
+                    richtet die Validierung ein. In 30 Sekunden fertig.
                   </p>
                 </div>
 

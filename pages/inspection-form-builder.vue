@@ -255,8 +255,8 @@
                   <h3 class="fmstr-cmp-ifb-mh__title">Conditional logic that hides what's not relevant</h3>
                   <p class="fmstr-cmp-ifb-mh__body">
                     A failed item should trigger a follow-up question. A passed item should skip the next ten fields.
-                    Formester ships conditional logic on every paid plan, so a 60-field master inspection feels like a
-                    12-field walk-through.
+                    Formester ships conditional logic on every plan, Free included, so a 60-field master inspection
+                    feels like a 12-field walk-through.
                   </p>
                 </div>
               </div>
@@ -593,7 +593,7 @@
                   </tr>
                   <tr>
                     <td>Conditional logic</td>
-                    <td class="fmstr-cmp-ifb-cmp__col-us">Yes, on Personal plan ($13/mo) and up</td>
+                    <td class="fmstr-cmp-ifb-cmp__col-us">Yes, show/hide on Free, advanced from $13/mo</td>
                     <td>Yes, free tier included</td>
                     <td>Yes, paid tiers</td>
                   </tr>

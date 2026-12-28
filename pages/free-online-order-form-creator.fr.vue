@@ -327,8 +327,8 @@
                   retirer, il faut l’offre Personal à 13 $ par mois.
                 </li>
                 <li>
-                  <strong>La logique conditionnelle et le suivi GA4 / GTM</strong> sont payants chez les concurrents.
-                  Ils sont inclus dans l’offre gratuite de Formester.
+                  <strong>La logique conditionnelle de l’offre gratuite affiche ou masque des questions.</strong> Les
+                  règles ET/OU, le saut de pages et le suivi GA4 / GTM commencent avec l’offre Personal.
                 </li>
                 <li>
                   <strong>L’accès à l’API, les reçus de commande en PDF et la collaboration en équipe</strong> font
@@ -1213,7 +1213,7 @@
                 <div class="fmstr-cmp-foof-faq__answer">
                   Non. L’offre gratuite inclut des envois illimités, donc chaque commande arrive dans votre tableau de
                   bord. Les offres payantes ajoutent des fonctions comme le retrait de la marque, la logique
-                  conditionnelle et l’accès à l’API.
+                  conditionnelle avancée et l’accès à l’API.
                 </div>
               </details>
               <details class="fmstr-cmp-foof-faq__item">
@@ -1367,7 +1367,7 @@
                     <path d="M4 7h6l4 5-4 5H4M14 12h6" /></svg
                 ></span>
                 <div>
-                  <h3 class="fmstr-cmp-foof-rel__title">Logique conditionnelle (en anglais)</h3>
+                  <h3 class="fmstr-cmp-foof-rel__title">Logique conditionnelle</h3>
                   <p class="fmstr-cmp-foof-rel__copy">Afficher et masquer des champs selon les choix de l’acheteur.</p>
                 </div></a
               >
@@ -1451,7 +1451,7 @@ const faqList = [
   },
   {
     header: 'Y a-t-il une limite au nombre de commandes que je peux recevoir ?',
-    body: 'Non. L’offre gratuite inclut des envois illimités, donc chaque commande arrive dans votre tableau de bord. Les offres payantes ajoutent des fonctions comme le retrait de la marque, la logique conditionnelle et l’accès à l’API.',
+    body: 'Non. L’offre gratuite inclut des envois illimités, donc chaque commande arrive dans votre tableau de bord. Les offres payantes ajoutent des fonctions comme le retrait de la marque, la logique conditionnelle avancée et l’accès à l’API.',
   },
   {
     header: 'Les clients peuvent-ils commander plusieurs articles en un seul envoi ?',

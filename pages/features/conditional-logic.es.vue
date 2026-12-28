@@ -45,7 +45,7 @@
     <CardGrid
       id="actions"
       eyebrow="Acciones"
-      description="Una regla puede ejecutar una acción o varias a la vez. Esto es todo lo que puede hacer."
+      :description="actionsDescription"
       columns="3"
       background="var(--gray-25, #fcfcfd)"
       :title="actionsTitle"
@@ -70,8 +70,8 @@
           <h3>Combina y compara</h3>
           <ul>
             <li>
-              <strong>Y</strong> significa que deben cumplirse todas las condiciones. <strong>O</strong> significa que
-              basta con una.
+              Desde el plan {{ PLAN_NAME }}, una regla puede tener varias condiciones. <strong>Y</strong> significa que
+              deben cumplirse todas. <strong>O</strong> significa que basta con una.
             </li>
             <li>
               Usa <strong>Agregar grupo</strong> para mezclarlas, por ejemplo: el plan es Business Y (el país es
@@ -98,7 +98,8 @@
         <p>
           ¿Tienes un formulario largo con muchas reglas? Haz clic en <strong>Crear con IA</strong> en el panel de reglas
           y describe qué debe pasar, por ejemplo mostrar los campos de empresa cuando alguien elige Business. Cada regla
-          llega como una sugerencia que aceptas o rechazas, y las reglas que chocan entre sí quedan marcadas.
+          llega como una sugerencia que aceptas o rechazas, y las reglas que chocan entre sí quedan marcadas. Las reglas
+          escritas con IA están disponibles desde el plan {{ PLAN_NAME }}.
         </p>
         <NuxtLink :to="lp('/build-conditional-logic-forms-with-ai/')" class="cl-ai__link">
           Mira cómo la IA escribe lógica condicional a partir de un prompt (en inglés)
@@ -110,7 +111,7 @@
     <CardGrid
       id="templates"
       eyebrow="Plantillas"
-      description="Estas plantillas ya tienen reglas que funcionan. Abre una para ver cómo está armada cada regla y luego cámbiala para que se ajuste a tu formulario. Las plantillas están en inglés."
+      :description="templatesDescription"
       columns="3"
       :title="templatesTitle"
       :cards="templateCards"
@@ -179,21 +180,23 @@ const HELP_URL = 'https://help.formester.com/en/article/conditional-logic-m1mges
 const HELP_GROUPS_URL = 'https://help.formester.com/en/article/grouped-rules-1028wc4/'
 const META_TITLE = 'Formulario con lógica condicional, sin código | Formester'
 const META_DESCRIPTION =
-  'Crea un formulario con lógica condicional: muestra, oculta u omite preguntas según cada respuesta, con reglas Y/O, cálculos y finales a medida. Sin código.'
+  'Crea gratis un formulario con lógica condicional: muestra u oculta preguntas según cada respuesta, sin código. Reglas Y/O y cálculos desde el plan Personal.'
 
-// Plan gate for form logic. Every plan mention on this page reads from these constants,
-// so moving conditional logic to another plan is a one-place edit (hero badge + trust line,
-// FAQ answer, closing CTA badge, SoftwareApplication offer).
+// Plan split for form logic. Every plan runs basic rules: one condition that shows or hides questions.
+// Everything else is advanced and starts on PLAN_NAME. Source: formester-app app/services/basic_rules.rb.
 const PLAN_NAME = personalYearly.name
 const PLAN_PRICE = personalYearly.price // "US$12"
 const PLAN_PRICE_NUMBER = PLAN_PRICE.replace(/[^\d.]/g, '')
-const PLAN_LINE = `Disponible en el plan ${PLAN_NAME}, desde ${PLAN_PRICE}/mes con facturación anual`
-const PLAN_FAQ_ANSWER = `En Formester, la lógica de formularios forma parte del plan ${PLAN_NAME} y los superiores, desde ${PLAN_PRICE}/mes con facturación anual. El plan Free incluye formularios y respuestas ilimitados, y sus flujos de trabajo tienen un paso de Condición que envía cada envío por un camino distinto, como otro correo o un webhook.`
+const PLAN_LINE = `La lógica básica es gratis. La avanzada, desde ${PLAN_PRICE}/mes con facturación anual`
+const FREE_LOGIC = 'Muestra u oculta preguntas con reglas de una condición, todas las que necesites.'
+const ADVANCED_LOGIC =
+  'Combina condiciones con Y, O y grupos, salta páginas, haz obligatorias algunas preguntas, calcula totales y muestra finales distintos.'
+const PLAN_FAQ_ANSWER = `Formester tiene lógica condicional en todos los planes. En el plan Free puedes mostrar u ocultar preguntas según una respuesta, sin límite de reglas, formularios ni respuestas. Cada regla revisa una condición. El plan ${PLAN_NAME}, desde ${PLAN_PRICE}/mes con facturación anual, suma lógica avanzada: condiciones Y/O y grupos, saltos entre páginas, preguntas obligatorias, cálculos y distintas páginas de agradecimiento.`
 
 // Hero. Mockup kept from the previous version of the page.
 const heroMockupHtml =
   "\u003Cstyle>.cl-opt{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border-radius:999px;padding:5px 11px;border:1px solid #eaecf0;color:#697586;}.cl-opt .cl-dot{width:10px;height:10px;border-radius:50%;border:2px solid #d0d5dd;flex-shrink:0;}.cl-yes{border-color:#6434d0;background:#f0ebfa;color:#101828;animation:clYes 5s infinite;}.cl-yes .cl-dot{border-color:#6434d0;border-width:3px;animation:clDotYes 5s infinite;}.cl-no{animation:clNo 5s infinite;}.cl-no .cl-dot{animation:clDotNo 5s infinite;}.cl-field{display:grid;grid-template-rows:1fr;opacity:1;animation:clField 5s ease-in-out infinite;}.cl-field>div{overflow:hidden;min-height:0;}.cl-rule{animation:clRule 5s infinite;}@keyframes clYes{0%,40%,100%{border-color:#6434d0;background:#f0ebfa;color:#101828;}52%,88%{border-color:#eaecf0;background:#fff;color:#697586;}}@keyframes clDotYes{0%,40%,100%{border-color:#6434d0;border-width:3px;}52%,88%{border-color:#d0d5dd;border-width:2px;}}@keyframes clNo{0%,40%{border-color:#eaecf0;background:#fff;color:#697586;}52%,88%{border-color:#6434d0;background:#f0ebfa;color:#101828;}100%{border-color:#eaecf0;background:#fff;color:#697586;}}@keyframes clDotNo{0%,40%{border-color:#d0d5dd;border-width:2px;}52%,88%{border-color:#6434d0;border-width:3px;}100%{border-color:#d0d5dd;border-width:2px;}}@keyframes clField{0%,40%,100%{grid-template-rows:1fr;opacity:1;}52%,88%{grid-template-rows:0fr;opacity:0;}}@keyframes clRule{0%,40%,100%{opacity:1;}52%,88%{opacity:.3;}}@media (prefers-reduced-motion:reduce){.cl-yes,.cl-no,.cl-field,.cl-rule,.cl-yes .cl-dot,.cl-no .cl-dot{animation:none !important;}}\u003C/style><div style='max-width:560px;margin:0 auto;background:#fff;border:1px solid #eaecf0;border-radius:16px;box-shadow:0 24px 80px rgba(15,14,26,.12),0 8px 24px rgba(15,14,26,.06);overflow:hidden;'><div style='display:flex;align-items:center;gap:6px;padding:12px 16px;background:#f9fafb;border-bottom:1px solid #eaecf0;'><span style='width:11px;height:11px;border-radius:50%;background:#ff6058;'></span><span style='width:11px;height:11px;border-radius:50%;background:#ffbd2e;'></span><span style='width:11px;height:11px;border-radius:50%;background:#27c93f;'></span><span style='margin-left:10px;font-size:12px;color:#697586;'>app.formester.com · Lógica</span></div><div style='padding:16px 16px 18px;text-align:left;'><div style='font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#98a2b3;margin-bottom:7px;'>Regla</div><div style='display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:#fbfaff;border:1px solid #eee9fb;border-radius:10px;padding:11px 12px;'><span style='font-size:11px;font-weight:700;color:#472594;'>SI</span><span style='font-size:11px;font-weight:600;color:#101828;background:#fff;border:1px solid #eaecf0;border-radius:6px;padding:3px 8px;'>Cliente actual</span><span style='font-size:11px;color:#697586;'>es</span><span style='font-size:11px;font-weight:600;color:#472594;background:#f0ebfa;border:1px solid #e9ddfb;border-radius:6px;padding:3px 8px;'>Sí</span><span style='color:#b9a6ec;font-weight:700;'>&#8594;</span><span style='font-size:11px;font-weight:700;color:#472594;'>MOSTRAR</span><span style='font-size:11px;font-weight:600;color:#472594;background:#f0ebfa;border:1px solid #e9ddfb;border-radius:6px;padding:3px 8px;'>ID de cuenta</span></div><div style='height:1px;background:#f2f4f7;margin:15px 0;'></div><div style='font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#98a2b3;margin-bottom:10px;'>Lo que ve quien responde</div><div style='display:flex;flex-direction:column;gap:11px;'><div style='border:1px solid #eaecf0;border-radius:10px;padding:11px 13px;'><div style='font-size:12px;color:#475467;margin-bottom:8px;'>¿Ya eres cliente?</div><div style='display:flex;gap:8px;'><span class='cl-opt cl-yes'><span class='cl-dot'></span>Sí</span><span class='cl-opt cl-no'><span class='cl-dot'></span>No</span></div></div><div class='cl-field'><div style='border:1px solid #6434d0;border-radius:10px;padding:11px 13px;background:#fbfaff;'><div style='font-size:12px;color:#475467;margin-bottom:5px;'>ID de cuenta</div><div style='font-size:13px;color:#101828;'>FM-4827</div></div></div></div></div></div>"
-const heroBadge = { text: 'Lógica condicional', tag: PLAN_NAME, link: '#how-to-add-conditional-logic' }
+const heroBadge = { text: 'Lógica condicional', tag: 'Gratis', link: '#how-to-add-conditional-logic' }
 const heroTitle = [
   { text: 'Creador de formularios con ', highlight: false, color: '#475467', bold: false },
   { text: 'lógica condicional', highlight: true, color: '#475467', bold: false },
@@ -257,14 +260,12 @@ const howSteps = [
   },
   {
     title: 'Agrega una condición',
-    description:
-      'Elige una pregunta, un operador como es igual a o contiene, y un valor. Suma más condiciones con Y u O, o ponlas en un grupo.',
+    description: `Elige una pregunta, un operador como es igual a o contiene, y un valor. Desde el plan ${PLAN_NAME} puedes sumar más condiciones con Y u O, o ponerlas en un grupo.`,
     rawHtml: stepShot(STEP_SHOTS.condition),
   },
   {
     title: 'Elige las acciones',
-    description:
-      'Elige qué pasa cuando se cumple la condición: mostrar u ocultar un campo, saltar a una página, hacer obligatoria una pregunta y más. Una regla puede ejecutar varias acciones.',
+    description: `Elige qué preguntas mostrar u ocultar cuando se cumple la condición. Desde el plan ${PLAN_NAME} también puedes saltar a una página, hacer obligatoria una pregunta y más. Una regla puede ejecutar varias acciones.`,
     rawHtml: stepShot(STEP_SHOTS.actions),
   },
   {
@@ -309,12 +310,13 @@ const actionsTitle = [
   { text: 'Todo lo que una regla ', highlight: false, color: '#475467', bold: false },
   { text: 'puede hacer', highlight: true, color: '#475467', bold: false },
 ]
+const actionsDescription = `Una regla puede ejecutar una acción o varias a la vez. Mostrar y ocultar preguntas funciona en todos los planes. Las demás acciones son lógica avanzada, desde el plan ${PLAN_NAME}.`
 const actionCards = [
   {
     tag: 'Mostrar / ocultar',
     tagColor: 'violet',
     title: 'Mostrar u ocultar campos y páginas',
-    body: 'Muestra una pregunta solo cuando aplica, u oculta una página entera. También puedes mostrar u ocultar títulos, imágenes y campos de pago.',
+    body: `Muestra una pregunta solo cuando aplica. También puedes mostrar u ocultar títulos, imágenes y campos de pago. Desde el plan ${PLAN_NAME} puedes mostrar u ocultar páginas enteras.`,
   },
   {
     tag: 'Saltar',
@@ -394,6 +396,7 @@ const operators = [
 ]
 
 // Section: templates whose public form ships real rules.
+const templatesDescription = `Estas plantillas ya tienen reglas que funcionan. Abre una para ver cómo está armada cada regla y luego cámbiala para que se ajuste a tu formulario. Todas usan lógica avanzada, que funciona desde el plan ${PLAN_NAME}. Las plantillas están en inglés.`
 const templatesTitle = [
   { text: 'Plantillas con ', highlight: false, color: '#475467', bold: false },
   { text: 'lógica incluida', highlight: true, color: '#475467', bold: false },
@@ -751,17 +754,17 @@ const faqList = [
   {
     id: 3,
     header: '¿Qué puede hacer la lógica condicional en Formester?',
-    body: 'Mostrar u ocultar campos y páginas, saltar a una página posterior o a un final, hacer obligatoria una pregunta, mostrar un mensaje de error personalizado, ocultar opciones de respuesta, llevar a las personas a otra página de agradecimiento, filtrar respuestas sin guardarlas, llevar totales acumulados y enviar correos según las respuestas.',
+    body: `En todos los planes de Formester, la lógica condicional puede mostrar u ocultar preguntas. Desde el plan ${PLAN_NAME} también puede mostrar u ocultar páginas, saltar a una página posterior o a un final, hacer obligatoria una pregunta, mostrar un mensaje de error personalizado, ocultar opciones de respuesta, llevar a las personas a otra página de agradecimiento, filtrar respuestas sin guardarlas, llevar totales acumulados y enviar correos según las respuestas.`,
   },
   {
     id: 4,
     header: '¿Puedo combinar varias condiciones con Y y O?',
-    body: 'Sí. Elige Y cuando deben cumplirse todas las condiciones, u O cuando basta con una. Usa grupos para mezclar ambas en una sola regla, y compara una respuesta con otro campo en lugar de un valor fijo.',
+    body: `Sí, desde el plan ${PLAN_NAME}. Elige Y cuando deben cumplirse todas las condiciones, u O cuando basta con una. Usa grupos para mezclar ambas en una sola regla. En el plan Free, cada regla revisa una condición. En todos los planes puedes comparar una respuesta con otro campo en lugar de un valor fijo.`,
   },
   {
     id: 5,
     header: '¿Puedo redirigir a las personas según sus respuestas?',
-    body: 'Sí. Usa una regla para llevar a cada persona a una página de agradecimiento distinta, y configura ese final para que redirija a una URL, como una página de reservas o una página de precios.',
+    body: `Sí, desde el plan ${PLAN_NAME}. Usa una regla para llevar a cada persona a una página de agradecimiento distinta, y configura ese final para que redirija a una URL, como una página de reservas o una página de precios.`,
   },
   {
     id: 6,
@@ -796,7 +799,7 @@ const faqList = [
   {
     id: 12,
     header: '¿Necesito programar algo?',
-    body: 'No. Eliges condiciones y acciones desde menús desplegables, o describes la regla con tus palabras y dejas que la IA la arme.',
+    body: `No. Eliges condiciones y acciones desde menús desplegables. Desde el plan ${PLAN_NAME} también puedes describir la regla con tus palabras y dejar que la IA la arme.`,
   },
 ]
 
@@ -843,13 +846,16 @@ useJsonld([
     operatingSystem: 'Web',
     url: PAGE_URL,
     description: META_DESCRIPTION,
-    offers: {
-      '@type': 'Offer',
-      name: `Plan ${PLAN_NAME}`,
-      price: PLAN_PRICE_NUMBER,
-      priceCurrency: 'USD',
-      description: PLAN_LINE,
-    },
+    offers: [
+      { '@type': 'Offer', name: 'Plan Free', price: '0', priceCurrency: 'USD', description: FREE_LOGIC },
+      {
+        '@type': 'Offer',
+        name: `Plan ${PLAN_NAME}`,
+        price: PLAN_PRICE_NUMBER,
+        priceCurrency: 'USD',
+        description: ADVANCED_LOGIC,
+      },
+    ],
   },
   {
     '@context': 'https://schema.org',

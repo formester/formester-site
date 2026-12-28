@@ -871,7 +871,7 @@
                       ><span class="fmstr-cmp-jvt-pricing__tier-cost">$13/mo</span>
                     </div>
                     <p class="fmstr-cmp-jvt-pricing__tier-body">
-                      Everything in Free, plus remove branding, conditional logic and rules, redirect on completion, GTM
+                      Everything in Free, plus remove branding, advanced conditional logic, redirect on completion, GTM
                       and GA4, SEO meta tags.
                     </p>
                   </div>

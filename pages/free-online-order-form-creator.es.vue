@@ -324,8 +324,8 @@
                   quitarla necesitas el plan Personal, a US$13 al mes.
                 </li>
                 <li>
-                  <strong>La lógica condicional y el seguimiento con GA4 / GTM</strong> son de pago en la competencia.
-                  En Formester Free están incluidos.
+                  <strong>La lógica condicional del plan Free muestra u oculta preguntas.</strong> Las reglas Y/O, los
+                  saltos entre páginas y el seguimiento con GA4 / GTM empiezan en el plan Personal.
                 </li>
                 <li>
                   <strong>El acceso a la API, los comprobantes de pedido en PDF y la colaboración en equipo</strong>
@@ -1198,7 +1198,7 @@
                 </summary>
                 <div class="fmstr-cmp-foof-faq__answer">
                   No. El plan Free incluye envíos ilimitados, así que cada pedido llega a tu panel. Los planes de pago
-                  añaden funciones como quitar la marca, la lógica condicional y el acceso a la API.
+                  añaden funciones como quitar la marca, la lógica condicional avanzada y el acceso a la API.
                 </div>
               </details>
               <details class="fmstr-cmp-foof-faq__item">
@@ -1351,7 +1351,7 @@
                     <path d="M4 7h6l4 5-4 5H4M14 12h6" /></svg
                 ></span>
                 <div>
-                  <h3 class="fmstr-cmp-foof-rel__title">Lógica condicional (en inglés)</h3>
+                  <h3 class="fmstr-cmp-foof-rel__title">Lógica condicional</h3>
                   <p class="fmstr-cmp-foof-rel__copy">Muestra y oculta campos según las elecciones del comprador.</p>
                 </div></a
               >
@@ -1470,7 +1470,7 @@ const FAQS = [
   },
   {
     name: '¿Hay un límite de pedidos que puedo recibir?',
-    text: 'No. El plan Free incluye envíos ilimitados, así que cada pedido llega a tu panel. Los planes de pago añaden funciones como quitar la marca, la lógica condicional y el acceso a la API.',
+    text: 'No. El plan Free incluye envíos ilimitados, así que cada pedido llega a tu panel. Los planes de pago añaden funciones como quitar la marca, la lógica condicional avanzada y el acceso a la API.',
   },
   {
     name: '¿Los clientes pueden pedir varios artículos en un solo envío?',

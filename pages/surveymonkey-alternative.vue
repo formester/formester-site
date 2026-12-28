@@ -576,7 +576,7 @@ const compareTables = [
       { label: 'Questions per survey', values: ['Unlimited', '10'] },
       { label: 'Responses', values: ['Unlimited', 'Limited, amount shown after sign-up'] },
       { label: 'Build with AI', values: ['2 forms a day', 'Included'] },
-      { label: 'Skip logic', values: ['From Personal, $12/mo', 'Limited'] },
+      { label: 'Skip logic', values: ['Show or hide questions', 'Limited'] },
       { label: 'Accept payments', values: ['Included', 'Limited'] },
       { label: 'File upload', values: ['100 MB storage', 'Limited'] },
       { label: 'Add your logo', values: ['Included', 'Paid plans only'] },
@@ -604,7 +604,7 @@ const compareTables = [
       { label: 'File upload', values: ['Free', 'Advantage, $39/mo'] },
       { label: 'Custom variables (hidden fields)', values: ['Free', 'Advantage, $39/mo'] },
       { label: 'Export responses', values: ['Free', 'Standard or Advantage, from $39/mo'] },
-      { label: 'Skip logic', values: ['Personal, $12/mo', 'Basic (free), limited'] },
+      { label: 'Skip logic', values: ['Free for show/hide, page skips on Personal, $12/mo', 'Basic (free), limited'] },
       {
         label: 'Team accounts',
         values: ['Business, $45/mo, 25 members', 'Team Advantage, $30 per user/mo, 3+ users'],
@@ -1621,7 +1621,7 @@ const c13_faqList = [
   {
     id: 1328,
     header: '6. What if I need advanced survey logic or analytics?',
-    body: 'Conditional logic, skip rules, and branching are included from the Personal plan, at $12 a month billed yearly. Every plan, including Free, gets form analytics, drop-off analysis, and CSV export of your responses.',
+    body: 'The Free plan can show or hide questions based on an earlier answer. AND/OR rules, page skips, and branching are included from the Personal plan, at $12 a month billed yearly. Every plan, including Free, gets form analytics, drop-off analysis, and CSV export of your responses.',
     body_markdown: null,
     list: [],
   },

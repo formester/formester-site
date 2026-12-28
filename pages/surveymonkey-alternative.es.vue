@@ -579,7 +579,7 @@ const compareTables = [
       { label: 'Preguntas por encuesta', values: ['Ilimitadas', '10'] },
       { label: 'Respuestas', values: ['Ilimitadas', 'Limitadas, la cantidad se muestra después de registrarte'] },
       { label: 'Crear con IA', values: ['2 formularios al día', 'Incluido'] },
-      { label: 'Lógica para omitir preguntas', values: ['Desde Personal, US$12/mes', 'Limitada'] },
+      { label: 'Lógica para omitir preguntas', values: ['Mostrar u ocultar preguntas', 'Limitada'] },
       { label: 'Aceptar pagos', values: ['Incluido', 'Limitado'] },
       { label: 'Carga de archivos', values: ['100 MB de almacenamiento', 'Limitada'] },
       { label: 'Agregar tu logotipo', values: ['Incluido', 'Solo en planes de pago'] },
@@ -607,7 +607,10 @@ const compareTables = [
       { label: 'Carga de archivos', values: ['Free', 'Advantage, US$39/mes'] },
       { label: 'Variables personalizadas (campos ocultos)', values: ['Free', 'Advantage, US$39/mes'] },
       { label: 'Exportar respuestas', values: ['Free', 'Standard o Advantage, desde US$39/mes'] },
-      { label: 'Lógica para omitir preguntas', values: ['Personal, US$12/mes', 'Basic (gratis), limitada'] },
+      {
+        label: 'Lógica para omitir preguntas',
+        values: ['Mostrar/ocultar en Free, saltar páginas en Personal, US$12/mes', 'Basic (gratis), limitada'],
+      },
       {
         label: 'Cuentas de equipo',
         values: ['Business, US$45/mes, 25 miembros', 'Team Advantage, US$30 por usuario al mes, 3 o más usuarios'],
@@ -1634,7 +1637,7 @@ const c13_faqList = [
   {
     id: 1328,
     header: '6. ¿Y si necesito lógica o análisis avanzados en mis encuestas?',
-    body: 'La lógica condicional, las reglas para omitir preguntas y las ramificaciones están incluidas desde el plan Personal, a US$12 al mes con facturación anual. Todos los planes, incluido Free, tienen análisis de formularios, análisis de abandono y exportación de tus respuestas a CSV.',
+    body: 'El plan Free puede mostrar u ocultar preguntas según una respuesta anterior. Las reglas Y/O, los saltos entre páginas y las ramificaciones están incluidos desde el plan Personal, a US$12 al mes con facturación anual. Todos los planes, incluido Free, tienen análisis de formularios, análisis de abandono y exportación de tus respuestas a CSV.',
     body_markdown: null,
     list: [],
   },

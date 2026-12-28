@@ -494,7 +494,7 @@ const compareTables = [
     rows: [
       { label: 'Forms', values: ['Unlimited', 'Unlimited'] },
       { label: 'Responses', values: ['Unlimited', '10 per month'] },
-      { label: 'Conditional logic', values: ['From Personal, $12/mo', 'Included'] },
+      { label: 'Conditional logic', values: ['Show or hide questions', 'Included'] },
       { label: 'Hidden fields', values: ['Included', 'Included'] },
       { label: 'AI form creation', values: ['2 forms a day', 'Included'] },
       { label: 'Payments with Stripe or PayPal', values: ['Included', 'Paid plans only'] },

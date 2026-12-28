@@ -571,7 +571,7 @@ const previewCards = [
       },
       {
         type: 'Question de suivi',
-        text: 'Que nous aurait-il fallu pour obtenir 10/10 aujourd’hui ? (dans l’éditeur, demandez à l’IA de l’afficher seulement quand Q1 vaut 3 ou moins)',
+        text: 'Que nous aurait-il fallu pour obtenir 10/10 aujourd’hui ? (dans l’éditeur, ajoutez une règle pour l’afficher seulement quand Q1 vaut 3 ou moins)',
       },
       { type: 'Oui / Non', text: 'Notre équipe a-t-elle répondu assez vite ?' },
       { type: 'Facultative', text: 'Autre chose que vous aimeriez nous dire ?' },
@@ -639,7 +639,7 @@ const previewCards = [
       { type: 'Likert 1 à 5', text: 'Aujourd’hui, dans quelle mesure êtes-vous satisfait de la fonctionnalité ?' },
       {
         type: 'Question de suivi',
-        text: 'Quelle partie vous a semblé mal finie ? (dans l’éditeur, demandez à l’IA de l’afficher seulement quand Q4 vaut 3 ou moins)',
+        text: 'Quelle partie vous a semblé mal finie ? (dans l’éditeur, ajoutez une règle pour l’afficher seulement quand Q4 vaut 3 ou moins)',
       },
       { type: 'Sélection multiple', text: 'Dans quels workflows l’avez-vous utilisée ?' },
       { type: 'Ouverte', text: 'Qu’est-ce qui vous ferait l’utiliser tous les jours ?' },
@@ -749,7 +749,7 @@ const comparisonRows = [
   },
   {
     label: 'Logique et embranchements',
-    ai: 'Vous décrivez la règle dans l’éditeur et l’IA la met en place',
+    ai: 'Vous décrivez la règle dans l’éditeur et l’IA la met en place (à partir de l’offre Personal)',
     manual: 'Créée à la main, règle par règle',
   },
   {

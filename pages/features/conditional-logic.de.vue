@@ -45,7 +45,7 @@
     <CardGrid
       id="actions"
       eyebrow="Aktionen"
-      description="Eine Regel kann eine Aktion ausführen oder mehrere gleichzeitig. Das alles kann sie tun."
+      :description="actionsDescription"
       columns="3"
       background="var(--gray-25, #fcfcfd)"
       :title="actionsTitle"
@@ -70,7 +70,8 @@
           <h3>Kombinieren und vergleichen</h3>
           <ul>
             <li>
-              <strong>UND</strong> bedeutet: Jede Bedingung muss zutreffen. <strong>ODER</strong> bedeutet: Eine genügt.
+              Ab dem {{ PLAN_NAME }}-Tarif kann eine Regel mehrere Bedingungen haben. <strong>UND</strong> bedeutet:
+              Jede Bedingung muss zutreffen. <strong>ODER</strong> bedeutet: Eine genügt.
             </li>
             <li>
               Mit <strong>Gruppe hinzufügen</strong> mischen Sie beides, zum Beispiel: Tarif ist Business UND (Land ist
@@ -98,6 +99,7 @@
           Ein langes Formular mit vielen Regeln? Klicken Sie im Regelbereich auf <strong>Mit KI erstellen</strong> und
           beschreiben Sie, was passieren soll, zum Beispiel: Firmenfelder anzeigen, wenn jemand Business wählt. Jede
           Regel kommt als Vorschlag zurück, den Sie annehmen oder ablehnen, und widersprüchliche Regeln werden markiert.
+          Von der KI geschriebene Regeln gibt es ab dem {{ PLAN_NAME }}-Tarif.
         </p>
         <a :href="lp('/build-conditional-logic-forms-with-ai/')" class="cl-ai__link">
           So schreibt die KI bedingte Logik aus einem Prompt (Englisch) <span aria-hidden="true">&rarr;</span>
@@ -108,7 +110,7 @@
     <CardGrid
       id="templates"
       eyebrow="Vorlagen"
-      description="Diese Vorlagen enthalten bereits funktionierende Regeln. Öffnen Sie eine, sehen Sie, wie jede Regel aufgebaut ist, und passen Sie sie an Ihr Formular an. Die Vorlagen sind auf Englisch."
+      :description="templatesDescription"
       columns="3"
       :title="templatesTitle"
       :cards="templateCards"
@@ -176,20 +178,22 @@ const HELP_URL = 'https://help.formester.com/en/article/conditional-logic-m1mges
 const HELP_GROUPS_URL = 'https://help.formester.com/en/article/grouped-rules-1028wc4/'
 const META_TITLE = 'Formular mit bedingter Logik erstellen | Formester'
 const META_DESCRIPTION =
-  'Formular mit bedingter Logik: Fragen je nach Antwort ein-, ausblenden oder überspringen. UND/ODER-Regeln, Berechnungen, eigene Endseiten. Ohne Code.'
+  'Formular mit bedingter Logik kostenlos erstellen: Fragen je nach Antwort ohne Code ein- oder ausblenden. UND/ODER-Regeln und Berechnungen ab dem Personal-Tarif.'
 
-// Plan gate for form logic. Every plan mention on this page reads from these constants,
-// so moving conditional logic to another plan is a one-place edit (hero badge + trust line,
-// FAQ answer, closing CTA badge, SoftwareApplication offer).
+// Plan split for form logic. Every plan runs basic rules: one condition that shows or hides questions.
+// Everything else is advanced and starts on PLAN_NAME. Source: formester-app app/services/basic_rules.rb.
 const PLAN_NAME = 'Personal'
 const PLAN_PRICE = '12'
-const PLAN_LINE = `Verfügbar im ${PLAN_NAME}-Tarif, ab ${PLAN_PRICE} $ pro Monat bei jährlicher Abrechnung`
-const PLAN_FAQ_ANSWER = `Bei Formester ist die Formularlogik ab dem ${PLAN_NAME}-Tarif enthalten, ab ${PLAN_PRICE} $ pro Monat bei jährlicher Abrechnung. Der Free-Tarif bietet unbegrenzt viele Formulare und Antworten, und seine Workflows enthalten einen Condition-Schritt, der jede Einreichung auf einen anderen Weg schickt, zum Beispiel zu einer anderen E-Mail oder einem Webhook.`
+const PLAN_LINE = `Einfache Logik ist kostenlos. Erweiterte Logik ab ${PLAN_PRICE} $ pro Monat bei jährlicher Abrechnung`
+const FREE_LOGIC = 'Fragen ein- oder ausblenden, mit beliebig vielen Regeln mit je einer Bedingung.'
+const ADVANCED_LOGIC =
+  'Bedingungen mit UND, ODER und Gruppen kombinieren, Seiten überspringen, Fragen zu Pflichtfeldern machen, Summen berechnen und verschiedene Abschlüsse zeigen.'
+const PLAN_FAQ_ANSWER = `Formester bietet bedingte Logik in jedem Tarif. Im Free-Tarif blenden Sie Fragen je nach Antwort ein oder aus, ohne Limit für Regeln, Formulare oder Antworten. Jede Regel prüft eine Bedingung. Der ${PLAN_NAME}-Tarif, ab ${PLAN_PRICE} $ pro Monat bei jährlicher Abrechnung, bringt erweiterte Logik: UND/ODER-Bedingungen und Gruppen, Seiten überspringen, Pflichtfelder, Berechnungen und verschiedene Dankeseiten.`
 
 // Hero.
 const heroMockupHtml =
   "\u003Cstyle>.cl-opt{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border-radius:999px;padding:5px 11px;border:1px solid #eaecf0;color:#697586;}.cl-opt .cl-dot{width:10px;height:10px;border-radius:50%;border:2px solid #d0d5dd;flex-shrink:0;}.cl-yes{border-color:#6434d0;background:#f0ebfa;color:#101828;animation:clYes 5s infinite;}.cl-yes .cl-dot{border-color:#6434d0;border-width:3px;animation:clDotYes 5s infinite;}.cl-no{animation:clNo 5s infinite;}.cl-no .cl-dot{animation:clDotNo 5s infinite;}.cl-field{display:grid;grid-template-rows:1fr;opacity:1;animation:clField 5s ease-in-out infinite;}.cl-field>div{overflow:hidden;min-height:0;}.cl-rule{animation:clRule 5s infinite;}@keyframes clYes{0%,40%,100%{border-color:#6434d0;background:#f0ebfa;color:#101828;}52%,88%{border-color:#eaecf0;background:#fff;color:#697586;}}@keyframes clDotYes{0%,40%,100%{border-color:#6434d0;border-width:3px;}52%,88%{border-color:#d0d5dd;border-width:2px;}}@keyframes clNo{0%,40%{border-color:#eaecf0;background:#fff;color:#697586;}52%,88%{border-color:#6434d0;background:#f0ebfa;color:#101828;}100%{border-color:#eaecf0;background:#fff;color:#697586;}}@keyframes clDotNo{0%,40%{border-color:#d0d5dd;border-width:2px;}52%,88%{border-color:#6434d0;border-width:3px;}100%{border-color:#d0d5dd;border-width:2px;}}@keyframes clField{0%,40%,100%{grid-template-rows:1fr;opacity:1;}52%,88%{grid-template-rows:0fr;opacity:0;}}@keyframes clRule{0%,40%,100%{opacity:1;}52%,88%{opacity:.3;}}@media (prefers-reduced-motion:reduce){.cl-yes,.cl-no,.cl-field,.cl-rule,.cl-yes .cl-dot,.cl-no .cl-dot{animation:none !important;}}\u003C/style><div style='max-width:560px;margin:0 auto;background:#fff;border:1px solid #eaecf0;border-radius:16px;box-shadow:0 24px 80px rgba(15,14,26,.12),0 8px 24px rgba(15,14,26,.06);overflow:hidden;'><div style='display:flex;align-items:center;gap:6px;padding:12px 16px;background:#f9fafb;border-bottom:1px solid #eaecf0;'><span style='width:11px;height:11px;border-radius:50%;background:#ff6058;'></span><span style='width:11px;height:11px;border-radius:50%;background:#ffbd2e;'></span><span style='width:11px;height:11px;border-radius:50%;background:#27c93f;'></span><span style='margin-left:10px;font-size:12px;color:#697586;'>app.formester.com · Logik</span></div><div style='padding:16px 16px 18px;text-align:left;'><div style='font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#98a2b3;margin-bottom:7px;'>Regel</div><div style='display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:#fbfaff;border:1px solid #eee9fb;border-radius:10px;padding:11px 12px;'><span style='font-size:11px;font-weight:700;color:#472594;'>WENN</span><span style='font-size:11px;font-weight:600;color:#101828;background:#fff;border:1px solid #eaecf0;border-radius:6px;padding:3px 8px;'>Bestandskunde</span><span style='font-size:11px;color:#697586;'>ist</span><span style='font-size:11px;font-weight:600;color:#472594;background:#f0ebfa;border:1px solid #e9ddfb;border-radius:6px;padding:3px 8px;'>Ja</span><span style='color:#b9a6ec;font-weight:700;'>&#8594;</span><span style='font-size:11px;font-weight:700;color:#472594;'>ANZEIGEN</span><span style='font-size:11px;font-weight:600;color:#472594;background:#f0ebfa;border:1px solid #e9ddfb;border-radius:6px;padding:3px 8px;'>Kunden-ID</span></div><div style='height:1px;background:#f2f4f7;margin:15px 0;'></div><div style='font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#98a2b3;margin-bottom:10px;'>Das sehen Befragte</div><div style='display:flex;flex-direction:column;gap:11px;'><div style='border:1px solid #eaecf0;border-radius:10px;padding:11px 13px;'><div style='font-size:12px;color:#475467;margin-bottom:8px;'>Sind Sie Bestandskunde?</div><div style='display:flex;gap:8px;'><span class='cl-opt cl-yes'><span class='cl-dot'></span>Ja</span><span class='cl-opt cl-no'><span class='cl-dot'></span>Nein</span></div></div><div class='cl-field'><div style='border:1px solid #6434d0;border-radius:10px;padding:11px 13px;background:#fbfaff;'><div style='font-size:12px;color:#475467;margin-bottom:5px;'>Kunden-ID</div><div style='font-size:13px;color:#101828;'>FM-4827</div></div></div></div></div></div>"
-const heroBadge = { text: 'Bedingte Logik', tag: PLAN_NAME, link: '#how-to-add-conditional-logic' }
+const heroBadge = { text: 'Bedingte Logik', tag: 'Kostenlos', link: '#how-to-add-conditional-logic' }
 const heroTitle = [
   { text: 'Formular mit ', highlight: false, color: '#475467', bold: false },
   { text: 'bedingter Logik erstellen', highlight: true, color: '#475467', bold: false },
@@ -253,14 +257,12 @@ const howSteps = [
   },
   {
     title: 'Bedingung hinzufügen',
-    description:
-      'Wählen Sie eine Frage, einen Operator wie „ist gleich“ oder „enthält“ und einen Wert. Weitere Bedingungen fügen Sie mit UND oder ODER hinzu, oder Sie fassen einige in einer Gruppe zusammen.',
+    description: `Wählen Sie eine Frage, einen Operator wie „ist gleich“ oder „enthält“ und einen Wert. Ab dem ${PLAN_NAME}-Tarif fügen Sie weitere Bedingungen mit UND oder ODER hinzu oder fassen einige in einer Gruppe zusammen.`,
     rawHtml: stepShot(STEP_SHOTS.condition),
   },
   {
     title: 'Aktionen wählen',
-    description:
-      'Legen Sie fest, was passiert, wenn die Bedingung zutrifft: ein Feld ein- oder ausblenden, zu einer Seite springen, eine Frage zum Pflichtfeld machen und mehr. Eine Regel kann mehrere Aktionen ausführen.',
+    description: `Legen Sie fest, welche Fragen ein- oder ausgeblendet werden, wenn die Bedingung zutrifft. Ab dem ${PLAN_NAME}-Tarif können Sie auch zu einer Seite springen, eine Frage zum Pflichtfeld machen und mehr. Eine Regel kann mehrere Aktionen ausführen.`,
     rawHtml: stepShot(STEP_SHOTS.actions),
   },
   {
@@ -305,12 +307,13 @@ const actionsTitle = [
   { text: 'Alles, was eine Regel ', highlight: false, color: '#475467', bold: false },
   { text: 'kann', highlight: true, color: '#475467', bold: false },
 ]
+const actionsDescription = `Eine Regel kann eine Aktion ausführen oder mehrere gleichzeitig. Fragen ein- und ausblenden geht in jedem Tarif. Die anderen Aktionen gehören zur erweiterten Logik, ab dem ${PLAN_NAME}-Tarif.`
 const actionCards = [
   {
     tag: 'Ein- / ausblenden',
     tagColor: 'violet',
     title: 'Felder und Seiten ein- oder ausblenden',
-    body: 'Zeigen Sie eine Frage nur, wenn sie zutrifft, oder blenden Sie eine ganze Seite aus. Auch Überschriften, Bilder und Zahlungsfelder lassen sich ein- oder ausblenden.',
+    body: `Zeigen Sie eine Frage nur, wenn sie zutrifft. Auch Überschriften, Bilder und Zahlungsfelder lassen sich ein- oder ausblenden. Ab dem ${PLAN_NAME}-Tarif können Sie auch ganze Seiten ein- oder ausblenden.`,
   },
   {
     tag: 'Überspringen',
@@ -387,6 +390,7 @@ const operators = [
 ]
 
 // Section: templates whose public form ships real rules.
+const templatesDescription = `Diese Vorlagen enthalten bereits funktionierende Regeln. Öffnen Sie eine, sehen Sie, wie jede Regel aufgebaut ist, und passen Sie sie an Ihr Formular an. Alle nutzen erweiterte Logik, die ab dem ${PLAN_NAME}-Tarif läuft. Die Vorlagen sind auf Englisch.`
 const templatesTitle = [
   { text: 'Vorlagen mit ', highlight: false, color: '#475467', bold: false },
   { text: 'integrierter Logik', highlight: true, color: '#475467', bold: false },
@@ -742,17 +746,17 @@ const faqList = [
   {
     id: 3,
     header: 'Was kann bedingte Logik in Formester?',
-    body: 'Felder und Seiten ein- oder ausblenden, zu einer späteren Seite oder einem Abschluss springen, eine Frage zum Pflichtfeld machen, eine eigene Fehlermeldung anzeigen, Antwortoptionen ausblenden, Personen zu einer anderen Dankeseite schicken, Antworten aussortieren, ohne sie zu speichern, laufende Summen führen und E-Mails je nach Antworten senden.',
+    body: `In jedem Formester-Tarif kann bedingte Logik Fragen ein- oder ausblenden. Ab dem ${PLAN_NAME}-Tarif kann sie auch Seiten ein- oder ausblenden, zu einer späteren Seite oder einem Abschluss springen, eine Frage zum Pflichtfeld machen, eine eigene Fehlermeldung anzeigen, Antwortoptionen ausblenden, Personen zu einer anderen Dankeseite schicken, Antworten aussortieren, ohne sie zu speichern, laufende Summen führen und E-Mails je nach Antworten senden.`,
   },
   {
     id: 4,
     header: 'Kann ich mehrere Bedingungen mit UND und ODER kombinieren?',
-    body: 'Ja. Wählen Sie UND, wenn jede Bedingung zutreffen muss, oder ODER, wenn eine genügt. Mit Gruppen mischen Sie beides in einer Regel, und Sie können eine Antwort mit einem anderen Feld statt mit einem festen Wert vergleichen.',
+    body: `Ja, ab dem ${PLAN_NAME}-Tarif. Wählen Sie UND, wenn jede Bedingung zutreffen muss, oder ODER, wenn eine genügt. Mit Gruppen mischen Sie beides in einer Regel. Im Free-Tarif prüft jede Regel eine Bedingung. In jedem Tarif können Sie eine Antwort mit einem anderen Feld statt mit einem festen Wert vergleichen.`,
   },
   {
     id: 5,
     header: 'Kann ich Leute je nach Antwort weiterleiten?',
-    body: 'Ja. Schicken Sie mit einer Regel jede Person zu einer anderen Dankeseite und stellen Sie diesen Abschluss so ein, dass er auf eine URL weiterleitet, zum Beispiel auf eine Buchungsseite oder eine Preisseite.',
+    body: `Ja, ab dem ${PLAN_NAME}-Tarif. Schicken Sie mit einer Regel jede Person zu einer anderen Dankeseite und stellen Sie diesen Abschluss so ein, dass er auf eine URL weiterleitet, zum Beispiel auf eine Buchungsseite oder eine Preisseite.`,
   },
   {
     id: 6,
@@ -787,7 +791,7 @@ const faqList = [
   {
     id: 12,
     header: 'Muss ich etwas programmieren?',
-    body: 'Nein. Sie wählen Bedingungen und Aktionen per Drop-down aus oder beschreiben die Regel in einfachen Worten und lassen die KI sie bauen.',
+    body: `Nein. Sie wählen Bedingungen und Aktionen per Drop-down aus. Ab dem ${PLAN_NAME}-Tarif können Sie auch in einfachen Worten beschreiben, was die Regel tun soll. Die KI erstellt sie für Sie.`,
   },
 ]
 
@@ -834,13 +838,16 @@ useJsonld([
     operatingSystem: 'Web',
     url: PAGE_URL,
     description: META_DESCRIPTION,
-    offers: {
-      '@type': 'Offer',
-      name: `${PLAN_NAME}-Tarif`,
-      price: PLAN_PRICE,
-      priceCurrency: 'USD',
-      description: PLAN_LINE,
-    },
+    offers: [
+      { '@type': 'Offer', name: 'Free-Tarif', price: '0', priceCurrency: 'USD', description: FREE_LOGIC },
+      {
+        '@type': 'Offer',
+        name: `${PLAN_NAME}-Tarif`,
+        price: PLAN_PRICE,
+        priceCurrency: 'USD',
+        description: ADVANCED_LOGIC,
+      },
+    ],
   },
   {
     '@context': 'https://schema.org',

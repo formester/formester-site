@@ -384,7 +384,7 @@ const useCaseCards = [
     tag: 'Research',
     tagColor: 'rose',
     title: 'Research and UX teams',
-    body: 'Show recording questions only to people who agree to be recorded, with conditional logic on the Personal plan.',
+    body: 'Show recording questions only to people who agree to be recorded, with conditional logic on the free plan.',
     link: '/features/conditional-logic/',
     linkText: 'Conditional logic',
   },

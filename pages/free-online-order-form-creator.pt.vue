@@ -320,8 +320,8 @@
                   removê-la, é preciso o plano Personal, por US$ 13 por mês.
                 </li>
                 <li>
-                  <strong>Lógica condicional e rastreamento com GA4 / GTM</strong> são pagos nos concorrentes. No
-                  Formester, estão incluídos no plano gratuito.
+                  <strong>A lógica condicional do plano gratuito mostra ou oculta perguntas.</strong> Regras E/OU,
+                  saltos entre páginas e rastreamento com GA4 / GTM começam no plano Personal.
                 </li>
                 <li>
                   <strong>Acesso à API, recibos de pedido em PDF e colaboração em equipe</strong> ficam no plano
@@ -1193,7 +1193,7 @@
                 </summary>
                 <div class="fmstr-cmp-foof-faq__answer">
                   Não. O plano gratuito inclui envios ilimitados, então todos os pedidos chegam ao seu painel. Os planos
-                  pagos acrescentam recursos como remoção da marca, lógica condicional e acesso à API.
+                  pagos acrescentam recursos como remoção da marca, lógica condicional avançada e acesso à API.
                 </div>
               </details>
               <details class="fmstr-cmp-foof-faq__item">
@@ -1348,7 +1348,7 @@
                     <path d="M4 7h6l4 5-4 5H4M14 12h6" /></svg
                 ></span>
                 <div>
-                  <h3 class="fmstr-cmp-foof-rel__title">Lógica condicional (em inglês)</h3>
+                  <h3 class="fmstr-cmp-foof-rel__title">Lógica condicional</h3>
                   <p class="fmstr-cmp-foof-rel__copy">Mostre e oculte campos conforme as escolhas do cliente.</p>
                 </div></a
               >
@@ -1465,7 +1465,7 @@ const faqList = [
   },
   {
     name: 'Existe um limite de pedidos que posso receber?',
-    text: 'Não. O plano gratuito inclui envios ilimitados, então todos os pedidos chegam ao seu painel. Os planos pagos acrescentam recursos como remoção da marca, lógica condicional e acesso à API.',
+    text: 'Não. O plano gratuito inclui envios ilimitados, então todos os pedidos chegam ao seu painel. Os planos pagos acrescentam recursos como remoção da marca, lógica condicional avançada e acesso à API.',
   },
   {
     name: 'O cliente pode pedir vários itens em um único envio?',

@@ -568,7 +568,7 @@ const previewCards = [
       },
       {
         type: 'Seguimiento',
-        text: '¿Qué habría hecho que hoy fuera un 10/10? (en el editor, pídele a la IA que la muestre solo si la P1 es 3 o menos)',
+        text: '¿Qué habría hecho que hoy fuera un 10/10? (en el editor, agrega una regla para mostrarla solo si la P1 es 3 o menos)',
       },
       { type: 'Sí / No', text: '¿Nuestro equipo respondió con suficiente rapidez?' },
       { type: 'Opcional', text: '¿Hay algo más que quieras contarnos?' },
@@ -633,7 +633,7 @@ const previewCards = [
       { type: 'Likert 1 a 5', text: '¿Qué tan satisfecho o satisfecha estás hoy con la función?' },
       {
         type: 'Seguimiento',
-        text: '¿Qué parte te resultó incómoda? (en el editor, pídele a la IA que la muestre solo si la P4 es 3 o menos)',
+        text: '¿Qué parte te resultó incómoda? (en el editor, agrega una regla para mostrarla solo si la P4 es 3 o menos)',
       },
       { type: 'Selección múltiple', text: '¿En qué flujos de trabajo la usaste?' },
       { type: 'Abierta', text: '¿Qué haría que la usaras todos los días?' },
@@ -737,7 +737,7 @@ const comparisonRows = [
   },
   {
     label: 'Lógica y recorridos',
-    ai: 'Describes la regla en el editor y la IA la configura',
+    ai: 'Describes la regla en el editor y la IA la configura (desde el plan Personal)',
     manual: 'Se crea a mano, regla por regla',
   },
   {

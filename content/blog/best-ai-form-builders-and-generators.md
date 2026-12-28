@@ -83,7 +83,7 @@ Formester is your go-to AI form builder if you want something fast, powerful, an
 - Automation ready with webhooks and integrations
 
 **Cons:**
-- Conditional rules are only available in premium plan
+- Free supports show/hide rules with one condition each. AND/OR rules, page skips and AI-written rules start on Personal.
 
 **Pricing:** Free plan available. Paid starts at $12 per month. **[See pricing](/pricing/)** for more details.
 

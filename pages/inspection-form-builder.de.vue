@@ -253,7 +253,7 @@
                   <h3 class="fmstr-cmp-ifb-mh__title">Bedingte Logik blendet aus, was nicht relevant ist</h3>
                   <p class="fmstr-cmp-ifb-mh__body">
                     Ein nicht bestandener Punkt soll eine Folgefrage auslösen. Ein bestandener Punkt soll die nächsten
-                    zehn Felder überspringen. Formester bietet bedingte Logik in jedem kostenpflichtigen Tarif, sodass
+                    zehn Felder überspringen. Formester bietet bedingte Logik in jedem Tarif, auch im Free-Tarif, sodass
                     sich ein Haupt-Prüfprotokoll mit 60 Feldern wie ein Rundgang mit 12 Feldern anfühlt.
                   </p>
                 </div>
@@ -597,7 +597,9 @@
                   </tr>
                   <tr>
                     <td>Bedingte Logik</td>
-                    <td class="fmstr-cmp-ifb-cmp__col-us">Ja, ab dem Personal-Tarif (13 $/Monat)</td>
+                    <td class="fmstr-cmp-ifb-cmp__col-us">
+                      Ja, ein- und ausblenden im Free-Tarif, erweitert ab 13 $/Monat
+                    </td>
                     <td>Ja, im kostenlosen Tarif enthalten</td>
                     <td>Ja, in den kostenpflichtigen Tarifen</td>
                   </tr>

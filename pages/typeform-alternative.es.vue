@@ -497,7 +497,7 @@ const compareTables = [
     rows: [
       { label: 'Formularios', values: ['Ilimitados', 'Ilimitados'] },
       { label: 'Respuestas', values: ['Ilimitadas', '10 al mes'] },
-      { label: 'Lógica condicional', values: ['Desde Personal, US$12/mes', 'Incluida'] },
+      { label: 'Lógica condicional', values: ['Mostrar u ocultar preguntas', 'Incluida'] },
       { label: 'Campos ocultos', values: ['Incluidos', 'Incluidos'] },
       { label: 'Creación de formularios con IA', values: ['2 formularios al día', 'Incluida'] },
       { label: 'Pagos con Stripe o PayPal', values: ['Incluidos', 'Solo en planes de pago'] },

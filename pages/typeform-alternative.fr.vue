@@ -503,7 +503,7 @@ const compareTables = [
     rows: [
       { label: 'Formulaires', values: ['Illimités', 'Illimités'] },
       { label: 'Réponses', values: ['Illimitées', '10 par mois'] },
-      { label: 'Logique conditionnelle', values: ['Dès Personal, 12 $/mois', 'Incluse'] },
+      { label: 'Logique conditionnelle', values: ['Afficher ou masquer des questions', 'Incluse'] },
       { label: 'Champs masqués', values: ['Inclus', 'Inclus'] },
       { label: 'Création de formulaires par IA', values: ['2 formulaires par jour', 'Incluse'] },
       { label: 'Paiements avec Stripe ou PayPal', values: ['Inclus', 'Offres payantes uniquement'] },

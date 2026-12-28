@@ -831,7 +831,7 @@
                       <span class="fmstr-cmp-jvf-pricing__tier-cost">$12/mo</span>
                     </div>
                     <p class="fmstr-cmp-jvf-pricing__tier-body">
-                      Everything in Free, plus remove branding, conditional logic + rules, redirect on completion,
+                      Everything in Free, plus remove branding, advanced conditional logic, redirect on completion,
                       backend-only forms, GTM + GA4, SEO meta tags, email verification, custom scripts.
                     </p>
                   </div>
@@ -2046,7 +2046,9 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-jvf-paid__note-inline">(Personal $12/mo, billed yearly)</span>
+                      <span class="fmstr-cmp-jvf-paid__note-inline"
+                        >(show/hide on Free, advanced from $12/mo billed yearly)</span
+                      >
                     </td>
                     <td data-label="Jotform" class="fmstr-cmp-jvf-paid__cell">
                       <svg
@@ -2063,7 +2065,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-jvf-paid__note-inline">(paid)</span>
+                      <span class="fmstr-cmp-jvf-paid__note-inline">(included on Free)</span>
                     </td>
                     <td data-label="Formstack" class="fmstr-cmp-jvf-paid__cell">
                       <svg
@@ -2446,7 +2448,7 @@
                       <polyline points="20 6 9 17 4 12" />
                     </svg>
                     <span class="fmstr-cmp-jvf-lio__value"
-                      >Field-level rules, calculations, route-on-submit (Personal+)</span
+                      >Show/hide rules on Free. AND/OR, calculations, route-on-submit on Personal+</span
                     >
                   </div>
                   <div class="fmstr-cmp-jvf-lio__row">
@@ -2787,10 +2789,10 @@
                     <path d="M6 12h12" />
                     <line x1="12" y1="12" x2="12" y2="15" /></svg
                 ></span>
-                <h3 class="fmstr-cmp-jvf-why-pick__title">Conditional logic on Personal at $12/mo annual</h3>
+                <h3 class="fmstr-cmp-jvf-why-pick__title">Conditional logic on Free, advanced from $12/mo annual</h3>
                 <p class="fmstr-cmp-jvf-why-pick__body">
-                  Field-level rules across inputs, not just section branching. Show, hide, skip, route, calculate.
-                  Personal at $12/mo annual.
+                  Field-level rules, not just section branching. Show or hide questions on Free. Personal at $12/mo
+                  annual adds AND/OR conditions, page skips, routing and calculations.
                 </p>
               </article>
               <article class="fmstr-cmp-jvf-why-pick__card">
@@ -2943,8 +2945,8 @@
                 <h3 class="fmstr-cmp-jvf-switch__title">Rebuild with the AI form generator</h3>
                 <p class="fmstr-cmp-jvf-switch__body">
                   Sign up for Formester (free, no card). Open the AI form generator, paste a description of the
-                  Formstack form, or upload the questions list. The generator drafts the structure with field types,
-                  validation, and conditional logic. Edit the labels and apply your branding.
+                  Formstack form, or upload the questions list. The generator drafts the structure with field types and
+                  validation. Add conditional logic in the rule builder, edit the labels, and apply your branding.
                 </p>
                 <p class="fmstr-cmp-jvf-switch__hint">
                   <strong>Time:</strong> 10 to 20 minutes per form for a typical 10-field form.

@@ -423,7 +423,7 @@ const freeItems = [
     id: 9006,
     title: 'O que exige um plano pago',
     icon: 'crown',
-    description_markdown: `A lógica que mostra ou pula perguntas e a remoção da marca do Formester começam no [plano Personal](${lp('/pricing/')}). [Ver respostas não finalizadas](${lp('/features/partial-submissions/')}) e exportar em PDF fazem parte do Business.`,
+    description_markdown: `Saltos entre páginas, regras E/OU e a remoção da marca do Formester começam no [plano Personal](${lp('/pricing/')}). [Ver respostas não finalizadas](${lp('/features/partial-submissions/')}) e exportar em PDF fazem parte do Business.`,
   },
 ]
 
@@ -432,8 +432,8 @@ const designTitle = [{ text: 'Lógica, design e compartilhamento', highlight: fa
 const designItems = [
   {
     id: 9101,
-    title: 'Lógica que pula perguntas',
-    description_markdown: `[Mostre ou pule perguntas](${lp('/features/conditional-logic/')}) com base nas respostas anteriores, para que cada pessoa veja só o que se aplica a ela. A lógica começa no plano Personal. Nele, você também pode pedir que a IA crie as regras para você.`,
+    title: 'Lógica que oculta perguntas',
+    description_markdown: `[Mostre ou oculte perguntas](${lp('/features/conditional-logic/')}) com base nas respostas anteriores, para que cada pessoa veja só o que se aplica a ela. Isso está no plano Free. O plano Personal acrescenta saltos entre páginas e regras E/OU, e nele você também pode pedir que a IA crie as regras para você.`,
     cardImage: strapiImage(`${S3}flexible_289850105c.svg`, '', 69, 69),
   },
   {
@@ -636,7 +636,7 @@ const faqList = [
   },
   {
     header: 'O Formester tem lógica para pular perguntas?',
-    body: 'Sim, a partir do plano Personal. A lógica mostra ou pula perguntas com base nas respostas anteriores, para que cada pessoa veja só o que se aplica a ela.',
+    body: 'Sim. Em todos os planos, as regras mostram ou ocultam perguntas com base nas respostas anteriores, para que cada pessoa veja só o que se aplica a ela. Você pode pular páginas inteiras a partir do plano Personal.',
   },
   {
     header: 'Qual é a diferença entre questionário e pesquisa?',
@@ -760,7 +760,7 @@ useJsonld({
       name: 'Criador de questionários do Formester',
       inLanguage: 'pt',
       description:
-        'Criador de questionários online com IA, modelos e relatórios de respostas. O plano Free tem questionários ilimitados, respostas ilimitadas e todos os tipos de pergunta. A lógica começa no plano Personal.',
+        'Criador de questionários online com IA, modelos e relatórios de respostas. O plano Free tem questionários ilimitados, respostas ilimitadas, todos os tipos de pergunta e lógica básica. A lógica avançada começa no plano Personal.',
       publisher: { '@id': 'https://formester.com/#organization' },
       offers: [englishPlans.free, englishPlans.personalMonthly, englishPlans.businessMonthly].map((plan, i) => ({
         '@type': 'Offer',

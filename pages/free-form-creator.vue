@@ -1140,7 +1140,8 @@
               ></span>
               <p class="fmstr-cmp-ffc-why__paywall-text">
                 <strong>What is paywalled</strong> (Personal plan starts at $12/month annual): branding removal,
-                conditional logic, custom redirects, GTM and GA4 connect. Honest line, not a surprise mid-build.
+                advanced conditional logic, custom redirects, GTM and GA4 connect. Honest line, not a surprise
+                mid-build.
               </p>
             </div>
           </div>
@@ -1230,7 +1231,7 @@
                   </tr>
                   <tr>
                     <td>Conditional logic</td>
-                    <td class="fmstr-cmp-ffc-cmp__col-us">Paid (Personal+)</td>
+                    <td class="fmstr-cmp-ffc-cmp__col-us">Show/hide on free, advanced on Personal+</td>
                     <td>Section branching only</td>
                     <td>Yes on free</td>
                     <td>Yes on free</td>
@@ -1357,7 +1358,8 @@
                   <h3 class="fmstr-cmp-ffc-up__title">You want the form to be fully yours</h3>
                   <p class="fmstr-cmp-ffc-up__copy">
                     The Personal plan at <a href="https://formester.com/pricing/">$12 per month (annual)</a> removes
-                    Formester branding and unlocks conditional logic, custom redirects, and GTM and GA4 connect.
+                    Formester branding and unlocks advanced conditional logic, custom redirects, and GTM and GA4
+                    connect.
                   </p>
                 </div>
               </div>
@@ -1375,10 +1377,10 @@
               <div class="fmstr-cmp-ffc-up__row">
                 <span class="fmstr-cmp-ffc-up__num">3</span>
                 <div class="fmstr-cmp-ffc-up__body">
-                  <h3 class="fmstr-cmp-ffc-up__title">You want conditional logic</h3>
+                  <h3 class="fmstr-cmp-ffc-up__title">You want advanced conditional logic</h3>
                   <p class="fmstr-cmp-ffc-up__copy">
-                    Branching, calculated fields, and skip-logic are on Personal+. If your form has more than 8 fields
-                    and not every respondent should see every question, you'll want this.
+                    Showing and hiding questions is free. AND/OR rules, page skips, and rules that change a total are on
+                    Personal+. If your form sends people down different paths, you'll want this.
                   </p>
                 </div>
               </div>
@@ -1660,7 +1662,7 @@
                 <div class="fmstr-cmp-ffc-faq__answer">
                   Yes. The free plan does not expire and does not require a credit card. You can run unlimited forms and
                   collect unlimited responses indefinitely. You only pay when you choose to upgrade for branding
-                  removal, conditional logic, or API access.
+                  removal, advanced conditional logic, or API access.
                 </div>
               </details>
               <details class="fmstr-cmp-ffc-faq__item">
@@ -1790,7 +1792,7 @@
                 </summary>
                 <div class="fmstr-cmp-ffc-faq__answer">
                   No. Forms and responses are unlimited on the free plan. Paid plans exist for premium features like
-                  branding removal, conditional logic, and API access, not for volume.
+                  branding removal, advanced conditional logic, and API access, not for volume.
                 </div>
               </details>
               <details class="fmstr-cmp-ffc-faq__item">
@@ -2145,7 +2147,7 @@ useJsonld([
             name: 'Is it really free, forever?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. The free plan does not expire and does not require a credit card. You can run unlimited forms and collect unlimited responses indefinitely. You only pay when you choose to upgrade for branding removal, conditional logic, or API access.',
+              text: 'Yes. The free plan does not expire and does not require a credit card. You can run unlimited forms and collect unlimited responses indefinitely. You only pay when you choose to upgrade for branding removal, advanced conditional logic, or API access.',
               '@type': 'Answer',
             },
           },
@@ -2193,7 +2195,7 @@ useJsonld([
             name: 'Are there any volume limits on the free plan?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'No. Forms and responses are unlimited on the free plan. Paid plans exist for premium features like branding removal, conditional logic, and API access, not for volume.',
+              text: 'No. Forms and responses are unlimited on the free plan. Paid plans exist for premium features like branding removal, advanced conditional logic, and API access, not for volume.',
               '@type': 'Answer',
             },
           },

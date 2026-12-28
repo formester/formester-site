@@ -496,7 +496,7 @@ const compareTables = [
     rows: [
       { label: 'Formulare', values: ['Unbegrenzt', 'Unbegrenzt'] },
       { label: 'Antworten', values: ['Unbegrenzt', '10 pro Monat'] },
-      { label: 'Bedingte Logik', values: ['Ab Personal, 12 $/Monat', 'Enthalten'] },
+      { label: 'Bedingte Logik', values: ['Fragen ein- oder ausblenden', 'Enthalten'] },
       { label: 'Versteckte Felder', values: ['Enthalten', 'Enthalten'] },
       { label: 'KI-Formularerstellung', values: ['2 Formulare pro Tag', 'Enthalten'] },
       { label: 'Zahlungen mit Stripe oder PayPal', values: ['Enthalten', 'Nur in bezahlten Tarifen'] },

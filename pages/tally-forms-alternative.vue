@@ -776,7 +776,7 @@ const compareTables = [
       { label: 'Forms', values: ['Unlimited', 'Unlimited'] },
       { label: 'Responses', values: ['Unlimited', 'Unlimited'] },
       { label: 'AI form creation', values: ['Included, 2 forms a day', 'Included'] },
-      { label: 'Conditional logic', values: ['Personal plan, $12/mo', 'Included'] },
+      { label: 'Conditional logic', values: ['Show or hide questions', 'Included'] },
       { label: 'Signatures', values: ['Included', 'Included'] },
       { label: 'Payments', values: ['Stripe, PayPal and Authorize.Net', 'Stripe'] },
       { label: 'File uploads', values: ['100 MB storage in total', 'Up to 10 MB per file'] },

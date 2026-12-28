@@ -463,7 +463,7 @@ const faqList = [
   {
     id: 6,
     header: 'Une fiche client Formester peut-elle afficher des questions différentes selon le client ?',
-    body: 'Oui, avec toutes les offres payantes. La logique conditionnelle de Formester affiche ou masque une question selon une réponse précédente. Par exemple, seuls les clients qui choisissent « Site web » voient la question sur leur site actuel.',
+    body: 'Oui, avec toutes les offres, y compris Free. La logique conditionnelle de Formester affiche ou masque une question selon une réponse précédente. Par exemple, seuls les clients qui choisissent « Site web » voient la question sur leur site actuel.',
   },
   {
     id: 7,

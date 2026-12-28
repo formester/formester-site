@@ -294,7 +294,7 @@
                   <tr>
                     <th scope="row" class="fmstr-cmp-cf7-glance__attr">Conditional logic</th>
                     <td data-label="Formester" class="fmstr-cmp-cf7-glance__cell fmstr-cmp-cf7-glance__cell--formester">
-                      <span class="fmstr-cmp-cf7-glance__note-inline">Personal plan, $13/mo</span>
+                      <span class="fmstr-cmp-cf7-glance__note-inline">Show/hide on Free, advanced from $13/mo</span>
                     </td>
                     <td data-label="Contact Form 7" class="fmstr-cmp-cf7-glance__cell">
                       <svg
@@ -926,7 +926,7 @@
                       ><span class="fmstr-cmp-cf7-pricing__tier-cost">$13/mo</span>
                     </div>
                     <p class="fmstr-cmp-cf7-pricing__tier-body">
-                      Everything in Free, plus remove branding, conditional logic and rules, redirect on completion, GTM
+                      Everything in Free, plus remove branding, advanced conditional logic, redirect on completion, GTM
                       and GA4, SEO meta tags, custom scripts.
                     </p>
                   </div>
@@ -1685,8 +1685,9 @@
                 <summary class="fmstr-cmp-cf7-faqs__q">Does Contact Form 7 have conditional logic?</summary>
                 <div class="fmstr-cmp-cf7-faqs__a">
                   Not in core. A free third-party add-on covers basic show and hide rules, and its PRO licence at
-                  &euro;55 a year adds multi-step forms, repeaters, and more complex conditions. In Formester,
-                  conditional logic is on the Personal plan at $13 a month.
+                  &euro;55 a year adds multi-step forms, repeaters, and more complex conditions. In Formester, show and
+                  hide rules are on the free plan, and AND/OR rules and page skips start on the Personal plan at $13 a
+                  month.
                 </div>
               </details>
               <details class="fmstr-cmp-cf7-faqs__item">
@@ -1907,7 +1908,7 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'Contact Form 7 needs Flamingo to store submissions and paid add-ons for logic and spam. Formester stores everything, builds forms with AI, and starts free.',
+        'Contact Form 7 needs Flamingo to store submissions and a separate add-on for conditional logic. Formester stores everything, builds forms with AI, and starts free.',
     },
     {
       hid: 'og:site_name',
@@ -1933,7 +1934,7 @@ useHead({
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Contact Form 7 needs Flamingo to store submissions and paid add-ons for logic and spam. Formester stores everything, builds forms with AI, and starts free.',
+        'Contact Form 7 needs Flamingo to store submissions and a separate add-on for conditional logic. Formester stores everything, builds forms with AI, and starts free.',
     },
     {
       hid: 'og:image',
@@ -1963,7 +1964,7 @@ useHead({
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Contact Form 7 needs Flamingo to store submissions and paid add-ons for logic and spam. Formester stores everything, builds forms with AI, and starts free.',
+        'Contact Form 7 needs Flamingo to store submissions and a separate add-on for conditional logic. Formester stores everything, builds forms with AI, and starts free.',
     },
     {
       hid: 'twitter:image',
@@ -2021,7 +2022,7 @@ useJsonld([
         },
         inLanguage: 'en-US',
         description:
-          'Contact Form 7 needs Flamingo to store submissions and paid add-ons for logic and spam. Formester stores everything, builds forms with AI, and starts free.',
+          'Contact Form 7 needs Flamingo to store submissions and a separate add-on for conditional logic. Formester stores everything, builds forms with AI, and starts free.',
         dateModified: '2026-08-13',
       },
       {
@@ -2065,7 +2066,7 @@ useJsonld([
           '@type': 'Organization',
         },
         description:
-          'Contact Form 7 needs Flamingo to store submissions and paid add-ons for logic and spam. Formester stores everything, builds forms with AI, and starts free.',
+          'Contact Form 7 needs Flamingo to store submissions and a separate add-on for conditional logic. Formester stores everything, builds forms with AI, and starts free.',
         dateModified: '2026-08-13',
         articleSection: 'Alternatives',
         mainEntityOfPage: {
@@ -2104,7 +2105,7 @@ useJsonld([
             name: 'Does Contact Form 7 have conditional logic?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Not in core. A free third-party add-on covers basic show and hide rules, and its PRO licence at €55 a year adds multi-step forms, repeaters, and more complex conditions. In Formester, conditional logic is on the Personal plan at $13 a month.',
+              text: 'Not in core. A free third-party add-on covers basic show and hide rules, and its PRO licence at €55 a year adds multi-step forms, repeaters, and more complex conditions. In Formester, show and hide rules are on the free plan, and AND/OR rules and page skips start on the Personal plan at $13 a month.',
               '@type': 'Answer',
             },
           },

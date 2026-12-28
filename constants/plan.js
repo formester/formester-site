@@ -11,6 +11,7 @@ export const free = {
     'AI form creator',
     'Workflows',
     'All field types',
+    'Basic conditional logic',
     'Card-style forms',
     'Quiz auto-scoring',
     'Drop-off analysis',
@@ -47,7 +48,7 @@ export const personalMonthly = {
   features: [
     'Everything in Free',
     'Remove all branding',
-    'Conditional logic and rules',
+    'Advanced conditional logic',
     'Unlimited Google Sheets',
     'Backend only forms',
     'Connect to GTM & GA4',
@@ -88,7 +89,7 @@ export const personalYearly = {
     features: [
       'Everything in Free',
         'Remove all branding',
-      'Conditional logic and rules',
+      'Advanced conditional logic',
       'Unlimited Google Sheets',
       'Backend only forms',
       'Connect to GTM & GA4',
@@ -227,10 +228,10 @@ export const comparisonTableFeatures =
       },
       {
         "name": "Conditional logic",
-        "description": "Show or hide fields based on user input",
-        "free": "-",
-        "pro": "Yes",
-        "business": "Yes",
+        "description": "Show or hide fields. Advanced adds AND/OR, page skips and calculations",
+        "free": "Basic",
+        "pro": "Advanced",
+        "business": "Advanced",
         "link": "https://formester.com/features/conditional-logic/"
       },
       {

@@ -256,8 +256,8 @@
                   <h3 class="fmstr-cmp-ifb-mh__title">Lógica condicional que oculta lo que no corresponde</h3>
                   <p class="fmstr-cmp-ifb-mh__body">
                     Un punto que falla debe abrir una pregunta de seguimiento. Un punto aprobado debe saltarse los diez
-                    campos siguientes. Formester incluye la lógica condicional en todos los planes de pago, así que una
-                    inspección maestra de 60 campos se siente como un recorrido de 12.
+                    campos siguientes. Formester incluye la lógica condicional en todos los planes, también en Free, así
+                    que una inspección maestra de 60 campos se siente como un recorrido de 12.
                   </p>
                 </div>
               </div>
@@ -602,7 +602,9 @@
                   </tr>
                   <tr>
                     <td>Lógica condicional</td>
-                    <td class="fmstr-cmp-ifb-cmp__col-us">Sí, desde el plan Personal (US${{ personalPrice }}/mes)</td>
+                    <td class="fmstr-cmp-ifb-cmp__col-us">
+                      Sí, mostrar y ocultar en Free, avanzada desde US${{ personalPrice }}/mes
+                    </td>
                     <td>Sí, también en el plan gratis</td>
                     <td>Sí, en los planes de pago</td>
                   </tr>

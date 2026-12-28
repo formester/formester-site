@@ -115,9 +115,9 @@
           <li class="gfa-step">
             <h3 class="gfa-step__title">Add what Google Forms couldn’t do</h3>
             <p>
-              Add a <NuxtLink to="/features/online-payments/">payment field</NuxtLink> (Free), or turn on email
-              verification and conditional logic (both Personal). Then share the new link or embed the form on your
-              site. If your team still works from a spreadsheet,
+              Add a <NuxtLink to="/features/online-payments/">payment field</NuxtLink> or rules that show or hide
+              questions (both Free), or turn on email verification (Personal). Then share the new link or embed the form
+              on your site. If your team still works from a spreadsheet,
               <NuxtLink to="/integrations/google-sheets/">connect Google Sheets</NuxtLink> and new responses keep
               arriving there.
             </p>
@@ -367,7 +367,7 @@ const compareGroups = [
       },
       {
         label: 'Conditional logic',
-        us: 'Show or hide questions, make them required, skip pages and change totals. Personal, $12/mo',
+        us: 'Show or hide questions, Free. Make them required, skip pages and change totals: Personal, $12/mo',
         google: 'Go to a section based on one answer',
       },
       { label: 'Calculations', us: 'Calculation field, Free', google: 'Not available' },
@@ -529,7 +529,7 @@ const faqList = [
   {
     id: 3,
     header: 'Can I import my Google Forms into Formester?',
-    body: 'Yes, on every plan. Click Create new, then Import Form, choose Google Forms, connect your Google account and pick the forms in Google’s file picker. Formester rebuilds the questions, sections, jumps between sections, images, YouTube videos and quiz scoring for choice questions. Section jumps are conditional logic, so they start working once you’re on the Personal plan. Your existing responses stay in Google Forms and Google Sheets.',
+    body: 'Yes, on every plan. Click Create new, then Import Form, choose Google Forms, connect your Google account and pick the forms in Google’s file picker. Formester rebuilds the questions, sections, jumps between sections, images, YouTube videos and quiz scoring for choice questions. Section jumps are advanced conditional logic, so they start working once you’re on the Personal plan. Your existing responses stay in Google Forms and Google Sheets.',
   },
   {
     id: 4,

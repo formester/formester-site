@@ -579,7 +579,7 @@ const compareTables = [
       { label: 'Questions par sondage', values: ['Illimitées', '10'] },
       { label: 'Réponses', values: ['Illimitées', 'Limitées, quantité indiquée après l’inscription'] },
       { label: 'Création avec l’IA', values: ['2 formulaires par jour', 'Inclus'] },
-      { label: 'Logique de saut', values: ['À partir de Personal, 12 $/mois', 'Limitée'] },
+      { label: 'Logique de saut', values: ['Afficher ou masquer des questions', 'Limitée'] },
       { label: 'Accepter des paiements', values: ['Inclus', 'Limité'] },
       { label: 'Import de fichiers', values: ['100 Mo de stockage', 'Limité'] },
       { label: 'Ajouter votre logo', values: ['Inclus', 'Offres payantes uniquement'] },
@@ -607,7 +607,10 @@ const compareTables = [
       { label: 'Import de fichiers', values: ['Free', 'Advantage, 39 $/mois'] },
       { label: 'Variables personnalisées (champs masqués)', values: ['Free', 'Advantage, 39 $/mois'] },
       { label: 'Exporter les réponses', values: ['Free', 'Standard ou Advantage, à partir de 39 $/mois'] },
-      { label: 'Logique de saut', values: ['Personal, 12 $/mois', 'Basic (gratuit), limitée'] },
+      {
+        label: 'Logique de saut',
+        values: ['Afficher/masquer avec Free, saut de pages avec Personal, 12 $/mois', 'Basic (gratuit), limitée'],
+      },
       {
         label: 'Comptes d’équipe',
         values: [
@@ -1637,7 +1640,7 @@ const c13_faqList = [
   {
     id: 1328,
     header: '6. Et si j’ai besoin d’une logique de sondage ou d’analyses avancées ?',
-    body: 'La logique conditionnelle, les règles de saut et les embranchements sont inclus à partir de l’offre Personal, à 12 $ par mois facturés annuellement. Toutes les offres, y compris Free, incluent les statistiques du formulaire, l’analyse des abandons et l’export CSV de vos réponses.',
+    body: 'L’offre Free peut afficher ou masquer des questions selon une réponse précédente. Les règles ET/OU, le saut de pages et les embranchements sont inclus à partir de l’offre Personal, à 12 $ par mois facturés annuellement. Toutes les offres, y compris Free, incluent les statistiques du formulaire, l’analyse des abandons et l’export CSV de vos réponses.',
     body_markdown: null,
     list: [],
   },

@@ -256,8 +256,8 @@
                   <h3 class="fmstr-cmp-ifb-mh__title">Lógica condicional que esconde o que não é relevante</h3>
                   <p class="fmstr-cmp-ifb-mh__body">
                     Um item reprovado deve abrir uma pergunta de acompanhamento. Um item aprovado deve pular os próximos
-                    dez campos. O Formester inclui lógica condicional em todos os planos pagos, então uma inspeção
-                    completa de 60 campos parece uma ronda de 12 campos.
+                    dez campos. O Formester inclui lógica condicional em todos os planos, até no Free, então uma
+                    inspeção completa de 60 campos parece uma ronda de 12 campos.
                   </p>
                 </div>
               </div>
@@ -601,7 +601,7 @@
                   <tr>
                     <td>Lógica condicional</td>
                     <td class="fmstr-cmp-ifb-cmp__col-us">
-                      Sim, a partir do plano Personal ({{ usd(personalPrice) }}/mês)
+                      Sim, mostrar e ocultar no Free, avançada a partir de {{ usd(personalPrice) }}/mês
                     </td>
                     <td>Sim, incluída no plano gratuito</td>
                     <td>Sim, nos planos pagos</td>

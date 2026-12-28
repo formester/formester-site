@@ -775,7 +775,7 @@ const compareTables = [
       { label: 'Formulare', values: ['Unbegrenzt', 'Unbegrenzt'] },
       { label: 'Antworten', values: ['Unbegrenzt', 'Unbegrenzt'] },
       { label: 'Formulare mit KI erstellen', values: ['Enthalten, 2 Formulare pro Tag', 'Enthalten'] },
-      { label: 'Bedingte Logik', values: ['Tarif Personal, 12 $/Monat', 'Enthalten'] },
+      { label: 'Bedingte Logik', values: ['Fragen ein- oder ausblenden', 'Enthalten'] },
       { label: 'Unterschriften', values: ['Enthalten', 'Enthalten'] },
       { label: 'Zahlungen', values: ['Stripe, PayPal und Authorize.Net', 'Stripe'] },
       { label: 'Datei-Uploads', values: ['100 MB Speicher insgesamt', 'Bis zu 10 MB pro Datei'] },

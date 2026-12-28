@@ -345,10 +345,10 @@ const featuresTitle = [
 ]
 const featureCards = [
   {
-    tag: 'Offre Personal',
-    tagColor: 'blue',
+    tag: 'Offre Free',
+    tagColor: 'violet',
     title: 'Logique conditionnelle',
-    body: 'Affichez, masquez ou sautez des questions selon les réponses précédentes.',
+    body: 'Affichez ou masquez des questions selon les réponses précédentes. Le saut de pages et les règles ET/OU sont dans l’offre Personal.',
     link: lp('/features/conditional-logic/'),
     linkText: 'Logique conditionnelle',
   },

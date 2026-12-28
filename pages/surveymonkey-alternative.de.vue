@@ -585,7 +585,7 @@ const compareTables = [
       { label: 'Fragen pro Umfrage', values: ['Unbegrenzt', '10'] },
       { label: 'Antworten', values: ['Unbegrenzt', 'Begrenzt, die Menge wird nach der Anmeldung angezeigt'] },
       { label: 'Mit KI erstellen', values: ['2 Formulare pro Tag', 'Enthalten'] },
-      { label: 'Sprunglogik', values: ['Ab Personal, 12 $/Monat', 'Eingeschränkt'] },
+      { label: 'Sprunglogik', values: ['Fragen ein- oder ausblenden', 'Eingeschränkt'] },
       { label: 'Zahlungen annehmen', values: ['Enthalten', 'Eingeschränkt'] },
       { label: 'Datei-Upload', values: ['100 MB Speicher', 'Eingeschränkt'] },
       { label: 'Eigenes Logo hinzufügen', values: ['Enthalten', 'Nur in bezahlten Tarifen'] },
@@ -613,7 +613,13 @@ const compareTables = [
       { label: 'Datei-Upload', values: ['Free', 'Advantage, 39 $/Monat'] },
       { label: 'Benutzerdefinierte Variablen (versteckte Felder)', values: ['Free', 'Advantage, 39 $/Monat'] },
       { label: 'Antworten exportieren', values: ['Free', 'Standard oder Advantage, ab 39 $/Monat'] },
-      { label: 'Sprunglogik', values: ['Personal, 12 $/Monat', 'Basic (kostenlos), eingeschränkt'] },
+      {
+        label: 'Sprunglogik',
+        values: [
+          'Ein-/ausblenden in Free, Seiten überspringen in Personal, 12 $/Monat',
+          'Basic (kostenlos), eingeschränkt',
+        ],
+      },
       {
         label: 'Team-Konten',
         values: ['Business, 45 $/Monat, 25 Teammitglieder', 'Team Advantage, 30 $ pro Nutzer/Monat, ab 3 Nutzern'],
@@ -1644,7 +1650,7 @@ const c13_faqList = [
   {
     id: 1328,
     header: '6. Was ist, wenn ich erweiterte Umfragelogik oder Analysen brauche?',
-    body: 'Bedingte Logik, Sprungregeln und Verzweigungen sind ab dem Personal-Tarif enthalten, für 12 $ im Monat bei jährlicher Abrechnung. Jeder Tarif, auch Free, enthält Formular-Analysen, Abbruch-Analysen und den CSV-Export Ihrer Antworten.',
+    body: 'Im Free-Tarif blenden Sie Fragen je nach einer früheren Antwort ein oder aus. UND/ODER-Regeln, das Überspringen von Seiten und Verzweigungen sind ab dem Personal-Tarif enthalten, für 12 $ im Monat bei jährlicher Abrechnung. Jeder Tarif, auch Free, enthält Formular-Analysen, Abbruch-Analysen und den CSV-Export Ihrer Antworten.',
     body_markdown: null,
     list: [],
   },

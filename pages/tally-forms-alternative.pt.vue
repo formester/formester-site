@@ -774,7 +774,7 @@ const compareTables = [
       { label: 'Formulários', values: ['Ilimitados', 'Ilimitados'] },
       { label: 'Respostas', values: ['Ilimitadas', 'Ilimitadas'] },
       { label: 'Criação de formulários com IA', values: ['Incluída, 2 formulários por dia', 'Incluída'] },
-      { label: 'Lógica condicional', values: ['Plano Personal, US$ 12/mês', 'Incluída'] },
+      { label: 'Lógica condicional', values: ['Mostrar ou ocultar perguntas', 'Incluída'] },
       { label: 'Assinaturas', values: ['Incluídas', 'Incluídas'] },
       { label: 'Pagamentos', values: ['Stripe, PayPal e Authorize.Net', 'Stripe'] },
       { label: 'Upload de arquivos', values: ['100 MB de armazenamento no total', 'Até 10 MB por arquivo'] },

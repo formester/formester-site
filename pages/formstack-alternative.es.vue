@@ -349,10 +349,10 @@ const featuresTitle = [
 ]
 const featureCards = [
   {
-    tag: 'Plan Personal',
-    tagColor: 'blue',
+    tag: 'Plan Free',
+    tagColor: 'violet',
     title: 'Lógica condicional',
-    body: 'Muestra, oculta u omite preguntas según las respuestas anteriores.',
+    body: 'Muestra u oculta preguntas según las respuestas anteriores. Los saltos entre páginas y las reglas Y/O están en el plan Personal.',
     link: lp('/features/conditional-logic/'),
     linkText: 'Lógica condicional',
   },

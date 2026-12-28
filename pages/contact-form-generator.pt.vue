@@ -150,8 +150,8 @@
                   </div>
                   <h3 class="fmstr-cmp-cfg-3ways__title">Gere com IA</h3>
                   <p class="fmstr-cmp-cfg-3ways__body">
-                    Escreva o que o seu formulário de contato precisa coletar. Nossa IA escolhe os tipos de campo
-                    certos, configura a validação e adiciona a lógica de roteamento. Fica pronto em 30 segundos.
+                    Escreva o que o seu formulário de contato precisa coletar. Nossa IA escolhe os tipos de campo certos
+                    e configura a validação. Fica pronto em 30 segundos.
                   </p>
                 </div>
 

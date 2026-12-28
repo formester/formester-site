@@ -829,7 +829,7 @@
                       <span class="fmstr-cmp-tvg-pricing__tier-cost">$13/mo</span>
                     </div>
                     <p class="fmstr-cmp-tvg-pricing__tier-body">
-                      Everything in Free, plus remove branding, conditional logic + rules, redirect on completion,
+                      Everything in Free, plus remove branding, advanced conditional logic, redirect on completion,
                       backend-only forms, GTM + GA4, SEO meta tags, email verification, custom scripts.
                     </p>
                   </div>
@@ -2029,7 +2029,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvg-paid__note-inline">(Personal $13/mo)</span>
+                      <span class="fmstr-cmp-tvg-paid__note-inline">(show/hide on Free, advanced from $13/mo)</span>
                     </td>
                     <td data-label="Typeform" class="fmstr-cmp-tvg-paid__cell">
                       <svg
@@ -2046,7 +2046,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvg-paid__note-inline">(paid)</span>
+                      <span class="fmstr-cmp-tvg-paid__note-inline">(included on Free)</span>
                     </td>
                     <td data-label="Google Forms" class="fmstr-cmp-tvg-paid__cell">
                       <svg
@@ -2425,7 +2425,7 @@
                       <polyline points="20 6 9 17 4 12" />
                     </svg>
                     <span class="fmstr-cmp-tvg-lio__value"
-                      >Field-level rules, calculations, route-on-submit (Personal+)</span
+                      >Show/hide rules on Free. AND/OR, calculations, route-on-submit on Personal+</span
                     >
                   </div>
                   <div class="fmstr-cmp-tvg-lio__row">
@@ -2445,7 +2445,7 @@
                       <polyline points="20 6 9 17 4 12" />
                     </svg>
                     <span class="fmstr-cmp-tvg-lio__value"
-                      >Conditional logic, branching, answer piping (free and up)</span
+                      >Section branching from multiple choice and dropdown questions</span
                     >
                   </div>
                 </div>
@@ -2770,10 +2770,10 @@
                     <path d="M6 12h12" />
                     <line x1="12" y1="12" x2="12" y2="15" /></svg
                 ></span>
-                <h3 class="fmstr-cmp-tvg-why-pick__title">Conditional logic on Personal at $12/mo annual</h3>
+                <h3 class="fmstr-cmp-tvg-why-pick__title">Conditional logic on Free, advanced from $12/mo annual</h3>
                 <p class="fmstr-cmp-tvg-why-pick__body">
-                  Field-level rules across inputs, not just section branching. Show, hide, skip, route, calculate.
-                  Personal at $12/mo annual.
+                  Field-level rules, not just section branching. Show or hide questions on Free. Personal at $12/mo
+                  annual adds AND/OR conditions, page skips, routing and calculations.
                 </p>
               </article>
               <article class="fmstr-cmp-tvg-why-pick__card">
@@ -2925,8 +2925,8 @@
                 <h3 class="fmstr-cmp-tvg-switch__title">Rebuild with the AI form generator</h3>
                 <p class="fmstr-cmp-tvg-switch__body">
                   Sign up for Formester (free, no card). Open the AI form generator, paste a description of the Google
-                  Forms form, or upload the questions list. The generator drafts the structure with field types,
-                  validation, and conditional logic. Edit the labels and apply your branding.
+                  Forms form, or upload the questions list. The generator drafts the structure with field types and
+                  validation. Add conditional logic in the rule builder, edit the labels, and apply your branding.
                 </p>
                 <p class="fmstr-cmp-tvg-switch__hint">
                   <strong>Time:</strong> 10 to 20 minutes per form for a typical 10-field form.
