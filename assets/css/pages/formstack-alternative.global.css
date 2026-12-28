@@ -36,3 +36,97 @@
   padding: 4px 10px;
   margin: 12px 6px 0 0;
 }
+
+/* Approval mockups (English page). */
+.fsa-mock {
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid #eaecf0;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(15, 14, 26, 0.06);
+  color: #101828;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.fsa-mock__meta {
+  font-size: 12px;
+  color: #697586;
+}
+.fsa-mock__title {
+  font-size: 15px;
+  font-weight: 600;
+}
+.fsa-mock__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f2f4f7;
+}
+.fsa-mock__row span {
+  color: #697586;
+}
+.fsa-mock__row strong {
+  font-weight: 500;
+  text-align: right;
+}
+.fsa-mock__buttons,
+.fsa-mock__choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.fsa-mock__btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+}
+.fsa-mock__btn--yes {
+  background: #067647;
+}
+.fsa-mock__btn--no {
+  background: #dc2626;
+}
+.fsa-mock__choice {
+  padding: 6px 12px;
+  border: 1px solid #eaecf0;
+  border-radius: 999px;
+  font-weight: 500;
+}
+.fsa-mock__choice--on {
+  border-color: #067647;
+  background: #ecfdf3;
+  color: #067647;
+}
+.fsa-mock__input {
+  padding: 10px 12px;
+  border: 1px solid #eaecf0;
+  border-radius: 8px;
+  color: #475467;
+}
+.fsa-mock__node {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 12px;
+  border: 1px solid #eaecf0;
+  border-left-width: 3px;
+  border-radius: 10px;
+}
+.fsa-mock__node strong {
+  font-weight: 600;
+}
+.fsa-mock__node span {
+  font-size: 12px;
+  color: #697586;
+}
+.fsa-mock__line {
+  width: 2px;
+  height: 12px;
+  margin: -10px auto;
+  background: #d0d5dd;
+}
