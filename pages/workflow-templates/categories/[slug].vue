@@ -48,7 +48,7 @@ useWorkflowTemplateCategorySeo({ category, templates: categoryTemplates })
 
 <style scoped>
 /* The band sits in the content column here, so it is shorter than the full-width one on landing pages. */
-.category-cta {
+.cta-dark.category-cta {
   margin-top: var(--space-12);
   padding: var(--space-12) var(--space-6);
   border-radius: var(--r-3xl);

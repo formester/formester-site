@@ -9,6 +9,7 @@ import getTemplatesAndCategories, { getCategorieRoutes } from '@/utils/getTempla
 import fetchWithRetry from '@/utils/fetchWithRetry'
 import { APP_URL } from '@/constants/urls'
 import { rewriteRedirectedLinks } from '@/utils/rewriteRedirectedLinks'
+import { slimTemplateCategories, toTemplateCard } from '@/utils/listingData'
 
 const route = useRoute()
 
@@ -23,25 +24,18 @@ const { data } = await useAsyncData(`template-category-${slug.value}`, async () 
     fetchWithRetry(`${APP_URL}/template_categories/${slug.value}.json`).catch(() => null),
   ])
   const categoryRoute = categorieRoutes?.find((cate) => cate.route === `/templates/categories/${slug.value}`)
+  // Fall back to the category from the grouped list when its landing endpoint is unavailable.
+  const flatCategory = Object.values(result.categories).flat().find((category) => category.slug === slug.value)
   return {
-    templates: categoryRoute?.payload?.templates || [],
-    categories: result.categories,
-    richCategory: rewriteRedirectedLinks(richRes?.data?.category || null),
+    templates: (categoryRoute?.payload?.templates || []).map(toTemplateCard),
+    categories: slimTemplateCategories(result.categories),
+    activeCategory: rewriteRedirectedLinks(richRes?.data?.category || null) || flatCategory,
   }
 })
 
 const categories = computed(() => data.value?.categories || {})
 const templates = computed(() => data.value?.templates || [])
-const richCategory = computed(() => data.value?.richCategory || null)
-
-const findCategoryBySlug = (slugValue) => {
-  const allCategories = Object.values(categories.value).flatMap((arr) => arr)
-  return allCategories.find((category) => category.slug === slugValue)
-}
-
-// Prefer the rich landing payload (sub-categories/featured/faqs); fall back to
-// the flat category from the grouped list when the endpoint is unavailable.
-const activeCategory = computed(() => richCategory.value || findCategoryBySlug(slug.value))
+const activeCategory = computed(() => data.value?.activeCategory)
 
 const currentCategory = computed(() => activeCategory.value || {})
 

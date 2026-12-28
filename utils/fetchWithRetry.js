@@ -3,7 +3,28 @@ import axios from 'axios'
 const MAX_RETRIES = 3
 const BASE_DELAY_MS = 1000
 
-export default async function fetchWithRetry(url, config = {}, retries = MAX_RETRIES) {
+/**
+ * GETs a URL, retrying network and server errors. In a production build each URL is requested once
+ * and its data shared: scripts/build/fastBuild.js sets up `__buildResponses` and copies it to the threads that render pages.
+ * @param {string} url e.g. "https://app.formester.com/templates.json"
+ * @param {Object} [config] axios request config, e.g. {params: {with_details: true}}
+ * @param {number} [retries]
+ * @returns {Promise<{data: any}>}
+ */
+export default function fetchWithRetry(url, config = {}, retries = MAX_RETRIES) {
+  const responses = globalThis.__buildResponses
+  if (!responses) return request(url, config, retries)
+
+  const key = axios.getUri({ url, params: config.params })
+  if (!responses.has(key)) {
+    const response = request(url, config, retries).then(({ data }) => ({ data }))
+    responses.set(key, response)
+    response.catch(() => responses.delete(key))
+  }
+  return responses.get(key)
+}
+
+async function request(url, config, retries) {
   for (let attempt = 1; attempt <= retries; attempt++) {
     try {
       return await axios.get(url, { ...config, timeout: 30000 })

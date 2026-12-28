@@ -3,7 +3,6 @@
     :template="template"
     :pdf-data="data"
     :workflow="workflow"
-    :categories="categories"
     :showcase-tabs="showcaseTabs"
     :has-custom-showcase="hasCustomShowcase"
     :more-templates-title="moreTemplatesTitle"
@@ -115,7 +114,6 @@ const { data: fetchedData, error: fetchError } = await useAsyncData(
       // Only return the data needed for this template to reduce memory
       return {
         template,
-        categories: result.categories,
         data: pdfData,
         workflow,
         showcaseTabs,
@@ -142,7 +140,6 @@ if (fetchError.value) {
 
 const workflow = computed(() => fetchedData.value?.workflow || null)
 const template = computed(() => withWorkflowLink(fetchedData.value?.template || {}, workflow.value))
-const categories = computed(() => fetchedData.value?.categories || {})
 const data = computed(() => fetchedData.value?.data || null)
 const showcaseTabs = computed(() => fetchedData.value?.showcaseTabs || [])
 const hasCustomShowcase = computed(() => fetchedData.value?.hasCustomShowcase === true)

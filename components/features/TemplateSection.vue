@@ -67,6 +67,7 @@ import FButton from '@/components/UI/FButton.vue'
 import TemplateCard from '@/components/template/TemplateCard.vue'
 import TemplatePreviewModal from '@/components/v2/template/TemplatePreviewModal.vue'
 import getTemplatesAndCategories, { getRandomTemplates } from '@/utils/getTemplatesAndCategories'
+import { toTemplateCard } from '@/utils/listingData'
 
 const m = useMessages()
 
@@ -133,7 +134,7 @@ const { data: templatePayload } = await useAsyncData(
         const groups = props.categories
           .map((cat) => ({
             id: cat.id,
-            templates: (cat.slugs || []).map(slug => bySlug.get(slug)).filter(Boolean),
+            templates: (cat.slugs || []).map(slug => bySlug.get(slug)).filter(Boolean).map(toTemplateCard),
           }))
           .filter(cat => cat.templates.length > 0)
         return { categories: groups, templates: [] }

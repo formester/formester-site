@@ -68,6 +68,7 @@ import IconLinkChain from '../../components/icons/IconLinkChain.vue'
 import getSiteMeta from '../../utils/getSiteMeta'
 import readingTime from '@/utils/readingTime'
 import { getBlogBySlug, getAllBlogs } from '@/utils/getAllBlogs'
+import { toBlogCard } from '@/utils/listingData'
 import { getBlogCategory, getBlogSubcategory, blogCategoryPath } from '@/constants/blogCategories'
 
 const route = useRoute()
@@ -96,17 +97,7 @@ const { data: blogResponse, error: blogError } = await useAsyncData(`blog-${rout
     const allBlogs = await getAllBlogs()
     const otherBlogs = allBlogs.filter((item) => item.attributes.slug !== route.params.slug)
     const shuffled = [...otherBlogs].sort(() => Math.random() - 0.5)
-    const relatedArticles = shuffled.slice(0, 4).map((item) => {
-      const c = item.attributes.coverImg
-      return {
-        ...item.attributes,
-        id: item.id,
-        coverImg: c?.url,
-        coverImgWidth: c?.width || 1200,
-        coverImgHeight: c?.height || 630,
-        readingStats: readingTime(item.attributes.body || ''),
-      }
-    })
+    const relatedArticles = shuffled.slice(0, 4).map((item) => toBlogCard(item, readingTime))
 
     return { blogData, relatedArticles }
   } catch (error) {
