@@ -442,7 +442,7 @@ const designItems = [
   {
     id: 9101,
     title: 'Logik, die Fragen ausblendet',
-    description_markdown: `[Blenden Sie Fragen je nach früheren Antworten ein oder aus](${lp('/features/conditional-logic/')}), damit alle nur sehen, was auf sie zutrifft. Das geht im Free-Tarif. Ab dem Personal-Tarif können Sie Seiten überspringen, Bedingungen mit UND oder ODER kombinieren und Regeln von der KI erstellen lassen.`,
+    description_markdown: `[Blenden Sie Fragen je nach früheren Antworten ein oder aus](${lp('/features/conditional-logic/')}), damit alle nur sehen, was auf sie zutrifft. Das geht im Free-Tarif, und Sie können die Regeln auch von der KI erstellen lassen. Ab dem Personal-Tarif können Sie Seiten überspringen und Bedingungen mit UND oder ODER kombinieren.`,
     cardImage: strapiImage(`${S3}flexible_289850105c.svg`, '', 69, 69),
   },
   {

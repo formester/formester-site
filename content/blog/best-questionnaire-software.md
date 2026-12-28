@@ -705,7 +705,7 @@ color: var(--p-fg-3);
 </button>
 <span class="fmstr-cmp-qns-exit__eyebrow">Before you build the logic</span>
 <h2 id="fmstr-qns-exit-heading" class="fmstr-cmp-qns-exit__heading">Branching is where questionnaire tools <em>start charging</em></h2>
-<p class="fmstr-cmp-qns-exit__sub">SurveyMonkey and Typeform put full branching logic behind their middle tiers. That is the line to compare on.</p>
+<p class="fmstr-cmp-qns-exit__sub">SurveyMonkey keeps advanced branching on its paid plans. Typeform's free plan includes branching, but stops at 10 responses a month.</p>
 <ul class="fmstr-cmp-qns-exit__list">
 <li class="fmstr-cmp-qns-exit__item">
 <span class="fmstr-cmp-qns-exit__ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M6 9v6"/><path d="M18 9a9 9 0 0 1-9 9"/><circle cx="18" cy="6" r="3"/></svg></span>

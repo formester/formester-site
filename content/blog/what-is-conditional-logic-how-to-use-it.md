@@ -250,7 +250,7 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 <div class="fmstr-cmp-wicl-cmp__container">
 <span class="fmstr-cmp-wicl-cmp__eyebrow">Which builders support conditional logic</span>
 <h2 class="fmstr-cmp-wicl-cmp__h2" id="fmstr-cmp-wicl-cmp-h2">Conditional logic across 8 form builders, with the plan tier you need</h2>
-<p class="fmstr-cmp-wicl-cmp__intro">Most modern form builders ship conditional logic, but the plan tier required to unlock it varies a lot. The table below maps the major builders against the cheapest paid plan you need to use it, accurate as of 2026.</p>
+<p class="fmstr-cmp-wicl-cmp__intro">Most form builders have conditional logic, and many include it on a free plan with some limits. The table below shows the cheapest plan that includes conditional logic in each builder, free or paid, as of 2026.</p>
 <div class="fmstr-cmp-wicl-cmp__card">
 <div class="fmstr-cmp-wicl-cmp__scroll">
 <table class="fmstr-cmp-wicl-cmp__table">
@@ -541,7 +541,7 @@ color: var(--c-violet-600); margin: 0 0 4px;
 <div class="fmstr-cmp-tmpl-midcta__inner">
 <span class="fmstr-cmp-tmpl-midcta__eyebrow">Conditional logic</span>
 <h2 class="fmstr-cmp-tmpl-midcta__h2" id="fmstr-cmp-tmpl-midcta-h2">Show or hide form questions for free</h2>
-<p class="fmstr-cmp-tmpl-midcta__body">Set one condition per rule. Personal adds AND/OR conditions, page skips and AI-written rules.</p>
+<p class="fmstr-cmp-tmpl-midcta__body">On the Free plan, each rule checks one condition. Personal adds AND/OR conditions and page skips.</p>
 <a class="fmstr-cmp-tmpl-midcta__cta" href="https://app.formester.com/users/sign_up" style="background: #7f56d9 !important; color: #ffffff !important; border-color: #7f56d9 !important; text-decoration: none !important;">Start free on Formester</a>
 <p class="fmstr-cmp-tmpl-midcta__strip">Free forever plan<span>&bull;</span>No credit card<span>&bull;</span>Setup in 2 minutes</p>
 </div>

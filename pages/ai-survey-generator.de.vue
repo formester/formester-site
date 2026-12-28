@@ -565,7 +565,7 @@ const previewCards = [
       },
       {
         type: 'Folgefrage',
-        text: 'Was hätte Ihre Erfahrung heute zu einer 10 von 10 gemacht? (Fügen Sie im Editor eine Regel hinzu, die diese Frage nur zeigt, wenn Frage 1 mit 3 oder weniger bewertet wurde.)',
+        text: 'Was hätte Ihre Erfahrung heute zu einer 10 von 10 gemacht? (Bitten Sie die KI im Editor, diese Frage nur zu zeigen, wenn Frage 1 mit 3 oder weniger bewertet wurde.)',
       },
       { type: 'Ja oder nein', text: 'Hat unser Team schnell genug reagiert?' },
       { type: 'Optional', text: 'Möchten Sie uns noch etwas mitteilen?' },
@@ -630,7 +630,7 @@ const previewCards = [
       { type: 'Likert 1 bis 5', text: 'Wie zufrieden sind Sie aktuell mit der Funktion?' },
       {
         type: 'Folgefrage',
-        text: 'Was hat nicht gut funktioniert? (Fügen Sie im Editor eine Regel hinzu, die diese Frage nur zeigt, wenn Frage 4 mit 3 oder weniger bewertet wurde.)',
+        text: 'Was hat nicht gut funktioniert? (Bitten Sie die KI im Editor, diese Frage nur zu zeigen, wenn Frage 4 mit 3 oder weniger bewertet wurde.)',
       },
       { type: 'Mehrfachauswahl', text: 'In welchen Abläufen haben Sie die Funktion genutzt?' },
       { type: 'Offene Frage', text: 'Was müsste sich ändern, damit Sie die Funktion täglich nutzen?' },
@@ -720,7 +720,7 @@ const comparisonRows = [
   },
   {
     label: 'Logik und Verzweigungen',
-    ai: 'Sie beschreiben die Regel im Editor, und die KI richtet sie ein (ab dem Personal-Tarif)',
+    ai: 'Sie beschreiben die Regel im Editor, und die KI richtet sie ein',
     manual: 'Von Hand erstellt, Regel für Regel',
   },
   {

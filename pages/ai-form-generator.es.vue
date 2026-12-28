@@ -616,7 +616,7 @@ const features = [
   {
     icon: IconGitBranch,
     title: 'Lógica condicional con IA',
-    body: 'Antes había que trazar a mano cada recorrido. Desde el plan Personal, dile a la IA “si responde que no, salta al final” y ella configura la lógica por ti, para que cada persona solo vea las preguntas que le corresponden.',
+    body: 'Antes había que trazar a mano cada recorrido. Dile a la IA “si responde que no, oculta las preguntas de seguimiento” y ella configura la lógica por ti, para que cada persona solo vea las preguntas que le corresponden.',
     path: '/build-conditional-logic-forms-with-ai/',
   },
   {
@@ -708,7 +708,7 @@ const moreTools = [
 const faqList = [
   {
     header: '¿Qué es un generador de formularios con IA?',
-    body: 'Un generador de formularios con IA convierte una descripción en lenguaje normal, un PDF, una imagen o un bloque de texto en un formulario estructurado que se puede completar. En lugar de arrastrar campos, describes el formulario que necesitas (“una solicitud de empleo para un puesto de desarrollo frontend, con carga de CV y un campo de LinkedIn”) y la IA crea las preguntas y elige los tipos de campo. Desde el plan Personal, también puede configurar la lógica condicional por ti.',
+    body: 'Un generador de formularios con IA convierte una descripción en lenguaje normal, un PDF, una imagen o un bloque de texto en un formulario estructurado que se puede completar. En lugar de arrastrar campos, describes el formulario que necesitas (“una solicitud de empleo para un puesto de desarrollo frontend, con carga de CV y un campo de LinkedIn”) y la IA crea las preguntas y elige los tipos de campo. También puede configurar la lógica condicional por ti.',
   },
   {
     header: '¿Cómo funciona el generador de formularios con IA?',

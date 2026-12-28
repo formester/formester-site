@@ -205,7 +205,7 @@ export const comparisonTableFeatures =
       {
         "name": "AI Logic Branching",
         "description": "Create conditional rules with prompts",
-        "free": "-",
+        "free": "Yes",
         "pro": "Yes",
         "business": "Yes",
         "link": null

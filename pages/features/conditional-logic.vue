@@ -96,8 +96,8 @@
         <p>
           Got a long form with many rules? Click <strong>Create with AI</strong> in the rules panel and describe what
           should happen, for example show the company fields when someone picks Business. Each rule comes back as a
-          suggestion you accept or reject, and clashing rules are flagged. AI-written rules are on the
-          {{ PLAN_NAME }} plan and up.
+          suggestion you accept or reject, and clashing rules are flagged. This works on every plan, and the AI can
+          write any rule your plan includes.
         </p>
         <NuxtLink to="/build-conditional-logic-forms-with-ai/" class="cl-ai__link">
           See how AI writes conditional logic from a prompt <span aria-hidden="true">&rarr;</span>
@@ -782,7 +782,7 @@ const faqList = [
   {
     id: 12,
     header: 'Do I need to code anything?',
-    body: `No. You pick conditions and actions from drop-downs. On the ${PLAN_NAME} plan and up, you can also describe the rule in plain words and let AI build it.`,
+    body: 'No. You pick conditions and actions from drop-downs, or describe the rule in plain words and let AI build it.',
   },
 ]
 

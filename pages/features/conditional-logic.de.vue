@@ -99,7 +99,7 @@
           Ein langes Formular mit vielen Regeln? Klicken Sie im Regelbereich auf <strong>Mit KI erstellen</strong> und
           beschreiben Sie, was passieren soll, zum Beispiel: Firmenfelder anzeigen, wenn jemand Business wählt. Jede
           Regel kommt als Vorschlag zurück, den Sie annehmen oder ablehnen, und widersprüchliche Regeln werden markiert.
-          Von der KI geschriebene Regeln gibt es ab dem {{ PLAN_NAME }}-Tarif.
+          Das geht in jedem Tarif. Die KI kann alle Regeln schreiben, die Ihr Tarif enthält.
         </p>
         <a :href="lp('/build-conditional-logic-forms-with-ai/')" class="cl-ai__link">
           So schreibt die KI bedingte Logik aus einem Prompt (Englisch) <span aria-hidden="true">&rarr;</span>
@@ -791,7 +791,7 @@ const faqList = [
   {
     id: 12,
     header: 'Muss ich etwas programmieren?',
-    body: `Nein. Sie wählen Bedingungen und Aktionen per Drop-down aus. Ab dem ${PLAN_NAME}-Tarif können Sie auch in einfachen Worten beschreiben, was die Regel tun soll. Die KI erstellt sie für Sie.`,
+    body: 'Nein. Sie wählen Bedingungen und Aktionen per Drop-down aus. Oder Sie beschreiben in einfachen Worten, was die Regel tun soll, und die KI erstellt sie für Sie.',
   },
 ]
 

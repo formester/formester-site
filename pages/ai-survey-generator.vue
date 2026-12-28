@@ -78,7 +78,7 @@
                       <div class="fmstr-cmp-survey-previews__qa">
                         <div class="fmstr-cmp-survey-previews__qn">Q6 · Follow-up</div>
                         <div class="fmstr-cmp-survey-previews__qt">
-                          What would have made today a 10/10? (in the editor, add a rule to show this when Q1 is 3 or
+                          What would have made today a 10/10? (in the editor, ask the AI to show this when Q1 is 3 or
                           below)
                         </div>
                       </div>
@@ -215,7 +215,7 @@
                       <div class="fmstr-cmp-survey-previews__qa">
                         <div class="fmstr-cmp-survey-previews__qn">Q5 · Follow-up</div>
                         <div class="fmstr-cmp-survey-previews__qt">
-                          Which part felt rough? (in the editor, add a rule to show this when Q4 is 3 or below)
+                          Which part felt rough? (in the editor, ask the AI to show this when Q4 is 3 or below)
                         </div>
                       </div>
                       <div class="fmstr-cmp-survey-previews__qa">
@@ -598,7 +598,7 @@
                       <tr>
                         <td class="fmstr-cmp-comparison-table__row-label">Logic and branching</td>
                         <td class="fmstr-cmp-comparison-table__cell-us">
-                          Describe the rule in the editor and the AI sets it up (Personal and up)
+                          Describe the rule in the editor and the AI sets it up
                         </td>
                         <td>Built by hand, rule by rule</td>
                       </tr>

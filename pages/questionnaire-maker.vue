@@ -996,9 +996,9 @@ const c8_itemList = [
     id: 9101,
     title: 'Logic that hides questions',
     description:
-      'Show or hide questions based on earlier answers, so people only see what applies to them. This is on the free plan. The Personal plan adds page skips and AND/OR rules, and there you can also ask the AI to add the rules for you.',
+      'Show or hide questions based on earlier answers, so people only see what applies to them. This is on the free plan, and you can ask the AI to add the rules for you. The Personal plan adds page skips and AND/OR rules.',
     description_markdown:
-      '[Show or hide questions](/features/conditional-logic/) based on earlier answers, so people only see what applies to them. This is on the free plan. The Personal plan adds page skips and AND/OR rules, and there you can also ask the AI to add the rules for you.',
+      '[Show or hide questions](/features/conditional-logic/) based on earlier answers, so people only see what applies to them. This is on the free plan, and you can ask the AI to add the rules for you. The Personal plan adds page skips and AND/OR rules.',
     cardImage: {
       imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/flexible_289850105c.svg',
       imageAlt: 'logic icon',

@@ -458,7 +458,7 @@ transition: transform .15s ease, background-color .15s ease;
 
 <details class="fmstr-cmp-mcq-faq__item">
 <summary>Is there a better alternative to Google Forms for quizzes?</summary>
-<div class="fmstr-cmp-mcq-faq__answer">Formester's AI Quiz Maker drafts the questions and answer keys for free. You can add basic show/hide rules yourself. AI-written rules start on the Personal plan.</div>
+<div class="fmstr-cmp-mcq-faq__answer">Formester's AI Quiz Maker drafts the questions and answer keys for free. You can also add basic show/hide rules for free, by hand or with AI.</div>
 </details>
 
 </div>
@@ -714,7 +714,7 @@ transition: transform .15s ease;
         { "@type": "Question", "name": "Does Google Forms have an MCQ template?", "acceptedAnswer": { "@type": "Answer", "text": "Google Forms includes basic quiz templates in the Template Gallery. For deeper templates, see Formester's quiz template gallery linked below." } },
         { "@type": "Question", "name": "Can I limit one quiz attempt per respondent?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. In Settings, restrict the form to one response per email or use Formester's form limiter for tighter control." } },
         { "@type": "Question", "name": "Can I export Google Forms quiz responses to Google Sheets?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Click Responses, then the Google Sheets icon. Every quiz submission becomes a row with the score and per-question answers." } },
-        { "@type": "Question", "name": "Is there a better alternative to Google Forms for quizzes?", "acceptedAnswer": { "@type": "Answer", "text": "Formester's AI Quiz Maker drafts the questions and answer keys for free. You can add basic show/hide rules yourself. AI-written rules start on the Personal plan." } }
+        { "@type": "Question", "name": "Is there a better alternative to Google Forms for quizzes?", "acceptedAnswer": { "@type": "Answer", "text": "Formester's AI Quiz Maker drafts the questions and answer keys for free. You can also add basic show/hide rules for free, by hand or with AI." } }
   ]
 }
 </script>

@@ -2,7 +2,7 @@
   <div>
     <HeroV2
       description="Describe the rule in one sentence. Formester's AI drafts the show, hide, skip and calculation rules for your form, and you accept or reject each one before it goes live."
-      :trustText="`AI-written rules on Personal and up · Accept or reject every rule · Trusted by ${USER_COUNT} users`"
+      :trustText="`Accept or reject every rule · Preview before publish · Trusted by ${USER_COUNT} users`"
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
       blobColorC="#f4efff"
@@ -968,7 +968,7 @@ const c0_buttons = [
   {
     id: 1652,
     link: 'https://app.formester.com/users/sign_up',
-    text: 'Get started',
+    text: 'Get started free',
     type: 'Primary',
     showArrow: true,
   },
@@ -1930,7 +1930,7 @@ const c12_ctaValue = {
     {
       id: 338,
       link: 'https://app.formester.com/users/sign_up',
-      text: 'Get started',
+      text: 'Get started free',
       type: 'Primary',
       showArrow: null,
     },
@@ -2027,7 +2027,7 @@ const c13_faqList = [
   {
     id: 2559,
     header: 'Is conditional logic on the free plan?',
-    body: 'Yes, for basic conditional logic. On the Free plan, you can build rules by hand that show or hide questions, one condition per rule. Writing rules with AI, AND/OR conditions, page skips and calculations are on the Personal plan and up, from $12/month billed yearly.',
+    body: 'Yes, for basic conditional logic. On the Free plan, you can write rules with AI or build them by hand to show or hide questions, one condition per rule. AND/OR conditions, page skips and calculations are on the Personal plan and up, from $12/month billed yearly. The AI can write any rule your plan includes.',
     body_markdown: null,
     list: [],
   },

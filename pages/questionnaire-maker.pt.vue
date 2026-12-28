@@ -433,7 +433,7 @@ const designItems = [
   {
     id: 9101,
     title: 'Lógica que oculta perguntas',
-    description_markdown: `[Mostre ou oculte perguntas](${lp('/features/conditional-logic/')}) com base nas respostas anteriores, para que cada pessoa veja só o que se aplica a ela. Isso está no plano Free. O plano Personal acrescenta saltos entre páginas e regras E/OU, e nele você também pode pedir que a IA crie as regras para você.`,
+    description_markdown: `[Mostre ou oculte perguntas](${lp('/features/conditional-logic/')}) com base nas respostas anteriores, para que cada pessoa veja só o que se aplica a ela. Isso está no plano Free, e você pode pedir que a IA crie as regras para você. O plano Personal acrescenta saltos entre páginas e regras E/OU.`,
     cardImage: strapiImage(`${S3}flexible_289850105c.svg`, '', 69, 69),
   },
   {

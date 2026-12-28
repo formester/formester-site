@@ -567,7 +567,7 @@ const previewCards = [
       },
       {
         type: 'Acompanhamento',
-        text: 'O que teria feito o dia de hoje valer nota 10/10? (no editor, adicione uma regra para mostrar esta pergunta só quando a P1 for 3 ou menos)',
+        text: 'O que teria feito o dia de hoje valer nota 10/10? (no editor, peça para a IA mostrar esta pergunta só quando a P1 for 3 ou menos)',
       },
       { type: 'Sim / Não', text: 'Nossa equipe respondeu rápido o bastante?' },
       { type: 'Opcional', text: 'Tem mais alguma coisa que você queira nos contar?' },
@@ -632,7 +632,7 @@ const previewCards = [
       { type: 'Likert 1 a 5', text: 'Hoje, quão satisfeito você está com o recurso?' },
       {
         type: 'Acompanhamento',
-        text: 'Qual parte pareceu mal resolvida? (no editor, adicione uma regra para mostrar esta pergunta só quando a P4 for 3 ou menos)',
+        text: 'Qual parte pareceu mal resolvida? (no editor, peça para a IA mostrar esta pergunta só quando a P4 for 3 ou menos)',
       },
       { type: 'Seleção múltipla', text: 'Em quais fluxos de trabalho você usou o recurso?' },
       { type: 'Aberta', text: 'O que faria você usar o recurso todos os dias?' },
@@ -730,7 +730,7 @@ const comparisonRows = [
   },
   {
     label: 'Lógica e ramificação',
-    ai: 'Você descreve a regra no editor e a IA configura (a partir do plano Personal)',
+    ai: 'Você descreve a regra no editor e a IA configura',
     manual: 'Criada à mão, regra por regra',
   },
   {

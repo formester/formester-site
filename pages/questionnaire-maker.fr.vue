@@ -440,7 +440,7 @@ const designItems = [
   {
     id: 9101,
     title: 'Une logique pour masquer des questions',
-    description_markdown: `[Affichez ou masquez des questions](${lp('/features/conditional-logic/')}) selon les réponses précédentes, pour que chacun ne voie que ce qui le concerne. C’est inclus dans l’offre Free. L’offre Personal ajoute le saut de pages et les règles ET/OU, et vous pouvez alors aussi demander à l’IA d’ajouter les règles pour vous.`,
+    description_markdown: `[Affichez ou masquez des questions](${lp('/features/conditional-logic/')}) selon les réponses précédentes, pour que chacun ne voie que ce qui le concerne. C’est inclus dans l’offre Free, et vous pouvez demander à l’IA d’ajouter les règles pour vous. L’offre Personal ajoute le saut de pages et les règles ET/OU.`,
     cardImage: strapiImage(`${S3}flexible_289850105c.svg`, '', 69, 69),
   },
   {

@@ -98,8 +98,8 @@
         <p>
           Tem um formulário longo com muitas regras? Clique em <strong>Criar com IA</strong> no painel de regras e
           descreva o que deve acontecer, por exemplo mostrar os campos da empresa quando alguém escolher Business. Cada
-          regra volta como uma sugestão que você aceita ou rejeita, e regras que entram em conflito são sinalizadas. As
-          regras escritas pela IA estão disponíveis a partir do plano {{ PLAN_NAME }}.
+          regra volta como uma sugestão que você aceita ou rejeita, e regras que entram em conflito são sinalizadas.
+          Isso funciona em todos os planos, e a IA pode escrever qualquer regra que o seu plano inclua.
         </p>
         <NuxtLink :to="lp('/build-conditional-logic-forms-with-ai/')" class="cl-ai__link">
           Veja como a IA escreve lógica condicional a partir de um prompt (em inglês)
@@ -801,7 +801,7 @@ const faqList = [
   {
     id: 12,
     header: 'Preciso programar alguma coisa?',
-    body: `Não. Você escolhe condições e ações em listas suspensas. A partir do plano ${PLAN_NAME}, você também pode descrever a regra com suas palavras e deixar a IA montá-la.`,
+    body: 'Não. Você escolhe condições e ações em listas suspensas, ou descreve a regra com suas palavras e deixa a IA montá-la.',
   },
 ]
 

@@ -1062,8 +1062,8 @@
                   </div>
                   <h3 class="fmstr-cmp-afg-feat__title">AI Conditional Logic</h3>
                   <p class="fmstr-cmp-afg-feat__body">
-                    Branching used to mean mapping every path by hand. On Personal and up, tell the AI "if they answer
-                    no, skip to the end" and it wires the logic for you, so respondents only see questions that apply to
+                    Branching used to mean mapping every path by hand. Tell the AI "if they answer no, hide the
+                    follow-up questions" and it wires the logic for you, so respondents only see questions that apply to
                     them.
                   </p>
                   <a class="fmstr-cmp-afg-feat__link" href="/build-conditional-logic-forms-with-ai/"
@@ -1429,7 +1429,7 @@ const c15_faqList = [
   {
     id: 3826,
     header: 'What is an AI Form Generator?',
-    body: '<p>An AI form generator turns a plain-English description, a PDF, an image, or a block of text into a structured, fillable form. Instead of dragging fields onto a canvas, you describe the form you need ("a job application form for a frontend developer with resume upload and a LinkedIn field") and the AI builds the questions and picks the field types. On Personal and up, it can also write the conditional logic for you.</p>',
+    body: '<p>An AI form generator turns a plain-English description, a PDF, an image, or a block of text into a structured, fillable form. Instead of dragging fields onto a canvas, you describe the form you need ("a job application form for a frontend developer with resume upload and a LinkedIn field") and the AI builds the questions and picks the field types. It can also write the conditional logic for you.</p>',
     body_markdown: null,
     list: [],
   },
@@ -1757,7 +1757,7 @@ useJsonld([
             name: 'What is an AI Form Generator?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'An AI form generator turns a plain-English description, a PDF, an image, or a block of text into a structured, fillable form. Instead of dragging fields onto a canvas, you describe the form you need ("a job application form for a frontend developer with resume upload and a LinkedIn field") and the AI builds the questions and picks the field types. On Personal and up, it can also write the conditional logic for you.',
+              text: 'An AI form generator turns a plain-English description, a PDF, an image, or a block of text into a structured, fillable form. Instead of dragging fields onto a canvas, you describe the form you need ("a job application form for a frontend developer with resume upload and a LinkedIn field") and the AI builds the questions and picks the field types. It can also write the conditional logic for you.',
               '@type': 'Answer',
             },
           },

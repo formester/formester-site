@@ -100,8 +100,8 @@
           Un long formulaire avec beaucoup de règles ? Cliquez sur <strong>Créer avec l’IA</strong> dans le panneau des
           règles et décrivez ce qui doit se passer, par exemple afficher les champs de l’entreprise quand quelqu’un
           choisit Business. Chaque règle revient sous forme de suggestion que vous acceptez ou refusez, et les règles
-          qui se contredisent sont signalées. Les règles écrites par l’IA sont disponibles à partir de l’offre
-          {{ PLAN_NAME }}.
+          qui se contredisent sont signalées. C’est possible avec toutes les offres, et l’IA peut écrire toutes les
+          règles incluses dans la vôtre.
         </p>
         <a :href="lp('/build-conditional-logic-forms-with-ai/')" class="cl-ai__link">
           Voir comment l’IA écrit la logique conditionnelle à partir d’un prompt (en anglais)
@@ -798,7 +798,7 @@ const faqList = [
   {
     id: 12,
     header: 'Dois-je coder quoi que ce soit ?',
-    body: `Non. Vous choisissez les conditions et les actions dans des listes déroulantes. À partir de l’offre ${PLAN_NAME}, vous pouvez aussi décrire la règle avec des mots simples et laisser l’IA la construire.`,
+    body: 'Non. Vous choisissez les conditions et les actions dans des listes déroulantes, ou vous décrivez la règle avec des mots simples et l’IA la construit.',
   },
 ]
 

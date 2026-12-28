@@ -627,7 +627,7 @@ const features = [
   {
     icon: IconGitBranch,
     title: 'Bedingte Logik mit KI',
-    body: 'Früher mussten Sie für Verzweigungen jeden Pfad von Hand anlegen. Ab dem Personal-Tarif sagen Sie der KI „Bei Nein zum Ende springen“, und sie richtet die Logik für Sie ein. So sehen Befragte nur die Fragen, die für sie gelten.',
+    body: 'Früher mussten Sie für Verzweigungen jeden Pfad von Hand anlegen. Sagen Sie der KI „Bei Nein die Folgefragen ausblenden“, und sie richtet die Logik für Sie ein. So sehen Befragte nur die Fragen, die für sie gelten.',
     path: '/build-conditional-logic-forms-with-ai/',
   },
   {
@@ -721,7 +721,7 @@ const faqList = [
   {
     id: 1,
     header: 'Was ist ein KI-Formular-Generator?',
-    body: 'Ein KI-Formular-Generator macht aus einer Beschreibung in eigenen Worten, einem PDF, einem Bild oder einem Textblock ein strukturiertes, ausfüllbares Formular. Statt Felder auf eine Arbeitsfläche zu ziehen, beschreiben Sie das Formular, das Sie brauchen, zum Beispiel „ein Bewerbungsformular für eine Stelle im Frontend mit Lebenslauf-Upload und einem Feld für das LinkedIn-Profil“. Die KI schreibt die Fragen und wählt die Feldtypen. Ab dem Personal-Tarif kann sie auch die bedingte Logik für Sie einrichten.',
+    body: 'Ein KI-Formular-Generator macht aus einer Beschreibung in eigenen Worten, einem PDF, einem Bild oder einem Textblock ein strukturiertes, ausfüllbares Formular. Statt Felder auf eine Arbeitsfläche zu ziehen, beschreiben Sie das Formular, das Sie brauchen, zum Beispiel „ein Bewerbungsformular für eine Stelle im Frontend mit Lebenslauf-Upload und einem Feld für das LinkedIn-Profil“. Die KI schreibt die Fragen und wählt die Feldtypen. Sie kann auch die bedingte Logik für Sie einrichten.',
   },
   {
     id: 2,
