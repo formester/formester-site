@@ -96,7 +96,7 @@ That said, in today's blog, let's discuss...
 
   > Note: Since, you'll be accessing Google Workplace Marketplace, directly from Google Forms, you'll specifically be shown add-ons for just Google forms
   >
-  > You can also access and explore add-ons for other Google Workspace softwares such as slides, sheets, Gmail, etc., by selecting manually from the Filter
+  > You can also access and explore add-ons for other Google Workspace software such as slides, sheets, Gmail, etc., by selecting manually from the Filter
 * In the search bar, type [Form Timer](https://workspace.google.com/marketplace/app/form_timer/620454808595)
 
   ![Screen capture showing: Google Workplace Marketplace and in its search bar Form Timer](https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_add_a_timer_to_your_google_quiz_4_0d9638802d.png "Google Workplace Marketplace and in its search bar Form Timer")

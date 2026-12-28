@@ -7,7 +7,7 @@ metaDescription: "Find the best training management software for blended learnin
 keywords: "training management software, \nbest training software,\ntraining management,"
 author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424"
-coverImgAlt: "a blog post cover about best training manangement software"
+coverImgAlt: "a blog post cover about best training management software"
 featured: false
 category: "formester-picks"
 subcategory: "best-tools"
@@ -18,7 +18,7 @@ createdAt: "2025-12-10T03:50:39.148Z"
 updatedAt: "2026-01-28T04:42:49.826Z"
 publishedAt: "2025-12-10T04:12:24.394Z"
 ---
-![a blog post cover about best training manangement software](https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_3_52d087e909.png)
+![a blog post cover about best training management software](https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_3_52d087e909.png)
 
 **[Training management software](https://cognota.com/blog/training-management-system-tms/)** helps you run training programs. It supports employee onboarding and meets compliance needs. It also improves skill development in your training organization. 
 

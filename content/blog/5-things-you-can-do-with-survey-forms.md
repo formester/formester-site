@@ -1,7 +1,7 @@
 ---
 slug: "5-things-you-can-do-with-survey-forms"
 title: "5 Things You Can Do With Survey Forms"
-description: "There are seven wonders in the world, seventh is compunding and eighth is a survey form. The amount of automation and insigts a nicely built survey can bring into any business is mind boggling. In this article we talk about five things you can do with your survey forms."
+description: "There are seven wonders in the world, seventh is compounding and eighth is a survey form. The amount of automation and insights a nicely built survey can bring into any business is mind boggling. In this article we talk about five things you can do with your survey forms."
 metaTitle: "5 Most Important Things You Can Do With Survey Forms"
 metaDescription: "Learn how to use Survey Forms for accomplishing 5 important Business Objectives - Survey Forms Using Formester"
 keywords: "uses of survey, things to do with survey"

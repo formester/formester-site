@@ -28,7 +28,7 @@ Deciding which is most appropriate depends on the context of your form.
 
 **Easy to edit fields** - Single page forms, also known as one page forms are easy to edit as the data is not spread into multiple pages. And navigating to the field you want to edit is easier. All you need is to scroll up to the field. While in multi page forms one has to navigate back and forth to edit fields.
 
-![Scroll up to edit in single-page form while use prev button to edit in mulit-page form](https://formester-strapi.s3.ap-south-1.amazonaws.com/single_page_vs_multi_page_forms_easy_to_edit_58298ecf00.svg 'Scroll up to edit in single-page form while use prev button to edit in mulit-page form')
+![Scroll up to edit in single-page form while use prev button to edit in multi-page form](https://formester-strapi.s3.ap-south-1.amazonaws.com/single_page_vs_multi_page_forms_easy_to_edit_58298ecf00.svg 'Scroll up to edit in single-page form while use prev button to edit in multi-page form')
 
 For forms that contain interrelated fields, it’s advisable to use single-page forms. It will make it much easier to edit and change.
 

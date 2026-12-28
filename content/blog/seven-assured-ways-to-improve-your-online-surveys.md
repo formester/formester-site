@@ -24,7 +24,7 @@ product – we need them everywhere. Amidst the information age of today,
 businesses deeply depend on the data received and analyzed through online
 surveys.
 
-![Seven assured ways to imporve your online surveys](https://formester-strapi.s3.ap-south-1.amazonaws.com/seven_assured_way_to_improve_seven_assured_ways_to_improve_your_online_surveys_132549e0f9.png 'Seven assured ways to imporve your online surveys')
+![Seven assured ways to improve your online surveys](https://formester-strapi.s3.ap-south-1.amazonaws.com/seven_assured_way_to_improve_seven_assured_ways_to_improve_your_online_surveys_132549e0f9.png 'Seven assured ways to improve your online surveys')
 
 But even after spending enough time in creating, designing and spreading your online surveys - how often does your target audience actively engage with them? What’s the average response rate? Probably not as much as you expect, right?
 

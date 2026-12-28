@@ -227,7 +227,7 @@ It is also important to track your progress against several key metrics.
 
 There are many metrics that can be tracked for an Employee Engagement Survey;
 
-Use this pre buillt employee engagement survey template to understand how your employees feel about their work and your company.
+Use this prebuilt employee engagement survey template to understand how your employees feel about their work and your company.
 
 <iframe src="https://zzpcecep.formester.com/f/15c904fd-80af-4e37-a767-7318c9f2ed26" width="876.25" height="592.5"></iframe>
 
