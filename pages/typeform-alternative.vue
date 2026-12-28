@@ -145,7 +145,8 @@ const c0_tabCardContent = [
     feature: [
       {
         id: 48,
-        featureTitle: 'Use file uploads, logic, and payments for free.',
+        featureTitle:
+          'Collect payments and accept file uploads on the Free plan. Conditional logic starts on the Personal plan.',
         icon: {
           id: 2709,
           imageAlt: 'check icon',
@@ -1834,8 +1835,9 @@ const c13_faqList = [
   {
     id: 1090,
     header: 'Can I try Formester before paying?',
-    body: 'Yes. We offer a free plan so you can explore everything with no pressure or credit card required.',
-    body_markdown: 'Yes. We offer a free plan so you can explore everything with no pressure or credit card required.',
+    body: "Yes. Formester's Free plan includes unlimited forms and responses, file uploads, and payment collection. Conditional logic starts on the Personal plan.",
+    body_markdown:
+      "Yes. Formester's Free plan includes unlimited forms and responses, file uploads, and payment collection. Conditional logic starts on the Personal plan.",
     list: [],
   },
   {
