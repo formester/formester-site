@@ -180,7 +180,7 @@ const FORMSTACK_IMPORT_URL = 'https://app.formester.com/forms/create/import/form
 const PAGE_URL = 'https://formester.com/pt/alternativa-ao-formstack/'
 const META_TITLE = 'Alternativa grátis ao Formstack: formulários e PDF | Formester'
 const META_DESCRIPTION =
-  'Alternativa grátis ao Formstack com formulários ilimitados e aprovações. PDFs preenchidos sozinhos por US$ 45/mês, contra US$ 250/mês do Formstack Suite.'
+  'Alternativa grátis ao Formstack com formulários ilimitados e aprovações. PDFs preenchidos automaticamente por US$ 45/mês, contra US$ 250/mês do Formstack Suite.'
 const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/937a2e6fd77f88bf_formstack-alternative-og.jpg'
 
 // Formstack figures: formstack.com/pricing, checked 29 Dec 2026.
@@ -336,7 +336,7 @@ const approvalRows = [
     title: 'Adicione uma segunda aprovação para pedidos maiores',
     body: 'Um reembolso de US$ 50 pode precisar só do gestor. Para um de US$ 5.000, você pode enviar o pedido ao financeiro depois que o gestor aceitar. Se alguém rejeitar, o Formester pode mandar um e-mail para quem pediu, com o motivo.',
     bullets: [
-      { text: 'Ligue as etapas de aprovação na ordem de que você precisa' },
+      { text: 'Conecte as etapas de aprovação na ordem desejada' },
       { text: 'Veja quem decidiu, quando e o que escreveu' },
     ],
     mediaHtml: mockCard(
@@ -395,8 +395,8 @@ const docsRows = [
   },
   {
     kicker: 'Entregar',
-    title: 'O PDF sai sozinho',
-    body: 'Escolha PDF conectado em qualquer lugar para onde o Formester envia um envio. Ele vai anexado à sua notificação ou à resposta automática para quem respondeu, aparece na página de agradecimento, é salvo no Google Drive ou segue como link em um webhook ou em uma etapa de fluxo de trabalho. Você também pode baixar vários de uma vez em Resultados.',
+    title: 'O PDF é enviado automaticamente',
+    body: 'Escolha PDF conectado ao configurar para onde o Formester envia as respostas do formulário. Ele vai anexado à sua notificação ou à resposta automática para quem respondeu, aparece na página de agradecimento, é salvo no Google Drive ou segue como link em um webhook ou em uma etapa de fluxo de trabalho. Você também pode baixar vários de uma vez em Resultados.',
     mediaHtml: shot(
       'https://formester-strapi.s3.ap-south-1.amazonaws.com/bd22d89e9868cf36_pdf-connected-template.webp',
       800,
@@ -658,7 +658,7 @@ const integrationCards = [
 const pickGuide = {
   heading: 'Formester ou Formstack: qual escolher?',
   intro:
-    'Escolha o Formester se você quer formulários, aprovações e PDFs sem pagar pelo Suite. O Formstack é a melhor opção se a sua equipe trabalha dentro do Salesforce ou precisa de um produto de assinatura.',
+    'Escolha o Formester se você quer formulários, aprovações e PDFs sem pagar pelo Suite. O Formstack é a melhor opção se a sua equipe trabalha dentro do Salesforce ou precisa de uma ferramenta de assinatura eletrônica.',
   cards: [
     {
       icon: IconListChecks,
@@ -746,7 +746,7 @@ const moveSteps = {
     {
       title: 'Confira seu novo formulário do Formester',
       description:
-        'O Formester copia suas perguntas, quebras de página, campos obrigatórios e regras de mostrar ou ocultar. Campos de assinatura, avaliação, matriz, tabela e upload de arquivos também vêm junto. Adicione de novo os campos de pagamento e de produto. Regras que usam E ou OU funcionam a partir do Formester Personal, a US$ 12 por mês no plano anual.',
+        'O Formester copia suas perguntas, quebras de página, campos obrigatórios e regras de mostrar ou ocultar. Campos de assinatura, avaliação, matriz, tabela e upload de arquivos também vêm junto. Adicione de novo os campos de pagamento e de produto e depois atualize as regras que os usam. Regras que usam E ou OU funcionam a partir do Formester Personal, a US$ 12 por mês no plano anual.',
       visual: {
         items: [
           { text: 'Perguntas e páginas', status: 'Importado', done: true },
@@ -911,7 +911,8 @@ useHead({
     { property: 'og:image:height', content: '630' },
     {
       property: 'og:image:alt',
-      content: 'Um PDF de contrato antes e depois de um envio de formulário do Formester preenchê-lo',
+      content:
+        'Contrato em PDF antes e depois do preenchimento automático com as respostas de um formulário do Formester',
     },
     { property: 'article:modified_time', content: '2026-12-29' },
     { name: 'twitter:card', content: 'summary_large_image' },

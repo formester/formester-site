@@ -388,7 +388,7 @@ const docsRows = [
     bullets: [
       { text: 'ID y fecha del envío en cada documento' },
       { text: 'A4, A5 o Carta, con una selección de fuentes y una imagen de fondo' },
-      { text: 'Vista previa con un envío real antes de enviarlo' },
+      { text: 'Vista previa del PDF con respuestas reales antes de enviarlo' },
     ],
     mediaHtml: shot(
       'https://formester-strapi.s3.ap-south-1.amazonaws.com/4912c71a14006d76_blank-vs-filled-contract.webp',
@@ -401,13 +401,13 @@ const docsRows = [
   },
   {
     kicker: 'Entrega',
-    title: 'El PDF sale solo',
-    body: 'Elige PDF conectado en cualquier lugar adonde Formester envíe un envío. Se adjunta a tu notificación o a la respuesta automática para quien respondió, se ofrece en la página de agradecimiento, se guarda en Google Drive o se envía como enlace en un webhook o en un paso de un flujo de trabajo. También puedes descargar muchos a la vez desde Resultados.',
+    title: 'El PDF se envía automáticamente',
+    body: 'Elige PDF conectado al configurar dónde se envían las respuestas del formulario. Se adjunta a tu notificación o a la respuesta automática para quien respondió, se ofrece en la página de agradecimiento, se guarda en Google Drive o se envía como enlace en un webhook o en un paso de un flujo de trabajo. También puedes descargar muchos a la vez desde Resultados.',
     mediaHtml: shot(
       'https://formester-strapi.s3.ap-south-1.amazonaws.com/bd22d89e9868cf36_pdf-connected-template.webp',
       800,
       641,
-      'PDF de resumen de admisión de un cliente generado a partir de un envío de un formulario de Formester',
+      'Resumen en PDF de la admisión de un cliente, generado con las respuestas de un formulario de Formester',
     ),
     link: lp('/features/form-to-pdf/'),
     linkText: 'Convierte cualquier formulario en PDF (en inglés)',
@@ -752,7 +752,7 @@ const moveSteps = {
     {
       title: 'Revisa tu nuevo formulario de Formester',
       description:
-        'Formester copia tus preguntas, saltos de página, campos obligatorios y reglas para mostrar u ocultar. También se pasan los campos de firma, calificación, matriz, tabla y carga de archivos. Agrega de nuevo los campos de pago y de producto. Las reglas que usan Y u O funcionan desde Formester Personal, a US$12 al mes con facturación anual.',
+        'Formester copia tus preguntas, saltos de página, campos obligatorios y reglas para mostrar u ocultar. También se pasan los campos de firma, calificación, matriz, tabla y carga de archivos. Agrega de nuevo los campos de pago y de producto, y luego actualiza las reglas que los usan. Las reglas que usan Y u O funcionan desde Formester Personal, a US$12 al mes con facturación anual.',
       visual: {
         items: [
           { text: 'Preguntas y páginas', status: 'Importado', done: true },

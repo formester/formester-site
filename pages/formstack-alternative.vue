@@ -279,7 +279,7 @@ const whyCards = [
 
 // Section: approvals. Facts and mockup style from pages/features/approvals.vue.
 const approvalsTitle = [
-  { text: 'Formstack approvals alternative, ', highlight: false, color: '#475467', bold: false },
+  { text: 'A Formstack approvals alternative, ', highlight: false, color: '#475467', bold: false },
   { text: 'included on every plan', highlight: true, color: '#475467', bold: false },
 ]
 const approvalsDescription =
@@ -313,7 +313,7 @@ const approvalRows = [
     body: 'Your approvers don’t need a Formester account. They click a button in the email, then confirm on a web page.',
     bullets: [
       { text: 'Use Approve and Reject, or add your own choice, such as Request changes' },
-      { text: 'Make a comment optional, required or off' },
+      { text: 'Make comments optional or required, or turn them off' },
       { text: 'Turn on sign-in when only people in your organization should answer' },
     ],
     mediaHtml: mockCard(
@@ -722,7 +722,7 @@ const moveSteps = {
     {
       title: 'Check your new Formester form',
       description:
-        'Formester copies your questions, page breaks, required fields and show or hide rules. Signature, rating, matrix, table and file upload fields come across too. Add payment and product fields again. Rules that use AND or OR run from Formester Personal, at $12 a month billed yearly.',
+        'Formester copies your questions, page breaks, required fields and show or hide rules. Signature, rating, matrix, table and file upload fields come across too. Add payment and product fields again, then update any rules that use them. Rules that use AND or OR run from Formester Personal, at $12 a month billed yearly.',
       visual: {
         items: [
           { text: 'Questions and pages', status: 'Imported', done: true },

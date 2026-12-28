@@ -278,7 +278,7 @@ const whyCards = [
     tag: 'Offre Business',
     tagColor: 'green',
     title: 'Des documents PDF à 45 $, pas à 250 $',
-    body: 'Formstack place les documents dans Suite, à 250 $ par mois. Formester inclut un éditeur PDF dans Business, à 45 $ par mois en facturation annuelle.',
+    body: 'Chez Formstack, la génération de documents est incluse dans Suite, à 250 $ par mois. Formester inclut un éditeur PDF dans Business, à 45 $ par mois en facturation annuelle.',
     link: '#documents',
     linkText: 'Voir comment fonctionnent les documents dans Formester',
   },
@@ -286,7 +286,7 @@ const whyCards = [
     tag: 'Toutes les offres',
     tagColor: 'amber',
     title: 'Des approbations dans l’offre gratuite',
-    body: 'Formstack inclut les approbations à partir de Suite. Formester envoie les demandes d’approbation par e-mail avec toutes les offres, dont 100 exécutions de workflow par mois avec Free.',
+    body: 'Formstack inclut les approbations à partir de Suite. Formester envoie les demandes d’approbation par e-mail avec toutes les offres. L’offre Free inclut 100 exécutions de workflow par mois.',
     link: '#approvals',
     linkText: 'Voir comment fonctionnent les approbations dans Formester',
   },
@@ -361,7 +361,7 @@ const approvalRows = [
 // Section: documents. Facts from the PDF Editor on formester-app origin/master (Business plan only).
 const docsTitle = [
   { text: 'Une alternative à Formstack Documents (WebMerge) ', highlight: false, color: '#475467', bold: false },
-  { text: 'qui vit dans vos formulaires', highlight: true, color: '#475467', bold: false },
+  { text: 'intégrée à vos formulaires', highlight: true, color: '#475467', bold: false },
 ]
 const docsDescription =
   'Formstack Documents s’appelait auparavant WebMerge. L’outil remplit des documents avec les données que vous collectez, et Formstack Suite inclut 250 envois de documents par mois. Dans Formester, chaque formulaire a son propre éditeur PDF : vous créez le formulaire et son PDF au même endroit. L’éditeur PDF fait partie de Formester Business, à 45 $ par mois en facturation annuelle.'
@@ -399,8 +399,8 @@ const docsRows = [
   },
   {
     kicker: 'Envoi',
-    title: 'Le PDF part tout seul',
-    body: 'Choisissez Connected PDF partout où Formester envoie un envoi de formulaire. Le PDF est joint à votre notification ou à la réponse automatique du répondant, proposé sur la page de remerciement, enregistré dans Google Drive, ou envoyé sous forme de lien dans un webhook ou une étape de workflow. Vous pouvez aussi en télécharger plusieurs à la fois depuis Résultats.',
+    title: 'Le PDF est envoyé automatiquement',
+    body: 'Choisissez Connected PDF lorsque vous configurez l’envoi des réponses du formulaire. Le PDF est joint à votre notification ou à l’e-mail automatique envoyé au répondant, proposé sur la page de remerciement, enregistré dans Google Drive, ou envoyé sous forme de lien dans un webhook ou une étape de workflow. Vous pouvez aussi en télécharger plusieurs à la fois depuis Résultats.',
     mediaHtml: shot(
       'https://formester-strapi.s3.ap-south-1.amazonaws.com/bd22d89e9868cf36_pdf-connected-template.webp',
       800,
@@ -579,7 +579,7 @@ const featureComparison = {
           label: 'HIPAA',
           ours: [
             { text: 'Formulaires HIPAA (en anglais)', href: lp('/hipaa-compliant-form-builder/') },
-            ' avec Enterprise, avec un BAA signé',
+            ' dans l’offre Enterprise, avec un BAA signé',
           ],
           theirs: 'Option payante pour Forms et Suite',
         },
@@ -753,7 +753,7 @@ const moveSteps = {
     {
       title: 'Vérifiez votre nouveau formulaire Formester',
       description:
-        'Formester copie vos questions, sauts de page, champs obligatoires et règles d’affichage. Les champs de signature, de notation, de grille matricielle, de tableau et d’import de fichiers sont repris aussi. Rajoutez les champs de paiement et de produit. Les règles qui utilisent ET ou OU fonctionnent à partir de Formester Personal, à 12 $ par mois en facturation annuelle.',
+        'Formester copie vos questions, sauts de page, champs obligatoires et règles d’affichage. Les champs de signature, de notation, de grille matricielle, de tableau et d’import de fichiers sont repris aussi. Rajoutez les champs de paiement et de produit, puis mettez à jour les règles qui les utilisent. Les règles qui utilisent ET ou OU fonctionnent à partir de Formester Personal, à 12 $ par mois en facturation annuelle.',
       visual: {
         items: [
           { text: 'Questions et pages', status: 'Importé', done: true },
@@ -861,7 +861,7 @@ const faqList = [
   {
     id: 5,
     header: 'Quels sont les inconvénients de Formstack ?',
-    body: 'Les principaux inconvénients de Formstack sont son prix et les limites de ses offres. Formstack n’a pas d’offre gratuite. Formstack Forms autorise 1 utilisateur créateur, 25 formulaires et 1 000 envois par formulaire. Les approbations et les documents demandent Suite, à 250 $ par mois en facturation annuelle.',
+    body: 'Les principaux inconvénients de Formstack sont son prix et les limites de ses offres. Formstack n’a pas d’offre gratuite. Formstack Forms autorise 1 utilisateur créateur, 25 formulaires et 1 000 envois par formulaire. Les approbations et la génération de documents nécessitent l’offre Suite, à 250 $ par mois en facturation annuelle.',
   },
   {
     id: 6,

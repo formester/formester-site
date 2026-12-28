@@ -44,8 +44,8 @@
           </tbody>
         </table>
         <p class="fsa-pricing__note">
-          Der Wechsel von Formstack Suite zu Formester Business spart laut Listenpreis 2.460 $ im Jahr (3.000 $ statt
-          540 $, bei jährlicher Zahlung). Formester Personal, für 12 $ im Monat bei jährlicher Zahlung, entfernt unser
+          Der Wechsel von Formstack Suite zu Formester Business spart laut Listenpreis 2.460 $ im Jahr (540 $ statt
+          3.000 $ bei jährlicher Zahlung). Formester Personal, für 12 $ im Monat bei jährlicher Zahlung, entfernt unser
           Branding und ergänzt erweiterte Logik. Hier finden Sie die
           <NuxtLink :to="lp('/pricing/')">Preise von Formester</NuxtLink>. Alle Preise sind in US-Dollar angegeben.
         </p>
@@ -268,7 +268,7 @@ const whyCards = [
     tag: 'Business-Tarif',
     tagColor: 'blue',
     title: 'Platz für das ganze Team',
-    body: 'Formstack Forms enthält 1 Nutzer, der Formulare erstellen kann, Suite enthält 3. Formester Business enthält 25 Teammitglieder, und sie können dasselbe Formular gemeinsam bearbeiten.',
+    body: 'Mit Formstack Forms kann 1 Nutzer Formulare erstellen, mit Suite sind es 3. Formester Business enthält 25 Teammitglieder, und sie können dasselbe Formular gemeinsam bearbeiten.',
     link: lp('/features/collaborative-forms/'),
     linkText: 'Zusammenarbeit in Echtzeit (Englisch)',
   },
@@ -322,7 +322,7 @@ const approvalRows = [
   },
   {
     kicker: 'Entscheiden',
-    title: 'Die Entscheidung fällt direkt aus der E-Mail',
+    title: 'Freigabe direkt über die E-Mail',
     body: 'Wer freigibt, braucht kein Formester-Konto. Ein Klick auf einen Button in der E-Mail, dann die Bestätigung auf einer Webseite.',
     bullets: [
       {
@@ -369,7 +369,7 @@ const docsRows = [
   {
     kicker: 'Gestalten',
     title: 'Starten Sie mit einer leeren Seite, Ihrem PDF oder KI',
-    body: 'Öffnen Sie den PDF-Editor in Ihrem Formular und wählen Sie den Einstieg. Laden Sie den Vertrag oder das Briefpapier hoch, das Sie schon nutzen, als Grundlage, oder beschreiben Sie das Dokument, und die KI erstellt einen ersten Entwurf, der mit Ihren Feldern verknüpft ist.',
+    body: 'Öffnen Sie den PDF-Editor in Ihrem Formular und wählen Sie den Einstieg. Laden Sie Ihren bisherigen Vertrag oder Ihr Briefpapier als Grundlage hoch. Oder beschreiben Sie das Dokument, dann erstellt die KI einen ersten Entwurf, der mit Ihren Feldern verknüpft ist.',
     mediaHtml: shot(
       'https://formester-strapi.s3.ap-south-1.amazonaws.com/f810e3fb01516ce9_pdf-editor-start-options.webp',
       1280,
@@ -399,7 +399,7 @@ const docsRows = [
   },
   {
     kicker: 'Zustellen',
-    title: 'Das PDF geht von selbst raus',
+    title: 'Das PDF wird automatisch versendet',
     body: 'Wählen Sie „Verbundenes PDF“ überall dort, wo Formester eine Einreichung versendet. Es wird an Ihre Benachrichtigung oder die Autoresponder-Mail an die Befragten angehängt, auf der Dankeseite zum Download angeboten, in Google Drive gespeichert oder als Link in einem Webhook oder Workflow-Schritt gesendet. Viele PDFs lassen sich auch gleichzeitig aus den Ergebnissen herunterladen.',
     mediaHtml: shot(
       'https://formester-strapi.s3.ap-south-1.amazonaws.com/bd22d89e9868cf36_pdf-connected-template.webp',
@@ -679,7 +679,7 @@ const pickGuide = {
       icon: IconUsersPlus,
       title: 'Mehr als drei Personen erstellen Formulare',
       paragraphs: [
-        'Wählen Sie Formester Business, das 25 Teammitglieder enthält. Formstack Suite enthält 3 Nutzer, die Formulare erstellen können, weitere können Sie dazukaufen.',
+        'Wählen Sie Formester Business mit Platz für 25 Teammitglieder. Formstack Suite enthält 3 Nutzer, die Formulare erstellen können, weitere können Sie dazukaufen.',
       ],
     },
     {
@@ -747,7 +747,7 @@ const moveSteps = {
     {
       title: 'Neues Formester-Formular prüfen',
       description:
-        'Formester kopiert Ihre Fragen, Seitenumbrüche, Pflichtfelder und die Regeln zum Ein- und Ausblenden. Auch Felder für Unterschrift, Bewertung, Matrix, Tabelle und Datei-Upload werden übernommen. Zahlungs- und Produktfelder legen Sie neu an. Regeln mit UND oder ODER laufen ab Formester Personal, für 12 $ im Monat bei jährlicher Zahlung.',
+        'Formester kopiert Ihre Fragen, Seitenumbrüche, Pflichtfelder und die Regeln zum Ein- und Ausblenden. Auch Felder für Unterschrift, Bewertung, Matrix, Tabelle und Datei-Upload werden übernommen. Zahlungs- und Produktfelder legen Sie neu an und passen dann die Regeln an, die sie verwenden. Regeln mit UND oder ODER laufen ab Formester Personal, für 12 $ im Monat bei jährlicher Zahlung.',
       visual: {
         items: [
           { text: 'Fragen und Seiten', status: 'Importiert', done: true },
