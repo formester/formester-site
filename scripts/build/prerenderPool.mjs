@@ -38,10 +38,14 @@ export function createPrerenderPool(app, entry, size) {
     },
     async closePrerenderer() {
       // Nitro only logs a page that throws, so a crashed worker has to fail the build here or its pages go missing.
-      await ready
+      const startError = await ready.then(
+        () => null,
+        (error) => error,
+      )
       const crash = workers.map((worker) => worker.failure()).find(Boolean)
       await Promise.all(workers.map((worker) => worker.stop()))
       if (crash) throw new Error(`A prerender worker crashed: ${crash.message}`, { cause: crash })
+      if (startError) throw startError
       await app.closePrerenderer()
     },
   }
@@ -138,7 +142,11 @@ async function serveRenders() {
         [body],
       )
     } catch (error) {
-      parentPort.postMessage({ id, error: new Error(`${url}: ${error?.message || error}`) })
+      parentPort.postMessage({
+        id,
+        error: new Error(`${url}: ${error?.message || error}`),
+        rateLimited: globalThis.__rateLimitedRequests?.splice(0),
+      })
     }
   })
 }
