@@ -346,10 +346,10 @@ const featuresTitle = [
 ]
 const featureCards = [
   {
-    tag: 'Plano Personal',
-    tagColor: 'blue',
+    tag: 'Plano Free',
+    tagColor: 'violet',
     title: 'Lógica condicional',
-    body: 'Mostre, oculte ou pule perguntas com base em respostas anteriores.',
+    body: 'Mostre ou oculte perguntas com base em respostas anteriores. Saltos entre páginas e regras E/OU estão no plano Personal.',
     link: lp('/features/conditional-logic/'),
     linkText: 'Lógica condicional',
   },

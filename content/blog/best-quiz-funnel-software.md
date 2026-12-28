@@ -15,7 +15,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/best_quiz
 metaImage: []
 jsonld: []
 createdAt: "2026-07-09T14:52:42.056Z"
-updatedAt: "2026-12-13T00:00:00.000Z"
+updatedAt: "2026-12-28T00:00:00.000Z"
 publishedAt: "2026-08-20T05:14:58.494Z"
 ---
 ![8 best quiz funnel software compared for 2026](https://formester-strapi.s3.ap-south-1.amazonaws.com/best_quiz_funnel_software_c28285a266.png)
@@ -66,7 +66,7 @@ publishedAt: "2026-08-20T05:14:58.494Z"
 
 <p>Formester never counts responses, which is an unusual position in a category that mostly prices by leads captured. You can build scored or outcome funnels from a prompt or PDF with Formester's <a href="/ai-quiz-maker/">AI quiz maker</a>.</p>
 
-<p>Quiz auto-scoring is included on the free plan, along with drop-off analytics that show which question loses people. Conditional logic, which is what branches a quiz toward different outcomes, arrives on the Personal plan at $13 a month.</p>
+<p>Quiz auto-scoring is included on the free plan, along with drop-off analytics that show which question loses people. The free plan can also show or hide questions based on an answer. Outcome quizzes, which give each person a result based on their answers, are free too. Page skips, and rules that pick the thank-you page, start on the Personal plan at $13 a month.</p>
 
 <p>For a campaign whose response volume you cannot predict, that flat pricing changes the risk. A quiz that performs well does not create a billing problem.</p>
 
@@ -74,7 +74,7 @@ publishedAt: "2026-08-20T05:14:58.494Z"
 <table>
 <thead><tr><th>Strengths</th><th>Weaknesses</th></tr></thead>
 <tbody>
-<tr><td>No response or lead cap on any plan</td><td>Conditional logic starts on the paid Personal plan</td></tr>
+<tr><td>No response or lead cap on any plan</td><td>Page skips and rules that pick the thank-you page start on the paid Personal plan</td></tr>
 <tr><td>Quiz auto-scoring on the free plan</td><td>No purpose-built outcome-page designer</td></tr>
 <tr><td>Drop-off analytics show where people abandon</td><td>Fewer marketing integrations than the specialists</td></tr>
 <tr><td>Payments on the free plan</td><td>14 G2 reviews, a small sample</td></tr>
@@ -88,7 +88,7 @@ publishedAt: "2026-08-20T05:14:58.494Z"
 <thead><tr><th>Plan</th><th>What you get</th></tr></thead>
 <tbody>
 <tr><td>Free</td><td>$0. Unlimited forms and responses, auto-scoring, analytics</td></tr>
-<tr><td>Personal</td><td>$13/mo ($12/mo billed yearly). Adds conditional logic</td></tr>
+<tr><td>Personal</td><td>$13/mo ($12/mo billed yearly). Adds advanced conditional logic</td></tr>
 <tr><td>Business</td><td>$49/mo ($45/mo billed yearly). Adds custom domain and 25 seats</td></tr>
 </tbody>
 </table>
@@ -384,7 +384,7 @@ publishedAt: "2026-08-20T05:14:58.494Z"
 <div style="background: #F5F3FF; border: 1px solid #E9D5FF; border-radius: 24px; padding: clamp(28px, 5vw, 56px) clamp(20px, 4vw, 48px); margin: 40px 0; text-align: center; font-family: inherit;">
 <div style="display: inline-block; background: #FFFFFF; border: 1px solid #E9D5FF; border-radius: 9999px; padding: 6px 16px; font-size: 12px; font-weight: 700; color: #6941C6; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 22px;">Formester</div>
 <h3 style="color: #0F172A !important; font-size: clamp(24px, 3.4vw, 36px); line-height: 1.2; font-weight: 700; margin: 0 auto 14px; max-width: 720px; font-family: inherit;">Build a quiz funnel without per-response caps</h3>
-<p style="color: #475467; font-size: clamp(15px, 1.5vw, 17px); line-height: 1.55; margin: 0 auto 28px; max-width: 600px; font-family: inherit;">Formester's free plan ships quiz auto-scoring, all field types, drop-off analysis and unlimited responses. Add conditional logic on Personal for full outcome branching.</p>
+<p style="color: #475467; font-size: clamp(15px, 1.5vw, 17px); line-height: 1.55; margin: 0 auto 28px; max-width: 600px; font-family: inherit;">Formester's free plan ships quiz auto-scoring, outcome quizzes, all field types, drop-off analysis and unlimited responses. Personal adds page skips and AND/OR rules.</p>
 <p style="margin: 0;"><a href="https://app.formester.com/users/sign_up" style="display: inline-block; background: #7f56d9 !important; color: #ffffff !important; text-decoration: none !important; padding: 14px 28px; border-radius: 9999px; font-weight: 600; font-size: 16px; font-family: inherit;">Try Formester free <span aria-hidden="true" style="margin-left: 4px;">&rarr;</span></a></p>
 <p style="margin: 22px 0 0; font-size: 13px; color: #697586; font-family: inherit;">Free forever plan <span style="color: #C4B5FD;">&bull;</span> No credit card <span style="color: #C4B5FD;">&bull;</span> Setup in 2 minutes</p>
 </div>
@@ -605,8 +605,8 @@ color: var(--p-fg-3);
 <li class="fmstr-cmp-qfs-exit__item">
 <span class="fmstr-cmp-qfs-exit__ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M6 9v6"/><path d="M18 9a9 9 0 0 1-9 9"/><circle cx="18" cy="6" r="3"/></svg></span>
 <span>
-<h3 class="fmstr-cmp-qfs-exit__item-title">Scoring and branching from $12</h3>
-<p class="fmstr-cmp-qfs-exit__item-body">Conditional logic starts on Personal, billed annually</p>
+<h3 class="fmstr-cmp-qfs-exit__item-title">Free scoring, advanced logic from $12 a month</h3>
+<p class="fmstr-cmp-qfs-exit__item-body">Advanced conditional logic starts on Personal, billed annually</p>
 </span>
 </li>
 <li class="fmstr-cmp-qfs-exit__item">

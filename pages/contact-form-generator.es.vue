@@ -151,7 +151,7 @@
                   <h3 class="fmstr-cmp-cfg-3ways__title">Genera con IA</h3>
                   <p class="fmstr-cmp-cfg-3ways__body">
                     Escribe qué datos debe recoger tu formulario de contacto. Nuestra IA elige los tipos de campo
-                    adecuados, configura la validación y agrega la lógica de enrutamiento. Listo en 30 segundos.
+                    adecuados y configura la validación. Listo en 30 segundos.
                   </p>
                 </div>
 

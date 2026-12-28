@@ -908,7 +908,7 @@
                       <span class="fmstr-cmp-qua-pricing__tier-cost">$13/mo</span>
                     </div>
                     <p class="fmstr-cmp-qua-pricing__tier-body">
-                      Everything in Free, plus remove branding, conditional logic + rules, redirect on completion,
+                      Everything in Free, plus remove branding, advanced conditional logic, redirect on completion,
                       backend-only forms, GTM + GA4, SEO meta tags, email verification, custom scripts.
                     </p>
                   </div>

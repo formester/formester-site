@@ -29,7 +29,8 @@ export const WORDS = {
   'Payment collection': 'Encaissement des paiements',
   'Everything in Free': 'Tout ce qu’inclut Free',
   'Remove all branding': 'Suppression de la marque Formester',
-  'Conditional logic and rules': 'Logique conditionnelle et règles',
+  'Basic conditional logic': 'Logique conditionnelle de base',
+  'Advanced conditional logic': 'Logique conditionnelle avancée',
   'Unlimited Google Sheets': 'Google Sheets illimité',
   'Backend only forms': 'Formulaires backend uniquement',
   'Connect to GTM & GA4': 'Connexion à GTM et GA4',
@@ -70,7 +71,7 @@ export const WORDS = {
   Support: 'Support',
 
   // Comparison table: values
-  // "Sans limite" and "Basique"/"Avancée" agree with every row they sit in
+  // "Sans limite", "De base" and "Niveau avancé" fit every row they sit in
   // (Nombre de formulaires, Réponses, Webhooks; Protection antispam, Statistiques des formulaires).
   // Amounts use a no-break space before "$", like the prices below.
   Unlimited: 'Sans limite',
@@ -83,7 +84,7 @@ export const WORDS = {
   Basic: 'De base',
   'AI powered': 'Par IA',
   'Adaptive AI': 'IA adaptative',
-  Advanced: 'Avancées',
+  Advanced: 'Niveau avancé',
   '100 MB': '100 Mo',
   '1 GB': '1 Go',
   '50 GB': '50 Go',
@@ -118,7 +119,8 @@ export const WORDS = {
   'AI Powered Spam Protection': 'Protection antispam par IA',
   'Block all kinds of spam with powerful AI detection': 'Bloquez tous les types de spam grâce à une détection par IA',
   'Conditional logic': 'Logique conditionnelle',
-  'Show or hide fields based on user input': 'Affichez ou masquez des champs selon les réponses',
+  'Show or hide fields. Advanced adds AND/OR, page skips and calculations':
+    'Affichez ou masquez des champs. Avec la logique avancée, combinez des conditions avec ET/OU, sautez des pages et faites des calculs',
   'Pre-built Themes': 'Thèmes prêts à l’emploi',
   'Ready-to-use form templates': 'Modèles de formulaires prêts à l’emploi',
   'Collect E-signatures': 'Signatures électroniques',

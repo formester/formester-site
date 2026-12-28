@@ -968,7 +968,7 @@ const c0_buttons = [
   {
     id: 1652,
     link: 'https://app.formester.com/users/sign_up',
-    text: "Get Started — It's Free",
+    text: 'Get started free',
     type: 'Primary',
     showArrow: true,
   },
@@ -1930,7 +1930,7 @@ const c12_ctaValue = {
     {
       id: 338,
       link: 'https://app.formester.com/users/sign_up',
-      text: 'Get Started–It’s Free!',
+      text: 'Get started free',
       type: 'Primary',
       showArrow: null,
     },
@@ -2027,7 +2027,7 @@ const c13_faqList = [
   {
     id: 2559,
     header: 'Is conditional logic on the free plan?',
-    body: 'No. Conditional logic, including writing rules with AI, is on the Personal plan and up, from $12/month billed yearly. The Free plan covers form building and AI form generation.',
+    body: 'Yes, for basic conditional logic. On the Free plan, you can write rules with AI or build them by hand to show or hide questions, one condition per rule. AND/OR conditions, page skips and calculations are on the Personal plan and up, from $12/month billed yearly. The AI can write any rule your plan includes.',
     body_markdown: null,
     list: [],
   },

@@ -150,7 +150,7 @@ const c0_tabCardContent = [
       {
         id: 48,
         featureTitle:
-          'Receba pagamentos e arquivos no plano Free. A lógica condicional está disponível a partir do plano Personal.',
+          'Receba pagamentos e arquivos no plano Free. A lógica básica para mostrar ou ocultar perguntas também é gratuita, e a lógica avançada começa no plano Personal.',
         icon: {
           id: 2709,
           imageAlt: 'ícone de confirmação',
@@ -498,7 +498,7 @@ const compareTables = [
     rows: [
       { label: 'Formulários', values: ['Ilimitados', 'Ilimitados'] },
       { label: 'Respostas', values: ['Ilimitadas', '10 por mês'] },
-      { label: 'Lógica condicional', values: ['A partir do Personal, US$ 12/mês', 'Incluída'] },
+      { label: 'Lógica condicional', values: ['Mostrar ou ocultar perguntas', 'Incluída'] },
       { label: 'Campos ocultos', values: ['Incluídos', 'Incluídos'] },
       { label: 'Criação de formulários com IA', values: ['2 formulários por dia', 'Incluída'] },
       { label: 'Pagamentos com Stripe ou PayPal', values: ['Incluídos', 'Só em planos pagos'] },
@@ -1844,9 +1844,9 @@ const c13_faqList = [
   {
     id: 1090,
     header: 'Posso testar o Formester antes de pagar?',
-    body: 'Pode. O plano Free do Formester inclui formulários e respostas ilimitados, upload de arquivos e recebimento de pagamentos. A lógica condicional está disponível a partir do plano Personal.',
+    body: 'Pode. O plano Free do Formester inclui formulários e respostas ilimitados, upload de arquivos e recebimento de pagamentos. A lógica básica para mostrar ou ocultar perguntas também é gratuita, e a lógica avançada começa no plano Personal.',
     body_markdown:
-      'Pode. O plano Free do Formester inclui formulários e respostas ilimitados, upload de arquivos e recebimento de pagamentos. A lógica condicional está disponível a partir do plano Personal.',
+      'Pode. O plano Free do Formester inclui formulários e respostas ilimitados, upload de arquivos e recebimento de pagamentos. A lógica básica para mostrar ou ocultar perguntas também é gratuita, e a lógica avançada começa no plano Personal.',
     list: [],
   },
   {

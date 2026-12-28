@@ -334,10 +334,10 @@ const featuresTitle = [
 ]
 const featureCards = [
   {
-    tag: 'Personal plan',
-    tagColor: 'blue',
+    tag: 'Free plan',
+    tagColor: 'violet',
     title: 'Conditional logic',
-    body: 'Show, hide or skip questions based on earlier answers.',
+    body: 'Show or hide questions based on earlier answers. Page skips and AND/OR rules are on the Personal plan.',
     link: '/features/conditional-logic/',
     linkText: 'Conditional logic',
   },

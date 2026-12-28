@@ -118,11 +118,12 @@
           <li class="gfa-step">
             <h3 class="gfa-step__title">Ergänzen, was Google Forms nicht konnte</h3>
             <p>
-              Fügen Sie ein <NuxtLink :to="lp('/features/online-payments/')">Zahlungsfeld</NuxtLink> hinzu (Free) oder
-              aktivieren Sie die E-Mail-Verifizierung und die bedingte Logik (beides Personal). Teilen Sie dann den
-              neuen Link oder betten Sie das Formular auf Ihrer Website ein. Wenn Ihr Team noch mit einer Tabelle
-              arbeitet, <NuxtLink :to="lp('/integrations/google-sheets/')">verbinden Sie Google Sheets</NuxtLink>, und
-              neue Antworten landen weiterhin dort.
+              Fügen Sie ein <NuxtLink :to="lp('/features/online-payments/')">Zahlungsfeld</NuxtLink> oder Regeln hinzu,
+              die Fragen ein- oder ausblenden (beides Free), oder aktivieren Sie die E-Mail-Verifizierung (Personal).
+              Teilen Sie dann den neuen Link oder betten Sie das Formular auf Ihrer Website ein. Wenn Ihr Team noch mit
+              einer Tabelle arbeitet,
+              <NuxtLink :to="lp('/integrations/google-sheets/')">verbinden Sie Google Sheets</NuxtLink>, und neue
+              Antworten landen weiterhin dort.
             </p>
           </li>
         </ol>
@@ -389,7 +390,7 @@ const compareGroups = [
       },
       {
         label: 'Bedingte Logik',
-        us: 'Fragen ein- oder ausblenden, zu Pflichtfragen machen, Seiten überspringen und Summen ändern. Personal, 12 $/Monat',
+        us: 'Fragen ein- oder ausblenden, Free. Zu Pflichtfragen machen, Seiten überspringen und Summen ändern: Personal, 12 $/Monat',
         google: 'Zu einem Abschnitt springen, abhängig von einer Antwort',
       },
       { label: 'Berechnungen', us: 'Berechnungsfeld, Free', google: 'Nicht verfügbar' },
@@ -576,7 +577,7 @@ const faqList = [
   {
     id: 3,
     header: 'Kann ich meine Google Formulare in Formester importieren?',
-    body: 'Ja, in jedem Tarif. Klicken Sie auf Create new, dann auf Import Form, wählen Sie Google Forms, verbinden Sie Ihr Google-Konto und wählen Sie die Formulare im Dateiauswahlfenster von Google aus. Formester baut die Fragen, Abschnitte, Sprünge zwischen Abschnitten, Bilder, YouTube-Videos und die Quiz-Bewertung für Auswahlfragen nach. Abschnittssprünge sind bedingte Logik und funktionieren deshalb erst im Personal-Tarif. Ihre bisherigen Antworten bleiben in Google Forms und Google Sheets.',
+    body: 'Ja, in jedem Tarif. Klicken Sie auf Create new, dann auf Import Form, wählen Sie Google Forms, verbinden Sie Ihr Google-Konto und wählen Sie die Formulare im Dateiauswahlfenster von Google aus. Formester baut die Fragen, Abschnitte, Sprünge zwischen Abschnitten, Bilder, YouTube-Videos und die Quiz-Bewertung für Auswahlfragen nach. Abschnittssprünge sind erweiterte bedingte Logik und funktionieren deshalb erst im Personal-Tarif. Ihre bisherigen Antworten bleiben in Google Forms und Google Sheets.',
   },
   {
     id: 4,

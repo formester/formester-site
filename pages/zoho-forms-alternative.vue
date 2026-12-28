@@ -415,7 +415,7 @@
                     <tr>
                       <td><span class="fmstr-cmp-zoh-pricing__tier">Entry paid</span></td>
                       <td class="fmstr-cmp-zoh-pricing__cell--formester">
-                        Personal · $12/mo annual, unlimited responses, conditional logic, brand removal
+                        Personal · $12/mo annual, unlimited responses, advanced conditional logic, brand removal
                       </td>
                       <td>Basic · $10/mo annual ($12/mo monthly), 10,000 submissions/mo</td>
                       <td class="fmstr-cmp-zoh-pricing__note">Zoho is $2/mo cheaper at annual</td>
@@ -501,12 +501,16 @@
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-paid__attr">Conditional logic depth</td>
-                      <td class="fmstr-cmp-zoh-paid__cell--formester">Full field-level rules (Personal+)</td>
+                      <td class="fmstr-cmp-zoh-paid__cell--formester">
+                        Show/hide on Free, full field-level rules on Personal+
+                      </td>
                       <td>Yes (free and up)</td>
                     </tr>
                     <tr>
                       <td class="fmstr-cmp-zoh-paid__attr">Calculations and scoring</td>
-                      <td class="fmstr-cmp-zoh-paid__cell--formester">Quiz auto-scoring (free); calc on paid</td>
+                      <td class="fmstr-cmp-zoh-paid__cell--formester">
+                        Quiz scoring and calculation fields on Free, calculations in rules on Personal
+                      </td>
                       <td>Yes</td>
                     </tr>
                     <tr>
@@ -642,10 +646,10 @@
                   </span>
                   <h3 class="fmstr-cmp-zoh-lio__title">Conditional logic that actually branches.</h3>
                   <p class="fmstr-cmp-zoh-lio__body">
-                    Field-level show / hide / require / route rules across multiple inputs, plus calculations and
-                    route-on-submit. Unlocks on Personal at $12 per month, billed annually. Zoho Forms ships conditional
-                    logic on the free plan, with deeper logic and approval workflows on Standard at about $25 per month
-                    annual and up.
+                    Field-level show / hide rules are on Free. Require / route rules across multiple inputs, plus
+                    calculations and route-on-submit, unlock on Personal at $12 per month, billed annually. Zoho Forms
+                    ships conditional logic on the free plan, with deeper logic and approval workflows on Standard at
+                    about $25 per month annual and up.
                   </p>
                   <div class="fmstr-cmp-zoh-lio__compare">
                     <div class="fmstr-cmp-zoh-lio__row">
@@ -665,7 +669,7 @@
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
                       <span class="fmstr-cmp-zoh-lio__value"
-                        >Field-level rules, calculations, route-on-submit (Personal+)</span
+                        >Show/hide on Free. AND/OR, calculations, route-on-submit on Personal+</span
                       >
                     </div>
                     <div class="fmstr-cmp-zoh-lio__row">
@@ -1010,10 +1014,10 @@
                       <path d="M6 12h12" />
                       <line x1="12" y1="12" x2="12" y2="15" /></svg
                   ></span>
-                  <h3 class="fmstr-cmp-zoh-why-pick__title">Conditional logic on Personal at $12/mo annual</h3>
+                  <h3 class="fmstr-cmp-zoh-why-pick__title">Conditional logic on Free, advanced from $12/mo annual</h3>
                   <p class="fmstr-cmp-zoh-why-pick__body">
-                    Field-level rules across inputs, not just section branching. Show, hide, skip, route, calculate.
-                    Personal at $12/mo annual.
+                    Field-level rules, not just section branching. Show or hide questions on Free. Personal at $12/mo
+                    annual adds AND/OR conditions, page skips, routing and calculations.
                   </p>
                 </article>
                 <article class="fmstr-cmp-zoh-why-pick__card">
@@ -1165,7 +1169,7 @@
                   <h3 class="fmstr-cmp-zoh-switch__title">Rebuild with the AI form generator.</h3>
                   <p class="fmstr-cmp-zoh-switch__body">
                     Sign up for Formester (free, no card). Paste your question list or upload a PDF. The AI drafts field
-                    types, conditional logic, and validation. Apply your branding.
+                    types and validation. Add conditional logic in the rule builder and apply your branding.
                   </p>
                   <p class="fmstr-cmp-zoh-switch__hint"><strong>Time:</strong> 10 to 20 minutes per form.</p>
                 </article>
@@ -1340,7 +1344,7 @@
                 >
                   <span class="fmstr-cmp-zfa-templates__badge">24 fields</span>
                   <h3 class="fmstr-cmp-zfa-templates__name">Contact form</h3>
-                  <p class="fmstr-cmp-zfa-templates__desc">Route inquiries with conditional logic on Free.</p>
+                  <p class="fmstr-cmp-zfa-templates__desc">Show follow-up questions with conditional logic on Free.</p>
                   <span class="fmstr-cmp-zfa-templates__cta"
                     >Use template
                     <svg
@@ -1980,9 +1984,9 @@ const c19_faqList = [
   {
     id: 3438,
     header: 'How does Formester pricing compare to Zoho Forms tier by tier?',
-    body: 'Free: Formester gives unlimited responses plus AI on free; Zoho gives 500 submissions but no Zia. Personal at $12 vs Zoho Basic at $10 (billed annually) are within $2; Zoho meters you at 10,000 submissions, Formester stays unmetered and adds branding removal and conditional logic. Business at $45 vs Zoho Standard at $25 (billed annually) is the toughest comparison: Zoho is cheaper per submission at this tier, Formester adds API access, PDF exports, AI multilingual translations, 50 GB storage, and 25 team seats. At the top, Zoho Premium at $90 a month covers 150,000 submissions; Formester Enterprise is custom-priced. Pick on what you actually need at each tier, not on the headline number.',
+    body: 'Free: Formester gives unlimited responses plus AI on free; Zoho gives 500 submissions but no Zia. Personal at $12 vs Zoho Basic at $10 (billed annually) are within $2; Zoho meters you at 10,000 submissions, Formester stays unmetered and adds branding removal and advanced conditional logic. Business at $45 vs Zoho Standard at $25 (billed annually) is the toughest comparison: Zoho is cheaper per submission at this tier, Formester adds API access, PDF exports, AI multilingual translations, 50 GB storage, and 25 team seats. At the top, Zoho Premium at $90 a month covers 150,000 submissions; Formester Enterprise is custom-priced. Pick on what you actually need at each tier, not on the headline number.',
     body_markdown:
-      'Free: Formester gives unlimited responses plus AI on free; Zoho gives 500 submissions but no Zia. Personal at $12 vs Zoho Basic at $10 (billed annually) are within $2; Zoho meters you at 10,000 submissions, Formester stays unmetered and adds branding removal and conditional logic. Business at $45 vs Zoho Standard at $25 (billed annually) is the toughest comparison: Zoho is cheaper per submission at this tier, Formester adds API access, PDF exports, AI multilingual translations, 50 GB storage, and 25 team seats. At the top, Zoho Premium at $90 a month covers 150,000 submissions; Formester Enterprise is custom-priced. Pick on what you actually need at each tier, not on the headline number.',
+      'Free: Formester gives unlimited responses plus AI on free; Zoho gives 500 submissions but no Zia. Personal at $12 vs Zoho Basic at $10 (billed annually) are within $2; Zoho meters you at 10,000 submissions, Formester stays unmetered and adds branding removal and advanced conditional logic. Business at $45 vs Zoho Standard at $25 (billed annually) is the toughest comparison: Zoho is cheaper per submission at this tier, Formester adds API access, PDF exports, AI multilingual translations, 50 GB storage, and 25 team seats. At the top, Zoho Premium at $90 a month covers 150,000 submissions; Formester Enterprise is custom-priced. Pick on what you actually need at each tier, not on the headline number.',
     list: [],
   },
 ]
@@ -2224,7 +2228,7 @@ useJsonld([
             name: 'How does Formester pricing compare to Zoho Forms tier by tier?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Free: Formester gives unlimited responses plus AI on free; Zoho gives 500 submissions but no Zia. Personal at $12 vs Zoho Basic at $10 (billed annually) are within $2; Zoho meters you at 10,000 submissions, Formester stays unmetered and adds branding removal and conditional logic. Business at $45 vs Zoho Standard at $25 (billed annually) is the toughest comparison: Zoho is cheaper per submission at this tier, Formester adds API access, PDF exports, AI multilingual translations, 50 GB storage, and 25 team seats. At the top, Zoho Premium at $90 a month covers 150,000 submissions; Formester Enterprise is custom-priced. Pick on what you actually need at each tier, not on the headline number.',
+              text: 'Free: Formester gives unlimited responses plus AI on free; Zoho gives 500 submissions but no Zia. Personal at $12 vs Zoho Basic at $10 (billed annually) are within $2; Zoho meters you at 10,000 submissions, Formester stays unmetered and adds branding removal and advanced conditional logic. Business at $45 vs Zoho Standard at $25 (billed annually) is the toughest comparison: Zoho is cheaper per submission at this tier, Formester adds API access, PDF exports, AI multilingual translations, 50 GB storage, and 25 team seats. At the top, Zoho Premium at $90 a month covers 150,000 submissions; Formester Enterprise is custom-priced. Pick on what you actually need at each tier, not on the headline number.',
               '@type': 'Answer',
             },
           },

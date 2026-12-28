@@ -42,7 +42,7 @@ Through a **[comprehensive review of Formster](https://reviews.financesonline.co
 
 **Easy to Use Interface:** Our drag-and-drop editor makes form building a breeze, even for those without coding expertise.
 
-**Advanced Features:** Formester offers a wide range of powerful features, including conditional logic, automatic email notifications, file uploads, and more – all included in our free plan.
+**Advanced Features:** Formester's free plan includes basic conditional logic, automatic email notifications and file uploads.
 
 **Beautiful Templates:** Choose from various pre-designed templates to quickly create professional-looking forms for any purpose.
 

@@ -852,7 +852,7 @@
                       ><span class="fmstr-cmp-gvm-pricing__tier-cost">$13/mo</span>
                     </div>
                     <p class="fmstr-cmp-gvm-pricing__tier-body">
-                      Everything in Free, plus remove branding, conditional logic and rules, redirect on completion, GTM
+                      Everything in Free, plus remove branding, advanced conditional logic, redirect on completion, GTM
                       and GA4, SEO meta tags.
                     </p>
                   </div>
@@ -878,7 +878,7 @@
                   </div>
                 </div>
                 <p class="fmstr-cmp-gvm-pricing__foot">
-                  <strong>Unlimited responses on every tier.</strong> Real branching and payments start on the free
+                  <strong>Unlimited responses on every tier.</strong> Show and hide rules and payments start on the free
                   plan, with no per-user maths.
                 </p>
                 <a href="https://app.formester.com/users/sign_up" class="fmstr-cmp-gvm-pricing__cta">Sign Up Free</a>
@@ -1837,8 +1837,8 @@
                 Try the option that branches properly
               </h2>
               <p class="fmstr-cmp-gvm-cta__sub">
-                Free forever, unlimited forms and responses, real conditional logic, and payments on the free plan. Two
-                minutes to sign up, no credit card.
+                Free forever, unlimited forms and responses, rules that show or hide single questions, and payments on
+                the free plan. Two minutes to sign up, no credit card.
               </p>
 
               <a href="https://app.formester.com/users/sign_up" class="fmstr-cmp-gvm-cta__btn"

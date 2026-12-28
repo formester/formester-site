@@ -399,7 +399,7 @@ const useCaseCards = [
     tag: 'Investigación',
     tagColor: 'rose',
     title: 'Equipos de investigación y UX',
-    body: 'Muestra las preguntas sobre grabación solo a quienes aceptan que los graben, con lógica condicional en el plan Personal.',
+    body: 'Muestra las preguntas sobre grabación solo a quienes aceptan que los graben, con lógica condicional en el plan Free.',
     link: lp('/features/conditional-logic/'),
     linkText: 'Lógica condicional',
   },

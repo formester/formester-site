@@ -146,7 +146,7 @@ const c0_tabCardContent = [
       {
         id: 48,
         featureTitle:
-          'Collect payments and accept file uploads on the Free plan. Conditional logic starts on the Personal plan.',
+          'Collect payments and accept file uploads on the Free plan. Basic show/hide logic is free too, and advanced logic starts on the Personal plan.',
         icon: {
           id: 2709,
           imageAlt: 'check icon',
@@ -495,7 +495,7 @@ const compareTables = [
     rows: [
       { label: 'Forms', values: ['Unlimited', 'Unlimited'] },
       { label: 'Responses', values: ['Unlimited', '10 per month'] },
-      { label: 'Conditional logic', values: ['From Personal, $12/mo', 'Included'] },
+      { label: 'Conditional logic', values: ['Show or hide questions', 'Included'] },
       { label: 'Hidden fields', values: ['Included', 'Included'] },
       { label: 'AI form creation', values: ['2 forms a day', 'Included'] },
       { label: 'Payments with Stripe or PayPal', values: ['Included', 'Paid plans only'] },
@@ -1835,9 +1835,9 @@ const c13_faqList = [
   {
     id: 1090,
     header: 'Can I try Formester before paying?',
-    body: "Yes. Formester's Free plan includes unlimited forms and responses, file uploads, and payment collection. Conditional logic starts on the Personal plan.",
+    body: "Yes. Formester's Free plan includes unlimited forms and responses, file uploads, and payment collection. Basic show/hide logic is free too, and advanced logic starts on the Personal plan.",
     body_markdown:
-      "Yes. Formester's Free plan includes unlimited forms and responses, file uploads, and payment collection. Conditional logic starts on the Personal plan.",
+      "Yes. Formester's Free plan includes unlimited forms and responses, file uploads, and payment collection. Basic show/hide logic is free too, and advanced logic starts on the Personal plan.",
     list: [],
   },
   {

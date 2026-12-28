@@ -26,8 +26,8 @@
                     Formester is a hosted form builder with a built-in AI generator, offline forms that install as an
                     app on phones and tablets, and 50 GB of file storage on the Business plan. Free includes unlimited
                     responses, the AI form creator, offline PWA install, and native payments. Personal at $12 a month
-                    removes branding and adds conditional logic. Business at $45 a month covers unlimited responses, API
-                    access, PDF exports, an MCP server, and 25 team seats.
+                    removes branding and adds advanced conditional logic. Business at $45 a month covers unlimited
+                    responses, API access, PDF exports, an MCP server, and 25 team seats.
                   </p>
                 </article>
                 <article class="fmstr-cmp-fil-vs__card">
@@ -388,7 +388,7 @@
                     <tr>
                       <td><span class="fmstr-cmp-fil-pricing__tier">Entry paid</span></td>
                       <td class="fmstr-cmp-fil-pricing__cell--formester">
-                        Personal · $12/mo annual, unlimited responses, conditional logic, brand removal
+                        Personal · $12/mo annual, unlimited responses, advanced conditional logic, brand removal
                       </td>
                       <td>Starter · $15/mo annual, 2,000 responses, custom branding</td>
                       <td class="fmstr-cmp-fil-pricing__note">
@@ -596,10 +596,10 @@
                       <path d="M6 12h12" />
                       <line x1="12" y1="12" x2="12" y2="15" /></svg
                   ></span>
-                  <h3 class="fmstr-cmp-fil-why-pick__title">Conditional logic on Personal at $12/mo annual</h3>
+                  <h3 class="fmstr-cmp-fil-why-pick__title">Conditional logic on Free, advanced from $12/mo annual</h3>
                   <p class="fmstr-cmp-fil-why-pick__body">
-                    Field-level rules across inputs, not just section branching. Show, hide, skip, route, calculate.
-                    Personal at $12/mo annual.
+                    Field-level rules, not just section branching. Show or hide questions on Free. Personal at $12/mo
+                    annual adds AND/OR conditions, page skips, routing and calculations.
                   </p>
                 </article>
                 <article class="fmstr-cmp-fil-why-pick__card">
@@ -752,8 +752,8 @@
                   <h3 class="fmstr-cmp-fil-switch__title">Rebuild with the AI form generator.</h3>
                   <p class="fmstr-cmp-fil-switch__body">
                     Sign up for Formester (free, no card). Open the AI form generator, paste a description of the
-                    Fillout form, or upload the questions list. The generator drafts the structure with field types,
-                    validation, and conditional logic. Edit the labels and apply your branding.
+                    Fillout form, or upload the questions list. The generator drafts the structure with field types and
+                    validation. Add conditional logic in the rule builder, edit the labels, and apply your branding.
                   </p>
                   <p class="fmstr-cmp-fil-switch__hint">
                     <strong>Time:</strong> 10 to 20 minutes per form for a typical 10-field form.

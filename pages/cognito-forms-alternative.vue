@@ -74,8 +74,8 @@
                 <p class="fmstr-cmp-cfa-answer__answer">
                   Yes, if an entry cap or a design limit is what brought you here. Cognito Forms is genuinely strong on
                   logic and workflow, but it meters entries on every tier and puts appearance customization on its $174
-                  Enterprise plan. Where Cognito still wins is conditional logic and calculations on its free tier,
-                  approval workflows, and HIPAA with a signed BAA.
+                  Enterprise plan. Where Cognito still wins is advanced conditional logic and calculations on its free
+                  tier, approval workflows, and HIPAA with a signed BAA.
                 </p>
               </div>
               <ol class="fmstr-cmp-cfa-answer__list">
@@ -156,7 +156,7 @@
                       <path
                         d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
                       /></svg></span
-                  ><span class="fmstr-cmp-cfa-answer__need">Conditional logic on the free plan</span
+                  ><span class="fmstr-cmp-cfa-answer__need">Advanced conditional logic on the free plan</span
                   ><span class="fmstr-cmp-cfa-answer__pick fmstr-cmp-cfa-answer__pick--c">Cognito Forms</span>
                 </li>
                 <li class="fmstr-cmp-cfa-answer__row">
@@ -340,7 +340,7 @@
                   <tr>
                     <th scope="row" class="fmstr-cmp-cfa-glance__attr">Conditional logic</th>
                     <td data-label="Formester" class="fmstr-cmp-cfa-glance__cell fmstr-cmp-cfa-glance__cell--formester">
-                      <span class="fmstr-cmp-cfa-glance__note-inline">Personal plan, $13/mo</span>
+                      <span class="fmstr-cmp-cfa-glance__note-inline">Show/hide on Free, advanced from $13/mo</span>
                     </td>
                     <td data-label="Cognito Forms" class="fmstr-cmp-cfa-glance__cell">
                       <svg
@@ -872,7 +872,7 @@
                       ><span class="fmstr-cmp-cfa-pricing__tier-cost">$13/mo</span>
                     </div>
                     <p class="fmstr-cmp-cfa-pricing__tier-body">
-                      Everything in Free, plus remove branding, conditional logic and rules, redirect on completion, GTM
+                      Everything in Free, plus remove branding, advanced conditional logic, redirect on completion, GTM
                       and GA4, SEO meta tags, custom scripts.
                     </p>
                   </div>
@@ -1335,7 +1335,10 @@
                 <ul class="fmstr-cmp-cfa-when-wins__list">
                   <li>Show and hide fields, branch pages, and route emails conditionally at no cost</li>
                   <li>A full expression language for computed values, defaults, and validation</li>
-                  <li>Formester puts conditional logic on the Personal plan at $13 a month</li>
+                  <li>
+                    Formester's free plan can show or hide fields, and advanced logic is on the Personal plan at $13 a
+                    month
+                  </li>
                 </ul>
                 <p class="fmstr-cmp-cfa-when-wins__tradeoff">Choose Cognito Forms when heavy logic has to be free</p>
               </article>

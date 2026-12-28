@@ -231,7 +231,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <tbody>
 <tr><td>Take payment on the form</td><td>No payment field (<a href="https://formester.com/blog/how-to-add-payment-option-in-google-forms/">workarounds</a>)</td><td><a href="https://formester.com/features/online-payments/">Stripe and PayPal fields</a>, on the free plan</td></tr>
 <tr><td>Close at a set number of responses</td><td>Only by switching responses off by hand</td><td><a href="https://formester.com/features/form-limiter/">Form Limiter</a> closes at a count, date or time, on the free plan</td></tr>
-<tr><td>Show or hide a single question</td><td><a href="https://formester.com/blog/how-to-add-conditional-questions-in-google-forms/">Section-level branching</a> only</td><td><a href="https://formester.com/features/conditional-logic/">Per-question conditional logic</a> (Personal plan)</td></tr>
+<tr><td>Show or hide a single question</td><td><a href="https://formester.com/blog/how-to-add-conditional-questions-in-google-forms/">Section-level branching</a> only</td><td><a href="https://formester.com/features/conditional-logic/">Per-question conditional logic</a>, on the free plan</td></tr>
 <tr><td>Work out a total</td><td>No calculation field</td><td><a href="https://formester.com/features/calculating-fields/">Calculation field</a></td></tr>
 <tr><td>Check an email address is real</td><td>No check</td><td><a href="https://formester.com/features/email-verification/">One-time code verification</a> (Personal plan)</td></tr>
 <tr><td>Time a quiz</td><td>No timer</td><td><a href="https://formester.com/features/quiz-maker-features/">Quiz timer and auto-scoring</a></td></tr>
@@ -250,7 +250,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <tr><td>Event Registration</td><td><a href="https://formester.com/templates/event-registration-form-1827/">Event Registration Form</a></td><td>Ticket payment and a seat limit</td></tr>
 <tr><td>Event RSVP</td><td><a href="https://formester.com/templates/rsvp-form-21586/">RSVP Form</a></td><td>A Form Limiter that closes the form at your headcount</td></tr>
 <tr><td>T-Shirt Sign Up</td><td><a href="https://formester.com/templates/apparel-order-form-32860/">Apparel Order Form</a></td><td>Sizes and payment in one form</td></tr>
-<tr><td>Job Application</td><td><a href="https://formester.com/templates/job-application-form/">Job Application Form</a></td><td>Different follow-up questions per role (Personal plan)</td></tr>
+<tr><td>Job Application</td><td><a href="https://formester.com/templates/job-application-form/">Job Application Form</a></td><td>Different follow-up questions per role (free plan)</td></tr>
 <tr><td>Contact Information</td><td><a href="https://formester.com/templates/contact-form-template-1660/">Contact Form Template</a></td><td>Email verification before submit (Personal plan)</td></tr>
 <tr><td>Blank Quiz</td><td><a href="https://formester.com/templates/general-knowledge-mcq-quiz-27608/">General Knowledge MCQ Quiz</a></td><td>A timer and automatic scoring</td></tr>
 </tbody>

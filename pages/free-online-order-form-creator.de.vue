@@ -319,8 +319,8 @@
                   Entfernen brauchen Sie den Personal-Tarif für 13 $ im Monat.
                 </li>
                 <li>
-                  <strong>Bedingte Logik und GA4-/GTM-Tracking</strong> sind bei der Konkurrenz kostenpflichtig. Bei
-                  Formester sind sie im Free-Tarif enthalten.
+                  <strong>Die bedingte Logik im Free-Tarif blendet Fragen ein oder aus.</strong> UND/ODER-Regeln, das
+                  Überspringen von Seiten und GA4-/GTM-Tracking gibt es ab dem Personal-Tarif.
                 </li>
                 <li>
                   <strong>API-Zugriff, PDF-Bestellbelege und Teamarbeit</strong> gibt es im Business-Tarif für 49 $ im
@@ -1202,8 +1202,8 @@
                 </summary>
                 <div class="fmstr-cmp-foof-faq__answer">
                   Nein. Der Free-Tarif enthält unbegrenzt viele Einreichungen, jede Bestellung landet also in Ihrem
-                  Dashboard. Bezahlte Tarife bringen zusätzliche Funktionen wie das Entfernen des Brandings, bedingte
-                  Logik und API-Zugriff.
+                  Dashboard. Bezahlte Tarife bringen zusätzliche Funktionen wie das Entfernen des Brandings, erweiterte
+                  bedingte Logik und API-Zugriff.
                 </div>
               </details>
               <details class="fmstr-cmp-foof-faq__item">
@@ -1356,7 +1356,7 @@
                     <path d="M4 7h6l4 5-4 5H4M14 12h6" /></svg
                 ></span>
                 <div>
-                  <h3 class="fmstr-cmp-foof-rel__title">Bedingte Logik (Englisch)</h3>
+                  <h3 class="fmstr-cmp-foof-rel__title">Bedingte Logik</h3>
                   <p class="fmstr-cmp-foof-rel__copy">Felder je nach Auswahl der Kundschaft ein- und ausblenden.</p>
                 </div></a
               >
@@ -1482,7 +1482,7 @@ const faqs = [
   {
     question: 'Gibt es eine Grenze, wie viele Bestellungen ich erfassen kann?',
     answer:
-      'Nein. Der Free-Tarif enthält unbegrenzt viele Einreichungen, jede Bestellung landet also in Ihrem Dashboard. Bezahlte Tarife bringen zusätzliche Funktionen wie das Entfernen des Brandings, bedingte Logik und API-Zugriff.',
+      'Nein. Der Free-Tarif enthält unbegrenzt viele Einreichungen, jede Bestellung landet also in Ihrem Dashboard. Bezahlte Tarife bringen zusätzliche Funktionen wie das Entfernen des Brandings, erweiterte bedingte Logik und API-Zugriff.',
   },
   {
     question: 'Können Kunden mehrere Artikel in einer Einreichung bestellen?',

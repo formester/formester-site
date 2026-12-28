@@ -119,10 +119,10 @@
           <li class="gfa-step">
             <h3 class="gfa-step__title">Ajoutez ce que Google Forms ne permettait pas</h3>
             <p>
-              Ajoutez un <NuxtLink :to="lp('/features/online-payments/')">champ de paiement</NuxtLink> (Free), ou
-              activez la vérification de l’e-mail et la logique conditionnelle (toutes deux avec Personal). Partagez
-              ensuite le nouveau lien ou intégrez le formulaire à votre site. Si votre équipe travaille encore à partir
-              d’une feuille de calcul,
+              Ajoutez un <NuxtLink :to="lp('/features/online-payments/')">champ de paiement</NuxtLink> ou des règles qui
+              affichent ou masquent des questions (les deux avec Free), ou activez la vérification de l’e-mail
+              (Personal). Partagez ensuite le nouveau lien ou intégrez le formulaire à votre site. Si votre équipe
+              travaille encore à partir d’une feuille de calcul,
               <NuxtLink :to="lp('/integrations/google-sheets/')">connectez Google Sheets</NuxtLink> et les nouvelles
               réponses continueront d’y arriver.
             </p>
@@ -391,7 +391,7 @@ const compareGroups = [
       },
       {
         label: 'Logique conditionnelle',
-        us: 'Afficher ou masquer des questions, les rendre obligatoires, passer des pages et modifier des totaux. Personal, 12 $/mois',
+        us: 'Afficher ou masquer des questions, Free. Les rendre obligatoires, passer des pages et modifier des totaux : Personal, 12 $/mois',
         google: 'Aller à une section selon une seule réponse',
       },
       { label: 'Calculs', us: 'Champ de calcul, Free', google: 'Non disponible' },
@@ -577,7 +577,7 @@ const faqList = [
   {
     id: 3,
     header: 'Puis-je importer mes Google Forms dans Formester ?',
-    body: 'Oui, avec toutes les offres. Cliquez sur Créer, puis sur Importer un formulaire, choisissez Google Forms, connectez votre compte Google et sélectionnez les formulaires dans le sélecteur de fichiers de Google. Formester reconstruit les questions, les sections, les sauts entre sections, les images, les vidéos YouTube et la notation des quiz pour les questions à choix. Les sauts entre sections relèvent de la logique conditionnelle : ils fonctionnent dès que vous passez à l’offre Personal. Vos réponses existantes restent dans Google Forms et Google Sheets.',
+    body: 'Oui, avec toutes les offres. Cliquez sur Créer, puis sur Importer un formulaire, choisissez Google Forms, connectez votre compte Google et sélectionnez les formulaires dans le sélecteur de fichiers de Google. Formester reconstruit les questions, les sections, les sauts entre sections, les images, les vidéos YouTube et la notation des quiz pour les questions à choix. Les sauts entre sections relèvent de la logique conditionnelle avancée : ils fonctionnent dès que vous passez à l’offre Personal. Vos réponses existantes restent dans Google Forms et Google Sheets.',
   },
   {
     id: 4,

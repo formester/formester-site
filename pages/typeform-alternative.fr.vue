@@ -155,7 +155,7 @@ const c0_tabCardContent = [
       {
         id: 48,
         featureTitle:
-          'Recevez des paiements et des fichiers avec l’offre Free. La logique conditionnelle est disponible dès l’offre Personal.',
+          'Recevez des paiements et des fichiers avec l’offre Free. La logique de base pour afficher ou masquer des questions est aussi gratuite, et la logique avancée commence avec l’offre Personal.',
         icon: {
           id: 2709,
           imageAlt: 'icône de validation',
@@ -504,7 +504,7 @@ const compareTables = [
     rows: [
       { label: 'Formulaires', values: ['Illimités', 'Illimités'] },
       { label: 'Réponses', values: ['Illimitées', '10 par mois'] },
-      { label: 'Logique conditionnelle', values: ['Dès Personal, 12 $/mois', 'Incluse'] },
+      { label: 'Logique conditionnelle', values: ['Afficher ou masquer des questions', 'Incluse'] },
       { label: 'Champs masqués', values: ['Inclus', 'Inclus'] },
       { label: 'Création de formulaires par IA', values: ['2 formulaires par jour', 'Incluse'] },
       { label: 'Paiements avec Stripe ou PayPal', values: ['Inclus', 'Offres payantes uniquement'] },
@@ -1856,9 +1856,9 @@ const c13_faqList = [
   {
     id: 1090,
     header: 'Puis-je essayer Formester avant de payer ?',
-    body: 'Oui. L’offre Free de Formester comprend des formulaires et des réponses illimités, l’import de fichiers et les paiements. La logique conditionnelle est disponible dès l’offre Personal.',
+    body: 'Oui. L’offre Free de Formester comprend des formulaires et des réponses illimités, l’import de fichiers et les paiements. La logique de base pour afficher ou masquer des questions est aussi gratuite, et la logique avancée commence avec l’offre Personal.',
     body_markdown:
-      'Oui. L’offre Free de Formester comprend des formulaires et des réponses illimités, l’import de fichiers et les paiements. La logique conditionnelle est disponible dès l’offre Personal.',
+      'Oui. L’offre Free de Formester comprend des formulaires et des réponses illimités, l’import de fichiers et les paiements. La logique de base pour afficher ou masquer des questions est aussi gratuite, et la logique avancée commence avec l’offre Personal.',
     list: [],
   },
   {

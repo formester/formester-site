@@ -493,7 +493,7 @@ const faqList = [
   {
     id: 6,
     header: 'Kann ein Formester-Formular verschiedenen Kunden verschiedene Fragen zeigen?',
-    body: 'Ja, in jedem bezahlten Tarif. Die bedingte Logik von Formester blendet eine Frage je nach einer früheren Antwort ein oder aus. Zum Beispiel sehen nur Kunden, die „Website“ wählen, die Frage nach ihrer jetzigen Website.',
+    body: 'Ja, in jedem Tarif, auch im Free-Tarif. Die bedingte Logik von Formester blendet eine Frage je nach einer früheren Antwort ein oder aus. Zum Beispiel sehen nur Kunden, die „Website“ wählen, die Frage nach ihrer jetzigen Website.',
   },
   {
     id: 7,

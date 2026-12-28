@@ -432,7 +432,7 @@ const faqList = [
   {
     id: 5,
     header: 'What isn’t included in the free plan?',
-    body: 'Conditional logic, removing Formester branding, connecting Google Tag Manager or GA4, and editing meta tags need the Personal plan. A custom domain, appointment scheduling, PDF documents from submissions, and team workspaces need the Business plan. Everything else on this page is free.',
+    body: 'Advanced conditional logic such as AND/OR rules and page skips, removing Formester branding, connecting Google Tag Manager or GA4, and editing meta tags need the Personal plan. A custom domain, appointment scheduling, PDF documents from submissions, and team workspaces need the Business plan. Everything else on this page is free.',
   },
   {
     id: 6,

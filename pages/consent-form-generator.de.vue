@@ -398,7 +398,7 @@ const useCaseCards = [
     tag: 'Forschung',
     tagColor: 'rose',
     title: 'Forschungs- und UX-Teams',
-    body: 'Zeigen Sie Fragen zur Aufnahme nur Personen, die einer Aufzeichnung zustimmen, mit bedingter Logik im Personal-Tarif.',
+    body: 'Mit bedingter Logik im Free-Tarif zeigen Sie Fragen zur Aufzeichnung nur Personen, die der Aufzeichnung zustimmen.',
     link: lp('/features/conditional-logic/'),
     linkText: 'Bedingte Logik',
   },

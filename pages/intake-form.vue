@@ -486,7 +486,7 @@ const faqList = [
   {
     id: 6,
     header: 'Can a Formester intake form show different questions to different clients?',
-    body: 'Yes, on any paid plan. Formester’s conditional logic shows or hides a question based on an earlier answer. For example, only clients who pick Website see the question about their current site.',
+    body: 'Yes, on every plan, including Free. Formester’s conditional logic shows or hides a question based on an earlier answer. For example, only clients who pick Website see the question about their current site.',
   },
   {
     id: 7,

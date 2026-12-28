@@ -148,8 +148,8 @@
                   </div>
                   <h3 class="fmstr-cmp-cfg-3ways__title">Generate with AI</h3>
                   <p class="fmstr-cmp-cfg-3ways__body">
-                    Type what your contact form needs to collect. Our AI picks the right field types, wires the
-                    validation, and adds routing logic. Ships in 30 seconds.
+                    Type what your contact form needs to collect. Our AI picks the right field types and wires the
+                    validation. Ships in 30 seconds.
                   </p>
                 </div>
 

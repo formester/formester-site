@@ -430,7 +430,7 @@ const freeItems = [
     id: 9006,
     title: 'Ce qui nécessite une offre payante',
     icon: 'crown',
-    description_markdown: `La logique qui affiche ou masque des questions et le retrait de la marque Formester commencent avec l’[offre Personal](${lp('/pricing/')}). [Voir les réponses inachevées](${lp('/features/partial-submissions/')}) et l’export PDF font partie de l’offre Business.`,
+    description_markdown: `Le saut de pages, les règles ET/OU et le retrait de la marque Formester commencent avec l’[offre Personal](${lp('/pricing/')}). [Voir les réponses inachevées](${lp('/features/partial-submissions/')}) et l’export PDF font partie de l’offre Business.`,
   },
 ]
 
@@ -439,8 +439,8 @@ const designTitle = [{ text: 'Logique, design et partage', highlight: false }]
 const designItems = [
   {
     id: 9101,
-    title: 'Une logique pour sauter des questions',
-    description_markdown: `[Affichez ou masquez des questions](${lp('/features/conditional-logic/')}) selon les réponses précédentes, pour que chacun ne voie que ce qui le concerne. La logique commence avec l’offre Personal. Vous pouvez alors aussi demander à l’IA d’ajouter les règles pour vous.`,
+    title: 'Une logique pour masquer des questions',
+    description_markdown: `[Affichez ou masquez des questions](${lp('/features/conditional-logic/')}) selon les réponses précédentes, pour que chacun ne voie que ce qui le concerne. C’est inclus dans l’offre Free, et vous pouvez demander à l’IA d’ajouter les règles pour vous. L’offre Personal ajoute le saut de pages et les règles ET/OU.`,
     cardImage: strapiImage(`${S3}flexible_289850105c.svg`, '', 69, 69),
   },
   {
@@ -643,7 +643,7 @@ const faqList = [
   },
   {
     header: 'Formester permet-il de sauter des questions selon les réponses ?',
-    body: 'Oui, à partir de l’offre Personal. La logique affiche ou masque des questions selon les réponses précédentes, pour que chacun ne voie que ce qui le concerne.',
+    body: 'Oui. Avec toutes les offres, des règles affichent ou masquent des questions selon les réponses précédentes, pour que chacun ne voie que ce qui le concerne. Le saut de pages entières commence avec l’offre Personal.',
   },
   {
     header: 'Quelle est la différence entre un questionnaire et un sondage ?',
@@ -767,7 +767,7 @@ useJsonld({
       name: 'Créateur de questionnaires Formester',
       inLanguage: 'fr',
       description:
-        'Créateur de questionnaires en ligne avec IA, modèles et rapports de réponses. L’offre Free inclut des questionnaires illimités, des réponses illimitées et tous les types de questions. La logique commence avec l’offre Personal.',
+        'Créateur de questionnaires en ligne avec IA, modèles et rapports de réponses. L’offre Free inclut des questionnaires illimités, des réponses illimitées, tous les types de questions et la logique de base. La logique avancée commence avec l’offre Personal.',
       publisher: { '@id': 'https://formester.com/#organization' },
       offers: [englishPlans.free, englishPlans.personalMonthly, englishPlans.businessMonthly].map((plan, i) => ({
         '@type': 'Offer',

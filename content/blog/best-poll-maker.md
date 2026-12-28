@@ -191,7 +191,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <p>Nothing is metered. Unlimited forms and unlimited responses come with the free plan, so a poll that gets shared more widely than expected costs the same as one that does not.</p>
 
-<p>Quiz auto-scoring and drop-off analytics are included free, and paid tiers add capability rather than volume: Personal at $13 a month for conditional logic, Business at $49 for 25 seats and a custom domain.</p>
+<p>Quiz auto-scoring and drop-off analytics are included free, and paid tiers add capability rather than volume: Personal at $13 a month for advanced conditional logic, Business at $49 for 25 seats and a custom domain.</p>
 
 <div class="table-wrap">
 <table>
@@ -200,7 +200,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 <tr><td>No participant or response cap on any plan</td><td>No live presentation mode</td></tr>
 <tr><td>Quiz auto-scoring included free</td><td>No word clouds or live-updating room visuals</td></tr>
 <tr><td>Results collect over days rather than in one session</td><td>14 G2 reviews, a small sample</td></tr>
-<tr><td>Payments on the free plan</td><td>Conditional logic starts on the paid plan</td></tr>
+<tr><td>Payments on the free plan</td><td>AND/OR rules and page skips start on the paid plan</td></tr>
 <tr><td>Offline capture available</td><td></td></tr>
 </tbody>
 </table>
@@ -211,7 +211,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 <thead><tr><th>Plan</th><th>What you get</th></tr></thead>
 <tbody>
 <tr><td>Free</td><td>$0. Unlimited forms and responses, auto-scoring, analytics</td></tr>
-<tr><td>Personal</td><td>$13/mo ($12/mo billed yearly). Adds conditional logic</td></tr>
+<tr><td>Personal</td><td>$13/mo ($12/mo billed yearly). Adds advanced conditional logic</td></tr>
 <tr><td>Business</td><td>$49/mo ($45/mo billed yearly). Adds custom domain and 25 seats</td></tr>
 </tbody>
 </table>

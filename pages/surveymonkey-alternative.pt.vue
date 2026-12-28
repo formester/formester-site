@@ -581,14 +581,14 @@ const compareTables = [
     description: 'O que você recebe por US$ 0 em cada plataforma. Todos os preços estão em dólares americanos (USD).',
     cols: [
       { key: 'fm-free', brand: 'Formester', plan: 'Free', us: true },
-      { key: 'sm-basic', brand: 'SurveyMonkey', plan: 'Basic (free)' },
+      { key: 'sm-basic', brand: 'SurveyMonkey', plan: 'Basic (grátis)' },
     ],
     rows: [
       { label: 'Pesquisas e formulários', values: ['Ilimitados', 'Ilimitados'] },
       { label: 'Perguntas por pesquisa', values: ['Ilimitadas', '10'] },
       { label: 'Respostas', values: ['Ilimitadas', 'Limitadas, a quantidade aparece depois do cadastro'] },
       { label: 'Criar com IA', values: ['2 formulários por dia', 'Incluído'] },
-      { label: 'Lógica de salto', values: ['A partir do Personal, US$ 12/mês', 'Limitada'] },
+      { label: 'Lógica de salto', values: ['Mostrar ou ocultar perguntas', 'Limitada'] },
       { label: 'Receber pagamentos', values: ['Incluído', 'Limitado'] },
       { label: 'Upload de arquivos', values: ['100 MB de armazenamento', 'Limitado'] },
       { label: 'Adicionar o seu logo', values: ['Incluído', 'Só em planos pagos'] },
@@ -616,7 +616,10 @@ const compareTables = [
       { label: 'Upload de arquivos', values: ['Free', 'Advantage, US$ 39/mês'] },
       { label: 'Variáveis personalizadas (campos ocultos)', values: ['Free', 'Advantage, US$ 39/mês'] },
       { label: 'Exportar respostas', values: ['Free', 'Standard ou Advantage, a partir de US$ 39/mês'] },
-      { label: 'Lógica de salto', values: ['Personal, US$ 12/mês', 'Basic (free), limitada'] },
+      {
+        label: 'Lógica de salto',
+        values: ['Mostrar/ocultar no Free, pular páginas no Personal, US$ 12/mês', 'Basic (grátis), limitada'],
+      },
       {
         label: 'Contas de equipe',
         values: ['Business, US$ 45/mês, 25 membros', 'Team Advantage, US$ 30 por usuário/mês, 3 ou mais usuários'],
@@ -1645,7 +1648,7 @@ const c13_faqList = [
   {
     id: 1328,
     header: '6. E se eu precisar de lógica avançada ou de análises nas pesquisas?',
-    body: 'A lógica condicional, as regras de salto e as ramificações estão incluídas a partir do plano Personal, por US$ 12 por mês cobrados anualmente. Todos os planos, inclusive o Free, têm análises do formulário, análise de abandono e exportação das respostas em CSV.',
+    body: 'O plano Free pode mostrar ou ocultar perguntas com base em uma resposta anterior. As regras E/OU, os saltos entre páginas e as ramificações estão incluídos a partir do plano Personal, por US$ 12 por mês cobrados anualmente. Todos os planos, inclusive o Free, têm análises do formulário, análise de abandono e exportação das respostas em CSV.',
     body_markdown: null,
     list: [],
   },

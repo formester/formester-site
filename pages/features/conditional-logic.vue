@@ -44,7 +44,7 @@
     <CardGrid
       id="actions"
       eyebrow="Actions"
-      description="A rule can run one action or several at once. These are all the things it can do."
+      :description="actionsDescription"
       columns="3"
       background="var(--gray-25, #fcfcfd)"
       :title="actionsTitle"
@@ -69,7 +69,8 @@
           <h3>Combine and compare</h3>
           <ul>
             <li>
-              <strong>AND</strong> means every condition must be true. <strong>OR</strong> means any one is enough.
+              On the {{ PLAN_NAME }} plan and up, a rule can have several conditions. <strong>AND</strong> means every
+              condition must be true. <strong>OR</strong> means any one is enough.
             </li>
             <li>
               Use <strong>Add Group</strong> to mix them, such as plan is Business AND (country is Germany OR country is
@@ -95,7 +96,8 @@
         <p>
           Got a long form with many rules? Click <strong>Create with AI</strong> in the rules panel and describe what
           should happen, for example show the company fields when someone picks Business. Each rule comes back as a
-          suggestion you accept or reject, and clashing rules are flagged.
+          suggestion you accept or reject, and clashing rules are flagged. This works on every plan, and the AI can
+          write any rule your plan includes.
         </p>
         <NuxtLink to="/build-conditional-logic-forms-with-ai/" class="cl-ai__link">
           See how AI writes conditional logic from a prompt <span aria-hidden="true">&rarr;</span>
@@ -106,7 +108,7 @@
     <CardGrid
       id="templates"
       eyebrow="Templates"
-      description="These templates already have working rules. Open one to see how each rule is built, then change it to fit your form."
+      :description="templatesDescription"
       columns="3"
       :title="templatesTitle"
       :cards="templateCards"
@@ -171,20 +173,22 @@ const HELP_URL = 'https://help.formester.com/en/article/conditional-logic-m1mges
 const HELP_GROUPS_URL = 'https://help.formester.com/en/article/grouped-rules-1028wc4/'
 const META_TITLE = 'Form Builder with Conditional Logic (No Code) | Formester'
 const META_DESCRIPTION =
-  "Show, hide or skip questions based on each answer. Formester's form builder with conditional logic adds AND/OR rules, calculations and custom endings. No code."
+  "Show or hide questions by answer, free and with no code. Formester's form builder with conditional logic adds AND/OR rules and calculations on Personal."
 
-// Plan gate for form logic. Every plan mention on this page reads from these constants,
-// so moving conditional logic to another plan is a one-place edit (hero badge + trust line,
-// FAQ answer, closing CTA badge, SoftwareApplication offer).
+// Plan split for form logic. Every plan runs basic rules: one condition that shows or hides questions.
+// Everything else is advanced and starts on PLAN_NAME. Source: formester-app app/services/basic_rules.rb.
 const PLAN_NAME = 'Personal'
 const PLAN_PRICE = '12'
-const PLAN_LINE = `Available on the ${PLAN_NAME} plan, from $${PLAN_PRICE}/mo billed yearly`
-const PLAN_FAQ_ANSWER = `In Formester, form logic is part of the ${PLAN_NAME} plan and up, from $${PLAN_PRICE}/mo billed yearly. The Free plan gives you unlimited forms and responses, and its workflows include a Condition step that sends each submission down a different path, such as a different email or webhook.`
+const PLAN_LINE = `Basic logic is free. Advanced logic from $${PLAN_PRICE}/mo billed yearly`
+const FREE_LOGIC = 'Show or hide questions with one-condition rules, as many as you need.'
+const ADVANCED_LOGIC =
+  'Combine conditions with AND, OR and groups, skip pages, make questions required, calculate totals and show different endings.'
+const PLAN_FAQ_ANSWER = `Formester has conditional logic on every plan. On the Free plan, you can show or hide questions based on an answer, with no limit on rules, forms or responses. Each rule checks one condition. The ${PLAN_NAME} plan, from $${PLAN_PRICE}/mo billed yearly, adds advanced logic: AND/OR conditions and groups, page skips, required questions, calculations and different thank-you pages.`
 
 // Hero. Mockup kept from the previous version of the page.
 const heroMockupHtml =
   "\u003Cstyle>.cl-opt{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border-radius:999px;padding:5px 11px;border:1px solid #eaecf0;color:#697586;}.cl-opt .cl-dot{width:10px;height:10px;border-radius:50%;border:2px solid #d0d5dd;flex-shrink:0;}.cl-yes{border-color:#6434d0;background:#f0ebfa;color:#101828;animation:clYes 5s infinite;}.cl-yes .cl-dot{border-color:#6434d0;border-width:3px;animation:clDotYes 5s infinite;}.cl-no{animation:clNo 5s infinite;}.cl-no .cl-dot{animation:clDotNo 5s infinite;}.cl-field{display:grid;grid-template-rows:1fr;opacity:1;animation:clField 5s ease-in-out infinite;}.cl-field>div{overflow:hidden;min-height:0;}.cl-rule{animation:clRule 5s infinite;}@keyframes clYes{0%,40%,100%{border-color:#6434d0;background:#f0ebfa;color:#101828;}52%,88%{border-color:#eaecf0;background:#fff;color:#697586;}}@keyframes clDotYes{0%,40%,100%{border-color:#6434d0;border-width:3px;}52%,88%{border-color:#d0d5dd;border-width:2px;}}@keyframes clNo{0%,40%{border-color:#eaecf0;background:#fff;color:#697586;}52%,88%{border-color:#6434d0;background:#f0ebfa;color:#101828;}100%{border-color:#eaecf0;background:#fff;color:#697586;}}@keyframes clDotNo{0%,40%{border-color:#d0d5dd;border-width:2px;}52%,88%{border-color:#6434d0;border-width:3px;}100%{border-color:#d0d5dd;border-width:2px;}}@keyframes clField{0%,40%,100%{grid-template-rows:1fr;opacity:1;}52%,88%{grid-template-rows:0fr;opacity:0;}}@keyframes clRule{0%,40%,100%{opacity:1;}52%,88%{opacity:.3;}}@media (prefers-reduced-motion:reduce){.cl-yes,.cl-no,.cl-field,.cl-rule,.cl-yes .cl-dot,.cl-no .cl-dot{animation:none !important;}}\u003C/style><div style='max-width:560px;margin:0 auto;background:#fff;border:1px solid #eaecf0;border-radius:16px;box-shadow:0 24px 80px rgba(15,14,26,.12),0 8px 24px rgba(15,14,26,.06);overflow:hidden;'><div style='display:flex;align-items:center;gap:6px;padding:12px 16px;background:#f9fafb;border-bottom:1px solid #eaecf0;'><span style='width:11px;height:11px;border-radius:50%;background:#ff6058;'></span><span style='width:11px;height:11px;border-radius:50%;background:#ffbd2e;'></span><span style='width:11px;height:11px;border-radius:50%;background:#27c93f;'></span><span style='margin-left:10px;font-size:12px;color:#697586;'>app.formester.com · Logic</span></div><div style='padding:16px 16px 18px;text-align:left;'><div style='font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#98a2b3;margin-bottom:7px;'>Rule</div><div style='display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:#fbfaff;border:1px solid #eee9fb;border-radius:10px;padding:11px 12px;'><span style='font-size:11px;font-weight:700;color:#472594;'>IF</span><span style='font-size:11px;font-weight:600;color:#101828;background:#fff;border:1px solid #eaecf0;border-radius:6px;padding:3px 8px;'>Existing customer</span><span style='font-size:11px;color:#697586;'>is</span><span style='font-size:11px;font-weight:600;color:#472594;background:#f0ebfa;border:1px solid #e9ddfb;border-radius:6px;padding:3px 8px;'>Yes</span><span style='color:#b9a6ec;font-weight:700;'>&#8594;</span><span style='font-size:11px;font-weight:700;color:#472594;'>SHOW</span><span style='font-size:11px;font-weight:600;color:#472594;background:#f0ebfa;border:1px solid #e9ddfb;border-radius:6px;padding:3px 8px;'>Account ID</span></div><div style='height:1px;background:#f2f4f7;margin:15px 0;'></div><div style='font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#98a2b3;margin-bottom:10px;'>What respondents see</div><div style='display:flex;flex-direction:column;gap:11px;'><div style='border:1px solid #eaecf0;border-radius:10px;padding:11px 13px;'><div style='font-size:12px;color:#475467;margin-bottom:8px;'>Are you an existing customer?</div><div style='display:flex;gap:8px;'><span class='cl-opt cl-yes'><span class='cl-dot'></span>Yes</span><span class='cl-opt cl-no'><span class='cl-dot'></span>No</span></div></div><div class='cl-field'><div style='border:1px solid #6434d0;border-radius:10px;padding:11px 13px;background:#fbfaff;'><div style='font-size:12px;color:#475467;margin-bottom:5px;'>Account ID</div><div style='font-size:13px;color:#101828;'>FM-4827</div></div></div></div></div></div>"
-const heroBadge = { text: 'Conditional logic', tag: PLAN_NAME, link: '#how-to-add-conditional-logic' }
+const heroBadge = { text: 'Conditional logic', tag: 'Free', link: '#how-to-add-conditional-logic' }
 const heroTitle = [
   { text: 'Form builder with ', highlight: false, color: '#475467', bold: false },
   { text: 'conditional logic', highlight: true, color: '#475467', bold: false },
@@ -249,14 +253,12 @@ const howSteps = [
   },
   {
     title: 'Add a condition',
-    description:
-      'Pick a question, an operator such as is equal to or contains, and a value. Add more conditions with AND or OR, or put some in a group.',
+    description: `Pick a question, an operator such as is equal to or contains, and a value. On the ${PLAN_NAME} plan and up, you can add more conditions with AND or OR, or put some in a group.`,
     rawHtml: stepShot(STEP_SHOTS.condition),
   },
   {
     title: 'Choose the actions',
-    description:
-      'Pick what happens when the condition is true: show or hide a field, skip to a page, make a question required, and more. One rule can run several actions.',
+    description: `Pick which questions to show or hide when the condition is true. On the ${PLAN_NAME} plan and up, you can also skip to a page, make a question required, and more. One rule can run several actions.`,
     rawHtml: stepShot(STEP_SHOTS.actions),
   },
   {
@@ -301,12 +303,13 @@ const actionsTitle = [
   { text: 'Everything a rule ', highlight: false, color: '#475467', bold: false },
   { text: 'can do', highlight: true, color: '#475467', bold: false },
 ]
+const actionsDescription = `A rule can run one action or several at once. Showing and hiding questions works on every plan. The other actions are advanced logic, on the ${PLAN_NAME} plan and up.`
 const actionCards = [
   {
     tag: 'Show / hide',
     tagColor: 'violet',
     title: 'Show or hide fields and pages',
-    body: 'Show a question only when it applies, or hide a whole page. Headings, images and payment fields can be shown or hidden too.',
+    body: `Show a question only when it applies. Headings, images and payment fields can be shown or hidden too. On the ${PLAN_NAME} plan and up, you can also show or hide a whole page.`,
   },
   {
     tag: 'Skip',
@@ -383,6 +386,7 @@ const operators = [
 ]
 
 // Section: templates whose public form ships real rules (template_rules.json, all 200).
+const templatesDescription = `These templates already have working rules. Open one to see how each rule is built, then change it to fit your form. All of them use advanced logic, which runs on the ${PLAN_NAME} plan and up.`
 const templatesTitle = [
   { text: 'Templates with ', highlight: false, color: '#475467', bold: false },
   { text: 'logic built in', highlight: true, color: '#475467', bold: false },
@@ -733,17 +737,17 @@ const faqList = [
   {
     id: 3,
     header: 'What can conditional logic do in Formester?',
-    body: 'Show or hide fields and pages, skip to a later page or ending, make a question required, show a custom error message, hide answer options, send people to a different thank-you page, screen out responses without saving them, keep running totals, and send emails based on answers.',
+    body: `On every Formester plan, conditional logic can show or hide questions. On the ${PLAN_NAME} plan and up, it can also show or hide pages, skip to a later page or ending, make a question required, show a custom error message, hide answer options, send people to a different thank-you page, screen out responses without saving them, keep running totals, and send emails based on answers.`,
   },
   {
     id: 4,
     header: 'Can I combine multiple conditions with AND and OR?',
-    body: 'Yes. Choose AND when every condition must be true, or OR when any one is enough. Use groups to mix both in one rule, and compare an answer with another field instead of a fixed value.',
+    body: `Yes, on the ${PLAN_NAME} plan and up. Choose AND when every condition must be true, or OR when any one is enough. Use groups to mix both in one rule. On the Free plan, each rule checks one condition. On any plan, you can compare an answer with another field instead of a fixed value.`,
   },
   {
     id: 5,
     header: 'Can I redirect people based on their answers?',
-    body: 'Yes. Use a rule to send each person to a different thank-you page, and set that ending to redirect to a URL, such as a booking page or a pricing page.',
+    body: `Yes, on the ${PLAN_NAME} plan and up. Use a rule to send each person to a different thank-you page, and set that ending to redirect to a URL, such as a booking page or a pricing page.`,
   },
   {
     id: 6,
@@ -825,13 +829,16 @@ useJsonld([
     operatingSystem: 'Web',
     url: PAGE_URL,
     description: META_DESCRIPTION,
-    offers: {
-      '@type': 'Offer',
-      name: `${PLAN_NAME} plan`,
-      price: PLAN_PRICE,
-      priceCurrency: 'USD',
-      description: PLAN_LINE,
-    },
+    offers: [
+      { '@type': 'Offer', name: 'Free plan', price: '0', priceCurrency: 'USD', description: FREE_LOGIC },
+      {
+        '@type': 'Offer',
+        name: `${PLAN_NAME} plan`,
+        price: PLAN_PRICE,
+        priceCurrency: 'USD',
+        description: ADVANCED_LOGIC,
+      },
+    ],
   },
   {
     '@context': 'https://schema.org',

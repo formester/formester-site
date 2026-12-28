@@ -225,7 +225,7 @@
                     </tr>
                     <tr>
                       <th scope="row">Ce qu’apporte la première offre payante</th>
-                      <td>Retrait de la marque, logique conditionnelle, GA4 et GTM</td>
+                      <td>Retrait de la marque, logique conditionnelle avancée, GA4 et GTM</td>
                       <td>Plafonds plus élevés : 1 000 envois, 25 formulaires</td>
                       <td>Plafonds plus élevés : 2 000 réponses par mois</td>
                       <td>Plus de stockage et de contrôles d’administration</td>
@@ -630,7 +630,7 @@ const features = [
   {
     icon: IconGitBranch,
     title: 'Logique conditionnelle par IA',
-    body: 'Créer des embranchements obligeait autrefois à tracer chaque parcours à la main. Dites à l’IA « s’ils répondent non, passer à la fin » et elle met la logique en place pour vous : chaque répondant ne voit que les questions qui le concernent.',
+    body: 'Créer des embranchements obligeait autrefois à tracer chaque parcours à la main. Dites à l’IA « s’ils répondent non, masquer les questions de suivi » et elle met la logique en place pour vous : chaque répondant ne voit que les questions qui le concernent.',
     path: '/build-conditional-logic-forms-with-ai/',
   },
   {
@@ -722,7 +722,7 @@ const moreTools = [
 const faqList = [
   {
     header: 'Qu’est-ce qu’un générateur de formulaire IA ?',
-    body: 'Un générateur de formulaire IA transforme une description en langage courant, un PDF, une image ou un bloc de texte en formulaire structuré à remplir. Au lieu de glisser des champs sur une page, vous décrivez le formulaire dont vous avez besoin (« un formulaire de candidature pour un développeur front-end, avec import du CV et un champ LinkedIn ») et l’IA rédige les questions, choisit les types de champs et configure la logique conditionnelle pour vous.',
+    body: 'Un générateur de formulaire IA transforme une description en langage courant, un PDF, une image ou un bloc de texte en formulaire structuré à remplir. Au lieu de glisser des champs sur une page, vous décrivez le formulaire dont vous avez besoin (« un formulaire de candidature pour un développeur front-end, avec import du CV et un champ LinkedIn ») et l’IA rédige les questions et choisit les types de champs. Elle peut aussi configurer la logique conditionnelle pour vous.',
   },
   {
     header: 'Comment fonctionne le générateur de formulaire IA ?',
@@ -730,7 +730,7 @@ const faqList = [
   },
   {
     header: 'Un générateur de formulaire IA est-il gratuit ?',
-    body: 'Oui. Aucune carte bancaire à l’inscription, et l’offre gratuite ne limite ni le nombre de formulaires ni le nombre de réponses. Les offres payantes ajoutent votre propre image de marque, la logique conditionnelle et l’accès à l’API. Consultez les tarifs pour le détail des offres.',
+    body: 'Oui. Aucune carte bancaire à l’inscription, et l’offre gratuite ne limite ni le nombre de formulaires ni le nombre de réponses. Les offres payantes ajoutent votre propre image de marque, la logique conditionnelle avancée et l’accès à l’API. Consultez les tarifs pour le détail des offres.',
   },
   {
     header: 'Puis-je modifier un formulaire généré ?',

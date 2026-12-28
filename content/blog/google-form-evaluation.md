@@ -129,7 +129,7 @@ publishedAt: "2026-08-27T00:00:00.000Z"
 <li>Rating, scale and ranking answers roll up into <a href="https://formester.com/features/form-analytics/">per-question summaries</a> with filters, so you can look at one cohort or one reviewer without exporting</li>
 <li>Anonymous submissions that still block duplicates by IP, so honest feedback and one-response-per-person hold at the same time</li>
 <li>Start from the <a href="https://formester.com/templates/course-evaluation-form-25364/">Course Evaluation Form</a> rather than building the criteria grid from scratch</li>
-<li>Conditional logic can skip whole criteria blocks that do not apply to a role (Personal plan)</li>
+<li>Put each criterion in its own question and you can hide the ones that do not apply to a role, on the free plan too</li>
 </ul>
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/edc67da91f1110bf_summary-analytics.jpg" alt="Formester's Summary tab showing per-question response breakdowns with Download all and Filters controls" loading="lazy" style="width:100%;max-width:848px;height:auto;border-radius:10px;border:1px solid #d8dce3;box-shadow:0 1px 3px rgba(16,24,40,0.08);margin:18px 0;" /></p>
 <p><a class="btn" href="https://app.formester.com/users/sign_up">Try Formester free</a></p>

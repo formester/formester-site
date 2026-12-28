@@ -176,7 +176,7 @@ publishedAt: "2026-06-04T14:27:46.055Z"
 
 <p>If writing the questions is the slow part, describe the questionnaire instead of building it. <a href="/questionnaire-maker/">Formester's free questionnaire maker</a> takes a sentence, a pasted list of questions or a PDF and writes the form, with the answer types chosen for you and rating scales where they belong. Every question arrives as a suggestion you can edit, and it works on the free plan.</p>
 
-<p>The results show completion rate and drop-off by page, so you can see where people quit. Google Forms doesn't track either. On the Personal plan, branching works on star and scale ratings as well as choices, and the form can drop the Formester branding.</p>
+<p>The results show completion rate and drop-off by page, so you can see where people quit. Google Forms doesn't track either. Rules that show or hide a question work on star and scale ratings as well as choices. On the Personal plan, you can also skip pages and remove the Formester branding.</p>
 
 <p>For a survey specifically, <a href="/ai-survey-generator/">the AI survey generator</a> starts from the established formats, so a satisfaction or NPS survey comes out with the standard questions and scales already in place. If you are weighing Google Forms against other options, see our comparison of the <a href="/blog/best-questionnaire-software/">best questionnaire software and makers</a>.</p>
 

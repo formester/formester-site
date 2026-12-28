@@ -976,9 +976,9 @@ const c4_itemList = [
     title: 'What needs a paid plan',
     icon: 'crown',
     description:
-      'Logic that shows or skips questions, and removing Formester branding, start on the Personal plan. Seeing unfinished answers and PDF exports are on Business.',
+      'Page skips, AND/OR logic and removing Formester branding start on the Personal plan. Seeing unfinished answers and PDF exports are on Business.',
     description_markdown:
-      'Logic that shows or skips questions, and removing Formester branding, start on the [Personal plan](/pricing/). [Seeing unfinished answers](/features/partial-submissions/) and PDF exports are on Business.',
+      'Page skips, AND/OR logic and removing Formester branding start on the [Personal plan](/pricing/). [Seeing unfinished answers](/features/partial-submissions/) and PDF exports are on Business.',
   },
 ]
 const c8_description = 'Make the questionnaire fit the people answering it, then put it where they are.'
@@ -994,11 +994,11 @@ const c8_title = [
 const c8_itemList = [
   {
     id: 9101,
-    title: 'Logic that skips questions',
+    title: 'Logic that hides questions',
     description:
-      'Show or skip questions based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
+      'Show or hide questions based on earlier answers, so people only see what applies to them. This is on the free plan, and you can ask the AI to add the rules for you. The Personal plan adds page skips and AND/OR rules.',
     description_markdown:
-      '[Show or skip questions](/features/conditional-logic/) based on earlier answers, so people only see what applies to them. Logic starts on the Personal plan. There, you can also ask the AI to add the rules for you.',
+      '[Show or hide questions](/features/conditional-logic/) based on earlier answers, so people only see what applies to them. This is on the free plan, and you can ask the AI to add the rules for you. The Personal plan adds page skips and AND/OR rules.',
     cardImage: {
       imageUrl: 'https://formester-strapi.s3.ap-south-1.amazonaws.com/flexible_289850105c.svg',
       imageAlt: 'logic icon',
@@ -1397,7 +1397,7 @@ const c19_faqList = [
   {
     id: 9406,
     header: 'Does Formester have skip logic?',
-    body: 'Yes, on the Personal plan and up. Logic shows or skips questions based on earlier answers, so people only see what applies to them.',
+    body: 'Yes. On every plan, rules can show or hide questions based on earlier answers, so people only see what applies to them. Skipping whole pages starts on the Personal plan.',
     body_markdown: null,
     list: [],
   },
@@ -1658,7 +1658,7 @@ useJsonld([
           '@id': 'https://formester.com/#organization',
         },
         description:
-          'Online questionnaire maker with AI, templates and response reports. The free plan has unlimited questionnaires, unlimited responses and every question type. Logic starts on the Personal plan.',
+          'Online questionnaire maker with AI, templates and response reports. The free plan has unlimited questionnaires, unlimited responses, every question type and basic logic. Advanced logic starts on the Personal plan.',
         aggregateRating: {
           '@type': 'AggregateRating',
           bestRating: '5',

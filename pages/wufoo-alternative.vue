@@ -291,11 +291,11 @@
                   <tr>
                     <th scope="row" class="fmstr-cmp-wuf-glance__attr">Conditional logic</th>
                     <td data-label="Formester" class="fmstr-cmp-wuf-glance__cell fmstr-cmp-wuf-glance__cell--formester">
-                      <span class="fmstr-cmp-wuf-glance__note-inline">Personal plan, $13/mo</span>
+                      <span class="fmstr-cmp-wuf-glance__note-inline">Show/hide on Free, advanced from $13/mo</span>
                     </td>
                     <td data-label="Wufoo" class="fmstr-cmp-wuf-glance__cell">
                       <span class="fmstr-cmp-wuf-glance__note-inline"
-                        >Field Rules from Starter; show and hide only</span
+                        >Up to 3 field or page rules per form on Free</span
                       >
                     </td>
                   </tr>
@@ -488,8 +488,8 @@
                   /></svg
               ></span>
               <p class="fmstr-cmp-wuf-glance__callout-text">
-                <strong>Worth knowing:</strong> two rows deserve a note. Wufoo does have conditional logic, just not on
-                the free plan, and it holds no HIPAA option at all: its own comparison page routes HIPAA needs to
+                <strong>Worth knowing:</strong> Wufoo's free plan does have conditional logic, capped at three field or
+                page rules per form. Wufoo holds no HIPAA option at all: its own comparison page routes HIPAA needs to
                 SurveyMonkey rather than to Wufoo.
               </p>
             </div>
@@ -759,8 +759,8 @@
                 </div>
                 <h3 class="fmstr-cmp-wuf-why-leave__title">Basics sit behind paid tiers</h3>
                 <p class="fmstr-cmp-wuf-why-leave__body">
-                  Conditional logic starts on Starter and payment collection on Professional. The free plan is 5 forms,
-                  100 entries a month, and 10 fields per form.
+                  Payment collection starts on Professional. The free plan is 5 forms, 100 entries a month, 10 fields
+                  per form, and three field or page rules per form.
                 </p>
               </article>
               <article class="fmstr-cmp-wuf-why-leave__card">
@@ -848,7 +848,7 @@
                       ><span class="fmstr-cmp-wuf-pricing__tier-cost">$13/mo</span>
                     </div>
                     <p class="fmstr-cmp-wuf-pricing__tier-body">
-                      Everything in Free, plus remove branding, conditional logic and rules, redirect on completion, GTM
+                      Everything in Free, plus remove branding, advanced conditional logic, redirect on completion, GTM
                       and GA4, SEO meta tags, custom scripts.
                     </p>
                   </div>
@@ -905,7 +905,8 @@
                       ><span class="fmstr-cmp-wuf-pricing__tier-cost">$22/mo</span>
                     </div>
                     <p class="fmstr-cmp-wuf-pricing__tier-body">
-                      $16.25 a month billed annually. 10 forms, 1,000 entries a month, 1 user, 1 GB. Adds Field Rules.
+                      $16.25 a month billed annually. 10 forms, 1,000 entries a month, 1 user, 1 GB. Adds Form Rules,
+                      which run after someone submits.
                     </p>
                   </div>
                   <div class="fmstr-cmp-wuf-pricing__tier">
@@ -1162,8 +1163,8 @@
                 ></span>
                 <h3 class="fmstr-cmp-wuf-why-pick__title">Logic that does more than hide a field</h3>
                 <p class="fmstr-cmp-wuf-why-pick__body">
-                  Rules, redirects, and page branching on Personal. Wufoo's Field Rules start on Starter and only show
-                  or hide.
+                  As many show and hide rules as you need on Free, page branching and redirects on Personal. Wufoo's
+                  free plan stops at three field or page rules per form.
                 </p>
               </article>
               <article class="fmstr-cmp-wuf-why-pick__card">
@@ -1590,9 +1591,10 @@
               <details class="fmstr-cmp-wuf-faqs__item">
                 <summary class="fmstr-cmp-wuf-faqs__q">Does Wufoo have conditional logic?</summary>
                 <div class="fmstr-cmp-wuf-faqs__a">
-                  Yes, but not on the free plan. Wufoo calls it Field Rules, it starts on the Starter tier, and it shows
-                  or hides fields rather than branching pages. Formester puts conditional logic and rules on the
-                  Personal plan at $13 a month.
+                  Yes. Wufoo's free plan allows up to three field or page rules per form, which show or hide fields or
+                  skip pages. Form Rules, which run after someone submits, start on the Starter tier. Formester's free
+                  plan has no cap on show and hide rules, with one condition each. AND/OR rules and page branching start
+                  on the Personal plan at $13 a month.
                 </div>
               </details>
               <details class="fmstr-cmp-wuf-faqs__item">
@@ -2008,7 +2010,7 @@ useJsonld([
             name: 'Does Wufoo have conditional logic?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, but not on the free plan. Wufoo calls it Field Rules, it starts on the Starter tier, and it shows or hides fields rather than branching pages. Formester puts conditional logic and rules on the Personal plan at $13 a month.',
+              text: "Yes. Wufoo's free plan allows up to three field or page rules per form, which show or hide fields or skip pages. Form Rules, which run after someone submits, start on the Starter tier. Formester's free plan has no cap on show and hide rules, with one condition each. AND/OR rules and page branching start on the Personal plan at $13 a month.",
               '@type': 'Answer',
             },
           },

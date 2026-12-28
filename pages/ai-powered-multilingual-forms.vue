@@ -1866,7 +1866,7 @@ const c16_faqList = [
   {
     id: 2575,
     header: 'Is this on the Free plan?',
-    body: 'Yes. AI translation, language picker, and respondent-language tagging are on the Free plan (unlimited forms, unlimited responses). Branding removal and conditional logic move you to Personal at $13/mo. API access and PDF exports are on Business at $49/mo. See pricing for details.',
+    body: 'Yes. AI translation, language picker, and respondent-language tagging are on the Free plan (unlimited forms, unlimited responses). Branding removal and advanced conditional logic move you to Personal at $13/mo. API access and PDF exports are on Business at $49/mo. See pricing for details.',
     body_markdown: null,
     list: [],
   },

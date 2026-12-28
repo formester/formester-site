@@ -318,7 +318,7 @@
                     </tr>
                     <tr>
                       <th scope="row">What the first paid plan buys</th>
-                      <td>Branding removal, conditional logic, GA4 and GTM</td>
+                      <td>Branding removal, advanced conditional logic, GA4 and GTM</td>
                       <td>Higher caps: 1,000 submissions, 25 forms</td>
                       <td>Higher caps: 2,000 responses a month</td>
                       <td>More storage and admin controls</td>
@@ -360,8 +360,8 @@
                     >payment collection</a
                   >. No credit card at signup. Most form builders cap the free tier and sell the caps back; Jotform's
                   free plan stops at 100 submissions a month. Formester's paid plans exist for features instead:
-                  Personal ($13/month) removes Formester branding and adds conditional logic, and Business ($49/month)
-                  adds API access, PDF exports, and 25 team seats.
+                  Personal ($13/month) removes Formester branding and adds advanced conditional logic, and Business
+                  ($49/month) adds API access, PDF exports, and 25 team seats.
                 </p>
                 <div class="fmstr-cmp-afg-freeplan__cta-row">
                   <a class="fmstr-cmp-afg-freeplan__btn-primary" href="https://app.formester.com/users/sign_up"
@@ -1062,8 +1062,9 @@
                   </div>
                   <h3 class="fmstr-cmp-afg-feat__title">AI Conditional Logic</h3>
                   <p class="fmstr-cmp-afg-feat__body">
-                    Branching used to mean mapping every path by hand. Tell the AI "if they answer no, skip to the end"
-                    and it wires the logic for you, so respondents only see questions that apply to them.
+                    Branching used to mean mapping every path by hand. Tell the AI "if they answer no, hide the
+                    follow-up questions" and it wires the logic for you, so respondents only see questions that apply to
+                    them.
                   </p>
                   <a class="fmstr-cmp-afg-feat__link" href="/build-conditional-logic-forms-with-ai/"
                     >Learn more &rarr;</a
@@ -1428,7 +1429,7 @@ const c15_faqList = [
   {
     id: 3826,
     header: 'What is an AI Form Generator?',
-    body: '<p>An AI form generator turns a plain-English description, a PDF, an image, or a block of text into a structured, fillable form. Instead of dragging fields onto a canvas, you describe the form you need ("a job application form for a frontend developer with resume upload and a LinkedIn field") and the AI builds the questions, picks the field types, and sets up the conditional logic for you.</p>',
+    body: '<p>An AI form generator turns a plain-English description, a PDF, an image, or a block of text into a structured, fillable form. Instead of dragging fields onto a canvas, you describe the form you need ("a job application form for a frontend developer with resume upload and a LinkedIn field") and the AI builds the questions and picks the field types. It can also write the conditional logic for you.</p>',
     body_markdown: null,
     list: [],
   },
@@ -1442,7 +1443,7 @@ const c15_faqList = [
   {
     id: 3828,
     header: 'Is an AI form builder free?',
-    body: '<p>Yes. No credit card at signup, and the free plan has no caps on forms or responses. Paid plans add custom branding, conditional logic, and API access. See pricing for plan details.</p>',
+    body: '<p>Yes. No credit card at signup, and the free plan has no caps on forms or responses. Paid plans add custom branding, advanced conditional logic, and API access. See pricing for plan details.</p>',
     body_markdown: null,
     list: [],
   },
@@ -1756,7 +1757,7 @@ useJsonld([
             name: 'What is an AI Form Generator?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'An AI form generator turns a plain-English description, a PDF, an image, or a block of text into a structured, fillable form. Instead of dragging fields onto a canvas, you describe the form you need ("a job application form for a frontend developer with resume upload and a LinkedIn field") and the AI builds the questions, picks the field types, and sets up the conditional logic for you.',
+              text: 'An AI form generator turns a plain-English description, a PDF, an image, or a block of text into a structured, fillable form. Instead of dragging fields onto a canvas, you describe the form you need ("a job application form for a frontend developer with resume upload and a LinkedIn field") and the AI builds the questions and picks the field types. It can also write the conditional logic for you.',
               '@type': 'Answer',
             },
           },
@@ -1772,7 +1773,7 @@ useJsonld([
             name: 'Is an AI form builder free?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. No credit card at signup, and the free plan has no caps on forms or responses. Paid plans add custom branding, conditional logic, and API access. See pricing for plan details.',
+              text: 'Yes. No credit card at signup, and the free plan has no caps on forms or responses. Paid plans add custom branding, advanced conditional logic, and API access. See pricing for plan details.',
               '@type': 'Answer',
             },
           },

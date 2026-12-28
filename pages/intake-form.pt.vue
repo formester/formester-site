@@ -498,7 +498,7 @@ const faqList = [
   {
     id: 6,
     header: 'Uma ficha do Formester pode mostrar perguntas diferentes para cada cliente?',
-    body: 'Sim, em qualquer plano pago. A lógica condicional do Formester mostra ou esconde uma pergunta com base em uma resposta anterior. Por exemplo, só quem escolhe “Site” vê a pergunta sobre o site atual.',
+    body: 'Sim, em todos os planos, inclusive no Free. A lógica condicional do Formester mostra ou esconde uma pergunta com base em uma resposta anterior. Por exemplo, só quem escolhe “Site” vê a pergunta sobre o site atual.',
   },
   {
     id: 7,

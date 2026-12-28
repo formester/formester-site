@@ -335,7 +335,7 @@
                   <tr>
                     <th scope="row" class="fmstr-cmp-fb-glance__attr">Conditional logic</th>
                     <td data-label="Formester" class="fmstr-cmp-fb-glance__cell fmstr-cmp-fb-glance__cell--formester">
-                      <span class="fmstr-cmp-fb-glance__note-inline">Personal plan, $13/mo</span>
+                      <span class="fmstr-cmp-fb-glance__note-inline">Show/hide on Free, advanced from $13/mo</span>
                     </td>
                     <td data-label="123FormBuilder" class="fmstr-cmp-fb-glance__cell">
                       <span class="fmstr-cmp-fb-glance__note-inline"
@@ -878,7 +878,7 @@
                       ><span class="fmstr-cmp-fb-pricing__tier-cost">$13/mo</span>
                     </div>
                     <p class="fmstr-cmp-fb-pricing__tier-body">
-                      Everything in Free, plus remove branding, conditional logic + rules, redirect on completion,
+                      Everything in Free, plus remove branding, advanced conditional logic, redirect on completion,
                       backend-only forms, GTM + GA4, SEO meta tags, email verification, custom scripts.
                     </p>
                   </div>

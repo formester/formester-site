@@ -427,7 +427,7 @@ const freeItems = [
     id: 9006,
     title: 'Qué necesita un plan de pago',
     icon: 'crown',
-    description_markdown: `Desde el [plan Personal](${lp('/pricing/')}) puedes usar lógica para mostrar u omitir preguntas y quitar la marca de Formester. [Ver respuestas sin terminar](${lp('/features/partial-submissions/')}) y exportar a PDF es parte de Business.`,
+    description_markdown: `Desde el [plan Personal](${lp('/pricing/')}) puedes saltar páginas, usar reglas Y/O y quitar la marca de Formester. [Ver respuestas sin terminar](${lp('/features/partial-submissions/')}) y exportar a PDF es parte de Business.`,
   },
 ]
 
@@ -436,8 +436,8 @@ const designTitle = [{ text: 'Lógica, diseño y formas de compartir', highlight
 const designItems = [
   {
     id: 9101,
-    title: 'Lógica que omite preguntas',
-    description_markdown: `[Muestra u omite preguntas](${lp('/features/conditional-logic/')}) según las respuestas anteriores, para que las personas solo vean lo que les corresponde. La lógica empieza en el plan Personal. Ahí también puedes pedirle a la IA que agregue las reglas por ti.`,
+    title: 'Lógica que oculta preguntas',
+    description_markdown: `[Muestra u oculta preguntas](${lp('/features/conditional-logic/')}) según las respuestas anteriores, para que las personas solo vean lo que les corresponde. Esto está en el plan Free, y puedes pedirle a la IA que agregue las reglas por ti. El plan Personal agrega saltos entre páginas y reglas Y/O.`,
     cardImage: strapiImage(`${S3}flexible_289850105c.svg`, '', 69, 69),
   },
   {
@@ -640,7 +640,7 @@ const faqList = [
   },
   {
     header: '¿Formester tiene lógica para omitir preguntas?',
-    body: 'Sí, desde el plan Personal. La lógica muestra u omite preguntas según las respuestas anteriores, para que las personas solo vean lo que les corresponde.',
+    body: 'Sí. En todos los planes, las reglas muestran u ocultan preguntas según las respuestas anteriores, para que las personas solo vean lo que les corresponde. Puedes saltar páginas completas a partir del plan Personal.',
   },
   {
     header: '¿Cuál es la diferencia entre un cuestionario y una encuesta?',
@@ -764,7 +764,7 @@ useJsonld({
       name: 'Creador de encuestas y cuestionarios de Formester',
       inLanguage: 'es',
       description:
-        'Creador de encuestas y cuestionarios online con IA, plantillas e informes de respuestas. El plan Free incluye cuestionarios ilimitados, respuestas ilimitadas y todos los tipos de preguntas. La lógica empieza en el plan Personal.',
+        'Creador de encuestas y cuestionarios online con IA, plantillas e informes de respuestas. El plan Free incluye cuestionarios ilimitados, respuestas ilimitadas, todos los tipos de preguntas y lógica básica. La lógica avanzada empieza en el plan Personal.',
       publisher: { '@id': 'https://formester.com/#organization' },
       offers: [englishPlans.free, englishPlans.personalMonthly, englishPlans.businessMonthly].map((plan, i) => ({
         '@type': 'Offer',

@@ -218,7 +218,7 @@
                     </tr>
                     <tr>
                       <th scope="row">O que o primeiro plano pago oferece</th>
-                      <td>Remoção da marca, lógica condicional, GA4 e GTM</td>
+                      <td>Remoção da marca, lógica condicional avançada, GA4 e GTM</td>
                       <td>Limites maiores: 1.000 envios, 25 formulários</td>
                       <td>Limites maiores: 2.000 respostas por mês</td>
                       <td>Mais armazenamento e controles de administração</td>
@@ -615,7 +615,7 @@ const features = [
   {
     icon: IconGitBranch,
     title: 'Lógica condicional com IA',
-    body: 'Criar ramificações antes exigia mapear cada caminho à mão. Diga à IA “se a resposta for não, pule para o fim” e ela monta a lógica para você, para que cada pessoa veja só as perguntas que se aplicam a ela.',
+    body: 'Criar ramificações antes exigia mapear cada caminho à mão. Diga à IA “se a resposta for não, oculte as perguntas de acompanhamento” e ela monta a lógica para você, para que cada pessoa veja só as perguntas que se aplicam a ela.',
     path: '/build-conditional-logic-forms-with-ai/',
   },
   {
@@ -707,7 +707,7 @@ const moreTools = [
 const faqList = [
   {
     header: 'O que é um gerador de formulários com IA?',
-    body: 'Um gerador de formulários com IA transforma uma descrição em linguagem comum, um PDF, uma imagem ou um trecho de texto em um formulário estruturado e preenchível. Em vez de arrastar campos para uma tela, você descreve o formulário de que precisa (“um formulário de candidatura para desenvolvedor front-end com upload de currículo e um campo para o LinkedIn”) e a IA cria as perguntas, escolhe os tipos de campo e configura a lógica condicional para você.',
+    body: 'Um gerador de formulários com IA transforma uma descrição em linguagem comum, um PDF, uma imagem ou um trecho de texto em um formulário estruturado e preenchível. Em vez de arrastar campos para uma tela, você descreve o formulário de que precisa (“um formulário de candidatura para desenvolvedor front-end com upload de currículo e um campo para o LinkedIn”) e a IA cria as perguntas e escolhe os tipos de campo. Ela também pode configurar a lógica condicional para você.',
   },
   {
     header: 'Como funciona o gerador de formulários com IA?',
@@ -715,7 +715,7 @@ const faqList = [
   },
   {
     header: 'Criar formulário com IA é grátis?',
-    body: 'Sim. Não é preciso cartão de crédito no cadastro, e o plano gratuito não tem limite de formulários nem de respostas. Os planos pagos acrescentam marca personalizada, lógica condicional e acesso à API. Veja os preços para conhecer os detalhes de cada plano.',
+    body: 'Sim. Não é preciso cartão de crédito no cadastro, e o plano gratuito não tem limite de formulários nem de respostas. Os planos pagos acrescentam marca personalizada, lógica condicional avançada e acesso à API. Veja os preços para conhecer os detalhes de cada plano.',
   },
   {
     header: 'Posso editar um formulário gerado?',

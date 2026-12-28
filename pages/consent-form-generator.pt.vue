@@ -396,9 +396,9 @@ const useCaseCards = [
     tag: 'Pesquisa',
     tagColor: 'rose',
     title: 'Equipes de pesquisa e UX',
-    body: 'Mostre as perguntas sobre gravação só para quem concorda em ser gravado, com lógica condicional no plano Personal.',
+    body: 'Mostre as perguntas sobre gravação só para quem concorda em ser gravado, com lógica condicional no plano gratuito.',
     link: lp('/features/conditional-logic/'),
-    linkText: 'Lógica condicional (em inglês)',
+    linkText: 'Lógica condicional',
   },
   {
     tag: 'Qualquer equipe',

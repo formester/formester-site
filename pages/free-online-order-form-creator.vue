@@ -316,8 +316,8 @@
                   Personal plan at $13 a month.
                 </li>
                 <li>
-                  <strong>Conditional logic and GA4 / GTM tracking</strong> are paid on competitors. They are included
-                  on Formester free.
+                  <strong>Conditional logic on free covers showing and hiding questions.</strong> AND/OR rules, page
+                  skips and GA4 / GTM tracking start on the Personal plan.
                 </li>
                 <li>
                   <strong>API access, PDF order receipts, and team collaboration</strong> sit on the Business plan at
@@ -1154,7 +1154,7 @@
                 </summary>
                 <div class="fmstr-cmp-foof-faq__answer">
                   No. The free plan includes unlimited submissions, so every order lands in your dashboard. Paid plans
-                  add features like branding removal, conditional logic, and API access.
+                  add features like branding removal, advanced conditional logic, and API access.
                 </div>
               </details>
               <details class="fmstr-cmp-foof-faq__item">
@@ -1601,7 +1601,7 @@ useJsonld([
             name: 'Is there a limit on how many orders I can collect?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'No. The free plan includes unlimited submissions, so every order lands in your dashboard. Paid plans add features like branding removal, conditional logic, and API access.',
+              text: 'No. The free plan includes unlimited submissions, so every order lands in your dashboard. Paid plans add features like branding removal, advanced conditional logic, and API access.',
               '@type': 'Answer',
             },
           },

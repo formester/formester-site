@@ -401,7 +401,7 @@ const useCaseCards = [
     tag: 'Recherche',
     tagColor: 'rose',
     title: 'Équipes de recherche et d’UX',
-    body: 'N’affichez les questions sur l’enregistrement qu’aux personnes qui acceptent d’être enregistrées, grâce à la logique conditionnelle de l’offre Personal.',
+    body: 'N’affichez les questions sur l’enregistrement qu’aux personnes qui acceptent d’être enregistrées, grâce à la logique conditionnelle de l’offre gratuite.',
     link: lp('/features/conditional-logic/'),
     linkText: 'Logique conditionnelle',
   },

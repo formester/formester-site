@@ -12,9 +12,9 @@ featured: false
 category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/Blog_post_cover_1_7f09e73c8f.png","width":1214,"height":630}
 metaImage: []
-jsonld: [{"@type":"Article","image":"https://formester.com/blog/what-is-conditional-logic-how-to-use-it/preview.png","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"@context":"https://schema.org","headline":"What is Conditional Logic in Forms? A Practical Guide with 8 Examples","publisher":{"logo":{"url":"https://formester.com/logo.svg","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Conditional logic in forms shows or hides questions based on previous answers. See 8 real examples, the 8 builders that support it, and how to set it up in minutes.","dateModified":"2026-12-13","datePublished":"2024-09-13","mainEntityOfPage":"https://formester.com/blog/what-is-conditional-logic-how-to-use-it/"}]
+jsonld: [{"@type":"Article","image":"https://formester.com/blog/what-is-conditional-logic-how-to-use-it/preview.png","author":{"url":"https://www.linkedin.com/in/harish-kumar2424/","name":"Harish Kumar","@type":"Person"},"@context":"https://schema.org","headline":"What is Conditional Logic in Forms? A Practical Guide with 8 Examples","publisher":{"logo":{"url":"https://formester.com/logo.svg","@type":"ImageObject"},"name":"Formester","@type":"Organization"},"description":"Conditional logic in forms shows or hides questions based on previous answers. See 8 real examples, the 8 builders that support it, and how to set it up in minutes.","dateModified":"2026-12-28","datePublished":"2024-09-13","mainEntityOfPage":"https://formester.com/blog/what-is-conditional-logic-how-to-use-it/"}]
 createdAt: "2024-09-12T19:11:07.554Z"
-updatedAt: "2026-12-13T00:00:00.000Z"
+updatedAt: "2026-12-28T00:00:00.000Z"
 publishedAt: "2026-06-15T04:44:05.290Z"
 ---
 <style>
@@ -250,7 +250,7 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 <div class="fmstr-cmp-wicl-cmp__container">
 <span class="fmstr-cmp-wicl-cmp__eyebrow">Which builders support conditional logic</span>
 <h2 class="fmstr-cmp-wicl-cmp__h2" id="fmstr-cmp-wicl-cmp-h2">Conditional logic across 8 form builders, with the plan tier you need</h2>
-<p class="fmstr-cmp-wicl-cmp__intro">Most modern form builders ship conditional logic, but the plan tier required to unlock it varies a lot. The table below maps the major builders against the cheapest paid plan you need to use it, accurate as of 2026.</p>
+<p class="fmstr-cmp-wicl-cmp__intro">Most form builders have conditional logic, and many include it on a free plan with some limits. The table below shows the cheapest plan that includes conditional logic in each builder, free or paid, as of 2026.</p>
 <div class="fmstr-cmp-wicl-cmp__card">
 <div class="fmstr-cmp-wicl-cmp__scroll">
 <table class="fmstr-cmp-wicl-cmp__table">
@@ -266,8 +266,8 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 <tr class="is-pick">
 <th>Formester</th>
 <td data-h="Conditional logic supported?">Yes</td>
-<td data-h="Cheapest plan">Personal plan ($12/mo billed yearly)</td>
-<td data-h="Notes">Show/hide, skip-page, AND/OR rules and conditional emails all start on Personal</td>
+<td data-h="Cheapest plan">Free</td>
+<td data-h="Notes">Free covers show/hide rules with one condition each; skip-page, AND/OR rules and conditional emails start on Personal ($12/mo billed yearly)</td>
 </tr>
 <tr>
 <th><a href="https://www.jotform.com/form-features/conditional-logic/">Jotform</a></th>
@@ -278,8 +278,8 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 <tr>
 <th><a href="https://www.typeform.com/help/a/conditional-logic-aka-logic-jumps-360029265072/">Typeform</a></th>
 <td data-h="Conditional logic supported?">Yes (Logic Jumps)</td>
-<td data-h="Cheapest plan">Basic plan ($25/mo)</td>
-<td data-h="Notes">Free plan has no Logic Jumps; Basic unlocks them</td>
+<td data-h="Cheapest plan">Free</td>
+<td data-h="Notes">Free plan includes branching, scores and calculations, capped at 10 responses a month</td>
 </tr>
 <tr>
 <th><a href="https://formester.com/blog/how-to-add-conditional-questions-in-google-forms/">Google Forms</a></th>
@@ -301,15 +301,15 @@ text-transform: uppercase; border: 1px solid var(--c-bg-edge); margin: 0 0 14px;
 </tr>
 <tr>
 <th><a href="https://support.microsoft.com/en-us/office/use-branching-logic-in-microsoft-forms-16634fda-eddb-44da-856d-6a8213f0d8bb">Microsoft Forms</a></th>
-<td data-h="Conditional logic supported?">Section branching only</td>
+<td data-h="Conditional logic supported?">Branching only</td>
 <td data-h="Cheapest plan">Free with Microsoft 365</td>
-<td data-h="Notes">Branches whole sections, not individual fields; no AND/OR operators</td>
+<td data-h="Notes">Jumps to a later question or section; cannot show or hide single fields; no AND/OR operators</td>
 </tr>
 <tr>
 <th><a href="https://www.fillout.com/">Fillout</a></th>
 <td data-h="Conditional logic supported?">Yes</td>
 <td data-h="Cheapest plan">Free</td>
-<td data-h="Notes">Free plan includes conditional logic; Pro lifts submission caps and unlocks calculations</td>
+<td data-h="Notes">Free plan includes conditional logic, calculations and scoring, up to 1,000 responses a month</td>
 </tr>
 </tbody>
 </table>
@@ -540,8 +540,8 @@ color: var(--c-violet-600); margin: 0 0 4px;
 <div class="fmstr-cmp-tmpl-midcta__card">
 <div class="fmstr-cmp-tmpl-midcta__inner">
 <span class="fmstr-cmp-tmpl-midcta__eyebrow">Conditional logic</span>
-<h2 class="fmstr-cmp-tmpl-midcta__h2" id="fmstr-cmp-tmpl-midcta-h2">Add conditional logic to any form, without writing a single rule</h2>
-<p class="fmstr-cmp-tmpl-midcta__body">Drag-and-drop logic builder, show or hide by answer, route to the right page.</p>
+<h2 class="fmstr-cmp-tmpl-midcta__h2" id="fmstr-cmp-tmpl-midcta-h2">Show or hide form questions for free</h2>
+<p class="fmstr-cmp-tmpl-midcta__body">On the Free plan, each rule checks one condition. Personal adds AND/OR conditions and page skips.</p>
 <a class="fmstr-cmp-tmpl-midcta__cta" href="https://app.formester.com/users/sign_up" style="background: #7f56d9 !important; color: #ffffff !important; border-color: #7f56d9 !important; text-decoration: none !important;">Start free on Formester</a>
 <p class="fmstr-cmp-tmpl-midcta__strip">Free forever plan<span>&bull;</span>No credit card<span>&bull;</span>Setup in 2 minutes</p>
 </div>
@@ -634,12 +634,12 @@ transition: transform .15s ease, background-color .15s ease;
 
 <details class="fmstr-cmp-tmpl-faq__item">
 <summary>Can you use conditional logic in Microsoft Forms?</summary>
-<div class="fmstr-cmp-tmpl-faq__answer">Yes, but only at the section level. Microsoft calls it "branching." It routes the respondent to a different section based on an answer but does not support field-level show/hide or AND/OR conditions.</div>
+<div class="fmstr-cmp-tmpl-faq__answer">Yes. Microsoft calls it "branching." An answer can send the respondent to a later question or section, but Microsoft Forms does not support field-level show/hide or AND/OR conditions.</div>
 </details>
 
 <details class="fmstr-cmp-tmpl-faq__item">
 <summary>Is conditional logic free in Formester?</summary>
-<div class="fmstr-cmp-tmpl-faq__answer">No. Show/hide, section-jump and AND/OR rules, plus conditional emails, start on the Personal plan ($13/mo, or $12/mo billed yearly).</div>
+<div class="fmstr-cmp-tmpl-faq__answer">Basic conditional logic is free in Formester. On the Free plan, you can show or hide questions with as many rules as you need, one condition per rule. Section-jump and AND/OR rules, plus conditional emails, start on the Personal plan ($13/mo, or $12/mo billed yearly).</div>
 </details>
 
 <details class="fmstr-cmp-tmpl-faq__item">

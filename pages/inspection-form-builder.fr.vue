@@ -262,8 +262,9 @@
                   <h3 class="fmstr-cmp-ifb-mh__title">Une logique conditionnelle qui masque ce qui ne sert pas</h3>
                   <p class="fmstr-cmp-ifb-mh__body">
                     Un point non conforme doit déclencher une question de suivi. Un point conforme doit faire sauter les
-                    dix champs suivants. Formester propose la logique conditionnelle avec toutes les offres payantes :
-                    une inspection complète de 60 champs se parcourt comme un formulaire de 12 champs.
+                    dix champs suivants. Formester propose la logique conditionnelle avec toutes les offres, y compris
+                    l’offre gratuite : une inspection complète de 60 champs se parcourt comme un formulaire de 12
+                    champs.
                   </p>
                 </div>
               </div>
@@ -608,7 +609,7 @@
                   <tr>
                     <td>Logique conditionnelle</td>
                     <td class="fmstr-cmp-ifb-cmp__col-us">
-                      Oui, à partir de l’offre Personal ({{ personalPrice }}/mois)
+                      Oui, afficher et masquer avec Free, avancée à partir de {{ personalPrice }}/mois
                     </td>
                     <td>Oui, incluse dans l’offre gratuite</td>
                     <td>Oui, offres payantes</td>

@@ -337,10 +337,10 @@ const featuresTitle = [
 ]
 const featureCards = [
   {
-    tag: 'Personal-Tarif',
-    tagColor: 'blue',
+    tag: 'Free-Tarif',
+    tagColor: 'violet',
     title: 'Bedingte Logik',
-    body: 'Fragen je nach früheren Antworten anzeigen, ausblenden oder überspringen.',
+    body: 'Fragen je nach früheren Antworten ein- oder ausblenden. Seiten überspringen und UND/ODER-Regeln gibt es ab dem Personal-Tarif.',
     link: lp('/features/conditional-logic/'),
     linkText: 'Bedingte Logik',
   },

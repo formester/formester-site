@@ -823,8 +823,8 @@
                       <span class="fmstr-cmp-tvt-pricing__tier-cost">$12/mo</span>
                     </div>
                     <p class="fmstr-cmp-tvt-pricing__tier-body">
-                      Everything in Free, plus remove branding, conditional logic, custom domain, 1 GB uploads, SEO meta
-                      tags, custom scripts. Billed yearly ($13/mo monthly).
+                      Everything in Free, plus remove branding, advanced conditional logic, custom domain, 1 GB uploads,
+                      SEO meta tags, custom scripts. Billed yearly ($13/mo monthly).
                     </p>
                   </div>
                   <div class="fmstr-cmp-tvt-pricing__tier">
@@ -1369,17 +1369,16 @@
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                         style="vertical-align: -3px"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvt-free__note">Personal $12/mo</span>
+                      <span class="fmstr-cmp-tvt-free__note">Show or hide questions</span>
                     </td>
                     <td data-label="Tally" class="fmstr-cmp-tvt-free__cell">
                       <svg
@@ -1404,17 +1403,16 @@
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                         style="vertical-align: -3px"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvt-free__note">Basic $28/mo+</span>
+                      <span class="fmstr-cmp-tvt-free__note">Branching and calculations</span>
                     </td>
                   </tr>
                   <tr>
@@ -2297,7 +2295,7 @@
                       <polyline points="20 6 9 17 4 12" />
                     </svg>
                     <span class="fmstr-cmp-tvt-lio__value"
-                      >Field-level rules, calculations, route-on-submit (Personal+)</span
+                      >Show/hide rules on Free. AND/OR, calculations, route-on-submit on Personal+</span
                     >
                   </div>
                   <div class="fmstr-cmp-tvt-lio__row">
@@ -2643,10 +2641,10 @@
                     <path d="M6 12h12" />
                     <line x1="12" y1="12" x2="12" y2="15" /></svg
                 ></span>
-                <h3 class="fmstr-cmp-tvt-why-pick__title">Conditional logic on Personal at $12/mo annual</h3>
+                <h3 class="fmstr-cmp-tvt-why-pick__title">Conditional logic on Free, advanced from $12/mo annual</h3>
                 <p class="fmstr-cmp-tvt-why-pick__body">
-                  Field-level rules across multiple inputs, not just section branching. Show, hide, skip, route,
-                  calculate. Available on the entry paid plan.
+                  Field-level rules, not just section branching. Show or hide questions on Free. The entry paid plan
+                  adds AND/OR conditions, page skips, routing and calculations.
                 </p>
               </article>
               <article class="fmstr-cmp-tvt-why-pick__card">
@@ -2799,8 +2797,8 @@
                 <h3 class="fmstr-cmp-tvt-switch__title">Rebuild with the AI form generator</h3>
                 <p class="fmstr-cmp-tvt-switch__body">
                   Sign up for Formester (free, no card). Open the AI form generator, paste a description of the Typeform
-                  form, or upload the questions list. The generator drafts the structure with field types, validation,
-                  and conditional logic. Edit the labels and apply your branding.
+                  form, or upload the questions list. The generator drafts the structure with field types and
+                  validation. Add conditional logic in the rule builder, edit the labels, and apply your branding.
                 </p>
                 <p class="fmstr-cmp-tvt-switch__hint">
                   <strong>Time:</strong> 10 to 20 minutes per form for a typical 10-field form.

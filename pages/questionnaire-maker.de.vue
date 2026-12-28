@@ -432,7 +432,7 @@ const freeItems = [
     id: 9006,
     title: 'Wofür Sie einen bezahlten Tarif brauchen',
     icon: 'crown',
-    description_markdown: `Logik, die Fragen ein- oder ausblendet, gibt es ab dem [Personal-Tarif](${lp('/pricing/')}). Ab diesem Tarif können Sie auch das Formester-Branding entfernen. [Unvollständige Antworten ansehen](${lp('/features/partial-submissions/')}) und PDFs exportieren können Sie im Business-Tarif.`,
+    description_markdown: `Seiten überspringen und UND/ODER-Regeln gibt es ab dem [Personal-Tarif](${lp('/pricing/')}). Ab diesem Tarif können Sie auch das Formester-Branding entfernen. [Unvollständige Antworten ansehen](${lp('/features/partial-submissions/')}) und PDFs exportieren können Sie im Business-Tarif.`,
   },
 ]
 
@@ -441,8 +441,8 @@ const designTitle = [{ text: 'Logik, Design und Teilen', highlight: false }]
 const designItems = [
   {
     id: 9101,
-    title: 'Logik, die Fragen überspringt',
-    description_markdown: `[Blenden Sie Fragen je nach früheren Antworten ein oder aus](${lp('/features/conditional-logic/')}), damit alle nur sehen, was auf sie zutrifft. Logik gibt es ab dem Personal-Tarif. Dort können Sie auch die KI bitten, die Regeln für Sie einzurichten.`,
+    title: 'Logik, die Fragen ausblendet',
+    description_markdown: `[Blenden Sie Fragen je nach früheren Antworten ein oder aus](${lp('/features/conditional-logic/')}), damit alle nur sehen, was auf sie zutrifft. Das geht im Free-Tarif, und Sie können die Regeln auch von der KI erstellen lassen. Ab dem Personal-Tarif können Sie Seiten überspringen und Bedingungen mit UND oder ODER kombinieren.`,
     cardImage: strapiImage(`${S3}flexible_289850105c.svg`, '', 69, 69),
   },
   {
@@ -650,7 +650,7 @@ const faqList = [
   {
     id: 9406,
     header: 'Hat Formester eine Sprunglogik?',
-    body: 'Ja, ab dem Personal-Tarif. Die Logik blendet Fragen je nach früheren Antworten ein oder aus, damit alle nur sehen, was auf sie zutrifft.',
+    body: 'Ja. In jedem Tarif blenden Regeln Fragen je nach früheren Antworten ein oder aus, damit alle nur sehen, was auf sie zutrifft. Ganze Seiten überspringen Sie ab dem Personal-Tarif.',
   },
   {
     id: 9407,
@@ -776,7 +776,7 @@ useJsonld({
       name: 'Formester Fragebogen-Generator',
       inLanguage: 'de',
       description:
-        'Online-Fragebogen-Generator mit KI, Vorlagen und Auswertungen der Antworten. Der Free-Tarif enthält unbegrenzte Fragebögen, unbegrenzte Antworten und alle Fragetypen. Logik gibt es ab dem Personal-Tarif.',
+        'Online-Fragebogen-Generator mit KI, Vorlagen und Auswertungen der Antworten. Der Free-Tarif enthält unbegrenzte Fragebögen, unbegrenzte Antworten, alle Fragetypen und einfache Logik. Erweiterte Logik gibt es ab dem Personal-Tarif.',
       publisher: { '@id': 'https://formester.com/#organization' },
       offers: [englishPlans.free, englishPlans.personalMonthly, englishPlans.businessMonthly].map((plan, i) => ({
         '@type': 'Offer',
