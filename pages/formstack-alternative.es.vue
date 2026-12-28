@@ -15,7 +15,7 @@
     />
 
     <TrustSeals
-      :label="`Más de ${TEAM_COUNT} equipos de todo el mundo confían en nosotros`"
+      :label="`Más de ${USER_COUNT} usuarios de todo el mundo confían en nosotros`"
       showTrustBadges
       class="page-component-item"
     />
@@ -156,7 +156,7 @@
 </template>
 
 <script setup>
-import { TEAM_COUNT } from '@/constants/userCount.es'
+import { USER_COUNT } from '@/constants/userCount.es'
 import { ACCENTS } from '@/constants/workflow-steps'
 import IconCompass from '@/components/icons/IconCompass.vue'
 import IconFileCheck from '@/components/icons/IconFileCheck.vue'

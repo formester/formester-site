@@ -14,7 +14,11 @@
       class="page-component-item"
     />
 
-    <TrustSeals :label="`Von über ${TEAM_COUNT} Teams weltweit genutzt`" showTrustBadges class="page-component-item" />
+    <TrustSeals
+      :label="`Von über ${USER_COUNT} Nutzern weltweit verwendet`"
+      showTrustBadges
+      class="page-component-item"
+    />
 
     <section id="pricing" class="fsa-pricing page-component-item">
       <div class="fsa-pricing__inner">
@@ -152,7 +156,7 @@
 </template>
 
 <script setup>
-import { TEAM_COUNT } from '@/constants/userCount.de'
+import { USER_COUNT } from '@/constants/userCount.de'
 import { ACCENTS } from '@/constants/workflow-steps'
 import IconCompass from '@/components/icons/IconCompass.vue'
 import IconFileCheck from '@/components/icons/IconFileCheck.vue'

@@ -15,7 +15,7 @@
     />
 
     <TrustSeals
-      :label="`Mais de ${TEAM_COUNT} equipes no mundo todo confiam no Formester`"
+      :label="`Mais de ${USER_COUNT} usuários no mundo todo confiam no Formester`"
       showTrustBadges
       class="page-component-item"
     />
@@ -156,7 +156,7 @@
 </template>
 
 <script setup>
-import { TEAM_COUNT } from '@/constants/userCount.pt'
+import { USER_COUNT } from '@/constants/userCount.pt'
 import { ACCENTS } from '@/constants/workflow-steps'
 import IconCompass from '@/components/icons/IconCompass.vue'
 import IconFileCheck from '@/components/icons/IconFileCheck.vue'
