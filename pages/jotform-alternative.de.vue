@@ -172,7 +172,7 @@ const comparison = {
           label: 'Bedingte Logik',
           ours: [
             { text: 'Bedingte Logik', href: lp('/features/conditional-logic/') },
-            ' ab Personal. Keine im Free-Tarif',
+            ' zum Ein- und Ausblenden von Fragen im Free-Tarif. UND/ODER-Regeln und Seitensprünge ab Personal',
           ],
           theirs: 'In jedem Tarif, auch bei Free',
         },
@@ -296,7 +296,7 @@ const reasons = {
 const pickGuide = {
   heading: 'Formester oder Jotform: Was sollten Sie wählen?',
   intro:
-    'Formester ist die passende Jotform Alternative, wenn Sie Formulare und Antworten ohne Limits wollen. Jotform passt besser, wenn Sie kostenlose bedingte Logik, einen Unterschriften-Workflow oder eine sehr große Vorlagenbibliothek brauchen.',
+    'Formester ist die passende Jotform Alternative, wenn Sie Formulare und Antworten ohne Limits wollen. Jotform passt besser, wenn Sie kostenlose erweiterte Logik, einen Unterschriften-Workflow oder eine sehr große Vorlagenbibliothek brauchen.',
   cards: [
     {
       icon: IconRowsStack,
@@ -377,7 +377,7 @@ const pickGuide = {
     icon: IconCompass,
     title: 'Wann Sie bei Jotform bleiben sollten',
     reasons: [
-      'Sie brauchen bedingte Logik in einem kostenlosen Tarif. Formester enthält bedingte Logik ab Personal, für 12 $ im Monat bei jährlicher Zahlung.',
+      'Sie brauchen erweiterte Logik in einem kostenlosen Tarif. Im Free-Tarif von Formester können Sie Fragen ein- oder ausblenden, UND/ODER-Regeln und Seitensprünge gibt es aber erst ab Personal, für 12 $ im Monat bei jährlicher Zahlung.',
       'Sie brauchen einen Unterschriften-Workflow. Jotform Sign bietet zusätzlich Prüfprotokolle, das Unterschreiben in fester Reihenfolge und Dokumentvorlagen. Formester gibt Ihnen ein Unterschriftenfeld innerhalb eines Formulars.',
       'Sie möchten mit einer sehr großen Vorlagenbibliothek starten. Jotform hat über 20.000 Vorlagen.',
       'Sie brauchen einen anderen Zahlungsanbieter als Stripe, PayPal oder Authorize.Net. Jotform lässt sich mit 30 oder mehr verbinden.',
@@ -427,7 +427,7 @@ const moveSteps = {
     {
       title: 'Ergänzen, was der Jotform-Importer auslässt',
       description:
-        'Formester importiert Fragen, Seiten, Gestaltung und die Logikregeln, die es zuordnen kann. Fügen Sie Zahlungsfelder und fehlende Widgets von Hand hinzu und prüfen Sie dann Formeln, reCAPTCHA-Schlüssel und Terminfelder. Für bedingte Logik brauchen Sie Formester Personal, für 12 $ im Monat bei jährlicher Zahlung.',
+        'Formester importiert Fragen, Seiten, Gestaltung und die Logikregeln, die es zuordnen kann. Fügen Sie Zahlungsfelder und fehlende Widgets von Hand hinzu und prüfen Sie dann Formeln, reCAPTCHA-Schlüssel und Terminfelder. Für UND/ODER-Regeln und Seitensprünge brauchen Sie Formester Personal, für 12 $ im Monat bei jährlicher Zahlung.',
       visual: {
         items: [
           { text: 'Fragen und Seiten', status: 'Importiert', done: true },
@@ -686,11 +686,11 @@ const closingBanner = {
 const faqs = [
   {
     header: 'Gibt es eine kostenlose Alternative zu Jotform?',
-    body: 'Ja. Formester ist eine kostenlose Alternative zu Jotform mit unbegrenzten Formularen und Antworten, Zahlungsannahme, einem Unterschriftenfeld und Offline-Formularen. Bedingte Logik und das Entfernen des Formester-Brandings gibt es ab dem Personal-Tarif, für 12 $ im Monat bei jährlicher Zahlung.',
+    body: 'Ja. Formester ist eine kostenlose Alternative zu Jotform mit unbegrenzten Formularen und Antworten, Zahlungsannahme, einem Unterschriftenfeld und Offline-Formularen. Einfache Logik zum Ein- und Ausblenden von Fragen ist auch kostenlos. Erweiterte Logik und das Entfernen des Formester-Brandings gibt es ab dem Personal-Tarif, für 12 $ im Monat bei jährlicher Zahlung.',
   },
   {
     header: 'Was ist der beste kostenlose Formular-Builder?',
-    body: 'Formester ist eine starke erste Wahl, wenn Sie unbegrenzte Formulare, unbegrenzte Antworten und Zahlungsannahme in einem kostenlosen Tarif brauchen. Tally ist einen Blick wert, wenn Sie auch bedingte Logik kostenlos brauchen.',
+    body: 'Formester ist eine starke erste Wahl, wenn Sie unbegrenzte Formulare, unbegrenzte Antworten und Zahlungsannahme in einem kostenlosen Tarif brauchen. Tally ist einen Blick wert, wenn Sie auch UND/ODER-Logik kostenlos brauchen.',
   },
   {
     header: 'Welche Nachteile hat Jotform?',

@@ -174,7 +174,7 @@ const comparison = {
           label: 'Lógica condicional',
           ours: [
             { text: 'Lógica condicional', href: lp('/features/conditional-logic/') },
-            ' a partir do Personal. Não há no Free',
+            ' para mostrar ou ocultar perguntas no Free. Regras E/OU e saltos de página a partir do Personal',
           ],
           theirs: 'Todos os planos, inclusive o Free',
         },
@@ -298,7 +298,7 @@ const reasons = {
 const pickGuide = {
   heading: 'Formester ou Jotform: qual escolher?',
   intro:
-    'O Formester é a alternativa ao Jotform para quem não quer limite de formulários nem de respostas. O Jotform é a melhor opção se você precisa de lógica condicional grátis, um fluxo de assinaturas ou uma biblioteca de modelos muito grande.',
+    'O Formester é a alternativa ao Jotform para quem não quer limite de formulários nem de respostas. O Jotform é a melhor opção se você precisa de lógica avançada grátis, um fluxo de assinaturas ou uma biblioteca de modelos muito grande.',
   cards: [
     {
       icon: IconRowsStack,
@@ -382,7 +382,7 @@ const pickGuide = {
     icon: IconCompass,
     title: 'Quando continuar no Jotform',
     reasons: [
-      'Você precisa de lógica condicional em um plano grátis. O Formester inclui lógica condicional a partir do Personal, por US$ 12 por mês no plano anual.',
+      'Você precisa de lógica avançada em um plano grátis. O plano Free do Formester pode mostrar ou ocultar perguntas, mas as regras E/OU e os saltos de página começam no Personal, por US$ 12 por mês no plano anual.',
       'Você precisa de um fluxo de assinaturas. O Jotform Sign traz trilhas de auditoria, assinatura em ordem definida e modelos de documentos. O Formester oferece um campo de assinatura dentro do formulário.',
       'Você quer começar com uma biblioteca de modelos muito grande. O Jotform tem mais de 20.000 modelos.',
       'Você precisa de um meio de pagamento diferente de Stripe, PayPal ou Authorize.Net. O Jotform se conecta a 30 ou mais.',
@@ -432,7 +432,7 @@ const moveSteps = {
     {
       title: 'Adicione o que o importador do Jotform não traz',
       description:
-        'O Formester importa perguntas, páginas, estilo e as regras de lógica que consegue reproduzir. Adicione à mão os campos de pagamento e os widgets que faltarem. Depois, confira as fórmulas, as chaves do reCAPTCHA e os campos de agendamento. A lógica condicional exige o Formester Personal, por US$ 12 por mês no plano anual.',
+        'O Formester importa perguntas, páginas, estilo e as regras de lógica que consegue reproduzir. Adicione à mão os campos de pagamento e os widgets que faltarem. Depois, confira as fórmulas, as chaves do reCAPTCHA e os campos de agendamento. As regras E/OU e os saltos de página exigem o Formester Personal, por US$ 12 por mês no plano anual.',
       visual: {
         items: [
           { text: 'Perguntas e páginas', status: 'Importado', done: true },
@@ -691,11 +691,11 @@ const closingBanner = {
 const faqs = [
   {
     header: 'Existe uma alternativa grátis ao Jotform?',
-    body: 'Sim. O Formester é uma alternativa grátis ao Jotform, com formulários e respostas ilimitados, cobrança de pagamentos, campo de assinatura e formulários offline. A lógica condicional e a remoção da marca Formester começam no plano Personal, por US$ 12 por mês no plano anual.',
+    body: 'Sim. O Formester é uma alternativa grátis ao Jotform, com formulários e respostas ilimitados, cobrança de pagamentos, campo de assinatura e formulários offline. A lógica básica para mostrar ou ocultar perguntas também é gratuita. A lógica avançada e a remoção da marca Formester começam no plano Personal, por US$ 12 por mês no plano anual.',
   },
   {
     header: 'Qual é o melhor criador de formulários grátis?',
-    body: 'O Formester é uma ótima primeira escolha se você precisa de formulários ilimitados, respostas ilimitadas e cobrança de pagamentos em um plano grátis. Vale olhar o Tally se você também precisa de lógica condicional grátis.',
+    body: 'O Formester é uma ótima primeira escolha se você precisa de formulários ilimitados, respostas ilimitadas e cobrança de pagamentos em um plano grátis. Vale olhar o Tally se você também precisa de lógica E/OU grátis.',
   },
   {
     header: 'Quais são as desvantagens do Jotform?',
