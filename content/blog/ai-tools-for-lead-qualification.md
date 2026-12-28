@@ -14,7 +14,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Ma
 metaImage: []
 jsonld: [{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does AI assist in lead qualification?","acceptedAnswer":{"@type":"Answer","text":"AI reads what a lead writes in a form or chat, or what they do on your website, and compares it with your description of a good lead. It then sorts or scores the lead, so your sales team knows who to contact first. A person should still check the leads AI is unsure about."}},{"@type":"Question","name":"What is the difference between AI lead scoring and AI lead qualification?","acceptedAnswer":{"@type":"Answer","text":"AI lead scoring gives each lead a number that shows how likely they are to buy. AI lead qualification decides what to do with the lead, such as sending it to sales, adding it to an email series or asking a person to check it."}},{"@type":"Question","name":"What is a good AI lead qualification tool for a small business?","acceptedAnswer":{"@type":"Answer","text":"Formester suits a small business that gets leads through forms, because its free plan includes 100 workflow runs a month. If you need a CRM as well, Freshsales lists contact scoring on its Pro plan, at $39 per user a month billed yearly. Tidio suits a business that gets most of its leads through website chat."}},{"@type":"Question","name":"Can AI qualify leads without a CRM?","acceptedAnswer":{"@type":"Answer","text":"Yes. In Formester, AI can read each form submission, sort the lead and email it to your sales inbox without a CRM. You can add a CRM later and send the qualified leads there."}},{"@type":"Question","name":"Is Clearbit still available as a separate tool?","acceptedAnswer":{"@type":"Answer","text":"No. Clearbit has joined HubSpot, according to the Clearbit website. The site has a login for existing Clearbit customers but no sign-up for new ones."}}]}]
 createdAt: "2025-05-02T01:18:39.182Z"
-updatedAt: "2026-12-24T00:00:00.000Z"
+updatedAt: "2026-12-28T00:00:00.000Z"
 publishedAt: "2025-05-02T03:18:19.204Z"
 ---
 
@@ -168,7 +168,7 @@ publishedAt: "2025-05-02T03:18:19.204Z"
 
 ![Contact sales form in Formester asking for company size and which services the lead is interested in](https://formester-strapi.s3.ap-south-1.amazonaws.com/a9b99d1919a83e1f_lead-form-example-04-contact-sales.webp)
 
-<p>You can copy the <a href="/templates/demo-request-form/">demo request form</a> or describe your own to the <a href="/ai-form-generator/">AI form generator</a>. With <a href="/blog/what-is-conditional-logic-how-to-use-it/">conditional logic</a>, a question shows only when it applies. In Formester, it starts on the Personal plan, at $13 a month.</p>
+<p>You can copy the <a href="/templates/demo-request-form/">demo request form</a> or describe your own to the <a href="/ai-form-generator/">AI form generator</a>. With <a href="/blog/what-is-conditional-logic-how-to-use-it/">conditional logic</a>, a question shows only when it applies. Formester's free plan can show or hide questions with one condition per rule. AND/OR rules and page skips start on the Personal plan, at $13 a month.</p>
 
 <h2 id="ai-lead-qualification-examples">AI lead qualification examples</h2>
 

@@ -14,7 +14,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/an_illust
 metaImage: []
 jsonld: [{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I set up automated lead capture on a real estate website?","acceptedAnswer":{"@type":"Answer","text":"Create an online form that asks for contact details, budget and property type. Connect it to your CRM, then embed it on your listing pages. Fill it in once yourself to check that the lead arrives. After that, every form submission is added to your CRM without copying."}},{"@type":"Question","name":"Do I need Zapier to send real estate leads to a CRM?","acceptedAnswer":{"@type":"Answer","text":"Not always. Formester connects directly to GoHighLevel on every plan, to HubSpot on Personal and up, and to Salesforce and Pipedrive on Business and up. You need Zapier for CRMs without a direct connection, such as Zoho CRM and Follow Up Boss."}},{"@type":"Question","name":"Is there a free lead capture form for real estate agents?","acceptedAnswer":{"@type":"Answer","text":"Yes. Formester's property enquiry, buyer intake, open house and rental application templates are free to copy. The free plan has unlimited forms and responses, email notifications, one Google Sheets connection and a direct GoHighLevel connection."}},{"@type":"Question","name":"How can I automatically import leads from online rental application forms?","acceptedAnswer":{"@type":"Answer","text":"Connect the rental application form to your CRM or a Google Sheet. In Formester, open the Automate tab, choose Integrations and pick the tool. Each new application is then added there when the applicant sends it."}},{"@type":"Question","name":"How many contact forms should a real estate homepage have?","acceptedAnswer":{"@type":"Answer","text":"One short contact form is enough for a real estate homepage. Put a separate enquiry form on each listing page, so you know which property the buyer is asking about."}}]}]
 createdAt: "2025-02-06T07:02:11.026Z"
-updatedAt: "2026-12-24T00:00:00.000Z"
+updatedAt: "2026-12-28T00:00:00.000Z"
 publishedAt: "2025-02-06T07:12:53.745Z"
 ---
 
@@ -66,7 +66,7 @@ publishedAt: "2025-02-06T07:12:53.745Z"
 
 ![Email question selected in the Formester form builder, with its label, placeholder and Required settings on the right](https://formester-strapi.s3.ap-south-1.amazonaws.com/c8d2107abe707241_step-2-edit-field.webp)
 
-<p>To qualify leads as they fill in the form, use <a href="/features/conditional-logic/">conditional logic</a>. For example, you can ask about mortgage pre-approval only when someone says they want to buy, so renters never see that question. Conditional logic starts on Formester's Personal plan, at $13 a month.</p>
+<p>To qualify leads as they fill in the form, use <a href="/features/conditional-logic/">conditional logic</a>. For example, you can ask about mortgage pre-approval only when someone says they want to buy, so renters never see that question. Formester's free plan includes show and hide rules like this one. AND/OR rules and page skips start on Personal, at $13 a month.</p>
 
 <h3>2. Connect the form to your real estate CRM</h3>
 

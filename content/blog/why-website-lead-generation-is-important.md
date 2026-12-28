@@ -14,7 +14,7 @@ coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Ma
 metaImage: []
 jsonld: [{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I generate leads from my website?","acceptedAnswer":{"@type":"Answer","text":"Choose a page that already gets visitors, and offer something they want, such as a quote, a discount or a free call. Add a short form so they can ask for it. Reply the same day, and count your leads each month to see if the page is working."}},{"@type":"Question","name":"How can I capture leads from my website for free?","acceptedAnswer":{"@type":"Answer","text":"Make a lead form with a free form builder and add it to your website. Formester's free plan has unlimited forms and responses, and it can send each lead to your email, Google Sheets or Slack. If you don't have a website yet, you can share the form as a link."}},{"@type":"Question","name":"What does getting leads through your website mean?","acceptedAnswer":{"@type":"Answer","text":"Getting leads through your website means that people who visit it share their contact details because they are interested in what you sell. They might fill in a form, start a chat, call or send an email."}},{"@type":"Question","name":"How many leads should a website get?","acceptedAnswer":{"@type":"Answer","text":"There is no right number of leads for every website, because it depends on how many people visit and what you sell. Divide your leads by your visitors each month, then try to beat your own last result."}},{"@type":"Question","name":"Do I need a landing page to get leads from my website?","acceptedAnswer":{"@type":"Answer","text":"No, you can get leads from a service page, a pricing page or a blog post, as long as it has a clear offer and a form. A landing page helps when you run ads, because it can show the visitor only what the ad promised."}}]}]
 createdAt: "2025-04-08T18:58:16.148Z"
-updatedAt: "2026-12-24T00:00:00.000Z"
+updatedAt: "2026-12-28T00:00:00.000Z"
 publishedAt: "2025-04-08T19:21:29.942Z"
 ---
 
@@ -176,7 +176,7 @@ publishedAt: "2025-04-08T19:21:29.942Z"
 <table>
 <thead><tr><th>Job</th><th>Tool to try</th></tr></thead>
 <tbody>
-<tr><td>Collect leads with forms and popups</td><td>Formester. The free plan has unlimited forms and responses. Forms that show or hide questions need the Personal plan.</td></tr>
+<tr><td>Collect leads with forms and popups</td><td>Formester. The free plan has unlimited forms and responses, and it can show or hide questions based on an answer.</td></tr>
 <tr><td>Email your leads</td><td><a href="https://mailchimp.com/pricing/marketing/" target="_blank" rel="nofollow noopener">Mailchimp</a>. The free plan covers up to 250 contacts.</td></tr>
 <tr><td>Keep track of each lead</td><td><a href="https://www.hubspot.com/products/crm" target="_blank" rel="nofollow noopener">HubSpot CRM</a>. The free version is for up to two users.</td></tr>
 <tr><td>See where visitors click and stop</td><td><a href="https://clarity.microsoft.com/" target="_blank" rel="nofollow noopener">Microsoft Clarity</a>. It is free.</td></tr>
