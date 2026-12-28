@@ -410,24 +410,58 @@ const testimonialsHeading = plain('Was andere über Formester sagen')
 const testimonials = [
   {
     id: 1,
-    name: 'Jilson',
-    position: 'Organiser',
+    name: 'Jennifer Kerr B.',
+    position: 'Founder & President, small business (G2 review)',
     comment:
-      'Formester ist wirklich einfach zu bedienen und eine hervorragende Alternative zu Typeform. Wir nutzen es für Beitragseinreichungen, die Erfassung von Leads, Feedback und Umfragen. Einfacher geht es nicht.',
+      'Mit Formester ist es super einfach, Formulare zu erstellen und per Link an unsere Klienten, Kunden, Mitglieder und Mitarbeiter zu schicken.',
   },
   {
     id: 2,
-    name: 'Deanna Bugalski',
-    position: 'Founder/CEO',
+    name: 'Bob L',
+    position: 'Trustpilot review',
     comment:
-      'Ich habe lange nach einem Produkt gesucht, mit dem ich Newsletter und Umfragen an meine Datenbank senden kann. Ich habe viele verschiedene Programme ausprobiert, und viele waren schwer zu bedienen und langsam zu erlernen. Formester dagegen war super einfach einzurichten, und die Bedienung ist nahtlos! Ich kann es nur empfehlen!',
+      '… Kunden, die Online-Formulare tatsächlich GERN ausfüllen und absenden. … Ihr Unternehmen wirkt professionell, und Ihre Kunden werden es Ihnen danken!',
   },
   {
     id: 3,
-    name: 'Thibaud Martinez',
-    position: 'Organiser',
+    name: 'Les W.',
+    position: 'Chief Data Officer, mid-market company (G2 review)',
     comment:
-      'Ich nutze Formester wirklich gern. Es ist übersichtlich und unkompliziert und erfüllt gut, was es leisten soll.',
+      'Ich habe 5 bis 6 andere Lösungen ausprobiert … Beim Layout und bei der Flexibilität der Formulare war Formester besser als alle anderen.',
+  },
+  {
+    id: 4,
+    name: 'J Smith',
+    position: 'Trustpilot review',
+    comment:
+      'Das mit Abstand beste Tool für Online-Formulare, das mir begegnet ist, und ich habe in den letzten zehn Jahren viele benutzt!!',
+  },
+  {
+    id: 5,
+    name: 'Linda S.',
+    position: 'PhD Researcher (Capterra review)',
+    comment: 'Ich muss nicht mehr stundenlang Formulare bauen, denn das erledigt die KI für mich.',
+  },
+  {
+    id: 6,
+    name: 'Ferenc Nagy',
+    position: 'Trustpilot review',
+    comment:
+      'Ich konnte mein Angebotsformular komplett an meine Bedürfnisse anpassen. Ein besseres Programm für Formulare kann ich mir kaum vorstellen.',
+  },
+  {
+    id: 7,
+    name: 'BDunc',
+    position: 'Trustpilot review',
+    comment:
+      'Dieses Programm ist genau das, was wir für unser Konfigurations- und Preisformular brauchten! Super einfach zu erstellen und benutzerfreundlich.',
+  },
+  {
+    id: 8,
+    name: 'John Kelly',
+    position: 'Trustpilot review',
+    comment:
+      'Ich spreche nicht gern mit einer Maschine oder KI, aber hier spricht man in Echtzeit mit einem Menschen … Ich empfehle es wärmstens!',
   },
 ]
 

@@ -114,6 +114,7 @@ const isNegative = (v) => !v || m.value.comparisonTable.negative.split('|').incl
   color: var(--fg-1);
   padding: var(--space-4) var(--space-5);
   border-bottom: 1px solid var(--gray-200);
+  vertical-align: top;
 }
 .cmp-cell {
   font-size: var(--fs-sm);
@@ -131,22 +132,24 @@ tr:last-child .cmp-cell {
 
 .cmp-yes {
   display: inline-flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 7px;
   color: var(--fg-1);
   font-weight: var(--fw-medium);
 }
 .cmp-yes svg {
   color: var(--violet-500);
-  flex-shrink: 0;
 }
 .cmp-no {
   display: inline-flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 7px;
   color: var(--fg-muted);
 }
+/* One line tall, so the icon stays level with the first line when the text wraps. */
+.cmp-yes svg,
 .cmp-no svg {
+  height: 1lh;
   flex-shrink: 0;
 }
 

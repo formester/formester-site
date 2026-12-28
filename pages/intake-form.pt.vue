@@ -415,23 +415,58 @@ const testimonialsHeading = plain('O que dizem sobre o Formester')
 const testimonials = [
   {
     id: 1,
-    name: 'Jilson',
-    position: 'Organiser',
+    name: 'Jennifer Kerr B.',
+    position: 'Founder & President, small business (G2 review)',
     comment:
-      'O Formester é muito fácil de usar e uma alternativa excepcional ao Typeform. Usamos para chamadas de trabalhos, cadastro de leads, feedback e pesquisas, e não poderia ser mais simples.',
+      'Com o Formester ficou muito fácil criar formulários e compartilhar o link com nossos clientes, membros e equipe para eles preencherem.',
   },
   {
     id: 2,
-    name: 'Deanna Bugalski',
-    position: 'Founder/CEO',
+    name: 'Bob L',
+    position: 'Trustpilot review',
     comment:
-      'Eu procurava havia muito tempo um produto para enviar newsletters e pesquisas para a minha base de contatos. Testei vários tipos de software e achei muitos deles difíceis de usar e lentos para aprender. Mas o Formester foi muito fácil de configurar, e a usabilidade é perfeita! Recomendo muito!',
+      '… clientes que realmente GOSTAM de preencher e enviar formulários online. … Sua organização vai parecer profissional, e seus clientes vão agradecer!',
   },
   {
     id: 3,
-    name: 'Thibaud Martinez',
-    position: 'Organiser',
-    comment: 'Eu gosto muito do Formester. É limpo e direto, e faz bem aquilo que se propõe a fazer.',
+    name: 'Les W.',
+    position: 'Chief Data Officer, mid-market company (G2 review)',
+    comment:
+      'Testei outras 5 ou 6 soluções … Em layout e flexibilidade dos formulários, o Formester foi melhor do que todas.',
+  },
+  {
+    id: 4,
+    name: 'J Smith',
+    position: 'Trustpilot review',
+    comment:
+      'Eles criaram, de longe, o melhor criador de formulários online que já encontrei, e usei muitos na última década!!',
+  },
+  {
+    id: 5,
+    name: 'Linda S.',
+    position: 'PhD Researcher (Capterra review)',
+    comment: 'Não preciso mais passar horas criando formulários, porque a IA faz isso por mim.',
+  },
+  {
+    id: 6,
+    name: 'Ferenc Nagy',
+    position: 'Trustpilot review',
+    comment:
+      'Consegui personalizar totalmente meu formulário de orçamento. Mal consigo imaginar um programa melhor para criar formulários.',
+  },
+  {
+    id: 7,
+    name: 'BDunc',
+    position: 'Trustpilot review',
+    comment:
+      'Este programa é exatamente o que precisávamos para o nosso formulário de montagem e preço! Muito fácil de criar e de usar.',
+  },
+  {
+    id: 8,
+    name: 'John Kelly',
+    position: 'Trustpilot review',
+    comment:
+      'Não gosto de falar com uma máquina ou IA, mas aqui você fala com uma pessoa em tempo real … Recomendo muito!',
   },
 ]
 
