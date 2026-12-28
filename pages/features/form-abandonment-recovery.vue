@@ -2061,8 +2061,8 @@
                 </a>
                 <a
                   class="fmstr-cmp-far-cta__cta-secondary"
-                  href="https://formester.com/templates/job-application-form-2138/"
-                  >See the reminder template</a
+                  href="https://formester.com/templates/job-application-form/"
+                  >See the job application template</a
                 >
               </div>
 
