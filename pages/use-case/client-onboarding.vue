@@ -58,11 +58,11 @@ const c0_clickTriggers = [
   },
   {
     id: 1437,
-    text: 'Easy Tracking of Assessments',
+    text: 'Track Client Submissions',
   },
   {
     id: 1435,
-    text: 'Faster Enrollments & Feedback',
+    text: 'Collect Client Documents Faster',
   },
 ]
 const c0_background = {
