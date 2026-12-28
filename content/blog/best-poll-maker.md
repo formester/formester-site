@@ -100,7 +100,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <p><strong>The catch:</strong> cost scales with presenters rather than usage, so five people who each run one session a quarter still need five licences.</p>
 
-<p><strong>G2 rating:</strong> 4.7/5, from 533 reviews. A solid base and the strongest score among the live-polling specialists here.</p>
+<p><strong>G2 rating:</strong> 4.7/5, from 533 reviews. A solid base, just behind Slido's 4.8.</p>
 
 <h2>2. Slido, best for corporate events and Q&A</h2>
 
