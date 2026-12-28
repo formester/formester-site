@@ -29,9 +29,9 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 <div class="tldr">
 <p><strong>The 60-second TL;DR</strong></p>
 <ul>
-<li><strong>Best for live audience engagement:</strong> Mentimeter, from $14 per presenter/mo</li>
-<li><strong>Best for corporate events and Q&amp;A:</strong> Slido, from $17.50 per host/mo</li>
-<li><strong>Best for large lecture halls:</strong> Poll Everywhere, from $10/mo</li>
+<li><strong>Best for live audience engagement:</strong> Mentimeter, from $14 per presenter/mo, billed yearly</li>
+<li><strong>Best for corporate events and Q&amp;A:</strong> Slido, from $17.50 per host/mo, billed yearly</li>
+<li><strong>Best for large lecture halls:</strong> Poll Everywhere, from $10/mo, billed yearly</li>
 <li><strong>Best all-around with no caps:</strong> Formester, unlimited responses free</li>
 <li><strong>Best for quick public polls:</strong> StrawPoll, free, paid from $8/mo</li>
 <li><strong>Best free option:</strong> Google Forms, free with any Google account</li>
@@ -43,21 +43,21 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <h2>How the nine poll makers compare at a glance</h2>
 
-<p>The table below shows what each free plan covers, where paid pricing starts on monthly billing, and whether the tool is built for live rooms or async links. Start here, then read whichever review matches your situation.</p>
+<p>The table below shows what each free plan covers, where paid pricing starts, and whether the tool is built for live rooms or async links. Start here, then read whichever review matches your situation.</p>
 
 <div class="table-wrap">
 <table>
-<thead><tr><th>Tool</th><th>Free plan</th><th>Paid from (monthly)</th><th>Built for</th><th>G2 rating</th></tr></thead>
+<thead><tr><th>Tool</th><th>Free plan</th><th>Paid from</th><th>Built for</th><th>G2 rating</th></tr></thead>
 <tbody>
-<tr><td>Mentimeter</td><td>50 participants/mo</td><td>$14 per presenter/mo</td><td>Live audience engagement</td><td>4.7/5 (533 reviews)</td></tr>
-<tr><td>Slido</td><td>Basic plan, free</td><td>$17.50 per host/mo</td><td>Corporate events and Q&amp;A</td><td>4.8/5 (780 reviews)</td></tr>
-<tr><td>Poll Everywhere</td><td>Free tier available</td><td>$10/mo</td><td>Large lecture halls</td><td>4.5/5 (63 reviews)</td></tr>
-<tr><td>Formester</td><td>Unlimited forms and responses</td><td>$13/mo</td><td>Async polls without caps</td><td>4.7/5 (14 reviews)</td></tr>
+<tr><td>Mentimeter</td><td>50 participants/mo</td><td>$14 per presenter/mo, billed yearly</td><td>Live audience engagement</td><td>4.7/5 (533 reviews)</td></tr>
+<tr><td>Slido</td><td>Basic plan, free</td><td>$17.50 per host/mo, billed yearly</td><td>Corporate events and Q&amp;A</td><td>4.8/5 (780 reviews)</td></tr>
+<tr><td>Poll Everywhere</td><td>Free tier available</td><td>$10/mo, billed yearly</td><td>Large lecture halls</td><td>4.5/5 (63 reviews)</td></tr>
+<tr><td>Formester</td><td>Unlimited forms and responses</td><td>$13/mo ($12/mo billed yearly)</td><td>Async polls without caps</td><td>4.7/5 (14 reviews)</td></tr>
 <tr><td>StrawPoll</td><td>Unlimited public polls</td><td>$8/mo</td><td>Quick public voting</td><td>No G2 profile</td></tr>
 <tr><td>Google Forms</td><td>Free with a Google account</td><td>Bundled with Workspace</td><td>Simple internal polls</td><td>No standalone profile</td></tr>
 <tr><td>Microsoft Forms</td><td>200 responses/form</td><td>Bundled with M365</td><td>Polls inside Teams</td><td>4.4/5 (476 reviews)</td></tr>
-<tr><td>Typeform</td><td>10 responses/mo</td><td>$39/mo</td><td>Polished async polls</td><td>4.5/5 (1,017 reviews)</td></tr>
-<tr><td>Opinion Stage</td><td>25 responses/mo</td><td>$32/mo</td><td>Polls inside articles and websites</td><td>4.8/5 (100+ reviews)</td></tr>
+<tr><td>Typeform</td><td>10 responses/mo</td><td>$39/mo ($28/mo billed yearly)</td><td>Polished async polls</td><td>4.5/5 (1,017 reviews)</td></tr>
+<tr><td>Opinion Stage</td><td>25 responses/mo</td><td>$32/mo ($25/mo billed yearly)</td><td>Polls inside articles and websites</td><td>4.8/5 (100+ reviews)</td></tr>
 </tbody>
 </table>
 </div>
@@ -385,7 +385,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <h2>9. Opinion Stage, best for polls inside articles and websites</h2>
 
-<p><img src="/blog/opinion-stage-poll-maker-homepage.webp" alt="Opinion Stage poll maker page with a sample image poll" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
+<p><img src="/blog/opinion-stage-poll-maker-homepage.webp" alt="Opinion Stage poll maker page with a sample video poll" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
 <p>Some polls work best on the page people are already reading, with no link to open. <a href="https://www.opinionstage.com/poll/" target="_blank" rel="noopener">Opinion Stage</a> is built for that. You paste a short embed code, and the poll shows up inside your article or product page.</p>
 
@@ -419,7 +419,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <p><strong>Best for:</strong> publishers and marketers who want readers to vote without leaving the page.</p>
 
-<p><strong>The catch:</strong> 25 free responses a month is enough to test a poll, but a busy article can use that up in a day.</p>
+<p><strong>The catch:</strong> 25 free responses a month is enough to test a poll, but a busy article can use that up in a day. Your polls then stop working until the next month, or until you upgrade.</p>
 
 <p><strong>G2 rating:</strong> 4.8/5, from just over 100 reviews. It ties with Slido for the top score here.</p>
 
@@ -443,7 +443,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <h2>Common questions about poll makers</h2>
 
-<details><summary>What is a poll maker?</summary><div>A poll maker is a tool for asking one or more questions and collecting votes, either live in a room where results update on screen, or asynchronously through a shared link. The tools in this list are built for one of those two situations rather than both.</div></details>
+<details><summary>What is a poll maker?</summary><div>A poll maker is a tool for asking one or more questions and collecting votes, either live in a room where results update on screen, or asynchronously through a shared link. Most tools in this list are built mainly for one of those two situations.</div></details>
 
 <details><summary>What is the best free poll maker?</summary><div>The best free poll maker depends on the setting. For async polls, Formester places no cap on responses and Google Forms is effectively unlimited. For live sessions, Slido's Basic plan is free with unlimited events, and StrawPoll allows unlimited public polls.</div></details>
 
