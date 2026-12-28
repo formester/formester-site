@@ -64,7 +64,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/mentimeter_552ddfbad7.png" alt="Mentimeter homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>Mentimeter is the tool most people picture when they think of live polling: a question on screen, a code for the room, then a bar chart filling in as answers arrive.</p>
+<p><a href="https://www.mentimeter.com/" target="_blank" rel="noopener">Mentimeter</a> is the tool most people picture when they think of live polling: a question on screen, a code for the room, then a bar chart filling in as answers arrive.</p>
 
 <p>Its strength is the range of interaction types. Word clouds, scales, rankings and open text all update live, which keeps a session moving in ways a plain multiple-choice poll cannot.</p>
 
@@ -104,7 +104,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/slido_ced34c0122.png" alt="Slido homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>Slido is the corporate default, and its Q&A moderation is why. Audience questions arrive and get upvoted, then a moderator picks what reaches the stage, which is what large all-hands meetings actually need.</p>
+<p><a href="https://www.slido.com/" target="_blank" rel="noopener">Slido</a> is the corporate default, and its Q&A moderation is why. Audience questions arrive and get upvoted, then a moderator picks what reaches the stage, which is what large all-hands meetings actually need.</p>
 
 <p>Owned by Cisco, it integrates tightly with Webex and works inside Teams and PowerPoint, so IT approval tends to be straightforward in enterprises.</p>
 
@@ -144,7 +144,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/poll_everywhere_60223a09d5.png" alt="Poll Everywhere homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>Poll Everywhere scales to audiences the others struggle with, which is why universities and large training organisations keep choosing it. Its higher tiers handle tens of thousands of respondents in a single session.</p>
+<p><a href="https://www.polleverywhere.com/" target="_blank" rel="noopener">Poll Everywhere</a> scales to audiences the others struggle with, which is why universities and large training organisations keep choosing it. Its higher tiers handle tens of thousands of respondents in a single session.</p>
 
 <p>It also works well in mixed settings, where some people answer on a laptop, some by SMS, others through the web app.</p>
 
@@ -225,7 +225,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/strawpoll_1b62729339.png" alt="StrawPoll homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>StrawPoll is the fastest way to put a poll on the internet. No account is needed for a basic poll, the link works immediately, and results are public by default.</p>
+<p><a href="https://strawpoll.com/" target="_blank" rel="noopener">StrawPoll</a> is the fastest way to put a poll on the internet. No account is needed for a basic poll, the link works immediately, and results are public by default.</p>
 
 <p>That simplicity is the entire product. For settling a question in a community, a Discord server, or a social thread, nothing here is quicker.</p>
 
@@ -265,7 +265,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/google_forms_1165c9a16e.png" alt="Google Forms homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>Google Forms handles a simple poll perfectly well, costs nothing with any Google account, and puts results in Sheets where you can chart them in a minute.</p>
+<p><a href="https://workspace.google.com/products/forms/" target="_blank" rel="noopener">Google Forms</a> handles a simple poll perfectly well, costs nothing with any Google account, and puts results in Sheets where you can chart them in a minute.</p>
 
 <p>For an internal poll about lunch orders, meeting times, or team preferences, this is usually the correct amount of tool.</p>
 
@@ -307,7 +307,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <p>If your meetings happen in Teams, the poll you want is already there. Polls in Teams launches a question inside the meeting, and results appear in the chat without anyone leaving the call.</p>
 
-<p>Microsoft Forms handles the same job outside meetings, with results in Excel and the tenant's compliance posture applied automatically.</p>
+<p><a href="https://www.microsoft.com/en-us/microsoft-365/online-surveys-polls-quizzes" target="_blank" rel="noopener">Microsoft Forms</a> handles the same job outside meetings, with results in Excel and the tenant's compliance posture applied automatically.</p>
 
 <p>There is nothing extra to buy. Business Basic is $7 per user a month on annual billing, and Business Standard now bundles Copilot at $23.50.</p>
 
@@ -345,7 +345,7 @@ publishedAt: "2026-08-20T05:14:21.104Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/typeform_7aad7a2e5b.png" alt="Typeform homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>Typeform is the option when a poll represents your brand. One question at a time, with clean transitions and a respondent experience that looks considered rather than functional.</p>
+<p><a href="https://www.typeform.com/" target="_blank" rel="noopener">Typeform</a> is the option when a poll represents your brand. One question at a time, with clean transitions and a respondent experience that looks considered rather than functional.</p>
 
 <p>For a public poll on a marketing site or in a customer email, that polish measurably helps completion.</p>
 
