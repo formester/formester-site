@@ -155,7 +155,8 @@ const c0_tabCardContent = [
     feature: [
       {
         id: 137,
-        featureTitle: 'Use file uploads, logic, and payments for free.',
+        featureTitle:
+          'Collect payments and accept file uploads on the Free plan. Basic show/hide logic is free too, and advanced logic starts on the Personal plan.',
         icon: {
           id: 3206,
           imageAlt: 'check icon',

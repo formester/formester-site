@@ -2927,9 +2927,6 @@
                   form, or upload the questions list. The generator drafts the structure with field types and
                   validation. Add conditional logic in the rule builder, edit the labels, and apply your branding.
                 </p>
-                <p class="fmstr-cmp-tvs-switch__hint">
-                  <strong>Time:</strong> 10 to 20 minutes per form for a typical 10-field form.
-                </p>
               </article>
               <article class="fmstr-cmp-tvs-switch__step">
                 <span class="fmstr-cmp-tvs-switch__num" aria-hidden="true">3</span>
@@ -3289,8 +3286,7 @@
                 <div class="fmstr-cmp-tvs-faqs__a">
                   Typeform's builder UI is easier for a first-time user. SurveyMonkey is more feature-dense with a
                   steeper learning curve. Simple forms ship faster with Typeform. Complex forms benefit from
-                  SurveyMonkey's depth. Formester sits in the middle, modern builder, no learning curve, no feature
-                  ceiling.
+                  SurveyMonkey's depth.
                 </div>
               </details>
               <details class="fmstr-cmp-tvs-faqs__item">
@@ -3330,9 +3326,8 @@
               <details class="fmstr-cmp-tvs-faqs__item">
                 <summary class="fmstr-cmp-tvs-faqs__q">What about response caps?</summary>
                 <div class="fmstr-cmp-tvs-faqs__a">
-                  Typeform's response caps at each tier can catch teams by surprise (10 on free, 100 on Basic, etc.).
-                  SurveyMonkey's submission caps are more generous per dollar. Formester's free plan has unlimited
-                  responses, so caps aren't a factor.
+                  Typeform and SurveyMonkey both have response limits that vary by plan. Formester's free plan includes
+                  unlimited responses.
                 </div>
               </details>
               <details class="fmstr-cmp-tvs-faqs__item">
@@ -3340,10 +3335,9 @@
                   Is Formester a good alternative to both SurveyMonkey and Typeform?
                 </summary>
                 <div class="fmstr-cmp-tvs-faqs__a">
-                  For most teams, yes. Formester's free plan is more usable than Typeform's, pricing scales more
-                  predictably than SurveyMonkey's, and the AI form creator accepts prompt, question list, or PDF (more
-                  input types than either). Not the right pick if you specifically need SurveyMonkey's research question
-                  bank depth or Typeform's conversational polish.
+                  Formester is worth considering if you need unlimited free responses, AI form creation and automated
+                  follow-ups. If your priority is specialist survey research or a conversational survey experience,
+                  compare those features before choosing.
                 </div>
               </details>
               <details class="fmstr-cmp-tvs-faqs__item">
@@ -3351,9 +3345,9 @@
                   How do I switch from SurveyMonkey or Typeform to Formester?
                 </summary>
                 <div class="fmstr-cmp-tvs-faqs__a">
-                  Export existing forms + responses as CSV (both support this on paid plans). Rebuild in Formester using
-                  the AI generator with the exported form as input, or drag-and-drop from scratch. Repoint form URLs
-                  with a 301 to preserve inbound links. Most teams finish a single-form migration in under 30 minutes.
+                  Save a copy of your existing responses, then rebuild your form using Formester’s AI form creator or
+                  drag-and-drop builder. Test the new form and update any links, embeds and integrations that pointed to
+                  the old one.
                 </div>
               </details>
             </div>
@@ -3563,42 +3557,58 @@ useJsonld([
         '@type': 'FAQPage',
         mainEntity: [
           {
-            name: 'Is Typeform or SurveyMonkey better?',
+            name: 'Is SurveyMonkey better than Typeform for beginners?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Depends on the job. Typeform for completion-rate optimization and brand-polish surveys. SurveyMonkey for research-grade features (SPSS, benchmarks, methodologist templates) and compliance.',
+              text: "Typeform's builder UI is easier for a first-time user. SurveyMonkey is more feature-dense with a steeper learning curve. Simple forms ship faster with Typeform. Complex forms benefit from SurveyMonkey's depth.",
               '@type': 'Answer',
             },
           },
           {
-            name: 'Is Typeform cheaper than SurveyMonkey?',
+            name: 'Which is cheaper: SurveyMonkey or Typeform?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "For single-user use, comparable ($50/month Typeform Plus vs $39/month SurveyMonkey Individual Advantage). For team use, Typeform is cheaper because it doesn't bill per user; SurveyMonkey's 3-user minimum on Team plans adds up fast.",
+              text: "SurveyMonkey's Team Advantage is $30/user/month billed annually with a 3-user minimum. Typeform's Basic is $28/month billed annually with 100 responses/month. Formester's free plan gives unlimited responses at $0, so cost is only a factor when you need paid Formester features like removing branding ($13/mo Personal) or API access ($49/mo Business).",
               '@type': 'Answer',
             },
           },
           {
-            name: 'Does Typeform have SPSS export?',
+            name: 'Do SurveyMonkey and Typeform both offer free plans?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'No. SurveyMonkey Premier is the only tool in this comparison that ships SPSS export.',
+              text: "Yes. SurveyMonkey's Basic plan allows unlimited surveys but caps each survey at 10 questions and 25 responses visible. Typeform's Free plan allows unlimited typeforms but caps total responses at 10/month. Formester's free plan has no limit on forms or responses.",
               '@type': 'Answer',
             },
           },
           {
-            name: 'Is SurveyMonkey HIPAA-compliant?',
+            name: 'Can I use SurveyMonkey for HIPAA-compliant forms?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes, on SurveyMonkey Enterprise with the HIPAA BAA enabled. Typeform offers HIPAA only on Enterprise. Formester supports HIPAA with a signed BAA on its Enterprise plan.',
+              text: 'Yes, on SurveyMonkey Enterprise with the HIPAA BAA enabled. Typeform offers HIPAA only on Enterprise. Formester signs a BAA for HIPAA on its Enterprise plan. For patient data, use SurveyMonkey Enterprise, Typeform Enterprise, or Formester Enterprise with a BAA.',
               '@type': 'Answer',
             },
           },
           {
-            name: 'Which is easier to use for beginners?',
+            name: 'What about response caps?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Typeform, by a wide margin. Block-based editor, clean onboarding, sensible defaults. New users ship a survey in 15 minutes.',
+              text: "Typeform and SurveyMonkey both have response limits that vary by plan. Formester's free plan includes unlimited responses.",
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Is Formester a good alternative to both SurveyMonkey and Typeform?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Formester is worth considering if you need unlimited free responses, AI form creation and automated follow-ups. If your priority is specialist survey research or a conversational survey experience, compare those features before choosing.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'How do I switch from SurveyMonkey or Typeform to Formester?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Save a copy of your existing responses, then rebuild your form using Formester’s AI form creator or drag-and-drop builder. Test the new form and update any links, embeds and integrations that pointed to the old one.',
               '@type': 'Answer',
             },
           },
