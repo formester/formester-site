@@ -282,6 +282,8 @@ const c5_cards = [
     body: 'Document site visits, safety checks, and asset audits at locations with no coverage. Photos and answers stay safe on the device until they upload.',
     mockHtml:
       "<div style='display:flex;flex-direction:column;gap:7px;'><div style='display:flex;align-items:center;gap:8px;font-size:11px;line-height:1.1;color:#101828;'><span style='font-weight:600;'>Checklist</span><span style='margin-left:auto;color:#697586;'>12 / 12 done</span></div><div style='display:flex;align-items:center;gap:8px;font-size:9.5px;line-height:1;'><span style='font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:3px 8px;'>Saved on device</span></div></div>",
+    link: '/inspection-form-builder/',
+    linkText: 'Create an inspection form',
     icon: null,
   },
 ]
