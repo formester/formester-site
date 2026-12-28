@@ -58,7 +58,7 @@ publishedAt: "2022-08-22T00:00:00.000Z"
 <tr><td>Contact sales form</td><td>9, 5 required</td><td>A reply from the right person</td></tr>
 <tr><td>Demo request form</td><td>10, 7 required</td><td>A product demo</td></tr>
 <tr><td>Quote request form</td><td>9, 5 required</td><td>A price</td></tr>
-<tr><td>Consultation booking form</td><td>7, all required</td><td>A booked call</td></tr>
+<tr><td>Consultation booking request form</td><td>7, all required</td><td>A call, once you confirm the time</td></tr>
 <tr><td>Website audit form</td><td>10, 5 required</td><td>A free audit</td></tr>
 <tr><td>Solar assessment form</td><td>10, 7 required</td><td>A free assessment</td></tr>
 <tr><td>Event registration form</td><td>9, 3 required</td><td>A place at the event</td></tr>
@@ -138,17 +138,17 @@ publishedAt: "2022-08-22T00:00:00.000Z"
 
 <p><a href="/templates/quote-form/">Open the quote request form</a></p>
 
-<h3>7. Consultation booking form: ends with a date and time</h3>
+<h3>7. Consultation booking request form: asks for a preferred time</h3>
 
-![Consultation booking form with meeting type, subject, date and time slot fields](https://formester-strapi.s3.ap-south-1.amazonaws.com/80684cfa5601361f_lead-form-example-07-consultation.webp)
+![Consultation booking request form with meeting type, subject, date and time slot fields](https://formester-strapi.s3.ap-south-1.amazonaws.com/80684cfa5601361f_lead-form-example-07-consultation.webp)
 
 <ul>
 <li><strong>What it asks (7 questions, all required):</strong> Name, phone, email, type of meeting, the subject, a date and a time.</li>
-<li><strong>Why it asks this:</strong> The visitor picks a slot on the form, so you don't have to email back and forth to find one. The subject line lets you prepare before the call.</li>
+<li><strong>Why it asks this:</strong> The visitor suggests a date and time, so you can confirm it or offer another. The subject line lets you prepare before the call.</li>
 <li><strong>Copy it if:</strong> your sale starts with a conversation, like consulting, coaching or legal work.</li>
 </ul>
 
-<p><a href="/templates/business-consultation-booking-88497/">Open the consultation booking form</a></p>
+<p><a href="/templates/business-consultation-booking-88497/">Open the consultation booking request form</a></p>
 
 <h3>8. Website audit form: gives a free result in return for answers</h3>
 
