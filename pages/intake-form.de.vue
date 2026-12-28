@@ -412,22 +412,20 @@ const testimonials = [
     id: 1,
     name: 'Jennifer Kerr B.',
     position: 'Founder & President, small business (G2 review)',
-    comment:
-      'Mit Formester ist es super einfach, Formulare zu erstellen und per Link an unsere Klienten, Kunden, Mitglieder und Mitarbeiter zu schicken.',
+    comment: 'Formester hat wirklich an alles gedacht, was Nutzern und Unternehmen hilft. Vielen, vielen Dank!!',
   },
   {
     id: 2,
     name: 'Bob L',
     position: 'Trustpilot review',
-    comment:
-      '… Kunden, die Online-Formulare tatsächlich GERN ausfüllen und absenden. … Ihr Unternehmen wirkt professionell, und Ihre Kunden werden es Ihnen danken!',
+    comment: 'Formester ist das Beste. Ihr Unternehmen wirkt professionell, und Ihre Kunden werden es Ihnen danken!',
   },
   {
     id: 3,
     name: 'Les W.',
     position: 'Chief Data Officer, mid-market company (G2 review)',
     comment:
-      'Ich habe 5 bis 6 andere Lösungen ausprobiert … Beim Layout und bei der Flexibilität der Formulare war Formester besser als alle anderen.',
+      'Endlich habe ich Formester gefunden, und ich bin froh darüber. Bei Layout und Flexibilität der Formulare war Formester besser als alle anderen.',
   },
   {
     id: 4,
@@ -447,7 +445,7 @@ const testimonials = [
     name: 'Ferenc Nagy',
     position: 'Trustpilot review',
     comment:
-      'Ich konnte mein Angebotsformular komplett an meine Bedürfnisse anpassen. Ein besseres Programm für Formulare kann ich mir kaum vorstellen.',
+      'Formester ist ein unglaublich professionelles Unternehmen. Das Team ist sehr hilfsbereit und hilft, jedes Problem schnell zu lösen.',
   },
   {
     id: 7,
@@ -461,7 +459,7 @@ const testimonials = [
     name: 'John Kelly',
     position: 'Trustpilot review',
     comment:
-      'Ich spreche nicht gern mit einer Maschine oder KI, aber hier spricht man in Echtzeit mit einem Menschen … Ich empfehle es wärmstens!',
+      'Ich kenne nicht viele Unternehmen, die es so machen würden wie das Formester-Team. Sie sind einfach wunderbar und ein echter Segen für uns.',
   },
 ]
 

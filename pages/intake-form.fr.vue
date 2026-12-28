@@ -415,22 +415,21 @@ const testimonials = [
     id: 1,
     name: 'Jennifer Kerr B.',
     position: 'Founder & President, small business (G2 review)',
-    comment:
-      'Avec Formester, il est super facile de créer des formulaires et d’en partager le lien avec nos clients, nos membres et notre personnel.',
+    comment: 'Formester a vraiment pensé à tout ce qui peut aider l’utilisateur comme l’entreprise. Merci beaucoup !!',
   },
   {
     id: 2,
     name: 'Bob L',
     position: 'Trustpilot review',
     comment:
-      '… des clients qui AIMENT vraiment remplir et envoyer des formulaires en ligne. … Votre organisation aura l’air professionnelle et vos clients vous remercieront !',
+      'Formester est le meilleur. Votre organisation aura l’air professionnelle et vos clients vous remercieront !',
   },
   {
     id: 3,
     name: 'Les W.',
     position: 'Chief Data Officer, mid-market company (G2 review)',
     comment:
-      'J’ai essayé 5 ou 6 autres solutions … Pour la mise en page et la flexibilité des formulaires, Formester était meilleur que toutes les autres.',
+      'J’ai enfin trouvé Formester, et tant mieux. Pour la mise en page et la flexibilité des formulaires, Formester était meilleur que tous les autres.',
   },
   {
     id: 4,
@@ -450,7 +449,7 @@ const testimonials = [
     name: 'Ferenc Nagy',
     position: 'Trustpilot review',
     comment:
-      'J’ai pu personnaliser entièrement mon formulaire de devis selon mes besoins. J’imagine mal un meilleur programme de création de formulaires.',
+      'Formester est une entreprise incroyablement professionnelle. Ils sont très serviables et aident à résoudre rapidement tous les problèmes.',
   },
   {
     id: 7,
@@ -464,7 +463,7 @@ const testimonials = [
     name: 'John Kelly',
     position: 'Trustpilot review',
     comment:
-      'Je n’aime pas parler à une machine ou à une IA, mais ici on parle à une personne en temps réel … Je le recommande vivement !',
+      'Je connais peu d’entreprises qui feraient comme l’équipe de Formester. Ils sont tout simplement formidables et une vraie bénédiction pour nous.',
   },
 ]
 

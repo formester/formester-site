@@ -405,21 +405,20 @@ const testimonials = [
     name: 'Jennifer Kerr B.',
     position: 'Founder & President, small business (G2 review)',
     comment:
-      'Formester has made it super easy to create forms that we can share links to our clients, customers, members, and staff to complete.',
+      'Formester truly thought of everything that would be helpful to both the user and business. Thank you so much!!',
   },
   {
     id: 2,
     name: 'Bob L',
     position: 'Trustpilot review',
-    comment:
-      '… clients actually ENJOYING completing and submitting online forms. … Your organization will look professional, and your clients will thank you!',
+    comment: 'Formester is the best. Your organization will look professional, and your clients will thank you!',
   },
   {
     id: 3,
     name: 'Les W.',
     position: 'Chief Data Officer, mid-market company (G2 review)',
     comment:
-      'I tried 5-6 other solutions … In terms of form layout and flexibility, Formester was better than all of them.',
+      'I finally found Formester, and I’m glad I did. In terms of form layout and flexibility, Formester was better than all of them.',
   },
   {
     id: 4,
@@ -439,7 +438,7 @@ const testimonials = [
     name: 'Ferenc Nagy',
     position: 'Trustpilot review',
     comment:
-      'I was able to completely customize my Quote Form to my needs. I can hardly imagine a better form creation program.',
+      'Formester is an incredibly professional company. They are very helpful, they help solve any problems quickly.',
   },
   {
     id: 7,
@@ -453,7 +452,7 @@ const testimonials = [
     name: 'John Kelly',
     position: 'Trustpilot review',
     comment:
-      'I don’t like talking to a machine or AI but here you talk to a person in real time … I recommend it tremendously!',
+      'I don’t know many companies that would do it the way Formester team does, they are just wonderful and such a blessing to us.',
   },
 ]
 

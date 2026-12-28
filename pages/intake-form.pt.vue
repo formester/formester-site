@@ -417,22 +417,20 @@ const testimonials = [
     id: 1,
     name: 'Jennifer Kerr B.',
     position: 'Founder & President, small business (G2 review)',
-    comment:
-      'Com o Formester ficou muito fácil criar formulários e compartilhar o link com nossos clientes, membros e equipe para eles preencherem.',
+    comment: 'O Formester realmente pensou em tudo o que ajuda tanto o usuário quanto a empresa. Agradeço muito!!',
   },
   {
     id: 2,
     name: 'Bob L',
     position: 'Trustpilot review',
-    comment:
-      '… clientes que realmente GOSTAM de preencher e enviar formulários online. … Sua organização vai parecer profissional, e seus clientes vão agradecer!',
+    comment: 'O Formester é o melhor. Sua organização vai parecer profissional, e seus clientes vão agradecer!',
   },
   {
     id: 3,
     name: 'Les W.',
     position: 'Chief Data Officer, mid-market company (G2 review)',
     comment:
-      'Testei outras 5 ou 6 soluções … Em layout e flexibilidade dos formulários, o Formester foi melhor do que todas.',
+      'Finalmente encontrei o Formester, e ainda bem. Em layout e flexibilidade dos formulários, o Formester foi melhor do que todos os outros.',
   },
   {
     id: 4,
@@ -452,7 +450,7 @@ const testimonials = [
     name: 'Ferenc Nagy',
     position: 'Trustpilot review',
     comment:
-      'Consegui personalizar totalmente meu formulário de orçamento. Mal consigo imaginar um programa melhor para criar formulários.',
+      'O Formester é uma empresa incrivelmente profissional. Eles são muito prestativos e ajudam a resolver qualquer problema com rapidez.',
   },
   {
     id: 7,
@@ -466,7 +464,7 @@ const testimonials = [
     name: 'John Kelly',
     position: 'Trustpilot review',
     comment:
-      'Não gosto de falar com uma máquina ou IA, mas aqui você fala com uma pessoa em tempo real … Recomendo muito!',
+      'Não conheço muitas empresas que fariam como a equipe do Formester. Eles são maravilhosos e uma verdadeira bênção para nós.',
   },
 ]
 
