@@ -154,7 +154,8 @@ const c0_tabCardContent = [
     feature: [
       {
         id: 48,
-        featureTitle: 'Utilisez gratuitement l’import de fichiers, la logique et les paiements.',
+        featureTitle:
+          'Recevez des paiements et des fichiers avec l’offre Free. La logique conditionnelle est disponible dès l’offre Personal.',
         icon: {
           id: 2709,
           imageAlt: 'icône de validation',
@@ -1855,8 +1856,9 @@ const c13_faqList = [
   {
     id: 1090,
     header: 'Puis-je essayer Formester avant de payer ?',
-    body: 'Oui. Nous proposons une offre gratuite pour tout explorer, sans pression et sans carte bancaire.',
-    body_markdown: 'Oui. Nous proposons une offre gratuite pour tout explorer, sans pression et sans carte bancaire.',
+    body: 'Oui. L’offre Free de Formester comprend des formulaires et des réponses illimités, l’import de fichiers et les paiements. La logique conditionnelle est disponible dès l’offre Personal.',
+    body_markdown:
+      'Oui. L’offre Free de Formester comprend des formulaires et des réponses illimités, l’import de fichiers et les paiements. La logique conditionnelle est disponible dès l’offre Personal.',
     list: [],
   },
   {

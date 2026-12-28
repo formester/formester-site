@@ -148,7 +148,8 @@ const c0_tabCardContent = [
     feature: [
       {
         id: 48,
-        featureTitle: 'Usa carga de archivos, lógica y pagos gratis.',
+        featureTitle:
+          'Cobra pagos y recibe archivos con el plan Free. La lógica condicional está disponible desde el plan Personal.',
         icon: {
           id: 2709,
           imageAlt: 'icono de verificación',
@@ -1842,8 +1843,9 @@ const c13_faqList = [
   {
     id: 1090,
     header: '¿Puedo probar Formester antes de pagar?',
-    body: 'Sí. Tenemos un plan gratuito para que lo explores todo sin presión y sin tarjeta de crédito.',
-    body_markdown: 'Sí. Tenemos un plan gratuito para que lo explores todo sin presión y sin tarjeta de crédito.',
+    body: 'Sí. El plan Free de Formester incluye formularios y respuestas ilimitados, carga de archivos y cobro de pagos. La lógica condicional está disponible desde el plan Personal.',
+    body_markdown:
+      'Sí. El plan Free de Formester incluye formularios y respuestas ilimitados, carga de archivos y cobro de pagos. La lógica condicional está disponible desde el plan Personal.',
     list: [],
   },
   {

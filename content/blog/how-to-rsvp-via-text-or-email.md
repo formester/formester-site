@@ -500,13 +500,6 @@ content: "\2192"; transition: transform .15s ease; display: inline-block;
 <span class="fmstr-cmp-tmpl-rel__arrow">Open</span>
 </a>
 
-<a class="fmstr-cmp-tmpl-rel__card" href="https://formester.com/blog/secret-santa-questionnaire/">
-<span class="fmstr-cmp-tmpl-rel__chip">Formester</span>
-<h3 class="fmstr-cmp-tmpl-rel__title">Secret Santa questionnaire (event template)</h3>
-<p class="fmstr-cmp-tmpl-rel__body">Continue the workflow on Formester.</p>
-<span class="fmstr-cmp-tmpl-rel__arrow">Open</span>
-</a>
-
 </div>
 </div>
 </section>

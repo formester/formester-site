@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=18.20.0"
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
   },
   "scripts": {
     "dev": "nuxt dev",
@@ -17,13 +17,15 @@
     "postinstall": "nuxt prepare",
     "format:pages": "prettier --write \"pages/**/*.vue\"",
     "test:pdf": "npm test -w packages/pdf-core -w packages/pdf-canvas",
-    "test:i18n": "node --test tests/localized-routes.test.mjs tests/messages.test.mjs tests/language-bar.test.mjs tests/translated-plans.test.mjs tests/translations-record.test.mjs"
+    "test:i18n": "node --test tests/localized-routes.test.mjs tests/messages.test.mjs tests/language-bar.test.mjs tests/translated-plans.test.mjs tests/translations-record.test.mjs tests/listing-data.test.mjs tests/prerender-pool.test.mjs"
   },
   "dependencies": {
     "@builder.io/partytown": "^0.10.3",
+    "@formester/pdf-canvas": "*",
+    "@formester/pdf-core": "*",
     "@kyvg/vue3-notification": "^3.4.2",
     "@lucide/vue": "^1.23.0",
-    "@nuxt/content": "^3.7.1",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/image": "^1.8.1",
     "@nuxtjs/robots": "^6.1.5",
     "@nuxtjs/sitemap": "^8.3.4",
@@ -39,14 +41,12 @@
     "reading-time": "^1.5.0",
     "slick-carousel": "^1.8.1",
     "swiper": "^11.1.14",
-    "vue3-carousel": "^0.3.4",
-    "@formester/pdf-core": "*",
-    "@formester/pdf-canvas": "*"
+    "vue3-carousel": "^0.3.4"
   },
   "devDependencies": {
     "@storybook/vue3-vite": "^10.3.6",
     "eslint-config-prettier": "^10.1.8",
-    "nuxt": "^4.0.0",
+    "nuxt": "^4.7.1",
     "postcss": "^8.5.26",
     "prettier": "^3.7.3",
     "storybook": "^10.3.6"

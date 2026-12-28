@@ -435,7 +435,7 @@ transition: transform .15s ease, background-color .15s ease;
 </details>
 
 <details class="fmstr-cmp-tmpl-faq__item"><summary>Can I do KYC without a dedicated verification vendor?</summary>
-<div class="fmstr-cmp-tmpl-faq__answer">For low-risk B2B and marketplace use cases, yes. Build a clean intake form with conditional logic, <a href="https://formester.com/features/file-upload/">file upload</a> for documents, an <a href="https://formester.com/features/electronic-signature/">electronic signature</a> consent field, and manual review on the back end. For regulated financial services (payments, lending, crypto, securities), no. Watchlist screening, liveness checks, and database verification require a dedicated vendor.</div>
+<div class="fmstr-cmp-tmpl-faq__answer">For low-risk B2B and marketplace use cases, yes. Build a clean intake form with conditional logic, <a href="https://formester.com/features/file-upload-forms/">file upload</a> for documents, an <a href="https://formester.com/features/electronic-signature/">electronic signature</a> consent field, and manual review on the back end. For regulated financial services (payments, lending, crypto, securities), no. Watchlist screening, liveness checks, and database verification require a dedicated vendor.</div>
 </details>
 
 <details class="fmstr-cmp-tmpl-faq__item"><summary>What documents should I collect on a KYC form?</summary>

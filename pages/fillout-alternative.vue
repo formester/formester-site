@@ -380,7 +380,7 @@
                       <td class="fmstr-cmp-fil-pricing__cell--formester">
                         $0 · unlimited responses/mo, unlimited forms, AI generator, payments
                       </td>
-                      <td>$0 · 1,000 responses/mo, unlimited forms, unlimited seats, AI generator</td>
+                      <td>$0 · 1,000 responses/mo, unlimited forms, unlimited seats, AI generator, payments</td>
                       <td class="fmstr-cmp-fil-pricing__note">
                         Formester lifts the response cap; Fillout keeps unlimited seats on every plan
                       </td>
@@ -572,8 +572,7 @@
                   ></span>
                   <h3 class="fmstr-cmp-fil-why-pick__title">Native payments included on the free plan</h3>
                   <p class="fmstr-cmp-fil-why-pick__body">
-                    Stripe, PayPal, and Authorize.Net integration on day one. No add-on, no upgrade. Most teams
-                    switching from Fillout cite this as the deciding feature.
+                    Stripe, PayPal, and Authorize.Net integration on day one. No add-on, no upgrade.
                   </p>
                 </article>
                 <article class="fmstr-cmp-fil-why-pick__card">
@@ -1332,7 +1331,7 @@ import TestimonialWall from '@/components/v2/TestimonialWall.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_markup =
-  '<div class="raw-html-embed">\u003Cstyle>\n  @import url(\'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap\');\n\n  .fmstr-cmp-fil-hero {\n    --p-bg-glow: radial-gradient(60% 70% at 50% 0%, #f7f3ff 0%, #ffffff 70%);\n    --p-fg-1: #101828;\n    --p-fg-2: #344054;\n    --p-fg-meta: #697586;\n    --p-violet-50: #faf5ff;\n    --p-violet-100: #f4ebff;\n    --p-violet-200: #e9d7fe;\n    --p-violet-600: #6941c6;\n    --p-violet-700: #5925dc;\n    --p-emerald-600: #6941c6;\n    --p-shadow-btn: 0 6px 20px rgba(105, 65, 198, 0.18);\n\n    background: var(--p-bg-glow);\n    padding: 88px 24px 64px;\n    font-family: \'Inter\', ui-sans-serif, system-ui, -apple-system, \'Segoe UI\', Roboto, sans-serif;\n    color: var(--p-fg-1);\n  }\n  .fmstr-cmp-fil-hero *, .fmstr-cmp-fil-hero *::before, .fmstr-cmp-fil-hero *::after { box-sizing: border-box; }\n\n  .fmstr-cmp-fil-hero__inner {\n    max-width: 920px;\n    margin: 0 auto;\n    text-align: center;\n  }\n\n  .fmstr-cmp-fil-hero__eyebrow {\n    display: inline-block;\n    padding: 6px 14px;\n    background: var(--p-violet-100);\n    color: var(--p-violet-600);\n    border-radius: 9999px;\n    font-size: 12px;\n    font-weight: 700;\n    letter-spacing: 0.08em;\n    text-transform: uppercase;\n    margin-bottom: 20px;\n  }\n\n  .fmstr-cmp-fil-hero__heading {\n    font-size: 56px;\n    line-height: 1.08;\n    font-weight: 800;\n    letter-spacing: -0.02em;\n    color: var(--p-fg-1);\n    margin: 0 0 20px;\n  }\n  .fmstr-cmp-fil-hero__heading-accent { color: var(--p-violet-600); }\n\n  .fmstr-cmp-fil-hero__sub {\n    max-width: 720px;\n    margin: 0 auto 36px;\n    font-size: 18px;\n    line-height: 1.55;\n    color: var(--p-fg-2);\n  }\n\n  .fmstr-cmp-fil-hero__cta-row {\n    display: flex;\n    gap: 12px;\n    justify-content: center;\n    flex-wrap: wrap;\n    margin-bottom: 24px;\n  }\n\n  .fmstr-cmp-fil-hero__btn {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    padding: 14px 26px;\n    border-radius: 9999px;\n    font-weight: 600;\n    font-size: 16px;\n    text-decoration: none;\n    transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;\n  }\n  .fmstr-cmp-fil-hero__btn--primary {\n    background: var(--p-violet-600);\n    color: #ffffff;\n    box-shadow: var(--p-shadow-btn);\n  }\n  .fmstr-cmp-fil-hero__btn--primary:hover {\n  color: #ffffff;\n    background: var(--p-violet-700);\n    transform: translateY(-1px);\n  }\n  .fmstr-cmp-fil-hero__btn--ghost {\n    background: transparent;\n    color: var(--p-violet-700);\n    border: 1px solid var(--p-violet-200);\n  }\n  .fmstr-cmp-fil-hero__btn--ghost:hover {\n  color: var(--p-violet-700); background: var(--p-violet-50); }\n\n  .fmstr-cmp-fil-hero__meta {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    font-size: 13px;\n    color: var(--p-fg-meta);\n    font-weight: 500;\n  }\n  .fmstr-cmp-fil-hero__meta-dot {\n    width: 4px; height: 4px;\n    border-radius: 50%;\n    background: var(--p-fg-meta);\n    flex-shrink: 0;\n  }\n  .fmstr-cmp-fil-hero__meta-check {\n    color: var(--p-emerald-600);\n    flex-shrink: 0;\n  }\n\n  @media (max-width: 760px) {\n    .fmstr-cmp-fil-hero { padding: 56px 16px 40px; }\n    .fmstr-cmp-fil-hero__heading { font-size: 36px; line-height: 1.15; }\n    .fmstr-cmp-fil-hero__sub { font-size: 16px; }\n    .fmstr-cmp-fil-hero__btn { width: 100%; justify-content: center; }\n    .fmstr-cmp-fil-hero__cta-row { flex-direction: column; }\n  }\n\u003C/style>\n\n<section class="fmstr-cmp-fil-hero" aria-labelledby="fmstr-cmp-fil-hero-heading">\n  <div class="fmstr-cmp-fil-hero__inner">\n\n    <span class="fmstr-cmp-fil-hero__eyebrow">Free Fillout alternative</span>\n\n    <h1 id="fmstr-cmp-fil-hero-heading" class="fmstr-cmp-fil-hero__heading">\n      The Fillout alternative with <span class="fmstr-cmp-fil-hero__heading-accent">offline forms</span> and an MCP server for AI agents.\n    </h1>\n\n    <p class="fmstr-cmp-fil-hero__sub">AI form generation, offline PWAs, and payments on the free plan. Fillout gates all three behind paid tiers or ships none of them.</p>\n\n    <div class="fmstr-cmp-fil-hero__cta-row">\n      <a href="https://app.formester.com/users/sign_up" class="fmstr-cmp-fil-hero__btn fmstr-cmp-fil-hero__btn--primary">Try Formester free</a>\n      <a href="https://formester.com/pricing/" class="fmstr-cmp-fil-hero__btn fmstr-cmp-fil-hero__btn--ghost">See pricing</a>\n    </div>\n\n    <div class="fmstr-cmp-fil-hero__meta">\n      <svg class="fmstr-cmp-fil-hero__meta-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>\n      <span>Free forever</span>\n      <span class="fmstr-cmp-fil-hero__meta-dot" aria-hidden="true"></span>\n      <span>No credit card'
+  '<div class="raw-html-embed">\u003Cstyle>\n  @import url(\'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap\');\n\n  .fmstr-cmp-fil-hero {\n    --p-bg-glow: radial-gradient(60% 70% at 50% 0%, #f7f3ff 0%, #ffffff 70%);\n    --p-fg-1: #101828;\n    --p-fg-2: #344054;\n    --p-fg-meta: #697586;\n    --p-violet-50: #faf5ff;\n    --p-violet-100: #f4ebff;\n    --p-violet-200: #e9d7fe;\n    --p-violet-600: #6941c6;\n    --p-violet-700: #5925dc;\n    --p-emerald-600: #6941c6;\n    --p-shadow-btn: 0 6px 20px rgba(105, 65, 198, 0.18);\n\n    background: var(--p-bg-glow);\n    padding: 88px 24px 64px;\n    font-family: \'Inter\', ui-sans-serif, system-ui, -apple-system, \'Segoe UI\', Roboto, sans-serif;\n    color: var(--p-fg-1);\n  }\n  .fmstr-cmp-fil-hero *, .fmstr-cmp-fil-hero *::before, .fmstr-cmp-fil-hero *::after { box-sizing: border-box; }\n\n  .fmstr-cmp-fil-hero__inner {\n    max-width: 920px;\n    margin: 0 auto;\n    text-align: center;\n  }\n\n  .fmstr-cmp-fil-hero__eyebrow {\n    display: inline-block;\n    padding: 6px 14px;\n    background: var(--p-violet-100);\n    color: var(--p-violet-600);\n    border-radius: 9999px;\n    font-size: 12px;\n    font-weight: 700;\n    letter-spacing: 0.08em;\n    text-transform: uppercase;\n    margin-bottom: 20px;\n  }\n\n  .fmstr-cmp-fil-hero__heading {\n    font-size: 56px;\n    line-height: 1.08;\n    font-weight: 800;\n    letter-spacing: -0.02em;\n    color: var(--p-fg-1);\n    margin: 0 0 20px;\n  }\n  .fmstr-cmp-fil-hero__heading-accent { color: var(--p-violet-600); }\n\n  .fmstr-cmp-fil-hero__sub {\n    max-width: 720px;\n    margin: 0 auto 36px;\n    font-size: 18px;\n    line-height: 1.55;\n    color: var(--p-fg-2);\n  }\n\n  .fmstr-cmp-fil-hero__cta-row {\n    display: flex;\n    gap: 12px;\n    justify-content: center;\n    flex-wrap: wrap;\n    margin-bottom: 24px;\n  }\n\n  .fmstr-cmp-fil-hero__btn {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    padding: 14px 26px;\n    border-radius: 9999px;\n    font-weight: 600;\n    font-size: 16px;\n    text-decoration: none;\n    transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;\n  }\n  .fmstr-cmp-fil-hero__btn--primary {\n    background: var(--p-violet-600);\n    color: #ffffff;\n    box-shadow: var(--p-shadow-btn);\n  }\n  .fmstr-cmp-fil-hero__btn--primary:hover {\n  color: #ffffff;\n    background: var(--p-violet-700);\n    transform: translateY(-1px);\n  }\n  .fmstr-cmp-fil-hero__btn--ghost {\n    background: transparent;\n    color: var(--p-violet-700);\n    border: 1px solid var(--p-violet-200);\n  }\n  .fmstr-cmp-fil-hero__btn--ghost:hover {\n  color: var(--p-violet-700); background: var(--p-violet-50); }\n\n  .fmstr-cmp-fil-hero__meta {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    font-size: 13px;\n    color: var(--p-fg-meta);\n    font-weight: 500;\n  }\n  .fmstr-cmp-fil-hero__meta-dot {\n    width: 4px; height: 4px;\n    border-radius: 50%;\n    background: var(--p-fg-meta);\n    flex-shrink: 0;\n  }\n  .fmstr-cmp-fil-hero__meta-check {\n    color: var(--p-emerald-600);\n    flex-shrink: 0;\n  }\n\n  @media (max-width: 760px) {\n    .fmstr-cmp-fil-hero { padding: 56px 16px 40px; }\n    .fmstr-cmp-fil-hero__heading { font-size: 36px; line-height: 1.15; }\n    .fmstr-cmp-fil-hero__sub { font-size: 16px; }\n    .fmstr-cmp-fil-hero__btn { width: 100%; justify-content: center; }\n    .fmstr-cmp-fil-hero__cta-row { flex-direction: column; }\n  }\n\u003C/style>\n\n<section class="fmstr-cmp-fil-hero" aria-labelledby="fmstr-cmp-fil-hero-heading">\n  <div class="fmstr-cmp-fil-hero__inner">\n\n    <span class="fmstr-cmp-fil-hero__eyebrow">Free Fillout alternative</span>\n\n    <h1 id="fmstr-cmp-fil-hero-heading" class="fmstr-cmp-fil-hero__heading">\n      The Fillout alternative with <span class="fmstr-cmp-fil-hero__heading-accent">offline forms</span> and an MCP server for AI agents.\n    </h1>\n\n    <p class="fmstr-cmp-fil-hero__sub">Formester’s free plan includes unlimited responses, compared with 1,000 per month on Fillout’s free plan. You can also collect responses offline and sync them when you’re back online.</p>\n\n    <div class="fmstr-cmp-fil-hero__cta-row">\n      <a href="https://app.formester.com/users/sign_up" class="fmstr-cmp-fil-hero__btn fmstr-cmp-fil-hero__btn--primary">Try Formester free</a>\n      <a href="https://formester.com/pricing/" class="fmstr-cmp-fil-hero__btn fmstr-cmp-fil-hero__btn--ghost">See pricing</a>\n    </div>\n\n    <div class="fmstr-cmp-fil-hero__meta">\n      <svg class="fmstr-cmp-fil-hero__meta-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>\n      <span>Free forever</span>\n      <span class="fmstr-cmp-fil-hero__meta-dot" aria-hidden="true"></span>\n      <span>No credit card'
 const c2_title = []
 const c2_logos = []
 const c14_title = [
@@ -1358,18 +1357,16 @@ const c16_title = [
 const c16_faqList = [
   {
     id: 3882,
-    header: 'When is Formester a better alternative Fillout?',
-    body: 'If you need offline data collection, an AI form generator on the free plan, an MCP server for Claude or ChatGPT, or unlimited responses on Free rather than a 1,000/mo cap, Formester is the cleaner pick. If your work lives inside Airtable or Notion and you need two-way database sync, Fillout is still the cleaner pick.\n',
-    body_markdown:
-      'Formester gives you more advanced forms, AI tools, real-time support, and team collaboration options making it the ideal fillout alternative.',
+    header: 'When is Formester a better alternative to Fillout?',
+    body: 'If you need offline data collection, an MCP server for Claude or ChatGPT, or unlimited responses on Free rather than a 1,000/mo cap, Formester is the cleaner pick. If your work lives inside Airtable or Notion and you need two-way database sync, Fillout is still the cleaner pick.\n',
+    body_markdown: null,
     list: [],
   },
   {
     id: 3879,
     header: 'Is Fillout free, and what is in the free plan?',
     body: 'Fillout offers a free plan with 1,000 responses a month, unlimited forms, unlimited seats, conditional logic, payments, and PDF generation. Branding removal, custom domains, and partial submissions sit on paid tiers ($15, $40, $75).\n',
-    body_markdown:
-      'Yes. With granular team collaboration, full control over form submission, and multi page forms, it’s designed for businesses of all sizes.',
+    body_markdown: null,
     list: [],
   },
   {
@@ -1383,8 +1380,7 @@ const c16_faqList = [
     id: 3880,
     header: 'Are Fillout forms secure?',
     body: 'Fillout encrypts data at rest and in transit and is SOC 2 compliant per their public pricing page. EU data residency is gated to Team and higher plans. Formester is GDPR, UK GDPR, and CCPA compliant with TLS in transit and encryption at rest, but does not currently hold SOC 2 certification, so plan accordingly if you need formal attestations. For HIPAA workloads, Formester signs a BAA on the Enterprise plan.',
-    body_markdown:
-      'Yes. Explore our free tier and see how easy it is to create smarter forms, making Formester the perfect alternative to Fillout.',
+    body_markdown: null,
     list: [],
   },
 ]
@@ -1591,10 +1587,10 @@ useJsonld([
         '@type': 'FAQPage',
         mainEntity: [
           {
-            name: 'When is Formester a better alternative Fillout?',
+            name: 'When is Formester a better alternative to Fillout?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Formester gives you more advanced forms, AI tools, real-time support, and team collaboration options making it the ideal fillout alternative.',
+              text: 'If you need offline data collection, an MCP server for Claude or ChatGPT, or unlimited responses on Free rather than a 1,000/mo cap, Formester is the cleaner pick. If your work lives inside Airtable or Notion and you need two-way database sync, Fillout is still the cleaner pick.',
               '@type': 'Answer',
             },
           },
@@ -1602,7 +1598,7 @@ useJsonld([
             name: 'Is Fillout free, and what is in the free plan?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Yes. With granular team collaboration, full control over form submission, and multi page forms, it's designed for businesses of all sizes.",
+              text: 'Fillout offers a free plan with 1,000 responses a month, unlimited forms, unlimited seats, conditional logic, payments, and PDF generation. Branding removal, custom domains, and partial submissions sit on paid tiers ($15, $40, $75).',
               '@type': 'Answer',
             },
           },
@@ -1618,7 +1614,7 @@ useJsonld([
             name: 'Are Fillout forms secure?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Explore our free tier and see how easy it is to create smarter forms, making Formester the perfect alternative to Fillout.',
+              text: 'Fillout encrypts data at rest and in transit and is SOC 2 compliant per their public pricing page. EU data residency is gated to Team and higher plans. Formester is GDPR, UK GDPR, and CCPA compliant with TLS in transit and encryption at rest, but does not currently hold SOC 2 certification, so plan accordingly if you need formal attestations. For HIPAA workloads, Formester signs a BAA on the Enterprise plan.',
               '@type': 'Answer',
             },
           },

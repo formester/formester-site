@@ -148,7 +148,8 @@ const c0_tabCardContent = [
     feature: [
       {
         id: 48,
-        featureTitle: 'Nutzen Sie Datei-Uploads, Logik und Zahlungen kostenlos.',
+        featureTitle:
+          'Nehmen Sie im Free-Tarif Zahlungen und Datei-Uploads an. Bedingte Logik gibt es ab dem Personal-Tarif.',
         icon: {
           id: 2709,
           imageAlt: 'Häkchen-Symbol',
@@ -1844,9 +1845,9 @@ const c13_faqList = [
   {
     id: 1090,
     header: 'Kann ich Formester testen, bevor ich bezahle?',
-    body: 'Ja. Mit dem Free-Tarif können Sie alles in Ruhe ausprobieren, ganz ohne Druck und ohne Kreditkarte.',
+    body: 'Ja. Der Free-Tarif von Formester enthält unbegrenzte Formulare und Antworten, Datei-Uploads und Zahlungen. Bedingte Logik gibt es ab dem Personal-Tarif.',
     body_markdown:
-      'Ja. Mit dem Free-Tarif können Sie alles in Ruhe ausprobieren, ganz ohne Druck und ohne Kreditkarte.',
+      'Ja. Der Free-Tarif von Formester enthält unbegrenzte Formulare und Antworten, Datei-Uploads und Zahlungen. Bedingte Logik gibt es ab dem Personal-Tarif.',
     list: [],
   },
   {

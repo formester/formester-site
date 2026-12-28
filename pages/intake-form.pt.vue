@@ -415,23 +415,56 @@ const testimonialsHeading = plain('O que dizem sobre o Formester')
 const testimonials = [
   {
     id: 1,
-    name: 'Jilson',
-    position: 'Organiser',
-    comment:
-      'O Formester é muito fácil de usar e uma alternativa excepcional ao Typeform. Usamos para chamadas de trabalhos, cadastro de leads, feedback e pesquisas, e não poderia ser mais simples.',
+    name: 'Jennifer Kerr B.',
+    position: 'Founder & President, small business (G2 review)',
+    comment: 'O Formester realmente pensou em tudo o que ajuda tanto o usuário quanto a empresa. Agradeço muito!!',
   },
   {
     id: 2,
-    name: 'Deanna Bugalski',
-    position: 'Founder/CEO',
-    comment:
-      'Eu procurava havia muito tempo um produto para enviar newsletters e pesquisas para a minha base de contatos. Testei vários tipos de software e achei muitos deles difíceis de usar e lentos para aprender. Mas o Formester foi muito fácil de configurar, e a usabilidade é perfeita! Recomendo muito!',
+    name: 'Bob L',
+    position: 'Trustpilot review',
+    comment: 'O Formester é o melhor. Sua organização vai parecer profissional, e seus clientes vão agradecer!',
   },
   {
     id: 3,
-    name: 'Thibaud Martinez',
-    position: 'Organiser',
-    comment: 'Eu gosto muito do Formester. É limpo e direto, e faz bem aquilo que se propõe a fazer.',
+    name: 'Les W.',
+    position: 'Chief Data Officer, mid-market company (G2 review)',
+    comment:
+      'Finalmente encontrei o Formester, e ainda bem. Em layout e flexibilidade dos formulários, o Formester foi melhor do que todos os outros.',
+  },
+  {
+    id: 4,
+    name: 'J Smith',
+    position: 'Trustpilot review',
+    comment:
+      'Eles criaram, de longe, o melhor criador de formulários online que já encontrei, e usei muitos na última década!!',
+  },
+  {
+    id: 5,
+    name: 'Linda S.',
+    position: 'PhD Researcher (Capterra review)',
+    comment: 'Não preciso mais passar horas criando formulários, porque a IA faz isso por mim.',
+  },
+  {
+    id: 6,
+    name: 'Ferenc Nagy',
+    position: 'Trustpilot review',
+    comment:
+      'O Formester é uma empresa incrivelmente profissional. Eles são muito prestativos e ajudam a resolver qualquer problema com rapidez.',
+  },
+  {
+    id: 7,
+    name: 'BDunc',
+    position: 'Trustpilot review',
+    comment:
+      'Este programa é exatamente o que precisávamos para o nosso formulário de montagem e preço! Muito fácil de criar e de usar.',
+  },
+  {
+    id: 8,
+    name: 'John Kelly',
+    position: 'Trustpilot review',
+    comment:
+      'Não conheço muitas empresas que fariam como a equipe do Formester. Eles são maravilhosos e uma verdadeira bênção para nós.',
   },
 ]
 
