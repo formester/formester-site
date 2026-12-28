@@ -6,7 +6,7 @@
       :title="heroTitle"
       :description="heroDescription"
       :buttons="heroButtons"
-      trustText="Formulários e respostas ilimitados em todos os planos · Documentos em PDF no Business, a partir de US$ 45/mês"
+      trustText="Sem cartão de crédito · Documentos em PDF no Business, a partir de US$ 45/mês no plano anual"
       :mockupHtml="heroMockupHtml"
       blobColorA="#f5eeff"
       blobColorB="#eff8ff"
@@ -49,8 +49,9 @@
         </table>
         <p class="fsa-pricing__note">
           Trocar o Formstack Suite pelo Formester Business economiza US$ 2.460 por ano no preço de tabela (US$ 3.000
-          contra US$ 540, no plano anual). Veja os <NuxtLink :to="lp('/pricing/')">preços do Formester</NuxtLink> para
-          conhecer os planos atuais. Todos os preços estão em dólares americanos (USD).
+          contra US$ 540, no plano anual). O Formester Personal, a US$ 12 por mês no plano anual, remove a nossa marca e
+          acrescenta lógica avançada. Veja os <NuxtLink :to="lp('/pricing/')">preços do Formester</NuxtLink>. Todos os
+          preços estão em dólares americanos (USD).
         </p>
       </div>
     </section>
@@ -58,7 +59,7 @@
     <CardGrid
       id="why-switch"
       eyebrow="Por que as equipes trocam"
-      description="Onde os limites dos planos do Formstack mais se afastam dos do Formester."
+      description="O Formstack limita formulários, envios e usuários em cada plano. O Formester limita muito menos."
       columns="2"
       background="var(--gray-25, #fcfcfd)"
       :title="whyTitle"
@@ -67,8 +68,18 @@
     />
 
     <AlternatingRows
+      id="approvals"
+      eyebrow="Aprovações"
+      :title="approvalsTitle"
+      :description="approvalsDescription"
+      :rows="approvalRows"
+      class="page-component-item"
+    />
+
+    <AlternatingRows
       id="documents"
       eyebrow="Documentos"
+      background="var(--gray-25, #fcfcfd)"
       :title="docsTitle"
       :description="docsDescription"
       :rows="docsRows"
@@ -76,35 +87,43 @@
     />
 
     <ComparisonTable
-      eyebrow="Formstack Documents vs Formester"
-      description="O que é preciso para preencher um PDF a partir de cada envio de formulário em cada plataforma."
+      eyebrow="Ferramentas de documentos"
+      description="Escolha o Docupilot se você só precisa de documentos. Escolha o Formester se você precisa do formulário e do PDF juntos."
       colUs="Formester"
       colThem="Formstack Documents"
-      background="var(--gray-25, #fcfcfd)"
+      colThem2="Docupilot"
       :title="docsCompareTitle"
       :rows="docsCompareRows"
       class="page-component-item"
     />
 
     <CardGrid
-      id="features"
-      eyebrow="Recursos"
-      description="Os recursos de formulário que as equipes usam todos os dias, com o plano do Formester que inclui cada um."
-      columns="3"
-      :title="featuresTitle"
-      :cards="featureCards"
+      id="move-documents"
+      eyebrow="Traga seus documentos"
+      description="O Formester não importa modelos do Formstack Documents. Você envia cada documento em PDF e depois coloca nele os campos do seu formulário. O Editor de PDF faz parte do Formester Business, a US$ 45 por mês no plano anual."
+      columns="2"
+      background="var(--gray-25, #fcfcfd)"
+      :title="moveDocsTitle"
+      :cards="moveDocsCards"
       class="page-component-item"
     />
 
-    <StickyStepsSection
-      id="switch"
-      badge="Migração"
-      heading="Traga seus formulários do Formstack em poucos minutos"
-      description="Você não precisa refazer os formulários à mão. O Formester lê os formulários no Formstack e recria as perguntas, as páginas e a lógica."
-      :buttons="switchButtons"
-      :steps="switchSteps"
+    <JotformAlternativeComparisonTable v-bind="featureComparison" class="page-component-item" />
+
+    <CardGrid
+      id="integrations"
+      eyebrow="Integrações"
+      description="Hoje seus formulários provavelmente alimentam uma planilha, um canal de chat ou um CRM. Conecte as mesmas ferramentas ao Formester antes de desligar o Formstack."
+      columns="3"
+      background="var(--gray-25, #fcfcfd)"
+      :title="integrationsTitle"
+      :cards="integrationCards"
       class="page-component-item"
     />
+
+    <JotformAlternativePickGuide v-bind="pickGuide" class="page-component-item" />
+
+    <JotformAlternativeMoveSteps id="switch" v-bind="moveSteps" class="page-component-item" />
 
     <TestimonialsV2
       version="feature"
@@ -128,10 +147,9 @@
 
     <CtaDark
       badge="Grátis para começar"
-      heading="Traga seus formulários do Formstack de graça"
-      description="Importe um formulário do Formstack, confira e compartilhe o novo link. Adicione documentos em PDF quando precisar."
+      heading="Experimente o Formester antes de renovar o Formstack"
+      description="Importe um dos seus formulários do Formstack e envie uma resposta de teste. Você não precisa de cartão de crédito."
       :buttons="ctaButtons"
-      trustText="Documentos em PDF no Business, a partir de US$ 45/mês no plano anual"
       class="page-component-item"
     />
   </div>
@@ -139,6 +157,12 @@
 
 <script setup>
 import { TEAM_COUNT } from '@/constants/userCount.pt'
+import { ACCENTS } from '@/constants/workflow-steps'
+import IconCompass from '@/components/icons/IconCompass.vue'
+import IconFileCheck from '@/components/icons/IconFileCheck.vue'
+import IconHeart from '@/components/icons/IconHeart.vue'
+import IconListChecks from '@/components/icons/IconListChecks.vue'
+import IconUsersPlus from '@/components/icons/IconUsersPlus.vue'
 import AlternatingRows from '@/components/v2/AlternatingRows.vue'
 import CardGrid from '@/components/v2/CardGrid.vue'
 import ComparisonTable from '@/components/v2/ComparisonTable.vue'
@@ -146,18 +170,23 @@ import CtaDark from '@/components/v2/CtaDark.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import HeroV2 from '@/components/v2/HeroV2.vue'
 import SectionHeader from '@/components/v2/SectionHeader.vue'
-import StickyStepsSection from '@/components/v2/StickyStepsSection.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const lp = useLocalePath()
 
 const SIGN_UP_URL = 'https://app.formester.com/users/sign_up?locale=pt'
+const FORMSTACK_IMPORT_URL = 'https://app.formester.com/forms/create/import/formstack?locale=pt'
 const PAGE_URL = 'https://formester.com/pt/alternativa-ao-formstack/'
-const META_TITLE = 'Alternativa ao Formstack com formulários e PDF | Formester'
+const META_TITLE = 'Alternativa grátis ao Formstack: formulários e PDF | Formester'
 const META_DESCRIPTION =
-  'Alternativa ao Formstack com formulários, aprovações e PDFs em um só plano. Comece grátis: Business a US$ 45/mês, contra US$ 250/mês do Formstack Suite.'
+  'Alternativa grátis ao Formstack com formulários ilimitados e aprovações. PDFs preenchidos sozinhos por US$ 45/mês, contra US$ 250/mês do Formstack Suite.'
 const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/937a2e6fd77f88bf_formstack-alternative-og.jpg'
+
+// Formstack figures: formstack.com/pricing, checked 29 Dec 2026.
+// Docupilot figures: docupilot.com/pricing, checked 29 Dec 2026.
+// Formester figures: constants/plan.js (formester.com/pricing). Workflow run quotas per plan:
+// formester-app db/migrate/20260831090000_add_workflow_plan_gating.rb (Free 100, Personal 1,000, Business 10,000).
 
 // Real product screenshots, injected as raw HTML so they carry width/height and lazy loading.
 const shot = (src, w, h, alt, eager = false) =>
@@ -169,18 +198,17 @@ const heroMockupHtml = `<div class='fsa-hero-shot'>${shot(
   'https://formester-strapi.s3.ap-south-1.amazonaws.com/3449abc5dd91c447_pdf-editor-place-fields.webp',
   1280,
   980,
-  'Editor de PDF do Formester com campos de formulário posicionados em um modelo de contrato',
+  'Editor de PDF do Formester com campos de formulário colocados em um modelo de contrato',
   true,
 )}</div>`
 
 const heroBadge = { text: 'Alternativa ao Formstack', tag: '', link: null }
 const heroTitle = [
-  { text: 'A alternativa ao Formstack com ', highlight: false, color: '#475467', bold: false },
-  { text: 'formulários, aprovações e documentos em PDF', highlight: true, color: '#475467', bold: false },
-  { text: ' em um só plano', highlight: false, color: '#475467', bold: false },
+  { text: 'A alternativa grátis ao Formstack com ', highlight: false, color: '#475467', bold: false },
+  { text: 'formulários e aprovações', highlight: true, color: '#475467', bold: false },
 ]
 const heroDescription =
-  'O Formstack não tem plano grátis. O plano Forms começa em US$ 83/mês para um usuário, e documentos e aprovações exigem o Suite, a US$ 250/mês. O Formester é grátis, com formulários e respostas ilimitados, e o Business (US$ 45/mês, 25 membros da equipe) acrescenta PDFs preenchidos automaticamente.'
+  'Comece grátis com formulários ilimitados, respostas ilimitadas e aprovações por e-mail. O Formester Business acrescenta PDFs que se preenchem sozinhos, por US$ 45 por mês e com 25 membros da equipe. O Formstack Suite, o plano com aprovações e documentos, começa em US$ 250 por mês com 3 usuários criadores.'
 const heroButtons = [
   { link: SIGN_UP_URL, text: 'Comece grátis', type: 'Primary', showArrow: true },
   { link: '#switch', text: 'Importe seus formulários do Formstack', type: 'Secondary', showArrow: false },
@@ -188,11 +216,11 @@ const heroButtons = [
 
 // Section: pricing. A one-off four-column table, so it is written inline rather than as a component.
 const pricingTitle = [
-  { text: 'Formstack vs Formester: ', highlight: false, color: '#475467', bold: false },
-  { text: 'preços', highlight: true, color: '#475467', bold: false },
+  { text: 'Preços do Formstack vs ', highlight: false, color: '#475467', bold: false },
+  { text: 'preços do Formester', highlight: true, color: '#475467', bold: false },
 ]
 const pricingDescription =
-  'O Formstack vende dois planos de autoatendimento, e só o Suite inclui documentos e roteamento de aprovações.'
+  'O Formstack tem dois planos que você pode comprar online. Só o Formstack Suite inclui aprovações e documentos.'
 const pricingCols = [
   { key: 'fs-forms', brand: 'Formstack', plan: 'Forms' },
   { key: 'fs-suite', brand: 'Formstack', plan: 'Suite' },
@@ -209,22 +237,15 @@ const pricingRows = [
   { label: 'Envios', values: ['1.000 por formulário', '5.000 por formulário', 'Ilimitados', 'Ilimitados'] },
   { label: 'Armazenamento de arquivos', values: ['2 GB', '10 GB', '100 MB', '50 GB'] },
   {
-    label: 'Roteamento de aprovações',
-    values: [
-      'Não incluído',
-      'Incluído',
-      'Fluxos de trabalho, 100 execuções/mês',
-      'Fluxos de trabalho, 10.000 execuções/mês',
-    ],
+    label: 'Aprovações',
+    values: ['Não incluído', 'Incluído', '100 execuções de fluxo/mês', '10.000 execuções de fluxo/mês'],
   },
   {
     label: 'Documentos a partir dos envios',
-    values: ['Não incluído', '250 entregas/mês', 'Não incluído', 'Editor de PDF, sem limite mensal'],
+    values: ['Não incluído', '250 entregas/mês', 'Não incluído', 'PDFs, sem limite mensal'],
   },
-  {
-    label: 'Plano grátis ou teste',
-    values: ['Teste de 14 dias', 'Sem teste grátis', 'Grátis para sempre', 'Upgrade a partir do Free'],
-  },
+  { label: 'HIPAA', values: ['Complemento pago', 'Complemento pago', 'Não incluído', 'Só no plano Enterprise'] },
+  { label: 'Teste grátis', values: ['Teste de 14 dias', 'O teste é do Forms', 'Grátis para sempre', 'Comece no Free'] },
 ]
 
 // Section: why teams switch. Each card links to the page that proves it.
@@ -237,7 +258,7 @@ const whyCards = [
     tag: 'Todos os planos',
     tagColor: 'violet',
     title: 'Sem limite de formulários nem de respostas',
-    body: 'O Formstack Forms permite 25 formulários e 1.000 envios por formulário. Todos os planos do Formester, inclusive o Free, têm formulários e respostas ilimitados.',
+    body: 'O Formstack Forms para em 25 formulários e 1.000 envios por formulário. Todos os planos do Formester, inclusive o Free, têm formulários e respostas ilimitados.',
     link: lp('/pricing/'),
     linkText: 'Compare os planos do Formester',
   },
@@ -245,35 +266,101 @@ const whyCards = [
     tag: 'Plano Business',
     tagColor: 'blue',
     title: 'Espaço para a equipe toda',
-    body: 'O Business inclui 25 membros da equipe, contra 1 criador no Formstack Forms e 3 no Suite. Os colegas podem editar o mesmo formulário ao mesmo tempo.',
+    body: 'O Formstack Forms inclui 1 usuário criador e o Suite inclui 3. O Formester Business inclui 25 membros da equipe, que podem editar juntos o mesmo formulário.',
     link: lp('/features/collaborative-forms/'),
     linkText: 'Colaboração em tempo real (em inglês)',
   },
   {
     tag: 'Plano Business',
     tagColor: 'green',
-    title: 'Documentos sem o preço do Suite',
-    body: 'O Formstack coloca a geração de documentos no Suite, a US$ 250/mês. No Formester ela faz parte do Business, a US$ 45/mês, e já vem dentro de cada formulário.',
+    title: 'Documentos em PDF por US$ 45, não US$ 250',
+    body: 'O Formstack coloca os documentos no Suite, a US$ 250 por mês. O Formester inclui um Editor de PDF no Business, a US$ 45 por mês no plano anual.',
     link: '#documents',
-    linkText: 'Veja como os documentos funcionam',
+    linkText: 'Veja como os documentos do Formester funcionam',
   },
   {
     tag: 'Todos os planos',
     tagColor: 'amber',
-    title: 'Aprovações e automações já incluídas',
-    body: 'Os fluxos de trabalho enviam um envio aos aprovadores por e-mail e seguem um caminho diferente para cada resposta. O plano Free inclui 100 execuções de fluxo de trabalho por mês.',
-    link: lp('/features/workflows/'),
-    linkText: 'Conheça os fluxos de trabalho (em inglês)',
+    title: 'Aprovações no plano grátis',
+    body: 'O Formstack inclui aprovações a partir do Suite. O Formester envia pedidos de aprovação por e-mail em todos os planos, com 100 execuções de fluxo de trabalho por mês no Free.',
+    link: '#approvals',
+    linkText: 'Veja como as aprovações do Formester funcionam',
   },
 ]
 
-// Section: documents.
+// Section: approvals. Facts and mockup style from pages/features/approvals.vue.
+const approvalsTitle = [
+  { text: 'Alternativa às aprovações do Formstack, ', highlight: false, color: '#475467', bold: false },
+  { text: 'incluída em todos os planos', highlight: true, color: '#475467', bold: false },
+]
+const approvalsDescription =
+  'Para encaminhar um formulário para aprovação no Formstack, você precisa do Suite, a US$ 250 por mês. O Formester tem uma etapa de aprovação em todos os planos, inclusive no Free. O Free cobre 100 execuções de fluxo de trabalho por mês, o Personal 1.000 e o Business 10.000.'
+
+const mockCard = (inner, maxWidth = 440) => `<div class='fsa-mock' style='max-width:${maxWidth}px;'>${inner}</div>`
+const mockRow = (label, value) => `<div class='fsa-mock__row'><span>${label}</span><strong>${value}</strong></div>`
+const mockButtons = `<div class='fsa-mock__buttons'><span class='fsa-mock__btn fsa-mock__btn--yes'>Aprovar</span><span class='fsa-mock__btn fsa-mock__btn--no'>Rejeitar</span></div>`
+const mockNode = (accent, label, detail) =>
+  `<div class='fsa-mock__node' style='border-left-color:${ACCENTS[accent].fg};'><strong>${label}</strong><span>${detail}</span></div>`
+const mockLine = `<div class='fsa-mock__line'></div>`
+
+const approvalRows = [
+  {
+    kicker: 'Enviar',
+    title: 'Envie cada pedido à pessoa certa',
+    body: 'Quando alguém envia um pedido de compra, o gestor deveria recebê-lo na hora. No Formester, você adiciona uma etapa de aprovação ao fluxo de trabalho do formulário e indica quem decide. Todos da lista recebem o e-mail, e vale a primeira resposta.',
+    bullets: [
+      { text: 'Envie os pedidos da sua própria conta do Gmail, Outlook ou SMTP' },
+      { text: 'Coloque as respostas do formulário no e-mail, para quem aprova ter os detalhes' },
+    ],
+    mediaHtml: mockCard(
+      `<div class='fsa-mock__meta'>De: financeiro@suaempresa.com</div><div class='fsa-mock__title'>Aprovação necessária: pedido de compra de Maya Patel</div>${mockRow('Item', '2 mesas com ajuste de altura')}${mockRow('Fornecedor', 'Office Supply Co.')}${mockRow('Total', 'US$ 1.240')}${mockButtons}`,
+    ),
+    link: lp('/features/approvals/'),
+    linkText: 'Aprovação de formulários no Formester',
+  },
+  {
+    kicker: 'Decidir',
+    title: 'Quem aprova decide pelo e-mail',
+    body: 'Quem aprova não precisa de uma conta no Formester. A pessoa clica em um botão no e-mail e confirma em uma página web.',
+    bullets: [
+      { text: 'Use Aprovar e Rejeitar, ou crie sua própria opção, como Pedir alterações' },
+      { text: 'Deixe o comentário opcional, obrigatório ou desativado' },
+      { text: 'Exija login quando só pessoas da sua organização devem responder' },
+    ],
+    mediaHtml: mockCard(
+      `<div class='fsa-mock__meta'>Sua resposta</div><div class='fsa-mock__choices'><span class='fsa-mock__choice fsa-mock__choice--on'>Aprovar</span><span class='fsa-mock__choice'>Pedir alterações</span><span class='fsa-mock__choice'>Rejeitar</span></div><div class='fsa-mock__meta'>Comentário (opcional)</div><div class='fsa-mock__input'>Tudo bem, mas da próxima vez peça ao fornecedor de sempre.</div>`,
+    ),
+  },
+  {
+    kicker: 'Escalar',
+    title: 'Adicione uma segunda aprovação para pedidos maiores',
+    body: 'Um reembolso de US$ 50 pode precisar só do gestor. Para um de US$ 5.000, você pode enviar o pedido ao financeiro depois que o gestor aceitar. Se alguém rejeitar, o Formester pode mandar um e-mail para quem pediu, com o motivo.',
+    bullets: [
+      { text: 'Ligue as etapas de aprovação na ordem de que você precisa' },
+      { text: 'Veja quem decidiu, quando e o que escreveu' },
+    ],
+    mediaHtml: mockCard(
+      [
+        mockNode('trigger', 'Formulário enviado', 'Pedido de reembolso'),
+        mockNode('approval', 'Aprovação', 'Gestor'),
+        mockNode('logic', 'Condição', 'Se o total for de US$ 5.000 ou mais'),
+        mockNode('approval', 'Aprovação', 'Financeiro'),
+        mockNode('email', 'Enviar e-mail', 'Avisar quem fez o pedido'),
+      ].join(mockLine),
+      360,
+    ),
+    link: lp('/features/workflows/'),
+    linkText: 'Fluxos de trabalho do Formester (em inglês)',
+  },
+]
+
+// Section: documents. Facts from the PDF Editor on formester-app origin/master (Business plan only).
 const docsTitle = [
-  { text: 'Uma alternativa ao Formstack Documents ', highlight: false, color: '#475467', bold: false },
+  { text: 'Uma alternativa ao Formstack Documents (WebMerge) ', highlight: false, color: '#475467', bold: false },
   { text: 'que fica dentro dos seus formulários', highlight: true, color: '#475467', bold: false },
 ]
 const docsDescription =
-  'O Formstack Documents (antes chamado WebMerge) vem com o plano Suite, a US$ 250/mês, e com 250 entregas de documentos por mês. No Formester, cada formulário tem o próprio Editor de PDF, então você cria o formulário e o documento que ele preenche em um só lugar. Ele faz parte do plano Business, US$ 45/mês no plano anual.'
+  'O Formstack Documents se chamava WebMerge. Ele preenche documentos com os dados que você coleta, e o Formstack Suite inclui 250 entregas de documentos por mês. No Formester, cada formulário tem o próprio Editor de PDF, então você cria o formulário e o PDF dele em um só lugar. O Editor de PDF faz parte do Formester Business, a US$ 45 por mês no plano anual.'
 const docsRows = [
   {
     kicker: 'Criar',
@@ -322,130 +409,373 @@ const docsRows = [
 ]
 
 const docsCompareTitle = [
-  { text: 'Formulários e documentos, ', highlight: false, color: '#475467', bold: false },
-  { text: 'um só plano', highlight: true, color: '#475467', bold: false },
+  { text: 'Formstack Documents vs ', highlight: false, color: '#475467', bold: false },
+  { text: 'Docupilot vs Formester', highlight: true, color: '#475467', bold: false },
 ]
 const docsCompareRows = [
   {
-    feature: 'Plano de que você precisa',
-    us: 'Business, US$ 45/mês no plano anual, 25 membros da equipe',
-    them: 'Suite, US$ 250/mês no plano anual, 3 usuários criadores',
+    feature: 'Preço por mês',
+    us: 'US$ 45 no plano anual, no Business',
+    them: 'US$ 250 no plano anual, no Suite',
+    them2: 'A partir de US$ 29, teste grátis de 14 dias',
   },
+  { feature: 'Documentos por mês', us: 'Sem limite mensal', them: '250', them2: '100 no plano de US$ 29' },
+  { feature: 'Cria', us: 'PDF', them: 'PDF e Word', them2: 'PDF, Word e HTML' },
   {
-    feature: 'Onde fica o modelo',
-    us: 'Uma aba Editor de PDF em cada formulário',
-    them: 'Formstack Documents, um produto separado dentro do Suite',
-  },
-  { feature: 'Documentos por mês', us: 'Sem limite mensal', them: '250 entregas no Suite' },
-]
-
-// Section: features.
-const featuresTitle = [
-  { text: 'Os recursos de formulário que você usa, ', highlight: false, color: '#475467', bold: false },
-  { text: 'e o plano que os inclui', highlight: true, color: '#475467', bold: false },
-]
-const featureCards = [
-  {
-    tag: 'Plano Free',
-    tagColor: 'violet',
-    title: 'Lógica condicional',
-    body: 'Mostre ou oculte perguntas com base em respostas anteriores. Saltos entre páginas e regras E/OU estão no plano Personal.',
-    link: lp('/features/conditional-logic/'),
-    linkText: 'Lógica condicional',
-  },
-  {
-    tag: 'Plano Free',
-    tagColor: 'violet',
-    title: 'Pagamentos',
-    body: 'Receba pagamentos com Stripe, PayPal ou Authorize.Net dentro do formulário.',
-    link: lp('/features/online-payments/'),
-    linkText: 'Pagamentos online',
-  },
-  {
-    tag: 'Plano Free',
-    tagColor: 'violet',
-    title: 'Campo de assinatura',
-    body: 'Quem responde desenha a assinatura em qualquer dispositivo.',
-    link: lp('/features/electronic-signature/'),
-    linkText: 'Assinaturas eletrônicas',
-  },
-  {
-    tag: 'Plano Business',
-    tagColor: 'green',
-    title: 'Salvar e continuar',
-    body: 'Quem responde salva um formulário longo e termina depois.',
-    link: lp('/features/save-and-continue/'),
-    linkText: 'Salvar e continuar',
-  },
-  {
-    tag: 'Plano Business',
-    tagColor: 'green',
-    title: 'Envios parciais',
-    body: 'Veja o que as pessoas digitaram antes de sair do formulário.',
-    link: lp('/features/partial-submissions/'),
-    linkText: 'Envios parciais (em inglês)',
-  },
-  {
-    tag: 'Plano Business',
-    tagColor: 'green',
-    title: 'Tradução de formulários',
-    body: 'Ofereça um mesmo formulário em vários idiomas.',
-    link: lp('/features/multi-language-form-translations/'),
-    linkText: 'Formulários em vários idiomas (em inglês)',
-  },
-  {
-    tag: 'Plano Free',
-    tagColor: 'violet',
-    title: 'Formulários offline',
-    body: 'Colete respostas sem conexão e sincronize depois.',
-    link: lp('/features/offline-forms/'),
-    linkText: 'Formulários offline',
-  },
-  {
-    tag: 'Plano Free',
-    tagColor: 'violet',
-    title: 'Campos pré-preenchidos',
-    body: 'Preencha respostas já conhecidas pelo link, para as pessoas digitarem menos.',
-    link: lp('/features/pre-fill-fields/'),
-    linkText: 'Campos pré-preenchidos (em inglês)',
-  },
-  {
-    tag: 'Plano Free',
-    tagColor: 'violet',
-    title: 'Criador de formulários com IA',
-    body: 'Descreva um formulário e receba um rascunho pronto para editar.',
-    link: lp('/ai-form-generator/'),
-    linkText: 'Gerador de formulários com IA',
+    feature: 'Criador de formulários incluído',
+    us: 'Sim, formulários ilimitados',
+    them: 'Sim, 100 formulários no Suite',
+    them2: 'Não, conecta-se a outras ferramentas de formulário',
   },
 ]
 
-// Section: switch. Steps match the app's Import Form modal.
-const switchButtons = [{ link: SIGN_UP_URL, text: 'Comece grátis', type: 'Primary', showArrow: true }]
-const uiChip = (text) => `<span class='fsa-ui-chip'>${text}</span>`
-const switchSteps = [
+// Section: move documents. Formstack template types: formstack.com/products/documents, checked 29 Dec 2026.
+const moveDocsTitle = [
+  { text: 'Traga seus modelos do WebMerge ', highlight: false, color: '#475467', bold: false },
+  { text: 'para o Formester', highlight: true, color: '#475467', bold: false },
+]
+const moveDocsCards = [
   {
-    title: 'Escolha Importar do Formstack',
-    description: 'No Formester, crie um formulário, escolha Importar formulário e depois Importar do Formstack.',
-    rawHtml: uiChip('Importar formulário') + uiChip('Importar do Formstack'),
+    tag: 'Passo 1',
+    title: 'Encontre seus arquivos originais do Formstack Documents',
+    body: 'O Formstack Documents, antes chamado WebMerge, trabalha com modelos em Word, PowerPoint, PDF e CSV. Encontre o arquivo original de cada um. Comece pelo documento que você envia com mais frequência.',
   },
   {
-    title: 'Cole o link do formulário e o seu token',
-    description:
-      'Cole o link do formulário do Formstack e um token de acesso pessoal do Formstack, e clique em Gerar formulário. O token é usado só na importação e não fica guardado.',
-    rawHtml: uiChip('Token de acesso pessoal do Formstack') + uiChip('Gerar formulário'),
+    tag: 'Passo 2',
+    title: 'Salve cada modelo do WebMerge como PDF',
+    body: 'O Editor de PDF do Formester parte de um PDF. Abra seu arquivo do Word ou do PowerPoint, apague os campos de mesclagem antigos, como {$FirstName}, e salve como PDF.',
   },
   {
-    title: 'Confira o formulário e depois adicione documentos',
-    description:
-      'Perguntas, quebras de página e lógica condicional vêm junto, inclusive campos de assinatura, avaliação, matriz e upload de arquivos. Adicione um modelo de PDF ou um fluxo de trabalho e compartilhe o novo link.',
+    tag: 'Passo 3',
+    title: 'Coloque os campos do seu formulário do Formester no PDF',
+    body: 'Abra o Editor de PDF no seu formulário do Formester e envie o PDF. Arraste cada campo do formulário para o lugar da resposta. Os campos de mesclagem do Formstack Documents não são transferidos.',
+    link: lp('/features/document-generation/'),
+    linkText: 'Geração de documentos no Formester (em inglês)',
+  },
+  {
+    tag: 'Passo 4',
+    title: 'Escolha para onde o Formester envia o PDF',
+    body: 'Envie o PDF pronto por e-mail, ofereça para download ou salve no Google Drive. Envie uma resposta de teste e compare o resultado com o documento antigo antes de cancelar o Formstack.',
+    link: lp('/features/form-to-pdf/'),
+    linkText: 'De formulário para PDF no Formester (em inglês)',
   },
 ]
+
+// Section: features. Formester plans from constants/plan.js. Formstack: formstack.com/pricing, /features and
+// /integrations, checked 29 Dec 2026. Rows Formstack doesn't state publicly are left out.
+const featureComparison = {
+  heading: 'Formester vs Formstack: comparação de recursos',
+  intro:
+    'Os preços estão em dólares americanos por mês, no plano anual. A marca de verificação mostra onde o Formester oferece mais ou custa menos.',
+  betterLabel: 'Melhor aqui:',
+  columns: {
+    feature: 'Recurso',
+    ours: { name: 'Formester', logo: '/img/compare-logos/formester.png' },
+    theirs: { name: 'Formstack', logo: '/img/compare-logos/formstack.png' },
+  },
+  groups: [
+    {
+      title: 'Criar formulários',
+      rows: [
+        {
+          label: 'Lógica condicional',
+          ours: [
+            { text: 'Lógica condicional', href: lp('/features/conditional-logic/') },
+            ' em todos os planos. Saltos entre páginas e regras E/OU a partir do Personal, US$ 12',
+          ],
+          theirs: 'Mostrar ou ocultar campos',
+        },
+        {
+          label: 'Criador de formulários com IA',
+          ours: [
+            { text: 'Gerador de formulários com IA', href: lp('/ai-form-generator/') },
+            ' em todos os planos, 2 formulários por dia no Free',
+          ],
+          theirs: 'Sim',
+        },
+        {
+          label: 'Pagamentos',
+          ours: [
+            { text: 'Pagamentos online', href: lp('/features/online-payments/') },
+            ' em todos os planos, com Stripe, PayPal e Authorize.Net',
+          ],
+          theirs: 'Stripe, PayPal, Authorize.Net, Braintree e outros',
+        },
+        {
+          label: 'Assinaturas',
+          ours: [
+            { text: 'Campo de assinatura', href: lp('/features/electronic-signature/') },
+            ' em todos os planos, inclusive no Free',
+          ],
+          theirs: 'Assinaturas eletrônicas ilimitadas no Suite, US$ 250',
+        },
+        {
+          label: 'Salvar e continuar',
+          ours: [{ text: 'Salvar e continuar', href: lp('/features/save-and-continue/') }, ' no Business, US$ 45'],
+          theirs: 'Sim',
+        },
+        {
+          label: 'Envios parciais',
+          ours: [
+            { text: 'Envios parciais (em inglês)', href: lp('/features/partial-submissions/') },
+            ' no Business, US$ 45',
+          ],
+          theirs: 'Sim',
+        },
+      ],
+    },
+    {
+      title: 'Depois do envio',
+      rows: [
+        {
+          label: 'Aprovações',
+          ours: [
+            { text: 'Etapas de aprovação', href: lp('/features/approvals/') },
+            ' em todos os planos, inclusive no Free',
+          ],
+          theirs: 'A partir do Suite, US$ 250',
+          oursIsBetter: true,
+        },
+        {
+          label: 'Documentos em PDF',
+          ours: [
+            { text: 'Editor de PDF (em inglês)', href: lp('/features/document-generation/') },
+            ' no Business, US$ 45, sem limite mensal',
+          ],
+          theirs: 'A partir do Suite, US$ 250, com 250 entregas por mês',
+          oursIsBetter: true,
+        },
+      ],
+    },
+    {
+      title: 'Conexões, segurança e suporte',
+      rows: [
+        {
+          label: 'Integrações',
+          ours: [
+            'Slack, Gmail, Notion, Zapier e 1 planilha do Google Sheets no Free. HubSpot e Salesforce no Business. ',
+            { text: 'Ver todas as integrações', href: lp('/integrations/') },
+          ],
+          theirs: 'Mais de 300 integrações',
+        },
+        {
+          label: 'Salesforce',
+          ours: 'Envia respostas ao Salesforce, no Business, US$ 45',
+          theirs: 'Integração, mais produtos separados criados dentro do Salesforce',
+        },
+        {
+          label: 'Acesso à API',
+          ours: 'Business, US$ 45',
+          theirs: 'Complemento pago, ou Enterprise com preço personalizado',
+        },
+        {
+          label: 'HIPAA',
+          ours: [
+            { text: 'Formulários HIPAA (em inglês)', href: lp('/hipaa-compliant-form-builder/') },
+            ' no Enterprise, com um BAA assinado',
+          ],
+          theirs: 'Complemento pago para o Forms e o Suite',
+        },
+        {
+          label: 'Suporte',
+          ours: 'Suporte por chat em todos os planos, inclusive no Free',
+          theirs:
+            'Assistente de IA 24 horas por dia, 7 dias por semana. Atendentes de segunda a sexta, das 8h às 16h (horário do leste dos EUA)',
+        },
+      ],
+    },
+  ],
+  notes: [
+    [
+      'O Formester também tem ',
+      { text: 'formulários offline', href: lp('/features/offline-forms/') },
+      ' e ',
+      { text: 'campos pré-preenchidos (em inglês)', href: lp('/features/pre-fill-fields/') },
+      ' em todos os planos, e ',
+      { text: 'tradução de formulários (em inglês)', href: lp('/features/multi-language-form-translations/') },
+      ' no Business.',
+    ],
+  ],
+}
+
+// Section: integrations. Each card links to a page that already shows up for "formstack <tool> integration" searches.
+const integrationsTitle = [
+  { text: 'Substitua suas integrações do Formstack ', highlight: false, color: '#475467', bold: false },
+  { text: 'pelo Formester', highlight: true, color: '#475467', bold: false },
+]
+const integrationCards = [
+  {
+    tag: 'Plano Free',
+    tagColor: 'violet',
+    title: 'Google Sheets',
+    body: 'Adicione cada resposta do Formester a uma planilha, em uma nova linha. O Free conecta 1 planilha, e os planos pagos não têm limite.',
+    link: lp('/integrations/google-sheets/'),
+    linkText: 'Integração com Google Sheets',
+  },
+  {
+    tag: 'Plano Free',
+    tagColor: 'violet',
+    title: 'Slack',
+    body: 'Publique as novas respostas do Formester em um canal do Slack, para sua equipe ver sem abrir outro aplicativo.',
+    link: lp('/integrations/slack/'),
+    linkText: 'Integração com Slack',
+  },
+  {
+    tag: 'Plano Free',
+    tagColor: 'violet',
+    title: 'Gmail',
+    body: 'Envie os e-mails do Formester do seu próprio endereço do Gmail, inclusive os pedidos de aprovação.',
+    link: lp('/integrations/gmail/'),
+    linkText: 'Integração com Gmail (em inglês)',
+  },
+  {
+    tag: 'Plano Business',
+    tagColor: 'green',
+    title: 'Salesforce',
+    body: 'Crie um lead, um contato ou outro registro do Salesforce a partir de cada resposta do Formester.',
+    link: lp('/integrations/salesforce/'),
+    linkText: 'Integração com Salesforce (em inglês)',
+  },
+  {
+    tag: 'Plano Business',
+    tagColor: 'green',
+    title: 'Asana',
+    body: 'Crie uma tarefa no Asana a partir de cada resposta do Formester, com as respostas já preenchidas.',
+    link: lp('/integrations/asana/'),
+    linkText: 'Integração com Asana (em inglês)',
+  },
+  {
+    tag: 'Plano Free',
+    tagColor: 'violet',
+    title: 'Webhooks e Zapier',
+    body: 'Envie as respostas do Formester para o seu próprio sistema com um webhook, ou para milhares de aplicativos pelo Zapier. O Free inclui 1 webhook.',
+    link: lp('/integrations/webhook/'),
+    linkText: 'Integração com webhooks (em inglês)',
+  },
+]
+
+// Section: which to pick.
+const pickGuide = {
+  heading: 'Formester ou Formstack: qual escolher?',
+  intro:
+    'Escolha o Formester se você quer formulários, aprovações e PDFs sem pagar pelo Suite. O Formstack é a melhor opção se a sua equipe trabalha dentro do Salesforce ou precisa de um produto de assinatura.',
+  cards: [
+    {
+      icon: IconListChecks,
+      title: 'Você precisa de aprovações com pouco orçamento',
+      paragraphs: [
+        'Escolha o Formester. As aprovações estão em todos os planos, a partir de 100 execuções de fluxo de trabalho por mês no Free. O Formstack inclui aprovações a partir do Suite, a US$ 250 por mês.',
+      ],
+    },
+    {
+      icon: IconFileCheck,
+      title: 'Você transforma envios em PDFs',
+      paragraphs: [
+        'Escolha o Formester Business, a US$ 45 por mês no plano anual. Um cliente preenche seu formulário de cadastro, e o Formester envia a ele por e-mail o contrato pronto em PDF. Não há limite mensal de PDFs.',
+      ],
+    },
+    {
+      icon: IconUsersPlus,
+      title: 'Mais de três pessoas criam formulários',
+      paragraphs: [
+        'Escolha o Formester Business, que inclui 25 membros da equipe. O Formstack Suite inclui 3 usuários criadores, e você pode pagar para adicionar mais.',
+      ],
+    },
+    {
+      icon: IconHeart,
+      title: 'Você coleta dados de saúde',
+      paragraphs: [
+        [
+          'Os dois podem servir. O Formstack vende HIPAA como complemento do Forms e do Suite. O Formester assina um Business Associate Agreement (BAA) no Enterprise, que tem preço personalizado. Leia sobre os ',
+          { text: 'formulários HIPAA do Formester (em inglês)', href: lp('/hipaa-compliant-form-builder/') },
+          '.',
+        ],
+      ],
+    },
+  ],
+  stay: {
+    icon: IconCompass,
+    title: 'Quando continuar no Formstack',
+    reasons: [
+      'Você precisa de um fornecedor com SOC 2 ou ISO 27001. O Formester ainda não tem nenhum dos dois.',
+      'Sua equipe cria e gerencia formulários dentro do Salesforce. O Formester Business pode enviar respostas ao Salesforce, mas você cria os formulários no Formester.',
+      'Você precisa dos documentos prontos em arquivos do Word. O Formester cria apenas PDFs.',
+      'Você envia contratos para serem assinados. O Suite inclui o Formstack Sign com assinaturas eletrônicas ilimitadas. O Formester tem um campo de assinatura dentro do formulário.',
+    ],
+  },
+}
+
+// Section: switch. Steps match the app's import screen (import-form-layout.vue) and lib/migrator/formstack.rb.
+const moveSteps = {
+  badge: 'Migração',
+  heading: 'Traga seus formulários do Formstack para o Formester',
+  intro:
+    'Você não precisa refazer à mão seus formulários do Formstack. O Formester copia as perguntas, as páginas e a lógica, um formulário por vez.',
+  buttons: [{ id: 'start', text: 'Comece grátis', link: SIGN_UP_URL, type: 'Primary' }],
+  steps: [
+    {
+      title: 'Escolha Importar do Formstack',
+      description: [
+        'No Formester, crie um formulário, clique em ',
+        { strong: 'Importar formulário' },
+        ' e depois em ',
+        { strong: 'Importar do Formstack' },
+        '. Você também pode ir direto para a ',
+        { text: 'página de importação do Formstack', href: FORMSTACK_IMPORT_URL, newTab: true },
+        '.',
+      ],
+      visual: { button: 'Importar do Formstack' },
+    },
+    {
+      title: 'Cole seu token de acesso do Formstack e escolha um formulário',
+      description: [
+        'Para isso, seu plano do Formstack precisa ter acesso à API. O Formester usa o token na importação e nunca o guarda. Escolha seu formulário na lista e clique em ',
+        { strong: 'Gerar formulário' },
+        '. Não tem acesso à API? Envie seu formulário em PDF ou descreva-o, e ',
+        { text: 'a IA cria para você', href: lp('/ai-form-generator/') },
+        '.',
+      ],
+      visual: {
+        fields: [
+          { label: 'Token de acesso pessoal do Formstack', value: '••••••••••••7c1e' },
+          { label: 'Selecionar um formulário', value: 'Cadastro de cliente', select: true },
+        ],
+        button: 'Gerar formulário',
+      },
+    },
+    {
+      title: 'Confira seu novo formulário do Formester',
+      description:
+        'O Formester copia suas perguntas, quebras de página, campos obrigatórios e regras de mostrar ou ocultar. Campos de assinatura, avaliação, matriz, tabela e upload de arquivos também vêm junto. Adicione de novo os campos de pagamento e de produto. Regras que usam E ou OU funcionam a partir do Formester Personal, a US$ 12 por mês no plano anual.',
+      visual: {
+        items: [
+          { text: 'Perguntas e páginas', status: 'Importado', done: true },
+          { text: 'Regras de mostrar ou ocultar', status: 'Importado', done: true },
+          { text: 'Campos de pagamento e de produto', status: 'Adicionar', done: false },
+        ],
+      },
+    },
+    {
+      title: 'Compartilhe o novo formulário do Formester',
+      description:
+        'Configure suas aprovações e PDFs no Formester e envie uma resposta de teste. Baixe seus envios antigos do Formstack antes de cancelar, porque a importação copia só o formulário. Depois, troque o link ou o formulário incorporado do Formstack no seu site.',
+      visual: {
+        items: [
+          { text: 'Resposta de teste recebida', status: 'Feito', done: true },
+          { text: 'Envios antigos baixados', status: 'Feito', done: true },
+          { text: 'Novo formulário no seu site', status: 'Feito', done: true },
+        ],
+      },
+    },
+  ],
+}
 
 const testimonialsHeading = [
   { text: 'O que as equipes dizem ', highlight: false, color: '#475467', bold: false },
   { text: 'no G2', highlight: true, color: '#475467', bold: false },
 ]
 const testimonials = [
+  // Verbatim excerpts from public G2 reviews (g2.com/products/formester/reviews), retrieved 13 Oct 2026.
   {
     id: 1,
     name: 'Les W.',
@@ -468,7 +798,10 @@ const testimonials = [
   },
 ]
 
-const relatedTitle = [{ text: 'Mais comparações', highlight: false, color: '#475467', bold: false }]
+const relatedTitle = [
+  { text: 'Compare os concorrentes do Formstack ', highlight: false, color: '#475467', bold: false },
+  { text: 'e as alternativas', highlight: true, color: '#475467', bold: false },
+]
 const relatedCards = [
   {
     title: 'Jotform vs Formstack',
@@ -496,47 +829,59 @@ const relatedCards = [
   },
 ]
 
-const faqTitle = [{ text: 'Perguntas frequentes', highlight: false, color: '#475467', bold: false }]
+const faqTitle = [
+  { text: 'Perguntas sobre a alternativa ao Formstack', highlight: false, color: '#475467', bold: false },
+]
 const faqList = [
   {
     id: 1,
-    header: 'O Formstack é pago? Existe um plano grátis?',
-    body: 'Sim, o Formstack é pago e não tem plano grátis. Ele oferece um teste grátis de 14 dias do Formstack Forms. O Forms custa US$ 83 por mês no plano anual (US$ 99 no mensal), e o Suite custa US$ 250 por mês no plano anual (US$ 299 no mensal).',
+    header: 'Existe uma alternativa grátis ao Formstack?',
+    body: 'Sim. O Formester tem um plano grátis com formulários e respostas ilimitados, um campo de assinatura e pagamentos com Stripe, PayPal ou Authorize.Net. Ele também inclui o criador de formulários com IA e 100 execuções de fluxo de trabalho por mês para aprovações. Os documentos em PDF estão no Formester Business, a US$ 45 por mês no plano anual.',
   },
   {
     id: 2,
-    header: 'Como o Formstack se chama agora? O Formstack é o mesmo que a Intellistack?',
-    body: 'A empresa por trás do Formstack mudou de marca para Intellistack em junho de 2025. Os produtos continuam sendo vendidos com o nome Formstack, incluindo Formstack Forms, Formstack Documents e Formstack Sign.',
+    header: 'Qual é a melhor alternativa ao Formstack?',
+    body: 'Depende do uso que você faz do Formstack. O Formester serve para equipes que precisam de formulários, aprovações e PDFs preenchidos automaticamente em um só plano, a US$ 45 por mês no plano anual. O Docupilot serve para equipes que só precisam de documentos. Vale conhecer o FormAssembly se a sua equipe trabalha no Salesforce.',
   },
   {
     id: 3,
-    header: 'Qual é a melhor alternativa ao Formstack?',
-    body: 'Depende do que você faz no Formstack. Se você precisa de formulários, aprovações e documentos em PDF preenchidos automaticamente em um só plano, o Formester cobre os três, e o plano Business custa US$ 45 por mês no plano anual, contra US$ 250 do Formstack Suite.',
+    header: 'Quanto custa o Formstack?',
+    body: 'O Formstack Forms custa US$ 83 por mês no plano anual, ou US$ 99 no pagamento mensal. O Formstack Suite custa US$ 250 por mês no plano anual, ou US$ 299 no pagamento mensal. O Formstack não tem plano grátis, mas oferece um teste grátis de 14 dias do Formstack Forms.',
   },
   {
     id: 4,
-    header: 'Existe uma alternativa grátis ao Formstack?',
-    body: 'Sim. O plano Free do Formester tem formulários e respostas ilimitados, pagamentos com Stripe, PayPal ou Authorize.Net, campo de assinatura, o criador de formulários com IA e 100 execuções de fluxo de trabalho por mês. Os documentos em PDF estão no plano Business.',
+    header: 'Como o Formstack se chama agora? O Formstack é o mesmo que a Intellistack?',
+    body: 'A Intellistack é a empresa por trás do Formstack. Ela mudou o nome de Formstack para Intellistack em junho de 2025. Os produtos continuam com o nome Formstack, incluindo Formstack Forms, Formstack Documents e Formstack Sign.',
   },
   {
     id: 5,
-    header: 'Qual é uma boa alternativa ao Formstack Documents (WebMerge)?',
-    body: 'O Editor de PDF do Formester. Você cria o documento do zero, sobre o seu próprio PDF ou com IA e depois posiciona nele os campos do formulário. Cada envio o preenche, e o PDF é enviado por e-mail, oferecido para download, salvo no Google Drive ou enviado por webhook. Ele faz parte do plano Business, US$ 45 por mês no plano anual.',
+    header: 'Quais são as desvantagens do Formstack?',
+    body: 'As principais desvantagens do Formstack são o preço e os limites dos planos. O Formstack não tem plano grátis. O Formstack Forms permite 1 usuário criador, 25 formulários e 1.000 envios por formulário. Aprovações e documentos exigem o Suite, a US$ 250 por mês no plano anual.',
   },
   {
     id: 6,
     header: 'Posso levar meus formulários do Formstack para o Formester?',
-    body: 'Sim. Crie um formulário, escolha Importar formulário, depois Importar do Formstack, e cole o link do formulário com um token de acesso pessoal do Formstack. Perguntas, quebras de página e lógica condicional vêm junto.',
+    body: 'Sim. No Formester, escolha Importar formulário e depois Importar do Formstack, cole seu token de acesso do Formstack e escolha um formulário. Para o token, seu plano do Formstack precisa ter acesso à API. Sem esse acesso, envie seu formulário em PDF e a IA do Formester cria o formulário para você. O plano Free inclui 2 formulários com IA por dia.',
   },
   {
     id: 7,
     header: 'O Formester tem aprovações como o Formstack?',
-    body: 'Sim. Os fluxos de trabalho incluem uma etapa de Aprovação que envia um e-mail a cada aprovador a partir da sua própria conta de e-mail, e cada resultado pode levar a uma etapa seguinte diferente. Os fluxos de trabalho estão em todos os planos: o Free inclui 100 execuções por mês e o Business inclui 10.000.',
+    body: 'Sim. O Formester tem uma etapa de aprovação que envia um e-mail a cada pessoa que aprova, e essas pessoas não precisam de conta. Você pode adicionar vários níveis, como o gestor e depois o financeiro. As aprovações estão em todos os planos do Formester, com 100 execuções de fluxo de trabalho por mês no Free e 10.000 no Business.',
   },
   {
     id: 8,
-    header: 'O que é melhor, Formstack ou Google Forms?',
-    body: 'O Google Forms é grátis, mas não tem pagamentos, aprovações nem documentos em PDF. O Formstack tem tudo isso, mas todos os planos são pagos, e documentos e aprovações exigem o Suite. O Formester é grátis para começar, com pagamentos no plano Free e documentos em PDF no Business.',
+    header: 'Qual é uma boa alternativa ao Formstack Documents (WebMerge)?',
+    body: 'O Formester é uma boa alternativa ao Formstack Documents se você cria PDFs a partir de respostas de formulários. Você envia seu próprio PDF ou cria um, e depois coloca nele os campos do formulário. Cada envio preenche o PDF, e o Formester manda por e-mail, salva no Google Drive ou oferece para download. Isso faz parte do Formester Business, a US$ 45 por mês no plano anual.',
+  },
+  {
+    id: 9,
+    header: 'O Formester atende à HIPAA como o Formstack?',
+    body: 'Sim, no plano Enterprise do Formester, que inclui um Business Associate Agreement (BAA) assinado. O Formstack vende HIPAA como complemento dos planos Forms e Suite.',
+  },
+  {
+    id: 10,
+    header: 'Qual é melhor, Formstack ou Jotform?',
+    body: 'O Jotform é melhor se você quer um plano grátis ou uma biblioteca grande de modelos. O Formstack é melhor se a sua equipe trabalha dentro do Salesforce ou precisa dos documentos prontos em arquivos do Word.',
   },
 ]
 
@@ -568,7 +913,7 @@ useHead({
       property: 'og:image:alt',
       content: 'Um PDF de contrato antes e depois de um envio de formulário do Formester preenchê-lo',
     },
-    { property: 'article:modified_time', content: '2026-10-15' },
+    { property: 'article:modified_time', content: '2026-12-29' },
     { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:site', content: '@_formester_' },
     { name: 'twitter:title', content: META_TITLE },
