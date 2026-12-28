@@ -273,7 +273,7 @@ const freeItems = [
     id: 9106,
     title: 'Wofür Sie einen bezahlten Tarif brauchen',
     icon: 'crown',
-    description_markdown: `Das Entfernen des Formester-Brandings, Countdown-Timer, bedingte Logik und das Branding-Kit gibt es ab dem [Personal-Tarif (${personalMonthly.price} pro Monat oder ${personalYearly.price} pro Monat bei jährlicher Zahlung)](${lp('/pricing/')}). [Unvollständige Einreichungen](${lp('/features/partial-submissions/')}), die Übersetzung in 109 Sprachen und eigene PDF-Zertifikate gibt es ab dem Business-Tarif (${businessMonthly.price} pro Monat).`,
+    description_markdown: `Das Entfernen des Formester-Brandings, Countdown-Timer, erweiterte bedingte Logik und das Branding-Kit gibt es ab dem [Personal-Tarif (${personalMonthly.price} pro Monat oder ${personalYearly.price} pro Monat bei jährlicher Zahlung)](${lp('/pricing/')}). [Unvollständige Einreichungen](${lp('/features/partial-submissions/')}), die Übersetzung in 109 Sprachen und eigene PDF-Zertifikate gibt es ab dem Business-Tarif (${businessMonthly.price} pro Monat).`,
   },
 ]
 
@@ -411,7 +411,7 @@ const personas = [
     tag: 'HR-Teams',
     tagColor: 'green',
     title: 'Onboarding und Compliance-Checks zu Richtlinien',
-    body: 'Machen Sie aus Mitarbeiterhandbüchern und Sicherheits-PDFs bewertete Wissenschecks. Verfolgen Sie für jede Neueinstellung die Abschlussrate, die Bearbeitungszeit pro Feld und ob der Test bestanden wurde. Ab dem Personal-Tarif leiten Sie Mitarbeitende mit bedingter Logik zum Lernmaterial, wenn sie eine Frage falsch beantworten.',
+    body: 'Machen Sie aus Mitarbeiterhandbüchern und Sicherheits-PDFs bewertete Wissenschecks. Verfolgen Sie für jede Neueinstellung die Abschlussrate, die Bearbeitungszeit pro Feld und ob der Test bestanden wurde. Ab dem Personal-Tarif leiten Sie Mitarbeitende mit erweiterter bedingter Logik zum Lernmaterial, wenn sie eine Frage falsch beantworten.',
   },
   {
     id: 730,
@@ -525,7 +525,7 @@ const faqList = [
   },
   {
     header: 'Ist der KI-Quiz-Generator von Formester kostenlos, und wo liegen die Grenzen?',
-    body: `Ja. Der Free-Tarif (${free.price} pro Monat) enthält unbegrenzte Quizze, unbegrenzte Antworten, 2 KI-Quiz-Generierungen pro Tag, KI-Uploads von PDFs oder Bildern bis 10 MB, automatische Bewertung, Ergebnis-Quizze, öffentliche Links, QR-Codes, Einbettungen und CSV-Exporte. Personal (${personalMonthly.price} pro Monat oder ${personalYearly.price} pro Monat bei jährlicher Zahlung) entfernt das Formester-Branding und bringt Countdown-Timer, bedingte Logik, das Branding-Kit und HubSpot. Business (${businessMonthly.price} pro Monat) ergänzt unvollständige Einreichungen, die Übersetzung in 109 Sprachen, Salesforce, eigene PDF-Zertifikate und die REST API v2. Alle Preise in US-Dollar.`,
+    body: `Ja. Der Free-Tarif (${free.price} pro Monat) enthält unbegrenzte Quizze, unbegrenzte Antworten, 2 KI-Quiz-Generierungen pro Tag, KI-Uploads von PDFs oder Bildern bis 10 MB, automatische Bewertung, einfache bedingte Logik, Ergebnis-Quizze, öffentliche Links, QR-Codes, Einbettungen und CSV-Exporte. Personal (${personalMonthly.price} pro Monat oder ${personalYearly.price} pro Monat bei jährlicher Zahlung) entfernt das Formester-Branding und bringt Countdown-Timer, erweiterte bedingte Logik, das Branding-Kit und HubSpot. Business (${businessMonthly.price} pro Monat) ergänzt unvollständige Einreichungen, die Übersetzung in 109 Sprachen, Salesforce, eigene PDF-Zertifikate und die REST API v2. Alle Preise in US-Dollar.`,
   },
   {
     header: 'Welche Dateien und Fragetypen unterstützt der KI-Fragengenerator?',

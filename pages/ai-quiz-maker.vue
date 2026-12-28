@@ -692,9 +692,9 @@ const c3_itemList = [
     title: 'What starts on paid plans',
     icon: 'crown',
     description:
-      'Removing Formester branding, countdown timers, conditional logic, and branding kit start on Personal ($13/mo, or $12/mo yearly). Partial submissions, 109-language translation, and custom PDF certificates start on Business ($49/mo).',
+      'Removing Formester branding, countdown timers, advanced conditional logic, and branding kit start on Personal ($13/mo, or $12/mo yearly). Partial submissions, 109-language translation, and custom PDF certificates start on Business ($49/mo).',
     description_markdown:
-      'Removing Formester branding, countdown timers, conditional logic, and branding kit start on [Personal ($13/mo, or $12/mo yearly)](/pricing/). [Partial submissions](/features/partial-submissions/), 109-language translation, and custom PDF certificates start on Business ($49/mo).',
+      'Removing Formester branding, countdown timers, advanced conditional logic, and branding kit start on [Personal ($13/mo, or $12/mo yearly)](/pricing/). [Partial submissions](/features/partial-submissions/), 109-language translation, and custom PDF certificates start on Business ($49/mo).',
   },
 ]
 const c7_title = [
@@ -737,7 +737,7 @@ const c7_cards = [
     tag: 'HR Teams',
     tagColor: 'green',
     title: 'Onboarding and policy compliance checks',
-    body: 'Turn employee handbooks and safety PDFs into scored knowledge checks. Track completion rates, field time spent, and passing scores per hire, and add conditional logic on Personal to route employees to review material when they miss a question.',
+    body: 'Turn employee handbooks and safety PDFs into scored knowledge checks. Track completion rates, field time spent, and passing scores per hire, and add advanced conditional logic on Personal to route employees to review material when they miss a question.',
     mockHtml: null,
     icon: null,
   },
@@ -1315,7 +1315,7 @@ const c16_faqList = [
   {
     id: 2487,
     header: 'Is Formester AI quiz maker free, and what are the free limits?',
-    body: 'Yes. The Free plan ($0/month) includes unlimited quizzes, unlimited responses, 2 AI quiz generations per day, up to 10 MB AI PDF or image uploads, auto-scoring, outcome quizzes, public links, QR codes, embeds, and CSV exports. Personal ($13/month, or $12/month yearly) removes Formester branding and adds countdown timers, conditional logic, branding kit, and HubSpot. Business ($49/month) adds partial submissions, 109-language translation, Salesforce, custom PDF certificates, and REST API v2.',
+    body: 'Yes. The Free plan ($0/month) includes unlimited quizzes, unlimited responses, 2 AI quiz generations per day, up to 10 MB AI PDF or image uploads, auto-scoring, basic conditional logic, outcome quizzes, public links, QR codes, embeds, and CSV exports. Personal ($13/month, or $12/month yearly) removes Formester branding and adds countdown timers, advanced conditional logic, branding kit, and HubSpot. Business ($49/month) adds partial submissions, 109-language translation, Salesforce, custom PDF certificates, and REST API v2.',
     body_markdown: null,
     list: [],
   },

@@ -272,7 +272,7 @@ const freeItems = [
     id: 9106,
     title: 'Ce qui commence avec les offres payantes',
     icon: 'crown',
-    description_markdown: `La suppression de la marque Formester, les comptes à rebours, la logique conditionnelle et la charte graphique commencent avec [l’offre Personal (${personalMonthly.price} par mois, ou ${personalYearly.price} par mois en paiement annuel)](${lp('/pricing/')}). Les [envois partiels](${lp('/features/partial-submissions/')}), la traduction en 109 langues et les certificats PDF personnalisés commencent avec l’offre Business (${businessMonthly.price} par mois).`,
+    description_markdown: `La suppression de la marque Formester, les comptes à rebours, la logique conditionnelle avancée et la charte graphique commencent avec [l’offre Personal (${personalMonthly.price} par mois, ou ${personalYearly.price} par mois en paiement annuel)](${lp('/pricing/')}). Les [envois partiels](${lp('/features/partial-submissions/')}), la traduction en 109 langues et les certificats PDF personnalisés commencent avec l’offre Business (${businessMonthly.price} par mois).`,
   },
 ]
 
@@ -410,7 +410,7 @@ const personas = [
     tag: 'Équipes RH',
     tagColor: 'green',
     title: 'Onboarding et contrôles de conformité aux politiques internes',
-    body: 'Transformez les livrets d’accueil et les PDF de sécurité en contrôles de connaissances notés. Suivez le taux de complétion, le temps passé par champ et le score de réussite de chaque nouvelle recrue, et ajoutez une logique conditionnelle à partir de l’offre Personal pour renvoyer les salariés vers les supports à revoir quand ils se trompent à une question.',
+    body: 'Transformez les livrets d’accueil et les PDF de sécurité en contrôles de connaissances notés. Suivez le taux de complétion, le temps passé par champ et le score de réussite de chaque nouvelle recrue, et ajoutez une logique conditionnelle avancée à partir de l’offre Personal pour renvoyer les salariés vers les supports à revoir quand ils se trompent à une question.',
   },
   {
     id: 730,
@@ -523,7 +523,7 @@ const faqList = [
   },
   {
     header: 'Le créateur de quiz IA de Formester est-il gratuit, et quelles sont les limites ?',
-    body: `Oui. L’offre Free (${free.price} par mois) comprend des quiz illimités, des réponses illimitées, 2 générations de quiz par IA par jour, des imports de PDF ou d’images pour l’IA jusqu’à 10 Mo, la notation automatique, les quiz à profils, les liens publics, les QR codes, l’intégration et l’export CSV. Personal (${personalMonthly.price} par mois, ou ${personalYearly.price} par mois en paiement annuel) supprime la marque Formester et ajoute les comptes à rebours, la logique conditionnelle, la charte graphique et HubSpot. Business (${businessMonthly.price} par mois) ajoute les envois partiels, la traduction en 109 langues, Salesforce, les certificats PDF personnalisés et l’API REST v2. Tous les prix sont en dollars américains.`,
+    body: `Oui. L’offre Free (${free.price} par mois) comprend des quiz illimités, des réponses illimitées, 2 générations de quiz par IA par jour, des imports de PDF ou d’images pour l’IA jusqu’à 10 Mo, la notation automatique, la logique conditionnelle de base, les quiz à profils, les liens publics, les QR codes, l’intégration et l’export CSV. Personal (${personalMonthly.price} par mois, ou ${personalYearly.price} par mois en paiement annuel) supprime la marque Formester et ajoute les comptes à rebours, la logique conditionnelle avancée, la charte graphique et HubSpot. Business (${businessMonthly.price} par mois) ajoute les envois partiels, la traduction en 109 langues, Salesforce, les certificats PDF personnalisés et l’API REST v2. Tous les prix sont en dollars américains.`,
   },
   {
     header: 'Quels fichiers et types de questions le générateur de questions IA prend-il en charge ?',

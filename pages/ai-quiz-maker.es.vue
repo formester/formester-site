@@ -273,7 +273,7 @@ const freeItems = [
     id: 9106,
     title: 'Qué empieza en los planes de pago',
     icon: 'crown',
-    description_markdown: `Quitar la marca de Formester, los temporizadores de cuenta regresiva, la lógica condicional y el kit de marca empiezan en el [plan Personal (${personalMonthly.price} al mes, o ${personalYearly.price} al mes con pago anual)](${lp('/pricing/')}). Los [envíos parciales](${lp('/features/partial-submissions/')}), la traducción a 109 idiomas y los certificados PDF personalizados empiezan en el plan Business (${businessMonthly.price} al mes).`,
+    description_markdown: `Quitar la marca de Formester, los temporizadores de cuenta regresiva, la lógica condicional avanzada y el kit de marca empiezan en el [plan Personal (${personalMonthly.price} al mes, o ${personalYearly.price} al mes con pago anual)](${lp('/pricing/')}). Los [envíos parciales](${lp('/features/partial-submissions/')}), la traducción a 109 idiomas y los certificados PDF personalizados empiezan en el plan Business (${businessMonthly.price} al mes).`,
   },
 ]
 
@@ -418,7 +418,7 @@ const personas = [
     tag: 'Equipos de RR. HH.',
     tagColor: 'green',
     title: 'Incorporación y comprobaciones de cumplimiento de políticas',
-    body: 'Convierte manuales para empleados y PDF de seguridad en comprobaciones de conocimientos con puntuación. Sigue la tasa de finalización, el tiempo por campo y las notas aprobatorias de cada nueva contratación, y agrega lógica condicional desde el plan Personal para llevar a quien falle una pregunta al material de repaso.',
+    body: 'Convierte manuales para empleados y PDF de seguridad en comprobaciones de conocimientos con puntuación. Sigue la tasa de finalización, el tiempo por campo y las notas aprobatorias de cada nueva contratación, y agrega lógica condicional avanzada desde el plan Personal para llevar a quien falle una pregunta al material de repaso.',
   },
   {
     id: 730,
@@ -532,7 +532,7 @@ const faqList = [
   },
   {
     header: '¿El creador de quizzes con IA de Formester es gratis? ¿Cuáles son los límites del plan Free?',
-    body: `Sí. El plan Free (${free.price} al mes) incluye quizzes ilimitados, respuestas ilimitadas, 2 quizzes generados con IA al día, cargas de PDF o imágenes para la IA de hasta 10 MB, puntuación automática, quizzes de resultados, enlaces públicos, códigos QR, inserción y exportación a CSV. Personal (${personalMonthly.price} al mes, o ${personalYearly.price} al mes con pago anual) quita la marca de Formester y agrega temporizadores de cuenta regresiva, lógica condicional, kit de marca y HubSpot. Business (${businessMonthly.price} al mes) agrega envíos parciales, traducción a 109 idiomas, Salesforce, certificados PDF personalizados y la API REST v2.`,
+    body: `Sí. El plan Free (${free.price} al mes) incluye quizzes ilimitados, respuestas ilimitadas, 2 quizzes generados con IA al día, cargas de PDF o imágenes para la IA de hasta 10 MB, puntuación automática, lógica condicional básica, quizzes de resultados, enlaces públicos, códigos QR, inserción y exportación a CSV. Personal (${personalMonthly.price} al mes, o ${personalYearly.price} al mes con pago anual) quita la marca de Formester y agrega temporizadores de cuenta regresiva, lógica condicional avanzada, kit de marca y HubSpot. Business (${businessMonthly.price} al mes) agrega envíos parciales, traducción a 109 idiomas, Salesforce, certificados PDF personalizados y la API REST v2.`,
   },
   {
     header: '¿Qué archivos y tipos de preguntas admite el generador de preguntas con IA?',
