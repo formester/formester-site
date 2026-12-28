@@ -230,6 +230,7 @@ publishedAt: "2022-08-22T00:00:00.000Z"
 <p>Visitors can't fill in your lead capture form until you publish it.</p>
 
 <ol>
+<li>In the <strong>Build</strong> tab, open the thank-you page and set <strong>Button Link</strong> to your own brochure. The template links to a placeholder file.</li>
 <li>Click <strong>Publish</strong>.</li>
 <li>Open the <strong>Embed</strong> tab and pick your website platform.</li>
 <li>Under <strong>Embed mode</strong>, choose how the form shows, such as <strong>Popup</strong> or <strong>Sidebar</strong>.</li>
