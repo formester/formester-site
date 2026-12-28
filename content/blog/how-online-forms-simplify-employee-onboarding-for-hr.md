@@ -25,7 +25,7 @@ Employee onboarding is a valuable process for any organization due to its direct
 
 The real power of online forms lies in their efficiency and automation. They help reduce manual data entry, ensuring accuracy and saving time. With online forms, you can actively <a href="https://www.goworkwize.com/blog/employee-onboarding">automate the Employee Onboarding process</a>, from collecting essential information to distributing company policies.
 
-With online forms, you can actively control the onboarding process, from collecting essential information to distributing company policies. It's all about simplifying the journey and making onboarding a hassle-free experience for everyone involved.
+With online forms, you can actively control the onboarding process, from collecting essential information to distributing company policies. It's all about simplifying the journey and making onboarding a hassle-free experience for everyone involved. To assign tasks and track progress as well, you can use <a href="https://thepeopleopsmanager.com/blog/employee-onboarding-software/">employee onboarding software</a>.
 
 ## **Benefits of using Online Forms for Onboarding:**
 
