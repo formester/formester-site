@@ -1043,6 +1043,17 @@ a.art-author__name:hover {
   box-shadow: 0 14px 24px rgba(53, 32, 102, 0.13);
   transform: rotate(-3deg);
 }
+.nuxt-content .article-product-cta--picture {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+.nuxt-content .article-product-cta__picture {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 12px;
+}
 .nuxt-content .article-product-cta__line,
 .nuxt-content .article-product-cta__field,
 .nuxt-content .article-product-cta__choice {
@@ -1093,7 +1104,8 @@ a.art-author__name:hover {
 }
 
 @media (max-width: 640px) {
-  .nuxt-content .article-product-cta {
+  .nuxt-content .article-product-cta,
+  .nuxt-content .article-product-cta--picture {
     grid-template-columns: 1fr;
     gap: 22px;
     padding: 28px 24px;

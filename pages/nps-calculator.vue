@@ -11,74 +11,80 @@
 
       <div class="nps-card">
         <div class="nps-form">
-          <div v-if="!byScore" class="nps-totals">
-            <label v-for="group in groups" :key="group.name" class="nps-total" :style="{ '--group': group.color }">
-              <span class="nps-group__name">
-                {{ group.name }} <span>scored {{ group.range }}</span>
-              </span>
-              <input
-                v-model="totals[group.key]"
-                class="nps-number"
-                type="number"
-                min="0"
-                step="1"
-                inputmode="numeric"
-                placeholder="0"
-              />
-            </label>
+          <div class="nps-tabs">
+            <WorkflowPreviewTabs :model-value="mode" id-prefix="nps" :tabs="tabs" @update:model-value="switchTo" />
           </div>
-          <template v-else>
-            <fieldset v-for="group in groups" :key="group.name" class="nps-group" :style="{ '--group': group.color }">
-              <legend class="nps-group__name">
-                {{ group.name }} <span>scored {{ group.range }}</span>
-              </legend>
-              <div class="nps-group__inputs">
-                <label v-for="score in group.scores" :key="score" class="nps-input">
-                  <span class="nps-input__score">{{ score }}</span>
-                  <input
-                    v-model="counts[score]"
-                    class="nps-number"
-                    type="number"
-                    min="0"
-                    step="1"
-                    inputmode="numeric"
-                    placeholder="0"
-                    :aria-label="`Number of people who scored ${score}`"
-                  />
-                </label>
-              </div>
-            </fieldset>
-          </template>
-          <div class="nps-form__actions">
+          <div :id="`nps-panel-${mode}`" class="nps-fields" role="tabpanel" :aria-labelledby="`nps-tab-${mode}`">
+            <template v-if="mode === 'totals'">
+              <label
+                v-for="group in resultGroups"
+                :key="group.key"
+                class="nps-total"
+                :style="{ '--group': group.color }"
+              >
+                <span class="nps-group__name">
+                  {{ group.name }} <span>scored {{ group.range }}</span>
+                </span>
+                <strong class="nps-percent">{{ group.percent }}%</strong>
+                <input
+                  v-model="totals[group.key]"
+                  class="nps-number"
+                  type="number"
+                  min="0"
+                  step="1"
+                  inputmode="numeric"
+                  placeholder="0"
+                />
+              </label>
+            </template>
+            <div v-else class="nps-groups">
+              <fieldset
+                v-for="group in resultGroups"
+                :key="group.key"
+                class="nps-group"
+                :style="{ '--group': group.color }"
+              >
+                <legend class="nps-group__name">
+                  {{ group.name }} <span>{{ group.count.toLocaleString('en-US') }} ({{ group.percent }}%)</span>
+                </legend>
+                <div class="nps-group__inputs">
+                  <label v-for="score in group.scores" :key="score" class="nps-input">
+                    <span class="nps-input__score">{{ score }}</span>
+                    <input
+                      v-model="counts[score]"
+                      class="nps-number"
+                      type="number"
+                      min="0"
+                      step="1"
+                      inputmode="numeric"
+                      placeholder="0"
+                      :aria-label="`Number of people who scored ${score}`"
+                    />
+                  </label>
+                </div>
+              </fieldset>
+            </div>
             <FButton variant="violet-outline" size="sm" @click="result.total ? clear() : fillExample()">
               {{ result.total ? 'Clear the numbers' : 'Try example numbers' }}
             </FButton>
-            <FButton variant="violet-text" size="sm" @click="byScore = !byScore">
-              {{ byScore ? 'Type 3 totals instead' : 'Type a number for each score' }}
-            </FButton>
+            <p v-if="result.total" class="nps-note">{{ sizeNote }}</p>
           </div>
         </div>
 
-        <div class="nps-result" aria-live="polite">
-          <p class="nps-result__label">Your NPS</p>
-          <p class="nps-result__score">{{ result.total ? result.score : '?' }}</p>
-          <p class="nps-result__meaning">{{ meaning }}</p>
-
-          <div class="nps-bar" aria-hidden="true">
-            <span
-              v-for="group in resultGroups"
-              :key="group.name"
-              :style="{ width: `${group.percent}%`, background: group.color }"
-            />
+        <div class="nps-result">
+          <div aria-live="polite">
+            <p class="nps-result__label">Your NPS</p>
+            <p class="nps-result__score">{{ result.total ? result.score : '?' }}</p>
+            <div class="nps-scale" aria-hidden="true">
+              <div class="nps-scale__bar">
+                <span v-if="result.total" class="nps-scale__marker" :style="{ left: `${(result.score + 100) / 2}%` }" />
+              </div>
+              <div class="nps-scale__labels"><span>-100</span><span>0</span><span>100</span></div>
+            </div>
+            <p class="nps-result__meaning">{{ meaning }}</p>
+            <p v-if="result.total" class="nps-result__next">{{ npsNextStep(result) }}</p>
           </div>
-          <ul class="nps-result__groups">
-            <li v-for="group in resultGroups" :key="group.name" :style="{ '--group': group.color }">
-              <span class="nps-result__group">{{ group.name }}</span>
-              <span>{{ group.count.toLocaleString('en-US') }}</span>
-              <strong>{{ group.percent }}%</strong>
-            </li>
-          </ul>
-          <p v-if="result.total" class="nps-result__note">{{ sizeNote }}</p>
+          <FButton :href="TEMPLATE_URL" size="lg" class="nps-result__cta">Create your own NPS survey for free</FButton>
         </div>
       </div>
     </section>
@@ -94,36 +100,48 @@
     <section id="spreadsheet" class="nps-section page-component-item">
       <div class="nps-section__inner">
         <SectionHeader
+          align="left"
           title="Calculate NPS in Excel or Google Sheets"
           description="Put every score in column A, one per row. Then paste this formula into any cell in another column."
           spacing="none"
         />
-        <pre class="nps-formula"><code>{{ SHEET_FORMULA }}</code></pre>
-        <p class="nps-section__text">
-          It counts the scores of 9 and 10, takes away the scores of 0 to 6, and divides by the number of answers. If
-          you collect answers in Formester, you can
-          <NuxtLink to="/integrations/google-sheets/">send them to Google Sheets</NuxtLink> and the score updates with
-          each new one.
-        </p>
+        <div class="nps-section__content">
+          <div class="nps-formula">
+            <pre><code>{{ SHEET_FORMULA }}</code></pre>
+            <FButton variant="violet-outline" size="sm" aria-live="polite" @click="copyFormula">
+              <component :is="copied ? IconCheck : Copy" :size="14" />
+              {{ copied ? 'Copied' : 'Copy formula' }}
+            </FButton>
+          </div>
+          <p>
+            It counts the scores of 9 and 10, takes away the scores of 0 to 6, and divides by the number of answers. If
+            you collect answers in Formester, you can
+            <NuxtLink to="/integrations/google-sheets/">send them to Google Sheets</NuxtLink> and the score updates with
+            each new one.
+          </p>
+        </div>
       </div>
     </section>
 
     <section id="good-score" class="nps-section nps-section--grey page-component-item">
       <div class="nps-section__inner">
         <SectionHeader
+          align="left"
           title="What is a good NPS score?"
           description="Any score above 0 means you have more promoters than detractors."
           spacing="none"
         />
-        <p class="nps-section__text">
-          How good it is depends on your industry. For example, a score of 50 looks strong, but it’s behind if your
-          competitors all score above 60.
-        </p>
-        <ul class="nps-section__list">
-          <li>Compare your score with businesses like yours, not with every company.</li>
-          <li>Compare it with your own last score, and ask the question the same way each time.</li>
-          <li>Read the reasons people give, because they tell you what to fix.</li>
-        </ul>
+        <div class="nps-section__content">
+          <p>
+            How good it is depends on your industry. For example, a score of 50 looks strong, but it’s behind if your
+            competitors all score above 60.
+          </p>
+          <ul>
+            <li>Compare your score with businesses like yours, not with every company.</li>
+            <li>Compare it with your own last score, and ask the question the same way each time.</li>
+            <li>Read the reasons people give, because they tell you what to fix.</li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -151,13 +169,16 @@
 <script setup>
 import { computed, ref } from 'vue'
 import { USER_COUNT } from '@/constants/userCount'
-import { npsScore } from '@/utils/npsScore'
+import { npsNextStep, npsScore } from '@/utils/npsScore'
+import Copy from '@/components/icons/Copy.vue'
+import IconCheck from '@/components/icons/IconCheck.vue'
 import FButton from '@/components/UI/FButton.vue'
 import AlternatingRows from '@/components/v2/AlternatingRows.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import SectionHeader from '@/components/v2/SectionHeader.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
+import WorkflowPreviewTabs from '@/components/workflow-template/WorkflowPreviewTabs.vue'
 
 const PAGE_URL = 'https://formester.com/nps-calculator/'
 const TEMPLATE_URL = '/templates/net-promoter-score-nps-702/'
@@ -186,7 +207,11 @@ const groups = [
 ]
 
 const EXAMPLE = [1, 0, 1, 2, 2, 4, 5, 8, 12, 25, 40]
-const byScore = ref(false)
+const tabs = [
+  { id: 'totals', label: '3 totals', icon: 'users' },
+  { id: 'scores', label: 'Each score', icon: 'list-ordered' },
+]
+const mode = ref('totals')
 const counts = ref(Array(11).fill(''))
 const totals = ref({})
 const clear = () => {
@@ -205,14 +230,24 @@ const totalsAsCounts = computed(() => {
   groups.forEach(({ key, scores }) => (list[scores[0]] = totals.value[key]))
   return list
 })
-const result = computed(() => npsScore(byScore.value ? counts.value : totalsAsCounts.value))
+const result = computed(() => npsScore(mode.value === 'scores' ? counts.value : totalsAsCounts.value))
+// Scores add up to totals, but totals can't be split back into scores. So scores that no longer match the totals are cleared.
+const switchTo = (next) => {
+  if (next === mode.value) return
+  const { total, detractors, passives, promoters } = npsScore(counts.value)
+  if (next === 'totals') {
+    if (total) totals.value = { detractors, passives, promoters }
+  } else if (groups.some(({ key }) => result.value[key] !== npsScore(counts.value)[key])) {
+    counts.value = Array(11).fill('')
+  }
+  mode.value = next
+}
 const oneDecimal = (value) => Number(value.toFixed(1))
 const resultGroups = computed(() =>
-  groups.map(({ name, key, color }) => ({
-    name,
-    color,
-    count: result.value[key],
-    percent: result.value.total ? oneDecimal((result.value[key] / result.value.total) * 100) : 0,
+  groups.map((group) => ({
+    ...group,
+    count: result.value[group.key],
+    percent: result.value.total ? oneDecimal((result.value[group.key] / result.value.total) * 100) : 0,
   })),
 )
 const meaning = computed(() => {
@@ -231,6 +266,13 @@ const sizeNote = computed(() => {
   const change = points < 0.1 ? 'less than 0.1 points' : `${points} ${points === 1 ? 'point' : 'points'}`
   return `With ${total.toLocaleString('en-US')} answers, one promoter becoming a detractor would lower your score by ${change}.`
 })
+
+const copied = ref(false)
+const copyFormula = async () => {
+  await navigator.clipboard.writeText(SHEET_FORMULA)
+  copied.value = true
+  setTimeout(() => (copied.value = false), 2500)
+}
 
 const formulaRows = [
   {
@@ -365,7 +407,7 @@ useJsonld([
 <style scoped src="../assets/css/pages/intake-form.css"></style>
 <style scoped>
 .nps-hero {
-  padding: var(--space-16) var(--space-6) var(--space-20);
+  padding: var(--space-30) var(--space-6) var(--space-20);
   background: linear-gradient(var(--bg-violet-25), var(--bg-primary));
 }
 .nps-card {
@@ -379,7 +421,14 @@ useJsonld([
   background: var(--bg-primary);
   box-shadow: var(--shadow-lg);
 }
-.nps-form,
+.nps-tabs {
+  height: 52px;
+  padding: 0 var(--space-6);
+  border-bottom: 1px solid var(--border-light);
+  background: var(--bg-grey-25);
+  --tab-surface: var(--bg-primary);
+}
+.nps-fields,
 .nps-result {
   padding: var(--space-8);
 }
@@ -405,10 +454,21 @@ useJsonld([
   font-weight: var(--fw-regular);
   color: var(--fg-2);
 }
+.nps-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-8);
+}
+.nps-group:first-child {
+  grid-column: 1 / -1;
+}
 .nps-group__inputs {
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-2);
+}
+.nps-group:first-child .nps-group__inputs {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
 }
 .nps-input {
   text-align: center;
@@ -443,19 +503,17 @@ useJsonld([
   outline: none;
   box-shadow: var(--focus-ring-primary);
 }
-.nps-totals {
-  margin-bottom: var(--space-6);
-}
 .nps-total {
   display: grid;
-  grid-template-columns: 1fr 120px;
+  grid-template-columns: 1fr auto 120px;
   gap: var(--space-4);
   align-items: center;
-  padding: var(--space-4) 0;
+  padding: 0 0 var(--space-5);
+  margin: 0 0 var(--space-5);
   border-bottom: 1px solid var(--border-light);
 }
-.nps-total:first-child {
-  padding-top: 0;
+.nps-percent {
+  color: var(--fg-2);
 }
 .nps-total .nps-group__name {
   margin: 0;
@@ -464,11 +522,6 @@ useJsonld([
   display: block;
   margin: var(--space-1) 0 0;
   font-size: var(--fs-sm);
-}
-.nps-form__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
 }
 .nps-result {
   background: var(--bg-violet-25);
@@ -489,48 +542,57 @@ useJsonld([
 }
 .nps-result__meaning {
   font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
   line-height: 1.5;
   color: var(--fg-1);
 }
-.nps-bar {
-  display: flex;
+.nps-scale {
+  margin: var(--space-3) 0 var(--space-5);
+}
+.nps-scale__bar {
+  position: relative;
   height: 12px;
-  margin: var(--space-6) 0 var(--space-3);
-  overflow: hidden;
   border-radius: var(--r-full);
-  background: var(--gray-200);
+  background: linear-gradient(to right, var(--error), var(--warning-400) 50%, var(--success));
 }
-.nps-bar span {
-  transition: width 200ms ease;
+.nps-scale__marker {
+  position: absolute;
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  border: 5px solid var(--violet-500);
+  border-radius: var(--r-half);
+  background: var(--bg-primary);
+  transform: translate(-50%, -50%);
+  transition: left 200ms ease;
 }
-.nps-result__groups {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.nps-result__groups li {
+.nps-scale__labels {
   display: grid;
-  grid-template-columns: 1fr auto 64px;
-  gap: var(--space-3);
-  padding: var(--space-3) 0;
-  border-bottom: 1px solid var(--border-light);
-  font-size: var(--fs-md);
-  color: var(--fg-1);
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: var(--space-2);
+  font-size: var(--fs-sm);
+  color: var(--fg-2);
 }
-.nps-result__groups strong {
+.nps-scale__labels span:nth-child(2) {
+  text-align: center;
+}
+.nps-scale__labels span:last-child {
   text-align: right;
 }
-.nps-result__group::before {
-  content: '';
-  display: inline-block;
-  width: 10px;
-  height: 10px;
-  margin-right: var(--space-2);
-  border-radius: var(--r-half);
-  background: var(--group);
+.nps-result .nps-result__next {
+  text-wrap: balance;
+  margin-top: var(--space-1);
+  font-size: var(--fs-md);
+  line-height: 1.5;
+  color: var(--fg-2);
 }
-.nps-result .nps-result__note {
-  margin-top: var(--space-4);
+.nps-result__cta {
+  width: 100%;
+  margin-top: var(--space-6);
+}
+.nps-note {
+  text-wrap: balance;
+  margin: var(--space-4) 0 0;
   font-size: var(--fs-sm);
   line-height: 1.6;
   color: var(--fg-2);
@@ -543,27 +605,47 @@ useJsonld([
   background: var(--bg-grey-25);
 }
 .nps-section__inner {
-  max-width: 760px;
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: var(--space-12);
+  align-items: center;
+  max-width: 1120px;
   margin: 0 auto;
 }
-.nps-section__text {
-  margin: var(--space-5) 0 0;
+.nps-section__content {
+  display: grid;
+  gap: var(--space-5);
+  min-width: 0;
   font-size: var(--fs-md);
   line-height: 1.6;
   color: var(--fg-2);
 }
-.nps-section__text a {
+.nps-section__content p,
+.nps-section__content ul {
+  margin: 0;
+}
+.nps-section__content ul {
+  display: grid;
+  gap: var(--space-2);
+  padding-left: var(--space-5);
+}
+.nps-section__content p a {
   color: var(--violet-500);
   font-weight: var(--fw-semibold);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 .nps-formula {
-  margin: var(--space-8) 0 0;
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
   padding: var(--space-5);
   border: 1px solid var(--border-light);
   border-radius: var(--r-xl);
   background: var(--bg-violet-25);
+}
+.nps-formula pre {
+  margin: 0;
   font-family: var(--font-mono);
   font-size: var(--fs-md);
   white-space: pre-wrap;
@@ -574,28 +656,31 @@ useJsonld([
   color: inherit;
   font-size: inherit;
 }
-.nps-section__list {
-  margin: var(--space-4) 0 0;
-  padding-left: var(--space-5);
-  font-size: var(--fs-md);
-  line-height: 1.8;
-  color: var(--fg-2);
-}
 
 @media (max-width: 800px) {
   .nps-hero {
-    padding: var(--space-12) var(--space-4) var(--space-14);
+    padding: var(--space-24) var(--space-4) var(--space-14);
   }
   .nps-card {
     grid-template-columns: minmax(0, 1fr);
   }
-  .nps-form,
+  .nps-fields,
   .nps-result {
     padding: var(--space-5);
   }
+  .nps-tabs {
+    padding: 0 var(--space-3);
+  }
+  .nps-section__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+  }
 }
 @media (max-width: 480px) {
-  .nps-group__inputs {
+  .nps-groups {
+    column-gap: var(--space-4);
+  }
+  .nps-group:first-child .nps-group__inputs {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }

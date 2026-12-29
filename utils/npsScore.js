@@ -14,3 +14,21 @@ export function npsScore(counts) {
   const score = total ? Math.round(((promoters - detractors) / total) * 100) + 0 : null
   return { total, promoters, passives, detractors, score }
 }
+
+/**
+ * Suggests what to do next, based on which group matters most in the result.
+ * @param {{total: number, promoters: number, passives: number, detractors: number}} result From npsScore()
+ * @returns {string}
+ */
+export function npsNextStep({ total, promoters, passives, detractors }) {
+  if (!total) return ''
+  if (detractors >= promoters && detractors > 0) {
+    return 'Contact the people who scored 0 to 6 first. Ask what went wrong, then fix the reason that comes up most.'
+  }
+  if (passives >= promoters) {
+    return 'Most of your room to grow is in the 7s and 8s. Ask those customers what would have made it a 9.'
+  }
+  return detractors
+    ? 'Ask your promoters for a review or a referral, and ask your detractors what went wrong.'
+    : 'Ask your promoters for a review or a referral while they’re happy with you.'
+}

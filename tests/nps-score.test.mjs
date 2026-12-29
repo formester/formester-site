@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { npsScore } from '../utils/npsScore.js'
+import { npsNextStep, npsScore } from '../utils/npsScore.js'
 
 const counts = (byScore) => Array.from({ length: 11 }, (_, i) => byScore[i] ?? '')
 
@@ -24,4 +24,16 @@ test('goes from -100 to 100, and has no score without answers', () => {
 
 test('ignores values that are not a number of people', () => {
   assert.equal(npsScore(counts({ 10: 5, 9: -4, 3: 'abc', 0: 2.9 })).total, 7)
+})
+
+test('suggests a next step for the group that matters most', () => {
+  const step = (detractors, passives, promoters) =>
+    npsNextStep(npsScore(counts({ 0: detractors, 7: passives, 9: promoters })))
+  assert.equal(step(0, 0, 0), '')
+  assert.match(step(65, 20, 15), /scored 0 to 6 first/)
+  assert.match(step(10, 5, 10), /scored 0 to 6 first/)
+  assert.match(step(0, 5, 0), /7s and 8s/)
+  assert.match(step(17, 24, 21), /7s and 8s/)
+  assert.match(step(15, 20, 65), /detractors what went wrong/)
+  assert.doesNotMatch(step(0, 20, 65), /detractors/)
 })

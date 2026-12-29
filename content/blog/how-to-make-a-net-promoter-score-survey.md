@@ -1,8 +1,8 @@
 ---
 slug: "how-to-make-a-net-promoter-score-survey"
-title: "48 NPS Survey Questions, With a Free Template"
+title: "How to Create an NPS Survey + 48 Questions & Free Template"
 description: "See 48 NPS survey questions for customers and employees, create your Net Promoter Score survey and work out your score."
-metaTitle: "48 NPS Survey Questions + Free Template | Formester"
+metaTitle: "How to Create an NPS Survey + 48 Questions & Free Template"
 metaDescription: "See 48 NPS survey questions, with follow-ups for promoters, passives and detractors. Then create your survey and work out your score."
 keywords: "nps question, nps question format, net promoter score question, nps survey, how to create a net promoter score survey, how to calculate nps, nps scale"
 author: "Harish Kumar"
@@ -31,6 +31,19 @@ publishedAt: "2026-06-22T05:06:22.803Z"
 <li><strong>The follow-up:</strong> What is the main reason for your score?</li>
 <li><strong>The score:</strong> the percentage who answer 9 or 10, minus the percentage who answer 0 to 6.</li>
 </ul>
+</div>
+
+<div class="article-product-cta article-product-cta--picture">
+<div class="article-product-cta__copy">
+<p class="article-product-cta__eyebrow">Free template</p>
+<p class="article-product-cta__title">NPS survey template</p>
+<p class="article-product-cta__body">It asks for a score from 0 to 10, the main reason for it and what you could do better. Change the wording, then share the link.</p>
+<div class="article-product-cta__actions">
+<a href="/templates/net-promoter-score-nps-702/">Use this template <span aria-hidden="true">→</span></a>
+<span>Unlimited responses on the free plan</span>
+</div>
+</div>
+<img class="article-product-cta__picture" src="https://formester-strapi.s3.ap-south-1.amazonaws.com/743a9b799aec99da_nps-survey-template.webp" alt="First question of the NPS survey template, with a 0 to 10 scale from not at all likely to extremely likely" width="1440" height="896">
 </div>
 
 <h2>What is an NPS survey?</h2>
