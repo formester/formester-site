@@ -59,6 +59,7 @@
                       inputmode="numeric"
                       placeholder="0"
                       :aria-label="`Number of people who scored ${score}`"
+                      @input="totals = {}"
                     />
                   </label>
                 </div>
@@ -232,6 +233,7 @@ const totalsAsCounts = computed(() => {
 })
 const result = computed(() => npsScore(mode.value === 'scores' ? counts.value : totalsAsCounts.value))
 // Scores add up to totals, but totals can't be split back into scores. So scores that no longer match the totals are cleared.
+// Editing a score clears the totals, so an old total never comes back.
 const switchTo = (next) => {
   if (next === mode.value) return
   const { total, detractors, passives, promoters } = npsScore(counts.value)
