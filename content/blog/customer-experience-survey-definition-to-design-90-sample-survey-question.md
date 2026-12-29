@@ -220,7 +220,7 @@ CX surveys, particularly the Net Promoter Score (NPS), aim to determine customer
 
 #### Metrics Measured
 
-* **Net Promoter Score (NPS):** A metric assessing the likelihood of customers recommending your brand.
+* **Net Promoter Score (NPS):** A metric assessing the likelihood of customers recommending your brand. See these [NPS survey questions](/blog/how-to-make-a-net-promoter-score-survey/).
 * **Number of Promoters and Detractors:** The count of customers falling into these categories.
 * **Referral Rate:** The percentage of customers who actively refer others to your business.
 

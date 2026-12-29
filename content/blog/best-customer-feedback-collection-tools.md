@@ -362,6 +362,9 @@ Social Searcher is a great option for those looking for free social listening to
 
 
 ## 5 Best NPS (Net Promoter Score) Tools
+
+Not sure what to ask? Start with these [NPS survey questions](/blog/how-to-make-a-net-promoter-score-survey/). Already have your answers? Work out your score with our free [NPS calculator](/nps-calculator/).
+
 ### 1. [Formester](/)
 ![formester.png](https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_efe63df345.png)
 
