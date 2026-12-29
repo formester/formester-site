@@ -324,21 +324,20 @@
                     </td>
                     <td data-label="Tally" class="fmstr-cmp-tvt-glance__cell">
                       <svg
-                        class="fmstr-cmp-tvt-glance__cross"
+                        class="fmstr-cmp-tvt-glance__check"
                         width="18"
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvt-glance__note-inline">(not shipped)</span>
+                      <span class="fmstr-cmp-tvt-glance__note-inline">(Tally AI)</span>
                     </td>
                     <td data-label="Typeform" class="fmstr-cmp-tvt-glance__cell">
                       <svg
@@ -533,7 +532,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvt-glance__note-inline">(Personal $12/mo)</span>
+                      <span class="fmstr-cmp-tvt-glance__note-inline">(Business $45/mo)</span>
                     </td>
                     <td data-label="Tally" class="fmstr-cmp-tvt-glance__cell">
                       <svg
@@ -735,10 +734,6 @@
                 <h3 class="fmstr-cmp-tvt-why-leave__title">Why teams leave Tally</h3>
                 <ul class="fmstr-cmp-tvt-why-leave__body">
                   <li>
-                    <strong>No AI form generator</strong> today. Teams that draft with a prompt or a PDF outgrow Tally
-                    the day they try to move faster.
-                  </li>
-                  <li>
                     <strong>No offline mobile app.</strong> Field teams collecting responses without connectivity hit a
                     wall.
                   </li>
@@ -823,8 +818,8 @@
                       <span class="fmstr-cmp-tvt-pricing__tier-cost">$12/mo</span>
                     </div>
                     <p class="fmstr-cmp-tvt-pricing__tier-body">
-                      Everything in Free, plus remove branding, advanced conditional logic, custom domain, 1 GB uploads,
-                      SEO meta tags, custom scripts. Billed yearly ($13/mo monthly).
+                      Everything in Free, plus remove branding, advanced conditional logic, 1 GB uploads, SEO meta tags,
+                      custom scripts. Billed yearly ($13/mo monthly).
                     </p>
                   </div>
                   <div class="fmstr-cmp-tvt-pricing__tier">
@@ -833,8 +828,8 @@
                       <span class="fmstr-cmp-tvt-pricing__tier-cost">$45/mo</span>
                     </div>
                     <p class="fmstr-cmp-tvt-pricing__tier-body">
-                      Everything in Personal, plus API access, PDF exports, 25 users, 50 GB uploads, offline forms,
-                      native Stripe, PayPal, Authorize.Net. Billed yearly ($49/mo monthly).
+                      Everything in Personal, plus custom domains, API access, PDF exports, 25 users, 50 GB uploads,
+                      offline forms, native Stripe, PayPal, Authorize.Net. Billed yearly ($49/mo monthly).
                     </p>
                   </div>
                   <div class="fmstr-cmp-tvt-pricing__tier">
@@ -870,7 +865,8 @@
                     </div>
                     <p class="fmstr-cmp-tvt-pricing__tier-body">
                       Everything in Free, plus remove branding, custom domains, unlimited uploads, partial submissions,
-                      custom CSS, form analytics, drop-off analytics, GA + Meta Pixel. Roughly $20/mo billed yearly.
+                      custom CSS, form analytics, drop-off analytics, GA + Meta Pixel. Billed yearly, or $29/mo billed
+                      monthly.
                     </p>
                   </div>
                   <div class="fmstr-cmp-tvt-pricing__tier">
@@ -880,7 +876,7 @@
                     </div>
                     <p class="fmstr-cmp-tvt-pricing__tier-body">
                       Everything in Pro, plus control data retention, verified emails, version history 90 days.
-                      EU-hosted (Belgium).
+                      EU-hosted (Belgium). Billed yearly, or $89/mo billed monthly.
                     </p>
                   </div>
                   <div class="fmstr-cmp-tvt-pricing__tier">
@@ -1330,17 +1326,16 @@
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                         style="vertical-align: -3px"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvt-free__note">Not shipped</span>
+                      <span class="fmstr-cmp-tvt-free__note">Tally AI</span>
                     </td>
                     <td data-label="Typeform" class="fmstr-cmp-tvt-free__cell">
                       <svg
@@ -1675,21 +1670,20 @@
                     </td>
                     <td data-label="Tally" class="fmstr-cmp-tvt-paid__cell">
                       <svg
-                        class="fmstr-cmp-tvt-paid__cross"
+                        class="fmstr-cmp-tvt-paid__check"
                         width="18"
                         height="18"
                         viewBox="0 0 24 24"
                         fill="none"
-                        stroke="#e11d48"
+                        stroke="#059669"
                         stroke-width="3"
                         stroke-linecap="round"
                         stroke-linejoin="round"
-                        aria-label="No"
+                        aria-label="Yes"
                       >
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvt-paid__note-inline">(not shipped)</span>
+                      <span class="fmstr-cmp-tvt-paid__note-inline">(Tally AI)</span>
                     </td>
                     <td data-label="Typeform" class="fmstr-cmp-tvt-paid__cell">
                       <svg
@@ -1779,7 +1773,7 @@
                       >
                         <polyline points="20 6 9 17 4 12"></polyline>
                       </svg>
-                      <span class="fmstr-cmp-tvt-paid__note-inline">(Personal $12/mo+)</span>
+                      <span class="fmstr-cmp-tvt-paid__note-inline">(Business $45/mo)</span>
                     </td>
                     <td data-label="Tally" class="fmstr-cmp-tvt-paid__cell">
                       <svg
@@ -2226,7 +2220,7 @@
                     <td data-label="Formester" class="fmstr-cmp-tvt-paid__cell fmstr-cmp-tvt-paid__cell--formester">
                       $45/mo yearly ($49/mo monthly)
                     </td>
-                    <td data-label="Tally" class="fmstr-cmp-tvt-paid__cell">$24/mo (~$20 yearly)</td>
+                    <td data-label="Tally" class="fmstr-cmp-tvt-paid__cell">$24/mo yearly ($29/mo monthly)</td>
                     <td data-label="Typeform" class="fmstr-cmp-tvt-paid__cell">$91/mo yearly</td>
                   </tr>
                 </tbody>
@@ -2800,9 +2794,6 @@
                   form, or upload the questions list. The generator drafts the structure with field types and
                   validation. Add conditional logic in the rule builder, edit the labels, and apply your branding.
                 </p>
-                <p class="fmstr-cmp-tvt-switch__hint">
-                  <strong>Time:</strong> 10 to 20 minutes per form for a typical 10-field form.
-                </p>
               </article>
               <article class="fmstr-cmp-tvt-switch__step">
                 <span class="fmstr-cmp-tvt-switch__num" aria-hidden="true">3</span>
@@ -2855,10 +2846,7 @@
                     Tally's builder feels like a Notion doc, which is a plus for teams that already live in that
                     surface.
                   </li>
-                  <li>
-                    Honest tradeoff: Formester gives you the AI form generator, offline forms, and PDF exports Tally
-                    does not ship. Pick Tally if none of those matter to you.
-                  </li>
+                  <li>Honest tradeoff: Formester collects responses offline. Pick Tally if you don't need that.</li>
                 </ul>
               </article>
               <article class="fmstr-cmp-tvt-when-wins__card">
@@ -3198,25 +3186,24 @@
                 <div class="fmstr-cmp-tvt-faqs__a">
                   Yes. Tally's free plan gives unlimited forms, unlimited submissions, native payments, e-signatures,
                   conditional logic, and Google Sheets, Notion, Airtable, and Zapier integrations at $0. The paid Pro
-                  tier at $24/mo mostly unlocks branding removal, custom domains, unlimited file uploads, and drop-off
-                  analytics.
+                  tier ($24/mo billed yearly) mostly unlocks branding removal, custom domains, unlimited file uploads,
+                  and drop-off analytics.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
                 <summary class="fmstr-cmp-tvt-faqs__q">How does Tally compare to Typeform on features?</summary>
                 <div class="fmstr-cmp-tvt-faqs__a">
-                  Tally is broader on the free tier (unlimited responses, payments, e-signatures included). Typeform is
-                  polished on completion rate thanks to the one-question-per-page conversational format, quizzes, and
-                  Typeform AI. Tally has no AI form generator. Typeform caps free at 10 responses/mo.
+                  Tally includes unlimited responses, payments, e-signatures and AI form generation on its free plan.
+                  Typeform focuses on conversational forms and surveys, with response limits that vary by plan.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
                 <summary class="fmstr-cmp-tvt-faqs__q">Which one is cheaper, Tally or Typeform?</summary>
                 <div class="fmstr-cmp-tvt-faqs__a">
                   Tally is cheaper for teams that live on the free tier. Once you need branding removal or custom
-                  domains, Tally Pro is $24/mo (about $20/mo billed yearly). Typeform's cheapest paid tier is Basic at
-                  $28/mo yearly, but branding removal only opens on Plus at $56/mo. So Tally is meaningfully cheaper for
-                  the same real-world need.
+                  domains, Tally Pro is $24/mo billed yearly ($29/mo billed monthly). Typeform's cheapest paid tier is
+                  Basic at $28/mo yearly, but branding removal only opens on Plus at $56/mo. So Tally is meaningfully
+                  cheaper for the same real-world need.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
@@ -3240,9 +3227,8 @@
               <details class="fmstr-cmp-tvt-faqs__item">
                 <summary class="fmstr-cmp-tvt-faqs__q">Can I collect payments on Tally's free plan?</summary>
                 <div class="fmstr-cmp-tvt-faqs__a">
-                  Yes. Native payments ship on Tally's free tier with no volume cap. Typeform ties payments to Stripe on
-                  paid plans only, so the free tier cannot accept money. Formester also allows payment collection on the
-                  free plan.
+                  Yes. Native payments are included on Tally's free plan. Typeform includes payments on paid plans only.
+                  Formester also allows payment collection on the free plan.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
@@ -3264,26 +3250,23 @@
               <details class="fmstr-cmp-tvt-faqs__item">
                 <summary class="fmstr-cmp-tvt-faqs__q">Does Tally have AI form generation?</summary>
                 <div class="fmstr-cmp-tvt-faqs__a">
-                  No. Typeform ships Typeform AI on Basic and above (prompt-based only). Formester ships an AI form
-                  generator on the free plan that accepts a prompt, a question list, or a PDF.
+                  Yes. Tally AI can generate forms from a description, including questions, logic and calculations.
+                  Formester also offers free AI form generation from a prompt, question list or PDF.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
                 <summary class="fmstr-cmp-tvt-faqs__q">Where does Formester fit in this comparison?</summary>
                 <div class="fmstr-cmp-tvt-faqs__a">
-                  Formester is the middle option: modern editor without Typeform's price jumps, AI form generator Tally
-                  does not have, offline forms Tally does not ship, unlimited responses on free, and native Stripe plus
-                  PayPal payments. Not the pick if you need Typeform-grade conversational polish. For HIPAA, Formester
-                  signs a BAA on the Enterprise plan.
+                  Formester is worth considering if you need unlimited free responses, AI form creation from an existing
+                  PDF, payment collection and automated follow-ups.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
                 <summary class="fmstr-cmp-tvt-faqs__q">How do I migrate from Typeform to Tally or Formester?</summary>
                 <div class="fmstr-cmp-tvt-faqs__a">
-                  Export existing forms and responses as CSV from Typeform (paid plans allow this). Rebuild the form in
-                  Tally by dragging blocks, or in Formester by pasting the question list into the AI generator to
-                  auto-build it. Redirect the old Typeform URL with a 301 to preserve inbound links. A single-form
-                  migration usually takes under 30 minutes.
+                  Save a copy of your existing responses, then rebuild your form using Formester’s AI form creator or
+                  drag-and-drop builder. Test the new form and update any links, embeds and integrations that pointed to
+                  the old one.
                 </div>
               </details>
               <details class="fmstr-cmp-tvt-faqs__item">
@@ -3318,7 +3301,7 @@
                 Try Formester before you renew Typeform
               </h2>
               <p class="fmstr-cmp-tvt-cta__sub">
-                Free includes the AI form creator, 100 responses a month, and offline forms. Two minutes to sign up, no
+                Free includes the AI form creator, unlimited responses, and offline forms. Two minutes to sign up, no
                 credit card.
               </p>
 
@@ -3532,7 +3515,7 @@ useJsonld([
             name: 'Is Tally really free?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Yes, and unusually so. Tally's free tier ships unlimited forms, unlimited submissions, payments, e-signatures, conditional logic, calculations, and integrations with Google Sheets, Notion, Airtable, Zapier, and Make. The main paywalled items are removing branding, custom domains, drop-off analytics, and unlimited file uploads (the free plan caps individual files at 10 MB). Those live on Pro at $24/mo.",
+              text: "Yes. Tally's free plan gives unlimited forms, unlimited submissions, native payments, e-signatures, conditional logic, and Google Sheets, Notion, Airtable, and Zapier integrations at $0. The paid Pro tier ($24/mo billed yearly) mostly unlocks branding removal, custom domains, unlimited file uploads, and drop-off analytics.",
               '@type': 'Answer',
             },
           },
@@ -3540,7 +3523,7 @@ useJsonld([
             name: 'How does Tally compare to Typeform on features?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Tally gives you more raw functionality on free (payments, signatures, unlimited responses, integrations). Typeform gives you a more polished conversational format, one-question-per-page UX, and Typeform AI on paid tiers. Typeform's brand feel is stronger; Tally's price-to-features ratio is better. For most transactional forms, Tally covers the ground. For customer-facing surveys and quizzes where feel matters, Typeform tends to win.",
+              text: 'Tally includes unlimited responses, payments, e-signatures and AI form generation on its free plan. Typeform focuses on conversational forms and surveys, with response limits that vary by plan.',
               '@type': 'Answer',
             },
           },
@@ -3548,7 +3531,7 @@ useJsonld([
             name: 'Which one is cheaper, Tally or Typeform?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Tally, by a wide margin. Tally Pro is $24/mo (around $20/mo yearly) and unlocks the full paid feature set. Typeform's comparable tier is Business at $91/mo yearly with a 10,000 response cap. Typeform Basic starts at $28/mo yearly but only allows 100 responses per month. Even Typeform's Plus at $56/mo yearly caps at 1,000 responses. Tally is materially cheaper for any real workload.",
+              text: "Tally is cheaper for teams that live on the free tier. Once you need branding removal or custom domains, Tally Pro is $24/mo billed yearly ($29/mo billed monthly). Typeform's cheapest paid tier is Basic at $28/mo yearly, but branding removal only opens on Plus at $56/mo. So Tally is meaningfully cheaper for the same real-world need.",
               '@type': 'Answer',
             },
           },
@@ -3556,7 +3539,7 @@ useJsonld([
             name: 'Does Tally have HIPAA compliance?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'No. Tally does not offer HIPAA compliance on any tier, including Business at $74/mo. Teams collecting patient data can use Formester, which supports HIPAA with a signed BAA on its Enterprise plan, or Typeform Enterprise (custom contract).',
+              text: 'No. Tally does not offer HIPAA on any tier. Typeform ships HIPAA on Enterprise. Formester is GDPR, UK GDPR, and CCPA compliant, and signs a BAA for HIPAA on its Enterprise plan. For patient data today, pick Formester Enterprise or Typeform Enterprise.',
               '@type': 'Answer',
             },
           },
@@ -3564,7 +3547,7 @@ useJsonld([
             name: 'Is Typeform better than Tally for surveys?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "For customer-facing surveys where completion rate is the KPI, Typeform's one-question-per-page format tends to produce higher completion than Tally's scroll layout. For internal surveys, structured feedback, or anything long-form, Tally reads faster because respondents see the shape of the form up front. Match the format to the audience and the length.",
+              text: "Typeform is designed for surveys and quizzes where completion rate depends on feel. The one-question-per-page format, keyboard navigation, and animated transitions are still the reference implementation. Tally works fine for short surveys but does not match Typeform's polish on longer conversational flows.",
               '@type': 'Answer',
             },
           },
@@ -3572,15 +3555,7 @@ useJsonld([
             name: "Can I collect payments on Tally's free plan?",
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Payments are one of the features Tally ships on the free tier, alongside e-signatures, conditional logic, and unlimited submissions. Stripe is the primary integration. Typeform, in contrast, gates payment collection to paid tiers.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Which has better templates, Tally or Typeform?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Typeform has the larger and more visually polished library at 800+ templates, organized by use case. Tally publishes a smaller curated gallery without a marketed template count. If a template-first workflow matters to you, Typeform wins. If you plan to build most forms from scratch or with AI, the gap does not matter.',
+              text: "Yes. Native payments are included on Tally's free plan. Typeform includes payments on paid plans only. Formester also allows payment collection on the free plan.",
               '@type': 'Answer',
             },
           },
@@ -3588,7 +3563,7 @@ useJsonld([
             name: 'Which is better for lead capture, Tally or Typeform?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Depends on the intent. High-intent, form-in-a-page style capture (contact us, demo requests, waitlists) works fine on either, and Tally is cheaper. Marketing-funnel lead capture where you want conversational qualification, video embeds, and polished outcome pages leans Typeform, though at higher cost. For B2B teams routing leads into CRM, both integrate with Zapier and native webhooks.',
+              text: 'For lead capture volume, Tally wins on cost (unlimited submissions on free). For lead capture quality on branded landing pages, Typeform wins on conversion polish once you can afford Plus at $56/mo. Formester sits between: unlimited responses on free plus drop-off analytics included.',
               '@type': 'Answer',
             },
           },
@@ -3596,7 +3571,7 @@ useJsonld([
             name: 'Does Tally have AI form generation?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'No. Tally has not shipped an AI form generator. Typeform ships Typeform AI on Basic and above. Formester ships an AI generator on the free tier that accepts a prompt, a question list, or a PDF as input.',
+              text: 'Yes. Tally AI can generate forms from a description, including questions, logic and calculations. Formester also offers free AI form generation from a prompt, question list or PDF.',
               '@type': 'Answer',
             },
           },
@@ -3604,7 +3579,7 @@ useJsonld([
             name: 'Where does Formester fit in this comparison?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Formester sits between Tally and Typeform on price and above both on AI. The free plan matches Tally's generosity (unlimited forms, unlimited responses, payments) and adds an AI generator that accepts a prompt, a question list, or a PDF as input. The Personal tier is $12/mo yearly, and Business is $45/mo yearly with offline forms and native Stripe plus PayPal. For HIPAA, Formester signs a BAA on the Enterprise plan.",
+              text: 'Formester is worth considering if you need unlimited free responses, AI form creation from an existing PDF, payment collection and automated follow-ups.',
               '@type': 'Answer',
             },
           },
@@ -3612,15 +3587,7 @@ useJsonld([
             name: 'How do I migrate from Typeform to Tally or Formester?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Export your existing typeforms and responses as CSV from within Typeform. Rebuild the form in the destination product (Tally uses a Notion-style block editor; Formester's AI generator can take a question list or PDF and produce the form for you). Set up a 301 redirect from the old Typeform URL to preserve inbound links. A single-form migration typically takes 20 to 45 minutes end to end.",
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What are the best alternatives to Tally and Typeform in 2026?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'The short list most teams shortlist alongside Tally and Typeform: Formester (AI-first, unlimited free plan, offline forms), Jotform (largest template library, HIPAA on Gold), Google Forms (free, Google Workspace-native, limited features), and Microsoft Forms (Microsoft 365-native). Pick based on where your source of truth already lives and which features are non-negotiable.',
+              text: 'Save a copy of your existing responses, then rebuild your form using Formester’s AI form creator or drag-and-drop builder. Test the new form and update any links, embeds and integrations that pointed to the old one.',
               '@type': 'Answer',
             },
           },

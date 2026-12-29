@@ -54,7 +54,7 @@ publishedAt: "2026-08-20T05:14:54.996Z"
 <tr><td>SurveyMonkey</td><td>Limited free tier</td><td>$30/user/mo (3-seat min)</td><td>AI on paid</td><td>Formal business research</td><td>4.4/5 (23,901 reviews)</td></tr>
 <tr><td>Qualtrics</td><td>3 surveys, 500 total responses</td><td>$420/mo (billed yearly)</td><td>AI on paid</td><td>Academic and enterprise research</td><td>4.4/5 (3,017 reviews)</td></tr>
 <tr><td>Typeform</td><td>10 responses/mo</td><td>$39/mo</td><td>Both on free</td><td>Completion on long forms</td><td>4.5/5 (1,017 reviews)</td></tr>
-<tr><td>Tally</td><td>Unlimited (fair use) + logic</td><td>$29/mo</td><td>Multi-page, no native AI</td><td>Document-style free questionnaires</td><td>4.5/5 (305 reviews)</td></tr>
+<tr><td>Tally</td><td>Unlimited (fair use) + logic</td><td>$29/mo</td><td>Multi-page, AI form builder</td><td>Document-style free questionnaires</td><td>4.5/5 (305 reviews)</td></tr>
 <tr><td>Jotform</td><td>5 forms, 100 submissions/mo</td><td>$39/mo</td><td>Both on free</td><td>Question type depth</td><td>4.7/5 (5,426 reviews)</td></tr>
 <tr><td>Google Forms</td><td>Free with a Google account</td><td>Bundled with Workspace</td><td>Classic only</td><td>Simple internal questionnaires</td><td>No standalone profile</td></tr>
 <tr><td>Microsoft Forms</td><td>200 responses/form</td><td>Bundled with M365</td><td>Copilot on paid M365</td><td>Microsoft organisations</td><td>4.4/5 (476 reviews)</td></tr>
@@ -235,7 +235,7 @@ publishedAt: "2026-08-20T05:14:54.996Z"
 <table>
 <thead><tr><th>Strengths</th><th>Weaknesses</th></tr></thead>
 <tbody>
-<tr><td>Unlimited forms and responses on free under fair use</td><td>No native AI questionnaire generator</td></tr>
+<tr><td>Unlimited forms and responses on free under fair use</td><td>Custom domains start on Pro</td></tr>
 <tr><td>Conditional logic and calculations included free</td><td>Tally branding stays until Pro at $29/mo</td></tr>
 <tr><td>Flat team pricing with unlimited members on Pro</td><td>Lighter built-in analytics than survey specialists</td></tr>
 <tr><td>Fast document-style editing</td><td>No offline capture or HIPAA BAA</td></tr>
@@ -256,7 +256,7 @@ publishedAt: "2026-08-20T05:14:54.996Z"
 
 <p><strong>Best for:</strong> creators and small teams who need free conditional logic and unlimited responses in a clean editor.</p>
 
-<p><strong>The catch:</strong> you do not get built-in AI generation, offline mode, or deep survey analytics, and branding removal costs more than Formester Personal.</p>
+<p><strong>The catch:</strong> you do not get offline mode or deep survey analytics, and branding removal costs more than Formester Personal.</p>
 
 <p><strong>G2 rating:</strong> 4.5/5, from 305 reviews. Praised for its free tier and simple editor.</p>
 

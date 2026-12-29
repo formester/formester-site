@@ -1273,9 +1273,6 @@
                   Paste your question list into Formester's AI generator, or upload the survey as a PDF. It drafts the
                   fields, types, and logic in about half a minute; you fix the wording and add your branding.
                 </p>
-                <p class="fmstr-cmp-qua-switch__hint">
-                  <strong>Time:</strong> 10 to 20 minutes per form for a typical 10-field form.
-                </p>
               </article>
               <article class="fmstr-cmp-qua-switch__step">
                 <span class="fmstr-cmp-qua-switch__num" aria-hidden="true">3</span>
@@ -1641,7 +1638,7 @@
                 <div class="fmstr-cmp-qua-faqs__a">
                   Yes. Export responses as CSV or SPSS from the Data &amp; Analysis tab, and export the survey structure
                   as a QSF file. In Formester, either paste the question list into the AI generator or rebuild in the
-                  drag-and-drop builder. Most single-survey migrations finish in 20-30 minutes.
+                  drag-and-drop builder.
                 </div>
               </details>
               <details class="fmstr-cmp-qua-faqs__item">
@@ -2064,7 +2061,7 @@ useJsonld([
             name: 'Is there a free Qualtrics alternative?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Yes. Formester's free plan gives you unlimited forms, unlimited responses, AI form generator, quiz auto-scoring, drop-off analytics, and payment collection at $0/month with no per-user seat charge. Qualtrics's free account is limited to 1 survey and 100 total responses (not per month), which is only useful for evaluation.",
+              text: "Yes. Formester's free plan gives you unlimited forms, unlimited responses, AI form generator, quiz auto-scoring, drop-off analytics, and payment collection at $0/month with no per-user seat charge. Qualtrics's free account allows 3 active surveys with up to 30 questions each and 500 responses, which works for evaluation but not for production volume.",
               '@type': 'Answer',
             },
           },
@@ -2080,7 +2077,7 @@ useJsonld([
             name: 'Which is better for students or academic research?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "For a simple class project or student survey, Formester's free plan (unlimited responses) will outperform Qualtrics's free tier (100 total responses, not per month). For thesis-level academic research that needs IRB approval and panel recruitment, Qualtrics ResearchXM remains the specialized tool of choice.",
+              text: "For a simple class project or student survey, Formester's free plan (unlimited responses) outgrows Qualtrics's free tier (500 responses, 3 active surveys) the moment a survey takes off. For thesis-level academic research that needs IRB approval and panel recruitment, Qualtrics ResearchXM remains the specialized tool of choice.",
               '@type': 'Answer',
             },
           },
@@ -2088,7 +2085,7 @@ useJsonld([
             name: 'Can I export my Qualtrics surveys and responses into Formester?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Export Qualtrics responses as CSV or SPSS from the reporting panel, and export survey structure as QSF. In Formester, either paste the question list into the AI generator or rebuild in the drag-and-drop builder. Most single-survey migrations finish in 20-30 minutes.',
+              text: 'Yes. Export responses as CSV or SPSS from the Data & Analysis tab, and export the survey structure as a QSF file. In Formester, either paste the question list into the AI generator or rebuild in the drag-and-drop builder.',
               '@type': 'Answer',
             },
           },
@@ -2105,22 +2102,6 @@ useJsonld([
             '@type': 'Question',
             acceptedAnswer: {
               text: 'Formester ships drop-off analytics, response tagging, and quiz scoring on the free plan. It does not ship the full text analytics + sentiment + theme extraction suite that Qualtrics XM Discover provides. For that, either export Formester responses to a BI tool (Power BI, Looker, Tableau) or use Qualtrics XM Discover directly.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Is Qualtrics really that expensive?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: "Public pricing isn't published, and quotes vary by seat count, response volume, and industry. Reddit and G2 reviews consistently mention CoreXM starting around $1,500/user/year for small teams, escalating with add-ons (ResearchXM, XM Discover, EmployeeXM). Formester's Business plan at $49/month covers 25 team seats, so per-seat cost is under $2/month at that team size.",
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'What do Reddit users say about Qualtrics alternatives?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: "The r/AskStatistics thread that ranks #2 for 'qualtrics alternatives' recommends LimeSurvey (open source), SurveyMonkey (mainstream), and Google Forms (simple). Formester wasn't in that thread but sits between LimeSurvey and SurveyMonkey on price-to-feature: hosted like SurveyMonkey, unlimited free like LimeSurvey, ships AI generator that neither does.",
               '@type': 'Answer',
             },
           },

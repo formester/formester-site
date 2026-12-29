@@ -2948,9 +2948,6 @@
                   Formstack form, or upload the questions list. The generator drafts the structure with field types and
                   validation. Add conditional logic in the rule builder, edit the labels, and apply your branding.
                 </p>
-                <p class="fmstr-cmp-jvf-switch__hint">
-                  <strong>Time:</strong> 10 to 20 minutes per form for a typical 10-field form.
-                </p>
               </article>
               <article class="fmstr-cmp-jvf-switch__step">
                 <span class="fmstr-cmp-jvf-switch__num" aria-hidden="true">3</span>
@@ -3320,7 +3317,6 @@
                 <div class="fmstr-cmp-jvf-faqs__a">
                   Formstack's builder UI is easier for a first-time user. Jotform is more feature-dense with a steeper
                   learning curve. Simple forms ship faster with Formstack. Complex forms benefit from Jotform's depth.
-                  Formester sits in the middle, modern builder, no learning curve, no feature ceiling.
                 </div>
               </details>
               <details class="fmstr-cmp-jvf-faqs__item">
@@ -3359,9 +3355,9 @@
               <details class="fmstr-cmp-jvf-faqs__item">
                 <summary class="fmstr-cmp-jvf-faqs__q">What about response caps?</summary>
                 <div class="fmstr-cmp-jvf-faqs__a">
-                  Formstack has no free plan, so the entry Forms plan at $83/month billed annually is where response
-                  counting starts. Jotform's submission caps at Bronze ($34/mo) and Silver ($39/mo) are more generous
-                  per dollar for smaller teams. Formester's free plan has unlimited responses, so caps aren't a factor.
+                  Formstack's Forms plan starts at $83/month billed annually and stores up to 1,000 submissions per form
+                  at a time. Jotform allows 1,000 monthly submissions on Bronze ($34/mo) and 2,500 on Silver ($39/mo),
+                  both billed annually. Formester's free plan includes unlimited responses.
                 </div>
               </details>
               <details class="fmstr-cmp-jvf-faqs__item">
@@ -3369,19 +3365,17 @@
                   Is Formester a good alternative to both Jotform and Formstack?
                 </summary>
                 <div class="fmstr-cmp-jvf-faqs__a">
-                  For most teams, yes. Formester ships a real free plan (Formstack has none), pricing scales more
-                  predictably than Jotform's, and the AI form creator accepts prompt, question list, or PDF (more input
-                  types than either). Not the right pick if you specifically need HIPAA below an Enterprise plan,
-                  Salesforce-native forms, Formstack's bundled document generation and e-sign, or Jotform's 20,000+
-                  template library.
+                  Formester is worth considering if you need unlimited free forms and responses, AI form creation and
+                  automated workflows. Compare the integrations, document generation and compliance requirements your
+                  team needs before choosing.
                 </div>
               </details>
               <details class="fmstr-cmp-jvf-faqs__item">
                 <summary class="fmstr-cmp-jvf-faqs__q">How do I switch from Jotform or Formstack to Formester?</summary>
                 <div class="fmstr-cmp-jvf-faqs__a">
-                  Export existing forms + responses as CSV (both support this on paid plans). Rebuild in Formester using
-                  the AI generator with the exported form as input, or drag-and-drop from scratch. Repoint form URLs
-                  with a 301 to preserve inbound links. Most teams finish a single-form migration in under 30 minutes.
+                  Save a copy of your existing responses, then rebuild your form using Formester’s AI form creator or
+                  drag-and-drop builder. Test the new form and update any links, embeds and integrations that pointed to
+                  the old one.
                 </div>
               </details>
             </div>
@@ -3585,42 +3579,58 @@ useJsonld([
         '@type': 'FAQPage',
         mainEntity: [
           {
-            name: 'Is Jotform or Formstack better?',
+            name: 'Is Jotform better than Formstack for beginners?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Depends on the job. Jotform for depth, templates, cheapest HIPAA. Formstack for enterprise Salesforce workflows and unified Forms + Documents + Sign.',
+              text: "Formstack's builder UI is easier for a first-time user. Jotform is more feature-dense with a steeper learning curve. Simple forms ship faster with Formstack. Complex forms benefit from Jotform's depth.",
               '@type': 'Answer',
             },
           },
           {
-            name: 'Is Jotform cheaper than Formstack?',
+            name: 'Which is cheaper: Jotform or Formstack?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: "Yes. Jotform Bronze is $34 a month billed yearly, and Formstack's entry Forms plan is $83 a month billed yearly.",
+              text: "Jotform's Bronze at $34/month gives you 1,000 monthly submissions. Formstack's entry Forms plan is $83/month billed annually ($99/month monthly) with 25 forms. Formester's free plan gives unlimited responses at $0, so cost is only a factor when you need paid Formester features like removing branding ($12/mo Personal) or API access ($45/mo Business), both billed yearly.",
               '@type': 'Answer',
             },
           },
           {
-            name: 'Which has HIPAA compliance?',
+            name: 'Do Jotform and Formstack both offer free plans?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Both, and so does Formester, which is HIPAA compliant with a signed BAA on its Enterprise plan. Jotform offers HIPAA on Gold ($99/mo yearly) and above with a signed BAA. Formstack offers HIPAA as an add-on on the Forms and Suite plans, and includes PCI/HIPAA-compliant solutions on Salesforce Solutions.',
+              text: "Only Jotform. Jotform Starter caps at 5 forms and 100 submissions/month. Formstack has no free plan, only a 14-day free trial. Formester's free plan has no limit on forms or responses.",
               '@type': 'Answer',
             },
           },
           {
-            name: 'Which has better Salesforce integration?',
+            name: 'Can I use Jotform for HIPAA-compliant forms?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Formstack. Native, deep, includes write-back logic and workflow triggers.',
+              text: 'Yes, on the Gold plan ($99/mo yearly) and above with a signed BAA. Silver, Bronze, and Starter tiers do not support HIPAA. Formstack offers HIPAA as an add-on on the Forms and Suite plans, and includes PCI/HIPAA-compliant solutions on Salesforce Solutions. Formester signs a BAA for HIPAA on its Enterprise plan. For patient data, use Jotform Gold or Enterprise, a Formstack plan with HIPAA enabled, or Formester Enterprise.',
               '@type': 'Answer',
             },
           },
           {
-            name: 'Does Formstack have a permanent free plan?',
+            name: 'What about response caps?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'No, only a 14-day trial. Jotform (100 subs/mo free) has a permanent free plan.',
+              text: "Formstack's Forms plan starts at $83/month billed annually and stores up to 1,000 submissions per form at a time. Jotform allows 1,000 monthly submissions on Bronze ($34/mo) and 2,500 on Silver ($39/mo), both billed annually. Formester's free plan includes unlimited responses.",
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Is Formester a good alternative to both Jotform and Formstack?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Formester is worth considering if you need unlimited free forms and responses, AI form creation and automated workflows. Compare the integrations, document generation and compliance requirements your team needs before choosing.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'How do I switch from Jotform or Formstack to Formester?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Save a copy of your existing responses, then rebuild your form using Formester’s AI form creator or drag-and-drop builder. Test the new form and update any links, embeds and integrations that pointed to the old one.',
               '@type': 'Answer',
             },
           },

@@ -2928,9 +2928,6 @@
                   Forms form, or upload the questions list. The generator drafts the structure with field types and
                   validation. Add conditional logic in the rule builder, edit the labels, and apply your branding.
                 </p>
-                <p class="fmstr-cmp-tvg-switch__hint">
-                  <strong>Time:</strong> 10 to 20 minutes per form for a typical 10-field form.
-                </p>
               </article>
               <article class="fmstr-cmp-tvg-switch__step">
                 <span class="fmstr-cmp-tvg-switch__num" aria-hidden="true">3</span>
@@ -3301,7 +3298,7 @@
                 <div class="fmstr-cmp-tvg-faqs__a">
                   Google Forms's builder UI is easier for a first-time user. Typeform is more feature-dense with a
                   steeper learning curve. Simple forms ship faster with Google Forms. Complex forms benefit from
-                  Typeform's depth. Formester sits in the middle, modern builder, no learning curve, no feature ceiling.
+                  Typeform's depth.
                 </div>
               </details>
               <details class="fmstr-cmp-tvg-faqs__item">
@@ -3325,10 +3322,10 @@
               <details class="fmstr-cmp-tvg-faqs__item">
                 <summary class="fmstr-cmp-tvg-faqs__q">Can I use Typeform for HIPAA-compliant forms?</summary>
                 <div class="fmstr-cmp-tvg-faqs__a">
-                  Yes, on Typeform's Enterprise plan, which includes HIPAA. Google Forms is HIPAA eligible through
-                  Google Workspace Business and Enterprise with a signed BAA. Formester signs a BAA for HIPAA on its
+                  Yes, on Typeform's Enterprise plan, which includes HIPAA. Google Forms can be used for HIPAA through
+                  Google Workspace with a signed BAA. Formester signs a BAA for HIPAA on its
                   <a href="https://formester.com/enterprise/">Enterprise plan</a>. For patient data, use Typeform
-                  Enterprise, Google Workspace Business/Enterprise with a BAA, or Formester Enterprise with a BAA.
+                  Enterprise, Google Workspace with a BAA, or Formester Enterprise with a BAA.
                 </div>
               </details>
               <details class="fmstr-cmp-tvg-faqs__item">
@@ -3351,10 +3348,8 @@
                   Is Formester a good alternative to both Typeform and Google Forms?
                 </summary>
                 <div class="fmstr-cmp-tvg-faqs__a">
-                  For most teams, yes. Formester's free plan is more usable than Google Forms's, pricing scales more
-                  predictably than Typeform's, and the AI form creator accepts prompt, question list, or PDF (more input
-                  types than either). Not the right pick if you specifically need 800+ templates or Google Forms's
-                  conversational polish.
+                  Formester is worth considering if you need unlimited free responses, file uploads without requiring
+                  clients to sign in, and electronic signatures. You can also turn an existing PDF into an online form.
                 </div>
               </details>
               <details class="fmstr-cmp-tvg-faqs__item">
@@ -3362,9 +3357,9 @@
                   How do I switch from Typeform or Google Forms to Formester?
                 </summary>
                 <div class="fmstr-cmp-tvg-faqs__a">
-                  Export existing forms + responses as CSV (both support this on paid plans). Rebuild in Formester using
-                  the AI generator with the exported form as input, or drag-and-drop from scratch. Repoint form URLs
-                  with a 301 to preserve inbound links. Most teams finish a single-form migration in under 30 minutes.
+                  Save a copy of your existing responses, then rebuild your form using Formester’s AI form creator or
+                  drag-and-drop builder. Test the new form and update any links, embeds and integrations that pointed to
+                  the old one.
                 </div>
               </details>
             </div>
@@ -3573,42 +3568,58 @@ useJsonld([
         '@type': 'FAQPage',
         mainEntity: [
           {
-            name: 'Is Typeform or Google Forms better?',
+            name: 'Is Typeform better than Google Forms for beginners?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Typeform for design polish and completion rate on customer-facing surveys. Google Forms for free internal team polls and speed.',
+              text: "Google Forms's builder UI is easier for a first-time user. Typeform is more feature-dense with a steeper learning curve. Simple forms ship faster with Google Forms. Complex forms benefit from Typeform's depth.",
               '@type': 'Answer',
             },
           },
           {
-            name: 'Is Google Forms really free forever?',
+            name: 'Which is cheaper: Typeform or Google Forms?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Yes. Unlimited forms and unlimited responses with any Google account.',
+              text: 'Google Forms is free with any Google account and has no monthly response cap. Typeform Free is limited to 10 responses per month, and Typeform Basic starts at $28 per month billed annually. Formester Free also gives unlimited responses at $0, so cost is only a factor when you need paid Formester features like removing branding (Personal, $12 to $13 per month) or API access (Business, $45 to $49 per month).',
               '@type': 'Answer',
             },
           },
           {
-            name: 'Which has better free plan?',
+            name: 'Do Typeform and Google Forms both offer free plans?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Google Forms by infinite margin. Typeform caps free at 10 responses/month.',
+              text: 'Yes. Typeform Free gives you unlimited typeforms but caps at 10 responses per month. Google Forms is free with any Google account, with no form or response cap beyond your Google Drive storage. Formester Free has no limit on forms or responses.',
               '@type': 'Answer',
             },
           },
           {
-            name: 'Which is easier to use?',
+            name: 'Can I use Typeform for HIPAA-compliant forms?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Google Forms if you already use Google Workspace. Typeform for a smoother survey-tool onboarding.',
+              text: "Yes, on Typeform's Enterprise plan, which includes HIPAA. Google Forms can be used for HIPAA through Google Workspace with a signed BAA. Formester signs a BAA for HIPAA on its Enterprise plan. For patient data, use Typeform Enterprise, Google Workspace with a BAA, or Formester Enterprise with a BAA.",
               '@type': 'Answer',
             },
           },
           {
-            name: 'Can I collect payments?',
+            name: 'What about response caps?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Typeform on Plus plan and above ($50/mo). Google Forms does not offer native payments.',
+              text: "Google Forms does not cap monthly responses; it is only bounded by your Google Drive storage. Typeform's free plan is capped at 10 responses per month, and paid Typeform tiers scale response caps by price. Formester's free plan has unlimited responses, so caps are not a factor.",
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'Is Formester a good alternative to both Typeform and Google Forms?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Formester is worth considering if you need unlimited free responses, file uploads without requiring clients to sign in, and electronic signatures. You can also turn an existing PDF into an online form.',
+              '@type': 'Answer',
+            },
+          },
+          {
+            name: 'How do I switch from Typeform or Google Forms to Formester?',
+            '@type': 'Question',
+            acceptedAnswer: {
+              text: 'Save a copy of your existing responses, then rebuild your form using Formester’s AI form creator or drag-and-drop builder. Test the new form and update any links, embeds and integrations that pointed to the old one.',
               '@type': 'Answer',
             },
           },
