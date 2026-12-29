@@ -317,12 +317,14 @@
                 <div class="fmstr-cmp-far-hiw__step">
                   <span class="fmstr-cmp-far-hiw__num" aria-hidden="true">2</span>
                   <div class="fmstr-cmp-far-hiw__copy">
-                    <h3 class="fmstr-cmp-far-hiw__h3">A reminder lands in their inbox</h3>
+                    <h3 class="fmstr-cmp-far-hiw__h3">
+                      Can Formester automatically remind clients who haven't finished their intake form?
+                    </h3>
                     <p class="fmstr-cmp-far-hiw__body">
-                      If the email field is filled and the form is not submitted within your chosen window (24 hours, 3
-                      days, 7 days), Formester sends an automated reminder. The email links to a pre-filled resume URL.
-                      The user clicks, lands back on the form with their previous answers intact, and finishes. You
-                      write the reminder copy once. Formester sends it on every qualifying abandonment.
+                      Yes. If a client enters their email address but doesn't submit the form within your chosen time
+                      frame (24 hours, 3 days or 7 days), Formester automatically sends a reminder. The email includes a
+                      link that opens the form with their previous answers already filled in, so they can continue where
+                      they left off.
                     </p>
                   </div>
                   <div class="fmstr-cmp-far-hiw__visual" aria-hidden="true">

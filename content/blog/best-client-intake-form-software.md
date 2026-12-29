@@ -28,7 +28,7 @@ publishedAt: "2026-08-20T05:15:01.954Z"
 
 <div class="tldr">
 <p>Quick answer</p>
-<p><strong>Best overall for client intake: Formester.</strong> It is HIPAA compliant with a signed BAA on the Enterprise plan, gives you unlimited forms and responses on the free plan, collects a deposit (Stripe or PayPal) and an e-signature in the same intake form, and sends welcome emails and reminders through built-in workflows.</p>
+<p><strong>Best overall for client intake: Formester.</strong> Its free plan includes unlimited forms and responses. Agencies onboarding new clients every month can collect project details, files, deposits (Stripe or PayPal) and e-signatures in one form. Built-in workflows send welcome emails, follow-up questionnaires and automatic reminders. HIPAA compliance is available on Enterprise with a signed BAA.</p>
 <ul>
 <li><strong>Best overall client intake form software:</strong> Formester, unlimited responses and basic conditional logic free, paid plans from $13/mo</li>
 <li><strong>Best for HIPAA-compliant intake:</strong> Formester Enterprise, with a signed BAA, for healthcare, therapy and other practices collecting health information</li>
@@ -51,7 +51,7 @@ publishedAt: "2026-08-20T05:15:01.954Z"
 <table>
 <thead><tr><th>Tool</th><th>Best for</th><th>Free plan</th><th>Paid from (monthly)</th><th>Type</th><th>G2 rating</th></tr></thead>
 <tbody>
-<tr><td><a href="/use-case/client-onboarding/">Formester</a> (top pick)</td><td>Most service businesses, plus healthcare, therapy and legal practices that need HIPAA-compliant intake (signed BAA on Enterprise)</td><td>Unlimited forms and responses</td><td>$13/mo</td><td>Form builder</td><td>4.7/5 (14 reviews)</td></tr>
+<tr><td><a href="/intake-form/">Formester</a> (top pick)</td><td>Most service businesses, plus healthcare, therapy and legal practices that need HIPAA-compliant intake (signed BAA on Enterprise)</td><td>Unlimited forms and responses</td><td>$13/mo</td><td>Form builder</td><td>4.7/5 (14 reviews)</td></tr>
 <tr><td>Jotform</td><td>Profession-specific templates and HIPAA on Gold</td><td>5 forms, 100 submissions/mo</td><td>$39/mo</td><td>Form builder</td><td>4.7/5 (5,426 reviews)</td></tr>
 <tr><td>Fillout</td><td>Teams whose client records live in Airtable or Notion</td><td>1,000 responses/mo</td><td>$19/mo</td><td>Form builder</td><td>4.6/5 (30 reviews)</td></tr>
 <tr><td>Typeform</td><td>Intake that doubles as a polished first impression</td><td>10 responses/mo</td><td>$39/mo</td><td>Form builder</td><td>4.5/5 (1,017 reviews)</td></tr>
