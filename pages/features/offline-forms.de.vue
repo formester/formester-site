@@ -283,6 +283,8 @@ const c5_cards = [
     body: 'Dokumentieren Sie Vor-Ort-Termine, Sicherheitsprüfungen und Anlagenaudits an Orten ohne Netzabdeckung. Fotos und Antworten bleiben sicher auf dem Gerät, bis sie hochgeladen werden.',
     mockHtml:
       "<div style='display:flex;flex-direction:column;gap:7px;'><div style='display:flex;align-items:center;gap:8px;font-size:11px;line-height:1.1;color:#101828;'><span style='font-weight:600;'>Checkliste</span><span style='margin-left:auto;color:#697586;'>12 / 12 erledigt</span></div><div style='display:flex;align-items:center;gap:8px;font-size:9.5px;line-height:1;'><span style='font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:3px 8px;'>Auf dem Gerät gespeichert</span></div></div>",
+    link: lp('/inspection-form-builder/'),
+    linkText: 'Prüfprotokoll erstellen',
     icon: null,
   },
 ]

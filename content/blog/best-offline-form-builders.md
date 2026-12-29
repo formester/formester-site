@@ -528,7 +528,7 @@ min-width: 145px;
 <div class="fmstr-cmp-bof-body__row">
 <div>
 <p class="fmstr-cmp-bof-body__block-title">How offline works</p>
-<p class="fmstr-cmp-bof-body__p">Formester forms cache in the browser. The respondent fills the form with no internet; every answer is saved locally and queued. Everything uploads automatically once the device reconnects. <a href="/features/offline-forms/">See how offline forms work →</a></p>
+<p class="fmstr-cmp-bof-body__p">Formester forms cache in the browser. The respondent fills the form with no internet; every answer is saved locally and queued. Everything uploads automatically once the device reconnects. <a href="/features/offline-forms/">See how offline forms work →</a> If your team does site visits, you can also create an <a href="/inspection-form-builder/">offline inspection form</a>.</p>
 </div>
 <div>
 <p class="fmstr-cmp-bof-body__block-title">Key features</p>

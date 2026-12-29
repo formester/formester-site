@@ -310,7 +310,7 @@ min-width: 145px;
 <div class="fmstr-cmp-bfs-body__row">
 <div>
 <p class="fmstr-cmp-bfs-body__block-title">How it handles the use case</p>
-<p class="fmstr-cmp-bfs-body__p">Forms cache in the browser; respondents fill with no signal; data + photos queue locally; everything syncs on reconnect (<a href="/features/offline-forms/">see how offline forms work</a>). Photo capture, e-signatures, and file uploads all work offline.</p>
+<p class="fmstr-cmp-bfs-body__p">Forms cache in the browser; respondents fill with no signal; data + photos queue locally; everything syncs on reconnect (<a href="/features/offline-forms/">see how offline forms work</a>). Photo capture, e-signatures, and file uploads all work offline. For site or vehicle checks, start with our free <a href="/inspection-form-builder/">inspection form builder</a>.</p>
 </div>
 <div>
 <p class="fmstr-cmp-bfs-body__block-title">Key features</p>

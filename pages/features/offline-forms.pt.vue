@@ -279,6 +279,8 @@ const c5_cards = [
     body: 'Documente visitas técnicas, verificações de segurança e auditorias de ativos em locais sem cobertura. Fotos e respostas ficam seguras no dispositivo até serem enviadas.',
     mockHtml:
       "<div style='display:flex;flex-direction:column;gap:7px;'><div style='display:flex;align-items:center;gap:8px;font-size:11px;line-height:1.1;color:#101828;'><span style='font-weight:600;'>Checklist</span><span style='margin-left:auto;color:#697586;'>12 / 12 concluídos</span></div><div style='display:flex;align-items:center;gap:8px;font-size:9.5px;line-height:1;'><span style='font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:3px 8px;'>Salvo no dispositivo</span></div></div>",
+    link: lp('/inspection-form-builder/'),
+    linkText: 'Criar um formulário de inspeção',
     icon: null,
   },
 ]
