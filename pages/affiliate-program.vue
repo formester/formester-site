@@ -1,8 +1,8 @@
 <template>
   <div>
     <HeroRowLayout
-      title="Become Affiliate!"
-      description="Turn your online presence into a source of income. Share Formester, the smarter form builder, and earn 30% recurring commissions for lifetime!"
+      title="Become a Formester affiliate"
+      description="Turn your online presence into a source of income. Share Formester, the smarter form builder, and earn a 30% recurring commission for up to 12 months on every paying customer you refer."
       :buttons="c0_buttons"
       :titleParts="c0_titleParts"
       :button="c0_button"
@@ -49,7 +49,7 @@ const c0_clickTriggers = [
   },
   {
     id: 1800,
-    text: 'Instant earnings',
+    text: 'Free to join',
   },
 ]
 const c0_heroImage = {
@@ -396,8 +396,8 @@ const c3_itemList = [
   {
     id: 2169,
     title: 'Recurring income',
-    description: 'Earn 30% commission every month for up to a year for each paid referral.',
-    description_markdown: 'Earn 30% commission every month for lifetime!',
+    description: 'Earn 30% commission every month for up to 12 months on each paid referral.',
+    description_markdown: 'Earn 30% commission every month for up to 12 months on each paid referral.',
     icon: null,
     cardImage: {
       id: 3550,
@@ -521,8 +521,17 @@ const c4_faqList = [
   {
     id: 1338,
     header: 'How quickly can I start earning?',
-    body: 'You can sign up in under a minute and get your unique affiliate link immediately.',
-    body_markdown: 'You can sign up in under a minute and get your unique affiliate link immediately.',
+    body: 'You can sign up in under a minute and share your unique affiliate link right away. You start earning when someone you refer upgrades to a paid plan.',
+    body_markdown:
+      'You can sign up in under a minute and share your unique affiliate link right away. You start earning when someone you refer upgrades to a paid plan.',
+    list: [],
+  },
+  {
+    id: 1340,
+    header: 'How and when do I get paid?',
+    body: 'Each commission is approved 30 days after the sale. We pay approved commissions every month through PayPal, once you have earned at least $50.',
+    body_markdown:
+      'Each commission is approved 30 days after the sale. We pay approved commissions every month through PayPal, once you have earned at least $50.',
     list: [],
   },
   {
@@ -546,7 +555,7 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-05-05T05:39:59.116Z',
+      content: '2026-12-28T21:31:06.000Z',
     },
     {
       hid: 'description',

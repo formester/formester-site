@@ -38,6 +38,9 @@
 
             <div v-show="openId === item.id" class="faq-answer">
               {{ item.answer }}
+              <NuxtLink v-if="item.linkText && item.linkUrl" :to="item.linkUrl" class="faq-answer-link">{{
+                item.linkText
+              }}</NuxtLink>
             </div>
           </div>
         </div>
@@ -56,6 +59,7 @@ const props = defineProps({
   badge: { type: String, default: undefined },
   title: { type: [String, Array], default: null },
   description: { type: String, default: null },
+  // Answers are shown as plain text. Set linkText and linkUrl on an item to end its answer with a link.
   faqList: { type: Array, default: () => [] },
   ctaButton: { type: Object, default: null },
   background: { type: String, default: '' },
@@ -308,5 +312,10 @@ const toggle = (id) => {
   font-size: var(--fs-sm);
   line-height: var(--lh-lg);
   padding-right: 3rem;
+}
+
+.faq-answer-link {
+  color: var(--violet-500);
+  text-decoration: underline;
 }
 </style>

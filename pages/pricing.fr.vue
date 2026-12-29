@@ -135,7 +135,9 @@ const faqs = [
   },
   {
     header: 'Avez-vous un programme de parrainage ou d’affiliation ?',
-    body: 'Oui. C’est un programme sur invitation. Si vous souhaitez y participer, contactez notre support.',
+    body: 'Oui. Tout le monde peut rejoindre gratuitement notre programme d’affiliation. Vous touchez une commission récurrente de 30 % pendant 12 mois maximum pour chaque client payant que vous recommandez.',
+    linkText: 'Rejoindre le programme d’affiliation',
+    linkUrl: '/affiliate-program/',
   },
   {
     header: 'Proposez-vous des réductions pour les ONG et les écoles ?',

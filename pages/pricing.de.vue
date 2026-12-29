@@ -146,7 +146,9 @@ const faqs = [
   {
     id: 10,
     header: 'Gibt es ein Empfehlungs- oder Partnerprogramm?',
-    body: 'Ja. Die Teilnahme ist nur auf Einladung möglich. Wenn Sie Zugang möchten, wenden Sie sich an unseren Support.',
+    body: 'Ja. An unserem Partnerprogramm kann jeder kostenlos teilnehmen. Sie erhalten bis zu 12 Monate lang 30 % wiederkehrende Provision für jeden zahlenden Kunden, den Sie empfehlen.',
+    linkText: 'Am Partnerprogramm teilnehmen',
+    linkUrl: '/affiliate-program/',
   },
   {
     id: 11,

@@ -116,8 +116,10 @@ const faqs = [
     body: 'No. HIPAA compliance and the signed BAA are only on the Enterprise plan. The Free, Personal, and Business plans are not covered by a BAA, so do not use them to collect protected health information (PHI). Contact us for an Enterprise quote.',
   },
   {
-    header: 'Is there an referral/affiliate program?',
-    body: "Yes we do. It's an invite only program. If you need access to this please reach out to our support.",
+    header: 'Is there a referral or affiliate program?',
+    body: 'Yes. Anyone can join our affiliate program for free. You earn a 30% recurring commission for up to 12 months on every paid customer you refer.',
+    linkText: 'Join the affiliate program',
+    linkUrl: '/affiliate-program/',
   },
   {
     header: 'Do you offer discount for NGO and School?',
@@ -138,7 +140,8 @@ const meta = computed(() => {
     type: 'website',
     url: 'https://formester.com/pricing/',
     title: 'Pricing that feels just right',
-    description: 'Formester pricing: a free plan with unlimited forms and responses, then Personal from $12/mo and Business from $45/mo billed yearly. Compare plans and limits.',
+    description:
+      'Formester pricing: a free plan with unlimited forms and responses, then Personal from $12/mo and Business from $45/mo billed yearly. Compare plans and limits.',
     mainImage: 'https://formester.com/formester-logo-meta-image.png',
     mainImageAlt: 'Formester Logo',
   }

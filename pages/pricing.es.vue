@@ -132,7 +132,9 @@ const faqs = [
   },
   {
     header: '¿Tienen programa de referidos o afiliados?',
-    body: 'Sí. Es un programa solo por invitación. Si quieres acceso, escribe a nuestro equipo de soporte.',
+    body: 'Sí. Cualquiera puede unirse gratis a nuestro programa de afiliados. Ganas una comisión recurrente del 30 % durante un máximo de 12 meses por cada cliente de pago que recomiendes.',
+    linkText: 'Únete al programa de afiliados',
+    linkUrl: '/affiliate-program/',
   },
   {
     header: '¿Ofrecen descuentos a ONG y escuelas?',
