@@ -400,7 +400,7 @@ const answersRows = [
     body: 'Attach a PDF or a photo of your checklist in the box at the top of this page. AI turns the questions into fields your team can fill in on a phone.',
     bullets: [
       { text: 'Check the questions and change anything you like before you publish.' },
-      { text: 'No checklist yet? Our inspection report template also comes as a blank PDF and a Word file.' },
+      { text: 'No checklist yet? Our inspection report template also comes as a blank PDF.' },
     ],
     link: '/templates/inspection-report-template/',
     linkText: 'Get the inspection report template',

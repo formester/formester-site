@@ -414,7 +414,7 @@ const answersRows = [
     bullets: [
       { text: 'Prüfen Sie die Fragen und ändern Sie vor dem Veröffentlichen, was Sie möchten.' },
       {
-        text: 'Noch keine Checkliste? Unsere Vorlage für ein Prüfprotokoll gibt es auch als leeres PDF und als Word-Datei, auf Englisch.',
+        text: 'Noch keine Checkliste? Unsere Vorlage für ein Prüfprotokoll gibt es auch als leeres PDF, auf Englisch.',
       },
     ],
     link: lp('/templates/inspection-report-template/'),

@@ -412,7 +412,7 @@ const answersRows = [
     bullets: [
       { text: 'Revisa las preguntas y cambia lo que quieras antes de publicar.' },
       {
-        text: '¿Aún no tienes una lista? Nuestra plantilla de informe de inspección también viene en PDF en blanco y en Word, en inglés.',
+        text: '¿Aún no tienes una lista? Nuestra plantilla de informe de inspección también viene en PDF en blanco, en inglés.',
       },
     ],
     link: lp('/templates/inspection-report-template/'),

@@ -416,7 +416,7 @@ const answersRows = [
     bullets: [
       { text: 'Vérifiez les questions et changez ce que vous voulez avant de publier.' },
       {
-        text: 'Pas encore de liste ? Notre modèle de rapport d’inspection existe aussi en PDF vierge et en fichier Word, en anglais.',
+        text: 'Pas encore de liste ? Notre modèle de rapport d’inspection existe aussi en PDF vierge, en anglais.',
       },
     ],
     link: lp('/templates/inspection-report-template/'),

@@ -411,7 +411,7 @@ const answersRows = [
     bullets: [
       { text: 'Confira as perguntas e mude o que quiser antes de publicar.' },
       {
-        text: 'Ainda não tem um checklist? Nosso modelo de relatório de inspeção também vem em PDF em branco e em Word, em inglês.',
+        text: 'Ainda não tem um checklist? Nosso modelo de relatório de inspeção também vem em PDF em branco, em inglês.',
       },
     ],
     link: lp('/templates/inspection-report-template/'),
