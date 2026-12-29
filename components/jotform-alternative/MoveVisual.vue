@@ -34,6 +34,7 @@ defineProps({
 
 <style scoped>
 .jot-visual {
+  container-type: inline-size;
   display: flex;
   flex-direction: column;
   gap: var(--space-3);
@@ -121,7 +122,10 @@ defineProps({
   .jot-visual {
     padding: var(--space-3);
   }
+}
 
+/* Narrow box: phones, and the two-column layout on tablets. */
+@container (max-width: 280px) {
   .jot-visual__item {
     flex-wrap: wrap;
   }
