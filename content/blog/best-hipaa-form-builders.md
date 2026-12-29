@@ -299,7 +299,7 @@ publishedAt: "2026-08-20T05:15:14.664Z"
 
 <p>A WordPress plugin such as WPForms works differently from the tools above. Entries are stored in your own WordPress database, so the plugin vendor never holds your data and does not sign a BAA. WPForms Pro lists at $399 a year, with a first-year discount.</p>
 
-<p>That puts all of HIPAA on you. Your web host must sign a BAA. Many general WordPress hosts won't. Atlantic.Net is one that does: its <a href="https://www.atlantic.net/hipaa-compliant-wordpress-hosting/">HIPAA compliant WordPress hosting</a> comes with a BAA and encrypted daily backups. It starts at about $624/mo on a 12-month term, so it suits larger practices more than a small clinic. The site also needs encryption, access control and logging, and notification emails must not include patient answers. For most clinics it is simpler to build the form in a HIPAA compliant form builder that signs a BAA and embed it on the WordPress page.</p>
+<p>That puts all of HIPAA on you. Your web host must sign a BAA. Many general WordPress hosts won't, so look for <a href="https://www.atlantic.net/hipaa-compliant-wordpress-hosting/">HIPAA compliant cloud hosting</a> that includes one. The site also needs encryption, access control and logging, and notification emails must not include patient answers. For most clinics it is simpler to build the form in a HIPAA compliant form builder that signs a BAA and embed it on the WordPress page.</p>
 
 <h2 id="choose">How to choose the best HIPAA compliant form builder</h2>
 
