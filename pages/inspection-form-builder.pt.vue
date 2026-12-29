@@ -256,10 +256,10 @@ const templateCards = [
 
 const sampleTitle = plain('Um exemplo de formulário de inspeção e o motivo de cada pergunta')
 const sampleDescription =
-  'Quem não esteve no local precisa conseguir ler o relatório e saber o que estava errado e quem está resolvendo. O exemplo está em inglês.'
+  'Quem não esteve no local precisa conseguir ler o relatório e saber o que estava errado e quem está resolvendo.'
 const sampleParts = [
   {
-    image: 'd443cac6f20c37b4_sample-1-checklist',
+    image: '82453358c46507ae_sample-1-checklist-pt',
     height: 1235,
     alt: 'Início de um relatório de inspeção feito no Formester para um depósito, com um item não conforme no checklist',
     questions: [
@@ -278,7 +278,7 @@ const sampleParts = [
     ],
   },
   {
-    image: '95748ed8a9ee6007_sample-2-findings',
+    image: '2b3af71d5411740d_sample-2-findings-pt',
     height: 1235,
     alt: 'Um problema no relatório de inspeção, com o local, o que o inspetor viu, a gravidade, quem vai resolver e o prazo',
     questions: [
@@ -297,7 +297,7 @@ const sampleParts = [
     ],
   },
   {
-    image: '910fb1f245514aa5_sample-3-sign-off',
+    image: 'd44aca3c1ea7e24c_sample-3-sign-off-pt',
     height: 1235,
     alt: 'Final do relatório de inspeção, com upload de fotos, o resultado geral e as assinaturas do inspetor e do responsável pelo local',
     questions: [

@@ -261,10 +261,10 @@ const templateCards = [
 
 const sampleTitle = plain('Un exemple de formulaire d’inspection, et la raison de chaque question')
 const sampleDescription =
-  'Une personne qui n’était pas sur place doit pouvoir lire le rapport et savoir ce qui n’allait pas et qui s’en occupe. L’exemple est en anglais.'
+  'Une personne qui n’était pas sur place doit pouvoir lire le rapport et savoir ce qui n’allait pas et qui s’en occupe.'
 const sampleParts = [
   {
-    image: 'd443cac6f20c37b4_sample-1-checklist',
+    image: 'cf62956db0643a71_sample-1-checklist-fr',
     height: 1235,
     alt: 'Haut d’un rapport d’inspection créé dans Formester pour un entrepôt, avec un point non conforme dans la liste',
     questions: [
@@ -283,7 +283,7 @@ const sampleParts = [
     ],
   },
   {
-    image: '95748ed8a9ee6007_sample-2-findings',
+    image: '0542ad61ecf3d060_sample-2-findings-fr',
     height: 1235,
     alt: 'Un constat du rapport d’inspection, avec le lieu du problème, ce que l’inspecteur a vu, sa gravité, la personne chargée de la réparation et la date limite',
     questions: [
@@ -302,7 +302,7 @@ const sampleParts = [
     ],
   },
   {
-    image: '910fb1f245514aa5_sample-3-sign-off',
+    image: '246c48df4898af75_sample-3-sign-off-fr',
     height: 1235,
     alt: 'Fin du rapport d’inspection, avec un import de photos, le résultat global et les signatures de l’inspecteur et du responsable du site',
     questions: [

@@ -260,10 +260,10 @@ const templateCards = [
 
 const sampleTitle = plain('Ein Beispiel für ein Prüfprotokoll, mit dem Grund für jede Frage')
 const sampleDescription =
-  'Auch wer nicht vor Ort war, soll im Protokoll lesen können, was nicht in Ordnung war und wer es behebt. Das Beispiel ist auf Englisch.'
+  'Auch wer nicht vor Ort war, soll im Protokoll lesen können, was nicht in Ordnung war und wer es behebt.'
 const sampleParts = [
   {
-    image: 'd443cac6f20c37b4_sample-1-checklist',
+    image: '807350c7972c5fc2_sample-1-checklist-de',
     height: 1235,
     alt: 'Anfang eines Prüfprotokolls in Formester, ausgefüllt für ein Lager, mit einem nicht bestandenen Punkt in der Checkliste',
     questions: [
@@ -282,7 +282,7 @@ const sampleParts = [
     ],
   },
   {
-    image: '95748ed8a9ee6007_sample-2-findings',
+    image: '4644be59dd18c112_sample-2-findings-de',
     height: 1235,
     alt: 'Ein Mangel im Prüfprotokoll mit Ort, Beschreibung, Schweregrad, zuständiger Person und Frist',
     questions: [
@@ -301,7 +301,7 @@ const sampleParts = [
     ],
   },
   {
-    image: '910fb1f245514aa5_sample-3-sign-off',
+    image: '3bb510f82d7c8526_sample-3-sign-off-de',
     height: 1235,
     alt: 'Ende des Prüfprotokolls mit Foto-Upload, Gesamtergebnis und Unterschriften der prüfenden Person und der Standortleitung',
     questions: [
