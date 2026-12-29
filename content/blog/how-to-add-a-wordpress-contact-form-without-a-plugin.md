@@ -95,7 +95,7 @@ There is another way to add the form to WordPress. You can paste the shared URL 
 
 Make sure your form is already published before you paste the link. If the form is not published, the embed will not load.
 
-Both methods work well. Choose the one that feels easier for you.
+Both methods work well. Choose the one that feels easier for you. If you also have a website outside WordPress, here are [five ways to create a contact form](/blog/how-to-create-a-contact-form/).
 
 ### Final Thoughts
 

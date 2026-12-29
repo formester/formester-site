@@ -274,6 +274,8 @@ const c4_cards = [
     tagColor: 'blue',
     title: 'Kontaktformulare, die auf der Seite bleiben',
     body: 'Setzen Sie ein Kontaktformular auf Ihre Kontaktseite, damit man Sie direkt dort erreicht. Die Nachrichten landen sofort in Formester.',
+    link: '/blog/how-to-create-a-contact-form/',
+    linkText: 'Kontaktformular erstellen (Englisch)',
     mockHtml: null,
     icon: null,
   },

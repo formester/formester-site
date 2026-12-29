@@ -49,7 +49,7 @@ Benefits of using a form builder:
 
 ## What type of forms can you create with a form builder?
 
-- Contact forms: Contact forms are among the most common types of forms created using form builders. These forms enable website visitors to get in touch with businesses, ask questions, request information, or provide feedback. By capturing leads and inquiries directly from your website, contact forms serve as valuable communication channels for fostering customer engagement and generating potential sales opportunities.
+- Contact forms: [Contact forms](/blog/contact-forms-101-lead-generation-user-engagement-more/) are among the most common types of forms created using form builders. These forms enable website visitors to get in touch with businesses, ask questions, request information, or provide feedback. By capturing leads and inquiries directly from your website, contact forms serve as valuable communication channels for fostering customer engagement and generating potential sales opportunities.
 
 - Order forms: For businesses selling products or services online, order forms are essential tools for facilitating purchases and collecting customer information. With a form builder, you can create custom order forms that allow customers to select products, specify quantities, and provide shipping and payment details, streamlining the checkout process and enhancing the overall shopping experience.
 

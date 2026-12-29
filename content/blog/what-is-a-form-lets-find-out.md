@@ -30,7 +30,7 @@ Now, you might be wondering, "Why should I care about forms?" Great question! Fo
 
 **Overview of Various Forms**
 
-Forms aren't one-size-fits-all; they come in different shapes and sizes. From the humble contact form on a website to the intricate survey asking about your favourite ice cream flavour, forms adapt to the situation. We'll take a look at [different types of forms](/blog/single-page-vs-multi-page-forms/), exploring how each form serves a unique purpose in our online interactions.
+Forms aren't one-size-fits-all; they come in different shapes and sizes. From the humble [contact form](/blog/contact-forms-101-lead-generation-user-engagement-more/) on a website to the intricate survey asking about your favourite ice cream flavour, forms adapt to the situation. We'll take a look at [different types of forms](/blog/single-page-vs-multi-page-forms/), exploring how each form serves a unique purpose in our online interactions.
 
 ## Evolution of Online Forms
 

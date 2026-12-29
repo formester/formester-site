@@ -89,7 +89,7 @@ section[class^="fmstr-cmp-"], section[class*=" fmstr-cmp-"] {
 }
 </style>
 
-<p class="fmstr-blog-lead">If you have a contact form, an opt-in widget, or a custom HTML form on your site, you can route every submission straight into a Google Sheet without a database, a Zapier subscription, or a paid backend. Three free methods get you there. Two need code. One does not.</p>
+<p class="fmstr-blog-lead">If you have a <a href="/blog/how-to-create-a-contact-form/">contact form</a>, an opt-in widget, or a custom HTML form on your site, you can route every submission straight into a Google Sheet without a database, a Zapier subscription, or a paid backend. Three free methods get you there. Two need code. One does not.</p>
 
 <p class="fmstr-blog-lead">This guide gives you the working Apps Script (paste-ready), the no-code path, and a side-by-side comparison so you know which one to pick before you start.</p>
 

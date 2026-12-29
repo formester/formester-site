@@ -154,7 +154,7 @@ publishedAt: "2026-08-20T05:14:15.957Z"
 
 <p><strong>Best for:</strong> developers who want to write their own form markup and skip the backend entirely.</p>
 
-<p><strong>The catch:</strong> 50 free submissions a month is enough to build against, but one busy contact form on a public site can pass it. If the form matters, budget for Personal at $10 from the start.</p>
+<p><strong>The catch:</strong> 50 free submissions a month is enough to build against, but one busy <a href="/blog/how-to-create-a-contact-form/">contact form</a> on a public site can pass it. If the form matters, budget for Personal at $10 from the start.</p>
 
 <p><strong>G2 rating:</strong> 3.0/5, from just 3 reviews, a sample far too small to mean anything in either direction. Judge it on the product.</p>
 
