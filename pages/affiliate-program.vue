@@ -529,8 +529,9 @@ const c4_faqList = [
   {
     id: 1340,
     header: 'How and when do I get paid?',
-    body: 'We pay approved commissions every month through PayPal, once you have earned at least $50.',
-    body_markdown: 'We pay approved commissions every month through PayPal, once you have earned at least $50.',
+    body: 'Each commission is approved 30 days after the sale. We pay approved commissions every month through PayPal, once you have earned at least $50.',
+    body_markdown:
+      'Each commission is approved 30 days after the sale. We pay approved commissions every month through PayPal, once you have earned at least $50.',
     list: [],
   },
   {
