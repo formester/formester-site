@@ -160,6 +160,11 @@ export default defineNuxtConfig({
     '/blog/why-formester-is-the-best-google-forms-alternative/': {
       redirect: { to: '/google-forms-alternative/', statusCode: 301 },
     },
+    // Older NPS overview merged into the NPS survey guide (Dec 2026).
+    // Static output only emits a meta-refresh; Amplify holds the real 301.
+    '/blog/net-promoter-score-survey/': {
+      redirect: { to: '/blog/how-to-make-a-net-promoter-score-survey/', statusCode: 301 },
+    },
     // Our HIPAA Trust Center is hosted by Accountable. Static output only emits a meta-refresh;
     // the real redirect must be an Amplify custom rule.
     '/trust/': {

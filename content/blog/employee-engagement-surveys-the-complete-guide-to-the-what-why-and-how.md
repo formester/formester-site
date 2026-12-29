@@ -265,7 +265,7 @@ It is an important metric as it is reflective of what's causing disengagement an
 
 ### 4. Employee Net Promoter Score (eNPS)
 
-This metric is built around the concept of Net Promoter Score (NPS).
+This metric is built around the concept of [Net Promoter Score (NPS)](/blog/how-to-make-a-net-promoter-score-survey/).
 
 Net Promoter Score (NPS) is a metric used to assess customer loyalty, satisfaction, and enthusiasm toward a company.
 

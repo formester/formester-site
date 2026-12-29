@@ -100,7 +100,7 @@ publishedAt: "2026-06-05T02:14:37.000Z"
 
 <ul>
 <li><strong>1 to 5:</strong> the default and the right answer for most satisfaction and quality questions. Five points is enough to separate happy from unhappy, and it fits on a phone screen.</li>
-<li><strong>0 to 10:</strong> the Net Promoter Score range. Label 0 "Not at all likely" and 10 "Extremely likely", ask "How likely are you to recommend us to a friend or colleague?", and score 9 and 10 as promoters, 7 and 8 as passives, 0 to 6 as detractors. Google Forms will not do that arithmetic; Sheets will.</li>
+<li><strong>0 to 10:</strong> the <a href="/blog/how-to-make-a-net-promoter-score-survey/">Net Promoter Score</a> range. Label 0 "Not at all likely" and 10 "Extremely likely", ask "How likely are you to recommend us to a friend or colleague?", and score 9 and 10 as promoters, 7 and 8 as passives, 0 to 6 as detractors. Google Forms will not do that arithmetic; Sheets will.</li>
 <li><strong>1 to 7:</strong> what most published agreement scales use, with a genuine neutral point in the middle. Use it if you are replicating a survey instrument, otherwise five points collects the same signal with less squinting.</li>
 <li><strong>Even ranges (1 to 4, 1 to 6):</strong> no neutral option, so people are forced to lean one way. Useful when "neither" is the answer you do not want to receive.</li>
 </ul>
