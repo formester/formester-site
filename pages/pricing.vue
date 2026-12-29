@@ -117,7 +117,9 @@ const faqs = [
   },
   {
     header: 'Is there a referral or affiliate program?',
-    body: 'Yes. Anyone can join our affiliate program for free. You earn a 30% recurring commission for up to 12 months on every paid customer you refer. Sign up at formester.com/affiliate-program.',
+    body: 'Yes. Anyone can join our affiliate program for free. You earn a 30% recurring commission for up to 12 months on every paid customer you refer.',
+    linkText: 'Join the affiliate program',
+    linkUrl: '/affiliate-program/',
   },
   {
     header: 'Do you offer discount for NGO and School?',

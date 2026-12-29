@@ -132,7 +132,9 @@ const faqs = [
   },
   {
     header: 'Vocês têm programa de indicação ou de afiliados?',
-    body: 'Sim. Qualquer pessoa pode participar de graça do nosso programa de afiliados. Você ganha uma comissão recorrente de 30% por até 12 meses para cada cliente pagante que indicar. Cadastre-se em formester.com/affiliate-program.',
+    body: 'Sim. Qualquer pessoa pode participar de graça do nosso programa de afiliados. Você ganha uma comissão recorrente de 30% por até 12 meses para cada cliente pagante que indicar.',
+    linkText: 'Participar do programa de afiliados',
+    linkUrl: '/affiliate-program/',
   },
   {
     header: 'Vocês oferecem desconto para ONGs e escolas?',
