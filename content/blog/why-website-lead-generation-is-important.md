@@ -1,10 +1,10 @@
 ---
 slug: "why-website-lead-generation-is-important"
-title: "Why Website Lead Generation Is Important? (And How to Do It Right)"
-description: "Learn powerful lead generation strategies to turn website visitors into potential customers using lead forms, landing pages, and automation tools."
-metaTitle: "Why Website Lead Generation Is Important? "
-metaDescription: "Learn why website lead generation matters and how to capture leads using forms, CTAs, and lead generation strategies to increase your conversion rate."
-keywords: "lead generation,\nleal capture form,\nlead generation form,\nlead generation strategy,\nwebsite lead generation,"
+title: "Why Website Lead Generation Is Important, and How to Generate Leads From Your Website"
+description: "Why website lead generation is important, how to generate and capture leads from your website, and how to check if you get any now."
+metaTitle: "How to Generate Leads From Your Website, and Why It Matters"
+metaDescription: "Learn how to generate leads from your website, capture them with forms, popups and chat, and check how many leads you get now."
+keywords: "website lead generation, generate leads from website, capture leads from your website, get more leads from website, contact form vs lead generation form"
 author: "Harish Kumar"
 authorProfile: "https://www.linkedin.com/in/harish-kumar2424/"
 coverImgAlt: "a blog post cover about why website lead generation is important"
@@ -12,218 +12,193 @@ featured: false
 category: "marketing-and-lead-gen"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_2_d282363034.png","width":1214,"height":630}
 metaImage: []
-jsonld: []
+jsonld: [{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I generate leads from my website?","acceptedAnswer":{"@type":"Answer","text":"Choose a page that already gets visitors, and offer something they want, such as a quote, a discount or a free call. Add a short form so they can ask for it. Reply the same day, and count your leads each month to see if the page is working."}},{"@type":"Question","name":"How can I capture leads from my website for free?","acceptedAnswer":{"@type":"Answer","text":"Make a lead form with a free form builder and add it to your website. Formester's free plan has unlimited forms and responses, and it can send each lead to your email, Google Sheets or Slack. If you don't have a website yet, you can share the form as a link."}},{"@type":"Question","name":"What does getting leads through your website mean?","acceptedAnswer":{"@type":"Answer","text":"Getting leads through your website means that people who visit it share their contact details because they are interested in what you sell. They might fill in a form, start a chat, call or send an email."}},{"@type":"Question","name":"How many leads should a website get?","acceptedAnswer":{"@type":"Answer","text":"There is no right number of leads for every website, because it depends on how many people visit and what you sell. Divide your leads by your visitors each month, then try to beat your own last result."}},{"@type":"Question","name":"Do I need a landing page to get leads from my website?","acceptedAnswer":{"@type":"Answer","text":"No, you can get leads from a service page, a pricing page or a blog post, as long as it has a clear offer and a form. A landing page helps when you run ads, because it can show the visitor only what the ad promised."}}]}]
 createdAt: "2025-04-08T18:58:16.148Z"
-updatedAt: "2025-04-08T23:20:03.649Z"
+updatedAt: "2026-12-28T00:00:00.000Z"
 publishedAt: "2025-04-08T19:21:29.942Z"
 ---
+
 ![a blog post cover about why website lead generation is important](https://formester-strapi.s3.ap-south-1.amazonaws.com/How_to_Make_User_Research_Survey_2_d282363034.png)
 
-**Imagine opening a store that no one walks into**. Feels like a waste, right? That’s exactly what happens when your **[website gets traffic but doesn’t generate any leads](https://www.redevolution.com/blog/the-challenge-of-getting-website-traffic-and-leads)**. It may look great but it doesn’t help you grow.
+<p>People visit your website, look around and leave. If they don't tell you who they are, you can't answer their question or call them back. Website lead generation gives those visitors a reason to leave their details, and a quick way to do it.</p>
 
-In today’s digital first world, your website should be more than just an online brochure. It should work as your top salesperson, capturing potential leads, answering questions, and driving them to take action. 
+<div class="tldr">
+<p><strong>How to get leads from your website</strong></p>
+<ul>
+<li>Pick the page that already gets the most visitors who could buy from you.</li>
+<li>Offer something they want there, such as a price, a booking or a guide.</li>
+<li>Add a short form, and keep your phone number easy to find.</li>
+<li>Send every new lead to one place, and reply the same day.</li>
+<li>Count your leads each month, so you know which page to fix next.</li>
+</ul>
+</div>
 
-We call this process **website lead generation**, and it plays a crucial role in growing any business online.
+<h2 id="what-is-website-lead-generation">What is website lead generation?</h2>
 
-**In this post, you’ll learn:**
-- What lead generation really means
+<p>Website lead generation is the work of turning visitors to your website into people you can contact. A website lead is a person who shares their contact details on your website because they are interested in what you sell. For example, a homeowner reads your page about roof repair and fills in a form to ask for a price. You now have a name, a phone number and a reason to call.</p>
 
-- Why it’s critical for your growth
+<p>Lead generation and lead capture are two parts of the same job. Generating leads means giving visitors a reason to get in touch. Capturing leads means saving their details when they do.</p>
 
-- How to generate more leads through your website
+<h2 id="why-is-website-lead-generation-so-important">Why is website lead generation important?</h2>
 
-- Which tools you can use
+<p>Website lead generation is important because many visitors aren't ready to buy the first time they see your site. If you have a way to contact them, you can still win the sale later.</p>
 
-- Real world examples of success
+<ul>
+<li><strong>You can follow up.</strong> Someone comparing three plumbers today may book next week. If they asked you for a quote, you can call them before they choose.</li>
+<li><strong>Your website can take inquiries when you are closed.</strong> A visitor who finds you on a Sunday evening can leave their details instead of trying the next business.</li>
+<li><strong>You get more from the visitors you already have.</strong> If you pay for ads, every visitor who leaves without a trace is money spent with nothing to follow up on.</li>
+<li><strong>You learn what customers want.</strong> When people tell you which service they need, you can see what to write about and what to sell.</li>
+<li><strong>You keep your own contact list.</strong> A social network can change who sees your posts. A list of people who asked to hear from you stays with your business.</li>
+</ul>
 
-Let’s break it down into simple, easy to understand steps.
+<p>A form can't help much if hardly anyone visits your website. In that case, work on being found first, through search, local listings or ads.</p>
 
-## What is Website Lead Generation?
-**Lead generation** is the process of drawing people to your site. It encourages them to share their contact details, like their name, phone number, or email. This way, you can connect with them later.
+<h2 id="how-to-generate-leads-through-your-website">How to generate leads from your website</h2>
 
-We call these people leads. They’ve shown interest in your product or service and your job is to keep the conversation going.
+<p>To generate leads from your website, give visitors a useful offer on a page they already read, and make the next step clear. Start with one page, so you can see what changes.</p>
 
-**Here’s how they usually turn into paying customers:**
+<h3>1. Choose a website page that already gets visitors</h3>
 
-- They land on your landing page
+<p>A new offer needs people to see it. Open your website statistics and find the page with the most visitors who could become customers. That is often a service, product or pricing page. A popular blog post can work too, if its topic is close to what you sell.</p>
 
-- They see something valuable called a lead magnet
+<h3>2. Offer something your website visitors want</h3>
 
-- They fill out a lead form or generation form
+<p>Few people hand over an email address just to be contacted. They do it to get something, so match the offer to what the page is about. For more offers, see these <a href="/blog/lead-magnet-ideas/">lead magnet ideas</a>.</p>
 
-- You follow up with emails or a call from your sales team
-
-- They make a decision and become a customer
-
-**There are two main types of leads:**
-
-- **Marketing Qualified Leads or MQLs** are people who are interested but not ready to buy yet
-
-- **Sales Qualified Leads or SQLs** are people who are ready to take the next step
-
-### Why is Website Lead Generation So Important
-Let’s get into the reasons why this matters for every business from startups to agencies, from online stores to SaaS platforms.
-
-**1. Brings You Potential Customers**
-Your website runs **24/7**. A solid lead generation strategy makes it work even when you're offline. Instead of chasing customers, you attract potential customers with helpful content and smart calls to action.
-
-**2. Helps You Grow Steadily**
-The more leads you generate, the more chances you get to convert them. And more conversions mean more revenue. No matter if you are in eCommerce, coaching, or consulting, steady lead generation fuels your sales funnel. It also keeps your pipeline full.
-
-**3. Saves Money on Marketing**
-Compared to paid ads and cold calls, capturing leads directly from your website is more cost effective. You’re reaching people who already care about what you offer.
-
-**4. Increase Your Conversion Rate**
-If your website helps people with engaging content, clear CTAs, and **[lead capture forms](/blog/create-lead-capture-form-effectively/)**, your conversion rate will improve. That means more people taking action instead of bouncing.
-
-**5. Gives You Useful Data**
-Every form filled gives you valuable data like what users want, where they come from, and what they care about. This helps your marketing teams improve content, target better, and sell smarter.
-
-**6. Builds Trust and Relationships**
-Just because someone doesn’t buy now doesn’t mean they won’t later. Once they become a lead, you can keep in touch with content marketing and **[automation](/blog/how-to-automate-real-estate-lead-capture-with-online-web-forms/)**. This helps build trust until they are ready to buy.
-
-### How to Generate Leads Through Your Website
-Now that you know the why, here’s the how in simple steps you can start applying today.
-
-**1. Add Lead Capture Forms**
-A **[lead generation form](/templates/categories/lead-generation/)** is the most important part of your site. You don’t need to ask for 10 things, just name, email, and maybe one extra question is enough. With tools like Formester, you can create powerful forms in just minutes.
-
-**2. Use a Lead Magnet**
-Offer something valuable in exchange for your visitors’ contact details. This could be:
-
-- A free eBook or checklist
-
-- A webinar or training session
-
-- A discount coupon
-
-- A free consultation
-
-- A helpful newsletter
-
-This is your **lead magnet**, a gift that encourages people to share their info.
-
-**3. Add Strong Calls to Action**
-Don’t leave visitors guessing. Use clear, action driven calls to action like:
-
-- Download Now
-
-- Get My Free Audit
-
-- Join the Webinar
-
-- Book a Free Demo
-
-Put CTAs across your homepage, blog, sidebars, and every landing page.
-
-**4. Use Exit Intent Popups**
-Just when a visitor is about to leave, a popup can save the day. Try something like: Wait! Want 15 percent off Enter your email below.
-
- This strategy helps capture leads who may have otherwise left forever.
-
-**5. Try Live Chat or Chatbots**
-Some visitors don’t want to fill out a form. A live chat or chatbot gives them quick answers and collects contact details at the same time.
-
-**6. Test and Improve Everything**
-Use **A/B testing** to compare different forms, headlines, or CTAs. A small change in your wording can lead to a big jump in conversion rate.
-
-### Best Lead Generation Tools You Should Use
-**[Here are some tools](/blog/10-best-lead-or-demand-generation-tools-and-software/)** that make lead generation easy for beginners and pros alike:
-
- <table style="width: 100%; border-collapse: collapse; background-color: #2c003e; color: white; font-family: Arial, sans-serif;">
-  <tr style="background-color: #4b0082;">
-    <th style="padding: 12px; border: 1px solid #ffffff;">Tool</th>
-    <th style="padding: 12px; border: 1px solid #ffffff;">Use Case</th>
-  </tr>
-  <tr>
-    <td style="padding: 12px; border: 1px solid #ffffff;">Formester</td>
-    <td style="padding: 12px; border: 1px solid #ffffff;">Create custom forms to capture leads</td>
-  </tr>
-  <tr>
-    <td style="padding: 12px; border: 1px solid #ffffff;">Mailchimp</td>
-    <td style="padding: 12px; border: 1px solid #ffffff;">Send emails and set up marketing automation</td>
-  </tr>
-  <tr>
-    <td style="padding: 12px; border: 1px solid #ffffff;">HubSpot</td>
-    <td style="padding: 12px; border: 1px solid #ffffff;">Track leads and manage your sales funnel</td>
-  </tr>
-  <tr>
-    <td style="padding: 12px; border: 1px solid #ffffff;">Sumo</td>
-    <td style="padding: 12px; border: 1px solid #ffffff;">Use popups and forms to grow your email list</td>
-  </tr>
-  <tr>
-    <td style="padding: 12px; border: 1px solid #ffffff;">Hotjar</td>
-    <td style="padding: 12px; border: 1px solid #ffffff;">See how visitors behave on your site</td>
-  </tr>
-  <tr>
-    <td style="padding: 12px; border: 1px solid #ffffff;">LiveChat</td>
-    <td style="padding: 12px; border: 1px solid #ffffff;">Answer questions and capture data via chat</td>
-  </tr>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Your business</th><th>What to offer</th></tr></thead>
+<tbody>
+<tr><td>Marketing agency</td><td>A free check of the visitor's website</td></tr>
+<tr><td>Online shop</td><td>Money off the first order</td></tr>
+<tr><td>Software company</td><td>A demo or a free trial</td></tr>
+<tr><td>Builder or home repair</td><td>A price for the job</td></tr>
+<tr><td>Consultant or coach</td><td>A free first call</td></tr>
+<tr><td>Real estate agent</td><td>A viewing or a home valuation</td></tr>
+</tbody>
 </table>
+</div>
 
+<p>If you sell homes, you can also <a href="/blog/how-to-automate-real-estate-lead-capture-with-online-web-forms/">automate your real estate lead capture</a>.</p>
 
- ### How to Create a Lead Generation Form
-Creating a lead generation form is super easy and you don’t need any tech skills. Just follow these 3 simple steps:
+<p>The <a href="/templates/website-audit-form/">website audit form</a> below shows how an agency can do it. The visitor gets a free check, and their answers tell the agency what to talk about on the first call.</p>
 
-**1. Create the Form**
-Start by choosing what kind of form you need. It could be a contact form, newsletter signup, or a free consultation request. Use a lead generation tool like Formester to **[create your form in minutes using AI](/ai-form-generator/)** . Just drag and drop fields like:
+![Website audit form asking for the main goal of the website, and whether it works well on phones](https://formester-strapi.s3.ap-south-1.amazonaws.com/b21be0b2f47f3bd8_lead-form-example-08-website-audit.webp)
 
-- Name
+<h3>3. Tell website visitors what to do next</h3>
 
-- Email
+<p>Visitors shouldn't have to search for a way to reach you. Put one clear link or button near the top of the page and another at the end. Name what the person gets, such as a roof repair quote, so they know what happens after they click.</p>
 
-- Phone number
+<h3>4. Reply to website leads the same day</h3>
 
-- Company name
+<p>A lead who asked you for a price may have asked someone else too. Set up an <a href="/features/autoresponder-email/">automatic reply</a> that says when a person will be in touch, then keep to that time. Formester can send automatic replies on its free plan.</p>
 
-- A short message box
+<h3>5. Test one change on your lead page at a time</h3>
 
-Keep the form short and simple. Only ask for the information you really need.
+<p>If your website page gets visitors but few leads, change one thing, such as the offer or the number of questions. Leave it for a few weeks, then compare. If you change everything together, you won't know what helped.</p>
 
-**2. Customize It Your Way**
-Make your form look and feel like your brand. With **[Formester](/)**, you can:
+<h2 id="how-to-capture-leads-from-your-website">How to capture leads from your website</h2>
 
-- Add your logo
+<p>To capture leads from your website, add a form to the pages where people decide, and save every inquiry in one place. Some visitors don't like forms, so give them another way to reach you as well.</p>
 
-- Change colors and fonts
+<h3>Add a lead form to your busiest pages</h3>
 
-- Set up auto reply emails
+<p>A form on your contact page only reaches people who go looking for it. Put one on your homepage, your service pages, your pricing page and at the end of related blog posts too. If you run ads, make a separate <a href="/blog/how-to-create-a-lead-capture-page/">lead capture page</a> for each offer. Ask only for the details you need to reply.</p>
 
-- Use conditional logic to show or hide questions
+<p>To decide what to ask, look at these <a href="/blog/create-lead-capture-form-effectively/">lead generation form examples</a>. You can also start from one of our <a href="/templates/categories/lead-generation/">lead generation templates</a>, or let the <a href="/ai-form-generator/">AI form generator</a> write a first draft.</p>
 
-- Add a lead magnet like a free guide or discount
+<h3>Show a popup form when website visitors are about to leave</h3>
 
-You can also **[integrate it with tools](/integrations/)** your sales team already uses. That way, leads go straight into your system.
+<p>A popup can catch someone who read your page and is about to close it. It can also annoy people if it opens before they have read anything. Exit intent solves this by opening the popup only when the visitor moves the mouse toward the top of the browser. Phones have no mouse, so keep a normal form on the page too.</p>
 
-**3. Embed It on Your Website**
-Once your form is ready, copy the embed code and paste it into any page on your website. You can add it to your homepage, landing page, or blog post. You can also share the form using a direct link or show it in a popup.
+<ol>
+<li>Publish your form in Formester and open the <strong>Embed</strong> tab.</li>
+<li>Under <strong>Embed mode</strong>, choose <strong>Popup</strong>.</li>
+<li>Turn on <strong>Exit intent</strong>.</li>
+<li>Click <strong>View code</strong> and copy the code into your website.</li>
+</ol>
 
-**That’s it**. You’re now ready to collect contact details and turn website visitors into potential leads with a simple lead generation strategy.
+![Embed tab in Formester with website platforms on the left and embed modes such as popup and sidebar on the right](https://formester-strapi.s3.ap-south-1.amazonaws.com/07a7d9e7e86074a0_step-4-embed.webp)
 
-### Real Life Examples That Work
-Here’s how businesses are using lead generation strategies in real life:
+<h3>Offer live chat or a phone number on your website</h3>
 
-**A Marketing Agency**
-They use a free audit generation form right on their landing page. Visitors fill it out and the sales team follows up with helpful advice and a pitch.
+<p>Some visitors want an answer before they share their details. Live chat works well if someone is there to answer. If nobody is, a chat box that stays silent is worse than none, so show your phone number and opening hours instead. Write down the name and number of each caller, because they are leads too.</p>
 
-**An Online Store**
-They offer 10 percent off in exchange for your email. That’s a perfect lead magnet to kickstart a new customer relationship.
+<h3>Save every website lead in one place</h3>
 
-**A SaaS Company**
-Visitors can book a demo through a lead form. After they sign up, they receive personalized emails from the sales team powered by marketing automation.
+<p>Leads get lost when some are in an inbox and others are on paper. Pick one place, such as a spreadsheet or a CRM (a tool that keeps track of customers and sales). Then connect your form to it.</p>
 
-### Final Thoughts
-Your website shouldn’t just sit there. It should work for you. A **strong lead generation strategy** turns traffic into growth.
+<p>On Formester's free plan, you can send new leads to Google Sheets, Slack, Mailchimp or GoHighLevel. The <a href="/integrations/hubspot/">HubSpot connection</a> starts on the Personal plan, at $13 a month. Salesforce and Pipedrive need the Business plan, at $49 a month.</p>
 
-**Here’s your quick action list:**
-- Add a form
+<h2 id="contact-form-vs-lead-generation-form">Contact form vs lead generation form</h2>
 
-- Offer something valuable
+<p>A contact form lets anyone send you a message. A lead generation form is for people who may want to buy, and it gives them something in return for their details.</p>
 
-- Guide visitors with clear CTAs
+<div class="table-wrap">
+<table>
+<thead><tr><th>Compare</th><th>Contact form</th><th>Lead form</th></tr></thead>
+<tbody>
+<tr><td><strong>Who uses it</strong></td><td>Anyone with a question</td><td>People interested in buying</td></tr>
+<tr><td><strong>They get</strong></td><td>An answer</td><td>A quote, guide or demo</td></tr>
+<tr><td><strong>It asks</strong></td><td>Name, email, message</td><td>What you need to follow up</td></tr>
+<tr><td><strong>Where</strong></td><td>Contact page</td><td>Service pages, ads, popups</td></tr>
+</tbody>
+</table>
+</div>
 
-- Use tools like Formester
+<p>If you have a small website, one <a href="/templates/contact-form/">contact form</a> with a topic question is enough to begin with. When someone picks sales as the topic, treat that message as a lead. Add a separate lead form once you have a specific offer, like a free quote.</p>
 
-- Test and improve your flow
+<h2 id="do-you-get-leads-through-your-website">Do you get leads through your website? How to check</h2>
 
-Want a fast no code way to start **[Try Formester](https://app.formester.com/users/sign_up)**. You can get started for free and easily capture leads without any hassle.
+<p>You get leads through your website if people who saw it fill in a form, start a chat, call or email because they may want to buy. To find out how many you get:</p>
+
+<ol>
+<li>List every way to reach you on the site: forms, chat, phone and email.</li>
+<li>Count last month's messages and calls from people asking about what you sell. Leave out spam and people selling to you.</li>
+<li>Divide that number by the month's visitors. If 1,000 people visited and 10 became leads, 1% of visitors became leads.</li>
+<li>Do the same next month and compare. Your own past numbers are a better guide than another company's.</li>
+</ol>
+
+<p>If you get no leads through your website, check these first:</p>
+
+<ul>
+<li><strong>The form works.</strong> Fill it in yourself on a phone, and make sure the message reaches you.</li>
+<li><strong>Visitors can find the form.</strong> Open your busiest page and look for a way to get in touch without scrolling back.</li>
+<li><strong>The form isn't too long.</strong> Formester's <a href="/features/form-analytics/">form analytics</a> show the page of the form where people give up.</li>
+<li><strong>You know where leads come from.</strong> Save the ad or email that brought each visitor with <a href="/blog/how-to-track-form-conversions-using-hidden-form-fields/">hidden form fields</a>.</li>
+</ul>
+
+<h2 id="best-lead-generation-tools-you-should-use">Tools for website lead generation</h2>
+
+<p>You can start website lead generation with a form and a spreadsheet. Add another tool only when you have a problem it solves.</p>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Job</th><th>Tool to try</th></tr></thead>
+<tbody>
+<tr><td>Collect leads with forms and popups</td><td>Formester. The free plan has unlimited forms and responses, and it can show or hide questions based on an answer.</td></tr>
+<tr><td>Email your leads</td><td><a href="https://mailchimp.com/pricing/marketing/" target="_blank" rel="nofollow noopener">Mailchimp</a>. The free plan covers up to 250 contacts.</td></tr>
+<tr><td>Keep track of each lead</td><td><a href="https://www.hubspot.com/products/crm" target="_blank" rel="nofollow noopener">HubSpot CRM</a>. The free version is for up to two users.</td></tr>
+<tr><td>See where visitors click and stop</td><td><a href="https://clarity.microsoft.com/" target="_blank" rel="nofollow noopener">Microsoft Clarity</a>. It is free.</td></tr>
+<tr><td>Chat with visitors</td><td><a href="https://www.livechat.com/pricing/" target="_blank" rel="nofollow noopener">LiveChat</a>. It is paid, with a 14-day free trial.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>For more options, compare these <a href="/blog/10-best-lead-or-demand-generation-tools-and-software/">lead generation tools</a>, or see which other apps have a <a href="/integrations/">Formester integration</a>.</p>
+
+<div style="background:linear-gradient(135deg,#7f56d9 0%,#6941c6 100%);padding:32px 28px;margin:36px 0;border-radius:12px;color:#ffffff;font-family:inherit;text-align:center;">
+<p style="margin:0 0 12px 0;font-size:18px;font-weight:700;color:#ffffff;font-family:inherit;">Start getting leads from your website</p>
+<p style="margin:0 0 20px 0;font-size:14px;line-height:1.55;color:#f4ebff;font-family:inherit;">Make a short form, put it on your busiest page and get an email for every new lead. Formester's free plan has unlimited forms and responses.</p>
+<a href="https://app.formester.com/users/sign_up" style="display:inline-block;padding:12px 24px;background:#ffffff;color:#6941c6;text-decoration:none;font-weight:700;border-radius:9999px;font-family:inherit;">Try Formester free</a>
+<p style="margin:12px 0 0 0;font-size:13px;color:#e9d7fe;font-family:inherit;">Free forever · No credit card · {{teamCount}} teams</p>
+</div>
+
+<section class="faq">
+<h2>Frequently asked questions</h2>
+<details><summary>How do I generate leads from my website?</summary><div>Choose a page that already gets visitors, and offer something they want, such as a quote, a discount or a free call. Add a short form so they can ask for it. Reply the same day, and count your leads each month to see if the page is working.</div></details>
+<details><summary>How can I capture leads from my website for free?</summary><div>Make a lead form with a free form builder and add it to your website. Formester's free plan has unlimited forms and responses, and it can send each lead to your email, Google Sheets or Slack. If you don't have a website yet, you can share the form as a link.</div></details>
+<details><summary>What does getting leads through your website mean?</summary><div>Getting leads through your website means that people who visit it share their contact details because they are interested in what you sell. They might fill in a form, start a chat, call or send an email.</div></details>
+<details><summary>How many leads should a website get?</summary><div>There is no right number of leads for every website, because it depends on how many people visit and what you sell. Divide your leads by your visitors each month, then try to beat your own last result.</div></details>
+<details><summary>Do I need a landing page to get leads from my website?</summary><div>No, you can get leads from a service page, a pricing page or a blog post, as long as it has a clear offer and a form. A landing page helps when you run ads, because it can show the visitor only what the ad promised.</div></details>
+</section>

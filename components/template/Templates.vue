@@ -211,7 +211,7 @@
         <FaqSection
           v-if="isV2 && !searchActive && faqs.length"
           badge="FAQ"
-          :title="`${activeCategory.name} templates — frequently asked questions`"
+          :title="`${activeCategory.name} templates: frequently asked questions`"
           :faq-list="faqs"
           :description-fallback="false"
           centered

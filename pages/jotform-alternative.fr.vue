@@ -175,7 +175,7 @@ const comparison = {
           label: 'Logique conditionnelle',
           ours: [
             { text: 'Logique conditionnelle', href: lp('/features/conditional-logic/') },
-            ' dès Personal. Absente de Free',
+            ' pour afficher ou masquer des questions avec Free. Règles ET/OU et sauts de page dès Personal',
           ],
           theirs: 'Toutes les offres, y compris Free',
         },
@@ -230,7 +230,7 @@ const comparison = {
           ours: [
             'Free : Slack, ',
             { text: 'Notion (en anglais)', href: lp('/integrations/notion/') },
-            ', Zapier, Mailchimp et 1 feuille Google Sheets. Business ajoute HubSpot et Salesforce. ',
+            ', Zapier, Mailchimp et 1 feuille Google Sheets. Personal ajoute HubSpot et Business ajoute Salesforce. ',
             { text: 'Voir toutes les intégrations', href: lp('/integrations/') },
           ],
           theirs: 'Plus de 200 intégrations',
@@ -302,7 +302,7 @@ const reasons = {
 const pickGuide = {
   heading: 'Formester ou Jotform : lequel choisir ?',
   intro:
-    'Formester est l’alternative à Jotform à choisir si vous ne voulez aucun plafond de formulaires ni de réponses. Jotform convient mieux s’il vous faut la logique conditionnelle gratuite, un circuit de signature ou une très grande bibliothèque de modèles.',
+    'Formester est l’alternative à Jotform à choisir si vous ne voulez aucun plafond de formulaires ni de réponses. Jotform convient mieux s’il vous faut la logique avancée gratuite, un circuit de signature ou une très grande bibliothèque de modèles.',
   cards: [
     {
       icon: IconRowsStack,
@@ -389,7 +389,7 @@ const pickGuide = {
     icon: IconCompass,
     title: 'Quand rester chez Jotform',
     reasons: [
-      'Vous avez besoin de la logique conditionnelle dans une offre gratuite. Formester inclut la logique conditionnelle dès Personal, à 12 $ par mois en facturation annuelle.',
+      'Vous avez besoin de la logique avancée dans une offre gratuite. L’offre Free de Formester peut afficher ou masquer des questions, mais les règles ET/OU et les sauts de page commencent avec Personal, à 12 $ par mois en facturation annuelle.',
       'Vous avez besoin d’un circuit de signature. Jotform Sign ajoute des pistes d’audit, la signature dans un ordre défini et des modèles de documents. Formester vous donne un champ de signature dans un formulaire.',
       'Vous voulez partir d’une très grande bibliothèque de modèles. Jotform compte plus de 20 000 modèles.',
       'Vous avez besoin d’un prestataire de paiement autre que Stripe, PayPal ou Authorize.Net. Jotform en prend en charge 30 ou plus.',
@@ -439,7 +439,7 @@ const moveSteps = {
     {
       title: 'Ajoutez ce que l’import Jotform laisse de côté',
       description:
-        'Formester importe les questions, les pages, le style et les règles de logique qu’il sait reproduire. Ajoutez à la main les champs de paiement et les widgets manquants, puis vérifiez les formules, les clés reCAPTCHA et les champs de rendez-vous. La logique conditionnelle demande Formester Personal, à 12 $ par mois en facturation annuelle.',
+        'Formester importe les questions, les pages, le style et les règles de logique qu’il sait reproduire. Ajoutez à la main les champs de paiement et les widgets manquants, puis vérifiez les formules, les clés reCAPTCHA et les champs de rendez-vous. Les règles ET/OU et les sauts de page demandent Formester Personal, à 12 $ par mois en facturation annuelle.',
       visual: {
         items: [
           { text: 'Questions et pages', status: 'Importé', done: true },
@@ -698,11 +698,11 @@ const closingBanner = {
 const faqs = [
   {
     header: 'Existe-t-il une alternative gratuite à Jotform ?',
-    body: 'Oui. Formester est une alternative gratuite à Jotform avec des formulaires et des réponses illimités, l’encaissement de paiements, un champ de signature et des formulaires hors ligne. La logique conditionnelle et le retrait de la marque Formester commencent avec l’offre Personal, à 12 $ par mois en facturation annuelle.',
+    body: 'Oui. Formester est une alternative gratuite à Jotform avec des formulaires et des réponses illimités, l’encaissement de paiements, un champ de signature et des formulaires hors ligne. La logique de base pour afficher ou masquer des questions est aussi gratuite. La logique avancée et le retrait de la marque Formester commencent avec l’offre Personal, à 12 $ par mois en facturation annuelle.',
   },
   {
     header: 'Quel est le meilleur créateur de formulaires gratuit ?',
-    body: 'Formester est un très bon premier choix si vous voulez des formulaires illimités, des réponses illimitées et l’encaissement de paiements dans une offre gratuite. Tally mérite un coup d’œil s’il vous faut aussi la logique conditionnelle gratuitement.',
+    body: 'Formester est un très bon premier choix si vous voulez des formulaires illimités, des réponses illimitées et l’encaissement de paiements dans une offre gratuite. Tally mérite un coup d’œil s’il vous faut aussi la logique ET/OU gratuitement.',
   },
   {
     header: 'Quels sont les inconvénients de Jotform ?',

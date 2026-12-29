@@ -1,15 +1,15 @@
 {
   "constants/plan.de.js": {
-    "constants/plan.js": "68a0f01d5cf0e193bb33051b4a7b05a00877a8b1"
+    "constants/plan.js": "3a43160299cf584ad994b002d8523a0a91d0f7c9"
   },
   "constants/plan.es.js": {
-    "constants/plan.js": "68a0f01d5cf0e193bb33051b4a7b05a00877a8b1"
+    "constants/plan.js": "3a43160299cf584ad994b002d8523a0a91d0f7c9"
   },
   "constants/plan.fr.js": {
-    "constants/plan.js": "68a0f01d5cf0e193bb33051b4a7b05a00877a8b1"
+    "constants/plan.js": "3a43160299cf584ad994b002d8523a0a91d0f7c9"
   },
   "constants/plan.pt.js": {
-    "constants/plan.js": "68a0f01d5cf0e193bb33051b4a7b05a00877a8b1"
+    "constants/plan.js": "3a43160299cf584ad994b002d8523a0a91d0f7c9"
   },
   "i18n/messages/de.js": {
     "i18n/messages/en.js": "0e462620ef9ec1e35b5a5599b201d1325a922c15"
@@ -48,16 +48,16 @@
     "pages/ai-grading-software.vue": "c98c5c9d5b2d500dbbf4efd46c6f9118a7574a67"
   },
   "pages/ai-quiz-maker.de.vue": {
-    "pages/ai-quiz-maker.vue": "78fdf9446838f9256dda957497c571c3cf4501dc"
+    "pages/ai-quiz-maker.vue": "f21da87fc78f5eb32661376f274599d85d82268a"
   },
   "pages/ai-quiz-maker.es.vue": {
-    "pages/ai-quiz-maker.vue": "78fdf9446838f9256dda957497c571c3cf4501dc"
+    "pages/ai-quiz-maker.vue": "f21da87fc78f5eb32661376f274599d85d82268a"
   },
   "pages/ai-quiz-maker.fr.vue": {
-    "pages/ai-quiz-maker.vue": "78fdf9446838f9256dda957497c571c3cf4501dc"
+    "pages/ai-quiz-maker.vue": "f21da87fc78f5eb32661376f274599d85d82268a"
   },
   "pages/ai-quiz-maker.pt.vue": {
-    "pages/ai-quiz-maker.vue": "78fdf9446838f9256dda957497c571c3cf4501dc"
+    "pages/ai-quiz-maker.vue": "f21da87fc78f5eb32661376f274599d85d82268a"
   },
   "pages/ai-survey-generator.de.vue": {
     "pages/ai-survey-generator.vue": "0e7e1212f90dab282478e37609babdea5edd4d73"
@@ -396,16 +396,16 @@
     "pages/integrations/stripe.vue": "f0366c29090a850fd58650df6f4a92b9f3e8b63b"
   },
   "pages/jotform-alternative.de.vue": {
-    "pages/jotform-alternative.vue": "ca9ed6008e4d0b98fce763915b8070c73657f89c"
+    "pages/jotform-alternative.vue": "2c3b5d641a2c38e9874a26a8b18b5a48ad88961e"
   },
   "pages/jotform-alternative.es.vue": {
-    "pages/jotform-alternative.vue": "ca9ed6008e4d0b98fce763915b8070c73657f89c"
+    "pages/jotform-alternative.vue": "2c3b5d641a2c38e9874a26a8b18b5a48ad88961e"
   },
   "pages/jotform-alternative.fr.vue": {
-    "pages/jotform-alternative.vue": "ca9ed6008e4d0b98fce763915b8070c73657f89c"
+    "pages/jotform-alternative.vue": "2c3b5d641a2c38e9874a26a8b18b5a48ad88961e"
   },
   "pages/jotform-alternative.pt.vue": {
-    "pages/jotform-alternative.vue": "ca9ed6008e4d0b98fce763915b8070c73657f89c"
+    "pages/jotform-alternative.vue": "2c3b5d641a2c38e9874a26a8b18b5a48ad88961e"
   },
   "pages/plugins/canva-form-builder.de.vue": {
     "pages/plugins/canva-form-builder.vue": "12d58df8caf5fb7f7431eda36ef68dedfc3d6241"
