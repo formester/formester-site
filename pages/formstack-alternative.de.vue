@@ -428,12 +428,17 @@ const docsCompareRows = [
     them2: 'Ab 29 $, 14 Tage kostenlose Testphase',
   },
   { feature: 'Dokumente pro Monat', us: 'Kein Monatslimit', them: '250', them2: '100 im Tarif für 29 $' },
-  { feature: 'Erstellt', us: 'PDF', them: 'PDF und Word', them2: 'PDF, Word und HTML' },
+  {
+    feature: 'Erstellt',
+    us: 'PDF',
+    them: 'PDF, Word, Excel, PowerPoint, HTML, XML und JPG',
+    them2: 'PDF, Word, PowerPoint, HTML und PNG',
+  },
   {
     feature: 'Formular-Generator enthalten',
     us: 'Ja, unbegrenzt viele Formulare',
     them: 'Ja, 100 Formulare in Suite',
-    them2: 'Nein, lässt sich mit anderen Formular-Tools verbinden',
+    them2: 'Ja, einfache Formulare zum Befüllen der Vorlagen',
   },
 ]
 
@@ -558,7 +563,7 @@ const featureComparison = {
         {
           label: 'Integrationen',
           ours: [
-            'Slack, Gmail, Notion, Zapier und 1 Google Sheet in Free. HubSpot und Salesforce in Business. ',
+            'Slack, Gmail, Notion, Zapier und 1 Google Sheet in Free. HubSpot in Personal. Salesforce in Business. ',
             { text: 'Alle Integrationen ansehen', href: lp('/integrations/') },
           ],
           theirs: 'Über 300 Integrationen',

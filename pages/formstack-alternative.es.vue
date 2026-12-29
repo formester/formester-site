@@ -426,12 +426,17 @@ const docsCompareRows = [
     them2: 'Desde US$29, prueba gratuita de 14 días',
   },
   { feature: 'Documentos al mes', us: 'Sin límite mensual', them: '250', them2: '100 en el plan de US$29' },
-  { feature: 'Crea', us: 'PDF', them: 'PDF y Word', them2: 'PDF, Word y HTML' },
+  {
+    feature: 'Crea',
+    us: 'PDF',
+    them: 'PDF, Word, Excel, PowerPoint, HTML, XML y JPG',
+    them2: 'PDF, Word, PowerPoint, HTML y PNG',
+  },
   {
     feature: 'Creador de formularios incluido',
     us: 'Sí, formularios ilimitados',
     them: 'Sí, 100 formularios en Suite',
-    them2: 'No, se conecta con otras herramientas de formularios',
+    them2: 'Sí, formularios básicos para rellenar sus plantillas',
   },
 ]
 
@@ -559,7 +564,7 @@ const featureComparison = {
         {
           label: 'Integraciones',
           ours: [
-            'Slack, Gmail, Notion, Zapier y 1 hoja de Google Sheets en Free. HubSpot y Salesforce en Business. ',
+            'Slack, Gmail, Notion, Zapier y 1 hoja de Google Sheets en Free. HubSpot en Personal. Salesforce en Business. ',
             { text: 'Ver todas las integraciones', href: lp('/integrations/') },
           ],
           theirs: 'Más de 300 integraciones',
@@ -757,7 +762,7 @@ const moveSteps = {
         items: [
           { text: 'Preguntas y páginas', status: 'Importado', done: true },
           { text: 'Reglas para mostrar u ocultar', status: 'Importado', done: true },
-          { text: 'Campos de pago y de producto', status: 'Agregar', done: false },
+          { text: 'Campos de pago y de producto', status: 'Rehacer', done: false },
         ],
       },
     },

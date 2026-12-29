@@ -1215,9 +1215,9 @@ const c12_faqList = [
   {
     id: 3733,
     header: 'How does Formester compare to Formstack for form management?',
-    body: 'Formstack Forms costs $83 a month billed yearly, or $99 paid monthly, for 1 builder user, 25 forms and 1,000 submissions per form. Formstack Suite, the plan with approvals and documents, costs $250 a month billed yearly, or $299 paid monthly, for 3 builder users. Formester Business costs $45 a month billed yearly, or $49 paid monthly, for 25 team members, with unlimited forms and responses, workflow rules, and API access. Formester is HIPAA compliant too, with a signed BAA on the Enterprise plan. If you need PCI Level 1, pick Formstack.',
+    body: 'Formstack Forms costs $83 a month billed yearly, or $99 paid monthly, for 1 builder user, 25 forms and 1,000 submissions per form. Formstack Suite, the plan with approvals and documents, costs $250 a month billed yearly, or $299 paid monthly, for 3 builder users. Formester Business costs $45 a month billed yearly, or $49 paid monthly, for 25 team members, with unlimited forms and responses, workflow rules, and API access. Both offer HIPAA compliance: Formstack as a paid add-on, and Formester on the Enterprise plan with a signed BAA. Formstack Forms is also PCI compliant, so pick Formstack if you need that.',
     body_markdown:
-      'Formstack Forms costs $83 a month billed yearly, or $99 paid monthly, for 1 builder user, 25 forms and 1,000 submissions per form. Formstack Suite, the plan with approvals and documents, costs $250 a month billed yearly, or $299 paid monthly, for 3 builder users. Formester Business costs $45 a month billed yearly, or $49 paid monthly, for 25 team members, with unlimited forms and responses, workflow rules, and API access. Formester is HIPAA compliant too, with a signed BAA on the Enterprise plan. If you need PCI Level 1, pick Formstack.',
+      'Formstack Forms costs $83 a month billed yearly, or $99 paid monthly, for 1 builder user, 25 forms and 1,000 submissions per form. Formstack Suite, the plan with approvals and documents, costs $250 a month billed yearly, or $299 paid monthly, for 3 builder users. Formester Business costs $45 a month billed yearly, or $49 paid monthly, for 25 team members, with unlimited forms and responses, workflow rules, and API access. Both offer HIPAA compliance: Formstack as a paid add-on, and Formester on the Enterprise plan with a signed BAA. Formstack Forms is also PCI compliant, so pick Formstack if you need that.',
     list: [],
   },
   {
@@ -1458,7 +1458,7 @@ useJsonld([
             name: 'How does Formester compare to Formstack for form management?',
             '@type': 'Question',
             acceptedAnswer: {
-              text: 'Formstack Forms costs $83 a month billed yearly, or $99 paid monthly, for 1 builder user, 25 forms and 1,000 submissions per form. Formstack Suite, the plan with approvals and documents, costs $250 a month billed yearly, or $299 paid monthly, for 3 builder users. Formester Business costs $45 a month billed yearly, or $49 paid monthly, for 25 team members, with unlimited forms and responses, workflow rules, and API access. Formester is HIPAA compliant too, with a signed BAA on the Enterprise plan. If you need PCI Level 1, pick Formstack.',
+              text: 'Formstack Forms costs $83 a month billed yearly, or $99 paid monthly, for 1 builder user, 25 forms and 1,000 submissions per form. Formstack Suite, the plan with approvals and documents, costs $250 a month billed yearly, or $299 paid monthly, for 3 builder users. Formester Business costs $45 a month billed yearly, or $49 paid monthly, for 25 team members, with unlimited forms and responses, workflow rules, and API access. Both offer HIPAA compliance: Formstack as a paid add-on, and Formester on the Enterprise plan with a signed BAA. Formstack Forms is also PCI compliant, so pick Formstack if you need that.',
               '@type': 'Answer',
             },
           },

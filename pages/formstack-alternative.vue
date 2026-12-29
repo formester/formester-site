@@ -409,12 +409,17 @@ const docsCompareRows = [
     them2: 'From $29, 14-day free trial',
   },
   { feature: 'Documents per month', us: 'No monthly cap', them: '250', them2: '100 on the $29 plan' },
-  { feature: 'Creates', us: 'PDF', them: 'PDF and Word', them2: 'PDF, Word and HTML' },
+  {
+    feature: 'Creates',
+    us: 'PDF',
+    them: 'PDF, Word, Excel, PowerPoint, HTML, XML and JPG',
+    them2: 'PDF, Word, PowerPoint, HTML and PNG',
+  },
   {
     feature: 'Form builder included',
     us: 'Yes, unlimited forms',
     them: 'Yes, 100 forms in Suite',
-    them2: 'No, connects to other form tools',
+    them2: 'Yes, basic forms to fill in its templates',
   },
 ]
 
@@ -533,7 +538,7 @@ const featureComparison = {
         {
           label: 'Integrations',
           ours: [
-            'Slack, Gmail, Notion, Zapier and 1 Google Sheet on Free. HubSpot and Salesforce on Business. ',
+            'Slack, Gmail, Notion, Zapier and 1 Google Sheet on Free. HubSpot on Personal. Salesforce on Business. ',
             { text: 'See all integrations', href: '/integrations/' },
           ],
           theirs: '300+ integrations',
