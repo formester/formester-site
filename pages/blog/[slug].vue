@@ -259,6 +259,17 @@ const breadcrumbLd = computed(() => {
   }
 })
 
+const ARTICLE_TYPES = new Set(['Article', 'BlogPosting', 'NewsArticle'])
+const isArticleNode = (node) => {
+  const type = node?.['@type']
+  return Array.isArray(type) ? type.some((item) => ARTICLE_TYPES.has(item)) : ARTICLE_TYPES.has(type)
+}
+const hasArticleEntity = (entries) =>
+  entries.some(
+    (entry) =>
+      isArticleNode(entry) || (Array.isArray(entry?.['@graph']) && entry['@graph'].some((node) => isArticleNode(node))),
+  )
+
 const isBreadcrumb = (node) => node?.['@type'] === 'BreadcrumbList'
 const withBreadcrumb = (entries) => [
   ...entries
@@ -308,11 +319,9 @@ const jsonldData = computed(() => {
     },
   ]
 
-  // Front-matter `jsonld` is the authority when a post supplies one. Migrating off
-  // Strapi renamed this field (`schema` -> `jsonld`), so the loop below used to
-  // iterate a field that no longer exists and every post's schema went unrendered.
-  // A post that ships its own graph already contains its article entity, so the
-  // generated BlogPosting above is dropped rather than emitted twice.
+  // Checks if authored JSON-LD already includes an article entity; if so, replaces
+  // the default BlogPosting instead of duplicating it. Standalone blocks such as
+  // FAQPage or HowTo are appended alongside the default BlogPosting.
   const authored = []
   for (const entry of blogData.value?.jsonld ?? []) {
     try {
@@ -325,7 +334,10 @@ const jsonldData = computed(() => {
       console.error('Error parsing jsonld for', blogData.value?.slug, error)
     }
   }
-  if (authored.length > 0) return withBreadcrumb(authored)
+  if (authored.length > 0) {
+    if (hasArticleEntity(authored)) return withBreadcrumb(authored)
+    return withBreadcrumb([...jsonData, ...authored])
+  }
 
   // Legacy Strapi shape, kept so any record still carrying `schema` keeps working.
   blogData.value?.schema?.forEach((s) => {
@@ -336,12 +348,6 @@ const jsonldData = computed(() => {
     } catch (error) {
       console.error('Error parsing schema:', error)
     }
-  })
-
-  // Markdown frontmatter `jsonld`: an array of plain schema.org objects
-  blogData.value?.jsonld?.forEach((entry) => {
-    if (!entry || typeof entry !== 'object') return
-    jsonData.push(typeof entry['@context'] === 'string' ? entry : { '@context': 'https://schema.org', ...entry })
   })
 
   return withBreadcrumb(jsonData)

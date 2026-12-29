@@ -166,7 +166,7 @@ const comparison = {
           label: 'Conditional logic',
           ours: [
             { text: 'Conditional logic', href: lp('/features/conditional-logic/') },
-            ' from Personal. None on Free',
+            ' to show or hide questions on Free. AND/OR rules and page skips from Personal',
           ],
           theirs: 'Every plan, including Free',
         },
@@ -218,7 +218,7 @@ const comparison = {
           ours: [
             'Free: Slack, ',
             { text: 'Notion', href: lp('/integrations/notion/') },
-            ', Zapier, Mailchimp and 1 Google Sheet. Business adds HubSpot and Salesforce. ',
+            ', Zapier, Mailchimp and 1 Google Sheet. Personal adds HubSpot. Business adds Salesforce. ',
             { text: 'See all integrations', href: lp('/integrations/') },
           ],
           theirs: '200+ integrations',
@@ -290,7 +290,7 @@ const reasons = {
 const pickGuide = {
   heading: 'Formester or Jotform: which should you pick?',
   intro:
-    'Formester is the Jotform alternative to pick if you want no caps on forms or responses. Jotform is the better fit if you need free conditional logic, a signing workflow or a very large template library.',
+    'Formester is the Jotform alternative to pick if you want no caps on forms or responses. Jotform is the better fit if you need free advanced logic, a signing workflow or a very large template library.',
   cards: [
     {
       icon: IconRowsStack,
@@ -368,7 +368,7 @@ const pickGuide = {
     icon: IconCompass,
     title: 'When to stay on Jotform',
     reasons: [
-      'You need conditional logic on a free plan. Formester includes conditional logic from Personal, at $12 a month billed yearly.',
+      'You need advanced logic on a free plan. Formester Free can show or hide questions, but AND/OR rules and page skips start on Personal, at $12 a month billed yearly.',
       'You need a signing workflow. Jotform Sign adds audit trails, signing in a set order and document templates. Formester gives you a signature field inside a form.',
       'You want a very large template library to start from. Jotform has 20,000+ templates.',
       'You need a payment provider other than Stripe, PayPal or Authorize.Net. Jotform connects to 30 or more.',
@@ -418,7 +418,7 @@ const moveSteps = {
     {
       title: 'Add what the Jotform importer leaves out',
       description:
-        'Formester imports questions, pages, styling and the logic rules it can match. Add payment fields and any missing widgets by hand, then check formulas, reCAPTCHA keys and appointment fields. Conditional logic needs Formester Personal, at $12 a month billed yearly.',
+        'Formester imports questions, pages, styling and the logic rules it can match. Add payment fields and any missing widgets by hand, then check formulas, reCAPTCHA keys and appointment fields. AND/OR rules and page skips need Formester Personal, at $12 a month billed yearly.',
       visual: {
         items: [
           { text: 'Questions and pages', status: 'Imported', done: true },
@@ -677,11 +677,11 @@ const closingBanner = {
 const faqs = [
   {
     header: 'Is there a free alternative to Jotform?',
-    body: 'Yes. Formester is a free alternative to Jotform with unlimited forms and responses, payment collection, a signature field and offline forms. Conditional logic and removing Formester branding start on the Personal plan, at $12 a month billed yearly.',
+    body: 'Yes. Formester is a free alternative to Jotform with unlimited forms and responses, payment collection, a signature field and offline forms. Basic show/hide logic is free too. Advanced logic and removing Formester branding start on the Personal plan, at $12 a month billed yearly.',
   },
   {
     header: 'What is the best free form builder?',
-    body: 'Formester is a strong first pick if you need unlimited forms, unlimited responses and payment collection on a free plan. Tally is worth a look if you also need conditional logic for free.',
+    body: 'Formester is a strong first pick if you need unlimited forms, unlimited responses and payment collection on a free plan. Tally is worth a look if you also need AND/OR logic for free.',
   },
   {
     header: 'What are the downsides of Jotform?',

@@ -53,7 +53,7 @@ const metaDescription = computed(() => {
 const meta = computed(() => {
   const metaData = {
     type: 'website',
-    url: `https://formester.com/templates/${slug.value}`,
+    url: `https://formester.com/templates/categories/${slug.value}/`,
     title: metaTitle.value,
     description: metaDescription.value,
     mainImage: 'https://formester.com/formester-logo-meta-image.png',
@@ -75,6 +75,17 @@ const listItems = computed(() => {
   })
 })
 
+const faqsSchema = computed(() => {
+  const mainEntity = (currentCategory.value.faqs || [])
+    .filter((faq) => faq.question && faq.answer)
+    .map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    }))
+  return mainEntity.length > 0 ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity } : null
+})
+
 useHead(() => ({
   title: metaTitle.value,
   meta: meta.value,
@@ -87,9 +98,9 @@ useHead(() => ({
 }))
 
 useJsonld(() => {
-  // Custom schema, when set, fully replaces the auto-generated ItemList.
+  // Custom schema, when set, fully replaces the auto-generated blocks.
   if (currentCategory.value.schemaMarkup) return currentCategory.value.schemaMarkup
-  return [
+  const jsonldData = [
     {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
@@ -98,6 +109,10 @@ useJsonld(() => {
       itemListElement: listItems.value,
     },
   ]
+  if (faqsSchema.value) {
+    jsonldData.push(faqsSchema.value)
+  }
+  return jsonldData
 })
 </script>
 

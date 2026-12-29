@@ -1,259 +1,233 @@
 ---
 slug: "contact-forms-101-lead-generation-user-engagement-more"
 title: "The Ultimate Guide to Contact Forms"
-description: "Discover the world of contact forms in our insightful blog. Learn about their importance, how to create them with Formester, lead generation, benefits, and practical tips. Elevate your online connections now!"
-metaTitle: "Everything You Need to Know About Contact Forms | Formester"
-metaDescription: "Contact Forms 101: What are contact forms & their types? How to use contact forms for lead generation? | Discover tips, benefits & Templates!"
-keywords: "what are contact forms, how to use contact forms for lead generation?, contact form templates, contact forms, types of contact forms, using contact forms for lead generation, contact form tips, benefits of contact forms, contact forms, Formester, lead generation, benefits, tips, online engagement, website communication, user interaction, digital forms, conversion optimization, user experience, customer feedback, effective communication, form creation, user-friendly design, data collection, customer engagement, lead nurturing, business growth, lead capture"
+description: "Learn what a contact form is, which type you need, how it helps your business and your visitors, and how to create one in 9 steps."
+metaTitle: "Contact Forms: Types, Benefits and How to Create One"
+metaDescription: "Learn what a contact form is, the 5 main types, how a contact form endpoint works and how to create a form that sends each message to your email."
+keywords: "contact forms, contact form, types of contact forms, contact form endpoint, contact form to email, contact form templates, benefits of contact forms, contact forms for lead generation"
 author: "Navni Dighe"
 authorProfile: "https://www.linkedin.com/in/navni-dighe-375908245/"
-coverImgAlt: "Contact Forms 101: Lead Generation, User Engagement & More!"
+coverImgAlt: "Contact Forms 101: Lead Generation, User Engagement and More"
 featured: false
 category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/contact_forms_101_lead_generation_user_engagement_more_08e4172439.png","width":1214,"height":630}
 metaImage: []
 jsonld: []
 createdAt: "2024-04-07T10:04:35.680Z"
-updatedAt: "2025-12-29T04:08:03.282Z"
+updatedAt: "2026-12-24T00:00:00.000Z"
 publishedAt: "2023-08-29T19:39:58.466Z"
 ---
 
-Are you running a website or an online store? 
+Someone on your website has a question. If they can't find a quick way to ask it, they may leave and buy from someone else. When people do email you, the message can get lost among everything else in your inbox.
 
-**Picture this scenario:** Your customers, whether they're eager shoppers or curious visitors and even future brand enthusiasts, want to reach out to you with questions, feedback, or maybe even a virtual high-five.
+A contact form lets visitors write to you without leaving the page, and every message reaches you with the same details. It can also bring you leads, and you can go further with a [lead capture page](/blog/how-to-create-a-lead-capture-page/).
 
-But what if they're holding back from reaching out simply because uncovering your contact details feels like embarking on a treasure hunt? 
-
-And even when they do manage to connect, we've all witnessed it – those crucial customer queries getting swallowed up in a never-ending pile of emails, resulting in missed opportunities!
-
-But wait, there's more! Let's talk about [lead generation](/blog/how-to-create-a-lead-capture-page/) – the heartbeat of any successful venture. You might offer the most amazing products or services, but if your potential leads don't have a hassle-free way to connect, you could be waving them goodbye without even realizing it. And who wants that, right?
-
-Wouldn't it be awesome to offer your users a simple and smooth way to get in touch with you?
-
-![The Office reference: And while it might not be possible for everyone to have the best solution of Pam, saying - "Dunder-Mifflin, this is Pam. How may I help you?"; There's no need to fret. The good news is that the world hasn't run out of solutions, either. (Just probably not as dazzling as the former ;))](https://formester-strapi.s3.ap-south-1.amazonaws.com/contact_forms_meme_42194da430.gif "It might not be possible for everyone to have such a dazzling solution; there are still other options that remain!")
-
-And while it might not be possible for everyone to have the best solution of Pam, saying - "Dunder-Mifflin, this is Pam. How may I help you?"; There's no need to fret. 
-
-**The good news is that the world hasn't run out of solutions, either. Just probably not as dazzling as the former ;)**
-
-**And out of all the options that remain, Contact Forms shine the brightest.** They're easy to use and incredibly efficient!
-
-They act as an [easy and quick way for your users to ask questions](/templates/contact-form-template-1660/), [seek assistance](/templates/request-a-callback-form-1882/), or simply drop you a line of appreciation!
-
-So without further adieu, let's explore their key details and related aspects!
+<div class="tldr">
+<p>Quick answer</p>
+<ul>
+<li><strong>What it is:</strong> a contact form is a short form on your website that sends you a visitor's message. <a href="#what-is-a-contact-form">Read the full definition</a>.</li>
+<li><strong>Which type you need:</strong> use an inquiry form for questions before a sale and a support form for customers who need help. <a href="#types-of-contact-forms">See all five types</a>.</li>
+<li><strong>To create one:</strong> copy a <a href="/templates/contact-form/">contact form template</a>, ask for a name, email address, subject and message, choose who gets an email about each message, then publish the form and embed it. <a href="#how-to-create-a-contact-form-using-formester">Follow the contact form steps</a>.</li>
+<li><strong>If you have your own HTML form:</strong> you need a contact form endpoint, the web address that receives the answers. <a href="#what-is-a-contact-form-endpoint">See how an endpoint works</a>.</li>
+</ul>
+</div>
 
 ## What is a Contact Form?
 
-A contact form is a user-friendly online tool often found on websites that allows visitors to easily get in touch with the website owner, business, or organization. It typically consists of fields where users can input their name, email address, subject of inquiry, and a message. 
+A contact form is a short form on a website that lets visitors send you a message without opening their email app. It usually asks for a name, an email address, a subject and a message.
 
-Once the form is submitted, the information is sent directly to the website owner's designated email address or stored in a database for further processing. 
+When someone submits a contact form, their message can be sent to your email address, saved in a list you can search, or both.
 
-**Contact forms streamline communication, making it convenient for users to reach out while providing businesses with an organized way to manage inquiries and feedback.**
+### What is a contact form endpoint?
+
+A contact form endpoint is the web address that receives the answers when someone submits an HTML form. HTML can show a form, but it can't store the message or email it to you. That job needs a server.
+
+You can build the endpoint yourself or use a form service. With Formester's [HTML form backend](/features/html-form-backend/), you put the endpoint address in the **action** attribute of your own HTML form. Formester then saves each message and emails you about it. This starts on the Personal plan, at $13 a month.
+
+You don't need an endpoint if you build the contact form in Formester and embed it. The form already sends its answers to your account.
 
 ## Types of Contact Forms
 
-In a digital landscape where communication is key, these five categories of contact forms act as versatile tools, each addressing unique communication needs. They're the bridges that connect users and website owners or businesses, facilitating conversations, solutions, appointments, insights, and event participation. These forms aren't just lines of code – they're the conduits of seamless interactions, ensuring that your audience's voice is heard and their needs met.
+The right contact form depends on why people write to you. A question about prices needs different fields from a request for help.
 
 ![Infographic showing: Types of Contact Forms: 1. Inquiry Forms 2. Support Forms 3. Appointment Forms 4. Feedback Forms 5. Event Forms](https://formester-strapi.s3.ap-south-1.amazonaws.com/types_of_contact_forms_min_fa32f931e2.png "Types of Contact Forms")
 
 ### 1. Inquiry Forms
 
-Inquiry forms act as friendly gateways through which users can directly contact you. They [offer users a platform to ask questions, gather information, and express curiosity](/templates/contact-form-template-1660/). 
+An inquiry form is for people who have a question before they buy. They may want to know about your prices, your services or your company.
 
-Whether they're seeking more details about your products, services, or your company itself, inquiry forms provide a straightforward and convenient method for initiating contact. 
-
-This category caters to users who want to connect for the sole purpose of satisfying their curiosity, clarifying doubts, or simply engaging in a conversation.
+Keep it short: a name, an email address and a message are usually enough. You can start with this [general contact form template](/templates/contact-form-template-1660/).
 
 ### 2. Support Forms
 
-Support forms provide a designated route for users to get in touch with your support team when they encounter issues or require assistance. 
+A support form is for customers who need help with something they already use. Ask which product they have and what went wrong, so your team doesn't have to write back for the basics.
 
-Users can detail their problems, describe technical glitches, or seek guidance, and the support team can swoop in to provide timely solutions. 
-
-In essence, support forms are your [direct line to users who need help, ensuring their concerns are addressed and issues resolved efficiently](/templates/request-a-callback-form-1882/). This category ensures seamless communication during times when users need it the most.
+If you would rather talk the problem through, use a [call back form](/templates/call-back-form-template/) that asks for a phone number and a good time to call.
 
 ### 3. Appointment Forms
 
-Appointment forms are the virtual schedulers that bridge the gap between users and service-based businesses. 
+An appointment form lets people book a time with you, for example for a medical visit, a haircut or a coaching call. It saves both of you from sending emails back and forth to find a free slot.
 
-If you're in the business of offering services, whether medical consultations, beauty treatments, or professional coaching, appointment forms [let people pick a time inside the form](/features/appointment-scheduler/) without back-and-forth emails. 
-
-They [simplify the process of setting up appointments, allowing users to select preferred dates and times](/templates/online-doctors-appointment-form/). This category facilitates hassle-free communication for users who want to engage in real-time interactions, making it convenient for both parties involved.
+You can copy the [online doctor's appointment form](/templates/online-doctors-appointment-form/). To let people [choose a free time inside the form](/features/appointment-scheduler/), you need Formester's Business plan, at $49 a month.
 
 ### 4. Feedback Forms
 
-Feedback forms are digital suggestion boxes where users can pour out their thoughts, opinions, and experiences. 
+A feedback form asks people what they liked and what you could do better. Use one after a purchase or a visit, while people still remember the details.
 
-Whether they've had an amazing interaction with your brand or see room for improvement, feedback forms provide a platform to share it all. [Users can share insights, offer suggestions for enhancement, and even provide valuable testimonials](/templates/customer-satisfaction-survey-696/) about your offerings, which you can later showcase. 
-
-This category fosters a strong connection with your audience, demonstrating that you value their input and are open to their ideas for improvement.
+The [customer satisfaction survey](/templates/customer-satisfaction-survey-696/) is a good start. If you want to show a reply on your website, ask for permission in the form.
 
 ### 5. Event Forms
 
-Event forms are the RSVPs for the virtual gatherings you're hosting. If you're planning an event, workshop, webinar, or seminar, these forms are how your users can communicate their intent to participate. 
+An event form tells you who is coming to your workshop, webinar or party. Ask for the number of guests and anything you need to plan for, such as food allergies.
 
-By submitting these forms, [users express their interest, provide necessary details, and secure their spots for the event](/templates/guest-list-form-1910/). This category ensures smooth communication for event planning, helping you gauge attendance and manage logistics effectively.
+You can copy the [guest list form](/templates/guest-list-form-1910/) and change the questions for your event.
 
-## 11 Reasons to Add a Contact Form on your Website Today ﻿
+## 11 Reasons to Add a Contact Form on your Website Today
 
-Contact forms offer several advantages over traditional communication methods like emails and phones. Here's why contact forms often stand out as the preferred option for many users:
+An email address or a phone number on your website still works, and some people prefer it. A contact form adds a quicker option for everyone else.
 
-![Infographic showing: What Makes Contact Forms a Better Option Than Emails And Phones?: 1. Structured Information  2. Effortless Access  3. Convenient Timing  4. No Hold Time  5. Reduced Spam  6. Focused Communication  7. Record Keeping 8. User-Friendly Interface  9. Privacy and Security 10. Automation 11. Efficient Routing ](https://formester-strapi.s3.ap-south-1.amazonaws.com/what_makes_contact_forms_a_better_option_than_emails_and_phones_min_7d15b7de46.png "What Makes Contact Forms a Better Option Than Emails And Phones?")
+![Infographic listing 11 reasons a contact form can work better than email or phone, from structured information to efficient routing](https://formester-strapi.s3.ap-south-1.amazonaws.com/what_makes_contact_forms_a_better_option_than_emails_and_phones_min_7d15b7de46.png "What Makes Contact Forms a Better Option Than Emails And Phones?")
 
-### 1. Structured Information 
+### 1. Structured Information
 
-Contact forms have designated fields for specific information such as name, email, subject, and message. This structure ensures that users provide all necessary details in an organized manner, reducing the likelihood of missing or incomplete information.
+A contact form asks everyone for the same details. If you need an order number, make that question required, and you won't have to write back for it.
 
-### 2. Effortless Access 
+### 2. Easy Access
 
-Contact forms are prominently displayed on websites, making them easy to find. In contrast, users might have to search for email addresses or phone numbers, especially if the information isn't readily available.
+A contact form sits on the page people are already reading. They don't have to copy your address or open another app.
 
-### 3. Convenient Timing 
+### 3. Convenient Timing
 
-Contact forms are available 24/7, allowing users to reach out at their convenience. Emails might have delayed responses due to differing time zones or business hours, while phone calls could be missed during non-operational times.
+People can fill in a contact form at any hour, even when your office is closed. Say on the form when you will reply, so nobody waits for an answer at midnight.
 
-### 4. No Hold Time 
+### 4. No Hold Time
 
-Contact forms eliminate the need for users to wait on hold, as they might have to with phone calls. This reduces frustration and enhances the user experience.
+Nobody has to wait on hold to send a contact form. That helps people who are at work or can't talk on the phone.
 
-### 5. Reduced Spam 
+### 5. Reduced Spam
 
-[Contact forms often incorporate security features like CAPTCHA to prevent spam submissions](/blog/how-to-protect-user-data-and-prevent-spam-in-web-forms/), ensuring that you receive genuine inquiries. Emails, on the other hand, can be flooded with spam or irrelevant messages.
+A contact form lets you hide your email address, which programs collect from web pages to send spam. You can also add a CAPTCHA, a small test that stops many bots. See how to [prevent spam in web forms](/blog/how-to-protect-user-data-and-prevent-spam-in-web-forms/).
 
-### 6. Focused Communication 
+### 6. Focused Communication
 
-Contact forms are tailored to specific purposes like [inquiries](/templates/property-enquiry-form-1893/), [support](/templates/contact-form-template-1660/), or [appointments](/templates/online-doctors-appointment-form-1876/). This focused approach results in more relevant and effective communication, as compared to general emails or phone conversations.
+You can make a separate contact form for each need. For example, an estate agent can use a [property enquiry form](/templates/property-enquiry-form/) for buyers and a call back form for sellers.
 
 ### 7. Record Keeping
 
-Messages submitted through contact forms are typically stored in a database or sent to a dedicated inbox. This creates a record of interactions that can be easily accessed and referenced, unlike emails or phone calls that might get lost or deleted.
+A form builder keeps every message in one list. If a customer writes again next month, you can look up what they asked before.
 
-### 8. User-Friendly Interface 
+### 8. User-Friendly Interface
 
-Contact forms provide a user-friendly interface with clear instructions, ensuring a seamless experience for users. Emails can sometimes be confusing, especially if users aren't sure about the correct email address or subject line.
+A contact form shows people what to write. Clear labels and a short example help more than an empty email.
 
-### 9. Privacy and Security 
+### 9. Privacy and Security
 
-Contact forms often require minimal personal information, enhancing privacy and reducing the risk associated with sharing sensitive details via emails or phone calls.
+You decide what a contact form asks for, so ask only for what you need to reply. Link to your privacy policy near the send button. Don't ask for passwords or card numbers in a message box.
 
-### 10. Automation 
+### 10. Automation
 
-Contact forms can [trigger automated responses or acknowledgments, assuring users that their message has been received](/features/autoresponder-email/). This immediate feedback might not be possible with emails or phone calls.
+A contact form can send an [automatic reply](/features/autoresponder-email/) to say the message arrived. Use that email to tell people when to expect an answer.
 
-### 11. Efficient Routing 
+### 11. Efficient Routing
 
-Contact forms can be set up to route inquiries to the appropriate department or person, streamlining the process and ensuring faster responses. With emails and phone calls, getting in touch with the right person might involve more steps.
+A contact form can ask what the message is about, so it reaches the right person. For example, billing questions can go to accounts and everything else to support.
 
-Not only are contact forms the preferred choice for users, but they also hold significant potential to [help your business in lead generation](/blog/how-to-use-entertainment-quizzes-for-website-engagement-lead-generation/).
+If a contact form isn't enough to get visitors talking to you, try [a quiz that collects leads](/blog/how-to-use-entertainment-quizzes-for-website-engagement-lead-generation/).
 
-## Benefits of Contact Form for your Business
+## Benefits of a Contact Form for your Business
 
-L﻿et's have a look at 7 ways how having a well designed contact form benefits your business:
+A contact form saves your team time, because every message arrives with the details you need to answer it.
 
 ![Infographic showing the benefits of a Contact Form for your Business](https://formester-strapi.s3.ap-south-1.amazonaws.com/benefits_of_contact_forms_for_business_f144e10fb3.png "Benefits of a Contact Form for your Business")
 
-**1. Streamlined Communication** - Contact forms provide a structured way for businesses to receive inquiries and messages. This ensures that the information businesses receive is organized and easy to manage. 
+**1. Streamlined Communication:** Messages arrive in one place and in the same order, so they are easy to sort and share.
 
-**2. Efficiency Contact forms** -  help businesses gather specific details they need from users in a concise manner. This efficiency saves time for both businesses and users by eliminating the back-and-forth often associated with emails or phone calls.
+**2. Efficiency:** You ask for the details once, in the form, instead of over several emails.
 
-**3. Lead Generation** - As discussed above, well-designed contact forms can be integrated with lead capture strategies, enabling businesses to collect valuable information about potential customers. This data can then be used for targeted marketing and follow-up campaigns.
+**3. Lead Generation:** A person who asks about your prices may be ready to buy. Add a question about what they need, and you know how to reply.
 
-**4. Data Collection and Analysis** - The information gathered through [contact forms provides businesses with insights into user preferences, pain points, and interests](/templates/customer-satisfaction-survey-696/). This data can inform business decisions, allowing for more personalized and effective interactions.
+**4. Data Collection and Analysis:** When many people ask the same question, your website is probably missing the answer. Add it to the page.
 
-**5. Automation** - Many contact forms can trigger automated responses, acknowledging receipt of the inquiry. This immediate feedback enhances user experience and showcases the business's responsiveness. 
+**5. Automation:** An automatic reply goes out even when your team is away.
 
-**6. Privacy and Security** - [Contact forms can include security features like CAPTCHA and re-CAPTCHA](/features/spam-protection/), reducing the risk of spam submissions and protecting the business's communication channels.
+**6. Privacy and Security:** [Spam protection](/features/spam-protection/), such as a CAPTCHA, keeps junk out of your messages.
 
-**7. CRM Integration** - Contact forms can be seamlessly integrated with customer relationship management (CRM) systems, [helping businesses manage, track, and nurture leads more effectively](/integrations/).
+**7. CRM Integration:** New contacts can go straight to your CRM, the tool where you keep customer details. Formester [connects directly](/integrations/) to GoHighLevel on every plan, HubSpot from Personal, and Salesforce and Pipedrive on Business.
 
-## Benefits of Contact Form for Website Users
+## Benefits of a Contact Form for Website Users
 
-L﻿et's have a look at how contact form benefits the users of your website and potential clients:
+A contact form helps your visitors too, because they can ask a question in a minute and get on with their day.
 
 ![Infographic showing the Benefits of a Contact Form for Website Users](https://formester-strapi.s3.ap-south-1.amazonaws.com/benefits_of_contact_forms_for_users_193acee0b3.png "Benefits of a Contact Form for Website Users")
 
-**1. Convenience** - Contact forms are available 24/7, allowing users to get in touch at their convenience. This accommodates different time zones and user schedules.
+**1. Convenience:** Visitors can write when it suits them, whatever their time zone.
 
-**2. User-Friendly Interface** - [Contact forms typically have clear instructions and designated fields](/contact/), making them easy to understand and fill out. Users don't need to worry about finding the correct email address or wondering what information to provide.
+**2. User-Friendly Interface:** The labels tell visitors what you need, so they don't have to guess.
 
-**3. Reduced Effort** - Users don't need to navigate through phone menus or wait on hold. Filling out a contact form requires minimal effort and doesn't involve time-consuming interactions.
+**3. Reduced Effort:** Visitors don't have to find an email address or listen to a phone menu.
 
-**4. Privacy** - Contact forms often require minimal personal information, enhancing user privacy and reducing the risk associated with sharing sensitive details over the phone.
+**4. Privacy:** Visitors can ask a question in writing without giving a phone number.
 
-**5. Immediate Confirmation** - Automated responses or thank-you messages reassure users that their message has been received. This immediate confirmation provides peace of mind.
+**5. Immediate Confirmation:** A thank-you message shows that the form was sent.
 
-**6. Structured Interaction** - Contact forms guide users to provide specific information relevant to their inquiry, ensuring that they don't miss important details.
+**6. Structured Interaction:** Required questions stop visitors from leaving out something you need.
 
-**7. Focused Purpose** - Different contact forms cater to specific needs such as inquiries, support, or appointments. Users can choose the appropriate form based on their intention, leading to more relevant communication.
+**7. Focused Purpose:** Visitors can choose the form that fits their question and skip the questions that don't matter.
 
-F﻿eeling inspired to create a Contact Form for your website today? We will walk you through the step by process of creating a Contact Form using Formester No Code Form Builder.
+## How to Create a Contact Form using Formester
 
-## How to Create a Contact Form using Formester: Step-by-Step Guide
+You can create a contact form in Formester on the free plan. It includes unlimited forms and responses, and it can email you about every message.
 
-![Infographic showing: Step-by-Step Guide of how to Create a Contact Form using Formester](https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_create_a_contact_form_using_formester_step_by_step_guide_1_8844f65912.png)
+![Infographic showing the 9 steps to create a contact form using Formester](https://formester-strapi.s3.ap-south-1.amazonaws.com/how_to_create_a_contact_form_using_formester_step_by_step_guide_1_8844f65912.png)
 
 ### Step 1: Sign Up and Log In
 
-Visit [Formester's website](/) and [sign up for a free account](https://app.formester.com/users/sign_up) (if you haven't already!). 
+[Sign up for a free Formester account](https://app.formester.com/users/sign_up). If you already have one, [log in](https://app.formester.com/users/sign_in).
 
-[Log in to your Formester account](https://app.formester.com/users/sign_in) using your credentials.
+### Step 2: Create a New Form or Choose a Template
 
-### Step 2: Create a New Form OR Choose a Template 
-
-Once logged in, you'll be directed to your Formester dashboard. Click on the **Create Form** button to [start building your very own contact form, from scratch](/blog/building-your-first-form-with-formester/); **OR**
-
-Formester offers a [variety of pre-designed templates](/templates/). You can [choose a contact form template](/templates/categories/contact-forms/) that suits your needs and simply make quick edits to match your branding themes and designs!
+A template saves you from starting with an empty page. Pick one of the [contact form templates](/templates/categories/contact-forms/) and click **Use Template**. If you prefer to start from nothing, see how to [build your first form](/blog/building-your-first-form-with-formester/).
 
 ### Step 3: Add Form Fields & Customize Form Fields
 
-Drag and drop form fields from the left-hand sidebar onto your form canvas. Common fields of a contact form include **Name, Email, Subject,** and **Message**. You can also add custom fields like dropdowns, checkboxes, or radio buttons.
+Click **Add Elements** in the **Build** tab to add a question. Most contact forms need a name, an email address, a subject and a message.
 
-Click on each form field to customize it. You can change labels, add placeholder text, set required fields, and adjust field types (e.g., short-answer text, long-answer text, etc.).
+Click any question to open its settings on the right. There you can change the label and choose whether the question is required. Drag questions to change their order.
 
-You can also rearrange the order of the fields by dragging them on the canvas.
+![Email question selected in the Formester form builder, with its label, placeholder and Required settings](https://formester-strapi.s3.ap-south-1.amazonaws.com/c8d2107abe707241_step-2-edit-field.webp)
 
 ### Step 4: Design and Styling
 
-Navigate to the **Design** section, on the right-hand side of the dashboard, to customize the appearance of your form. You can choose colors, fonts, button colors, and other design elements that match your website's branding.
+Open **Design** in the **Build** tab to choose a theme, colors and fonts. Match them to your website, so visitors can see that the form is yours.
 
 ### Step 5: Set up Information Recall
 
-Information recall pre-populates certain form fields based on user input. Make sure to [set up the information recall feature at appropriate fields to give your users a more tailored and personalized form-filling experience](/features/information-recall/). 
+[Information recall](/features/information-recall/) lets you use an earlier answer later in the form. Type @ and choose a question. For example, you can thank visitors by name on the last page. Skip this step if your form is very short.
 
 ### Step 6: Form Settings
 
-In the **Settings** section, configure general settings for your form. Also under the Auto-responder Tab, you can set up notifications to receive an email whenever a user submits the form.
+Choose who gets an email about each message. Open the **Automate** tab, go to **Email Notifications** and add the people who will reply.
 
-You can also **customize the "Thank You" message** users see after submitting the form.
+To send visitors an automatic reply, open **Autoresponder** in the same tab. You can change the thank-you page in the **Build** tab.
 
 ### Step 7: Integrations (Optional)
 
-Formester allows you to integrate your form with other tools. For example, you can integrate with email marketing platforms to automatically add contacts to your lists.
+Under **Integrations** in the **Automate** tab, connect the tools your team already uses. For example, you can add each message to a Google Sheet or post it in Slack.
 
-### Step 8:Test & Publish the Form
+### Step 8: Test & Publish the Form
 
-Before making the form live, it's a good idea to test it. Fill out the form fields and submit it to ensure everything is working as expected.
+Preview the form and fill it in once on your phone. Then click **Publish**.
 
-Once you're satisfied with your form's design, settings and functioning, hit the **Publish** button.
-
-Formester provides options to embed the form on your website using HTML code or to share a direct link to the form. 
+Open the **Embed** tab to get the code for your website. You can also copy the form's link or QR code from the **Share** tab. After you add the form to your site, send one more message and check that the email arrives.
 
 ### Step 9: Monitor Responses
 
-As users start submitting the form, you can log in to your [Formester's Analytics dashboard to view and manage responses](/features/form-analytics/). You can export responses for further analysis.
+Open the **Results** tab to read and search your messages. [Form analytics](/features/form-analytics/) shows how many people opened the form and how many finished it. If many people leave early, remove a question.
 
-Creating a contact form using Formester is a straightforward process that allows you to tailor the form to your specific needs and branding. Remember to keep the form simple, user-friendly, and aligned with your website's goals.
+For more ways to add a contact form, including WordPress and your own HTML, read [how to create a contact form](/blog/how-to-create-a-contact-form/). To improve one you already have, see these [contact form design tips and examples](/blog/contact-form-design-tips-best-practices-and-examples/).
 
-Before we conclude, remember that creating a contact form is only half the battle; creating an effective one is where the real magic happens. So, before we say goodbye, let's delve into this crucial aspect. We'll explore some valuable tips for designing contact forms that truly work and highlight some often underestimated mistakes that can have significant repercussions.
+## Add a contact form to your website
 
-## Conclusion
+Start with a short form that asks for a name, an email address and a message. When messages start to arrive, add a question only if you keep having to ask it by email. If you want more than messages, learn how to [create a lead capture form](/blog/create-lead-capture-form-effectively/).
 
-From the basics of contact forms to their role as the friendly face of communication on websites, we've covered some ground. **These simple forms are like the "knock-knock" of the digital world, giving users an easy way to say hello.**
-
-But guess what? Contact forms are not just about saying hi; they're like [secret agents for generating leads](/blog/create-lead-capture-form-effectively/). They help businesses catch those interested folks and turn them into loyal customers. Plus, the perks are not just one-sided – users get an easy way to ask questions and share their thoughts.
-
-Moreover, we've also covered why they're the preferred communication method, and how to create them effortlessly using Formester. But there's more to the story.
-
-So, why wait? Dive into Formester and let your contact forms do the talking, the connecting, and the growing.
-
-Ready to make those digital conversations count? [Explore Formester now by signing up for free!](https://app.formester.com/users/sign_up)
+[Create a contact form for free](https://app.formester.com/users/sign_up)
