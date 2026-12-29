@@ -22,7 +22,7 @@
 </template>
 
 <script setup>
-import { FileText, ArrowRight } from '@lucide/vue'
+import { ArrowRight, Calculator, FileText } from '@lucide/vue'
 import SectionHeader from '@/components/v2/SectionHeader.vue'
 
 const tools = [
@@ -32,11 +32,17 @@ const tools = [
     body: 'Add text fields, checkboxes, dropdowns and signature boxes to any PDF, or build a form from a blank page.',
     icon: FileText,
   },
+  {
+    href: '/nps-calculator/',
+    title: 'NPS calculator',
+    body: 'Type how many promoters, passives, and detractors you have and see your Net Promoter Score right away.',
+    icon: Calculator,
+  },
 ]
 
 const pageUrl = 'https://formester.com/tools/'
 const title = 'Free Tools | Formester'
-const description = 'Free browser-based tools from Formester: create fillable PDFs and more. No account, no watermark.'
+const description = 'Free browser-based tools from Formester: create fillable PDFs, calculate your NPS, and more. No account, no watermark.'
 
 useHead({
   title,

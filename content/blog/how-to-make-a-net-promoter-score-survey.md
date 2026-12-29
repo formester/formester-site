@@ -35,7 +35,7 @@ publishedAt: "2026-06-22T05:06:22.803Z"
 
 <h2>What is an NPS survey?</h2>
 
-<p>NPS stands for Net Promoter Score. An NPS survey asks customers how likely they are to recommend you, then sorts the answers into three groups. The <a href="https://www.netpromotersystem.com/about/measuring-your-net-promoter-score/">groups come from Bain &amp; Company</a>, the firm behind the Net Promoter System.</p>
+<p>NPS stands for Net Promoter Score. An NPS survey asks customers how likely they are to recommend you, then sorts the answers into three groups. The groups come from Bain &amp; Company, the firm behind the Net Promoter System.</p>
 
 <ul>
 <li><strong>Promoters (9 or 10):</strong> happy customers who are likely to recommend you.</li>
@@ -208,7 +208,7 @@ publishedAt: "2026-06-22T05:06:22.803Z"
 
 <p>These are example numbers. The coffee shop has 65% promoters and 15% detractors, so its score is 65 minus 15, which is 50. The score is a number between -100 and 100, not a percentage.</p>
 
-<p>To work it out in a spreadsheet, <a href="/integrations/google-sheets/">send your answers to Google Sheets</a> and count how many fall into each group.</p>
+<p>Use our free <a href="/nps-calculator/">NPS calculator</a> to get your score from the number of answers. To work it out in a spreadsheet, <a href="/integrations/google-sheets/">send your answers to Google Sheets</a> and count how many fall into each group.</p>
 
 <h2>What is a good NPS?</h2>
 
