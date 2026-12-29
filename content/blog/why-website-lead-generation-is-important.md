@@ -132,7 +132,7 @@ publishedAt: "2025-04-08T19:21:29.942Z"
 
 <h2 id="contact-form-vs-lead-generation-form">Contact form vs lead generation form</h2>
 
-<p>A contact form lets anyone send you a message. A lead generation form is for people who may want to buy, and it gives them something in return for their details.</p>
+<p>A <a href="/blog/contact-forms-101-lead-generation-user-engagement-more/">contact form</a> lets anyone send you a message. A lead generation form is for people who may want to buy, and it gives them something in return for their details.</p>
 
 <div class="table-wrap">
 <table>

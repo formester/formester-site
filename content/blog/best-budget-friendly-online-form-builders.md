@@ -32,7 +32,7 @@ Below is the list of amazing formbuilder ranked based on ease of use, affordabil
 ![a mockup of formester](https://formester-strapi.s3.ap-south-1.amazonaws.com/a_mockup_of_formester_d90793213b.png)
 Formester is by far the best no-code online form builder because it offers the easiest user interface, tons of premium features and unlimited forms.
 
-With Formester, you can build any kind of form, survey, or quiz—from basic forms like contact forms to advanced research surveys and scoring quizzes.
+With Formester, you can build any kind of form, survey, or quiz—from basic forms like [contact forms](/templates/categories/contact-forms/) to advanced research surveys and scoring quizzes.
 
 It can easily integrate with any kind of third party app to automate your workflows.
 Features:

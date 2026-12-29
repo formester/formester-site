@@ -281,6 +281,8 @@ const c4_cards = [
     tagColor: 'blue',
     title: 'Des formulaires de contact qui restent sur la page',
     body: 'Placez un formulaire de contact sur votre page de contact : on vous écrit directement depuis la page, et les messages arrivent dans Formester.',
+    link: '/blog/how-to-create-a-contact-form/',
+    linkText: 'Comment créer un formulaire de contact (en anglais)',
     mockHtml: null,
     icon: null,
   },

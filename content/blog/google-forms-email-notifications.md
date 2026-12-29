@@ -49,7 +49,7 @@ publishedAt: "2026-12-15T00:00:00.000Z"
 
 <h2 id="limits">What the built-in notification doesn't do</h2>
 
-<p>The built-in email tells you that a new response arrived and links you to it. For a class quiz that is often enough. For a contact form or an order form, you usually want more:</p>
+<p>The built-in email tells you that a new response arrived and links you to it. For a class quiz that is often enough. For a <a href="/templates/categories/contact-forms/">contact form</a> or an order form, you usually want more:</p>
 
 <ul>
 <li><strong>No answers in the email.</strong> You have to click through to Google Forms to read the response.</li>

@@ -55,7 +55,7 @@ Before you add your form, you’ll need a dedicated page where the form will liv
 Put your form in a good spot to get the most attention. You can place it at the top of the page or after an important service description.
 
 ### Step 2: Build a Form in Formester
-Next, create your form. With Formester, you can generate forms instantly **[using AI](/ai-form-generator/)**. For example, type **“create a contact us form,”** and your form is ready in seconds.
+Next, create your form. With Formester, you can generate forms instantly **[using AI](/ai-form-generator/)**. For example, ask the [contact form generator](/contact-form-generator/) for a contact us form, and your form is ready in seconds.
 
 **From there, you can:**
 

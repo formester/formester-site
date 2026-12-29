@@ -1,200 +1,169 @@
 ---
 slug: "contact-form-design-tips-best-practices-and-examples"
-title: "High Conversion Contact Form Design Tips and Examples"
-description: "This blog covers the important design aspects of Contact Forms, from strategic placement and compelling copy to personalised incentives and follow-up tactics. Discover 16 expert tips, best practices , pitfalls to avoid, and real-world examples from renowned brands like HubSpot, Nike, Tesla, and Starbucks. Gain the knowledge to convert your contact forms into powerful tools for lead generation, user engagement, and brand growth. "
-metaTitle: "Contact Form Design Tips, Practices and Examples"
-metaDescription: "Learn how to draft effective contact forms for your website. Discover the pro tips, best practices and examples."
-keywords: "Contact Form, Contact Form Conversion, Lead Generation Form, Lead Gen Form, Day Collection"
+title: "6 Contact Form Examples to Copy, With 10 Design Tips"
+description: "See 6 contact form examples with templates you can copy, then use 10 design tips to make your own form short, clear and easy to fill in."
+metaTitle: "6 Contact Form Examples to Copy + Design Tips | Formester"
+metaDescription: "See 6 contact form examples, from a simple form to quote and support forms. Copy the template you like and use 10 design tips to make it your own."
+keywords: "contact form examples, website contact form examples, contact form design, contact form design ideas, contact form design best practices"
 author: "Siddharth Sharma"
 authorProfile: "https://www.linkedin.com/in/sidsh0502/"
-coverImgAlt: "Illustration of Contact Form Design Tips"
+coverImgAlt: "Contact form examples and design tips"
 featured: false
 category: "form-guides"
 coverImg: {"url":"https://formester-strapi.s3.ap-south-1.amazonaws.com/contact_form_design_tips_762299a428.png","width":1214,"height":630}
 metaImage: []
-jsonld: []
+jsonld: [{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What should a contact form include?","acceptedAnswer":{"@type":"Answer","text":"A name, an email address and a message box are enough for most websites. Add a topic question if different people answer different messages, and keep the phone number optional."}},{"@type":"Question","name":"How many fields should a contact form have?","acceptedAnswer":{"@type":"Answer","text":"Start with three to five. Add another one only if you need the answer to reply. Quote and support forms can be longer because the extra details help you give a useful first answer."}},{"@type":"Question","name":"What is a basic contact form?","acceptedAnswer":{"@type":"Answer","text":"A basic contact form asks for a name, an email address and a message, and has one button to send it. It suits small websites where one person reads every message."}},{"@type":"Question","name":"How do I make my contact form look good?","acceptedAnswer":{"@type":"Answer","text":"Use your website's font and colors, leave space between the questions, put labels above the boxes and use one clear button. Then check it on a phone."}},{"@type":"Question","name":"Can I design a contact form without coding?","acceptedAnswer":{"@type":"Answer","text":"Yes. In a form builder like Formester, you pick a template, change the questions, colors and fonts, and copy a small piece of code to your website."}}]}]
 createdAt: "2024-04-07T10:04:35.354Z"
-updatedAt: "2025-11-05T05:10:37.918Z"
+updatedAt: "2026-12-29T00:00:00.000Z"
 publishedAt: "2024-01-02T15:15:42.783Z"
 ---
-A great website design has multiple elements, User Interface, User Experience, Image Quality, Technical Optimisation, FAQ Page, Services & Solutions Page, Case Studies, etc. There are multiple pages and elements you need to add to the website if you want to build a credible brand and topic authority. Another element that plays an important role is the Contact Form. ﻿
+<p>A visitor wants to ask you something. If your contact form looks long or confusing, they may leave without sending it. A good one is short, makes each question clear and tells people what happens next.</p>
 
-A [contact form](/blog/contact-forms-101-lead-generation-user-engagement-more/) lets your clients or website users provide you with invaluable feedback that can be used to improve your website. Moreover, the Contact Form helps you in lead generation so you can reach out to your potential audience. It does not matter what kind of website or business you own, you need a contact form on your website to connect with the users.﻿
+<p>Here are 6 contact form examples for different jobs. Each picture shows the main questions, with a link to a template you can copy and change. After that, you'll find tips for designing your own.</p>
 
-In this blog, we will cover how to design contact forms strategically, covering everything from placement and design to personalised incentives and follow-up strategies. The blog offers valuable insights to help you transform your contact forms into powerful tools for driving conversions﻿ and data collection.
+<div class="tldr">
+<p>Quick answer</p>
+<ul>
+<li><strong>Ask for less:</strong> name, email and message are enough for most websites.</li>
+<li><strong>Put labels above the boxes:</strong> hint text inside a box disappears when people type.</li>
+<li><strong>Use one main button:</strong> say what it does, like Send message.</li>
+<li><strong>Say when you'll reply:</strong> put it next to the form and again on the thank you page.</li>
+</ul>
+</div>
 
-## 16 Design Tips to Create a Contact form for your Website﻿
+<h2>6 contact form examples you can copy</h2>
 
-![Infographic of 16 Design Tips to Create a Contact form for your Website﻿](https://formester-strapi.s3.ap-south-1.amazonaws.com/16_design_tips_for_contact_forms_fc9a927f27.png)
+<h3>1. Simple contact form</h3>
 
-### 1. Placement and Visibility﻿
+<img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/698042a27e8319c3_simple-contact-form.webp" alt="Simple contact form design with name, email, optional phone, how can we help and additional details fields" width="1600" height="1300" loading="lazy">
 
-Ensure that your contact forms are prominently placed on your website, preferably on key, high-traffic pages like the [homepage](/), [product or service pages](/features/), and [blog posts](/blog/). Make them easy to spot, so visitors don't have to search for them.﻿
+<p>Use this when people write to you for all kinds of reasons and one person reads the messages. It asks who they are, how to reply and what they need.</p>
 
-### 2. Craft Compelling Copy﻿
+<p>The phone number is marked as optional, so nobody has to share it. Name and email sit side by side because both answers are short.</p>
 
-Write clear and engaging copy for your contact form headings, instructions, and call-to-action buttons. [Highlight the value proposition of filling out the form](/blog/create-lead-capture-form-effectively/) – what benefits or solutions the user can expect by doing so﻿.
+<p><strong>Copy it:</strong> <a href="/templates/contact-form-template-1660/">simple contact form template</a></p>
 
-### 3. Segmentation and Personalisation﻿
+<h3>2. Contact form with topics</h3>
 
-Tailor your contact forms for different user segments or purposes. For instance, have separate forms for inquiries, demos, consultations, and downloads. This helps you collect specific data for targeted follow-ups﻿.
+<img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/ec90f31e48f9eee7_contact-form-with-topics.webp" alt="Contact form design with name, email, company, phone, a topic list and a message" width="1600" height="1302" loading="lazy">
 
-### 4. Offer Irresistible Incentives﻿
+<p>Use this when different people answer different questions. The visitor picks a topic first, so you know if a message is about sales or support before you open it.</p>
 
-Provide valuable incentives such as e-books, whitepapers, webinars, free trials or exclusive discounts or content, in exchange for user contact information. Make sure the incentive aligns with their interests or pain points. This encourages users to submit the form and boosts lead capture.﻿
+<p>The topics are in a dropdown list, so five choices take up one line. If you only have two or three topics, show them as buttons instead, so people can see them all at once.</p>
 
-### 5﻿. Limit Fields
+<p><strong>Copy it:</strong> <a href="/templates/contact-form/">contact form template with topics</a></p>
 
-Keep the number of fields in your contact form concise. Asking for too much information upfront might deter users. Typically, asking for their name, email, and specific interest or pain point is sufficient. Conditional logic can be used to [display different questions based on user responses](/features/conditional-logic/). This ensures that users only see fields relevant to their needs, enhancing their experience and increasing the likelihood of completion.
+<h3>3. Inquiry form for several departments</h3>
 
-### 6. Implement Social Proof﻿
+<img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/4149e7e78acc3602_inquiry-form-by-department.webp" alt="Inquiry form design with department buttons, a branch location list, subject and message" width="1600" height="1318" loading="lazy">
 
-Include trust-building elements like testimonials, client logos, or case study previews, which act as social proof elements near the form. 
+<p>Use this if you have more than one team or branch. A car dealer, for example, needs to know if the question is for sales, service or parts, and which location the customer visits.</p>
 
-Make sure these elements reflect current <a href="https://www.chromatix.com.au/wordpress-web-design/">web design trends</a> to create a cohesive and trustworthy user experience. Social proof instills confidence in users and encourages them to share their information.﻿
+<p>The line under the title explains why you're asking. When people know their answer sends the message to the right team, the extra questions make sense.</p>
 
-### 7. Automated Responses﻿
+<p><strong>Copy it:</strong> <a href="/templates/inquiry-form/">inquiry form template</a></p>
 
-Set up [automated confirmation emails or thank-you messages](/features/autoresponder-email/) that users receive after submitting the form. This immediate response reassures them that their submission was successful.﻿
+<h3>4. Quote request form</h3>
 
-### 8﻿. Follow-Up Strategy
+<img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/0b4f6fa6f6808fae_quote-request-form.webp" alt="Quote request form design with service, timing, project details and budget ranges" width="1600" height="1368" loading="lazy">
 
-Develop a systematic follow-up strategy for the leads generated through contact forms. A quick response shows your commitment and increases the chances of conversion. Send personalized emails, provide additional resources, or address specific pain points. This nurtures leads through the sales funnel.
+<p>Use this when you need details before you can give a price. It asks for the service, the timing, the project and the budget.</p>
 
-Incorporating digital <a href="https://www.brandcrowd.com/business-card-maker">business cards</a> with your follow-up materials can also help reinforce your brand identity and provide an easy way for leads to reconnect.
+<p>Budget is a set of ranges. Picking a range is easier than typing an exact number, and it still tells you if the job is a good fit.</p>
 
-### 9. Integration with CRM and Marketing Tools﻿
+<p><strong>Copy it:</strong> <a href="/templates/quote-form/">quote request form template</a></p>
 
-[In](/integrations/)[tegrate your contact forms with a customer relationship management (CRM) system](/integrations/) and <a href="https://www.sender.net/blog/marketing-automation-tools/">marketing automation tools</a>. This helps you manage and track leads more efficiently, ensuring no opportunities slip through the cracks.﻿
+<h3>5. Call back request form</h3>
 
-### 1﻿0. A/B Testing
+<img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/862940cce2646a4a_callback-request-form.webp" alt="Call back request form design with contact number, preferred date, preferred call time and purpose of the call" width="1600" height="1076" loading="lazy">
 
-Experiment with different elements of your contact forms, such as copy, design, incentives, form length, and CTA text, to see what generates the best response rates. A/B testing helps identify which elements drive higher conversion rates and refine your lead generation strategy over time.﻿
+<p>Use this for people who would rather talk than write. Ask for the date and time that suit them, so you don't call when they can't answer.</p>
 
-### 11. Use Multi-Step Forms﻿
+<p>Asking for the purpose of the call lets you look up the order or account before you dial.</p>
 
-For longer forms, consider using multi-step forms. [Break down the information into smaller sections](/blog/single-page-vs-multi-page-forms/) to reduce user fatigue and increase completion rates.﻿
+<p><strong>Copy it:</strong> <a href="/templates/call-back-form-template/">call back form template</a></p>
 
-### 12. Use Progress Indicators﻿
+<h3>6. Support contact form</h3>
 
-If you have multi-step forms, add progress indicators to show users where they are in the process. This reduces abandonment rates by indicating the length of the form.﻿
+<img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/c0b542378806f771_support-contact-form.webp" alt="Support contact form design with product name, version number, issue description and file upload" width="1600" height="1450" loading="lazy">
 
-### 1﻿3. Personalise Fields and CTAs
+<p>Use this when customers write to you about a problem. The product name, the version and a photo or screenshot save you from asking for them in a second email.</p>
 
-Personalize form fields and call-to-action (CTA) text to resonate with the user's intent. For instance, use "Get My Free E-Book" instead of a generic "Submit" button.﻿
+<p>This form is longer than the others, and that's fine. Someone with a broken product wants it fixed, and each answer helps you do that.</p>
 
-### 14. Leverage Exit-Intent Popups﻿
+<p><strong>Copy it:</strong> <a href="/templates/technical-support-form-3069/">technical support form template</a></p>
 
-Implement exit-intent popups with contact forms to capture leads from users who are about to leave your site. Offer a compelling reason to stay and engage with the form.﻿
+<p>Need a different one? Browse all our <a href="/templates/categories/contact-forms/">contact form templates</a>, or describe your form to the <a href="/contact-form-generator/">contact form generator</a> and it writes the first version for you. Not sure which type you need? Read our <a href="/blog/contact-forms-101-lead-generation-user-engagement-more/">guide to contact forms</a>.</p>
 
-### 1﻿5. Optimise Form Loading Speed
+<h2>Contact form design tips</h2>
 
-Ensure your forms load quickly. Slow-loading forms can deter users from completing the submission. Optimize images and scripts to maintain fast load times.﻿
+<h3>1. Only ask what you need to reply</h3>
 
-### 16. Offer Chat Support﻿
+<p>Every question is one more thing to type, often on a phone. Go through your form and ask what you'd do with each answer. If you wouldn't use it in your first reply, take the question out.</p>
 
-Integrate a live chat option alongside your contact forms. Some users might prefer immediate interaction, and this can also serve as a lead capture tool.﻿
+<h3>2. Put labels above the boxes</h3>
 
-By implementing these strategies, you can turn your contact forms into powerful lead generation tools. Remember, the key is to provide value, personalise the experience, and make the process as smooth and engaging as possible for your users.﻿
+<p>Some designs put the label inside the box as light gray text. It disappears when someone starts typing, so they can't check what the question was. The <a href="https://www.w3.org/WAI/tutorials/forms/instructions/">W3C's accessibility guide</a> says this text is not a replacement for labels. Use it only for an example, such as name@company.com.</p>
 
-And while lead generation is one of the key benefits of contact forms, there are several other benefits that accompany them.﻿
+<h3>3. Use one column on phones</h3>
 
-## Best Practices for High Converting Contact Forms﻿
+<p>Two short boxes side by side work on a computer. On a phone they become too narrow to read. Open your form on your own phone and send a test message before you publish it.</p>
 
-Designing effective contact forms requires careful consideration to ensure user-friendliness, engagement, and conversion. Here are 10 tips to help you design contact forms that deliver results:
+<h3>4. Make text easy to read</h3>
 
-### 1. Keep it Simple﻿
+<p>Light gray text on white looks neat but is hard to read. The web accessibility guidelines ask for a <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">contrast of at least 4.5 to 1</a> for normal text. A free contrast checker can tell you if your colors pass.</p>
 
-Simplify your form by including only essential fields. Avoid overwhelming users with unnecessary information requests. The simpler the form, the higher the chances of completion.﻿
+<h3>5. Match the form to your website</h3>
 
-### 2. Prioritise Important Fields﻿
+<p>Use the same font and button color as the rest of your site, so visitors can see that the form is yours. The same rule applies to other <a href="https://www.chromatix.com.au/wordpress-web-design/">web design</a> choices, and a <a href="https://www.toptal.com/designers/visual">freelance visual designer</a> can help if you don't have a style yet. In Formester, you set colors and fonts in the <strong>Design</strong> section. If you write code, you can also use <a href="/features/custom-css-forms/">custom CSS</a>.</p>
 
-Place critical fields like name and email at the top. These are the most basic details you need to initiate communication with users.﻿
+<h3>6. Write a button that says what happens</h3>
 
-### 3﻿. Use Clear Labels and Instructions
+<p>Submit doesn't tell people much. Send message or Request a quote does. Give the button your strongest color and don't put a second button of the same size next to it.</p>
 
-Label each field clearly, and if needed, include instructions or examples. Users should understand the purpose of each field without confusion.﻿
+<h3>7. Show extra questions only when they apply</h3>
 
-### 4﻿. Utilise Smart Placeholder Text
+<p>An order number helps with a support question, but it makes no sense for a sales question. With <a href="/features/conditional-logic/">conditional logic</a>, you can show it only to people who pick support. Everyone else sees a shorter form.</p>
 
-Instead of standard "Name" or "Email" placeholders, provide context-sensitive examples like "John Doe" or "[yourname@example.com](mailto:yourname@example.com)."﻿
+<h3>8. Split long forms into pages</h3>
 
-### 5. Group Related Fields﻿
+<p>If you need more than a handful of answers, show a few questions at a time with a progress bar. Read more about <a href="/blog/single-page-vs-multi-page-forms/">single page and multi page forms</a> before you choose.</p>
 
-Group related fields together using appropriate spacing or layout. For instance, group contact information fields together and separate them from the message or inquiry fields.﻿
+<h3>9. Explain errors next to the question</h3>
 
-### 6﻿. Implement Responsive Design
+<p>If someone types an email address without the @, show the message right under that box and say how to fix it. Keep everything else they typed.</p>
 
-Ensure your form is responsive and functions well on various devices and screen sizes. A mobile-friendly design is crucial for user experience.﻿
+<h3>10. Tell people what happens next</h3>
 
-### 7﻿. Optimise Button Design
+<p>After someone sends the form, show a thank you page that says when you'll reply. You can also send an <a href="/features/autoresponder-email/">automatic email</a>, so they have a record of what they asked. A link to your digital <a href="https://www.brandcrowd.com/business-card-maker">business card</a> in that email gives them another way to reach you.</p>
 
-Make your submit button stand out with contrasting colors and clear text (e.g., "Submit," "Send," "Get in Touch"). ﻿
+<h2>Where should you put your contact form?</h2>
 
-### 8. Use Progressive Disclosure﻿
+<p>Give it its own contact page and link to that page from your menu and footer, because that's where people look. Add a short form to pages where questions come up, such as pricing or a service page.</p>
 
-Consider using conditional logic to reveal additional fields only when necessary. This prevents overwhelming users with too many fields at once.﻿
+<p>Decide where the messages go too. You can get each one by email, or <a href="/integrations/">connect the form</a> to a spreadsheet, your customer list or your <a href="https://www.sender.net/blog/marketing-automation-tools/">marketing automation tool</a>.</p>
 
-### 9. Implement Real-time Validation﻿
+<h2>Contact form mistakes to avoid</h2>
 
-Use real-time validation to show users errors as they fill out the form. This allows them to correct mistakes immediately instead of waiting until they hit submit.﻿
+<ul>
+<li><strong>Asking for a phone number without a reason:</strong> make it optional, or say why you need it.</li>
+<li><strong>Clearing the form after an error:</strong> people won't type everything twice.</li>
+<li><strong>Using a hard puzzle to stop spam:</strong> pick a check that runs in the background if you can.</li>
+<li><strong>Leaving out privacy:</strong> add one line that says how you'll use their details, with a link to your privacy policy.</li>
+<li><strong>Never testing it:</strong> send yourself a message after every change and check that it arrives.</li>
+</ul>
 
-### 10. Whitespace & Visual Feedback﻿
+<h2>Design your own contact form</h2>
 
-Use ample whitespace to create a clean and organised form layout. Proper spacing between fields and sections enhances readability and user experience. Display visual feedback when users interact with the form, such as highlighting the selected field or showing a checkmark after successful submission.
+<p>Pick the example closest to what you need, change the questions and add your colors. Then follow our guide on <a href="/blog/how-to-create-a-contact-form/">how to create a contact form</a> to add it to your website.</p>
 
-To achieve a polished look, consider hiring a [freelance visual designer](https://www.toptal.com/designers/visual). They can help you create an aesthetically pleasing form that is both functional and engaging, ensuring it meets the needs of your users effectively.
+<p>You can <a href="https://app.formester.com/users/sign_up">start with a free Formester account</a>. It includes unlimited forms and responses.</p>
 
-## Common Mistakes to Avoid with Contact Forms ﻿
-
-Here are some common mistakes to avoid when creating and using contact forms:﻿
-
-**1) Asking for Too Much Information**﻿ - One of the most common mistakes is asking for excessive information in the form. Long forms can be overwhelming for users, leading to form abandonment. Stick to the essentials like name, email, and relevant details to avoid deterring users.﻿
-
-**2) Not Providing Clear Instructions** ﻿- Unclear instructions can confuse users, leading to errors or incomplete submissions. Make sure your form has clear labels, placeholders, and guidance for each field to ensure users understand what's expected.﻿
-
-**3﻿) Lack of Device-Optimization** - If your contact form isn't optimized for various devices and screen sizes, you risk alienating mobile users. Ensure your form is responsive and functions well on smartphones, tablets, and desktops.﻿
-
-**4) Missing or Unclear Call-to-Action** ﻿- A strong call-to-action (CTA) button is essential to encourage users to submit the form. Ensure your CTA is prominent, well-designed, and clearly indicates what will happen when clicked (e.g., "Submit," "Request Callback," etc.).﻿
-
-**5) No Privacy Assurance**﻿ - Failing to include a privacy assurance can make users hesitant to share their information. Add a brief note about data protection and how their information will be used, following best practices like GDPR compliance.﻿
-
-**6) Ignoring User Experience (UX)** -﻿ Poorly designed forms with confusing layouts, too many steps, or distracting elements can frustrate users. Focus on providing a smooth and intuitive user experience to encourage completion.﻿
-
-**7) Not Testing the Form**﻿ - Neglecting to test the form thoroughly before making it live can lead to technical glitches or user experience issues. Test the form's functionality, responsiveness, and appearance across different devices.﻿
-
-**8﻿) No Validation and Error Messages** - Lack of proper validation (e.g., for email addresses) and informative error messages can frustrate users when they make mistakes. Offer real-time validation and clear error messages to guide users towards correct submissions.﻿
-
-**9﻿. No Confirmation or Thank-You Page** - After submitting a form, users should receive confirmation that their submission was successful. A thank-you page or confirmation message assures users that their information was received.﻿
-
-**1﻿0) Ignoring Analytics and Data** - Not analysing form data and responses can prevent you from understanding user behavior and making necessary improvements. Regularly review analytics to identify trends and areas for optimization.﻿
-
-**11) Overcomplicating with Captchas**﻿ - While captchas are useful to prevent spam, overly complex captchas can frustrate users. Choose user-friendly options or consider alternatives like honeypot fields to deter spammers.﻿
-
-**12) Ignoring Integration Opportunities**﻿ - If your contact form integrates with other tools (e.g., CRM, email marketing), ignoring these opportunities can lead to missed chances for lead nurturing and customer relationship management.
-
-Now let's explore a few real-world examples, where big brands from various industries smartly employed contact forms to achieve different business objectives. ﻿
-
-## 4 Examples of Well Designed Contact Forms by Famous Brands
-
-### 1. HubSpot - Resource Download Form﻿
-
-[HubSpot uses contact forms strategically to provide valuable resources](https://www.hubspot.com/resources) such as e-books, templates, and guides. To access these resources, users are prompted to fill out a form with their contact details. This approach not only provides users with valuable content but also allows HubSpot to generate leads and tailor follow-up communications based on the user's interests.﻿
-
-### 2. Nike - Customer Support Form﻿
-
-[Nike's customer support contact form](https://www.nike.com/in/help/ask) is designed to categorize inquiries based on specific topics like orders, returns, or product inquiries. This categorization ensures that users are directed to the right team, resulting in more efficient responses. It also helps Nike track common issues and improve their customer service.﻿
-
-### 3﻿. Tesla - Test Drive Request Form
-
-[Tesla's contact form offers users the opportunity to request a test drive](https://www.tesla.com/drive) of their electric vehicles. By collecting user details and preferred locations, Tesla's sales teams can efficiently schedule test drives and tailor the experience to the user's preferences. This strategy converts user interest into tangible engagement and potential sales.﻿
-
-### 4﻿. Starbucks - Feedback Form
-
-[Starbucks employs a feedback contact form on their website](https://www.starbucksathome.com/my/contact-us), inviting users to share their thoughts, suggestions, or concerns about their experiences. This not only provides Starbucks with valuable insights for improving their offerings but also engages users and demonstrates the brand's commitment to listening and making changes based on customer feedback.﻿
-
-## Conclusion
-
-We’ve covered design tips, best practices, mistakes to avoid, and examples of great contact forms. Hopefully, this blog has given you the knowledge to create a fantastic contact form for your website that fits your business needs and user goals.
-
-Get started now and create a contact form using **[custom CSS forms](/features/custom-css-forms/)** to level up your user experience and data collection. You can also save time by picking a pre-designed template from our library and customizing it to match your brand.
+<section class="faq">
+<h2>Contact form FAQs</h2>
+<details><summary>What should a contact form include?</summary><div>A name, an email address and a message box are enough for most websites. Add a topic question if different people answer different messages, and keep the phone number optional.</div></details>
+<details><summary>How many fields should a contact form have?</summary><div>Start with three to five. Add another one only if you need the answer to reply. Quote and support forms can be longer because the extra details help you give a useful first answer.</div></details>
+<details><summary>What is a basic contact form?</summary><div>A basic contact form asks for a name, an email address and a message, and has one button to send it. It suits small websites where one person reads every message.</div></details>
+<details><summary>How do I make my contact form look good?</summary><div>Use your website's font and colors, leave space between the questions, put labels above the boxes and use one clear button. Then check it on a phone.</div></details>
+<details><summary>Can I design a contact form without coding?</summary><div>Yes. In a form builder like Formester, you pick a template, change the questions, colors and fonts, and copy a small piece of code to your website.</div></details>
+</section>

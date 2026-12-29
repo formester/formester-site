@@ -498,7 +498,7 @@ color: var(--c-violet-600); margin: 0 0 4px;
 <h3>Multi-step contact form: department routing</h3>
 </div>
 </div>
-<p class="fmstr-cmp-wicl-ex__body">Ask "Which team do you need?" Map the answer to the destination email: Sales replies go to sales@, Support to support@, Press to press@. The respondent fills out one form, the right team handles the message, your inbox stays clean.</p>
+<p class="fmstr-cmp-wicl-ex__body">Ask "Which team do you need?" Map the answer to the destination email: Sales replies go to sales@, Support to support@, Press to press@. The respondent fills out one form, the right team handles the message, your inbox stays clean. You can start from this <a href="/templates/inquiry-form/">inquiry form template</a>.</p>
 </article>
 
 </div>

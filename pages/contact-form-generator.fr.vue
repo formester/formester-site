@@ -1,1244 +1,535 @@
 <template>
-  <div>
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-cfg-hero">
-          <div class="fmstr-cmp-cfg-hero__container">
-            <span class="fmstr-cmp-cfg-hero__badge">Gratuit pour toujours. Sans carte bancaire</span>
-            <h1 class="fmstr-cmp-cfg-hero__h1">
-              Créer un <span class="fmstr-cmp-cfg-hero__h1-accent">formulaire de contact</span> gratuit, prêt en deux
-              minutes
-            </h1>
-            <p class="fmstr-cmp-cfg-hero__sub">
-              Créez un formulaire de contact pour votre site, copiez une ligne de code d’intégration et collez-la où
-              vous voulez. Réponses illimitées avec l’offre gratuite. Protection anti-spam, réponse automatique et
-              routage des e-mails inclus.
-            </p>
-            <div class="fmstr-cmp-cfg-hero__ctas">
-              <a class="fmstr-cmp-cfg-hero__cta-primary" href="https://app.formester.com/users/sign_up?locale=fr"
-                >Commencer gratuitement
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.4"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M3 8h10M9 4l4 4-4 4" />
-                </svg>
-              </a>
-              <a class="fmstr-cmp-cfg-hero__cta-secondary" href="#3-ways">Voir comment ça marche</a>
-            </div>
-            <div class="fmstr-cmp-cfg-hero__footer">
-              <span class="fmstr-cmp-cfg-hero__footer-item"
-                ><svg
-                  class="fmstr-cmp-cfg-hero__check"
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="3"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <polyline points="20 6 9 17 4 12" /></svg
-                >Utilisé par plus de {{ TEAM_COUNT }} équipes</span
-              >
-              <span class="fmstr-cmp-cfg-hero__footer-item"
-                ><svg
-                  class="fmstr-cmp-cfg-hero__check"
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="3"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <polyline points="20 6 9 17 4 12" /></svg
-                >Réponses illimitées en version gratuite</span
-              >
-              <span class="fmstr-cmp-cfg-hero__footer-item"
-                ><svg
-                  class="fmstr-cmp-cfg-hero__check"
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="3"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <polyline points="20 6 9 17 4 12" /></svg
-                >Prêt en 2 minutes</span
-              >
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <TrustSeals
-      label="Adopté par de grandes organisations"
-      :showTrustBadges="false"
-      :title="c1_title"
-      :logos="c1_logos"
+  <div class="if-page">
+    <AiHero
+      type="Form"
+      buttonText="Créer mon formulaire"
+      :title="heroTitle"
+      :description="heroDescription"
+      :placeholder="heroPlaceholder"
+      :suggestions="heroSuggestions"
+      :footerItems="heroFooterItems"
       class="page-component-item"
     />
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-cfg-3ways" aria-labelledby="fmstr-cmp-cfg-3ways-h2">
-            <div class="fmstr-cmp-cfg-3ways__container">
-              <div class="fmstr-cmp-cfg-3ways__header">
-                <div class="fmstr-cmp-cfg-3ways__eyebrow">Comment ça marche</div>
-                <h2 class="fmstr-cmp-cfg-3ways__h2" id="fmstr-cmp-cfg-3ways-h2">
-                  Trois façons de créer votre formulaire de contact
-                </h2>
-                <p class="fmstr-cmp-cfg-3ways__sub">
-                  Choisissez le point de départ qui correspond à votre façon de travailler. Chaque voie aboutit à un
-                  formulaire que vous pouvez intégrer sur n’importe quel site.
-                </p>
-              </div>
+    <TrustSeals
+      :label="`Plus de ${USER_COUNT} utilisateurs dans le monde`"
+      showTrustBadges
+      class="page-component-item"
+    />
 
-              <div class="fmstr-cmp-cfg-3ways__grid">
-                <div class="fmstr-cmp-cfg-3ways__card">
-                  <div class="fmstr-cmp-cfg-3ways__icon" aria-hidden="true">
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M3 7h18M3 12h18M3 17h12" />
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-cfg-3ways__title">Partir d’un modèle</h3>
-                  <p class="fmstr-cmp-cfg-3ways__body">
-                    Déposez un modèle de formulaire de contact prêt à l’emploi dans l’éditeur. Changez les champs,
-                    connectez votre adresse e-mail et publiez. En ligne en deux minutes.
-                  </p>
-                  <p class="fmstr-cmp-cfg-3ways__example">
-                    Idéal si le site est mis en ligne cette semaine et que vous voulez éviter les choix de design.
-                  </p>
-                </div>
+    <CardGrid
+      id="templates"
+      eyebrow="Modèles"
+      description="Choisissez le modèle le plus proche des demandes que vous recevez, puis changez les questions, les couleurs et le logo. Les modèles sont en anglais."
+      columns="3"
+      :title="templatesTitle"
+      :cards="templateCards"
+      class="page-component-item"
+    />
+    <p class="if-note">
+      Voyez tous les
+      <NuxtLink :to="lp('/templates/categories/contact-forms/')"
+        >modèles de formulaires de contact (en anglais)</NuxtLink
+      >, ou trouvez des idées de design dans ces
+      <NuxtLink :to="lp('/blog/contact-form-design-tips-best-practices-and-examples/')"
+        >exemples de formulaires de contact (en anglais)</NuxtLink
+      >.
+    </p>
 
-                <div class="fmstr-cmp-cfg-3ways__card">
-                  <div class="fmstr-cmp-cfg-3ways__icon" aria-hidden="true">
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                      <polyline points="14 2 14 8 20 8" />
-                      <line x1="9" y1="13" x2="15" y2="13" />
-                      <line x1="9" y1="17" x2="15" y2="17" />
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-cfg-3ways__title">Générer avec l’IA</h3>
-                  <p class="fmstr-cmp-cfg-3ways__body">
-                    Décrivez les informations que votre formulaire de contact doit recueillir. Notre IA choisit les bons
-                    types de champs et configure la validation. Prêt en 30 secondes.
-                  </p>
-                </div>
+    <StickyStepsSection
+      id="how-it-works"
+      badge="Comment ça marche"
+      heading="Comment créer un formulaire de contact pour votre site"
+      description="Commencez avec le champ en haut de cette page ou avec un modèle. Choisissez ensuite qui reçoit les réponses et ajoutez le formulaire à votre site."
+      :buttons="howButtons"
+      :steps="howSteps"
+      class="page-component-item"
+    />
 
-                <div class="fmstr-cmp-cfg-3ways__card">
-                  <div class="fmstr-cmp-cfg-3ways__icon" aria-hidden="true">
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
-                      <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
-                    </svg>
-                  </div>
-                  <h3 class="fmstr-cmp-cfg-3ways__title">Partir de zéro</h3>
-                  <p class="fmstr-cmp-cfg-3ways__body">
-                    Faites glisser les champs sur un canevas vierge. Contrôle total sur chaque type de champ, l’ordre,
-                    les règles de validation et la mise en page. Pour quand le design doit être exact.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </section>
-        </div>
-      </div>
-    </section>
+    <CardGrid
+      id="websites"
+      eyebrow="Compatible avec votre site"
+      description="Copiez le code de l’onglet Embed et collez-le dans votre page. Le formulaire s’adapte aux téléphones et aux ordinateurs."
+      columns="3"
+      :title="websitesTitle"
+      :cards="websiteCards"
+      class="page-component-item"
+    />
+    <p class="if-note">
+      Vous écrivez votre propre HTML ? Comparez les autres façons de
+      <NuxtLink :to="lp('/blog/how-to-create-a-contact-form/')">créer un formulaire de contact (en anglais)</NuxtLink>.
+    </p>
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-cfg-inputs" aria-labelledby="fmstr-cmp-cfg-inputs-heading">
-          <div class="fmstr-cmp-cfg-inputs__container">
-            <header class="fmstr-cmp-cfg-inputs__header">
-              <h2 id="fmstr-cmp-cfg-inputs-heading" class="fmstr-cmp-cfg-inputs__heading">
-                Tous les types de champs dont votre formulaire de contact a besoin
-              </h2>
-              <p class="fmstr-cmp-cfg-inputs__sub">
-                Du texte court à l’import de fichiers en passant par la signature, chaque champ est disponible avec
-                l’offre gratuite. Glissez-déposez pour réorganiser, ou ajoutez de la logique conditionnelle pour
-                afficher des champs selon les réponses précédentes.
-              </p>
-            </header>
+    <AlternatingRows
+      id="responses"
+      eyebrow="Après la prise de contact"
+      background="var(--gray-25, #fcfcfd)"
+      :title="responsesTitle"
+      :rows="responsesRows"
+      class="page-component-item"
+    />
+    <p class="if-note cfg-note">
+      Avec l’offre Business, vous pouvez aussi envoyer
+      <a :href="lp('/integrations/asana/') + '#capabilities'">les demandes de projet vers Asana (en anglais)</a> sous
+      forme de nouvelles tâches.
+    </p>
 
-            <div class="fmstr-cmp-cfg-inputs__grid">
-              <article class="fmstr-cmp-cfg-inputs__card">
-                <span class="fmstr-cmp-cfg-inputs__icon" aria-hidden="true">
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path
-                      d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"
-                    />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-inputs__title">Champs de texte</h3>
-                <p class="fmstr-cmp-cfg-inputs__body">
-                  Nom, e-mail, téléphone, message, URL, adresse. Tous validés en direct, tous adaptés aux mobiles.
-                  L’e-mail est vérifié au niveau du domaine, le téléphone est formaté avec l’indicatif du pays.
-                </p>
-              </article>
+    <ComparisonTable
+      id="compare"
+      eyebrow="Comparatif"
+      colThem="Jotform"
+      colThem2="Contact Form 7"
+      :title="compareTitle"
+      :description="compareDescription"
+      :rows="compareRows"
+      class="page-component-item"
+    />
+    <p class="if-note">
+      Consultez la comparaison complète entre
+      <NuxtLink :to="lp('/jotform-alternative/')">Formester et Jotform</NuxtLink>, ou comparez les
+      <NuxtLink :to="lp('/blog/best-contact-form-plugins-for-wordpress/')"
+        >extensions de formulaire de contact pour WordPress (en anglais)</NuxtLink
+      >.
+    </p>
 
-              <article class="fmstr-cmp-cfg-inputs__card">
-                <span class="fmstr-cmp-cfg-inputs__icon" aria-hidden="true">
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                    <path d="M14 2v6h6" />
-                    <path d="M9 13h6M9 17h4" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-inputs__title">Champs à choix</h3>
-                <p class="fmstr-cmp-cfg-inputs__body">
-                  Liste déroulante, boutons radio, cases à cocher, échelle de notation, matrice. Aiguillez les envois
-                  selon n’importe quel choix : le support vers Slack, les ventes vers le CRM,
-                  <a :href="lp('/integrations/asana/') + '#capabilities'"
-                    >les demandes de projet vers Asana (en anglais)</a
-                  >, les retours vers Notion.
-                </p>
-              </article>
+    <TestimonialsV2
+      version="feature"
+      :heading="testimonialsHeading"
+      :testimonials="testimonials"
+      note="Les témoignages ont été traduits de l’anglais."
+      class="page-component-item"
+    />
 
-              <article class="fmstr-cmp-cfg-inputs__card">
-                <span class="fmstr-cmp-cfg-inputs__icon" aria-hidden="true">
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <line x1="8" y1="6" x2="21" y2="6" />
-                    <line x1="8" y1="12" x2="21" y2="12" />
-                    <line x1="8" y1="18" x2="21" y2="18" />
-                    <line x1="3" y1="6" x2="3.01" y2="6" />
-                    <line x1="3" y1="12" x2="3.01" y2="12" />
-                    <line x1="3" y1="18" x2="3.01" y2="18" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-inputs__title">Champs avancés</h3>
-                <p class="fmstr-cmp-cfg-inputs__body">
-                  Import de fichiers avec limites de taille et de type, sélecteur de date et d’heure, signature
-                  électronique pour un consentement associé au contact, import d’images avec aperçu.
-                </p>
-              </article>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
+    <FaqSection centered :title="faqTitle" :faqList="faqList" class="page-component-item" />
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-cfg-quality-control" aria-labelledby="fmstr-cmp-cfg-quality-control-heading">
-          <div class="fmstr-cmp-cfg-quality-control__container">
-            <div class="fmstr-cmp-cfg-quality-control__inner">
-              <div class="fmstr-cmp-cfg-quality-control__text">
-                <span class="fmstr-cmp-cfg-quality-control__eyebrow">Contrôle qualité</span>
-                <h2 id="fmstr-cmp-cfg-quality-control-heading" class="fmstr-cmp-cfg-quality-control__heading">
-                  Anti-spam et validation intégrés d’origine, pas ajoutés après coup
-                </h2>
-                <div class="fmstr-cmp-cfg-quality-control__body">
-                  <p>
-                    Quand l’IA rédige un formulaire, elle choisit le bon type de champ pour chaque question. « Quelle
-                    est votre adresse e-mail ? » reçoit une validation d’e-mail. « Comment nous noteriez-vous ? » reçoit
-                    une échelle de notation de 1 à 5. « Choisissez la réponse la plus proche » reçoit un choix multiple.
-                    « Quand pouvons-nous vous recontacter ? » reçoit un sélecteur de date. Ce sont les petits choix
-                    qu’un concepteur de formulaires fait normalement à la main pour chaque champ.
-                  </p>
-                  <p>
-                    Chaque brouillon arrive dans l’éditeur Formester, jamais sous forme de résultat figé. Changez un
-                    type de champ, ajoutez une validation, rendez une question conditionnelle, regroupez des champs liés
-                    ou réécrivez les libellés. L’IA s’occupe des 80 % évidents, et l’éditeur sert aux 20 % restants, qui
-                    demandent un jugement humain.
-                  </p>
-                </div>
-              </div>
-
-              <aside class="fmstr-cmp-cfg-quality-control__card">
-                <span class="fmstr-cmp-cfg-quality-control__pill">Ce que l’IA gère automatiquement</span>
-                <h3 class="fmstr-cmp-cfg-quality-control__card-title">
-                  Cinq niveaux de protection, activés par défaut
-                </h3>
-                <ul class="fmstr-cmp-cfg-quality-control__list">
-                  <li class="fmstr-cmp-cfg-quality-control__item">
-                    <svg
-                      class="fmstr-cmp-cfg-quality-control__check"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <polyline points="20 6 9 17 4 12" />
-                    </svg>
-                    <span class="fmstr-cmp-cfg-quality-control__item-text"
-                      ><strong>Validation des e-mails</strong> sur chaque champ e-mail, avant que la réponse n’arrive
-                      dans votre boîte de réception.</span
-                    >
-                  </li>
-                  <li class="fmstr-cmp-cfg-quality-control__item">
-                    <svg
-                      class="fmstr-cmp-cfg-quality-control__check"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <polyline points="20 6 9 17 4 12" />
-                    </svg>
-                    <span class="fmstr-cmp-cfg-quality-control__item-text"
-                      ><strong>Format des téléphones</strong> avec indicatifs de pays, sans que le répondant ait à
-                      deviner le bon format.</span
-                    >
-                  </li>
-                  <li class="fmstr-cmp-cfg-quality-control__item">
-                    <svg
-                      class="fmstr-cmp-cfg-quality-control__check"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <polyline points="20 6 9 17 4 12" />
-                    </svg>
-                    <span class="fmstr-cmp-cfg-quality-control__item-text"
-                      ><strong>Sélecteurs de date</strong> pour les questions de date, au lieu d’un champ libre qui
-                      renvoie « mardi prochain ».</span
-                    >
-                  </li>
-                  <li class="fmstr-cmp-cfg-quality-control__item">
-                    <svg
-                      class="fmstr-cmp-cfg-quality-control__check"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <polyline points="20 6 9 17 4 12" />
-                    </svg>
-                    <span class="fmstr-cmp-cfg-quality-control__item-text"
-                      ><strong>Champs obligatoires</strong> définis sur les questions qui exigent vraiment une réponse,
-                      facultatifs pour les autres.</span
-                    >
-                  </li>
-                  <li class="fmstr-cmp-cfg-quality-control__item">
-                    <svg
-                      class="fmstr-cmp-cfg-quality-control__check"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <polyline points="20 6 9 17 4 12" />
-                    </svg>
-                    <span class="fmstr-cmp-cfg-quality-control__item-text"
-                      ><strong>Regroupement des champs</strong> : les coordonnées ensemble, les questions de notation
-                      ensemble, les questions ouvertes à la fin.</span
-                    >
-                  </li>
-                </ul>
-              </aside>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-cfg-who-uses" aria-labelledby="fmstr-cmp-cfg-who-uses-heading">
-          <div class="fmstr-cmp-cfg-who-uses__container">
-            <header class="fmstr-cmp-cfg-who-uses__header">
-              <h2 id="fmstr-cmp-cfg-who-uses-heading" class="fmstr-cmp-cfg-who-uses__heading">
-                Qui utilise notre générateur de formulaire de contact
-              </h2>
-              <p class="fmstr-cmp-cfg-who-uses__sub">
-                Des équipes qui transforment des prompts en formulaires en ligne chaque semaine
-              </p>
-            </header>
-
-            <div class="fmstr-cmp-cfg-who-uses__grid">
-              <article class="fmstr-cmp-cfg-who-uses__card">
-                <span class="fmstr-cmp-cfg-who-uses__icon" aria-hidden="true">
-                  <svg
-                    width="22"
-                    height="22"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z" />
-                    <path d="M16 8a4 4 0 0 1 0 8" />
-                    <path d="M19 5a8 8 0 0 1 0 14" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-who-uses__title">Petites entreprises</h3>
-                <p class="fmstr-cmp-cfg-who-uses__body">
-                  Mettez un formulaire de contact sur votre site en deux minutes. Recevez les demandes par e-mail,
-                  envoyez une confirmation automatique et tenez le spam à distance sans configuration supplémentaire.
-                </p>
-              </article>
-
-              <article class="fmstr-cmp-cfg-who-uses__card">
-                <span class="fmstr-cmp-cfg-who-uses__icon" aria-hidden="true">
-                  <svg
-                    width="22"
-                    height="22"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" />
-                    <circle cx="9.5" cy="7" r="3.5" />
-                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-who-uses__title">Agences</h3>
-                <p class="fmstr-cmp-cfg-who-uses__body">
-                  Créez un formulaire de contact pour le site de chaque client et intégrez-le sur WordPress, Webflow ou
-                  Framer. Dirigez les demandes de chaque client vers sa propre boîte de réception, Google Sheets ou son
-                  CRM.
-                </p>
-              </article>
-
-              <article class="fmstr-cmp-cfg-who-uses__card">
-                <span class="fmstr-cmp-cfg-who-uses__icon" aria-hidden="true">
-                  <svg
-                    width="22"
-                    height="22"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M22 10 12 5 2 10l10 5 10-5z" />
-                    <path d="M6 12v5c3 2 9 2 12 0v-5" />
-                    <path d="M22 10v6" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-who-uses__title">Indépendants</h3>
-                <p class="fmstr-cmp-cfg-who-uses__body">
-                  Ajoutez gratuitement un formulaire de contact à votre site de portfolio, avec formulaires et réponses
-                  illimités. Encaissez un acompte depuis le même formulaire avec un champ Stripe, PayPal ou Razorpay.
-                </p>
-              </article>
-
-              <article class="fmstr-cmp-cfg-who-uses__card">
-                <span class="fmstr-cmp-cfg-who-uses__icon" aria-hidden="true">
-                  <svg
-                    width="22"
-                    height="22"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <circle cx="6" cy="6" r="3" />
-                    <circle cx="18" cy="6" r="3" />
-                    <circle cx="12" cy="18" r="3" />
-                    <path d="M8.5 8 11 16M15.5 8 13 16" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-who-uses__title">Équipes support</h3>
-                <p class="fmstr-cmp-cfg-who-uses__body">
-                  Offrez à vos clients un seul endroit pour vous joindre. Envoyez chaque message vers Slack ou votre
-                  CRM, et laissez la réponse automatique confirmer la réception dès l’envoi.
-                </p>
-              </article>
-
-              <article class="fmstr-cmp-cfg-who-uses__card">
-                <span class="fmstr-cmp-cfg-who-uses__icon" aria-hidden="true">
-                  <svg
-                    width="22"
-                    height="22"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M9 11a4 4 0 1 0-3-7" />
-                    <path d="M5 21v-4a4 4 0 0 1 4-4h2" />
-                    <path d="M16 11a4 4 0 1 1 3-7" />
-                    <path d="M19 21v-4a4 4 0 0 0-4-4h-2" />
-                    <circle cx="12" cy="14" r="1" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-who-uses__title">Équipes marketing</h3>
-                <p class="fmstr-cmp-cfg-who-uses__body">
-                  Captez des leads depuis vos pages de destination et envoyez-les vers votre CRM ou Google Sheets.
-                  Exportez les réponses en CSV, XLSX ou PDF pour vos rapports.
-                </p>
-                <hr class="fmstr-cmp-cfg-who-uses__divider" />
-                <a class="fmstr-cmp-cfg-who-uses__cta" :href="lp('/features/workflows/')"
-                  >Automatiser le suivi des leads (en anglais) &rarr;</a
-                >
-              </article>
-
-              <article class="fmstr-cmp-cfg-who-uses__card">
-                <span class="fmstr-cmp-cfg-who-uses__icon" aria-hidden="true">
-                  <svg
-                    width="22"
-                    height="22"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <circle cx="11" cy="11" r="7" />
-                    <path d="M21 21l-4.3-4.3" />
-                    <path d="M11 8v6M8 11h6" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-who-uses__title">Chercheurs</h3>
-                <p class="fmstr-cmp-cfg-who-uses__body">
-                  Permettez aux participants et aux collaborateurs de contacter votre laboratoire ou votre équipe
-                  d’étude depuis un seul formulaire. Exportez chaque message en CSV ou XLSX, ou synchronisez-le avec
-                  Google Sheets en temps réel.
-                </p>
-              </article>
-
-              <article class="fmstr-cmp-cfg-who-uses__card">
-                <span class="fmstr-cmp-cfg-who-uses__icon" aria-hidden="true">
-                  <svg
-                    width="22"
-                    height="22"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <rect x="3" y="5" width="18" height="16" rx="2" />
-                    <path d="M3 9h18" />
-                    <path d="M8 3v4M16 3v4" />
-                    <path d="M8 14h2M8 17h6" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-who-uses__title">Organisateurs d’événements</h3>
-                <p class="fmstr-cmp-cfg-who-uses__body">
-                  Réunissez les questions des participants, les propositions d’intervenants et les demandes de sponsors
-                  dans un seul formulaire. La réponse automatique confirme chaque message et vous l’orientez vers la
-                  bonne personne.
-                </p>
-              </article>
-
-              <article class="fmstr-cmp-cfg-who-uses__card">
-                <span class="fmstr-cmp-cfg-who-uses__icon" aria-hidden="true">
-                  <svg
-                    width="22"
-                    height="22"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path
-                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
-                    />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-who-uses__title">Associations</h3>
-                <p class="fmstr-cmp-cfg-who-uses__body">
-                  Permettez aux bénévoles, aux donateurs et aux partenaires de vous contacter gratuitement. L’offre
-                  gratuite inclut formulaires et réponses illimités : un petit budget ne limite jamais votre portée.
-                </p>
-              </article>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-cfg-api-mcp" aria-labelledby="fmstr-cmp-cfg-api-mcp-title">
-          <div class="fmstr-cmp-cfg-api-mcp__container">
-            <header class="fmstr-cmp-cfg-api-mcp__header">
-              <span class="fmstr-cmp-cfg-api-mcp__eyebrow">Pour les développeurs</span>
-              <h2 id="fmstr-cmp-cfg-api-mcp-title" class="fmstr-cmp-cfg-api-mcp__title">
-                Vos envois, prêts pour le CRM que vous utilisez déjà
-              </h2>
-              <p class="fmstr-cmp-cfg-api-mcp__intro">
-                Chaque formulaire Formester s’accompagne d’une API REST et d’un serveur MCP, pour que vos envois ne
-                s’arrêtent pas à un fichier CSV. Envoyez vos leads à votre agent. Transmettez les candidatures à votre
-                copilote de recrutement. Le serveur MCP permet à n’importe quel modèle d’IA compatible MCP de travailler
-                avec les données de votre formulaire.
-              </p>
-            </header>
-
-            <div class="fmstr-cmp-cfg-api-mcp__grid">
-              <article class="fmstr-cmp-cfg-api-mcp__card">
-                <span class="fmstr-cmp-cfg-api-mcp__icon" aria-hidden="true">
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <circle cx="6" cy="6" r="2.5" />
-                    <circle cx="18" cy="6" r="2.5" />
-                    <circle cx="12" cy="18" r="2.5" />
-                    <path d="M8 7l3 9M16 7l-3 9" />
-                  </svg>
-                </span>
-                <span class="fmstr-cmp-cfg-api-mcp__badge">Serveur MCP</span>
-                <h3 class="fmstr-cmp-cfg-api-mcp__card-title">
-                  Connectez Formester à Claude, ChatGPT ou à tout modèle compatible MCP
-                </h3>
-                <div class="fmstr-cmp-cfg-api-mcp__chips">
-                  <span class="fmstr-cmp-cfg-api-mcp__chip">Claude</span>
-                  <span class="fmstr-cmp-cfg-api-mcp__chip">ChatGPT</span>
-                  <span class="fmstr-cmp-cfg-api-mcp__chip">Agents personnalisés</span>
-                </div>
-                <p class="fmstr-cmp-cfg-api-mcp__body">
-                  Connectez Formester à n’importe quel modèle compatible MCP et laissez-le lire directement vos envois
-                  de formulaire. Demandez à Claude « quels leads du formulaire du webinaire de cette semaine semblent
-                  les plus pertinents ? », ou faites noter par un agent personnalisé les candidatures par rapport à la
-                  fiche de poste et signaler les meilleurs candidats au recruteur.
-                </p>
-                <a class="fmstr-cmp-cfg-api-mcp__cta" href="https://docs.formester.com/formester-mcp-server.html"
-                  >Lire la documentation MCP (en anglais) &rarr;</a
-                >
-              </article>
-
-              <article class="fmstr-cmp-cfg-api-mcp__card">
-                <span class="fmstr-cmp-cfg-api-mcp__icon" aria-hidden="true">
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <polyline points="16 18 22 12 16 6" />
-                    <polyline points="8 6 2 12 8 18" />
-                    <line x1="13" y1="4" x2="11" y2="20" />
-                  </svg>
-                </span>
-                <span class="fmstr-cmp-cfg-api-mcp__badge fmstr-cmp-cfg-api-mcp__badge--alt">API REST v2</span>
-                <h3 class="fmstr-cmp-cfg-api-mcp__card-title">Ou développez directement sur l’API REST</h3>
-                <div class="fmstr-cmp-cfg-api-mcp__chips">
-                  <span class="fmstr-cmp-cfg-api-mcp__chip">Jeton en libre-service</span>
-                  <span class="fmstr-cmp-cfg-api-mcp__chip">Webhooks</span>
-                  <span class="fmstr-cmp-cfg-api-mcp__chip">Offre Business ou supérieure</span>
-                </div>
-                <p class="fmstr-cmp-cfg-api-mcp__body">
-                  Importez les envois dans votre entrepôt de données, renvoyez depuis votre CRM des URL de formulaire
-                  préremplies, ou créez un pipeline d’enrichissement sur mesure. Jeton en libre-service sur
-                  app.formester.com/api en deux clics. Pas de ticket au support, pas d’attente.
-                </p>
-                <a class="fmstr-cmp-cfg-api-mcp__cta" href="https://docs.formester.com/formester-api.html"
-                  >Lire la documentation de l’API (en anglais) &rarr;</a
-                >
-              </article>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section
-          class="fmstr-cmp-cfg-privacy-data-ownership"
-          aria-labelledby="fmstr-cmp-cfg-privacy-data-ownership-heading"
-        >
-          <div class="fmstr-cmp-cfg-privacy-data-ownership__container">
-            <div class="fmstr-cmp-cfg-privacy-data-ownership__inner">
-              <div class="fmstr-cmp-cfg-privacy-data-ownership__text">
-                <span class="fmstr-cmp-cfg-privacy-data-ownership__eyebrow"
-                  >Confidentialité et propriété des données</span
-                >
-                <h2
-                  id="fmstr-cmp-cfg-privacy-data-ownership-heading"
-                  class="fmstr-cmp-cfg-privacy-data-ownership__heading"
-                >
-                  Vos envois sont vos données. Pas les nôtres, pas celles de nos prestataires
-                </h2>
-                <div class="fmstr-cmp-cfg-privacy-data-ownership__body">
-                  <p>
-                    Quand vous importez un PDF, collez un prompt ou générez un formulaire, ce contenu sert à générer
-                    votre formulaire et à rien d’autre. Selon la section 4.4 de notre DPA, Formester n’utilise pas les
-                    données client pour l’analyse, la publicité, le marketing ou l’entraînement de produits.
-                    L’intégration Google Gemini que nous utilisons pour les fonctions d’IA respecte la même limite.
-                  </p>
-                  <p>
-                    Chiffrement en transit et au repos, hébergement sur Heroku et AWS, sauvegardes chiffrées
-                    automatiques conservées 90 jours, et suppression complète des données sur demande. Nous sommes
-                    conformes au RGPD, au UK GDPR et au CCPA. Nous ne sommes pas encore certifiés SOC 2 ni ISO 27001, et
-                    nous préférons vous le dire franchement plutôt que de tourner autour du pot.
-                  </p>
-                </div>
-              </div>
-
-              <aside class="fmstr-cmp-cfg-privacy-data-ownership__card">
-                <span class="fmstr-cmp-cfg-privacy-data-ownership__pill">Ce que dit le DPA</span>
-                <blockquote class="fmstr-cmp-cfg-privacy-data-ownership__quote">
-                  « Formester n’utilise pas les données client pour l’analyse, la publicité, le marketing ou
-                  l’entraînement de produits. »
-                </blockquote>
-                <hr class="fmstr-cmp-cfg-privacy-data-ownership__divider" />
-                <p class="fmstr-cmp-cfg-privacy-data-ownership__cite">
-                  Section 4.4 du Data Processing Agreement (DPA) de Formester. Traduit de l’anglais.
-                </p>
-                <div class="fmstr-cmp-cfg-privacy-data-ownership__links">
-                  <a :href="lp('/dpa/')">Lire le DPA (en anglais) →</a>
-                  <a :href="lp('/security/')">Présentation de la sécurité (en anglais) →</a>
-                </div>
-              </aside>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <Trustbadges :title="c8_title" :badges="c8_badges" class="page-component-item" />
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-cfg-more-tools" aria-labelledby="fmstr-cmp-cfg-more-tools-heading">
-          <div class="fmstr-cmp-cfg-more-tools__inner">
-            <h2 id="fmstr-cmp-cfg-more-tools-heading" class="fmstr-cmp-cfg-more-tools__heading">
-              Autres générateurs de Formester
-            </h2>
-
-            <div class="fmstr-cmp-cfg-more-tools__grid">
-              <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-form-generator/')">
-                <span class="fmstr-cmp-cfg-more-tools__icon" aria-hidden="true">
-                  <svg
-                    width="20"
-                    height="20"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path
-                      d="M9.5 2A2.5 2.5 0 0 0 7 4.5v.5a2.5 2.5 0 0 0-2 4 2.5 2.5 0 0 0 0 4 2.5 2.5 0 0 0 2 4v.5A2.5 2.5 0 0 0 9.5 20a2.5 2.5 0 0 0 2.5-2.5V4.5A2.5 2.5 0 0 0 9.5 2Z"
-                    />
-                    <path
-                      d="M14.5 2A2.5 2.5 0 0 1 17 4.5v.5a2.5 2.5 0 0 1 2 4 2.5 2.5 0 0 1 0 4 2.5 2.5 0 0 1-2 4v.5a2.5 2.5 0 0 1-2.5 2.5 2.5 2.5 0 0 1-2.5-2.5V4.5A2.5 2.5 0 0 1 14.5 2Z"
-                    />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">Générateur de formulaire IA</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Décrivez un formulaire, collez une URL ou importez un PDF et obtenez un formulaire modifiable.
-                </p>
-              </a>
-
-              <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-survey-generator/')">
-                <span class="fmstr-cmp-cfg-more-tools__icon" aria-hidden="true">
-                  <svg
-                    width="20"
-                    height="20"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <line x1="3" y1="20" x2="21" y2="20" />
-                    <rect x="5" y="11" width="3.5" height="9" rx="0.5" />
-                    <rect x="10.25" y="6" width="3.5" height="14" rx="0.5" />
-                    <rect x="15.5" y="13" width="3.5" height="7" rx="0.5" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">Générateur de sondage IA</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Rédigez questions, échelles et embranchements de sondage à partir d’un prompt.
-                </p>
-              </a>
-
-              <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/ai-powered-multilingual-forms/')">
-                <span class="fmstr-cmp-cfg-more-tools__icon" aria-hidden="true">
-                  <svg
-                    width="20"
-                    height="20"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <circle cx="12" cy="12" r="9" />
-                    <path d="M3 12h18" />
-                    <path d="M12 3a13.5 13.5 0 0 1 0 18" />
-                    <path d="M12 3a13.5 13.5 0 0 0 0 18" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">Formulaires multilingues</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Traduisez un formulaire avec l’IA et laissez les répondants choisir leur langue (page en anglais).
-                </p>
-              </a>
-
-              <a class="fmstr-cmp-cfg-more-tools__card" :href="lp('/features/workflows/')">
-                <span class="fmstr-cmp-cfg-more-tools__icon" aria-hidden="true">
-                  <svg
-                    width="20"
-                    height="20"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" />
-                  </svg>
-                </span>
-                <h3 class="fmstr-cmp-cfg-more-tools__title">Automatisation des workflows</h3>
-                <p class="fmstr-cmp-cfg-more-tools__desc">
-                  Déclenchez des automatisations à chaque envoi de formulaire (page en anglais).
-                </p>
-              </a>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-cfg-faq">
-          <div class="fmstr-cmp-cfg-faq__container">
-            <div class="fmstr-cmp-cfg-faq__header">
-              <h2 class="fmstr-cmp-cfg-faq__h2">Questions fréquentes</h2>
-            </div>
-            <details class="fmstr-cmp-cfg-faq__item">
-              <summary class="fmstr-cmp-cfg-faq__q">
-                Le générateur de formulaire de contact est-il vraiment gratuit ?
-              </summary>
-              <div class="fmstr-cmp-cfg-faq__a">
-                Oui. Formulaires illimités et réponses illimitées avec l’offre gratuite. Pas d’essai qui expire, pas de
-                carte bancaire à l’inscription, pas de limite au nombre de formulaires que vous créez.
-              </div>
-            </details>
-            <details class="fmstr-cmp-cfg-faq__item">
-              <summary class="fmstr-cmp-cfg-faq__q">
-                Puis-je intégrer le formulaire sur WordPress, Webflow ou Framer ?
-              </summary>
-              <div class="fmstr-cmp-cfg-faq__a">
-                Oui, sur les trois. Copiez le code d’intégration depuis le menu de publication et collez-le dans un bloc
-                HTML personnalisé (WordPress), un élément Embed (Webflow) ou un élément Embed (Framer). Le formulaire
-                s’affiche directement dans la page et reste adapté aux mobiles.
-              </div>
-            </details>
-            <details class="fmstr-cmp-cfg-faq__item">
-              <summary class="fmstr-cmp-cfg-faq__q">Où vont les envois par défaut ?</summary>
-              <div class="fmstr-cmp-cfg-faq__a">
-                Vers l’adresse e-mail associée à votre compte Formester, sauf si vous les dirigez ailleurs. Vous pouvez
-                ajouter Google Sheets, Slack ou n’importe quelle intégration CRM en un clic. Si vous utilisez Pipedrive,
-                <a :href="lp('/integrations/pipedrive/') + '#capabilities'"
-                  >l’intégration native peut créer une personne et une affaire liée (en anglais)</a
-                >
-                à partir des envois éligibles.
-              </div>
-            </details>
-            <details class="fmstr-cmp-cfg-faq__item">
-              <summary class="fmstr-cmp-cfg-faq__q">Puis-je bloquer le spam sans ajouter reCAPTCHA ?</summary>
-              <div class="fmstr-cmp-cfg-faq__a">
-                Oui. Champ piège (honeypot), limitation du débit, liste de mots bloqués et blocage par pays sont tous
-                activés par défaut et ne demandent aucune configuration. reCAPTCHA v3 est un complément facultatif pour
-                les formulaires à très fort volume.
-              </div>
-            </details>
-            <details class="fmstr-cmp-cfg-faq__item">
-              <summary class="fmstr-cmp-cfg-faq__q">
-                Le formulaire peut-il répondre automatiquement à la personne qui l’a envoyé ?
-              </summary>
-              <div class="fmstr-cmp-cfg-faq__a">
-                Oui. Activez l’e-mail de réponse automatique dans l’onglet des notifications. La personne reçoit un
-                e-mail de confirmation personnalisable dès l’envoi, et vous pouvez y joindre un PDF de ses réponses.
-              </div>
-            </details>
-            <details class="fmstr-cmp-cfg-faq__item">
-              <summary class="fmstr-cmp-cfg-faq__q">Le formulaire fonctionne-t-il sur mobile ?</summary>
-              <div class="fmstr-cmp-cfg-faq__a">
-                Oui. Chaque formulaire s’adapte aux écrans par défaut. Les champs s’empilent, les boutons se
-                redimensionnent et la mise en page reste lisible dès 360 px de large.
-              </div>
-            </details>
-            <details class="fmstr-cmp-cfg-faq__item">
-              <summary class="fmstr-cmp-cfg-faq__q">Puis-je encaisser des paiements avec le même formulaire ?</summary>
-              <div class="fmstr-cmp-cfg-faq__a">
-                Oui. Ajoutez un champ Stripe, PayPal ou Razorpay pour des paiements uniques ou récurrents.
-                L’encaissement des paiements est disponible avec l’offre gratuite.
-              </div>
-            </details>
-            <details class="fmstr-cmp-cfg-faq__item">
-              <summary class="fmstr-cmp-cfg-faq__q">Puis-je exporter les réponses en CSV ?</summary>
-              <div class="fmstr-cmp-cfg-faq__a">
-                Oui. Exportez les réponses de n’importe quel formulaire en CSV, XLSX ou PDF depuis le tableau de bord,
-                ou connectez Google Sheets pour une synchronisation en temps réel.
-              </div>
-            </details>
-            <details class="fmstr-cmp-cfg-faq__item">
-              <summary class="fmstr-cmp-cfg-faq__q">Mes données sont-elles sécurisées ?</summary>
-              <div class="fmstr-cmp-cfg-faq__a">
-                Chaque envoi est chiffré en transit (TLS 1.3) et au repos (AES-256). Formester est conforme au RGPD, au
-                UK GDPR et au CCPA. Pour les usages soumis à HIPAA, nous signons un BAA avec l’
-                <a :href="lp('/enterprise/')">offre Enterprise (en anglais)</a>.
-              </div>
-            </details>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-cfg-final-cta">
-          <div class="fmstr-cmp-cfg-final-cta__container">
-            <span class="fmstr-cmp-cfg-final-cta__eyebrow">Gratuit pour toujours</span>
-            <h2 class="fmstr-cmp-cfg-final-cta__h2">Votre formulaire de contact en ligne en deux minutes</h2>
-            <p class="fmstr-cmp-cfg-final-cta__sub">
-              Réponses illimitées, protection anti-spam et routage des e-mails avec l’offre gratuite. Sans carte
-              bancaire. En ligne sur votre site avant la fin de ce café.
-            </p>
-            <div class="fmstr-cmp-cfg-final-cta__ctas">
-              <a class="fmstr-cmp-cfg-final-cta__cta-primary" href="https://app.formester.com/users/sign_up?locale=fr"
-                >Commencer gratuitement
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.4"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M3 8h10M9 4l4 4-4 4" />
-                </svg>
-              </a>
-              <a class="fmstr-cmp-cfg-final-cta__cta-secondary" :href="lp('/pricing/')">Voir les tarifs</a>
-            </div>
-            <p class="fmstr-cmp-cfg-final-cta__meta">
-              Offre gratuite pour toujours &bull; Sans carte bancaire &bull; Prêt en 2 minutes
-            </p>
-          </div>
-        </section>
-      </div>
-    </section>
+    <CtaDark
+      badge="Gratuit pour commencer"
+      heading="Ajoutez un formulaire de contact à votre site dès aujourd’hui"
+      description="Créez votre formulaire gratuitement, choisissez qui reçoit les réponses et collez-le dans votre page."
+      :buttons="ctaButtons"
+      class="page-component-item"
+    />
   </div>
 </template>
 
 <script setup>
-import { TEAM_COUNT } from '@/constants/userCount.fr'
-import * as englishPlans from '@/constants/plan'
-import Trustbadges from '@/components/strapi/Trustbadges.vue'
+import { USER_COUNT } from '@/constants/userCount.fr'
+import AiHero from '@/components/features/AiHero.vue'
+import AlternatingRows from '@/components/v2/AlternatingRows.vue'
+import CardGrid from '@/components/v2/CardGrid.vue'
+import ComparisonTable from '@/components/v2/ComparisonTable.vue'
+import CtaDark from '@/components/v2/CtaDark.vue'
+import FaqSection from '@/components/v2/FaqSection.vue'
+import StickyStepsSection from '@/components/v2/StickyStepsSection.vue'
+import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const lp = useLocalePath()
 
-const c1_title = []
-const c1_logos = []
-const c8_title = []
-const c8_badges = []
-
+const SIGN_UP_URL = 'https://app.formester.com/users/sign_up?locale=fr'
 const PAGE_URL = 'https://formester.com/fr/creer-un-formulaire-de-contact/'
-const TITLE = 'Créer un formulaire de contact gratuit | Formester'
-const HEADLINE = 'Créer un formulaire de contact gratuit, prêt en 2 minutes'
-const DESCRIPTION =
-  'Créer un formulaire de contact gratuit : formulaires et réponses illimités, anti-spam et routage des e-mails. Sans carte bancaire. Prêt en deux minutes.'
-const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
+const META_TITLE = 'Créer un formulaire de contact gratuit | Formester'
+const META_DESCRIPTION =
+  'Créez un formulaire de contact gratuit pour votre site. Décrivez votre besoin, choisissez qui reçoit les réponses et ajoutez-le à WordPress, Wix ou ailleurs.'
+const DATE_MODIFIED = '2026-12-29'
+const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
+const IMAGE_BASE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/'
 
-// "$13" -> "13", for the structured data.
-const amount = (plan) => plan.price.replace('$', '')
+const plain = (text) => [{ text, highlight: false, color: '#475467', bold: false }]
+const image = (file, width, height, alt, className = 'if-shot') =>
+  `<img src='${IMAGE_BASE}${file}.webp' alt='${alt}' width='${width}' height='${height}' loading='lazy' class='${className}' />`
+
+const heroTitle = [
+  { text: 'Créer un ', highlight: false, color: '#000000', bold: false },
+  { text: 'formulaire de contact', highlight: true, color: '#000000', bold: false },
+  { text: ' en ligne pour votre site', highlight: false, color: '#000000', bold: false },
+]
+const heroDescription =
+  'Dites pourquoi on vous contacte, et l’IA crée le formulaire de contact. Ajoutez-le gratuitement à votre site et recevez un e-mail quand quelqu’un vous écrit.'
+const heroPlaceholder =
+  'Décrivez votre formulaire de contact. Exemple : Un formulaire de contact pour une entreprise de plomberie. Demande le nom, le téléphone, l’adresse et ce qu’il faut réparer.'
+const heroSuggestions = [
+  {
+    id: 1,
+    label: 'Site d’entreprise',
+    text: 'Crée un formulaire de contact pour le site d’une petite entreprise. Demande le nom, l’e-mail et le téléphone (facultatif). Ajoute une question sur le sujet avec Ventes, Assistance et Autre. Termine par un champ de message et un bouton Envoyer le message.',
+  },
+  {
+    id: 2,
+    label: 'Demande de devis',
+    text: 'Crée un formulaire de demande de devis pour une entreprise de rénovation. Demande le nom, l’e-mail, le téléphone, le service souhaité, une fourchette de budget et la date de début des travaux. Ajoute un champ pour les détails du projet et un import de fichiers pour les photos.',
+  },
+  {
+    id: 3,
+    label: 'Service client',
+    text: 'Crée un formulaire de contact pour le service client d’une boutique en ligne. Demande le nom, l’e-mail, le numéro de commande et le type de problème : Livraison, Retour, Article endommagé ou Autre. Ajoute un champ de message et un import de fichiers pour les photos.',
+  },
+]
+const heroFooterItems = [
+  { id: 1, text: 'Offre Free' },
+  { id: 2, text: 'Sans carte bancaire' },
+  { id: 3, text: 'Sans coder' },
+]
+
+const templatesTitle = plain('Formulaires de contact gratuits pour votre site')
+const template = (title, body, slug, file, height, alt) => ({
+  title,
+  body,
+  mockHtml: image(file, 1600, height, alt, 'cfg-form'),
+  link: lp(`/templates/${slug}/`),
+  linkText: 'Voir le modèle',
+})
+const templateCards = [
+  template(
+    'Formulaire de contact simple',
+    'Pour tout site où une seule personne lit les réponses.',
+    'contact-form-template-1660',
+    '922c8ca1e01a4135_simple-contact-form.fr',
+    1300,
+    'Formulaire de contact simple avec nom, e-mail, téléphone, une question et un champ pour les détails',
+  ),
+  template(
+    'Formulaire de contact avec sujets',
+    'Pour les équipes qui répondent aux questions commerciales, d’assistance et de presse.',
+    'contact-form',
+    '3f9c6d95b6d94a22_contact-form-with-topics.fr',
+    1302,
+    'Formulaire de contact avec une liste de sujets, pour que la bonne personne lise la réponse',
+  ),
+  template(
+    'Formulaire de demande',
+    'Pour les entreprises avec plusieurs services ou agences.',
+    'inquiry-form',
+    '0e0ce69093a7d8e6_inquiry-form-by-department.fr',
+    1318,
+    'Formulaire de demande où le visiteur choisit un service et une agence',
+  ),
+  template(
+    'Formulaire de demande de devis',
+    'Pour les services dont le prix dépend du travail à faire.',
+    'quote-form',
+    '0cfcd768c04dbbd6_quote-request-form.fr',
+    1282,
+    'Formulaire de demande de devis avec le service, le budget, le délai et les détails du projet',
+  ),
+  template(
+    'Formulaire de rappel',
+    'Pour les visiteurs qui préfèrent parler au téléphone.',
+    'call-back-form-template',
+    '0c0ab84cda633abf_callback-request-form.fr',
+    1076,
+    'Formulaire de rappel avec un numéro de téléphone, une date et une heure',
+  ),
+  template(
+    'Formulaire d’assistance',
+    'Pour les problèmes de produit, avec une place pour une photo.',
+    'technical-support-form-3069',
+    'a6d36b03738d9b1f_support-contact-form.fr',
+    1450,
+    'Formulaire d’assistance technique avec le produit, la version, le problème et une photo',
+  ),
+]
+
+const howButtons = [{ id: 1, link: SIGN_UP_URL, text: 'Créer un formulaire gratuit', type: 'Primary' }]
+// Real screenshots from the Formester app (demo data).
+const howSteps = [
+  {
+    id: 1,
+    title: 'Vérifiez les questions',
+    description:
+      'Le nom, l’e-mail et le message suffisent pour la plupart des sites. Ajoutez une question sur le sujet si des personnes différentes répondent aux ventes et à l’assistance.',
+    rawHtml: image(
+      'c533c5f4d2f661a6_step-1-questions',
+      1300,
+      760,
+      'Un formulaire de contact dans l’éditeur Formester, avec les réglages de la question sur le sujet ouverts',
+    ),
+  },
+  {
+    id: 2,
+    title: 'Choisissez qui reçoit les réponses',
+    description:
+      'Vous recevez un e-mail pour chaque nouvelle réponse. Pour l’envoyer aussi à vos collègues, ouvrez Automate, puis Email Notifications, et ajoutez leurs adresses.',
+    rawHtml: image(
+      '52599de590344ea1_step-2-emails',
+      1300,
+      400,
+      'Notifications par e-mail dans Formester avec une personne qui reçoit chaque réponse aussitôt',
+    ),
+  },
+  {
+    id: 3,
+    title: 'Rédigez une réponse automatique',
+    description:
+      'La réponse automatique indique que vous avez bien reçu le message et quand vous répondrez. Elle part de votre propre compte e-mail, alors connectez-le d’abord.',
+    rawHtml: image(
+      '3f9142df199bd5bf_step-3-reply',
+      1300,
+      1009,
+      'Une réponse automatique dans Formester qui remercie le visiteur et annonce une réponse sous un jour ouvré',
+    ),
+  },
+  {
+    id: 4,
+    title: 'Ajoutez-le à votre site',
+    description:
+      'Publiez le formulaire et ouvrez l’onglet Embed. Affichez-le dans la page, en pop-up ou en barre latérale, puis cliquez sur View code et copiez le code.',
+    rawHtml: image(
+      'cbc1fcf1adc41f8b_step-4-embed',
+      1300,
+      760,
+      'L’onglet Embed de Formester avec un aperçu du formulaire de contact et une liste de créateurs de sites',
+    ),
+  },
+]
+
+const websitesTitle = plain('Ajoutez un formulaire de contact à n’importe quel site')
+const websiteCards = [
+  {
+    title: 'WordPress',
+    body: 'Installez l’extension Formester ou collez le code dans une page.',
+    link: lp('/blog/how-to-add-a-wordpress-contact-form-without-a-plugin/'),
+    linkText: 'Guide WordPress (en anglais)',
+  },
+  {
+    title: 'Wix',
+    body: 'Utilisez l’application Formester pour Wix ou collez le code.',
+    link: lp('/blog/how-to-embed-online-forms-in-wix-website/'),
+    linkText: 'Guide Wix (en anglais)',
+  },
+  {
+    title: 'Shopify',
+    body: 'Collez le code dans une section Custom Liquid de votre boutique.',
+    link: lp('/blog/how-to-add-custom-forms-in-shopify/'),
+    linkText: 'Guide Shopify (en anglais)',
+  },
+  {
+    title: 'Webflow',
+    body: 'Faites glisser un élément Embed sur la page et collez le code.',
+    link: lp('/blog/how-to-add-a-form-to-webflow/'),
+    linkText: 'Guide Webflow (en anglais)',
+  },
+  {
+    title: 'Canva',
+    body: 'Choisissez Embed dans Elements et collez le code.',
+    link: lp('/blog/how-to-add-a-contact-us-form-to-canva-website/'),
+    linkText: 'Guide Canva (en anglais)',
+  },
+  {
+    title: 'Tout autre site',
+    body: 'Collez le code partout où votre site accepte du HTML, ou partagez un lien vers le formulaire.',
+    link: lp('/features/embed-forms/'),
+    linkText: 'Voir comment intégrer un formulaire',
+  },
+]
+
+const responsesTitle = plain('Toutes les réponses au même endroit')
+const responsesRows = [
+  {
+    title: 'Retrouvez n’importe quelle réponse plus tard',
+    body: 'Les e-mails se perdent dans la boîte de réception. Formester enregistre aussi chaque réponse dans un tableau : toute votre équipe voit qui a écrit et ce qui a été demandé.',
+    bullets: [
+      { text: 'Cherchez un nom ou filtrez par sujet.' },
+      { text: 'Téléchargez la liste au format CSV.' },
+      { text: 'Activez reCAPTCHA ou Cloudflare Turnstile pour bloquer le spam, même avec l’offre Free.' },
+    ],
+    link: lp('/features/spam-protection/'),
+    linkText: 'Voir comment bloquer le spam (en anglais)',
+    mediaHtml: image(
+      'a32d9a98aef9b6f9_results',
+      1300,
+      450,
+      'Réponses à un formulaire de contact dans Formester, avec le nom, l’e-mail, le sujet et le message sur chaque ligne',
+    ),
+  },
+  {
+    title: 'Envoyez les réponses vers vos outils',
+    body: 'Connectez le formulaire une seule fois, et chaque nouvelle réponse est ajoutée pour vous. Vous n’avez pas à recopier les noms et les adresses e-mail à la main.',
+    bullets: [
+      { text: 'Google Sheets, Slack, Notion et Mailchimp fonctionnent avec l’offre Free.' },
+      { text: 'HubSpot est inclus dans les offres payantes.' },
+      { text: 'Utilisez Zapier pour connecter d’autres applications.' },
+    ],
+    link: lp('/blog/how-to-send-contact-form-data-to-google-sheets-free/'),
+    linkText: 'Envoyer les réponses vers Google Sheets (en anglais)',
+    mediaHtml: image(
+      '20443b22c6b5f96e_integrations',
+      1300,
+      760,
+      'L’onglet des intégrations de Formester avec Airtable, Asana, Google Drive, Google Sheets et HubSpot',
+    ),
+  },
+]
+
+const compareTitle = plain('Formester, Jotform ou Contact Form 7 ?')
+const compareDescription =
+  'Jotform propose une offre gratuite avec des limites mensuelles. Contact Form 7 est une extension gratuite si votre site utilise WordPress.'
+const compareRows = [
+  {
+    feature: 'Où ça fonctionne',
+    us: 'Tout site, ou sous forme de lien',
+    them: 'Tout site, ou sous forme de lien',
+    them2: 'Sites WordPress',
+  },
+  {
+    feature: 'Formulaires avec l’offre gratuite',
+    us: 'Illimités',
+    them: '5',
+    them2: 'Pas d’offres, l’extension est gratuite',
+  },
+  {
+    feature: 'Réponses avec l’offre gratuite',
+    us: 'Illimités',
+    them: '100 par mois',
+    them2: 'Envoyées à votre adresse e-mail',
+  },
+  {
+    feature: 'Réponse automatique',
+    us: 'Avec votre propre message',
+    them: 'Avec votre propre message',
+    them2: 'Avec votre propre message',
+  },
+  {
+    feature: 'Où les réponses sont enregistrées',
+    us: 'Dans un tableau avec recherche et filtres',
+    them: 'Dans votre compte, jusqu’à 500 avec l’offre gratuite',
+    them2: 'Nécessite une autre extension, comme Flamingo',
+  },
+]
+
+const testimonialsHeading = plain('Ce que l’on dit de Formester')
+const testimonials = [
+  {
+    id: 1,
+    name: 'Mark J.',
+    position: 'Webmaster, small business (G2 review)',
+    comment:
+      'Formester est une solution complète, simple à intégrer, de formulaire vers e-mail, qui offre toutes les fonctions dont mon site a besoin.',
+  },
+  {
+    id: 2,
+    name: 'Dr. Michele Ross',
+    position: 'Founder, Infused Health',
+    comment:
+      'J’ai déjà remplacé les formulaires intégrés et les pop-ups Paperform sur mes sites et ceux de mon mari par des formulaires Formester.',
+  },
+  {
+    id: 3,
+    name: 'Les W.',
+    position: 'Chief Data Officer, mid-market company (G2 review)',
+    comment:
+      'J’ai enfin trouvé Formester, et tant mieux. Pour la mise en page et la flexibilité des formulaires, Formester était meilleur que tous les autres.',
+  },
+]
+
+const faqTitle = plain('Questions sur le formulaire de contact')
+const faqList = [
+  {
+    id: 1,
+    header: 'Qu’est-ce qu’un formulaire de contact en ligne ?',
+    body: 'Un formulaire de contact en ligne est un court formulaire sur votre site qui permet de vous envoyer un message. Vous n’avez pas à afficher votre adresse e-mail, et vous choisissez les informations à demander.',
+  },
+  {
+    id: 2,
+    header: 'Le générateur de formulaire de contact de Formester est-il gratuit ?',
+    body: 'Oui. L’offre Free de Formester comprend un nombre illimité de formulaires et de réponses, les notifications par e-mail et le générateur de formulaire IA. Les formulaires gratuits affichent un petit badge « Made with Formester », que vous pouvez retirer avec une offre payante.',
+  },
+  {
+    id: 3,
+    header: 'Puis-je créer un formulaire de contact pour mon site sans coder ?',
+    body: 'Oui. Décrivez le formulaire ou choisissez un modèle dans Formester, puis modifiez-le en cliquant sur les questions. Pour l’ajouter à votre site, vous copiez un seul code et le collez dans votre page.',
+  },
+  {
+    id: 4,
+    header: 'Où arrivent les réponses à mon formulaire de contact Formester ?',
+    body: 'Formester vous envoie chaque nouvelle réponse par e-mail et l’enregistre dans vos résultats. Vous pouvez ajouter d’autres destinataires, ou envoyer les réponses vers Google Sheets, Slack et d’autres outils.',
+  },
+  {
+    id: 5,
+    header: 'Comment éviter le spam sur mon formulaire de contact ?',
+    body: 'Ajoutez reCAPTCHA ou Cloudflare Turnstile à votre formulaire Formester. Les deux sont inclus dans l’offre Free. Les offres payantes ont aussi une protection anti-spam par IA, qui vérifie le contenu du message.',
+  },
+  {
+    id: 6,
+    header: 'Peut-on joindre un fichier à un formulaire de contact Formester ?',
+    body: 'Oui. Ajoutez une question d’import de fichiers pour des photos, des captures d’écran ou des documents. L’offre Free comprend 100 Mo de stockage de fichiers.',
+  },
+  {
+    id: 7,
+    header: 'Puis-je utiliser un formulaire de contact sans site web ?',
+    body: 'Oui. Chaque formulaire Formester a son propre lien et son QR code. Mettez le lien dans votre signature d’e-mail ou votre profil sur les réseaux sociaux, et imprimez le QR code sur une affiche ou une carte de visite.',
+  },
+]
+
+const ctaButtons = [{ id: 1, link: SIGN_UP_URL, text: 'Créer un formulaire gratuit', type: 'Primary', showArrow: true }]
 
 useLocalizedHead()
 
 useHead({
-  title: TITLE,
-  link: [{ hid: 'canonical', rel: 'canonical', href: PAGE_URL }],
+  title: META_TITLE,
+  link: [{ rel: 'canonical', href: PAGE_URL }],
   meta: [
-    { property: 'article:modified_time', content: '2026-07-15T09:47:57.031Z' },
-    { hid: 'description', name: 'description', content: DESCRIPTION },
-    { hid: 'og:site_name', name: 'og:site_name', content: 'Formester' },
-    { hid: 'og:type', property: 'og:type', content: 'website' },
-    { hid: 'og:url', property: 'og:url', content: PAGE_URL },
-    { hid: 'og:title', property: 'og:title', content: TITLE },
-    { hid: 'og:description', property: 'og:description', content: DESCRIPTION },
-    { hid: 'og:image', property: 'og:image', content: META_IMAGE },
-    { hid: 'og:image:alt', name: 'og:image:alt', content: 'Logo de Formester' },
-    { hid: 'twitter:url', name: 'twitter:url', content: PAGE_URL },
+    { name: 'description', content: META_DESCRIPTION },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:url', content: PAGE_URL },
+    { property: 'og:title', content: META_TITLE },
+    { property: 'og:description', content: META_DESCRIPTION },
+    { property: 'og:image', content: META_IMAGE },
+    { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:site', content: '@_formester_' },
-    { hid: 'twitter:title', name: 'twitter:title', content: TITLE },
-    { hid: 'twitter:description', name: 'twitter:description', content: DESCRIPTION },
-    { hid: 'twitter:image', name: 'twitter:image', content: META_IMAGE },
-    { hid: 'twitter:image:alt', name: 'twitter:image:alt', content: 'Logo de Formester' },
-    { hid: 'twitter:card', name: 'twitter:card', content: 'summary_large_image' },
-    { hid: 'apple-mobile-web-app-title', name: 'apple-mobile-web-app-title', content: 'Formester' },
-    { hid: 'image', name: 'image', property: 'og:image', content: META_IMAGE },
-    {
-      hid: 'keywords',
-      name: 'keywords',
-      content:
-        'formulaire de contact, formulaire de contact gratuit, générateur de formulaire de contact, créer un formulaire de contact, formulaire de contact pour site web, formulaire contactez-nous',
-    },
+    { name: 'twitter:title', content: META_TITLE },
+    { name: 'twitter:description', content: META_DESCRIPTION },
+    { name: 'twitter:image', content: META_IMAGE },
   ],
 })
 
 useJsonld([
   {
-    '@graph': [
-      {
-        '@id': 'https://formester.com/#organization',
-        url: 'https://formester.com/',
-        logo: {
-          url: 'https://formester.com/logo.png',
-          '@type': 'ImageObject',
-        },
-        name: 'Formester',
-        '@type': 'Organization',
-      },
-      {
-        '@id': `${PAGE_URL}#webpage`,
-        url: PAGE_URL,
-        name: HEADLINE,
-        '@type': 'WebPage',
-        headline: HEADLINE,
-        isPartOf: {
-          '@id': 'https://formester.com/#organization',
-        },
-        breadcrumb: {
-          '@id': `${PAGE_URL}#breadcrumb`,
-        },
-        inLanguage: 'fr',
-        description: DESCRIPTION,
-        dateModified: '2026-07-13',
-        datePublished: '2026-07-13',
-      },
-      {
-        '@id': `${PAGE_URL}#breadcrumb`,
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          {
-            item: 'https://formester.com/fr/',
-            name: 'Accueil',
-            '@type': 'ListItem',
-            position: 1,
-          },
-          {
-            item: PAGE_URL,
-            name: 'Générateur de formulaire de contact',
-            '@type': 'ListItem',
-            position: 2,
-          },
-        ],
-      },
-      {
-        '@id': `${PAGE_URL}#faq`,
-        '@type': 'FAQPage',
-        mainEntity: [
-          {
-            name: 'Le générateur de formulaire de contact est-il vraiment gratuit ?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Oui. Formulaires illimités et réponses illimitées avec l’offre gratuite. Pas d’essai qui expire, pas de carte bancaire à l’inscription, pas de limite au nombre de formulaires que vous créez.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Puis-je intégrer le formulaire sur WordPress, Webflow ou Framer ?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Oui, sur les trois. Copiez le code d’intégration depuis le menu de publication et collez-le dans un bloc HTML personnalisé (WordPress), un élément Embed (Webflow) ou un élément Embed (Framer). Le formulaire s’affiche directement dans la page et reste adapté aux mobiles.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Où vont les envois par défaut ?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Vers l’adresse e-mail associée à votre compte Formester, sauf si vous les dirigez ailleurs. Vous pouvez ajouter Google Sheets, Slack ou n’importe quelle intégration CRM en un clic. Si vous utilisez Pipedrive, l’intégration native peut créer une personne et une affaire liée (en anglais) à partir des envois éligibles.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Puis-je bloquer le spam sans ajouter reCAPTCHA ?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Oui. Champ piège (honeypot), limitation du débit, liste de mots bloqués et blocage par pays sont tous activés par défaut et ne demandent aucune configuration. reCAPTCHA v3 est un complément facultatif pour les formulaires à très fort volume.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Le formulaire peut-il répondre automatiquement à la personne qui l’a envoyé ?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Oui. Activez l’e-mail de réponse automatique dans l’onglet des notifications. La personne reçoit un e-mail de confirmation personnalisable dès l’envoi, et vous pouvez y joindre un PDF de ses réponses.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Le formulaire fonctionne-t-il sur mobile ?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Oui. Chaque formulaire s’adapte aux écrans par défaut. Les champs s’empilent, les boutons se redimensionnent et la mise en page reste lisible dès 360 px de large.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Puis-je encaisser des paiements avec le même formulaire ?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Oui. Ajoutez un champ Stripe, PayPal ou Razorpay pour des paiements uniques ou récurrents. L’encaissement des paiements est disponible avec l’offre gratuite.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Puis-je exporter les réponses en CSV ?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Oui. Exportez les réponses de n’importe quel formulaire en CSV, XLSX ou PDF depuis le tableau de bord, ou connectez Google Sheets pour une synchronisation en temps réel.',
-              '@type': 'Answer',
-            },
-          },
-          {
-            name: 'Mes données sont-elles sécurisées ?',
-            '@type': 'Question',
-            acceptedAnswer: {
-              text: 'Chaque envoi est chiffré en transit (TLS 1.3) et au repos (AES-256). Formester est conforme au RGPD, au UK GDPR et au CCPA. Pour les usages soumis à HIPAA, nous signons un BAA avec l’ offre Enterprise.',
-              '@type': 'Answer',
-            },
-          },
-        ],
-      },
-      {
-        '@id': 'https://formester.com/#software',
-        url: 'https://formester.com/',
-        name: 'Formester',
-        '@type': 'SoftwareApplication',
-        offers: [
-          { plan: englishPlans.free, name: 'Free' },
-          { plan: englishPlans.personalMonthly, name: 'Personal' },
-        ].map(({ plan, name }) => ({
-          url: 'https://formester.com/fr/tarifs/',
-          name,
-          '@type': 'Offer',
-          price: amount(plan),
-          availability: 'https://schema.org/InStock',
-          priceCurrency: 'USD',
-        })),
-        publisher: {
-          '@id': 'https://formester.com/#organization',
-        },
-        description:
-          'Créateur de formulaires en ligne fiable, avec formulaires et réponses illimités dans l’offre gratuite.',
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          bestRating: '5',
-          ratingCount: '11',
-          ratingValue: '4.7',
-          worstRating: '1',
-        },
-        operatingSystem: 'Web',
-        applicationCategory: 'BusinessApplication',
-      },
-    ],
     '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'Générateur de formulaire de contact Formester',
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Web',
+    url: PAGE_URL,
+    description: META_DESCRIPTION,
+    dateModified: DATE_MODIFIED,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Accueil', item: 'https://formester.com/fr/' },
+      { '@type': 'ListItem', position: 2, name: 'Créer un formulaire de contact', item: PAGE_URL },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    dateModified: DATE_MODIFIED,
+    mainEntity: faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
 ])
 </script>
 
-<style scoped src="../assets/css/pages/contact-form-generator.css"></style>
+<style scoped src="../assets/css/pages/intake-form.css"></style>
+<style scoped>
+/* Same height for every form picture, whatever the length of the form. */
+.if-page :deep(.cfg-form) {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 12px;
+}
+.cfg-note {
+  max-width: none;
+  background: var(--gray-25, #fcfcfd);
+}
+</style>

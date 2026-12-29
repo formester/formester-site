@@ -24,7 +24,7 @@ If you have a Wix website and need a **[Wix form builder](/plugins/wix-forms/)**
 But not all tools work well with Wix. So, we’ve rounded up the 5 best Wix form builders you can use to create custom forms tailored to your needs.
 
 ## What is a Form Builder?
-A form builder is a tool that helps you create online forms like contact forms, registration forms, and application forms without any coding. Whether you need a survey, quiz, or order form, it simplifies the process.
+A form builder is a tool that helps you create online forms like [contact forms](/templates/categories/contact-forms/), registration forms, and application forms without any coding. Whether you need a survey, quiz, or order form, it simplifies the process.
 
 You can use drag-and-drop features to add form fields like text boxes, drop-down menus, or signature fields, making it easy to collect specific information.
 

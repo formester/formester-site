@@ -128,6 +128,8 @@ To get the most out of your contact form, follow these best practices:
 
 **Test Your Form:** Regularly check your form to ensure it works and that you send submissions correctly.
 
+Not sure a plugin is the right choice? See the other ways to [create a contact form](/blog/how-to-create-a-contact-form/), including forms you can add without a plugin.
+
 ### Conclusion
 Choosing the best contact form plugin for your WordPress site doesn’t have to be difficult. All three plugins, Formester, WPForms, and Contact Form 7, are good choices.
 

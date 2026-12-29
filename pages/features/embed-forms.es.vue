@@ -276,6 +276,8 @@ const c4_cards = [
     tagColor: 'blue',
     title: 'Formularios de contacto que no se mueven',
     body: 'Pon un formulario de contacto en tu página de contacto para que te escriban sin salir de ella, con los mensajes llegando directo a Formester.',
+    link: '/blog/how-to-create-a-contact-form/',
+    linkText: 'Cómo crear un formulario de contacto (en inglés)',
     mockHtml: null,
     icon: null,
   },

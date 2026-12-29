@@ -273,6 +273,8 @@ const c4_cards = [
     tagColor: 'blue',
     title: 'Contact forms that stay put',
     body: 'Place a contact form on your contact page so people can reach you inline, with messages landing straight in Formester.',
+    link: '/blog/how-to-create-a-contact-form/',
+    linkText: 'How to create a contact form',
     mockHtml: null,
     icon: null,
   },

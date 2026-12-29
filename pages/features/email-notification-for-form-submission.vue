@@ -267,6 +267,8 @@ const c4_cards = [
     tagColor: 'blue',
     title: 'Help & contact forms',
     body: 'Route every help request straight to your support inbox with the question in the body, so the team can triage and respond without delay.',
+    link: '/templates/categories/contact-forms/',
+    linkText: 'See contact form templates',
     mockHtml:
       "<div style='display:flex;flex-direction:column;gap:7px;'><div style='display:flex;align-items:center;gap:8px;font-size:11px;line-height:1.2;color:#101828;'><span style='font-weight:600;'>Support request</span><span style='margin-left:auto;font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:2px 8px;line-height:1;'>to support</span></div><div style='font-size:10.5px;line-height:1.3;color:#697586;'>Question included in alert</div></div>",
     icon: null,

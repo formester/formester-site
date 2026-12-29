@@ -35,8 +35,8 @@
               <div style="max-width: 760px; margin: 0 auto; text-align: center">
                 <p>
                   Use Formester's versatile template library to add any form to your WordPress blog or site. Use our
-                  WordPress plugin to embed a Contact Form, Feedback Form or Lead Generation Form in the WordPress site
-                  and automate data collection.
+                  WordPress plugin to embed a <a href="/templates/categories/contact-forms/">Contact Form</a>, Feedback
+                  Form or Lead Generation Form in the WordPress site and automate data collection.
                 </p>
                 <p>
                   Create a new form on Formester or customise any of our pre-designed templates using the intuitive drag
