@@ -285,6 +285,8 @@ const c5_cards = [
     body: 'Documentez vos visites de site, contrôles de sécurité et audits d’équipements dans des lieux sans couverture. Les photos et les réponses restent en sécurité sur l’appareil jusqu’à leur envoi.',
     mockHtml:
       "<div style='display:flex;flex-direction:column;gap:7px;'><div style='display:flex;align-items:center;gap:8px;font-size:11px;line-height:1.1;color:#101828;'><span style='font-weight:600;'>Liste de contrôle</span><span style='margin-left:auto;color:#697586;'>12 / 12 terminés</span></div><div style='display:flex;align-items:center;gap:8px;font-size:9.5px;line-height:1;'><span style='font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:3px 8px;'>Enregistré sur l’appareil</span></div></div>",
+    link: lp('/inspection-form-builder/'),
+    linkText: 'Créer un formulaire d’inspection',
     icon: null,
   },
 ]

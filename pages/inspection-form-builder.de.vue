@@ -1,2074 +1,738 @@
 <template>
-  <div>
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-ifb-hero">
-          <div class="fmstr-cmp-ifb-hero__container">
-            <div class="fmstr-cmp-ifb-hero__content">
-              <span class="fmstr-cmp-ifb-hero__badge"
-                ><span class="fmstr-cmp-ifb-hero__badge-dot"></span>Für immer kostenlos. Funktioniert offline.</span
-              >
-              <h1 class="fmstr-cmp-ifb-hero__h1">
-                Prüfprotokoll-App, die im Keller, auf dem Dach und drei Etagen
-                <span class="fmstr-cmp-ifb-hero__h1-accent">unter der Erde läuft</span>
-              </h1>
-              <p class="fmstr-cmp-ifb-hero__sub">
-                Prüfende füllen Formulare nicht am Schreibtisch aus. Formester ist eine Prüfprotokoll-App, die einmal
-                lädt, auf Android, iOS, Tablets und Laptops komplett offline läuft und synchronisiert, sobald wieder
-                eine Verbindung besteht. Keine verlorenen Daten, wenn das Netz abbricht.
-              </p>
-              <div class="fmstr-cmp-ifb-hero__ctas">
-                <a class="fmstr-cmp-ifb-hero__cta-primary" href="https://app.formester.com/users/sign_up?locale=de"
-                  >Kostenloses Prüfprotokoll erstellen</a
-                >
-                <a class="fmstr-cmp-ifb-hero__cta-secondary" :href="lp('/templates/categories/inspection-forms/')"
-                  >Über 40 Prüfprotokoll-Vorlagen ansehen</a
-                >
-              </div>
-              <div class="fmstr-cmp-ifb-hero__trust">
-                <span class="fmstr-cmp-ifb-hero__trust-item"
-                  ><svg
-                    class="fmstr-cmp-ifb-hero__trust-check"
-                    width="14"
-                    height="14"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="3"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <polyline points="20 6 9 17 4 12" /></svg
-                  >Offline auf jedem Gerät</span
-                >
-                <span class="fmstr-cmp-ifb-hero__trust-item"
-                  ><svg
-                    class="fmstr-cmp-ifb-hero__trust-check"
-                    width="14"
-                    height="14"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="3"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <polyline points="20 6 9 17 4 12" /></svg
-                  >Fotos direkt vor Ort aufnehmen</span
-                >
-                <span class="fmstr-cmp-ifb-hero__trust-item"
-                  ><svg
-                    class="fmstr-cmp-ifb-hero__trust-check"
-                    width="14"
-                    height="14"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="3"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <polyline points="20 6 9 17 4 12" /></svg
-                  >Automatische Synchronisierung bei Verbindung</span
-                >
-              </div>
-            </div>
+  <div class="if-page">
+    <AiHero
+      type="Form"
+      buttonText="Formular erstellen"
+      :title="heroTitle"
+      :description="heroDescription"
+      :placeholder="heroPlaceholder"
+      :suggestions="heroSuggestions"
+      :footerItems="heroFooterItems"
+      class="page-component-item"
+    />
 
-            <div class="fmstr-cmp-ifb-hero__visual" aria-hidden="true">
-              <div class="fmstr-cmp-ifb-hero__device">
-                <div class="fmstr-cmp-ifb-hero__screen">
-                  <div class="fmstr-cmp-ifb-hero__status">
-                    <span>9:47 Uhr · Baustelle B-12</span>
-                    <span class="fmstr-cmp-ifb-hero__status-meta fmstr-cmp-ifb-hero__status-meta--offline"
-                      ><svg
-                        width="11"
-                        height="11"
-                        viewBox="0 0 16 16"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.4"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <path d="M1 1l14 14M5 11.5a4 4 0 0 1 4-1.3M2.5 8a8 8 0 0 1 6.3-2.5" /></svg
-                      >OFFLINE</span
-                    >
-                  </div>
-                  <h3 class="fmstr-cmp-ifb-hero__form-h">Tägliche Sicherheitsbegehung</h3>
-                  <p class="fmstr-cmp-ifb-hero__form-sub">
-                    12 von 15 erledigt · Synchronisiert automatisch bei Verbindung
-                  </p>
-                  <div class="fmstr-cmp-ifb-hero__check">
-                    <span class="fmstr-cmp-ifb-hero__check-box fmstr-cmp-ifb-hero__check-box--pass"
-                      ><svg
-                        width="12"
-                        height="12"
-                        viewBox="0 0 16 16"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.6"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <polyline points="3 8 6.5 11.5 13 5" /></svg></span
-                    ><span class="fmstr-cmp-ifb-hero__check-text">Gerüst gekennzeichnet und geprüft</span
-                    ><span class="fmstr-cmp-ifb-hero__check-meta">9:31</span>
-                  </div>
-                  <div class="fmstr-cmp-ifb-hero__check">
-                    <span class="fmstr-cmp-ifb-hero__check-box fmstr-cmp-ifb-hero__check-box--pass"
-                      ><svg
-                        width="12"
-                        height="12"
-                        viewBox="0 0 16 16"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.6"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <polyline points="3 8 6.5 11.5 13 5" /></svg></span
-                    ><span class="fmstr-cmp-ifb-hero__check-text">Kontrolle der PSA-Pflicht</span
-                    ><span class="fmstr-cmp-ifb-hero__check-meta">9:34</span>
-                  </div>
-                  <div class="fmstr-cmp-ifb-hero__check fmstr-cmp-ifb-hero__check--fail">
-                    <span class="fmstr-cmp-ifb-hero__check-box fmstr-cmp-ifb-hero__check-box--fail"
-                      ><svg
-                        width="12"
-                        height="12"
-                        viewBox="0 0 16 16"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2.6"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <path d="M11 5L5 11M5 5l6 6" /></svg></span
-                    ><span class="fmstr-cmp-ifb-hero__check-text">Prüfplakette am Feuerlöscher abgelaufen</span
-                    ><span class="fmstr-cmp-ifb-hero__check-meta">9:41</span>
-                  </div>
-                  <div class="fmstr-cmp-ifb-hero__photo">
-                    <span class="fmstr-cmp-ifb-hero__photo-icon"
-                      ><svg
-                        width="14"
-                        height="14"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      >
-                        <rect x="2" y="6" width="20" height="14" rx="2" />
-                        <circle cx="12" cy="13" r="3.5" />
-                        <path d="M9 6l1.5-2.5h3L15 6" /></svg></span
-                    >2 Fotos aufgenommen · 4,1 MB in der Warteschlange
-                  </div>
-                  <div class="fmstr-cmp-ifb-hero__sign">
-                    <span class="fmstr-cmp-ifb-hero__sign-label">UNTERSCHRIFT BAULEITUNG</span>
-                    <span class="fmstr-cmp-ifb-hero__sign-name">J. Patel</span>
-                  </div>
-                  <div class="fmstr-cmp-ifb-hero__queue">
-                    <span class="fmstr-cmp-ifb-hero__queue-num">3</span>Einreichungen warten auf die Synchronisierung
-                  </div>
-                </div>
-              </div>
-              <div class="fmstr-cmp-ifb-hero__chip fmstr-cmp-ifb-hero__chip--sync">
-                <span class="fmstr-cmp-ifb-hero__chip-icon"
-                  ><svg
-                    width="14"
-                    height="14"
-                    viewBox="0 0 16 16"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2.6"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <polyline points="3 8 6.5 11.5 13 5" /></svg
-                ></span>
-                Auto-Sync im WLAN
-              </div>
-              <div class="fmstr-cmp-ifb-hero__chip fmstr-cmp-ifb-hero__chip--offline">
-                <span class="fmstr-cmp-ifb-hero__chip-icon"
-                  ><svg
-                    width="14"
-                    height="14"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2.2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <rect x="6" y="3" width="12" height="18" rx="2" /></svg
-                ></span>
-                Als App installierbar
-              </div>
+    <TrustSeals
+      :label="`Von über ${USER_COUNT} Nutzern weltweit verwendet`"
+      showTrustBadges
+      class="page-component-item"
+    />
+
+    <CardGrid
+      id="templates"
+      eyebrow="Vorlagen"
+      description="Wählen Sie die Vorlage, die am besten zu Ihrer Prüfung passt, und ändern Sie dann Fragen, Farben und Logo. Alle Vorlagen sind kostenlos. Die Vorlagen sind auf Englisch."
+      columns="3"
+      :title="templatesTitle"
+      :cards="templateCards"
+      class="page-component-item"
+    />
+    <p class="if-note">
+      Hier finden Sie alle
+      <NuxtLink :to="lp('/templates/categories/inspection-forms/')">Vorlagen für Prüfprotokolle (Englisch)</NuxtLink>.
+    </p>
+
+    <section id="example" class="if-sample page-component-item">
+      <div class="if-inner">
+        <SectionHeader eyebrow="Beispiel" :title="sampleTitle" :description="sampleDescription" />
+        <div class="insp-sample">
+          <div v-for="part in sampleParts" :key="part.image" class="insp-sample__part">
+            <div class="insp-sample__frame">
+              <img
+                :src="`https://formester-strapi.s3.ap-south-1.amazonaws.com/${part.image}.webp`"
+                :alt="part.alt"
+                width="900"
+                :height="part.height"
+                loading="lazy"
+              />
             </div>
+            <ul class="if-sample__list">
+              <li v-for="item in part.questions" :key="item.question" class="if-sample__item">
+                <h3 class="if-sample__question">{{ item.question }}</h3>
+                <p class="if-sample__why">{{ item.why }}</p>
+              </li>
+            </ul>
           </div>
-        </section>
-      </div>
-    </section>
-
-    <TrustSeals :showTrustBadges="false" :title="c1_title" :logos="c1_logos" class="page-component-item" />
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-ifb-mh">
-          <div class="fmstr-cmp-ifb-mh__container">
-            <div class="fmstr-cmp-ifb-mh__header">
-              <h2 class="fmstr-cmp-ifb-mh__h2">Vier Dinge, die ein Prüfprotokoll leisten muss</h2>
-              <p class="fmstr-cmp-ifb-mh__sub">
-                Die meisten Formular-Builder scheitern an mindestens einem davon. Prüfen Sie das, bevor Sie sich
-                festlegen.
-              </p>
-            </div>
-            <div class="fmstr-cmp-ifb-mh__grid">
-              <div class="fmstr-cmp-ifb-mh__card">
-                <span class="fmstr-cmp-ifb-mh__num">1</span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-mh__title">Funktioniert komplett offline, synchronisiert automatisch</h3>
-                  <p class="fmstr-cmp-ifb-mh__body">
-                    Das Formular lädt einmal und läuft danach ohne Internet. Die prüfende Person arbeitet einfach
-                    weiter. Einreichungen warten auf dem Gerät und werden synchronisiert, sobald wieder eine Verbindung
-                    besteht. Offline-Formulare von Formester laufen auf Android, iOS, Tablets und Laptops und lassen
-                    sich über den Link zum Teilen als App installieren.
-                  </p>
-                </div>
-              </div>
-              <div class="fmstr-cmp-ifb-mh__card">
-                <span class="fmstr-cmp-ifb-mh__num">2</span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-mh__title">Fotos mit der Kamera aufnehmen, nicht nur hochladen</h3>
-                  <p class="fmstr-cmp-ifb-mh__body">
-                    Feld antippen, Kamera öffnet sich, Foto aufnehmen, anhängen. Das Datei-Upload-Feld von Formester
-                    enthält die direkte Kameraaufnahme, mit Dateitypen und Größenlimits, die Admins festlegen (bis zu
-                    100 MB im Free-Tarif, 1 GB im Personal-Tarif, 50 GB im Business-Tarif).
-                  </p>
-                </div>
-              </div>
-              <div class="fmstr-cmp-ifb-mh__card">
-                <span class="fmstr-cmp-ifb-mh__num">3</span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-mh__title">Bedingte Logik blendet aus, was nicht relevant ist</h3>
-                  <p class="fmstr-cmp-ifb-mh__body">
-                    Ein nicht bestandener Punkt soll eine Folgefrage auslösen. Ein bestandener Punkt soll die nächsten
-                    zehn Felder überspringen. Formester bietet bedingte Logik in jedem Tarif, auch im Free-Tarif, sodass
-                    sich ein Haupt-Prüfprotokoll mit 60 Feldern wie ein Rundgang mit 12 Feldern anfühlt.
-                  </p>
-                </div>
-              </div>
-              <div class="fmstr-cmp-ifb-mh__card">
-                <span class="fmstr-cmp-ifb-mh__num">4</span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-mh__title">Zeitstempel, GPS-Kontext und ein sauberer Prüfpfad</h3>
-                  <p class="fmstr-cmp-ifb-mh__body">
-                    Jede Einreichung trägt einen Zeitstempel. Mit Standortfeldern erfassen Sie GPS-Koordinaten. Mit
-                    einer E-Signatur unterschreiben die prüfende Person und der Kunde. Exportieren Sie alles als PDF für
-                    den Prüfordner.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-ifb-bs">
-          <div class="fmstr-cmp-ifb-bs__container">
-            <div class="fmstr-cmp-ifb-bs__header">
-              <h2 class="fmstr-cmp-ifb-bs__h2">Ihr erstes Prüfprotokoll in 5 Minuten erstellen</h2>
-              <p class="fmstr-cmp-ifb-bs__sub">
-                Vom KI-Prompt zum veröffentlichten, installierbaren und offlinefähigen Formular in der Zeit, die ein
-                Kaffee braucht.
-              </p>
-            </div>
-            <div class="fmstr-cmp-ifb-bs__steps">
-              <div class="fmstr-cmp-ifb-bs__row">
-                <span class="fmstr-cmp-ifb-bs__num">1</span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-bs__title">Mit Prompt, eingefügtem Text oder PDF starten</h3>
-                  <p class="fmstr-cmp-ifb-bs__body">
-                    Geben Sie in den KI-Formular-Builder
-                    <em>tägliche Sicherheitsprüfung Baustelle, 15 Prüfpunkte, Foto bei jedem Mangel</em> ein. Oder fügen
-                    Sie Ihre bestehende Checkliste aus Papier ein. Oder laden Sie ein PDF des Prüfbogens vom letzten
-                    Jahr hoch. Formester erstellt die Struktur in weniger als einer Minute.
-                  </p>
-                </div>
-              </div>
-              <div class="fmstr-cmp-ifb-bs__row">
-                <span class="fmstr-cmp-ifb-bs__num">2</span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-bs__title">Foto- und Unterschriftsfelder hinzufügen</h3>
-                  <p class="fmstr-cmp-ifb-bs__body">
-                    Fügen Sie für jeden Prüfpunkt, der einen Bildnachweis braucht, ein Datei-Upload-Feld mit
-                    Kameraaufnahme ein. Ergänzen Sie am Ende ein Unterschriftsfeld für die Freigabe. Legen Sie pro Feld
-                    als Admin Dateitypen und Größenlimits fest.
-                  </p>
-                </div>
-              </div>
-              <div class="fmstr-cmp-ifb-bs__row">
-                <span class="fmstr-cmp-ifb-bs__num">3</span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-bs__title">Bedingte Logik einrichten</h3>
-                  <p class="fmstr-cmp-ifb-bs__body">
-                    Öffnen Sie Logik. Wählen Sie eine Frage. Blenden Sie den nächsten Abschnitt je nach Antwort ein oder
-                    aus.
-                    <em>Wenn Ventilstatus = nicht bestanden, zeigen: Foto, Schweregrad, getroffene Maßnahme, Frist.</em>
-                    Fertig.
-                  </p>
-                </div>
-              </div>
-              <div class="fmstr-cmp-ifb-bs__row">
-                <span class="fmstr-cmp-ifb-bs__num">4</span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-bs__title">Den Prüfpfad ergänzen</h3>
-                  <p class="fmstr-cmp-ifb-bs__body">
-                    Fügen Sie ein Datum/Uhrzeit-Feld mit automatischer Befüllung ein. Ergänzen Sie ein Feld für den
-                    Namen der prüfenden Person. Fügen Sie ein Standortfeld hinzu, wenn Sie GPS-Koordinaten brauchen.
-                    Legen Sie eine Willkommensseite mit dem Prüfumfang an und eine Dankesseite mit der Option, das PDF
-                    automatisch zurückzusenden.
-                  </p>
-                </div>
-              </div>
-              <div class="fmstr-cmp-ifb-bs__row">
-                <span class="fmstr-cmp-ifb-bs__num">5</span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-bs__title">Veröffentlichen und teilen</h3>
-                  <p class="fmstr-cmp-ifb-bs__body">
-                    Klicken Sie auf Veröffentlichen. Holen Sie sich den QR-Code (als JPEG, SVG oder PNG herunterladbar).
-                    Kleben Sie ihn ans Armaturenbrett, aufs Klemmbrett oder ans Schwarze Brett der Baustelle. Prüfende
-                    scannen ihn, installieren die App und arbeiten den ganzen Tag offline.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-ifb-ind">
-          <div class="fmstr-cmp-ifb-ind__container">
-            <div class="fmstr-cmp-ifb-ind__header">
-              <h2 class="fmstr-cmp-ifb-ind__h2">Für diese Branchen</h2>
-              <p class="fmstr-cmp-ifb-ind__sub">Überall, wo Klemmbrett auf Wetter trifft.</p>
-            </div>
-            <div class="fmstr-cmp-ifb-ind__grid">
-              <div class="fmstr-cmp-ifb-ind__card">
-                <span class="fmstr-cmp-ifb-ind__icon fmstr-cmp-ifb-ind__icon--construct"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M4 21h16M6 21V9l6-4 6 4v12M10 21v-6h4v6" /></svg
-                ></span>
-                <h3 class="fmstr-cmp-ifb-ind__title">Sicherheit auf der Baustelle</h3>
-                <p class="fmstr-cmp-ifb-ind__body">
-                  Tägliche Sicherheitsunterweisungen, wöchentliche Baustellenbegehungen, Beinaheunfall-Meldungen,
-                  Gefährdungsbeurteilungen. Foto pro Gefahrenstelle, GPS-Markierung am Ort, Unterschrift der Bauleitung.
-                </p>
-              </div>
-              <div class="fmstr-cmp-ifb-ind__card">
-                <span class="fmstr-cmp-ifb-ind__icon fmstr-cmp-ifb-ind__icon--property"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M3 12l9-9 9 9M5 10v10h14V10" /></svg
-                ></span>
-                <h3 class="fmstr-cmp-ifb-ind__title">Hausverwaltung</h3>
-                <p class="fmstr-cmp-ifb-ind__body">
-                  Ein- und Auszugsprotokolle, regelmäßige Wohnungsprüfungen, Wartung der Gemeinschaftsflächen. Raum für
-                  Raum mit Schadensfotos, Unterschrift der Mieter beim Auszug.
-                </p>
-              </div>
-              <div class="fmstr-cmp-ifb-ind__card">
-                <span class="fmstr-cmp-ifb-ind__icon fmstr-cmp-ifb-ind__icon--food"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M18 8a6 6 0 0 1-12 0M6 8h12v12H6z" /></svg
-                ></span>
-                <h3 class="fmstr-cmp-ifb-ind__title">Lebensmittelsicherheit und Gastronomie</h3>
-                <p class="fmstr-cmp-ifb-ind__body">
-                  Tägliche Temperaturprotokolle, wöchentliche Audits zur Lebensmittelsicherheit, Reinigungschecklisten.
-                  Vorlagen pro Arbeitsstation mit Pflichtfotos der Kühlschrankanzeige, abgelegt im Prüfordner.
-                </p>
-              </div>
-              <div class="fmstr-cmp-ifb-ind__card">
-                <span class="fmstr-cmp-ifb-ind__icon fmstr-cmp-ifb-ind__icon--vehicle"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <rect x="2" y="10" width="20" height="8" rx="2" />
-                    <circle cx="7" cy="20" r="2" />
-                    <circle cx="17" cy="20" r="2" /></svg
-                ></span>
-                <h3 class="fmstr-cmp-ifb-ind__title">Fahrzeug- und Flottenprüfung</h3>
-                <p class="fmstr-cmp-ifb-ind__body">
-                  Kontrollen vor der Fahrt, Schadensprotokolle nach der Fahrt, regelmäßige Wartungsaudits. Der Fahrer
-                  füllt alles auf dem Smartphone aus, mit Fotos von Reifen und Kilometerstand und Unterschrift. Die
-                  Disposition sieht es, bevor der Lkw losfährt.
-                </p>
-              </div>
-              <div class="fmstr-cmp-ifb-ind__card">
-                <span class="fmstr-cmp-ifb-ind__icon fmstr-cmp-ifb-ind__icon--mfg"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M3 19h18l-2-14-5 6-4-4-3 4-4 2z" /></svg
-                ></span>
-                <h3 class="fmstr-cmp-ifb-ind__title">Qualitätssicherung in der Fertigung</h3>
-                <p class="fmstr-cmp-ifb-ind__body">
-                  Qualitätskontrollen an der Linie, Anlagenaudits, 5S-Begehungen, Chargenprüfungen. Bedingte Abschnitte
-                  für jede Station, Fotonachweis bei jeder Abweichung.
-                </p>
-              </div>
-              <div class="fmstr-cmp-ifb-ind__card">
-                <span class="fmstr-cmp-ifb-ind__icon fmstr-cmp-ifb-ind__icon--health"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M12 4v16M4 12h16" /></svg
-                ></span>
-                <h3 class="fmstr-cmp-ifb-ind__title">Prüfungen in Gesundheitseinrichtungen</h3>
-                <p class="fmstr-cmp-ifb-ind__body">
-                  Sauberkeit Raum für Raum, Gerätesicherheit, Hygienerundgänge. Einreichungen mit Zeitstempel,
-                  E-Signatur der prüfenden Person, PDF-Export für den Compliance-Ordner.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-ifb-tpl">
-          <div class="fmstr-cmp-ifb-tpl__container">
-            <div class="fmstr-cmp-ifb-tpl__header">
-              <h2 class="fmstr-cmp-ifb-tpl__h2">8 Prüfprotokoll-Vorlagen zum direkten Einsatz</h2>
-              <p class="fmstr-cmp-ifb-tpl__sub">
-                Jede lässt sich in unter fünf Minuten öffnen, anpassen und einsetzen. Alle funktionieren offline in der
-                mobilen App. Die Vorlagen sind auf Englisch.
-              </p>
-            </div>
-            <div class="fmstr-cmp-ifb-tpl__grid">
-              <a :href="lp('/templates/job-site-inspection-form-25351/')" class="fmstr-cmp-ifb-tpl__card"
-                ><span class="fmstr-cmp-ifb-tpl__emoji">🏗️</span>
-                <h3 class="fmstr-cmp-ifb-tpl__title">Job Site Inspection</h3>
-                <p class="fmstr-cmp-ifb-tpl__copy">Tägliche Baustellenbegehung.</p>
-                <span class="fmstr-cmp-ifb-tpl__cta">Vorlage verwenden →</span></a
-              >
-              <a :href="lp('/templates/construction-safety-violation-form/')" class="fmstr-cmp-ifb-tpl__card"
-                ><span class="fmstr-cmp-ifb-tpl__emoji">⚠️</span>
-                <h3 class="fmstr-cmp-ifb-tpl__title">Safety Violation</h3>
-                <p class="fmstr-cmp-ifb-tpl__copy">Protokoll für Beinaheunfälle und Gefahren.</p>
-                <span class="fmstr-cmp-ifb-tpl__cta">Vorlage verwenden →</span></a
-              >
-              <a :href="lp('/templates/vehicle-inspection-checklist/')" class="fmstr-cmp-ifb-tpl__card"
-                ><span class="fmstr-cmp-ifb-tpl__emoji">🚚</span>
-                <h3 class="fmstr-cmp-ifb-tpl__title">Vehicle Inspection Checklist</h3>
-                <p class="fmstr-cmp-ifb-tpl__copy">Fahrzeugkontrolle durch den Fahrer vor der Fahrt.</p>
-                <span class="fmstr-cmp-ifb-tpl__cta">Vorlage verwenden →</span></a
-              >
-              <a :href="lp('/templates/car-inspection-form-25343/')" class="fmstr-cmp-ifb-tpl__card"
-                ><span class="fmstr-cmp-ifb-tpl__emoji">🚗</span>
-                <h3 class="fmstr-cmp-ifb-tpl__title">Car Inspection</h3>
-                <p class="fmstr-cmp-ifb-tpl__copy">Zustandsbericht für Flotten- und Gebrauchtfahrzeuge.</p>
-                <span class="fmstr-cmp-ifb-tpl__cta">Vorlage verwenden →</span></a
-              >
-              <a :href="lp('/templates/fire-inspection-form-2567/')" class="fmstr-cmp-ifb-tpl__card"
-                ><span class="fmstr-cmp-ifb-tpl__emoji">🧯</span>
-                <h3 class="fmstr-cmp-ifb-tpl__title">Fire Inspection</h3>
-                <p class="fmstr-cmp-ifb-tpl__copy">Prüfung von Feuerlöschern, Alarm und Ausgängen.</p>
-                <span class="fmstr-cmp-ifb-tpl__cta">Vorlage verwenden →</span></a
-              >
-              <a :href="lp('/templates/forklift-inspection-form-25347/')" class="fmstr-cmp-ifb-tpl__card"
-                ><span class="fmstr-cmp-ifb-tpl__emoji">🚜</span>
-                <h3 class="fmstr-cmp-ifb-tpl__title">Forklift Inspection</h3>
-                <p class="fmstr-cmp-ifb-tpl__copy">Gerätesicherheit vor Schichtbeginn.</p>
-                <span class="fmstr-cmp-ifb-tpl__cta">Vorlage verwenden →</span></a
-              >
-              <a :href="lp('/templates/retail-store-audit-checklist-template/')" class="fmstr-cmp-ifb-tpl__card"
-                ><span class="fmstr-cmp-ifb-tpl__emoji">🏪</span>
-                <h3 class="fmstr-cmp-ifb-tpl__title">Retail Store Audit</h3>
-                <p class="fmstr-cmp-ifb-tpl__copy">Visual Merchandising und Betrieb.</p>
-                <span class="fmstr-cmp-ifb-tpl__cta">Vorlage verwenden →</span></a
-              >
-              <a :href="lp('/templates/maintenance-audit-form-23729/')" class="fmstr-cmp-ifb-tpl__card"
-                ><span class="fmstr-cmp-ifb-tpl__emoji">🔧</span>
-                <h3 class="fmstr-cmp-ifb-tpl__title">Maintenance Audit</h3>
-                <p class="fmstr-cmp-ifb-tpl__copy">Prüfung der Instandhaltung von Gebäuden und Anlagen.</p>
-                <span class="fmstr-cmp-ifb-tpl__cta">Vorlage verwenden →</span></a
-              >
-            </div>
-            <div class="fmstr-cmp-ifb-tpl__more-wrap">
-              <a :href="lp('/templates/categories/inspection-forms/')" class="fmstr-cmp-ifb-tpl__more"
-                >Alle Prüfprotokoll-Vorlagen ansehen
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.4"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M3 8h10M9 4l4 4-4 4" />
-                </svg>
-              </a>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-ifb-cmp">
-          <div class="fmstr-cmp-ifb-cmp__container">
-            <div class="fmstr-cmp-ifb-cmp__header">
-              <h2 class="fmstr-cmp-ifb-cmp__h2">Vergleich nach den Funktionen, die vor Ort wirklich zählen</h2>
-              <p class="fmstr-cmp-ifb-cmp__sub">
-                Offline-Verhalten, Fotoaufnahme, bedingte Logik und was der kostenlose Tarif wirklich bietet.
-              </p>
-            </div>
-            <div class="fmstr-cmp-ifb-cmp__scroll">
-              <table class="fmstr-cmp-ifb-cmp__table">
-                <thead>
-                  <tr>
-                    <th>Funktion</th>
-                    <th class="fmstr-cmp-ifb-cmp__col-us">Formester</th>
-                    <th>Jotform</th>
-                    <th>SafetyCulture (iAuditor)</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Komplett offline auf Smartphone, Tablet und Laptop</td>
-                    <td class="fmstr-cmp-ifb-cmp__col-us">
-                      Ja, als App auf Android, iOS, Tablets und Laptops installierbar
-                    </td>
-                    <td>Offline nur über die App Jotform Mobile Forms</td>
-                    <td>Ja, native mobile App</td>
-                  </tr>
-                  <tr>
-                    <td>Fotoaufnahme in Formularfeldern</td>
-                    <td class="fmstr-cmp-ifb-cmp__col-us">Ja, Kameraaufnahme im Datei-Upload integriert</td>
-                    <td>Ja, über die mobile App</td>
-                    <td>Ja</td>
-                  </tr>
-                  <tr>
-                    <td>Bedingte Logik</td>
-                    <td class="fmstr-cmp-ifb-cmp__col-us">
-                      Ja, ein- und ausblenden im Free-Tarif, erweitert ab 13 $/Monat
-                    </td>
-                    <td>Ja, im kostenlosen Tarif enthalten</td>
-                    <td>Ja, in den kostenpflichtigen Tarifen</td>
-                  </tr>
-                  <tr>
-                    <td>Kostenloser Tarif</td>
-                    <td class="fmstr-cmp-ifb-cmp__col-us">
-                      Unbegrenzte Formulare, unbegrenzte Antworten, KI-Builder inklusive
-                    </td>
-                    <td>5 Formulare, 100 Einreichungen/Monat</td>
-                    <td>10 Prüfungen/Monat, stark begrenzt</td>
-                  </tr>
-                  <tr>
-                    <td>Darstellung der Formulare für Mobilgeräte zuerst</td>
-                    <td class="fmstr-cmp-ifb-cmp__col-us">Ja, standardmäßig bei jedem Formular</td>
-                    <td>Ja, separate mobile App</td>
-                    <td>Zuerst eine Prüfungs-App, kein allgemeiner Formular-Builder</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="fmstr-cmp-ifb-cmp__foot">
-              Wenn Sie auch Formulare an Kunden schicken, Quizze durchführen oder Zahlungen einsammeln,
-              <strong>bekommen Sie mit einem allgemeinen Formular-Builder wie Formester ein Tool für alles.</strong>
-              Wenn Sie nur prüfen, ist SafetyCulture stärker spezialisiert, bindet Sie aber an Workflows, die nur für
-              Prüfungen taugen.
-            </p>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-ifb-wf">
-          <div class="fmstr-cmp-ifb-wf__container">
-            <div class="fmstr-cmp-ifb-wf__header">
-              <h2 class="fmstr-cmp-ifb-wf__h2">Drei Workflows direkt aus der Praxis</h2>
-              <p class="fmstr-cmp-ifb-wf__sub">Was Prüfende am Montagmorgen tatsächlich mit Formester machen.</p>
-            </div>
-            <div class="fmstr-cmp-ifb-wf__grid">
-              <div class="fmstr-cmp-ifb-wf__card">
-                <span class="fmstr-cmp-ifb-wf__tag">Bau · Täglich</span>
-                <h3 class="fmstr-cmp-ifb-wf__title">Baustellensicherheit, tägliche Kontrolle</h3>
-                <p class="fmstr-cmp-ifb-wf__body">
-                  Die Bauleitung öffnet um 6:55 Uhr die installierte App. Zwölf Prüfpunkte: Gerüst, Auffanggurt,
-                  Erste-Hilfe-Kasten, Feuerlöscher, Beschilderung, PSA-Pflicht. Jeder nicht bestandene Punkt blendet per
-                  bedingter Logik ein Fotofeld und ein Dropdown für den Schweregrad ein. Die Bauleitung unterschreibt
-                  unten. Im Keller hat das Smartphone keinen Empfang. Die Einreichungen warten. Zur Mittagszeit fährt
-                  der Lkw in Reichweite, alle Prüfpunkte werden synchronisiert, das Dashboard aktualisiert sich, und die
-                  Aufsicht sieht die beiden Mängel vor der Besprechung am Nachmittag. Nutzen Sie die
-                  <a :href="lp('/integrations/asana/') + '#capabilities'"
-                    >Asana-Integration (Englisch), um nicht bestandene Prüfpunkte in nachverfolgbare Asana-Aufgaben zu
-                    verwandeln</a
-                  >.
-                </p>
-              </div>
-              <div class="fmstr-cmp-ifb-wf__card">
-                <span class="fmstr-cmp-ifb-wf__tag">Lebensmittelsicherheit · Wöchentlich</span>
-                <h3 class="fmstr-cmp-ifb-wf__title">Lebensmittelsicherheit im Restaurant, wöchentliches Audit</h3>
-                <p class="fmstr-cmp-ifb-wf__body">
-                  Die Leitung geht die Küche Station für Station durch. Bedingte Abschnitte erscheinen nur für die
-                  Stationen, die an diesem Tag in Betrieb sind. Kühlschranktemperaturen werden mit einem Foto der
-                  Anzeige protokolliert. Reinigungscheckliste nach Zonen. Die Leitung unterschreibt, und das
-                  automatische PDF geht per E-Mail an die Zentrale und an die regionale EHS-Verantwortliche. Abgelegt im
-                  Prüfordner für den nächsten Besuch der Lebensmittelkontrolle.
-                </p>
-              </div>
-              <div class="fmstr-cmp-ifb-wf__card">
-                <span class="fmstr-cmp-ifb-wf__tag">Immobilien · Einzug</span>
-                <h3 class="fmstr-cmp-ifb-wf__title">Hausverwaltung, Einzugsprotokoll</h3>
-                <p class="fmstr-cmp-ifb-wf__body">
-                  Hausverwaltung und Mieter gehen die Wohnung Raum für Raum durch. Jeder Raum ist ein bedingter
-                  Abschnitt: Küche, Wohnzimmer, Schlafzimmer eins, Schlafzimmer zwei, Bad. Schadensfotos werden direkt
-                  angehängt. Am Ende unterschreibt der Mieter auf dem Smartphone-Display. Beide Parteien haben das PDF
-                  im Posteingang, noch bevor sie wieder im Auto sitzen. Das unterschriebene PDF ist das Einzugsprotokoll
-                  für die Mietakte.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <div class="raw-html-embed">
-          <section class="fmstr-cmp-testimonials" aria-labelledby="fmstr-cmp-testimonials-h2">
-            <div class="fmstr-cmp-testimonials__container">
-              <header class="fmstr-cmp-testimonials__header">
-                <span class="fmstr-cmp-testimonials__eyebrow">Kundenstimmen</span>
-                <h2 class="fmstr-cmp-testimonials__h2" id="fmstr-cmp-testimonials-h2">
-                  Was Teams über Formester sagen
-                </h2>
-                <p class="fmstr-cmp-testimonials__sub">
-                  Echte Bewertungen von G2, Trustpilot und Product Hunt. Die Kundenstimmen wurden aus dem Englischen
-                  übersetzt.
-                </p>
-                <div class="fmstr-cmp-testimonials__agg" aria-label="Gesamtbewertungen">
-                  <span class="fmstr-cmp-testimonials__agg-item">
-                    <span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--g2">G2</span>
-                    <span class="fmstr-cmp-testimonials__agg-rating">4,7</span>
-                    <span class="fmstr-cmp-testimonials__agg-src">G2 (11 Bewertungen)</span>
-                  </span>
-                  <span class="fmstr-cmp-testimonials__agg-divider"></span>
-                  <span class="fmstr-cmp-testimonials__agg-item">
-                    <span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--tp">★</span>
-                    <span class="fmstr-cmp-testimonials__agg-rating">4,7</span>
-                    <span class="fmstr-cmp-testimonials__agg-src">Trustpilot (24 Bewertungen)</span>
-                  </span>
-                  <span class="fmstr-cmp-testimonials__agg-divider"></span>
-                  <span class="fmstr-cmp-testimonials__agg-item">
-                    <span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--ph">P</span>
-                    <span class="fmstr-cmp-testimonials__agg-rating">5,0</span>
-                    <span class="fmstr-cmp-testimonials__agg-src">Product Hunt</span>
-                  </span>
-                </div>
-              </header>
-            </div>
-
-            <div class="fmstr-cmp-testimonials__tracks">
-              <!-- Row 1: scrolls left -->
-              <div class="fmstr-cmp-testimonials__track">
-                <div class="fmstr-cmp-testimonials__row">
-                  <article class="fmstr-cmp-testimonials__card">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars" aria-label="5 von 5">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                      </span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--tp"
-                          >★</span
-                        >Trustpilot</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Formester vereint einige beeindruckende Technologien in einem einfach zu bedienenden Tool. Der
-                      KI-Formular-Builder macht die Einrichtung zum Kinderspiel: Er hat 75 % meines Formulars erstellt,
-                      die restlichen 25 % habe ich nachgebessert. Zusammen mit der Workflow-Automatisierung durch
-                      KI-Agenten nach dem Absenden der Formulare ist das ein rundum gelungenes Paket.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--green">V</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Verifizierte Trustpilot-Bewertung</div>
-                        <div class="fmstr-cmp-testimonials__role">April 2026</div>
-                      </div>
-                    </div>
-                  </article>
-
-                  <article class="fmstr-cmp-testimonials__card">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars" aria-label="5 von 5">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                      </span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--g2"
-                          >G2</span
-                        >G2</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Schön und einfach zu bedienen. Die Vorlagen und die Funktion mit dem schwebenden Button samt
-                      einfacher Anbindung an Google Sheets sind der Wahnsinn. Ich habe ein einfaches, schönes Formular
-                      für meine Website gesucht, und zwar kostenlos.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--blue">J</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Justin C.</div>
-                        <div class="fmstr-cmp-testimonials__role">Online Private English Teacher</div>
-                      </div>
-                    </div>
-                  </article>
-
-                  <article class="fmstr-cmp-testimonials__card">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars" aria-label="5 von 5">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                      </span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--tp"
-                          >★</span
-                        >Trustpilot</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Wir haben eine neue Plattform gesucht, um Quizze für unser Bildungsprogramm zu erstellen. Diese
-                      hat uns nicht enttäuscht. Sie hat jede Menge Funktionen und ist einfach zu bedienen. Das
-                      Unternehmen reagiert superschnell, wenn man Fragen hat oder Hilfe braucht.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--orange">J</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Judy</div>
-                        <div class="fmstr-cmp-testimonials__role">April 2026</div>
-                      </div>
-                    </div>
-                  </article>
-
-                  <article class="fmstr-cmp-testimonials__card" aria-hidden="true">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars"
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                      ></span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--tp"
-                          >★</span
-                        >Trustpilot</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Formester vereint einige beeindruckende Technologien in einem einfach zu bedienenden Tool. Der
-                      KI-Formular-Builder macht die Einrichtung zum Kinderspiel: Er hat 75 % meines Formulars erstellt,
-                      die restlichen 25 % habe ich nachgebessert. Zusammen mit der Workflow-Automatisierung durch
-                      KI-Agenten nach dem Absenden der Formulare ist das ein rundum gelungenes Paket.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--green">V</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Verifizierte Trustpilot-Bewertung</div>
-                        <div class="fmstr-cmp-testimonials__role">April 2026</div>
-                      </div>
-                    </div>
-                  </article>
-                  <article class="fmstr-cmp-testimonials__card" aria-hidden="true">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars"
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                      ></span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--g2"
-                          >G2</span
-                        >G2</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Schön und einfach zu bedienen. Die Vorlagen und die Funktion mit dem schwebenden Button samt
-                      einfacher Anbindung an Google Sheets sind der Wahnsinn. Ich habe ein einfaches, schönes Formular
-                      für meine Website gesucht, und zwar kostenlos.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--blue">J</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Justin C.</div>
-                        <div class="fmstr-cmp-testimonials__role">Online Private English Teacher</div>
-                      </div>
-                    </div>
-                  </article>
-                  <article class="fmstr-cmp-testimonials__card" aria-hidden="true">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars"
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                      ></span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--tp"
-                          >★</span
-                        >Trustpilot</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Wir haben eine neue Plattform gesucht, um Quizze für unser Bildungsprogramm zu erstellen. Diese
-                      hat uns nicht enttäuscht. Sie hat jede Menge Funktionen und ist einfach zu bedienen. Das
-                      Unternehmen reagiert superschnell, wenn man Fragen hat oder Hilfe braucht.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--orange">J</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Judy</div>
-                        <div class="fmstr-cmp-testimonials__role">April 2026</div>
-                      </div>
-                    </div>
-                  </article>
-                </div>
-              </div>
-
-              <!-- Row 2: scrolls right -->
-              <div class="fmstr-cmp-testimonials__track">
-                <div class="fmstr-cmp-testimonials__row fmstr-cmp-testimonials__row--reverse">
-                  <article class="fmstr-cmp-testimonials__card">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars" aria-label="5 von 5">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                      </span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--tp"
-                          >★</span
-                        >Trustpilot</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Formester ist ein unglaublich professionelles Unternehmen. Man hilft mir sehr, und Probleme werden
-                      schnell gelöst. Auf meine Anfrage hin wurden Funktionen in kurzer Zeit aktiviert und angepasst,
-                      sodass ich mein Angebotsformular komplett an meine Bedürfnisse anpassen konnte.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--violet">V</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Verifizierte Trustpilot-Bewertung</div>
-                        <div class="fmstr-cmp-testimonials__role">Februar 2026</div>
-                      </div>
-                    </div>
-                  </article>
-
-                  <article class="fmstr-cmp-testimonials__card">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars" aria-label="4,5 von 5">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                      </span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--g2"
-                          >G2</span
-                        >G2</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Formester löst das Problem der komplizierten Datenerfassung mit einem schnellen Tool für
-                      individuelle, automatisierte Formulare. Dank Drag-and-drop lassen sich Formulare ultraschnell
-                      erstellen.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--green">G</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Guibril D.</div>
-                        <div class="fmstr-cmp-testimonials__role">Engineer · Renewables &amp; Environment</div>
-                      </div>
-                    </div>
-                  </article>
-
-                  <article class="fmstr-cmp-testimonials__card">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars" aria-label="5 von 5">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                      </span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--ph"
-                          >P</span
-                        >Product Hunt</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Tolles Formular und immer guter Support. Einfach einzurichten, einfach zu teilen, und das Team
-                      dahinter antwortet tatsächlich, wenn man etwas braucht.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--blue">B</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Banghyun Joo</div>
-                        <div class="fmstr-cmp-testimonials__role">Dunoit</div>
-                      </div>
-                    </div>
-                  </article>
-
-                  <article class="fmstr-cmp-testimonials__card">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars" aria-label="4,5 von 5">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                      </span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--g2"
-                          >G2</span
-                        >G2</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Wir können für unsere tägliche Arbeit ganz einfach viele Formulare erstellen. Sie lassen sich auch
-                      ganz leicht auf einmal und sofort mit unseren Kunden teilen. Außerdem gibt es eine Funktion, die
-                      erkennt, ob beim Ausfüllen eines Formulars Spam im Spiel ist.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--orange">A</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Aashika S.</div>
-                        <div class="fmstr-cmp-testimonials__role">Manager</div>
-                      </div>
-                    </div>
-                  </article>
-
-                  <!-- Trustpilot — Jan 28 -->
-                  <article class="fmstr-cmp-testimonials__card">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars" aria-label="5 von 5">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon>
-                        </svg>
-                      </span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--tp"
-                          >★</span
-                        >Trustpilot</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Toller Support und ein gutes Preis-Leistungs-Verhältnis. Das Team antwortet schnell, und das
-                      Produkt hält genau, was es verspricht.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--pink">V</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Verifizierte Trustpilot-Bewertung</div>
-                        <div class="fmstr-cmp-testimonials__role">Januar 2026</div>
-                      </div>
-                    </div>
-                  </article>
-
-                  <!-- Duplicate set B for seamless loop -->
-                  <article class="fmstr-cmp-testimonials__card" aria-hidden="true">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars"
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                      ></span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--tp"
-                          >★</span
-                        >Trustpilot</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Formester ist ein unglaublich professionelles Unternehmen. Man hilft mir sehr, und Probleme werden
-                      schnell gelöst. Auf meine Anfrage hin wurden Funktionen in kurzer Zeit aktiviert und angepasst,
-                      sodass ich mein Angebotsformular komplett an meine Bedürfnisse anpassen konnte.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--violet">V</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Verifizierte Trustpilot-Bewertung</div>
-                        <div class="fmstr-cmp-testimonials__role">Februar 2026</div>
-                      </div>
-                    </div>
-                  </article>
-                  <article class="fmstr-cmp-testimonials__card" aria-hidden="true">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars"
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                      ></span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--g2"
-                          >G2</span
-                        >G2</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Formester löst das Problem der komplizierten Datenerfassung mit einem schnellen Tool für
-                      individuelle, automatisierte Formulare. Dank Drag-and-drop lassen sich Formulare ultraschnell
-                      erstellen.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--green">G</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Guibril D.</div>
-                        <div class="fmstr-cmp-testimonials__role">Engineer · Renewables &amp; Environment</div>
-                      </div>
-                    </div>
-                  </article>
-                  <article class="fmstr-cmp-testimonials__card" aria-hidden="true">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars"
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                      ></span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--ph"
-                          >P</span
-                        >Product Hunt</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Tolles Formular und immer guter Support. Einfach einzurichten, einfach zu teilen, und das Team
-                      dahinter antwortet tatsächlich, wenn man etwas braucht.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--blue">B</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Banghyun Joo</div>
-                        <div class="fmstr-cmp-testimonials__role">Dunoit</div>
-                      </div>
-                    </div>
-                  </article>
-                  <article class="fmstr-cmp-testimonials__card" aria-hidden="true">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars"
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                      ></span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--g2"
-                          >G2</span
-                        >G2</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Wir können für unsere tägliche Arbeit ganz einfach viele Formulare erstellen. Sie lassen sich auch
-                      ganz leicht auf einmal und sofort mit unseren Kunden teilen. Außerdem gibt es eine Funktion, die
-                      erkennt, ob beim Ausfüllen eines Formulars Spam im Spiel ist.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--orange">A</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Aashika S.</div>
-                        <div class="fmstr-cmp-testimonials__role">Manager</div>
-                      </div>
-                    </div>
-                  </article>
-                  <article class="fmstr-cmp-testimonials__card" aria-hidden="true">
-                    <div class="fmstr-cmp-testimonials__card-top">
-                      <span class="fmstr-cmp-testimonials__stars"
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                        ><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                          <polygon
-                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"
-                          ></polygon></svg
-                      ></span>
-                      <span class="fmstr-cmp-testimonials__source"
-                        ><span class="fmstr-cmp-testimonials__source-logo fmstr-cmp-testimonials__source-logo--tp"
-                          >★</span
-                        >Trustpilot</span
-                      >
-                    </div>
-                    <p class="fmstr-cmp-testimonials__quote">
-                      Toller Support und ein gutes Preis-Leistungs-Verhältnis. Das Team antwortet schnell, und das
-                      Produkt hält genau, was es verspricht.
-                    </p>
-                    <div class="fmstr-cmp-testimonials__foot">
-                      <span class="fmstr-cmp-testimonials__avatar fmstr-cmp-testimonials__avatar--pink">V</span>
-                      <div>
-                        <div class="fmstr-cmp-testimonials__name">Verifizierte Trustpilot-Bewertung</div>
-                        <div class="fmstr-cmp-testimonials__role">Januar 2026</div>
-                      </div>
-                    </div>
-                  </article>
-                </div>
-              </div>
-            </div>
-          </section>
         </div>
       </div>
     </section>
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-ifb-cta">
-          <div class="fmstr-cmp-ifb-cta__grid" aria-hidden="true"></div>
-          <div class="fmstr-cmp-ifb-cta__container">
-            <span class="fmstr-cmp-ifb-cta__eyebrow"
-              ><span class="fmstr-cmp-ifb-cta__eyebrow-dot"></span>OFFLINE-FÄHIG. FÜR IMMER KOSTENLOS.</span
-            >
-            <h2 class="fmstr-cmp-ifb-cta__h2">Schluss mit verlorenen Prüfdaten, wenn das Netz abbricht</h2>
-            <p class="fmstr-cmp-ifb-cta__sub">
-              Formester ist kostenlos zum Start. Erstellen Sie in fünf Minuten ein funktionierendes Prüfprotokoll,
-              installieren Sie es auf dem Smartphone der prüfenden Person und nutzen Sie es noch heute offline.
-            </p>
-            <div class="fmstr-cmp-ifb-cta__ctas">
-              <a href="https://app.formester.com/users/sign_up?locale=de" class="fmstr-cmp-ifb-cta__primary"
-                >Kostenloses Prüfprotokoll erstellen
-
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.4"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M3 8h10M9 4l4 4-4 4" />
-                </svg>
-              </a>
-              <a :href="lp('/templates/categories/inspection-forms/')" class="fmstr-cmp-ifb-cta__secondary"
-                >Über 40 Prüfprotokoll-Vorlagen ansehen</a
-              >
-            </div>
-            <div class="fmstr-cmp-ifb-cta__stats">
-              <div class="fmstr-cmp-ifb-cta__stat">
-                <span class="fmstr-cmp-ifb-cta__stat-num">100%</span
-                ><span class="fmstr-cmp-ifb-cta__stat-label">Offline-fähig</span>
-              </div>
-              <div class="fmstr-cmp-ifb-cta__stat">
-                <span class="fmstr-cmp-ifb-cta__stat-num">Unbegrenzt</span
-                ><span class="fmstr-cmp-ifb-cta__stat-label">Kostenlose Antworten</span>
-              </div>
-              <div class="fmstr-cmp-ifb-cta__stat">
-                <span class="fmstr-cmp-ifb-cta__stat-num">5 min</span
-                ><span class="fmstr-cmp-ifb-cta__stat-label">bis zum Live-Formular</span>
-              </div>
-              <div class="fmstr-cmp-ifb-cta__stat">
-                <span class="fmstr-cmp-ifb-cta__stat-num">40+</span
-                ><span class="fmstr-cmp-ifb-cta__stat-label">Vorlagen</span>
-              </div>
-            </div>
-          </div>
-        </section>
+    <section id="offline" class="insp-offline page-component-item">
+      <div class="if-inner insp-offline__grid">
+        <div>
+          <SectionHeader
+            eyebrow="Funktioniert offline"
+            align="left"
+            spacing="none"
+            :title="offlineTitle"
+            :description="offlineDescription"
+          />
+          <ol class="insp-offline__steps">
+            <li v-for="step in offlineSteps" :key="step.title">
+              <h3>{{ step.title }}</h3>
+              <p>{{ step.body }}</p>
+            </li>
+          </ol>
+          <p class="insp-offline__more">
+            Lesen Sie mehr über <NuxtLink :to="lp('/features/offline-forms/')">Offline-Formulare</NuxtLink> oder
+            vergleichen Sie die
+            <NuxtLink :to="lp('/blog/best-offline-form-builders/')"
+              >besten Tools für Offline-Formulare (Englisch)</NuxtLink
+            >.
+          </p>
+        </div>
+        <div class="insp-offline__phones">
+          <figure v-for="phone in offlinePhones" :key="phone.image">
+            <img
+              :src="`https://formester-strapi.s3.ap-south-1.amazonaws.com/${phone.image}.webp`"
+              :alt="phone.alt"
+              width="720"
+              height="1451"
+              loading="lazy"
+            />
+            <figcaption>{{ phone.caption }}</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-ifb-faq">
-          <div class="fmstr-cmp-ifb-faq__container">
-            <div class="fmstr-cmp-ifb-faq__header">
-              <h2 class="fmstr-cmp-ifb-faq__h2">Häufige Fragen zum Prüfprotokoll</h2>
-              <p class="fmstr-cmp-ifb-faq__sub">Offline-Verhalten, Fotos, Unterschriften, Prüfpfad und Aufbewahrung.</p>
-            </div>
-            <div class="fmstr-cmp-ifb-faq__list">
-              <details class="fmstr-cmp-ifb-faq__item">
-                <summary class="fmstr-cmp-ifb-faq__summary">
-                  Funktioniert das Prüfprotokoll, wenn es kein WLAN gibt?<span class="fmstr-cmp-ifb-faq__chev"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 16 16"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 6l4 4 4-4" /></svg
-                  ></span>
-                </summary>
-                <div class="fmstr-cmp-ifb-faq__answer">
-                  Ja. Formester-Formulare laden einmal und laufen danach komplett offline auf Android, iOS, Tablets und
-                  Laptops. Einreichungen warten auf dem Gerät und werden automatisch synchronisiert, sobald wieder eine
-                  Verbindung besteht. Prüfende müssen dafür nichts drücken.
-                </div>
-              </details>
-              <details class="fmstr-cmp-ifb-faq__item">
-                <summary class="fmstr-cmp-ifb-faq__summary">
-                  Wie werden Fotos offline behandelt?<span class="fmstr-cmp-ifb-faq__chev"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 16 16"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 6l4 4 4-4" /></svg
-                  ></span>
-                </summary>
-                <div class="fmstr-cmp-ifb-faq__answer">
-                  Fotos werden über das Datei-Upload-Feld mit der Kamera des Geräts aufgenommen und bis zur
-                  Synchronisierung auf dem Gerät gespeichert. Erlaubte Dateitypen und Größenlimits legt der Admin des
-                  Formulars fest. Die Limits für die Dateigröße betragen 100 MB im Free-Tarif, 1 GB im Personal-Tarif
-                  und 50 GB im Business-Tarif.
-                </div>
-              </details>
-              <details class="fmstr-cmp-ifb-faq__item">
-                <summary class="fmstr-cmp-ifb-faq__summary">
-                  Wie sende ich Prüfberichte automatisch an Kunden?<span class="fmstr-cmp-ifb-faq__chev"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 16 16"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 6l4 4 4-4" /></svg
-                  ></span>
-                </summary>
-                <div class="fmstr-cmp-ifb-faq__answer">
-                  Jede Einreichung kann automatisch ein PDF erzeugen und es beim Absenden per E-Mail an die ausfüllende
-                  Person schicken. Fügen Sie das E-Mail-Feld Ihres Kunden hinzu, aktivieren Sie
-                  <em>Kopie der Einreichung senden</em>, fertig. Jede Antwort lässt sich außerdem mit einem Klick im
-                  Dashboard als PDF exportieren. Für einen Prüfbericht im eigenen Design gestalten Sie ihn einmal im
-                  <a
-                    :href="lp('/features/document-generation/')"
-                    style="color: #6941c6 !important; text-decoration: underline !important; text-underline-offset: 2px"
-                    >PDF-Editor (Englisch)</a
-                  >
-                  und jede Einreichung befüllt ihn.
-                </div>
-              </details>
-              <details class="fmstr-cmp-ifb-faq__item">
-                <summary class="fmstr-cmp-ifb-faq__summary">
-                  Können mehrere Prüfende auf derselben Baustelle zusammenarbeiten?<span class="fmstr-cmp-ifb-faq__chev"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 16 16"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 6l4 4 4-4" /></svg
-                  ></span>
-                </summary>
-                <div class="fmstr-cmp-ifb-faq__answer">
-                  Ja. Teilen Sie den Link zum Formular oder den QR-Code mit allen Prüfenden im Team. Jede Einreichung
-                  ist ein eigener Datensatz mit dem Namen der prüfenden Person und einem Zeitstempel. Der Business-Tarif
-                  unterstützt bis zu 25 Teammitglieder mit Zusammenarbeit in Echtzeit beim Gestalten des Formulars.
-                </div>
-              </details>
-              <details class="fmstr-cmp-ifb-faq__item">
-                <summary class="fmstr-cmp-ifb-faq__summary">
-                  Erfasst das Formular GPS-Koordinaten?<span class="fmstr-cmp-ifb-faq__chev"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 16 16"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 6l4 4 4-4" /></svg
-                  ></span>
-                </summary>
-                <div class="fmstr-cmp-ifb-faq__answer">
-                  Sie können Felder für Standort, Adresse und Zeitstempel hinzufügen, um Ort und Zeit der Prüfung zu
-                  erfassen. Jede Einreichung erhält außerdem automatisch einen Zeitstempel auf dem Server, was Ihnen
-                  einen manipulationssicheren Prüfpfad gibt.
-                </div>
-              </details>
-              <details class="fmstr-cmp-ifb-faq__item">
-                <summary class="fmstr-cmp-ifb-faq__summary">
-                  Kann ich eine E-Signatur der prüfenden Person und des Kunden verlangen?<span
-                    class="fmstr-cmp-ifb-faq__chev"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 16 16"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 6l4 4 4-4" /></svg
-                  ></span>
-                </summary>
-                <div class="fmstr-cmp-ifb-faq__answer">
-                  Ja. Fügen Sie für jede Seite ein Unterschriftsfeld hinzu. Legen Sie beide als Pflichtfeld fest. Das
-                  Bild der Unterschrift wird in den PDF-Export eingebettet und mit der Einreichung gespeichert.
-                </div>
-              </details>
-              <details class="fmstr-cmp-ifb-faq__item">
-                <summary class="fmstr-cmp-ifb-faq__summary">
-                  Wie lange werden Einreichungen aufbewahrt?<span class="fmstr-cmp-ifb-faq__chev"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 16 16"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 6l4 4 4-4" /></svg
-                  ></span>
-                </summary>
-                <div class="fmstr-cmp-ifb-faq__answer">
-                  Server-Logs werden 30 Tage gespeichert, Konto-Analysedaten 90 Tage, und Einreichungen bleiben so lange
-                  erhalten, wie das Konto besteht. Beim Löschen des Kontos werden alle Daten vollständig und
-                  unwiederbringlich gelöscht. Backups sind verschlüsselt und werden 90 Tage aufbewahrt.
-                </div>
-              </details>
-              <details class="fmstr-cmp-ifb-faq__item">
-                <summary class="fmstr-cmp-ifb-faq__summary">
-                  Kann ich Prüfdaten als PDF exportieren?<span class="fmstr-cmp-ifb-faq__chev"
-                    ><svg
-                      width="14"
-                      height="14"
-                      viewBox="0 0 16 16"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M4 6l4 4 4-4" /></svg
-                  ></span>
-                </summary>
-                <div class="fmstr-cmp-ifb-faq__answer">
-                  Ja. PDF-Export mit einem Klick pro Einreichung, dazu ein automatisches PDF per E-Mail an die
-                  Ausfüllenden beim Absenden. Außerdem ist ein CSV-Export aller Daten möglich.
-                </div>
-              </details>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
+    <StickyStepsSection
+      id="how-it-works"
+      badge="So funktioniert es"
+      heading="So erstellen Sie ein Prüfprotokoll"
+      description="Beschreiben Sie Ihr Formular im KI-Formular-Generator von Formester, nutzen Sie eine Vorlage oder beginnen Sie mit einem leeren Formular. Sie können jede Frage ändern, bevor Ihr Team sie sieht."
+      :buttons="howButtons"
+      :steps="howSteps"
+      class="page-component-item"
+    />
 
-    <section class="page-component-item">
-      <div class="raw-html-content">
-        <section class="fmstr-cmp-ifb-rel">
-          <div class="fmstr-cmp-ifb-rel__container">
-            <div class="fmstr-cmp-ifb-rel__header">
-              <h2 class="fmstr-cmp-ifb-rel__h2">Verwandte Funktionen und Vorlagen</h2>
-              <p class="fmstr-cmp-ifb-rel__sub">Mehr zu jeder Stufe des Prüf-Workflows.</p>
-            </div>
-            <div class="fmstr-cmp-ifb-rel__grid">
-              <a :href="lp('/features/drag-and-drop-form-builder/')" class="fmstr-cmp-ifb-rel__card"
-                ><span class="fmstr-cmp-ifb-rel__icon"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <rect x="3" y="3" width="18" height="18" rx="2" />
-                    <path d="M9 9h6M9 13h6" /></svg
-                ></span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-rel__title">Drag-and-drop-Formular-Builder (Englisch)</h3>
-                  <p class="fmstr-cmp-ifb-rel__copy">Der komplette Editor mit allen Feldtypen.</p>
-                </div></a
-              >
-              <a :href="lp('/ai-form-generator/')" class="fmstr-cmp-ifb-rel__card"
-                ><span class="fmstr-cmp-ifb-rel__icon"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M12 2l3 6.6 7 .9-5 5 1.3 7-6.3-3.6-6.3 3.6 1.3-7-5-5 7-.9z" /></svg
-                ></span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-rel__title">KI-Formular-Generator</h3>
-                  <p class="fmstr-cmp-ifb-rel__copy">Prompt, Text oder PDF rein. Fertiges Formular raus.</p>
-                </div></a
-              >
-              <a :href="lp('/features/offline-forms/')" class="fmstr-cmp-ifb-rel__card"
-                ><span class="fmstr-cmp-ifb-rel__icon"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M1 1l22 22M5 12.5a4 4 0 0 1 4-1.3M2.5 9a8 8 0 0 1 6.3-2.5" /></svg
-                ></span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-rel__title">Funktion Offline-Formulare</h3>
-                  <p class="fmstr-cmp-ifb-rel__copy">
-                    Wie die Offline-first-Synchronisierung im Hintergrund funktioniert.
-                  </p>
-                </div></a
-              >
-              <a :href="lp('/features/file-upload-forms/')" class="fmstr-cmp-ifb-rel__card"
-                ><span class="fmstr-cmp-ifb-rel__icon"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <rect x="2" y="6" width="20" height="14" rx="2" />
-                    <circle cx="12" cy="13" r="3.5" /></svg
-                ></span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-rel__title">Datei-Upload mit Kameraaufnahme</h3>
-                  <p class="fmstr-cmp-ifb-rel__copy">Antippen, fotografieren, anhängen. Bis zu 100 MB im Free-Tarif.</p>
-                </div></a
-              >
-              <a :href="lp('/features/conditional-logic/')" class="fmstr-cmp-ifb-rel__card"
-                ><span class="fmstr-cmp-ifb-rel__icon"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M4 7h6l4 5-4 5H4M14 12h6" /></svg
-                ></span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-rel__title">Bedingte Logik</h3>
-                  <p class="fmstr-cmp-ifb-rel__copy">Abschnitte je nach Antwort ein- oder ausblenden.</p>
-                </div></a
-              >
-              <a :href="lp('/features/electronic-signature/')" class="fmstr-cmp-ifb-rel__card"
-                ><span class="fmstr-cmp-ifb-rel__icon"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M3 18l4-12 4 12 4-12 4 12" /></svg
-                ></span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-rel__title">Feld für die elektronische Unterschrift</h3>
-                  <p class="fmstr-cmp-ifb-rel__copy">Prüfende Person und Kunde unterschreiben auf dem Smartphone.</p>
-                </div></a
-              >
-              <a :href="lp('/templates/categories/inspection-forms/')" class="fmstr-cmp-ifb-rel__card"
-                ><span class="fmstr-cmp-ifb-rel__icon"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <rect x="3" y="3" width="7" height="7" rx="1" />
-                    <rect x="14" y="3" width="7" height="7" rx="1" />
-                    <rect x="3" y="14" width="7" height="7" rx="1" />
-                    <rect x="14" y="14" width="7" height="7" rx="1" /></svg
-                ></span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-rel__title">Prüfprotokoll-Vorlagen (Englisch)</h3>
-                  <p class="fmstr-cmp-ifb-rel__copy">Über 40 fertige Prüfprotokoll-Vorlagen.</p>
-                </div></a
-              >
-              <a :href="lp('/pricing/')" class="fmstr-cmp-ifb-rel__card"
-                ><span class="fmstr-cmp-ifb-rel__icon"
-                  ><svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7H14a3.5 3.5 0 0 1 0 7H6" /></svg
-                ></span>
-                <div>
-                  <h3 class="fmstr-cmp-ifb-rel__title">Preise und Tariflimits</h3>
-                  <p class="fmstr-cmp-ifb-rel__copy">Free, Personal, Business, Enterprise.</p>
-                </div></a
-              >
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
+    <AlternatingRows
+      id="answers"
+      eyebrow="Vor und nach dem Termin"
+      background="var(--gray-25, #fcfcfd)"
+      :title="answersTitle"
+      :rows="answersRows"
+      class="page-component-item"
+    />
+
+    <ComparisonTable
+      id="compare"
+      eyebrow="Vergleich"
+      colThem="Google Forms"
+      colThem2="Checkliste auf Papier"
+      :title="compareTitle"
+      :description="compareDescription"
+      :rows="compareRows"
+      class="page-component-item"
+    />
+    <p class="if-note">
+      Sie vergleichen noch andere Tools? Lesen Sie unsere Liste der
+      <NuxtLink :to="lp('/blog/best-field-service-form-software/')"
+        >besten Formular-Software für den Außendienst (Englisch)</NuxtLink
+      >.
+    </p>
+
+    <TestimonialsV2
+      version="feature"
+      :heading="testimonialsHeading"
+      :testimonials="testimonials"
+      note="Die Kundenstimmen wurden aus dem Englischen übersetzt."
+      class="page-component-item"
+    />
+
+    <FaqSection centered :title="faqTitle" :faqList="faqList" class="page-component-item" />
+
+    <CtaDark
+      badge="Kostenlos starten"
+      heading="Ihre nächste Prüfung ohne Papier"
+      description="Erstellen Sie Ihr Prüfprotokoll kostenlos, teilen Sie einen Link mit Ihrem Team und behalten Sie alle Protokolle an einem Ort."
+      :buttons="ctaButtons"
+      class="page-component-item"
+    />
   </div>
 </template>
 
 <script setup>
+import { USER_COUNT } from '@/constants/userCount.de'
+import AiHero from '@/components/features/AiHero.vue'
+import AlternatingRows from '@/components/v2/AlternatingRows.vue'
+import CardGrid from '@/components/v2/CardGrid.vue'
+import ComparisonTable from '@/components/v2/ComparisonTable.vue'
+import CtaDark from '@/components/v2/CtaDark.vue'
+import FaqSection from '@/components/v2/FaqSection.vue'
+import SectionHeader from '@/components/v2/SectionHeader.vue'
+import StickyStepsSection from '@/components/v2/StickyStepsSection.vue'
+import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
-import * as englishPlans from '@/constants/plan'
 
 const lp = useLocalePath()
 
+const SIGN_UP_URL = 'https://app.formester.com/users/sign_up?locale=de'
 const PAGE_URL = 'https://formester.com/de/pruefprotokoll-app/'
-const TITLE = 'Prüfprotokoll App: offline und kostenlos | Formester'
-const DESCRIPTION =
-  'Prüfprotokoll-App für unterwegs: Formulare laufen offline, erfassen Fotos, nutzen bedingte Logik und synchronisieren automatisch. Kostenlos, ohne Kreditkarte.'
-const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
+const META_TITLE = 'Prüfprotokoll App: offline und kostenlos | Formester'
+const META_DESCRIPTION =
+  'Erstellen Sie Prüfprotokolle online und kostenlos. Mit Checkliste, Fotos und Unterschrift, am Handy auch ohne Internet ausfüllbar.'
+const DATE_MODIFIED = '2026-12-29'
+const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formester_logo_meta_image_68c8b28e07.png'
 
-const c1_title = []
-const c1_logos = []
+const plain = (text) => [{ text, highlight: false, color: '#475467', bold: false }]
 
-// "$13" -> "13", for the structured data.
-const amount = (plan) => plan.price.replace('$', '')
+const heroTitle = [
+  { text: 'Kostenlose ', highlight: false, color: '#000000', bold: false },
+  { text: 'Prüfprotokoll-App', highlight: true, color: '#000000', bold: false },
+  { text: ' für eigene Formulare', highlight: false, color: '#000000', bold: false },
+]
+const heroDescription =
+  'Sagen Sie, was Ihr Team prüft, und die KI erstellt das Prüfprotokoll. Ihr Team füllt es am Handy aus, auch ohne Internet, und alle Protokolle sind an einem Ort gespeichert.'
+const heroPlaceholder =
+  'Beschreiben Sie Ihr Prüfprotokoll. Beispiel: eine wöchentliche Sicherheitsprüfung im Lager mit Checkliste, Fotos und Unterschrift.'
+const heroSuggestions = [
+  {
+    id: 1,
+    label: 'Baustelle',
+    text: 'Erstelle ein Prüfprotokoll für die Sicherheit auf der Baustelle. Frage nach Baustelle, prüfender Person und Datum. Füge eine Checkliste mit Bestanden, Nicht bestanden und Entfällt für Ausgänge, Feuerlöscher, Beleuchtung, Lagerung, Geräte und Schutzausrüstung hinzu. Frage dann nach jedem gefundenen Mangel, Fotos, dem Gesamtergebnis und einer Unterschrift.',
+  },
+  {
+    id: 2,
+    label: 'Fahrzeug',
+    text: 'Erstelle ein Prüfprotokoll für die Fahrzeuge eines Lieferdienstes. Frage nach Fahrer, Kennzeichen, Datum und Kilometerstand. Füge eine Checkliste mit Bestanden und Nicht bestanden für Reifen, Bremsen, Licht, Spiegel und Flüssigkeiten hinzu. Frage dann nach Notizen, Fotos von Schäden und einer Unterschrift.',
+  },
+  {
+    id: 3,
+    label: 'Mietwohnung',
+    text: 'Erstelle ein Übergabeprotokoll für den Einzug in eine Mietwohnung. Frage nach Adresse, Name des Mieters und Datum. Füge für jedes Zimmer eine Bewertung des Zustands, ein Notizfeld, Fotos und Unterschriften für Mieter und Vermieter hinzu.',
+  },
+]
+const heroFooterItems = [
+  { id: 1, text: 'Free-Tarif' },
+  { id: 2, text: 'Keine Kreditkarte' },
+  { id: 3, text: 'Funktioniert offline' },
+]
 
-const faqList = [
+const templatesTitle = plain('Kostenlose Vorlagen für Prüfprotokolle')
+const template = (title, body, slug) => ({ title, body, link: lp(`/templates/${slug}/`), linkText: 'Vorlage ansehen' })
+const templateCards = [
+  template(
+    'Allgemeines Prüfprotokoll',
+    'Für Gebäude, Standorte und Geräte. Hält fest, was geprüft wurde, was nicht in Ordnung war und wer es behebt.',
+    'inspection-report-template',
+  ),
+  template(
+    'Checkliste für Fahrzeuge',
+    'Für Fuhrparks und Fahrer. Für Prüfungen vor und nach der Fahrt.',
+    'vehicle-inspection-checklist',
+  ),
+  template(
+    'Baustellenprüfung',
+    'Für Bauteams. Erfasst Schutzausrüstung und Gefahren vor Ort.',
+    'job-site-inspection-form-25351',
+  ),
+  template(
+    'Übergabeprotokoll beim Einzug',
+    'Für Vermieter und Hausverwaltungen. Hält den Zustand der Wohnung am Einzugstag fest.',
+    'move-in-inspection-checklist',
+  ),
+  template(
+    'Brandschutzprüfung',
+    'Für Gebäude und Arbeitsplätze. Erfasst Geräteprüfungen, Sicherheitshinweise und Fotos.',
+    'fire-inspection-form-2567',
+  ),
+  template(
+    'Feuerlöscherprüfung',
+    'Für Sicherheit und Gebäudemanagement. Eine kurze Checkliste pro Feuerlöscher.',
+    'fire-extinguisher-inspection-form-25350',
+  ),
+  template(
+    'Gabelstaplerprüfung',
+    'Für Lager. Prüft vor der Schicht, ob der Stapler sicher ist.',
+    'forklift-inspection-form-25347',
+  ),
+  template(
+    'Prüfung von Auffanggurten',
+    'Für Arbeiten in der Höhe. Hält den Zustand jedes Gurts fest.',
+    'safety-harness-inspection-form-17383',
+  ),
+  template(
+    'Dachprüfung',
+    'Für Dachdecker und Eigentümer. Hält den Zustand eines Dachs fest.',
+    'roof-inspection-form-25348',
+  ),
+]
+
+const sampleTitle = plain('Ein Beispiel für ein Prüfprotokoll, mit dem Grund für jede Frage')
+const sampleDescription =
+  'Auch wer nicht vor Ort war, soll im Protokoll lesen können, was nicht in Ordnung war und wer es behebt. Das Beispiel ist auf Englisch.'
+const sampleParts = [
   {
-    header: 'Funktioniert das Prüfprotokoll, wenn es kein WLAN gibt?',
-    body: 'Ja. Formester-Formulare laden einmal und laufen danach komplett offline auf Android, iOS, Tablets und Laptops. Einreichungen warten auf dem Gerät und werden automatisch synchronisiert, sobald wieder eine Verbindung besteht. Prüfende müssen dafür nichts drücken.',
+    image: 'd443cac6f20c37b4_sample-1-checklist',
+    height: 1235,
+    alt: 'Anfang eines Prüfprotokolls in Formester, ausgefüllt für ein Lager, mit einem nicht bestandenen Punkt in der Checkliste',
+    questions: [
+      {
+        question: 'Ort, prüfende Person und Datum',
+        why: 'Damit finden Sie das Protokoll später wieder. Machen Sie daraus Pflichtfelder, damit kein Protokoll ohne diese Angaben ankommt.',
+      },
+      {
+        question: 'Checkliste',
+        why: 'Setzen Sie alle Punkte in eine Tabelle mit Bestanden, Nicht bestanden und Entfällt. Pro Punkt reicht ein Tippen, und Entfällt zeigt, dass nichts versehentlich ausgelassen wurde.',
+      },
+      {
+        question: 'Kurze Namen für jeden Punkt',
+        why: 'Die Checkliste wird meist am Handy gelesen, und kurze Namen passen in eine Zeile.',
+      },
+    ],
   },
   {
-    header: 'Wie werden Fotos offline behandelt?',
-    body: 'Fotos werden über das Datei-Upload-Feld mit der Kamera des Geräts aufgenommen und bis zur Synchronisierung auf dem Gerät gespeichert. Erlaubte Dateitypen und Größenlimits legt der Admin des Formulars fest. Die Limits für die Dateigröße betragen 100 MB im Free-Tarif, 1 GB im Personal-Tarif und 50 GB im Business-Tarif.',
+    image: '95748ed8a9ee6007_sample-2-findings',
+    height: 1235,
+    alt: 'Ein Mangel im Prüfprotokoll mit Ort, Beschreibung, Schweregrad, zuständiger Person und Frist',
+    questions: [
+      {
+        question: 'Mängel',
+        why: 'Jeder Mangel bekommt einen eigenen Eintrag. Gibt es mehrere, fügt die prüfende Person mit einem Button weitere hinzu.',
+      },
+      {
+        question: 'Wie schwer ist der Mangel?',
+        why: 'Hoch, mittel oder gering zeigt Ihrem Team, was zuerst behoben werden muss.',
+      },
+      {
+        question: 'Wer behebt ihn, und bis wann?',
+        why: 'Ein Mangel ohne Namen und Datum wird leicht vergessen.',
+      },
+    ],
   },
   {
-    header: 'Wie sende ich Prüfberichte automatisch an Kunden?',
-    body: 'Jede Einreichung kann automatisch ein PDF erzeugen und es beim Absenden per E-Mail an die ausfüllende Person schicken. Fügen Sie das E-Mail-Feld Ihres Kunden hinzu, aktivieren Sie Kopie der Einreichung senden, fertig. Jede Antwort lässt sich außerdem mit einem Klick im Dashboard als PDF exportieren. Für einen Prüfbericht im eigenen Design gestalten Sie ihn einmal im PDF-Editor und jede Einreichung befüllt ihn.',
-  },
-  {
-    header: 'Können mehrere Prüfende auf derselben Baustelle zusammenarbeiten?',
-    body: 'Ja. Teilen Sie den Link zum Formular oder den QR-Code mit allen Prüfenden im Team. Jede Einreichung ist ein eigener Datensatz mit dem Namen der prüfenden Person und einem Zeitstempel. Der Business-Tarif unterstützt bis zu 25 Teammitglieder mit Zusammenarbeit in Echtzeit beim Gestalten des Formulars.',
-  },
-  {
-    header: 'Erfasst das Formular GPS-Koordinaten?',
-    body: 'Sie können Felder für Standort, Adresse und Zeitstempel hinzufügen, um Ort und Zeit der Prüfung zu erfassen. Jede Einreichung erhält außerdem automatisch einen Zeitstempel auf dem Server, was Ihnen einen manipulationssicheren Prüfpfad gibt.',
-  },
-  {
-    header: 'Kann ich eine E-Signatur der prüfenden Person und des Kunden verlangen?',
-    body: 'Ja. Fügen Sie für jede Seite ein Unterschriftsfeld hinzu. Legen Sie beide als Pflichtfeld fest. Das Bild der Unterschrift wird in den PDF-Export eingebettet und mit der Einreichung gespeichert.',
-  },
-  {
-    header: 'Wie lange werden Einreichungen aufbewahrt?',
-    body: 'Server-Logs werden 30 Tage gespeichert, Konto-Analysedaten 90 Tage, und Einreichungen bleiben so lange erhalten, wie das Konto besteht. Beim Löschen des Kontos werden alle Daten vollständig und unwiederbringlich gelöscht. Backups sind verschlüsselt und werden 90 Tage aufbewahrt.',
-  },
-  {
-    header: 'Kann ich Prüfdaten als PDF exportieren?',
-    body: 'Ja. PDF-Export mit einem Klick pro Einreichung, dazu ein automatisches PDF per E-Mail an die Ausfüllenden beim Absenden. Außerdem ist ein CSV-Export aller Daten möglich.',
+    image: '910fb1f245514aa5_sample-3-sign-off',
+    height: 1235,
+    alt: 'Ende des Prüfprotokolls mit Foto-Upload, Gesamtergebnis und Unterschriften der prüfenden Person und der Standortleitung',
+    questions: [
+      {
+        question: 'Fotos der Mängel',
+        why: 'Wer die Reparatur übernimmt, sieht schon vorher, was nicht in Ordnung ist. Es lassen sich mehrere Fotos auf einmal hinzufügen.',
+      },
+      {
+        question: 'Gesamtergebnis',
+        why: 'Danach können Sie später filtern und sehen jeden Ort, der nicht bestanden hat.',
+      },
+      {
+        question: 'Unterschriften',
+        why: 'Sie zeigen, wer geprüft hat und dass die Standortleitung oder der Eigentümer das Protokoll gesehen hat.',
+      },
+    ],
   },
 ]
 
-const howToSteps = [
+const offlineTitle = plain('Den ganzen Tag ohne Internet prüfen')
+const offlineDescription =
+  'Im Keller, auf dem Dach und an abgelegenen Orten gibt es oft kein Netz. Formester behält jedes Protokoll auf dem Handy, bis es gesendet werden kann.'
+const offlineSteps = [
   {
-    name: 'Mit Prompt, eingefügtem Text oder PDF starten',
-    text: 'Geben Sie Ihre Prüfvorgabe in den KI-Formular-Builder ein, fügen Sie eine bestehende Checkliste aus Papier ein oder laden Sie das PDF vom letzten Jahr hoch. Formester erstellt die Struktur in weniger als einer Minute.',
+    title: 'Bevor Sie losfahren',
+    body: 'Schalten Sie in den Einstellungen des Formulars Offline arbeiten ein. Öffnen Sie das Formular dann auf jedem Handy, solange Sie Internet haben.',
   },
   {
-    name: 'Foto- und Unterschriftsfelder hinzufügen',
-    text: 'Fügen Sie für jeden Prüfpunkt, der einen Bildnachweis braucht, ein Datei-Upload-Feld mit Kameraaufnahme ein. Ergänzen Sie ein Unterschriftsfeld für die Freigabe.',
+    title: 'Vor Ort',
+    body: 'Füllen Sie ein Protokoll nach dem anderen aus und senden Sie es ab. Die Zahl in der Ecke zeigt, wie viele noch warten.',
   },
   {
-    name: 'Bedingte Logik einrichten',
-    text: 'Öffnen Sie Logik. Blenden Sie den nächsten Abschnitt je nach Antwort ein oder aus. Wenn ein Prüfpunkt nicht bestanden wird, erscheinen ein Fotofeld, ein Dropdown für den Schweregrad und eine Frist.',
+    title: 'Wieder online',
+    body: 'Öffnen Sie das Formular wieder, dann werden die wartenden Protokolle an Ihre Ergebnisse gesendet.',
+  },
+]
+const offlinePhones = [
+  {
+    image: '3f6970f6db43cfee_offline-1-fill-in',
+    alt: 'Ein Prüfprotokoll wird auf einem Handy im Flugmodus ausgefüllt, zwei frühere Protokolle warten noch auf das Senden',
+    caption: 'Ein Protokoll ohne Netz ausfüllen',
   },
   {
-    name: 'Den Prüfpfad ergänzen',
-    text: 'Fügen Sie ein Datum/Uhrzeit-Feld mit automatischer Befüllung, ein Feld für den Namen der prüfenden Person und ein Standortfeld für GPS-Koordinaten ein. Ergänzen Sie eine Willkommens- und eine Dankesseite mit automatischer PDF-Rücksendung.',
+    image: '196c3fc256fb5675_offline-2-saved',
+    alt: 'Ein Handy im Flugmodus zeigt, dass das Protokoll gespeichert ist und bei Internetverbindung gesendet wird',
+    caption: '3 Protokolle warten auf das Senden',
+  },
+]
+
+// Real screenshots from the Formester app (demo data).
+const shot = (file, width, height, alt) =>
+  `<img src='https://formester-strapi.s3.ap-south-1.amazonaws.com/${file}.webp' alt='${alt}' width='${width}' height='${height}' loading='lazy' class='if-shot' />`
+
+const howButtons = [{ id: 1, link: SIGN_UP_URL, text: 'Kostenlos Prüfprotokoll erstellen', type: 'Primary' }]
+const howSteps = [
+  {
+    id: 1,
+    title: 'Checkliste hinzufügen',
+    description:
+      'Nutzen Sie für die Checkliste das Feld Matrix. Schreiben Sie eine Zeile für jeden Prüfpunkt und nehmen Sie Bestanden, Nicht bestanden und Entfällt als Spalten.',
+    rawHtml: shot(
+      'df2a0409a82debd0_step-1-checklist',
+      1180,
+      600,
+      'Ein Prüfprotokoll im Formester-Editor mit geöffneten Einstellungen für die Checkliste',
+    ),
   },
   {
-    name: 'Veröffentlichen und per QR-Code teilen',
-    text: 'Klicken Sie auf Veröffentlichen. Laden Sie den QR-Code als JPEG, SVG oder PNG herunter. Prüfende scannen ihn, installieren die App und arbeiten den ganzen Tag offline.',
+    id: 2,
+    title: 'Nach jedem Mangel fragen',
+    description:
+      'Setzen Sie die Fragen zu einem Mangel in ein Wiederholungsfeld, damit sich beliebig viele Mängel eintragen lassen. Fügen Sie dann einen Datei-Upload für Fotos und ein Feld für die Unterschrift hinzu. Der Free-Tarif enthält 100 MB Speicherplatz für Dateien.',
+    rawHtml: shot(
+      'cf4387130dcdb073_step-2-findings',
+      1180,
+      600,
+      'Die Fragen zu den Mängeln in einem Prüfprotokoll im Formester-Editor',
+    ),
   },
+  {
+    id: 3,
+    title: 'Offline arbeiten einschalten',
+    description: 'Sie finden die Option in den Einstellungen des Formulars unter Navigation & Anzeige.',
+    rawHtml: shot(
+      '0dc1a21ef94aeb0d_step-3-work-offline',
+      1000,
+      620,
+      'Einstellungen für Navigation und Anzeige in Formester, mit eingeschalteter Option zum Offline-Arbeiten',
+    ),
+  },
+  {
+    id: 4,
+    title: 'Mit Ihrem Team teilen',
+    description:
+      'Zum Veröffentlichen brauchen Sie ein kostenloses Konto. Senden Sie Ihrem Team den Link oder drucken Sie den QR-Code aus und kleben Sie ihn an die Maschine, das Fahrzeug oder die Tür, die geprüft wird.',
+    rawHtml: shot(
+      '5940199698b37c0a_step-4-share',
+      1040,
+      486,
+      'Der Tab zum Teilen in Formester mit dem Link zum Prüfprotokoll und einem Button für den QR-Code',
+    ),
+  },
+]
+
+const answersTitle = plain('Klemmbrett und Aktenschrank ersetzen')
+const answersRows = [
+  {
+    title: 'Mit Ihrer jetzigen Checkliste auf Papier beginnen',
+    body: 'Hängen Sie oben auf dieser Seite ein PDF oder ein Foto Ihrer Checkliste an. Die KI macht aus den Fragen Felder, die Ihr Team am Handy ausfüllen kann.',
+    bullets: [
+      { text: 'Prüfen Sie die Fragen und ändern Sie vor dem Veröffentlichen, was Sie möchten.' },
+      {
+        text: 'Noch keine Checkliste? Unsere Vorlage für ein Prüfprotokoll gibt es auch als leeres PDF und als Word-Datei, auf Englisch.',
+      },
+    ],
+    link: lp('/templates/inspection-report-template/'),
+    linkText: 'Vorlage für das Prüfprotokoll ansehen (Englisch)',
+    mediaHtml: shot(
+      '5848fd0d81a370e6_paper-inspection-report',
+      1100,
+      898,
+      'Die erste Seite eines leeren Prüfprotokolls auf Papier mit einer Checkliste zum Ankreuzen',
+    ),
+  },
+  {
+    title: 'Alle Prüfungen in einer Tabelle sehen',
+    body: 'Öffnen Sie die Ergebnisse in Formester und sehen Sie zu jeder Prüfung Ort, prüfende Person, Datum und Ergebnis. Suchen Sie nach einem Ort, filtern Sie nach Ergebnis oder exportieren Sie die Liste als CSV-Datei.',
+    bullets: [
+      { text: 'Sie bekommen eine E-Mail, sobald ein Protokoll eingeht.' },
+      {
+        text: 'Informieren Sie mit einem Workflow die richtigen Personen, wenn eine Prüfung nicht bestanden ist, und senden Sie ein Formular für Korrekturmaßnahmen.',
+      },
+      { text: 'Speichern Sie jedes Protokoll als PDF mit eigenem Layout, im Business-Tarif.' },
+    ],
+    link: lp('/workflow-templates/inspection-checklist-corrective-action/'),
+    linkText: 'Workflow für Korrekturmaßnahmen ansehen (Englisch)',
+    mediaHtml: shot(
+      'c7208172f18f3008_inspection-results',
+      1500,
+      384,
+      'Prüfprotokolle in Formester, mit einer Zeile pro Ort, die prüfende Person, Datum und Gesamtergebnis zeigt',
+    ),
+  },
+]
+
+const compareTitle = plain('Formester, Google Forms oder Papier?')
+const compareDescription =
+  'Für eine einzelne Prüfung reicht Papier. Ein Online-Formular hilft bei mehreren Orten, mehreren prüfenden Personen oder wenn Sie alte Protokolle suchen.'
+const compareRows = [
+  {
+    feature: 'Ohne Internet',
+    us: 'Speichert Protokolle auf dem Handy und sendet sie später',
+    them: 'Braucht eine Verbindung',
+    them2: 'Funktioniert überall',
+  },
+  {
+    feature: 'Fotos',
+    us: 'Im Formular, ohne Konto',
+    them: 'Im Formular, nach Anmeldung bei Google',
+    them2: 'Getrennt vom Protokoll',
+  },
+  {
+    feature: 'Unterschrift',
+    us: 'Unterschriftsfeld, auch im Free-Tarif',
+    them: 'Keine Unterschriftsfrage',
+    them2: 'Von Hand unterschrieben',
+  },
+  {
+    feature: 'Ein altes Protokoll finden',
+    us: 'Eine Tabelle zum Suchen und Filtern',
+    them: 'Eine Übersicht und ein Google Sheet',
+    them2: 'Im Ordner suchen',
+  },
+]
+
+const testimonialsHeading = plain('Was andere über Formester sagen')
+const testimonials = [
+  {
+    id: 1,
+    name: 'Les W.',
+    position: 'Chief Data Officer, mid-market company (G2 review)',
+    comment:
+      'Endlich habe ich Formester gefunden, und ich bin froh darüber. Bei Layout und Flexibilität der Formulare war Formester besser als alle anderen.',
+  },
+  {
+    id: 2,
+    name: 'Bob L',
+    position: 'Trustpilot review',
+    comment: 'Formester ist das Beste. Ihr Unternehmen wirkt professionell, und Ihre Kunden werden es Ihnen danken!',
+  },
+  {
+    id: 3,
+    name: 'BDunc',
+    position: 'Trustpilot review',
+    comment:
+      'Dieses Programm ist genau das, was wir für unser Konfigurations- und Preisformular brauchten! Super einfach zu erstellen und benutzerfreundlich.',
+  },
+  {
+    id: 4,
+    name: 'Jennifer Kerr B.',
+    position: 'Founder & President, small business (G2 review)',
+    comment: 'Formester hat wirklich an alles gedacht, was Nutzern und Unternehmen hilft. Vielen, vielen Dank!!',
+  },
+  {
+    id: 5,
+    name: 'Ferenc Nagy',
+    position: 'Trustpilot review',
+    comment:
+      'Formester ist ein unglaublich professionelles Unternehmen. Das Team ist sehr hilfsbereit und hilft, jedes Problem schnell zu lösen.',
+  },
+  {
+    id: 6,
+    name: 'John Kelly',
+    position: 'Trustpilot review',
+    comment:
+      'Ich kenne nicht viele Unternehmen, die es so machen würden wie das Formester-Team. Sie sind einfach wunderbar und ein echter Segen für uns.',
+  },
+]
+
+const faqTitle = plain('Fragen zu Prüfprotokollen')
+const faqList = [
+  {
+    id: 1,
+    header: 'Was ist ein Prüfprotokoll?',
+    body: 'Ein Prüfprotokoll ist eine Liste von Punkten, die an einem Ort, einem Fahrzeug oder einem Gerät geprüft werden. Die prüfende Person bewertet jeden Punkt, notiert Mängel und unterschreibt. Das ausgefüllte Formular ist der Nachweis der Prüfung.',
+  },
+  {
+    id: 2,
+    header: 'Kann ich mit Formester kostenlos Prüfprotokolle erstellen?',
+    body: 'Ja. Der Free-Tarif von Formester enthält unbegrenzt viele Formulare, unbegrenzt viele Antworten, Unterschriften, Offline-Formulare und 100 MB Speicherplatz für Dateien. Bei vielen Fotos brauchen Sie vielleicht den größeren Speicher eines bezahlten Tarifs.',
+  },
+  {
+    id: 3,
+    header: 'Kann ich Formester als Prüfprotokoll-App nutzen?',
+    body: 'Ja. Ein Formester-Formular öffnet sich im Browser des Handys. Ist Offline arbeiten eingeschaltet, können Sie es zum Startbildschirm hinzufügen und wie eine App öffnen. Aus einem App-Store müssen Sie nichts herunterladen.',
+  },
+  {
+    id: 4,
+    header: 'Wie viele Prüfungen kann ich mit Formester offline machen, bevor ich Internet brauche?',
+    body: 'Sie können in Formester offline mehrere Protokolle nacheinander speichern. Das Formular zeigt, wie viele noch warten. Öffnen Sie es wieder, sobald Sie eine Verbindung haben, und löschen Sie Ihre Browserdaten erst, wenn alle Protokolle gesendet sind.',
+  },
+  {
+    id: 5,
+    header: 'Können mehrere Personen dasselbe Formester-Formular nutzen?',
+    body: 'Ja. Teilen Sie einen Link, und alle füllen das Formular am eigenen Handy aus. Ein Formester-Konto ist dafür nicht nötig, und alle Protokolle kommen in dieselbe Tabelle.',
+  },
+  {
+    id: 6,
+    header: 'Kann ein Prüfprotokoll in Formester zusätzliche Fragen zeigen, wenn etwas nicht bestanden ist?',
+    body: 'Ja, in jedem Tarif, auch im Free-Tarif. Die bedingte Logik von Formester blendet eine Frage je nach einer früheren Antwort ein oder aus. Zum Beispiel erscheinen die Fragen zur Reparatur nur, wenn das Gesamtergebnis „Nicht bestanden“ ist.',
+  },
+  {
+    id: 7,
+    header: 'Kann ich ein Prüfprotokoll aus Formester als PDF speichern?',
+    body: 'Ja, im Business-Tarif. Sie gestalten das PDF mit eigenem Logo und Layout, und Formester füllt es mit den Antworten aus jeder Prüfung.',
+  },
+]
+
+const ctaButtons = [
+  { id: 1, link: SIGN_UP_URL, text: 'Kostenlos Prüfprotokoll erstellen', type: 'Primary', showArrow: true },
 ]
 
 useLocalizedHead()
 
 useHead({
-  title: TITLE,
-  link: [{ hid: 'canonical', rel: 'canonical', href: PAGE_URL }],
+  title: META_TITLE,
+  link: [{ rel: 'canonical', href: PAGE_URL }],
   meta: [
-    { hid: 'description', name: 'description', content: DESCRIPTION },
-    {
-      hid: 'keywords',
-      name: 'keywords',
-      content:
-        'Prüfprotokoll App, Prüfprotokoll erstellen, Prüfprotokoll Vorlage, digitales Prüfprotokoll, Checkliste App offline',
-    },
-    { hid: 'og:site_name', property: 'og:site_name', content: 'Formester' },
-    { hid: 'og:type', property: 'og:type', content: 'website' },
-    { hid: 'og:url', property: 'og:url', content: PAGE_URL },
-    { hid: 'og:title', property: 'og:title', content: TITLE },
-    { hid: 'og:description', property: 'og:description', content: DESCRIPTION },
-    { hid: 'og:image', property: 'og:image', content: META_IMAGE },
-    { hid: 'og:image:alt', property: 'og:image:alt', content: 'Formester-Logo' },
-    { hid: 'twitter:url', name: 'twitter:url', content: PAGE_URL },
+    { name: 'description', content: META_DESCRIPTION },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:url', content: PAGE_URL },
+    { property: 'og:title', content: META_TITLE },
+    { property: 'og:description', content: META_DESCRIPTION },
+    { property: 'og:image', content: META_IMAGE },
+    { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:site', content: '@_formester_' },
-    { hid: 'twitter:title', name: 'twitter:title', content: TITLE },
-    { hid: 'twitter:description', name: 'twitter:description', content: DESCRIPTION },
-    { hid: 'twitter:image', name: 'twitter:image', content: META_IMAGE },
-    { hid: 'twitter:image:alt', name: 'twitter:image:alt', content: 'Formester-Logo' },
-    { hid: 'twitter:card', name: 'twitter:card', content: 'summary_large_image' },
-    { hid: 'apple-mobile-web-app-title', name: 'apple-mobile-web-app-title', content: 'Formester' },
+    { name: 'twitter:title', content: META_TITLE },
+    { name: 'twitter:description', content: META_DESCRIPTION },
+    { name: 'twitter:image', content: META_IMAGE },
   ],
 })
 
-useJsonld({
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'WebPage',
-      '@id': `${PAGE_URL}#webpage`,
-      url: PAGE_URL,
-      name: TITLE,
-      headline: TITLE,
-      description: DESCRIPTION,
-      inLanguage: 'de',
-      isPartOf: { '@id': 'https://formester.com/#website' },
-      breadcrumb: { '@id': `${PAGE_URL}#breadcrumb` },
-    },
-    {
-      '@type': 'BreadcrumbList',
-      '@id': `${PAGE_URL}#breadcrumb`,
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://formester.com/de/' },
-        { '@type': 'ListItem', position: 2, name: 'Prüfprotokoll-App', item: PAGE_URL },
-      ],
-    },
-    {
-      '@type': 'SoftwareApplication',
-      '@id': `${PAGE_URL}#software`,
-      url: PAGE_URL,
-      name: 'Formester Prüfprotokoll-App',
-      inLanguage: 'de',
-      description:
-        'Prüfprotokolle, die auf Android, iOS, Tablets und Laptops komplett offline funktionieren. Fotoaufnahme mit der Kamera, bedingte Logik, GPS, E-Signaturen und automatische Synchronisierung bei Verbindung.',
-      publisher: {
-        '@type': 'Organization',
-        name: 'Formester',
-        url: 'https://formester.com/',
-        logo: { '@type': 'ImageObject', url: 'https://formester.com/logo.png' },
-      },
-      offers: [englishPlans.free, englishPlans.personalMonthly].map((plan, i) => ({
-        '@type': 'Offer',
-        name: ['Free', 'Personal'][i],
-        url: 'https://formester.com/de/preise/',
-        price: amount(plan),
-        priceCurrency: 'USD',
-        availability: 'https://schema.org/InStock',
-      })),
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        bestRating: '5',
-        ratingCount: '11',
-        ratingValue: '4.7',
-      },
-      operatingSystem: 'Web, iOS, Android',
-      applicationCategory: 'BusinessApplication',
-    },
-    {
-      '@type': 'FAQPage',
-      '@id': `${PAGE_URL}#faq`,
-      inLanguage: 'de',
-      mainEntity: faqList.map(({ header, body }) => ({
-        '@type': 'Question',
-        name: header,
-        acceptedAnswer: { '@type': 'Answer', text: body },
-      })),
-    },
-    {
-      '@type': 'HowTo',
-      '@id': `${PAGE_URL}#howto`,
-      name: 'So erstellen Sie ein offlinefähiges Prüfprotokoll',
-      inLanguage: 'de',
-      totalTime: 'PT5M',
-      step: howToSteps.map((step, i) => ({ '@type': 'HowToStep', position: i + 1, ...step })),
-    },
-  ],
-})
+useJsonld([
+  {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'Formester Prüfprotokoll-App',
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Web',
+    url: PAGE_URL,
+    description: META_DESCRIPTION,
+    dateModified: DATE_MODIFIED,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Startseite', item: 'https://formester.com/de/' },
+      { '@type': 'ListItem', position: 2, name: 'Prüfprotokoll-App', item: PAGE_URL },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    dateModified: DATE_MODIFIED,
+    mainEntity: faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
+  },
+])
 </script>
 
-<style scoped src="../assets/css/pages/inspection-form-builder.css"></style>
+<style scoped src="../assets/css/pages/intake-form.css"></style>
+<style scoped>
+.insp-sample {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-8);
+}
+.insp-sample__frame {
+  margin-bottom: var(--space-6);
+  padding: var(--space-4);
+  border: 1px solid var(--border-light);
+  border-radius: var(--r-2xl);
+  background: var(--violet-50);
+}
+.insp-sample__frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+}
+.insp-offline {
+  padding: var(--space-16) var(--space-6);
+  background: var(--bg-primary);
+}
+.insp-offline__grid {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: var(--space-12);
+  align-items: center;
+}
+.insp-offline__steps {
+  margin: var(--space-8) 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.insp-offline__steps li {
+  position: relative;
+  padding-left: 52px;
+  counter-increment: step;
+}
+.insp-offline__steps li + li {
+  margin-top: var(--space-6);
+}
+.insp-offline__steps li::before {
+  content: counter(step);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--r-full);
+  background: var(--violet-50);
+  color: var(--violet-500);
+  font-weight: 600;
+  line-height: 34px;
+  text-align: center;
+}
+.insp-offline__steps h3 {
+  margin: 0 0 var(--space-1);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--fg-1);
+}
+.insp-offline__steps p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--fg-2);
+}
+.insp-offline__more {
+  margin: var(--space-8) 0 0;
+  color: var(--fg-2);
+}
+.insp-offline__more a {
+  color: var(--violet-500);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.insp-offline__phones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+  padding: var(--space-8);
+  border-radius: var(--r-2xl);
+  background: var(--violet-50);
+}
+.insp-offline__phones figure {
+  margin: 0;
+}
+.insp-offline__phones img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 18px 28px rgb(29 20 51 / 18%));
+}
+.insp-offline__phones figcaption {
+  margin-top: var(--space-4);
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--fg-2);
+}
+@media (max-width: 480px) {
+  .insp-offline__phones {
+    gap: var(--space-4);
+    padding: var(--space-4);
+  }
+}
+@media (max-width: 800px) {
+  .insp-sample,
+  .insp-offline__grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>

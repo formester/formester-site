@@ -204,16 +204,16 @@
     "pages/features/index.vue": "42fdccbd3ba22008310be91b75416f32f7c13e2a"
   },
   "pages/features/offline-forms.de.vue": {
-    "pages/features/offline-forms.vue": "b0772e48cc5c0275e1da7b7c12c1fbc7747782fe"
+    "pages/features/offline-forms.vue": "c80d33457365de058fe0a89e3f224c612ca28974"
   },
   "pages/features/offline-forms.es.vue": {
-    "pages/features/offline-forms.vue": "b0772e48cc5c0275e1da7b7c12c1fbc7747782fe"
+    "pages/features/offline-forms.vue": "c80d33457365de058fe0a89e3f224c612ca28974"
   },
   "pages/features/offline-forms.fr.vue": {
-    "pages/features/offline-forms.vue": "b0772e48cc5c0275e1da7b7c12c1fbc7747782fe"
+    "pages/features/offline-forms.vue": "c80d33457365de058fe0a89e3f224c612ca28974"
   },
   "pages/features/offline-forms.pt.vue": {
-    "pages/features/offline-forms.vue": "b0772e48cc5c0275e1da7b7c12c1fbc7747782fe"
+    "pages/features/offline-forms.vue": "c80d33457365de058fe0a89e3f224c612ca28974"
   },
   "pages/features/online-payments.de.vue": {
     "pages/features/online-payments.vue": "3cdd536eb4182fd62d4d126a205346a39daad9b8"
@@ -300,16 +300,16 @@
     "pages/index.vue": "ebba72eb94b52fa98c57925f92259ba5e89cbebe"
   },
   "pages/inspection-form-builder.de.vue": {
-    "pages/inspection-form-builder.vue": "f92840fbec89eea16c67508e8f6133034227f1a9"
+    "pages/inspection-form-builder.vue": "aaa1e5d8faedcd2142a7510fd2339fc01ad2249d"
   },
   "pages/inspection-form-builder.es.vue": {
-    "pages/inspection-form-builder.vue": "f92840fbec89eea16c67508e8f6133034227f1a9"
+    "pages/inspection-form-builder.vue": "aaa1e5d8faedcd2142a7510fd2339fc01ad2249d"
   },
   "pages/inspection-form-builder.fr.vue": {
-    "pages/inspection-form-builder.vue": "f92840fbec89eea16c67508e8f6133034227f1a9"
+    "pages/inspection-form-builder.vue": "aaa1e5d8faedcd2142a7510fd2339fc01ad2249d"
   },
   "pages/inspection-form-builder.pt.vue": {
-    "pages/inspection-form-builder.vue": "f92840fbec89eea16c67508e8f6133034227f1a9"
+    "pages/inspection-form-builder.vue": "aaa1e5d8faedcd2142a7510fd2339fc01ad2249d"
   },
   "pages/intake-form.de.vue": {
     "pages/intake-form.vue": "88c66fdc00c939dae541e282b565416ebe09c386"
