@@ -37,7 +37,7 @@ When you code forms yourself, you deal with tiny details that eat your time. You
 
 You have to set up validation rules, fix errors, create storage systems, add fields like name, email, and phone number by hand. You even rebuild parts that could have been done with ready made **[form templates](/templates/)**.
 
-**This wil slow down your project.** a form builder removes all these tasks. You can simply drag and drop fields, apply built in themes, add custom CSS when you want more control.
+**This will slow down your project.** a form builder removes all these tasks. You can simply drag and drop fields, apply built in themes, add custom CSS when you want more control.
 
 You can also embed the form anywhere with one code snippet. or share the form itself as a **dedicated URL in campaigns**. And you get organized results with zero setup. This will saves you hour and helps you ship your work faster.
 

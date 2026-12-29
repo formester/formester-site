@@ -100,7 +100,7 @@ The other major pluses of using Formester is its ease to build drag-and-drop fea
 
 ### 3. Easy to embed
 
-We all know that when it comes to embeds, we may assume it will be a complex process that involves coding or integrating other content management softwares with your business social media accounts. But with Formester, all of it happens with a simple click of a button.
+We all know that when it comes to embeds, we may assume it will be a complex process that involves coding or integrating other content management software with your business social media accounts. But with Formester, all of it happens with a simple click of a button.
 
 ### 4. Realtime notification
 

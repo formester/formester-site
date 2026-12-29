@@ -406,7 +406,7 @@ export const comparisonTableFeatures =
       },
       {
         "name": "Remove Branding",
-        "description": "Make your forms truely yours",
+        "description": "Make your forms truly yours",
         "free": "-",
         "pro": "Yes",
         "business": "Yes",

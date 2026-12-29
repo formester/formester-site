@@ -531,7 +531,7 @@ Visit [Formetser](/) and [sign up for a FREE account](https://app.formester.com/
 
 Next, [log in to your account](https://app.formester.com/users/sign_in) using your credentials.
 
-If you don't want to go throught the process of building a customer satisfaction survey from scratch use the pre-built template below!
+If you don't want to go through the process of building a customer satisfaction survey from scratch use the pre-built template below!
 <iframe src="https://zzpcecep.formester.com/f/c656e412-bc77-42d7-b528-5962b014fa00" width="876.25" height="592.5"></iframe>
 
 #### Step 3: Create a New Survey

@@ -161,7 +161,7 @@ export const WORDS = {
   'Add Logo': 'Logo hinzufügen',
   'Add your brand logo to forms for personalization': 'Ihr Logo im Formular anzeigen',
   'Remove Branding': 'Branding entfernen',
-  'Make your forms truely yours': 'Das Formester-Branding aus Ihren Formularen entfernen',
+  'Make your forms truly yours': 'Das Formester-Branding aus Ihren Formularen entfernen',
   'Add Custom Domain': 'Eigene Domain',
   'Use your own domain in form URL': 'Ihre eigene Domain in der Formular-URL verwenden',
   'Custom URL': 'Eigene URL',
