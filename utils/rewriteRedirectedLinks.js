@@ -9,6 +9,7 @@
  */
 export const REDIRECTED_LINKS = {
   '/features/export-form-submission-pdf': '/features/form-to-pdf/',
+  '/integrations/trustedform': '/features/trustedform-certified-online-forms/',
   '/features/create-fillable-pdf-forms': '/features/document-generation/',
   '/blog/why-formester-is-the-best-google-forms-alternative': '/google-forms-alternative/',
   '/blog/net-promoter-score-survey': '/blog/how-to-make-a-net-promoter-score-survey/',

@@ -692,6 +692,7 @@ publishedAt: "2026-08-20T05:15:28.068Z"
 <li><strong>Start with your CRM.</strong> Check that the tool connects to it on a plan you can afford. Fillout, forms.app and Jotform connect to HubSpot for free. For Salesforce, compare Jotform's free plan, which stops at 100 submissions a month, with Wufoo from $22 a month, Formester at $49 and Formstack at $99.</li>
 <li><strong>Estimate your leads per month.</strong> Under 100 a month, most free plans will do. If you run ads, look for a free plan without a response limit, such as Formester or Tally.</li>
 <li><strong>Decide what you need to ask.</strong> For a name and an email, any tool here works. To ask different questions based on earlier answers, check which plan includes conditional logic.</li>
+<li><strong>Check if you need proof of consent.</strong> If you call your leads or sell them, buyers may ask for a TrustedForm certificate. Formester has a <a href="/features/trustedform-certified-online-forms/">TrustedForm switch</a> on every plan.</li>
 </ul>
 
 <p>Once you have picked a tool, these <a href="/blog/create-lead-capture-form-effectively/">10 lead generation form examples</a> show what to ask and why.</p>

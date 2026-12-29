@@ -1,69 +1,166 @@
 <template>
   <div>
     <HeroV2
-      :description="c0_description"
-      blobColorA="#f5eeff"
-      blobColorB="#f1ebff"
-      blobColorC="#f4efff"
-      :mockupHtml="c0_mockupHtml"
       layout="split"
-      :title="c0_title"
-      :buttons="c0_buttons"
-      :badge="c0_badge"
-      :tabCardContent="c0_tabCardContent"
+      :title="heroTitle"
+      :description="heroDescription"
+      :buttons="heroButtons"
+      trustText="Included in every plan, Free too"
+      :image="{
+        url: `${PICS}2ff82b5b7b12d34b_trustedform-insurance-quote-form.webp`,
+        alternativeText: 'Insurance quote form made in Formester, with a consent checkbox above the submit button',
+      }"
       class="page-component-item"
     />
 
-    <TrustSeals
-      :label="`Trusted by ${TEAM_COUNT} teams for verified lead collection`"
-      showTrustBadges
-      :title="c1_title"
-      :logos="c1_logos"
-      class="page-component-item"
-    />
+    <TrustSeals :label="`Trusted by ${TEAM_COUNT} teams`" showTrustBadges class="page-component-item" />
 
     <CardGrid
-      eyebrow="Why it matters"
-      :description="c2_description"
+      eyebrow="What is TrustedForm?"
       columns="3"
-      :title="c2_title"
-      :cards="c2_cards"
+      :title="aboutTitle"
+      :description="aboutDescription"
+      :cards="aboutCards"
       class="page-component-item"
     />
 
     <StickyStepsSection
-      badge="How it works"
-      heading="Certify every submission in three steps"
-      description="Turn on TrustedForm from your form's integrations — no code — and a certificate is generated and stored with every lead that comes in."
-      background="#f9fafb"
-      :steps="c3_steps"
-      :buttons="c3_buttons"
+      badge="How to set it up"
+      heading="Add TrustedForm to your form"
+      description="You don’t paste any script. Formester adds TrustedForm to your form when you turn the switch on."
+      background="var(--bg-grey-50)"
+      :steps="steps"
       class="page-component-item"
-    />
+    >
+      <template #visual="{ step }">
+        <img
+          v-if="step.pic"
+          :src="`${PICS}${step.pic}`"
+          :alt="step.alt"
+          :width="step.width"
+          :height="step.height"
+          loading="lazy"
+          class="tf-step-pic"
+        />
+      </template>
+    </StickyStepsSection>
 
-    <CardGrid
-      eyebrow="Where it's essential"
-      description="Anywhere a lead has to be provably consented and provably real, a TrustedForm certificate is the difference between a record and a risk."
-      columns="3"
-      :title="c4_title"
-      :cards="c4_cards"
-      class="page-component-item"
-    />
+    <section id="certificate-link" class="tf-section page-component-item">
+      <div class="tf-inner tf-split">
+        <div>
+          <SectionHeader
+            eyebrow="After submit"
+            title="Where the certificate link goes"
+            align="left"
+            description="Lead buyers usually want the certificate link together with the lead. Formester saves it with the response and sends it on with the answers."
+          />
+          <ul class="tf-list">
+            <li>Your results table and CSV export, in a column called TrustedForm Cert URL.</li>
+            <li><NuxtLink to="/integrations/google-sheets/">Google Sheets</NuxtLink>, in its own column.</li>
+            <li><NuxtLink to="/integrations/slack/">Slack</NuxtLink>, in the message for each new response.</li>
+            <li>
+              <NuxtLink to="/integrations/zapier/">Zapier</NuxtLink>, so you can pass it to a CRM that Zapier connects
+              to.
+            </li>
+            <li>
+              A <NuxtLink to="/integrations/webhook/">webhook</NuxtLink>, if your lead buyer or your own system takes
+              leads that way. The Free plan includes one.
+            </li>
+          </ul>
+        </div>
+        <figure class="tf-code">
+          <figcaption>Part of a webhook for one lead</figcaption>
+          <pre><code>{{ webhookSample }}</code></pre>
+        </figure>
+      </div>
+    </section>
+
+    <section id="keep-certificate" class="tf-section tf-section--grey page-component-item">
+      <div class="tf-inner tf-inner--narrow">
+        <SectionHeader
+          eyebrow="Before it expires"
+          title="Who has to keep the certificate"
+          description="Formester saves the link. The certificate itself stays with ActiveProspect, and it’s deleted after about 3 days unless someone with a TrustedForm account keeps it. ActiveProspect calls this retaining the certificate."
+        />
+        <dl class="tf-keep">
+          <div v-for="row in keepRows" :key="row.who">
+            <dt>{{ row.who }}</dt>
+            <dd>{{ row.what }}</dd>
+          </div>
+        </dl>
+        <p class="tf-note">
+          ActiveProspect can give an account a longer window of about 90 days. You can compare its free and paid plans
+          on the
+          <a href="https://activeprospect.com/pricing/" target="_blank" rel="noopener">ActiveProspect pricing page</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="consent-wording" class="tf-section page-component-item">
+      <div class="tf-inner tf-inner--narrow">
+        <SectionHeader
+          eyebrow="Consent wording"
+          title="What to write next to the checkbox"
+          description="The certificate shows the words your visitor saw. If those words are vague, the certificate won’t help you much."
+        />
+        <ul class="tf-list">
+          <li>Name the company that will contact them. If you sell the lead, name the buyers too.</li>
+          <li>Say how you’ll contact them, such as calls or texts, and if you use automated technology.</li>
+          <li>Say what it’s about, like quotes for the insurance they picked.</li>
+          <li>Tell them they don’t have to agree in order to buy.</li>
+          <li>Keep the checkbox right above the submit button, where people see it before they send the form.</li>
+          <li>
+            Mention TrustedForm in your privacy policy. ActiveProspect’s agreement asks for this and gives you the text.
+          </li>
+        </ul>
+        <p class="tf-note">
+          This isn’t legal advice. Ask a lawyer to check your form and wording before you collect leads or call them.
+        </p>
+      </div>
+    </section>
+
+    <section id="compare" class="tf-section tf-section--grey page-component-item">
+      <div class="tf-inner tf-inner--narrow">
+        <SectionHeader
+          eyebrow="Side by side"
+          title="Form builders with TrustedForm compared"
+          description="Plans and prices as of December 2026. Growform’s price is for paying monthly."
+        />
+        <div class="tf-table-wrap" tabindex="0" role="region" aria-label="Form builders with TrustedForm compared">
+          <table class="tf-table">
+            <thead>
+              <tr>
+                <th scope="col">Form builder</th>
+                <th scope="col">TrustedForm built in</th>
+                <th scope="col">Lowest plan that has it</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr v-for="row in compareRows" :key="row.name">
+                <th scope="row">{{ row.name }}</th>
+                <td>{{ row.builtIn }}</td>
+                <td>{{ row.plan }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
 
     <TestimonialsV2
       version="feature"
-      :heading="c5_heading"
-      :testimonials="c5_testimonials"
+      :heading="testimonialsHeading"
+      :testimonials="testimonials"
       class="page-component-item"
     />
 
-    <FaqSection centered :title="c6_title" :faqList="c6_faqList" class="page-component-item" />
+    <FaqSection centered title="Questions about TrustedForm" :faqList="faqList" class="page-component-item" />
 
     <CtaDark
       badge="Free to start"
-      heading="Start certifying your leads with TrustedForm"
-      description="Turn on TrustedForm in your form's integrations and get a timestamped certificate of consent with every submission — verified, compliant leads from day one."
-      :buttons="c7_buttons"
+      heading="Make your first form with TrustedForm"
+      description="Create the form, add your consent checkbox and turn TrustedForm on. You can do all of it on the Free plan."
+      :buttons="ctaButtons"
       class="page-component-item"
     />
   </div>
@@ -75,181 +172,115 @@ import CardGrid from '@/components/v2/CardGrid.vue'
 import CtaDark from '@/components/v2/CtaDark.vue'
 import FaqSection from '@/components/v2/FaqSection.vue'
 import HeroV2 from '@/components/v2/HeroV2.vue'
+import SectionHeader from '@/components/v2/SectionHeader.vue'
 import StickyStepsSection from '@/components/v2/StickyStepsSection.vue'
 import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
-const c0_description =
-  'Connect ActiveProspect TrustedForm to any Formester form and every submission is issued a timestamped TrustedForm certificate — independent, verifiable proof that the lead shared their details willingly. The record you need for TCPA and CASL compliance and for confirming a lead is real.'
-const c0_mockupHtml =
-  "\u003Cstyle>.tf-cert{position:relative;}.tf-stamp{opacity:0;transform:scale(.7) rotate(-6deg);animation:tfStamp 5.5s infinite;transform-origin:center;}.tf-row{opacity:0;animation:tfRow 5.5s infinite;}.tf-r2{animation-delay:.15s;}.tf-r3{animation-delay:.3s;}@keyframes tfStamp{0%,6%{opacity:0;transform:scale(.7) rotate(-6deg);}16%,100%{opacity:1;transform:scale(1) rotate(0deg);}}@keyframes tfRow{0%,18%{opacity:0;transform:translateY(4px);}28%,100%{opacity:1;transform:translateY(0);}}@media (prefers-reduced-motion:reduce){.tf-stamp,.tf-row{animation:none!important;opacity:1!important;transform:none!important;}}\u003C/style><div style='max-width:440px;margin:0 auto;background:#fff;border:1px solid #eaecf0;border-radius:16px;box-shadow:0 24px 80px rgba(15,14,26,.12),0 8px 24px rgba(15,14,26,.06);overflow:hidden;'><div style='display:flex;align-items:center;gap:6px;padding:12px 16px;background:#f9fafb;border-bottom:1px solid #eaecf0;'><span style='width:11px;height:11px;border-radius:50%;background:#ff6058;'></span><span style='width:11px;height:11px;border-radius:50%;background:#ffbd2e;'></span><span style='width:11px;height:11px;border-radius:50%;background:#27c93f;'></span><span style='margin-left:10px;font-size:12px;color:#697586;line-height:1;'>app.formester.com · Submission</span></div><div style='padding:16px;text-align:left;display:flex;flex-direction:column;gap:11px;'><div style='display:flex;align-items:center;gap:10px;'><span style='width:30px;height:30px;border-radius:50%;background:#6434d0;color:#fff;font-size:11px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;line-height:1;flex-shrink:0;'>RM</span><div style='display:flex;flex-direction:column;gap:2px;min-width:0;'><span style='font-size:12.5px;font-weight:600;color:#101828;line-height:1.1;'>Rosa Mendez</span><span style='font-size:10.5px;color:#697586;line-height:1.1;'>rosa@brightleads.io</span></div><span class='tf-stamp' style='margin-left:auto;display:inline-flex;align-items:center;gap:5px;font-size:9.5px;font-weight:700;color:#027a48;background:#ecfdf3;border:1px solid #abefc6;border-radius:999px;padding:4px 9px;line-height:1;white-space:nowrap;'><svg width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='3'><path d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/><path d='M9 12l2 2 4-4'/></svg>TrustedForm certificate</span></div><div style='border:1px solid #eee9fb;background:#fbfaff;border-radius:10px;padding:12px 13px;display:flex;flex-direction:column;gap:9px;'><div class='tf-row' style='display:flex;align-items:center;justify-content:space-between;gap:8px;'><span style='font-size:10px;color:#697586;line-height:1.2;'>Certificate URL</span><span style='font-size:10px;font-weight:600;color:#6434d0;line-height:1.2;font-family:ui-monospace,Menlo,monospace;'>cert.trustedform.com/3f9a…e21</span></div><div class='tf-row tf-r2' style='display:flex;align-items:center;justify-content:space-between;gap:8px;'><span style='font-size:10px;color:#697586;line-height:1.2;'>Captured</span><span style='font-size:10px;font-weight:600;color:#101828;line-height:1.2;'>IP · browser · 12 Jun 2026, 2:14 PM</span></div><div class='tf-row tf-r3' style='display:flex;align-items:center;gap:6px;border-top:1px solid #eee9fb;padding-top:9px;'><svg width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='#027a48' stroke-width='2.6'><path d='M5 12l4 4L19 6'/></svg><span style='font-size:10.5px;font-weight:600;color:#027a48;line-height:1.2;'>Consent captured · timestamped</span></div></div></div></div>"
-const c0_title = [
+const PAGE_URL = 'https://formester.com/features/trustedform-certified-online-forms/'
+const META_TITLE = 'Form Builder with TrustedForm Built In | Formester'
+const META_DESCRIPTION =
+  'Turn on TrustedForm with one switch, on any plan. Send the certificate link to Google Sheets, Slack, Zapier or your lead buyer along with each lead.'
+const META_IMAGE = 'https://formester.com/formester-logo-meta-image.png'
+const PICS = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/'
+const signUpUrl = 'https://app.formester.com/users/sign_up'
+
+const heroTitle = [
+  { id: 1, text: 'Form builder with ', highlight: false },
+  { id: 2, text: 'TrustedForm built in', highlight: true },
+]
+const heroDescription =
+  'Do you call your leads or sell them? Then you may have to show that each person agreed to be contacted. Turn on TrustedForm in Formester, and new responses come in with a link to their certificate.'
+const heroButtons = [
+  { id: 1, link: signUpUrl, text: 'Start free', type: 'Primary', showArrow: true },
+  { id: 2, link: 'https://youtu.be/DX_un96fkro', text: 'Watch demo', type: 'Secondary' },
+]
+
+const aboutTitle = [{ id: 1, text: 'A record of how each lead filled in your form' }]
+const aboutDescription =
+  'TrustedForm is a service from ActiveProspect. It runs inside your form and makes a certificate for each visit. Insurance, solar and home service companies use it when they buy or sell leads.'
+const aboutCards = [
   {
-    id: 4903,
-    text: 'Proof of consent ',
-    highlight: false,
-    color: '#475467',
-    bold: false,
+    id: 1,
+    title: 'What it records',
+    body: 'The page, the date and time, the IP address and the browser. It also saves a replay of what the person saw, clicked and typed.',
   },
   {
-    id: 4904,
-    text: 'with every lead',
-    highlight: true,
-    color: '#475467',
-    bold: false,
+    id: 2,
+    title: 'How it helps you',
+    body: 'If someone says they never asked for your call, you can look up the visit and see the consent text that was on the form when they sent it.',
+  },
+  {
+    id: 3,
+    title: 'What it can’t do',
+    body: 'It doesn’t make your form follow the law by itself. Rules like the TCPA in the US depend on your consent wording and on how you contact people.',
   },
 ]
-const c0_buttons = [
+
+const steps = [
   {
-    id: 1623,
-    link: 'https://app.formester.com/users/sign_up',
-    text: "Get Started — It's Free",
-    type: 'Primary',
-    showArrow: true,
-  },
-  {
-    id: 1622,
-    link: 'https://youtu.be/DX_un96fkro',
-    text: 'Watch demo',
-    type: 'Secondary',
-    showArrow: false,
-  },
-]
-const c0_badge = {
-  id: 102,
-  text: 'TrustedForm Certified',
-  tag: null,
-  link: null,
-}
-const c0_tabCardContent = []
-const c1_title = []
-const c1_logos = []
-const c2_description =
-  'A TrustedForm certificate turns every submission into independent, verifiable evidence — so you can prove consent, weed out fake leads, and answer to regulators with a record instead of a guess.'
-const c2_title = [
-  {
-    id: 4901,
-    text: 'Certified leads you can ',
-    highlight: false,
-    color: '#475467',
-    bold: false,
-  },
-  {
-    id: 4900,
-    text: 'actually stand behind',
-    highlight: true,
-    color: '#475467',
-    bold: false,
-  },
-]
-const c2_cards = [
-  {
-    id: 694,
-    tag: 'Proof of consent',
-    tagColor: 'violet',
-    title: 'Documented, not assumed',
-    body: "Each lead arrives with a TrustedForm certificate from ActiveProspect — independent proof that the respondent saw your form and chose to submit. It's evidence you can point to when a contact questions how you got their details.",
-    mockHtml:
-      "<div style='display:flex;align-items:center;gap:10px;border:1px solid #eaecf0;border-radius:10px;padding:11px 13px;background:#fff;'><span style='width:24px;height:24px;border-radius:7px;background:#6434d0;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;'><svg width='13' height='13' viewBox='0 0 24 24' fill='none' stroke='#fff' stroke-width='2.6'><path d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/><path d='M9 12l2 2 4-4'/></svg></span><span style='font-size:11.5px;font-weight:600;color:#101828;line-height:1.2;'>Consent on record</span><span style='margin-left:auto;font-size:9.5px;font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:3px 8px;line-height:1;'>Certified</span></div>",
-    icon: null,
-  },
-  {
-    id: 696,
-    tag: 'Lead authenticity',
-    tagColor: 'green',
-    title: 'Verify the lead is real',
-    body: "Every certificate captures the submission's details — IP address, browser, and an exact timestamp. Confirm a lead is genuine before you spend time or budget chasing it, and spot the entries that don't add up.",
-    mockHtml:
-      "<div style='display:flex;flex-direction:column;gap:7px;'><div style='display:flex;align-items:center;gap:8px;'><span style='font-size:10.5px;color:#697586;line-height:1.2;'>IP address</span><span style='margin-left:auto;font-size:10.5px;font-weight:600;color:#101828;line-height:1.2;font-family:ui-monospace,Menlo,monospace;'>203.0.113.42</span></div><div style='display:flex;align-items:center;gap:8px;'><span style='font-size:10.5px;color:#697586;line-height:1.2;'>Browser</span><span style='margin-left:auto;font-size:10.5px;font-weight:600;color:#101828;line-height:1.2;'>Chrome · macOS</span></div><div style='display:flex;align-items:center;gap:8px;'><span style='font-size:10.5px;color:#697586;line-height:1.2;'>Timestamp</span><span style='margin-left:auto;font-size:10.5px;font-weight:600;color:#101828;line-height:1.2;'>12 Jun 2026, 2:14 PM</span></div></div>",
-    icon: null,
-  },
-  {
-    id: 695,
-    tag: 'Compliance-ready',
-    tagColor: 'blue',
-    title: 'Records for TCPA & CASL',
-    body: 'When regulations require you to show that contact was opted in, the certificate is the documentation. Keep a defensible record of consent for TCPA and CASL without building anything yourself.',
-    mockHtml:
-      "<div style='display:flex;flex-direction:column;gap:7px;'><div style='display:flex;align-items:center;gap:8px;border:1px solid #eaecf0;border-radius:8px;padding:8px 10px;background:#fff;'><span style='font-size:11px;font-weight:600;color:#101828;line-height:1.2;'>TCPA</span><span style='margin-left:auto;font-size:9.5px;font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:3px 8px;line-height:1;'>Documented</span></div><div style='display:flex;align-items:center;gap:8px;border:1px solid #eaecf0;border-radius:8px;padding:8px 10px;background:#fff;'><span style='font-size:11px;font-weight:600;color:#101828;line-height:1.2;'>CASL</span><span style='margin-left:auto;font-size:9.5px;font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:3px 8px;line-height:1;'>Documented</span></div></div>",
-    icon: null,
-  },
-]
-const c3_steps = [
-  {
-    id: 173,
-    title: 'Enable TrustedForm on your form',
+    id: 1,
+    title: 'Add a consent checkbox',
     description:
-      "Open your form's Integrations, find TrustedForm in the list, and toggle it on. Formester adds the ActiveProspect script for you — no code or developer needed.",
-    rawHtml:
-      "<div style='display:flex;align-items:center;gap:10px;border:1px solid #6434d0;border-radius:9px;padding:9px 12px;background:#fff;box-shadow:0 4px 12px rgba(100,52,208,.16);'><span style='width:24px;height:24px;border-radius:7px;background:#f0ebfa;color:#6434d0;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;'><svg width='13' height='13' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.6'><path d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/></svg></span><span style='font-size:12.5px;font-weight:600;color:#101828;line-height:1.2;'>TrustedForm</span><span style='margin-left:auto;width:34px;height:19px;border-radius:999px;background:#6434d0;position:relative;flex-shrink:0;'><span style='position:absolute;top:2px;right:2px;width:15px;height:15px;border-radius:50%;background:#fff;'></span></span></div>",
-    image: null,
+      'In the form builder, add the Terms & Conditions field above your submit button. Replace its text with your own consent wording.',
+    pic: 'd201130eb3d2cd54_trustedform-consent-checkbox.webp',
+    alt: 'Checked consent box above the submit button, agreeing to calls and texts from Example Insurance about quotes',
+    width: 1452,
+    height: 330,
   },
   {
-    id: 171,
-    title: 'A respondent submits the form',
+    id: 2,
+    title: 'Turn on TrustedForm',
+    description: 'Open Automate, then Integrations. Search for TrustedForm and turn the switch on.',
+    pic: 'a868e93d0a6c778a_trustedform-switch.webp',
+    alt: 'TrustedForm in the Formester integrations list with its switch turned on',
+    width: 860,
+    height: 540,
+  },
+  {
+    id: 3,
+    title: 'Send a test lead',
     description:
-      "People fill in and submit your form exactly as before. TrustedForm runs quietly in the background — there's no extra step for the respondent and no slowdown to your form.",
-    rawHtml:
-      "<div style='display:flex;align-items:center;gap:9px;background:#fff;border:1px solid #eaecf0;border-radius:10px;padding:10px 12px;'><span style='width:26px;height:26px;border-radius:50%;background:#6434d0;color:#fff;font-size:10px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;line-height:1;flex-shrink:0;'>RM</span><div style='display:flex;flex-direction:column;gap:2px;min-width:0;'><span style='font-size:12px;font-weight:600;color:#101828;line-height:1.1;'>Rosa Mendez</span><span style='font-size:10.5px;color:#697586;line-height:1.1;'>Submitted · contact form</span></div><span style='margin-left:auto;font-size:9.5px;font-weight:700;color:#472594;background:#f0ebfa;border-radius:999px;padding:3px 8px;line-height:1;'>Received</span></div>",
-    image: null,
-  },
-  {
-    id: 172,
-    title: 'A certificate is generated & stored',
-    description:
-      "TrustedForm issues a timestamped certificate capturing the lead's IP, browser, and submission time, and stores its secure cert URL with the response. Open or share it anytime to verify the lead and claim it for compliance.",
-    rawHtml:
-      "<div style='background:#fff;border:1px solid #eaecf0;border-radius:10px;padding:11px 12px;display:flex;flex-direction:column;gap:8px;'><div style='display:flex;align-items:center;gap:6px;'><svg width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='#027a48' stroke-width='2.6'><path d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/><path d='M9 12l2 2 4-4'/></svg><span style='font-size:11.5px;font-weight:700;color:#027a48;line-height:1.2;'>Certificate stored</span></div><span style='font-size:10px;font-weight:600;color:#6434d0;line-height:1.3;font-family:ui-monospace,Menlo,monospace;word-break:break-all;'>cert.trustedform.com/3f9a…e21</span></div>",
-    image: null,
+      'Publish the form and fill it in once yourself. In Results, your response has a link in the TrustedForm Cert URL column. It works the same when the form is embedded on your website.',
+    pic: 'de08dd3fec6e1ccd_trustedform-certificate-link.webp',
+    alt: 'Results table in Formester with the consent box checked and a cert.trustedform.com link in the TrustedForm Cert URL column',
+    width: 1200,
+    height: 208,
   },
 ]
-const c3_buttons = []
-const c4_title = [
+
+const webhookSample = `"submission": {
+  "What do you want to insure?": "Home",
+  "Full name": "Dana Whitfield",
+  "Phone": "+1-4155550142",
+  "Email": "dana@example.com",
+  "TrustedForm Cert URL":
+    "https://cert.trustedform.com/a240be49…"
+}`
+
+const keepRows = [
   {
-    id: 4898,
-    text: 'Built for teams that ',
-    highlight: false,
-    color: '#475467',
-    bold: false,
+    who: 'You call the leads yourself',
+    what: 'Sign in to ActiveProspect and retain the certificate within about 3 days. ActiveProspect then keeps it for up to 5 years.',
   },
   {
-    id: 4899,
-    text: 'live and die by lead quality',
-    highlight: true,
-    color: '#475467',
-    bold: false,
-  },
-]
-const c4_cards = [
-  {
-    id: 699,
-    tag: 'Lead-gen agencies',
-    tagColor: 'violet',
-    title: 'Sell leads you can vouch for',
-    body: 'Attach a certificate to every lead you generate and hand buyers verifiable proof of consent. It raises the value of your pipeline and protects you in disputes over how a contact opted in.',
-    mockHtml: null,
-    icon: null,
+    who: 'You sell the leads',
+    what: 'Send the certificate link with the lead right away, so the buyer has time to retain it in their own account.',
   },
   {
-    id: 698,
-    tag: 'Insurance & finance',
-    tagColor: 'blue',
-    title: 'Intake that holds up',
-    body: 'Quote requests and applications in regulated industries need a clean consent trail. Capture certified proof on every submission so outreach to those contacts is defensible under TCPA and CASL.',
-    mockHtml: null,
-    icon: null,
-  },
-  {
-    id: 697,
-    tag: 'TCPA-sensitive intake',
-    tagColor: 'green',
-    title: 'Any form you call or text from',
-    body: 'If you follow up by phone or SMS, you need to show consent. Certify the forms behind your call and text campaigns and keep a timestamped record for every lead you contact.',
-    mockHtml: null,
-    icon: null,
+    who: 'Nobody retains it',
+    what: 'ActiveProspect deletes the certificate for good. The link in your results stays, but it no longer opens the record.',
   },
 ]
-const c5_heading = [
+
+const compareRows = [
+  { name: 'Formester', builtIn: 'Yes', plan: 'Free' },
+  { name: 'Growform', builtIn: 'Yes', plan: 'Professional, $139 a month' },
+  { name: 'Heyflow', builtIn: 'Yes', plan: 'Business' },
+  { name: 'Jotform', builtIn: 'No, according to its support team in July 2025', plan: 'None' },
+]
+
+const testimonialsHeading = [
   {
     id: 4897,
     text: 'Teams trust Formester with their leads',
@@ -258,7 +289,7 @@ const c5_heading = [
     bold: false,
   },
 ]
-const c5_testimonials = [
+const testimonials = [
   {
     id: 1,
     name: 'Dr. Michele Ross',
@@ -549,246 +580,225 @@ const c5_testimonials = [
     },
   },
 ]
-const c6_title = [
+const faqList = [
   {
-    id: 4902,
-    text: 'TrustedForm certification FAQs',
-    highlight: false,
-    color: '#475467',
-    bold: false,
-  },
-]
-const c6_faqList = [
-  {
-    id: 2456,
-    header: 'What is TrustedForm certification on a form?',
-    body: 'TrustedForm, by ActiveProspect, issues a certificate of consent for every submission. The certificate records details like the IP address, browser, and timestamp, providing independent proof that the lead shared their information willingly — so you can verify real leads and keep a compliance record.',
-    body_markdown: null,
-    list: [],
+    id: 1,
+    header: 'Do I need an ActiveProspect account to use TrustedForm?',
+    body: 'Yes, you should have one. Formester creates the certificate link without it, but you need an account to see the full certificate and to keep it. ActiveProspect has a free plan for creating certificates and charges for keeping them.',
   },
   {
-    id: 2455,
-    header: 'How does TrustedForm help verify leads?',
-    body: 'Each submission gets a certificate with real-time data such as IP address, device, and submission time. That lets you confirm a lead is genuine and was submitted by a real person before you invest in following up.',
-    body_markdown: null,
-    list: [],
+    id: 2,
+    header: 'How long does a TrustedForm certificate last?',
+    body: 'About 3 days if nobody keeps it. ActiveProspect can extend that to about 90 days for an account. If you retain the certificate, ActiveProspect keeps it for up to 5 years.',
   },
   {
-    id: 2457,
-    header: 'How does it help with TCPA and CASL compliance?',
-    body: "The certificate is documented proof that a contact provided their information voluntarily. That helps you meet the consent-documentation expectations of laws like TCPA and CASL and reduces legal risk around how leads were collected. It documents consent — it isn't legal advice.",
-    body_markdown: null,
-    list: [],
+    id: 3,
+    header: 'Does TrustedForm work on an embedded form?',
+    body: 'Yes. TrustedForm runs inside the form, so it works on the form’s own link and on a form you embed on your website.',
   },
   {
-    id: 2460,
-    header: 'How do I enable TrustedForm in Formester?',
-    body: "Open your form's Integrations, find TrustedForm, and toggle it on. Formester adds the TrustedForm script automatically, and from then on every submission receives a certificate — no coding or extra setup.",
-    body_markdown: null,
-    list: [],
+    id: 4,
+    header: 'Can I send the certificate link to my CRM?',
+    body: 'Yes, if your CRM connects to Zapier or accepts webhooks. The link is sent with the answers as TrustedForm Cert URL.',
   },
   {
-    id: 2459,
-    header: 'Can a TrustedForm certificate be used as proof of consent?',
-    body: 'Yes. Each certificate acts as documented proof of consent and is accessible through a secure cert URL. You can open or share that URL to verify a lead and resolve disputes if a contact later questions their submission.',
-    body_markdown: null,
-    list: [],
+    id: 5,
+    header: 'Why does a response have no certificate link?',
+    body: 'TrustedForm has to load in the visitor’s browser. An ad blocker or a weak connection can stop it. Formester still saves the response, so you don’t lose the lead.',
   },
   {
-    id: 2458,
-    header: 'Does TrustedForm slow down my form?',
-    body: "No. TrustedForm runs in the background while people fill in your form as normal — there's no extra step for the respondent and no impact on form speed. Certification happens automatically on submit.",
-    body_markdown: null,
-    list: [],
-  },
-]
-const c7_buttons = [
-  {
-    id: 1621,
-    link: 'https://app.formester.com/users/sign_up',
-    text: "Get Started — It's Free",
-    type: 'Primary',
-    showArrow: true,
+    id: 6,
+    header: 'Does Formester work with Jornaya too?',
+    body: 'Formester has a built-in switch for TrustedForm only. Ask your lead buyer which one they accept before you set up your form.',
   },
   {
-    id: 1620,
-    link: '/pricing',
-    text: 'See pricing',
-    type: 'White',
-    showArrow: false,
+    id: 7,
+    header: 'Is TrustedForm free in Formester?',
+    body: 'Yes. You can turn it on in any Formester plan, including Free. ActiveProspect charges separately for keeping certificates.',
   },
 ]
 
+const ctaButtons = [
+  { id: 1, link: signUpUrl, text: 'Start free', type: 'Primary', showArrow: true },
+  { id: 2, link: '/pricing/', text: 'See pricing', type: 'White', showArrow: false },
+]
+
 useHead({
-  title: 'TrustedForm Certified Online Forms | Verified, Compliant Leads',
-  link: [
-    {
-      hid: 'canonical',
-      rel: 'canonical',
-      href: 'https://formester.com/features/trustedform-certified-online-forms/',
-    },
-  ],
+  title: META_TITLE,
+  link: [{ hid: 'canonical', rel: 'canonical', href: PAGE_URL }],
   meta: [
-    {
-      property: 'article:modified_time',
-      content: '2026-06-15T10:45:56.255Z',
-    },
-    {
-      hid: 'description',
-      name: 'description',
-      content:
-        'Add ActiveProspect TrustedForm to any Formester form and get a timestamped certificate of consent with every submission — independent proof for TCPA and CASL compliance and verified lead authenticity.',
-    },
-    {
-      hid: 'og:site_name',
-      name: 'og:site_name',
-      content: 'TrustedForm Certified Online Forms | Verified, Compliant Leads',
-    },
-    {
-      hid: 'og:type',
-      property: 'og:type',
-      content: 'website',
-    },
-    {
-      hid: 'og:url',
-      property: 'og:url',
-      content: 'https://formester.com/features/trustedform-certified-online-forms/',
-    },
-    {
-      hid: 'og:title',
-      property: 'og:title',
-      content: 'TrustedForm Certified Online Forms | Verified, Compliant Leads',
-    },
-    {
-      hid: 'og:description',
-      property: 'og:description',
-      content:
-        'Add ActiveProspect TrustedForm to any Formester form and get a timestamped certificate of consent with every submission — independent proof for TCPA and CASL compliance and verified lead authenticity.',
-    },
-    {
-      hid: 'og:image',
-      property: 'og:image',
-      content: 'https://formester.com/formester-logo-meta-image.png',
-    },
-    {
-      hid: 'og:image:alt',
-      name: 'og:image:alt',
-      content: 'Formester Logo',
-    },
-    {
-      hid: 'twitter:url',
-      name: 'twitter:url',
-      content: 'https://formester.com/features/trustedform-certified-online-forms/',
-    },
-    {
-      name: 'twitter:site',
-      content: '@_formester_',
-    },
-    {
-      hid: 'twitter:title',
-      name: 'twitter:title',
-      content: 'TrustedForm Certified Online Forms | Verified, Compliant Leads',
-    },
-    {
-      hid: 'twitter:description',
-      name: 'twitter:description',
-      content:
-        'Add ActiveProspect TrustedForm to any Formester form and get a timestamped certificate of consent with every submission — independent proof for TCPA and CASL compliance and verified lead authenticity.',
-    },
-    {
-      hid: 'twitter:image',
-      name: 'twitter:image',
-      content: 'https://formester.com/formester-logo-meta-image.png',
-    },
-    {
-      hid: 'twitter:image:alt',
-      name: 'twitter:image:alt',
-      content: 'Formester Logo',
-    },
-    {
-      hid: 'twitter:card',
-      name: 'twitter:card',
-      content: 'summary_large_image',
-    },
-    {
-      hid: 'apple-mobile-web-app-title',
-      name: 'apple-mobile-web-app-title',
-      content: 'Formester',
-    },
-    {
-      hid: 'image',
-      name: 'image',
-      property: 'og:image',
-      content: 'https://formester.com/formester-logo-meta-image.png',
-    },
-    {
-      hid: 'keywords',
-      name: 'keywords',
-      content: [],
-    },
+    { hid: 'description', name: 'description', content: META_DESCRIPTION },
+    { hid: 'og:site_name', name: 'og:site_name', content: 'Formester' },
+    { hid: 'og:type', property: 'og:type', content: 'website' },
+    { hid: 'og:url', property: 'og:url', content: PAGE_URL },
+    { hid: 'og:title', property: 'og:title', content: META_TITLE },
+    { hid: 'og:description', property: 'og:description', content: META_DESCRIPTION },
+    { hid: 'og:image', property: 'og:image', content: META_IMAGE },
+    { hid: 'og:image:alt', property: 'og:image:alt', content: 'Formester Logo' },
+    { hid: 'twitter:url', name: 'twitter:url', content: PAGE_URL },
+    { hid: 'twitter:site', name: 'twitter:site', content: '@_formester_' },
+    { hid: 'twitter:title', name: 'twitter:title', content: META_TITLE },
+    { hid: 'twitter:description', name: 'twitter:description', content: META_DESCRIPTION },
+    { hid: 'twitter:image', name: 'twitter:image', content: META_IMAGE },
+    { hid: 'twitter:image:alt', name: 'twitter:image:alt', content: 'Formester Logo' },
+    { hid: 'twitter:card', name: 'twitter:card', content: 'summary_large_image' },
+    { hid: 'apple-mobile-web-app-title', name: 'apple-mobile-web-app-title', content: 'Formester' },
   ],
 })
 useJsonld([
   {
     '@context': 'https://schema.org',
+    '@type': 'Organization',
     url: 'https://formester.com',
     logo: 'https://formester.com/logo.svg',
     name: 'Formester',
-    '@type': 'Organization',
   },
   {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: [
-      {
-        name: 'What is TrustedForm certification on a form?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: 'TrustedForm, by ActiveProspect, issues a certificate of consent for every submission. The certificate records details like the IP address, browser, and timestamp, providing independent proof that the lead shared their information willingly — so you can verify real leads and keep a compliance record.',
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'How does TrustedForm help verify leads?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: 'Each submission gets a certificate with real-time data such as IP address, device, and submission time. That lets you confirm a lead is genuine and was submitted by a real person before you invest in following up.',
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'How does it help with TCPA and CASL compliance?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: "The certificate is documented proof that a contact provided their information voluntarily. That helps you meet the consent-documentation expectations of laws like TCPA and CASL and reduces legal risk around how leads were collected. It documents consent — it isn't legal advice.",
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'How do I enable TrustedForm in Formester?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: "Open your form's Integrations, find TrustedForm, and toggle it on. Formester adds the TrustedForm script automatically, and from then on every submission receives a certificate — no coding or extra setup.",
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'Can a TrustedForm certificate be used as proof of consent?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: 'Yes. Each certificate acts as documented proof of consent and is accessible through a secure cert URL. You can open or share that URL to verify a lead and resolve disputes if a contact later questions their submission.',
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'Does TrustedForm slow down my form?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: "No. TrustedForm runs in the background while people fill in your form as normal — there's no extra step for the respondent and no impact on form speed. Certification happens automatically on submit.",
-          '@type': 'Answer',
-        },
-      },
-    ],
+    mainEntity: faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
 ])
 </script>
+
+<style scoped>
+.tf-section {
+  padding: var(--space-20) var(--space-6);
+  background: var(--bg-primary);
+}
+.tf-section--grey {
+  background: var(--bg-grey-50);
+}
+.tf-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.tf-inner--narrow {
+  max-width: 800px;
+}
+.tf-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-12);
+  align-items: center;
+}
+.tf-list {
+  margin: var(--space-6) 0 0;
+  padding-left: var(--space-5);
+  color: var(--fg-2);
+  line-height: 1.6;
+}
+.tf-list li + li {
+  margin-top: var(--space-3);
+}
+.tf-section a {
+  color: var(--violet-500);
+  text-decoration: underline;
+}
+.tf-section a:hover {
+  color: var(--violet-600);
+}
+.tf-step-pic {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: var(--space-4);
+  border: 1px solid var(--border-light);
+  border-radius: var(--r-xl);
+}
+.tf-code {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  background: var(--bg-violet-25);
+  border: 1px solid var(--border-light);
+  border-radius: var(--r-2xl);
+}
+.tf-code figcaption {
+  padding: var(--space-3) var(--space-5);
+  color: var(--fg-3);
+  font-size: 0.875rem;
+  border-bottom: 1px solid var(--border-light);
+}
+.tf-code pre {
+  margin: 0;
+  padding: var(--space-5);
+  overflow-x: auto;
+  color: var(--fg-1);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+.tf-keep {
+  margin: var(--space-8) 0 0;
+}
+.tf-keep > div {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: var(--space-6);
+  padding: var(--space-5) 0;
+  border-top: 1px solid var(--border-light);
+}
+.tf-keep dt {
+  color: var(--fg-1);
+  font-weight: 600;
+}
+.tf-keep dd {
+  margin: 0;
+  color: var(--fg-2);
+}
+.tf-note {
+  margin: var(--space-6) 0 0;
+  color: var(--fg-3);
+  font-size: 0.875rem;
+}
+.tf-table-wrap {
+  margin-top: var(--space-8);
+  overflow-x: auto;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--r-2xl);
+}
+.tf-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--fg-2);
+  text-align: left;
+}
+.tf-table th,
+.tf-table td {
+  padding: var(--space-4) var(--space-5);
+  vertical-align: top;
+}
+.tf-table th {
+  color: var(--fg-1);
+  font-weight: 600;
+}
+.tf-table tbody tr {
+  border-top: 1px solid var(--border-light);
+}
+.tf-table tbody tr:first-child {
+  background: var(--bg-violet-25);
+}
+@media (max-width: 768px) {
+  .tf-section {
+    padding: var(--space-12) var(--space-4);
+  }
+  .tf-split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+  .tf-keep > div {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+  .tf-table th,
+  .tf-table td {
+    padding: var(--space-3);
+    font-size: 0.875rem;
+  }
+}
+</style>
