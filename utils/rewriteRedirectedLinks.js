@@ -9,11 +9,11 @@
  */
 export const REDIRECTED_LINKS = {
   '/features/export-form-submission-pdf': '/features/form-to-pdf/',
-  '/form-management-software': '/blog/best-form-management-software/',
   '/integrations/trustedform': '/features/trustedform-certified-online-forms/',
   '/features/create-fillable-pdf-forms': '/features/document-generation/',
   '/blog/why-formester-is-the-best-google-forms-alternative': '/google-forms-alternative/',
   '/blog/net-promoter-score-survey': '/blog/how-to-make-a-net-promoter-score-survey/',
+  '/form-management-software': '/blog/best-form-management-software/',
   '/blog/top-10-jotform-alternatives-or-sme-and-budget-friendly': '/blog/best-jotform-alternatives/',
   '/blog/top-5-typeform-alternatives': '/blog/best-typeform-alternatives/',
   '/blog/top-5-web-forms-with-conditional-logic-to-integrate-with-your-website-in-2023': '/blog/best-form-builders-with-conditional-logic/',
