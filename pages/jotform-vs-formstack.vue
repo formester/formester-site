@@ -2924,7 +2924,8 @@
               <p class="fmstr-cmp-jvf-switch__sub">
                 From "I want to leave Formstack" to "the new form is live" without losing data or missing submissions.
                 Formester can also import the forms themselves: see how to
-                <a href="/formstack-alternative/#switch">switch from Formstack to Formester</a>.
+                <a href="/formstack-alternative/#switch">switch from Formstack to Formester</a>. Still choosing? Compare
+                the <a href="/blog/best-formstack-alternatives/">best Formstack alternatives</a>.
               </p>
             </header>
 
