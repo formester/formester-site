@@ -160,6 +160,11 @@ export default defineNuxtConfig({
     '/blog/why-formester-is-the-best-google-forms-alternative/': {
       redirect: { to: '/google-forms-alternative/', statusCode: 301 },
     },
+    // Thin integration page merged into the TrustedForm feature page (Dec 2026).
+    // Static output only emits a meta-refresh; Amplify holds the real 301.
+    '/integrations/trustedform/': {
+      redirect: { to: '/features/trustedform-certified-online-forms/', statusCode: 301 },
+    },
     // Older NPS overview merged into the NPS survey guide (Dec 2026).
     // Static output only emits a meta-refresh; Amplify holds the real 301.
     '/blog/net-promoter-score-survey/': {

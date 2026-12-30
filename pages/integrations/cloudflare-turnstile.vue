@@ -406,9 +406,9 @@ const c5_integrations = [
   },
   {
     id: 196,
-    name: 'Trustedform',
-    description: 'Certify and validate your leads automatically with TrustedForm.',
-    link: '/integrations/trustedform/',
+    name: 'TrustedForm',
+    description: 'Save a TrustedForm certificate link with each lead.',
+    link: '/features/trustedform-certified-online-forms/',
   },
   {
     id: 194,

@@ -480,7 +480,7 @@ publishedAt: "2026-08-20T05:15:08.585Z"
 
 <p>Advanced covers 20 users and 25,000 entries a month, which suits an organisation running many small forms rather than a few complex ones.</p>
 
-<p>Monthly pricing runs $22 for Starter, $45 for Professional, $113 for Advanced, and $286 for Ultimate, above the advertised annual rates of $16.25, $33.25, $83.25, and $210.25.</p>
+<p>Monthly pricing runs $22 for Starter, $45 for Professional, $113 for Advanced, and $286 for Ultimate, above the advertised annual rates of $16.25, $33.25, $83.25, and $210.25. If you don't want to pay for extra entries, see <a href="/wufoo-alternative/">how Formester compares with Wufoo</a>.</p>
 
 <div class="table-wrap">
 <table>

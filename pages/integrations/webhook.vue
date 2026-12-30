@@ -400,6 +400,12 @@ const c4_testimonials = [
 ]
 const c5_integrations = [
   {
+    id: 282,
+    name: 'TrustedForm',
+    description: 'Save a TrustedForm certificate link with each lead.',
+    link: '/features/trustedform-certified-online-forms/',
+  },
+  {
     id: 315,
     name: 'Zapier',
     description: 'Connect your forms to 8,000+ apps using Zapier.',

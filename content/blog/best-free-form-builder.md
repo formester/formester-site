@@ -400,7 +400,7 @@ publishedAt: "2026-08-20T05:15:11.734Z"
 
 <p>The builder is simple and reliable, and for a low-traffic personal site those limits may never bind.</p>
 
-<p>Paid plans start at $22 a month on monthly billing, or $16.25 billed yearly, and every plan charges $0.05 for each entry past its limit.</p>
+<p>Paid plans start at $22 a month on monthly billing, or $16.25 billed yearly, and every plan charges $0.05 for each entry past its limit. If 100 entries a month isn't enough, Formester is a <a href="/wufoo-alternative/">free Wufoo alternative</a> with unlimited responses.</p>
 
 <div class="table-wrap">
 <table>
