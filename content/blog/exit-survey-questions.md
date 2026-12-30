@@ -39,6 +39,8 @@ High turnover rates can be expensive. However, companies can use exit surveys to
 
 An effective exit survey helps the organization and lets departing employees share their thoughts. This happens on a positive note before they leave.
 
+Sometimes you hear that someone is leaving while there's still time to change their mind. If you want to keep them, a [counter offer letter](/blog/counter-offer-letter/) puts your new offer in writing.
+
 ### Goals of an Exit Survey
 Before drafting your exit interview questions, it’s essential to define clear objectives:
 
