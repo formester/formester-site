@@ -40,7 +40,7 @@ export default defineNuxtConfig({
       ],
       script: [
         {
-          src: 'https://affonso.io/js/pixel.min.js',
+          src: 'https://cdn.affonso.io/js/pixel.min.js',
           defer: true,
           async: true,
           'data-affonso': 'cmgks3gcz001h7prj3pe2h62f',
