@@ -105,7 +105,7 @@ publishedAt: "2026-06-04T14:26:39.065Z"
 <h4 id="work-request">Work Request</h4>
 <p>Internal requests: name and email under a Personal info heading, then a box to describe the problem.</p>
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/a9bbb1564b73d28d_04-work-request.jpg" alt="Google Forms Work Request template showing a Personal info section with Name and Email address" loading="lazy" style="width:100%;max-width:652px;height:auto;border-radius:10px;border:1px solid #d8dce3;box-shadow:0 1px 3px rgba(16,24,40,0.08);margin:18px 0;" /></p>
-<p><strong>Where it stops.</strong> Requests arrive as free text with no category or priority, so someone has to read each one to sort it. Adding a priority dropdown helps you filter, but it doesn't notify anyone differently.</p>
+<p><strong>Where it stops.</strong> Requests arrive as free text with no category or priority, so someone has to read each one to sort it. Adding a priority dropdown helps you filter, but it doesn't notify anyone differently. If your team handles a lot of internal requests, <a href="https://theitlead.com/blog/it-ticketing-software/">IT ticketing software</a> gives each one an owner, a priority and a deadline.</p>
 
 <h4 id="customer-feedback">Customer Feedback</h4>
 <p>A feedback type (comment, question, bug report or feature request), a required feedback box and a field for suggestions.</p>
