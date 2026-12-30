@@ -537,6 +537,24 @@ const c6_title = [
 ]
 const c6_faqList = [
   {
+    id: 'no-google-account',
+    header: 'Können Kunden Dateien ohne Google-Konto hochladen?',
+    body: 'Ja. Kunden können Dateien über ein öffentliches Formester-Formular ohne Google-Konto und ohne Formester-Konto hochladen. Google Forms verlangt für Datei-Uploads eine Anmeldung bei Google. Bei Formester hängen Kunden ihre Dateien ohne Anmeldung direkt an ihre Einreichung an.',
+    body_markdown: null,
+    list: [],
+    linkText: 'Formester mit Google Forms vergleichen',
+    linkUrl: lp('/google-forms-alternative/'),
+  },
+  {
+    id: 'free-plan-storage',
+    header: 'Sind Datei-Uploads im Free-Tarif von Formester enthalten?',
+    body: 'Ja. Der Free-Tarif von Formester enthält Datei-Uploads mit 100 MB Speicherplatz. Der Personal-Tarif enthält 1 GB, der Business-Tarif 50 GB.',
+    body_markdown: null,
+    list: [],
+    linkText: 'Preise ansehen',
+    linkUrl: lp('/pricing/'),
+  },
+  {
     id: 2353,
     header: 'Wie füge ich einem Formular ein Datei-Upload-Feld hinzu?',
     body: 'Öffnen Sie im Formester Builder „Elemente hinzufügen“ und ziehen Sie das Feld „Datei-Upload“ ins Formular. Legen Sie die erlaubten Dateitypen und das Größenlimit fest und veröffentlichen Sie das Formular. Ihre Befragten können dann beim Absenden Dateien anhängen.',
@@ -647,6 +665,22 @@ useJsonld([
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: [
+      {
+        name: 'Können Kunden Dateien ohne Google-Konto hochladen?',
+        '@type': 'Question',
+        acceptedAnswer: {
+          text: 'Ja. Kunden können Dateien über ein öffentliches Formester-Formular ohne Google-Konto und ohne Formester-Konto hochladen. Google Forms verlangt für Datei-Uploads eine Anmeldung bei Google. Bei Formester hängen Kunden ihre Dateien ohne Anmeldung direkt an ihre Einreichung an.',
+          '@type': 'Answer',
+        },
+      },
+      {
+        name: 'Sind Datei-Uploads im Free-Tarif von Formester enthalten?',
+        '@type': 'Question',
+        acceptedAnswer: {
+          text: 'Ja. Der Free-Tarif von Formester enthält Datei-Uploads mit 100 MB Speicherplatz. Der Personal-Tarif enthält 1 GB, der Business-Tarif 50 GB.',
+          '@type': 'Answer',
+        },
+      },
       {
         name: 'Wie füge ich einem Formular ein Datei-Upload-Feld hinzu?',
         '@type': 'Question',

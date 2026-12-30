@@ -537,6 +537,24 @@ const c6_title = [
 ]
 const c6_faqList = [
   {
+    id: 'no-google-account',
+    header: 'Les clients peuvent-ils importer des fichiers sans compte Google ?',
+    body: 'Oui. Les clients peuvent importer des fichiers dans un formulaire Formester public sans compte Google ni compte Formester. Google Forms exige une connexion à Google pour importer des fichiers. Avec Formester, les clients joignent leurs fichiers directement à leur envoi, sans se connecter.',
+    body_markdown: null,
+    list: [],
+    linkText: 'Comparer Formester et Google Forms',
+    linkUrl: lp('/google-forms-alternative/'),
+  },
+  {
+    id: 'free-plan-storage',
+    header: 'L’import de fichiers est-il inclus dans l’offre Free de Formester ?',
+    body: 'Oui. L’offre Free de Formester inclut l’import de fichiers avec 100 Mo de stockage. L’offre Personal inclut 1 Go et l’offre Business 50 Go.',
+    body_markdown: null,
+    list: [],
+    linkText: 'Voir les tarifs',
+    linkUrl: lp('/pricing/'),
+  },
+  {
     id: 2353,
     header: 'Comment ajouter un champ d’import de fichiers à un formulaire ?',
     body: 'Dans l’éditeur Formester, ouvrez « Ajouter des éléments » et déposez le champ Import de fichiers. Choisissez les types de fichiers autorisés et la taille maximale, puis publiez : les répondants peuvent joindre des fichiers au moment d’envoyer le formulaire.',
@@ -722,6 +740,22 @@ useJsonld([
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: [
+      {
+        name: 'Les clients peuvent-ils importer des fichiers sans compte Google ?',
+        '@type': 'Question',
+        acceptedAnswer: {
+          text: 'Oui. Les clients peuvent importer des fichiers dans un formulaire Formester public sans compte Google ni compte Formester. Google Forms exige une connexion à Google pour importer des fichiers. Avec Formester, les clients joignent leurs fichiers directement à leur envoi, sans se connecter.',
+          '@type': 'Answer',
+        },
+      },
+      {
+        name: 'L’import de fichiers est-il inclus dans l’offre Free de Formester ?',
+        '@type': 'Question',
+        acceptedAnswer: {
+          text: 'Oui. L’offre Free de Formester inclut l’import de fichiers avec 100 Mo de stockage. L’offre Personal inclut 1 Go et l’offre Business 50 Go.',
+          '@type': 'Answer',
+        },
+      },
       {
         name: 'Comment ajouter un champ d’import de fichiers à un formulaire ?',
         '@type': 'Question',
