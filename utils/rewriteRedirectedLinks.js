@@ -9,6 +9,9 @@
  */
 export const REDIRECTED_LINKS = {
   '/features/export-form-submission-pdf': '/features/form-to-pdf/',
+  '/integrations/sendgrid': '/features/smtp-integration/',
+  '/integrations/mailgun': '/features/smtp-integration/',
+  '/integrations/amazon-ses': '/features/smtp-integration/',
   '/integrations/trustedform': '/features/trustedform-certified-online-forms/',
   '/features/create-fillable-pdf-forms': '/features/document-generation/',
   '/blog/why-formester-is-the-best-google-forms-alternative': '/google-forms-alternative/',

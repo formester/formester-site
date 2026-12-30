@@ -236,19 +236,19 @@ const c5_integrations = [
     id: 207,
     name: 'Sendgrid',
     description: 'Send branded emails from forms using your Sendgrid.',
-    link: '/integrations/sendgrid/',
+    link: '/features/smtp-integration/#sendgrid',
   },
   {
     id: 208,
     name: 'Mailgun',
     description: 'Deliver personalized form emails using Mailgun.',
-    link: '/integrations/mailgun/',
+    link: '/features/smtp-integration/#mailgun',
   },
   {
     id: 210,
     name: 'Amazon SES',
     description: 'Send reliable form emails at scale using Amazon SES.',
-    link: '/integrations/amazon-ses/',
+    link: '/features/smtp-integration/#amazon-ses',
   },
   {
     id: 209,

@@ -165,6 +165,17 @@ export default defineNuxtConfig({
     '/integrations/trustedform/': {
       redirect: { to: '/features/trustedform-certified-online-forms/', statusCode: 301 },
     },
+    // Three near-identical pages merged into the SMTP page (Dec 2026).
+    // Static output only emits a meta-refresh; Amplify holds the real 301.
+    '/integrations/sendgrid/': {
+      redirect: { to: '/features/smtp-integration/', statusCode: 301 },
+    },
+    '/integrations/mailgun/': {
+      redirect: { to: '/features/smtp-integration/', statusCode: 301 },
+    },
+    '/integrations/amazon-ses/': {
+      redirect: { to: '/features/smtp-integration/', statusCode: 301 },
+    },
     // Older NPS overview merged into the NPS survey guide (Dec 2026).
     // Static output only emits a meta-refresh; Amplify holds the real 301.
     '/blog/net-promoter-score-survey/': {
