@@ -23,7 +23,7 @@ When someone fills your form and hits submit, you get a short moment to build tr
 
 A good form submission email confirms the action, delivers value, and keeps the user moving in the right direction. When you keep it simple, clear, and on brand, you make users feel safe and informed. This helps you build stronger relationships and higher conversions.
 
-Formester makes this easier. You can use **[built in AI to write subject lines, personalize the email body](/features/email-notification-for-form-submission/)**, and match the message to your brand voice in seconds. You give a quick prompt and the AI shapes clean, friendly emails that fit your goal.
+Formester makes this easier. You can use built in AI to write the subject and body of your [autoresponder email](/features/autoresponder-email/), and match the message to your brand voice. You give a quick prompt and the AI writes an email that fits your goal. If you also want each submission sent to your own inbox, set up [form to email](/features/email-notification-for-form-submission/).
 
 In this guide, you will learn **how to write strong form submission emails**, and you also get ten ready to use templates and AI prompt examples for each.
 

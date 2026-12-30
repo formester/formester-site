@@ -2,7 +2,7 @@
   <div>
     <HeroV2
       :description="c0_description"
-      trustText="Available on the Personal plan"
+      trustText="On the Personal and Business plans"
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
       blobColorC="#f4efff"
@@ -35,7 +35,7 @@
     <StickyStepsSection
       badge="How it works"
       heading="Wire up your HTML form in three steps"
-      description="Design a form for your site, point its action at us, and confirm your email. That's the whole setup."
+      description="Create a backend only form in Formester, put its link in your HTML, and send yourself a test."
       background="#f9fafb"
       :steps="c3_steps"
       :buttons="c3_buttons"
@@ -54,9 +54,9 @@
     <FaqSection centered :title="c6_title" :faqList="c6_faqList" class="page-component-item" />
 
     <CtaDark
-      badge="Available on the Personal plan"
+      badge="On the Personal and Business plans"
       heading="Power your HTML form with Formester"
-      description="Set the action, add your fields, and start collecting submissions in minutes. Notifications, spam filtering, and exports included."
+      description="Set the action, add your fields, and start collecting submissions in minutes. Email notifications and CSV export are included."
       :buttons="c7_buttons"
       class="page-component-item"
     />
@@ -73,9 +73,9 @@ import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_description =
-  'Point your own HTML form at Formester and we handle storage, notifications, and spam — no server to build. Just set the form action and start receiving submissions.'
+  'Put your Formester link in the action of your own HTML form. We save each submission and email it to you, so you don’t have to build a server.'
 const c0_mockupHtml =
-  "<div style='position:relative;max-width:600px;margin:0 auto;'><div style='background:#14121f;border:1px solid #2a2740;border-radius:14px;box-shadow:0 24px 80px rgba(15,14,26,.22),0 8px 24px rgba(15,14,26,.12);overflow:hidden;'><div style='display:flex;align-items:center;gap:6px;padding:11px 14px;background:#1c1930;border-bottom:1px solid #2a2740;'><span style='width:11px;height:11px;border-radius:50%;background:#ff6058;'></span><span style='width:11px;height:11px;border-radius:50%;background:#ffbd2e;'></span><span style='width:11px;height:11px;border-radius:50%;background:#27c93f;'></span><span style='margin-left:8px;font-size:12px;color:#8b87a8;font-family:ui-monospace,Menlo,monospace;'>index.html</span></div><pre style='margin:0;padding:18px 20px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;line-height:1.75;color:#c8c4e0;overflow-x:auto;white-space:pre;'><span style='color:#8b87a8;'>&lt;form</span> <span style='color:#9db4ff;'>action</span>=<span style='color:#7ee0b8;'>&quot;https://formester.com/f/inbox&quot;</span> <span style='color:#9db4ff;'>method</span>=<span style='color:#7ee0b8;'>&quot;POST&quot;</span><span style='color:#8b87a8;'>&gt;</span>\n  <span style='color:#8b87a8;'>&lt;input</span> <span style='color:#9db4ff;'>name</span>=<span style='color:#7ee0b8;'>&quot;email&quot;</span> <span style='color:#9db4ff;'>type</span>=<span style='color:#7ee0b8;'>&quot;email&quot;</span> <span style='color:#8b87a8;'>/&gt;</span>\n  <span style='color:#8b87a8;'>&lt;textarea</span> <span style='color:#9db4ff;'>name</span>=<span style='color:#7ee0b8;'>&quot;message&quot;</span><span style='color:#8b87a8;'>&gt;&lt;/textarea&gt;</span>\n  <span style='color:#8b87a8;'>&lt;button&gt;</span>Send<span style='color:#8b87a8;'>&lt;/button&gt;</span>\n<span style='color:#8b87a8;'>&lt;/form&gt;</span></pre></div><div style='display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #eaecf0;box-shadow:0 8px 24px rgba(15,14,26,.1);border-radius:10px;padding:9px 13px;position:absolute;right:-12px;bottom:-16px;'><span style='width:22px;height:22px;border-radius:6px;background:#ecfdf3;color:#027a48;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;'>✓</span><span style='font-size:12px;font-weight:600;color:#101828;'>Submissions land in your dashboard</span></div></div>"
+  "<div style='position:relative;max-width:600px;margin:0 auto;'><div style='background:#14121f;border:1px solid #2a2740;border-radius:14px;box-shadow:0 24px 80px rgba(15,14,26,.22),0 8px 24px rgba(15,14,26,.12);overflow:hidden;'><div style='display:flex;align-items:center;gap:6px;padding:11px 14px;background:#1c1930;border-bottom:1px solid #2a2740;'><span style='width:11px;height:11px;border-radius:50%;background:#ff6058;'></span><span style='width:11px;height:11px;border-radius:50%;background:#ffbd2e;'></span><span style='width:11px;height:11px;border-radius:50%;background:#27c93f;'></span><span style='margin-left:8px;font-size:12px;color:#8b87a8;font-family:ui-monospace,Menlo,monospace;'>index.html</span></div><pre style='margin:0;padding:18px 20px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;line-height:1.75;color:#c8c4e0;overflow-x:auto;white-space:pre;'><span style='color:#8b87a8;'>&lt;form</span> <span style='color:#9db4ff;'>method</span>=<span style='color:#7ee0b8;'>&quot;POST&quot;</span>\n  <span style='color:#9db4ff;'>action</span>=<span style='color:#7ee0b8;'>&quot;https://app.formester.com\n    /forms/your-form-id/submissions&quot;</span><span style='color:#8b87a8;'>&gt;</span>\n  <span style='color:#8b87a8;'>&lt;input</span> <span style='color:#9db4ff;'>name</span>=<span style='color:#7ee0b8;'>&quot;email&quot;</span> <span style='color:#9db4ff;'>type</span>=<span style='color:#7ee0b8;'>&quot;email&quot;</span> <span style='color:#8b87a8;'>/&gt;</span>\n  <span style='color:#8b87a8;'>&lt;textarea</span> <span style='color:#9db4ff;'>name</span>=<span style='color:#7ee0b8;'>&quot;message&quot;</span><span style='color:#8b87a8;'>&gt;&lt;/textarea&gt;</span>\n  <span style='color:#8b87a8;'>&lt;button&gt;</span>Send<span style='color:#8b87a8;'>&lt;/button&gt;</span>\n<span style='color:#8b87a8;'>&lt;/form&gt;</span></pre></div><div style='display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #eaecf0;box-shadow:0 8px 24px rgba(15,14,26,.1);border-radius:10px;padding:9px 13px;position:absolute;right:-12px;bottom:-16px;'><span style='width:22px;height:22px;border-radius:6px;background:#ecfdf3;color:#027a48;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;'>✓</span><span style='font-size:12px;font-weight:600;color:#101828;'>Submissions show up in your account</span></div></div>"
 const c0_title = [
   {
     id: 4784,
@@ -139,9 +139,9 @@ const c2_cards = [
     tag: 'Endpoint',
     tagColor: 'violet',
     title: 'Just set the action',
-    body: "Point your form's action attribute at a Formester endpoint — no server, no API wiring.",
+    body: "Put your form's Formester link in its action attribute. You don't need a server or an API.",
     mockHtml:
-      "<div style='font-family:ui-monospace,Menlo,monospace;font-size:12px;color:#475467;'><span style='color:#98a2b3;'>action=</span><span style='color:#6434d0;font-weight:600;'>\"…/f/inbox\"</span></div>",
+      "<div style='font-family:ui-monospace,Menlo,monospace;font-size:12px;color:#475467;'><span style='color:#98a2b3;'>action=</span><span style='color:#6434d0;font-weight:600;'>\"…/your-form-id/submissions\"</span></div>",
     icon: null,
   },
   {
@@ -169,17 +169,19 @@ const c2_cards = [
     tag: 'Alerts',
     tagColor: 'green',
     title: 'Instant notifications',
-    body: 'Get pinged the moment a form is submitted — by email, Slack, or 100+ connected apps.',
+    body: 'Get an email or a Slack message when someone submits. You can also send the answers to 8,000+ apps through Zapier.',
+    link: '/integrations/',
+    linkText: 'See all integrations',
     mockHtml:
-      "<div style='display:flex;gap:7px;align-items:center;'><span style='font-size:11px;font-weight:600;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:7px;padding:4px 9px;'>Email</span><span style='font-size:11px;font-weight:600;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:7px;padding:4px 9px;'>Slack</span><span style='font-size:11px;font-weight:600;color:#697586;background:#f9fafb;border:1px solid #eaecf0;border-radius:7px;padding:4px 9px;'>+100</span></div>",
+      "<div style='display:flex;gap:7px;align-items:center;'><span style='font-size:11px;font-weight:600;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:7px;padding:4px 9px;'>Email</span><span style='font-size:11px;font-weight:600;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:7px;padding:4px 9px;'>Slack</span><span style='font-size:11px;font-weight:600;color:#697586;background:#f9fafb;border:1px solid #eaecf0;border-radius:7px;padding:4px 9px;'>8,000+ apps</span></div>",
     icon: null,
   },
   {
     id: 605,
     tag: 'Protection',
     tagColor: 'amber',
-    title: 'Spam filtering built in',
-    body: 'Automatic spam protection keeps junk out of your inbox without a CAPTCHA on your form.',
+    title: 'Spam protection you can turn on',
+    body: 'Add reCAPTCHA to your form, or turn on AI spam protection to check what each submission says.',
     mockHtml:
       "<div style='display:flex;align-items:center;gap:8px;font-size:12px;color:#475467;'><span style='width:20px;height:20px;border-radius:6px;background:#fffaeb;color:#b54708;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;'>✓</span>3 spam entries blocked</div>",
     icon: null,
@@ -189,7 +191,7 @@ const c2_cards = [
     tag: 'Portability',
     tagColor: 'blue',
     title: 'Own your data',
-    body: 'Zero-friction import and export. Take everything with you as CSV or Google Sheets, any time.',
+    body: 'Download your submissions as a CSV file, or send each new one to Google Sheets.',
     mockHtml:
       "<div style='display:flex;gap:7px;align-items:center;'><span style='font-size:11px;font-weight:600;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:7px;padding:4px 9px;'>CSV</span><span style='font-size:11px;font-weight:600;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:7px;padding:4px 9px;'>Google Sheets</span></div>",
     icon: null,
@@ -199,9 +201,10 @@ const c3_steps = [
   {
     id: 149,
     title: 'Point the action at Formester',
-    description: "Set your HTML form's action attribute to your Formester endpoint and keep method as POST.",
+    description:
+      "Create a Backend Only form and copy its link. Paste it into your HTML form's action attribute, and keep the method as POST.",
     rawHtml:
-      "<div style='font-family:ui-monospace,Menlo,monospace;font-size:12.5px;background:#14121f;border-radius:10px;padding:12px 14px;color:#c8c4e0;overflow-x:auto;'><span style='color:#8b87a8;'>&lt;form</span> <span style='color:#9db4ff;'>action</span>=<span style='color:#7ee0b8;'>&quot;https://formester.com/f/inbox&quot;</span><span style='color:#8b87a8;'>&gt;</span></div>",
+      "<div style='font-family:ui-monospace,Menlo,monospace;font-size:12.5px;background:#14121f;border-radius:10px;padding:12px 14px;color:#c8c4e0;overflow-x:auto;'><span style='color:#8b87a8;'>&lt;form</span> <span style='color:#9db4ff;'>action</span>=<span style='color:#7ee0b8;'>&quot;https://app.formester.com/forms/your-form-id/submissions&quot;</span><span style='color:#8b87a8;'>&gt;</span></div>",
     image: null,
   },
   {
@@ -214,8 +217,8 @@ const c3_steps = [
   },
   {
     id: 148,
-    title: 'Submit and confirm',
-    description: 'Submit once to confirm your email, then watch every response arrive in your Formester dashboard.',
+    title: 'Send a test',
+    description: 'Fill in your form and submit it. The answers show up in your Formester account and in your email.',
     rawHtml:
       "<div style='display:flex;align-items:center;gap:9px;background:#fff;border:1px solid #eaecf0;border-radius:10px;padding:10px 12px;'><span style='width:24px;height:24px;border-radius:50%;background:#f0ebfa;color:#6434d0;display:inline-flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;'>JL</span><div style='font-size:12px;font-weight:600;color:#101828;'>New submission · jordan@acme.co</div><span style='margin-left:auto;font-size:10px;font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:2px 8px;'>New</span></div>",
     image: null,
@@ -253,7 +256,7 @@ const c4_cards = [
     tag: 'Custom',
     tagColor: 'green',
     title: 'Hand-coded forms',
-    body: 'Keep full control of your markup, styling, and validation — Formester only handles the data.',
+    body: 'Keep full control of your markup, styling, and validation. Formester only handles the data.',
     mockHtml: null,
     icon: null,
   },
@@ -503,42 +506,44 @@ const c6_faqList = [
   {
     id: 2376,
     header: 'What is an HTML form backend?',
-    body: "It's a service that receives and stores submissions from your own HTML form. You keep the markup on your site and point the form's action at Formester, which handles storage, notifications, and spam — no server code on your end.",
+    body: "It's a service that receives and stores submissions from your own HTML form. You keep the markup on your site and point the form's action at Formester, which saves each submission and emails it to you. You don't write any server code.",
     body_markdown: null,
     list: [],
   },
   {
     id: 2377,
     header: 'How do I connect my HTML form to a backend?',
-    body: "Set your form's action attribute to your Formester endpoint, keep the method as POST, and add a name attribute to each field. Submit once to confirm your email and you're live.",
+    body: 'Create a Backend Only form in Formester and copy its link, which looks like https://app.formester.com/forms/your-form-id/submissions. Paste it into the action attribute of your HTML form, keep the method as POST, and add a name attribute to each field. Then submit the form once to test it.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2378,
     header: 'Do I need a server to handle HTML form submissions?',
-    body: "No. There's no backend to build or maintain — Formester is the backend. It works with static sites, JAMstack, and hand-coded pages.",
+    body: 'No. Formester is the backend, so there is nothing to build or maintain. It works with static sites, JAMstack, and hand-coded pages.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2379,
     header: 'How can I collect form submissions without coding a backend?',
-    body: 'Point your form action at Formester. Every submission is captured, stored in a searchable dashboard, and available to export — without writing or hosting any server code.',
+    body: 'Put your Formester link in the action of your form. Every submission is saved in your Formester account, where you can search it and export it as a CSV file.',
     body_markdown: null,
     list: [],
   },
   {
     id: 2380,
     header: 'How do I receive email notifications from HTML forms?',
-    body: "Notifications are on by default — you're alerted on each new submission by email, and you can also route them to Slack or 100+ connected apps.",
+    body: "Your account's email address is added when you create the form, so you get an email for each new submission. Confirm your address in Formester first. You can add more people, or send submissions to Slack, Google Sheets, and 8,000+ other apps through Zapier.",
+    linkText: 'See form to email.',
+    linkUrl: '/features/email-notification-for-form-submission/',
     body_markdown: null,
     list: [],
   },
   {
     id: 2381,
     header: 'Is using an HTML form backend secure?',
-    body: 'Yes. Submissions are transmitted securely, spam is filtered automatically, and you stay in full control of your data with import and export any time.',
+    body: 'Yes. Submissions are sent over HTTPS. You can turn on reCAPTCHA to stop bots, and AI spam protection to check what each submission says. You can also export or delete your data at any time.',
     body_markdown: null,
     list: [],
   },
@@ -572,13 +577,13 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-06-15T10:45:46.265Z',
+      content: '2026-12-30T12:00:00.000Z',
     },
     {
       hid: 'description',
       name: 'description',
       content:
-        "Point your own HTML form's action URL at Formester and collect submissions with no server code. Get a searchable dashboard, instant notifications, spam filtering, and exports.",
+        "Point your own HTML form's action URL at Formester and collect submissions with no server code. Get an email for each one, search them, and export to CSV.",
     },
     {
       hid: 'og:site_name',
@@ -604,7 +609,7 @@ useHead({
       hid: 'og:description',
       property: 'og:description',
       content:
-        "Point your own HTML form's action URL at Formester and collect submissions with no server code. Get a searchable dashboard, instant notifications, spam filtering, and exports.",
+        "Point your own HTML form's action URL at Formester and collect submissions with no server code. Get an email for each one, search them, and export to CSV.",
     },
     {
       hid: 'og:image',
@@ -634,7 +639,7 @@ useHead({
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        "Point your own HTML form's action URL at Formester and collect submissions with no server code. Get a searchable dashboard, instant notifications, spam filtering, and exports.",
+        "Point your own HTML form's action URL at Formester and collect submissions with no server code. Get an email for each one, search them, and export to CSV.",
     },
     {
       hid: 'twitter:image',
@@ -680,56 +685,11 @@ useJsonld([
   {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: [
-      {
-        name: 'What is an HTML form backend?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: "It's a service that receives and stores submissions from your own HTML form. You keep the markup on your site and point the form's action at Formester, which handles storage, notifications, and spam — no server code on your end.",
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'How do I connect my HTML form to a backend?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: "Set your form's action attribute to your Formester endpoint, keep the method as POST, and add a name attribute to each field. Submit once to confirm your email and you're live.",
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'Do I need a server to handle HTML form submissions?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: "No. There's no backend to build or maintain — Formester is the backend. It works with static sites, JAMstack, and hand-coded pages.",
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'How can I collect form submissions without coding a backend?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: 'Point your form action at Formester. Every submission is captured, stored in a searchable dashboard, and available to export — without writing or hosting any server code.',
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'How do I receive email notifications from HTML forms?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: "Notifications are on by default — you're alerted on each new submission by email, and you can also route them to Slack or 100+ connected apps.",
-          '@type': 'Answer',
-        },
-      },
-      {
-        name: 'Is using an HTML form backend secure?',
-        '@type': 'Question',
-        acceptedAnswer: {
-          text: 'Yes. Submissions are transmitted securely, spam is filtered automatically, and you stay in full control of your data with import and export any time.',
-          '@type': 'Answer',
-        },
-      },
-    ],
+    mainEntity: c6_faqList.map((faq) => ({
+      '@type': 'Question',
+      name: faq.header,
+      acceptedAnswer: { '@type': 'Answer', text: faq.body },
+    })),
   },
 ])
 </script>
