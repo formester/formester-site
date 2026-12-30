@@ -185,6 +185,9 @@
             <NuxtLink to="/vs/" class="site-footer__link">Formester Alternatives</NuxtLink>
           </li>
           <li>
+            <NuxtLink to="/zapier-forms-alternative/" class="site-footer__link">Zapier Forms Alternative</NuxtLink>
+          </li>
+          <li>
             <NuxtLink to="/blog/" class="site-footer__link">Blog</NuxtLink>
           </li>
           <li><a href="https://docs.formester.com/formester-api.html" class="site-footer__link">API Docs</a></li>

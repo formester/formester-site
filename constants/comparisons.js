@@ -10,6 +10,12 @@
 // "Switching from…" pages: Formester vs one tool (`*-alternative`).
 export const alternativePages = [
   {
+    path: '/zapier-forms-alternative/',
+    logos: ['zapier-forms'],
+    tool: 'Zapier Forms',
+    summary: 'Zapier Forms is shutting down. Rebuild your form and keep your Zaps running.',
+  },
+  {
     path: '/typeform-alternative/',
     logos: ['typeform'],
     tool: 'Typeform',
