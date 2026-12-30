@@ -1,5 +1,5 @@
 <template>
-  <div class="fm-page">
+  <div class="rs-page">
     <HeroV2
       :title="heroTitle"
       description="Make one form and it fits phones, tablets, and computers. Fields that sit side by side on a computer stack on a phone, and you can check each size before you publish. You don’t write any CSS."
@@ -89,16 +89,24 @@ const heroButtons = [
   { id: 2, text: 'See form templates', link: '/templates/', type: 'Secondary' },
 ]
 
-const field = (label, value) => `<div class='fm-field'><span>${label}</span><b>${value}</b></div>`
+// Drawings of the same form on three screens. Every size inside is in em, so each
+// screen's font size scales its fields, text, and button together.
+const field = (label, value) => `<div class='rs-field'><span>${label}</span><b>${value}</b></div>`
 const names = field('First name', 'Maya') + field('Last name', 'Torres')
-const registration = `<p class='fm-title'>Workshop sign-up</p>
-  <div class='fm-pair'>${names}</div>${field('Email', 'maya@brightlane.co')}
-  <div class='fm-field'><span>Session</span><div class='fm-pair'><b class='is-on'>Morning</b><b>Afternoon</b></div></div>
-  <div class='fm-button'>Sign up</div>`
+const button = (text) => `<div class='rs-button'>${text}</div>`
+const screen = (type, html) =>
+  `<div class='rs-screen rs-screen--${type}'>${type === 'desktop' ? "<div class='rs-bar'><i></i><i></i><i></i></div>" : ''}<div class='rs-form'>${html}</div></div>`
+const signUpForm = `<p class='rs-title'>Workshop sign-up</p>
+  <div class='rs-pair'>${names}</div>
+  <div class='rs-pair'>${field('Email', 'maya@hale.co')}${field('Session', 'Morning')}</div>
+  ${button('Sign up')}`
+const visitForm = `<p class='rs-title'>Book a visit</p>
+  <div class='rs-pair'>${names}</div>
+  <div class='rs-pair'>${field('Phone', '555 0142')}${field('Day', 'Friday')}</div>
+  ${button('Book')}`
 
-const heroMockupHtml = `<div class='fm-devices' role='img' aria-label='The same sign-up form on a computer, with first and last name side by side, and on a phone, with the fields stacked'>
-  <div class='fm-form fm-form--desktop'>${registration}</div>
-  <div class='fm-form fm-form--phone'>${registration}</div>
+const heroMockupHtml = `<div class='rs-devices' role='img' aria-label='The same sign-up form on a computer, a tablet, and a phone. The fields, text, and button get smaller with the screen, and the fields stack on the phone.'>
+  ${screen('desktop', signUpForm)}${screen('tablet', signUpForm)}${screen('phone', signUpForm)}
 </div>`
 
 const rows = [
@@ -110,9 +118,9 @@ const rows = [
       { text: 'Name, address, and column fields stack by themselves.' },
       { text: 'Nobody has to scroll sideways to reach a field.' },
     ],
-    mediaHtml: `<div class='fm-panel fm-split'>
-      <div class='fm-form'><p class='fm-size'>Computer</p><div class='fm-pair'>${names}</div></div>
-      <div class='fm-form fm-form--phone'><p class='fm-size'>Phone</p>${names}</div>
+    mediaHtml: `<div class='rs-panel'>
+      <div class='rs-item'><p>Computer</p>${screen('desktop', visitForm)}</div>
+      <div class='rs-item'><p>Phone</p>${screen('phone', visitForm)}</div>
     </div>`,
   },
   {
@@ -122,9 +130,9 @@ const rows = [
       { text: 'Find a long question or a wide image before your visitors do.' },
       { text: 'Go back, change it, and preview again.' },
     ],
-    mediaHtml: `<div class='fm-panel'>
-      <div class='fm-tabs'><span>Desktop</span><span>Tablet</span><span class='is-on'>Mobile</span></div>
-      <div class='fm-form fm-form--phone'><p class='fm-title'>Workshop sign-up</p>${names}${field('Email', 'maya@brightlane.co')}<div class='fm-button'>Sign up</div></div>
+    mediaHtml: `<div class='rs-panel rs-panel--column'>
+      <div class='rs-tabs'><span>Desktop</span><span>Tablet</span><span class='is-on'>Mobile</span></div>
+      ${screen('phone', signUpForm)}
     </div>`,
   },
   {
@@ -136,12 +144,13 @@ const rows = [
     ],
     link: '/features/file-upload-forms/',
     linkText: 'See file upload forms',
-    mediaHtml: `<div class='fm-panel'><div class='fm-form fm-form--phone'>
-      <p class='fm-title'>Delivery check</p>
-      <div class='fm-field'><span>Photo of the parcel</span><b class='is-on'>parcel-front.jpg</b></div>
-      <div class='fm-field'><span>Signature</span><div class='fm-sign'>Maya Torres</div></div>
-      <div class='fm-button'>Submit</div>
-    </div></div>`,
+    mediaHtml: `<div class='rs-panel'>${screen(
+      'phone',
+      `<p class='rs-title'>Delivery check</p>${field('Parcel number', 'BL 2047')}
+      <div class='rs-field'><span>Photo of the parcel</span><b class='is-on'>parcel-front.jpg</b></div>
+      <div class='rs-field'><span>Signature</span><div class='rs-sign'>Maya Torres</div></div>
+      ${button('Submit')}`,
+    )}</div>`,
   },
   {
     title: 'Fits the space on your website',
@@ -152,10 +161,11 @@ const rows = [
     ],
     link: '/features/embed-forms/',
     linkText: 'See how to embed a form',
-    mediaHtml: `<div class='fm-panel fm-site'>
-      <div class='fm-article' aria-hidden='true'><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class='fm-form'><p class='fm-title'>Ask us anything</p>${field('Name', 'Leo Park')}${field('Email', 'leo@parkdesign.co')}<div class='fm-button'>Send</div></div>
-    </div>`,
+    mediaHtml: `<div class='rs-panel'><div class='rs-screen rs-screen--desktop rs-site'>
+      <div class='rs-bar'><i></i><i></i><i></i></div>
+      <div class='rs-article' aria-hidden='true'><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class='rs-form'><p class='rs-title'>Ask us anything</p>${field('Name', 'Leo Park')}${field('Email', 'leo@park.co')}${button('Send')}</div>
+    </div></div>`,
   },
 ]
 
@@ -289,4 +299,267 @@ useJsonld([
 ])
 </script>
 
-<style scoped src="@/assets/css/pages/form-mockups.css"></style>
+<style scoped>
+.rs-page :deep(.rs-screen) {
+  box-sizing: border-box;
+  overflow: hidden;
+  background: var(--bg-primary);
+  box-shadow: var(--shadow-lg);
+  text-align: left;
+  color: var(--fg-1);
+}
+.rs-page :deep(.rs-screen--desktop) {
+  font-size: 15px;
+  border: 1px solid var(--border-violet);
+  border-radius: 14px;
+}
+.rs-page :deep(.rs-screen--tablet) {
+  font-size: 11px;
+  border: 7px solid var(--fg-1);
+  border-radius: 18px;
+}
+.rs-page :deep(.rs-screen--phone) {
+  position: relative;
+  aspect-ratio: 9 / 18.5;
+  font-size: 9.5px;
+  border: 0.4em solid var(--fg-1);
+  border-radius: 2.4em;
+}
+/* Camera notch and home bar. */
+.rs-page :deep(.rs-screen--phone)::before,
+.rs-page :deep(.rs-screen--phone)::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: var(--r-full);
+  background: var(--fg-1);
+}
+.rs-page :deep(.rs-screen--phone)::before {
+  top: 0.7em;
+  width: 4.4em;
+  height: 1.2em;
+}
+.rs-page :deep(.rs-screen--phone)::after {
+  bottom: 0.6em;
+  width: 5.4em;
+  height: 0.35em;
+}
+.rs-page :deep(.rs-bar) {
+  display: flex;
+  gap: 6px;
+  padding: 10px 14px;
+  background: var(--bg-grey-50);
+  border-bottom: 1px solid var(--gray-200);
+}
+.rs-page :deep(.rs-bar i) {
+  width: 9px;
+  height: 9px;
+  border-radius: var(--r-full);
+  background: var(--border-violet);
+}
+.rs-page :deep(.rs-form) {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1.1em;
+  padding: 1.7em;
+}
+.rs-page :deep(.rs-form p) {
+  margin: 0;
+}
+.rs-page :deep(.rs-title) {
+  font-size: 1.35em;
+  font-weight: var(--fw-bold);
+  line-height: 1.25;
+}
+.rs-page :deep(.rs-pair) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1em;
+}
+.rs-page :deep(.rs-field) {
+  min-width: 0;
+}
+.rs-page :deep(.rs-field > span) {
+  display: block;
+  margin-bottom: 0.4em;
+  font-size: 0.93em;
+  font-weight: var(--fw-medium);
+  line-height: 1.4;
+  color: var(--fg-2);
+}
+.rs-page :deep(.rs-field b),
+.rs-page :deep(.rs-sign) {
+  display: block;
+  overflow: hidden;
+  padding: 0.65em 0.8em;
+  border: 1px solid var(--gray-300);
+  border-radius: 0.5em;
+  font-weight: var(--fw-medium);
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rs-page :deep(.rs-field b.is-on) {
+  border-color: var(--violet-500);
+  background: var(--bg-violet-50);
+  color: var(--violet-600);
+}
+.rs-page :deep(.rs-sign) {
+  font-family: 'Snell Roundhand', 'Segoe Script', cursive;
+  font-size: 1.7em;
+  color: var(--violet-600);
+}
+.rs-page :deep(.rs-button) {
+  align-self: flex-start;
+  padding: 0.65em 1.6em;
+  border-radius: 0.5em;
+  background: var(--violet-500);
+  color: #fff;
+  font-weight: var(--fw-semibold);
+  line-height: 1.4;
+}
+
+/* On a phone the fields stack and the button sits in the middle, like the real form. */
+.rs-page :deep(.rs-screen--phone .rs-form) {
+  gap: 1.05em;
+  padding: 3.2em 1.3em 1.8em;
+}
+.rs-page :deep(.rs-screen--phone .rs-pair) {
+  grid-template-columns: 1fr;
+  gap: 1.05em;
+}
+.rs-page :deep(.rs-screen--phone .rs-button) {
+  align-self: center;
+}
+
+/* Hero: the tablet and phone stand in front of the computer, clear of its button. */
+.rs-page :deep(.rs-devices) {
+  position: relative;
+  padding: 0 50px 160px 0;
+}
+.rs-page :deep(.rs-devices .rs-screen--tablet) {
+  position: absolute;
+  right: 174px;
+  bottom: 0;
+  width: 256px;
+}
+.rs-page :deep(.rs-devices .rs-screen--phone) {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 160px;
+}
+
+.rs-page :deep(.rs-panel) {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 20px;
+  padding: var(--space-8) var(--space-6);
+  border-radius: var(--r-2xl);
+  background: var(--bg-violet-50);
+}
+.rs-page :deep(.rs-panel--column) {
+  flex-direction: column;
+  align-items: center;
+}
+.rs-page :deep(.rs-item > p) {
+  margin: 0 0 10px;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  text-align: center;
+  color: var(--violet-600);
+}
+.rs-page :deep(.rs-item .rs-screen--desktop) {
+  width: 310px;
+  font-size: 13px;
+}
+.rs-page :deep(.rs-item .rs-screen--phone) {
+  width: 156px;
+}
+.rs-page :deep(.rs-panel > .rs-screen--phone) {
+  width: 216px;
+  font-size: 13px;
+}
+.rs-page :deep(.rs-tabs) {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: var(--r-full);
+  background: var(--bg-primary);
+}
+.rs-page :deep(.rs-tabs span) {
+  padding: 7px 16px;
+  border-radius: var(--r-full);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-2);
+}
+.rs-page :deep(.rs-tabs .is-on) {
+  background: var(--violet-500);
+  color: #fff;
+}
+.rs-page :deep(.rs-site) {
+  display: grid;
+  grid-template-columns: 1fr 190px;
+  width: 100%;
+  font-size: 12px;
+}
+.rs-page :deep(.rs-site .rs-bar) {
+  grid-column: 1 / -1;
+}
+.rs-page :deep(.rs-site .rs-form) {
+  margin: 18px 18px 18px 0;
+  padding: 1.3em;
+  border: 1px solid var(--border-violet);
+  border-radius: 10px;
+}
+.rs-page :deep(.rs-article) {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  padding: 22px 20px;
+}
+.rs-page :deep(.rs-article i) {
+  height: 9px;
+  border-radius: var(--r-full);
+  background: var(--gray-200);
+}
+.rs-page :deep(.rs-article i:first-child) {
+  width: 70%;
+  height: 20px;
+}
+.rs-page :deep(.rs-article i:last-child) {
+  width: 55%;
+}
+
+@media (max-width: 600px) {
+  .rs-page :deep(.rs-screen--desktop) {
+    font-size: 11.5px;
+  }
+  .rs-page :deep(.rs-devices) {
+    padding: 0 0 160px;
+  }
+  .rs-page :deep(.rs-devices .rs-screen--tablet) {
+    display: none;
+  }
+  .rs-page :deep(.rs-panel) {
+    gap: 12px;
+    padding: var(--space-6) var(--space-3);
+  }
+  .rs-page :deep(.rs-item .rs-screen--desktop) {
+    width: 190px;
+    font-size: 10px;
+  }
+  .rs-page :deep(.rs-item .rs-screen--phone) {
+    width: 120px;
+    font-size: 7.2px;
+  }
+  .rs-page :deep(.rs-site) {
+    grid-template-columns: 1fr 160px;
+    font-size: 10.5px;
+  }
+}
+</style>
