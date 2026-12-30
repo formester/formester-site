@@ -246,6 +246,8 @@ const c3_cards = [
     body: 'Les formulaires intégrés sont entièrement responsives et s’adaptent automatiquement au mobile, à la tablette et à l’ordinateur, sans point de rupture à gérer.',
     mockHtml:
       "<div style='display:flex;align-items:flex-end;gap:8px;'><div style='width:40px;height:30px;border:1px solid #d0d5dd;border-radius:5px;'></div><div style='width:22px;height:30px;border:1px solid #d0d5dd;border-radius:5px;'></div><div style='width:14px;height:24px;border:1px solid #6434d0;border-radius:4px;background:#faf8ff;'></div></div>",
+    link: '/responsive-form-builder/',
+    linkText: 'En savoir plus sur les formulaires responsives',
     icon: null,
   },
 ]

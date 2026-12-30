@@ -239,6 +239,8 @@ const c3_cards = [
     body: 'Eingebundene Formulare sind vollständig responsiv und passen sich automatisch an Smartphone, Tablet und Desktop an. Zusätzliche Breakpoints brauchen Sie nicht.',
     mockHtml:
       "<div style='display:flex;align-items:flex-end;gap:8px;'><div style='width:40px;height:30px;border:1px solid #d0d5dd;border-radius:5px;'></div><div style='width:22px;height:30px;border:1px solid #d0d5dd;border-radius:5px;'></div><div style='width:14px;height:24px;border:1px solid #6434d0;border-radius:4px;background:#faf8ff;'></div></div>",
+    link: '/responsive-form-builder/',
+    linkText: 'Mehr zu responsiven Formularen',
     icon: null,
   },
 ]

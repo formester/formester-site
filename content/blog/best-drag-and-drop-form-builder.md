@@ -67,7 +67,7 @@ publishedAt: "2026-08-20T05:13:46.933Z"
 
 <p>Formester never meters you. Unlimited forms, unlimited responses and every field type come with the free plan, so a form that suddenly performs does not change what you pay.</p>
 
-<p>The editor is quick. Interactions land immediately, the live preview tracks every change, and forms come out mobile-responsive without extra work.</p>
+<p>The editor is quick. Interactions land immediately, the live preview tracks every change, and forms come out <a href="/responsive-form-builder/">mobile-responsive</a> without extra work.</p>
 
 <p>Field settings sit in a right-hand panel that stays out of the way until you need it. AI generation takes a prompt, a PDF or a pasted question list, and it runs on the free plan.</p>
 

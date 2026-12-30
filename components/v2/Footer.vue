@@ -192,6 +192,9 @@
           <li>
             <NuxtLink to="/templates/" class="site-footer__link">1000+ Templates</NuxtLink>
           </li>
+          <li>
+            <NuxtLink to="/tools/" class="site-footer__link">Free Tools</NuxtLink>
+          </li>
         </ul>
       </div>
 
