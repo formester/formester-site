@@ -65,7 +65,7 @@ publishedAt: "2024-08-09T04:21:50.031Z"
 
 <p><a href="/">Formester</a> is an online form builder. You copy a form, such as a <a href="/templates/demo-request-form/">demo request form</a> or another <a href="/templates/categories/lead-generation/">lead form template</a>, change the questions and add it to your website. You get an email for each new lead, and the free plan has no limit on how many you collect.</p>
 
-<p>A wrong email address or phone number means your reply never arrives. Formester can send the visitor a code by <a href="/features/email-verification/">email</a> or <a href="/features/sms-verification-forms/">SMS</a>, and they have to enter it before the form goes through.</p>
+<p>A wrong email address or phone number means your reply never arrives. Formester can send the visitor a code by <a href="/features/email-verification/">email</a> or <a href="/features/sms-verification-forms/">SMS</a>, and they have to enter it before the form goes through. If you call or sell your leads, you can also <a href="/features/trustedform-certified-online-forms/">save a TrustedForm certificate link</a> with each one, which helps you show that the person agreed to be contacted.</p>
 
 <ul>
 <li><strong>Price:</strong> Free. Personal is $13 a month and Business is $49 a month.</li>

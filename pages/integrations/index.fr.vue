@@ -369,9 +369,9 @@ const c0_integrations = [
   },
   {
     id: 54,
-    name: 'Trustedform',
-    description: 'Certifiez et validez automatiquement vos leads avec TrustedForm.',
-    link: lp('/integrations/trustedform/'),
+    name: 'TrustedForm',
+    description: 'Enregistrez avec chaque lead un lien vers son certificat TrustedForm.',
+    link: '/features/trustedform-certified-online-forms/',
     category: 'Sécurité et antispam',
     badge: null,
     iconUrl: null,

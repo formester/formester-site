@@ -55,6 +55,8 @@ Log into your [Formester](/) account and click **Create New Form**. Then start i
 
 Keep your form short. A name and an email are often enough to send someone a guide or a discount. If you'd like to know more, add the question but leave it optional.
 
+If you plan to call or text people, add a consent checkbox above the submit button. You can also turn on [TrustedForm](/features/trustedform-certified-online-forms/), which records how each person filled in the form.
+
 ## Step 3: Match the Lead Capture Form to Your Brand
 
 The form should look like part of your page, so visitors know they are still dealing with you. Change the colors and fonts, and add your logo. Above the first question, say what people get, such as a free guide, a discount or a seat at a webinar.
