@@ -563,7 +563,7 @@ publishedAt: "2026-08-20T05:15:28.068Z"
 
 <p><strong>Best for:</strong> small teams that get a few leads and reply to each one by hand.</p>
 
-<p><strong>The catch:</strong> if a campaign goes past your limit, Wufoo adds $0.05 for every extra entry. That is $50 for 1,000 more leads.</p>
+<p><strong>The catch:</strong> if a campaign goes past your limit, Wufoo adds $0.05 for every extra entry. That is $50 for 1,000 more leads. Formester is a <a href="/wufoo-alternative/">Wufoo alternative with no extra entry charges</a>.</p>
 
 <h2>14. Formstack, lead capture for Salesforce teams</h2>
 

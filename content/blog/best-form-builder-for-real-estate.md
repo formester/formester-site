@@ -496,7 +496,7 @@ publishedAt: "2026-08-20T05:15:24.875Z"
 
 <p><strong>Best for:</strong> agents who need a plain enquiry form and nothing else.</p>
 
-<p><strong>Limit:</strong> on the free plan, Wufoo turns off your forms when you go over 100 entries in a month.</p>
+<p><strong>Limit:</strong> on the free plan, Wufoo turns off your forms when you go over 100 entries in a month. Formester doesn't limit entries, and you can <a href="/wufoo-alternative/">compare Formester and Wufoo</a> side by side.</p>
 
 <h2>12. Zoho Forms, the pick for Zoho CRM real estate teams</h2>
 

@@ -360,7 +360,7 @@ publishedAt: "2026-08-20T05:15:31.132Z"
 
 <p>It handles the basics competently: fields, rules, notifications and reports, with a plan ladder that is easy to predict.</p>
 
-<p>Paid plans start at $22 a month, and every plan charges $0.05 for each entry past its limit, which is worth knowing before a registration goes viral.</p>
+<p>Paid plans start at $22 a month, and every plan charges $0.05 for each entry past its limit, which is worth knowing before a registration goes viral. If you expect a big turnout, compare it with our <a href="/wufoo-alternative/">Wufoo alternative</a>, which has no entry limit.</p>
 
 <div class="table-wrap">
 <table>
