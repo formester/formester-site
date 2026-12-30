@@ -165,6 +165,11 @@ export default defineNuxtConfig({
     '/integrations/trustedform/': {
       redirect: { to: '/features/trustedform-certified-online-forms/', statusCode: 301 },
     },
+    // Product page merged into the software comparison post (Dec 2026).
+    // Static output only emits a meta-refresh; Amplify holds the real 301.
+    '/form-management-software/': {
+      redirect: { to: '/blog/best-form-management-software/', statusCode: 301 },
+    },
     // Older NPS overview merged into the NPS survey guide (Dec 2026).
     // Static output only emits a meta-refresh; Amplify holds the real 301.
     '/blog/net-promoter-score-survey/': {

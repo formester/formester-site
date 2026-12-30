@@ -9,6 +9,7 @@
  */
 export const REDIRECTED_LINKS = {
   '/features/export-form-submission-pdf': '/features/form-to-pdf/',
+  '/form-management-software': '/blog/best-form-management-software/',
   '/integrations/trustedform': '/features/trustedform-certified-online-forms/',
   '/features/create-fillable-pdf-forms': '/features/document-generation/',
   '/blog/why-formester-is-the-best-google-forms-alternative': '/google-forms-alternative/',

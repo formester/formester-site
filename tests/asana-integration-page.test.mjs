@@ -9,7 +9,6 @@ const slackPage = await readFile(new URL('../pages/integrations/slack.vue', impo
 const notionPage = await readFile(new URL('../pages/integrations/notion.vue', import.meta.url), 'utf8')
 const stickySteps = await readFile(new URL('../components/v2/StickyStepsSection.vue', import.meta.url), 'utf8')
 const contactFormPage = await readFile(new URL('../pages/contact-form-generator.vue', import.meta.url), 'utf8')
-const formManagementPage = await readFile(new URL('../pages/form-management-software.vue', import.meta.url), 'utf8')
 const inspectionFormPage = await readFile(new URL('../pages/inspection-form-builder.vue', import.meta.url), 'utf8')
 
 test('Asana page targets the integration intent and documents the real workflow', () => {
@@ -70,12 +69,11 @@ test('related work-management pages link visitors to the Asana integration', () 
 test('relevant form workflows link contextually to Asana capability proof', () => {
   assert.match(page, /id="capabilities"/)
 
-  const contextualSources = [contactFormPage, formManagementPage, inspectionFormPage]
+  const contextualSources = [contactFormPage, inspectionFormPage]
   for (const source of contextualSources) {
     assert.match(source, /href="\/integrations\/asana\/#capabilities"/)
   }
 
   assert.match(contactFormPage, />project requests to Asana</)
-  assert.match(formManagementPage, />Turn submissions into Asana tasks/)
   assert.match(inspectionFormPage, />Asana integration to turn failed checks into trackable Asana tasks/)
 })
