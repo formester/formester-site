@@ -50,7 +50,7 @@
         <div>
           <SectionHeader
             eyebrow="After submit"
-            title="Where the certificate link goes"
+            title="Where the TrustedForm certificate link goes"
             align="left"
             description="Lead buyers usually want the certificate link together with the lead. Formester saves it with the response and sends it on with the answers."
           />
@@ -79,8 +79,8 @@
       <div class="tf-inner tf-inner--narrow">
         <SectionHeader
           eyebrow="Before it expires"
-          title="Who has to keep the certificate"
-          description="Formester saves the link. The certificate itself stays with ActiveProspect, and it’s deleted after about 3 days unless someone with a TrustedForm account keeps it. ActiveProspect calls this retaining the certificate."
+          title="Who has to keep the TrustedForm certificate"
+          description="Formester saves the link. The certificate itself stays with ActiveProspect, and it’s deleted after about 3 days, or about 90 days if TrustedForm detects that the form was submitted. To keep it longer, someone with an ActiveProspect account has to save it. ActiveProspect calls this retaining the certificate."
         />
         <dl class="tf-keep">
           <div v-for="row in keepRows" :key="row.who">
@@ -89,8 +89,8 @@
           </div>
         </dl>
         <p class="tf-note">
-          ActiveProspect can give an account a longer window of about 90 days. You can compare its free and paid plans
-          on the
+          TrustedForm can miss a submission, so don’t count on the 90 days. Retain the certificates you need within 3
+          days. You can compare free and paid plans on the
           <a href="https://activeprospect.com/pricing/" target="_blank" rel="noopener">ActiveProspect pricing page</a>.
         </p>
       </div>
@@ -100,7 +100,7 @@
       <div class="tf-inner tf-inner--narrow">
         <SectionHeader
           eyebrow="Consent wording"
-          title="What to write next to the checkbox"
+          title="What to write next to your TrustedForm consent checkbox"
           description="The certificate shows the words your visitor saw. If those words are vague, the certificate won’t help you much."
         />
         <ul class="tf-list">
@@ -196,23 +196,23 @@ const heroButtons = [
   { id: 2, link: 'https://youtu.be/DX_un96fkro', text: 'Watch demo', type: 'Secondary' },
 ]
 
-const aboutTitle = [{ id: 1, text: 'A record of how each lead filled in your form' }]
+const aboutTitle = [{ id: 1, text: 'How TrustedForm records each lead' }]
 const aboutDescription =
   'TrustedForm is a service from ActiveProspect. It runs inside your form and makes a certificate for each visit. Insurance, solar and home service companies use it when they buy or sell leads.'
 const aboutCards = [
   {
     id: 1,
-    title: 'What it records',
+    title: 'What TrustedForm records',
     body: 'The page, the date and time, the IP address and the browser. It also saves a replay of what the person saw, clicked and typed.',
   },
   {
     id: 2,
-    title: 'How it helps you',
+    title: 'How TrustedForm helps you',
     body: 'If someone says they never asked for your call, you can look up the visit and see the consent text that was on the form when they sent it.',
   },
   {
     id: 3,
-    title: 'What it can’t do',
+    title: 'What TrustedForm can’t do',
     body: 'It doesn’t make your form follow the law by itself. Rules like the TCPA in the US depend on your consent wording and on how you contact people.',
   },
 ]
@@ -276,7 +276,7 @@ const keepRows = [
 const compareRows = [
   { name: 'Formester', builtIn: 'Yes', plan: 'Free' },
   { name: 'Growform', builtIn: 'Yes', plan: 'Professional, $139 a month' },
-  { name: 'Heyflow', builtIn: 'Yes', plan: 'Business' },
+  { name: 'Heyflow', builtIn: 'Yes', plan: 'Scale' },
   { name: 'Jotform', builtIn: 'No, according to its support team in July 2025', plan: 'None' },
 ]
 
@@ -584,12 +584,12 @@ const faqList = [
   {
     id: 1,
     header: 'Do I need an ActiveProspect account to use TrustedForm?',
-    body: 'Yes, you should have one. Formester creates the certificate link without it, but you need an account to see the full certificate and to keep it. ActiveProspect has a free plan for creating certificates and charges for keeping them.',
+    body: 'You need one to keep certificates. Formester creates the certificate link without an account, and anyone with the link can view the certificate until it expires. ActiveProspect has a free plan for creating certificates and charges for keeping them.',
   },
   {
     id: 2,
     header: 'How long does a TrustedForm certificate last?',
-    body: 'About 3 days if nobody keeps it. ActiveProspect can extend that to about 90 days for an account. If you retain the certificate, ActiveProspect keeps it for up to 5 years.',
+    body: 'About 3 days, or about 90 days if TrustedForm detects that the form was submitted. If you retain the certificate, ActiveProspect keeps it for up to 5 years.',
   },
   {
     id: 3,
@@ -598,17 +598,17 @@ const faqList = [
   },
   {
     id: 4,
-    header: 'Can I send the certificate link to my CRM?',
+    header: 'Can I send the TrustedForm certificate link to my CRM?',
     body: 'Yes, if your CRM connects to Zapier or accepts webhooks. The link is sent with the answers as TrustedForm Cert URL.',
   },
   {
     id: 5,
-    header: 'Why does a response have no certificate link?',
+    header: 'Why does a response have no TrustedForm certificate link?',
     body: 'TrustedForm has to load in the visitor’s browser. An ad blocker or a weak connection can stop it. Formester still saves the response, so you don’t lose the lead.',
   },
   {
     id: 6,
-    header: 'Does Formester work with Jornaya too?',
+    header: 'Does Formester work with Jornaya?',
     body: 'Formester has a built-in switch for TrustedForm only. Ask your lead buyer which one they accept before you set up your form.',
   },
   {
