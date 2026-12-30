@@ -124,7 +124,7 @@
         <h3 class="site-footer__col-heading">Solutions</h3>
         <ul class="site-footer__links">
           <li>
-            <NuxtLink to="/use-case/human-resource/" class="site-footer__link">HR &amp; People</NuxtLink>
+            <NuxtLink to="/templates/categories/human-resources-hr/" class="site-footer__link">HR &amp; People</NuxtLink>
           </li>
           <li>
             <NuxtLink to="/use-case/formester-for-training-and-assessments/" class="site-footer__link"

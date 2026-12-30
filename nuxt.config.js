@@ -245,6 +245,14 @@ export default defineNuxtConfig({
     '/form-management-software/': {
       redirect: { to: '/blog/best-form-management-software/', statusCode: 301 },
     },
+    // Retired Dec 2026: no visitors, and the template categories cover both topics.
+    // Static output only emits a meta-refresh; Amplify holds the real 301.
+    '/use-case/human-resource/': {
+      redirect: { to: '/templates/categories/human-resources-hr/', statusCode: 301 },
+    },
+    '/use-case/formester-for-finance/': {
+      redirect: { to: '/templates/categories/banking-and-finance/', statusCode: 301 },
+    },
     // Retired Dec 2026: a near-copy of the homepage competing with it for the same queries.
     // Static output only emits a meta-refresh; Amplify holds the real 301.
     '/forms/': {

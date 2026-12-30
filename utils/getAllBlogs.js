@@ -3,7 +3,7 @@ import { USER_COUNT, USER_COUNT_SHORT, TEAM_COUNT } from '@/constants/userCount'
 // Same exported function names/shapes as the original Strapi-backed version
 // (see plans/session-handoff.md's adapter-boundary-reuse principle) — every
 // consumer (useBlogData.js, pages/blog/[slug].vue, pages/blog/index.vue,
-// utils/getRoutes.js, pages/use-case/human-resource.vue) expects each item
+// utils/getRoutes.js) expects each item
 // as Strapi's classic `{id, attributes: {...}}` shape, so that's
 // reconstructed here rather than changing every call site.
 let cachePromise = null
