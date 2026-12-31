@@ -701,7 +701,7 @@ transition: background .15s ease;
 
 <div class="fmstr-cmp-bfg-body__row">
 <p class="fmstr-cmp-bfg-body__block-title">Plan needed</p>
-<p class="fmstr-cmp-bfg-body__p"><a href="https://www.fillout.com/pricing">Free plan covers 1,000 responses/month</a>, one of the more generous metered free plans on this list. <a href="https://www.fillout.com/pricing">Starter from $15/month billed annually</a> lifts caps and unlocks branding controls.</p>
+<p class="fmstr-cmp-bfg-body__p"><a href="https://www.fillout.com/pricing">Free plan covers 1,000 responses/month</a>, one of the more generous metered free plans on this list. <a href="https://www.fillout.com/pricing">Starter from $15/month billed annually</a> lifts caps and unlocks branding controls. If you need more free responses, compare it with Formester, a <a href="/fillout-alternative/">free Fillout alternative</a>.</p>
 </div>
 
 <p class="fmstr-cmp-bfg-body__verdict"><strong>Verdict:</strong> A strong free tier for Sheets users, and the only tool here that handles Airtable, Notion and Sheets as first-class destinations. Pick it if you've outgrown Google Forms but don't want to give up on databases.</p>

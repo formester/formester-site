@@ -315,7 +315,7 @@ publishedAt: "2026-08-20T05:15:11.734Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/fillout_fb3d4fe6ca.png" alt="Fillout homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>Fillout's free plan is unusually generous on the dimension teams care about: unlimited seats. Most free tiers allow one user, which makes collaboration impossible without paying.</p>
+<p>Fillout's free plan is unusually generous on the dimension teams care about: unlimited seats. Most free tiers allow one user, which makes collaboration impossible without paying. See <a href="/fillout-alternative/">Fillout's plans and limits next to Formester's</a>.</p>
 
 <p>It also allows 1,000 responses a month, and forms write into Airtable and Notion records, which is normally a paid capability elsewhere.</p>
 

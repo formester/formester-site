@@ -177,7 +177,7 @@ publishedAt: "2026-08-20T05:13:46.933Z"
 
 <p><strong>Best for:</strong> ops and RevOps teams that live in Airtable or Notion.</p>
 
-<p><strong>The catch:</strong> take away Airtable and Notion and the main argument for Fillout goes with them.</p>
+<p><strong>The catch:</strong> take away Airtable and Notion and the main argument for Fillout goes with them. If you use neither, see <a href="/fillout-alternative/">how Formester compares with Fillout</a>.</p>
 
 <p><strong>G2 rating:</strong> 4.6/5, from 30 reviews. A small base, consistent with a newer product.</p>
 
