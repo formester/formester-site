@@ -87,6 +87,8 @@
             You'll save a lot of time and effort by avoiding the need to visit multiple websites to gather information.
             Instead, we conveniently present everything you need in one place, making your decision-making process more
             informed!
+            <br /><br />
+            We also have <NuxtLink to="/tools/">free tools</NuxtLink> for making forms, surveys, and fillable PDFs.
           </p>
           <!-- <p>
             Use our tool to find the best form software for your needs, whether

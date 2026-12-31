@@ -241,6 +241,8 @@ const c3_cards = [
     body: 'Los formularios insertados son totalmente adaptables y se ajustan solos a celular, tableta y computadora, sin puntos de corte extra que configurar.',
     mockHtml:
       "<div style='display:flex;align-items:flex-end;gap:8px;'><div style='width:40px;height:30px;border:1px solid #d0d5dd;border-radius:5px;'></div><div style='width:22px;height:30px;border:1px solid #d0d5dd;border-radius:5px;'></div><div style='width:14px;height:24px;border:1px solid #6434d0;border-radius:4px;background:#faf8ff;'></div></div>",
+    link: '/responsive-form-builder/',
+    linkText: 'Más sobre formularios adaptables',
     icon: null,
   },
 ]

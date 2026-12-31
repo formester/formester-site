@@ -46,7 +46,7 @@ With an online form builder however there are no limits whatsoever; all types of
 
 ### 2. A mobile friendly format
 
-Creating mobile friendly online forms means that when someone visits your site on their smartphone or tablet device they'll see exactly what they expect — something readable without any unnecessary distractions detracting from its functionality.
+Creating [mobile friendly online forms](/responsive-form-builder/) means that when someone visits your site on their smartphone or tablet device they'll see exactly what they expect — something readable without any unnecessary distractions detracting from its functionality.
 
 Tools such as [Formester](/) make it super easy for you to build an online form that is not just compatible with desktop browsers but also for mobiles or tablets.
 

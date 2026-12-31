@@ -310,7 +310,7 @@ min-width: 145px;
 <div class="fmstr-cmp-bmf-body__row">
 <div>
 <p class="fmstr-cmp-bmf-body__block-title">How it handles the use case</p>
-<p class="fmstr-cmp-bmf-body__p">Mobile-responsive web, forms render correctly on phones from iPhone SE to iPad Pro. Offline support via browser cache + auto-sync (<a href="/features/offline-forms/">offline forms feature</a>).</p>
+<p class="fmstr-cmp-bmf-body__p"><a href="/responsive-form-builder/">Mobile-responsive web</a>, forms render correctly on phones from iPhone SE to iPad Pro. Offline support via browser cache + auto-sync (<a href="/features/offline-forms/">offline forms feature</a>).</p>
 </div>
 <div>
 <p class="fmstr-cmp-bmf-body__block-title">Key features</p>

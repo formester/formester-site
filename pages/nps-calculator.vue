@@ -350,6 +350,8 @@ const faqList = [
     id: 7,
     header: 'Is this NPS calculator free?',
     body: 'Yes. You don’t need an account, and the numbers you type stay in your browser.',
+    linkText: 'See our other free tools.',
+    linkUrl: '/tools/',
   },
 ]
 

@@ -124,7 +124,7 @@
         <h3 class="site-footer__col-heading">Solutions</h3>
         <ul class="site-footer__links">
           <li>
-            <NuxtLink to="/use-case/human-resource/" class="site-footer__link">HR &amp; People</NuxtLink>
+            <NuxtLink to="/templates/categories/human-resources-hr/" class="site-footer__link">HR &amp; People</NuxtLink>
           </li>
           <li>
             <NuxtLink to="/use-case/formester-for-training-and-assessments/" class="site-footer__link"
@@ -191,6 +191,9 @@
           <li><a href="https://help.formester.com/en/" class="site-footer__link">Help Center</a></li>
           <li>
             <NuxtLink to="/templates/" class="site-footer__link">1000+ Templates</NuxtLink>
+          </li>
+          <li>
+            <NuxtLink to="/tools/" class="site-footer__link">Free Tools</NuxtLink>
           </li>
         </ul>
       </div>
