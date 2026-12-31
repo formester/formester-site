@@ -123,10 +123,7 @@ const META_IMAGE = 'https://formester-strapi.s3.ap-south-1.amazonaws.com/formest
 
 // Hero
 const heroBadge = { text: 'Compare up to four tools side by side', tag: 'Tool', link: '/comparison-tool/' }
-const heroTitle = [
-  { id: 1, text: 'Compare form builders: ', highlight: false },
-  { id: 2, text: 'Formester vs the alternatives', highlight: true },
-]
+const heroTitle = [{ id: 1, text: 'Compare form builders: Formester vs the alternatives', highlight: false }]
 const heroDescription =
   'See what Formester and the most popular alternatives are each good at, then open the full comparison for the tool you use today.'
 const heroButtons = [
@@ -486,5 +483,19 @@ useJsonld([
   .vsh-table__link {
     padding-bottom: var(--space-4) !important;
   }
+}
+</style>
+
+<style scoped>
+/* Headings stay one plain font and color on this page, without the accent words. */
+:deep(h2 .sh__hl) {
+  color: inherit;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  font-family: inherit;
+  font-style: normal;
+  font-weight: inherit;
+  font-size: inherit;
+  letter-spacing: inherit;
 }
 </style>

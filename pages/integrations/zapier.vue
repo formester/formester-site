@@ -23,6 +23,11 @@
       class="page-component-item"
     />
 
+    <p class="zf-note page-component-item">
+      Moving off Zapier Forms before it shuts down on March 15, 2027?
+      <NuxtLink to="/zapier-forms-alternative/">See how to switch and keep your Zaps</NuxtLink>.
+    </p>
+
     <CardGrid
       eyebrow="Why connect them"
       description="One trigger — new form submission — and Zapier takes it anywhere."
@@ -81,22 +86,7 @@ import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_mockupHtml =
   "<div class='raw-html-embed'>\u003Cstyle>.iw{font-family:'Inter',ui-sans-serif,system-ui,sans-serif;position:relative;max-width:480px;margin:0 auto;padding-top:10px;} .iw *{box-sizing:border-box;} .iw__pair{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:18px;} .iw__logo{width:52px;height:52px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #eaecf0;box-shadow:0 2px 8px rgba(15,14,26,.06);flex-shrink:0;} .iw__logo img{width:30px;height:30px;object-fit:contain;} .iw__flow{display:flex;align-items:center;gap:5px;} .iw__dot{width:6px;height:6px;border-radius:50%;background:#9777e0;opacity:.35;animation:iwd 1.6s linear infinite;} .iw__dot:nth-child(2){animation-delay:.2s}.iw__dot:nth-child(3){animation-delay:.4s} @keyframes iwd{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}} .iw__win{background:#fff;border:1px solid #eaecf0;border-radius:14px;box-shadow:0 18px 50px rgba(15,14,26,.12);overflow:hidden;} .iw__bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#f9fafb;border-bottom:1px solid #eaecf0;} .iw__cdot{width:10px;height:10px;border-radius:50%;flex-shrink:0;} .iw__title{font-size:11px;color:#697586;margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;} @keyframes iwnew{0%,10%{opacity:0;transform:translateY(-6px)}18%,88%{opacity:1;transform:translateY(0)}97%,100%{opacity:0}} @media(max-width:600px){.iw__toast{right:-4px !important;bottom:-30px !important;}} .iw__toast{position:absolute;bottom:-28px;right:-36px;display:flex;align-items:center;gap:9px;background:#fff;border:1px solid #eaecf0;border-radius:12px;box-shadow:0 8px 24px rgba(15,14,26,.14);padding:9px 13px;font-size:12px;font-weight:600;color:#101828;animation:iwnew 5s ease-in-out infinite;} .iw__toast small{display:block;font-size:10px;font-weight:500;color:#697586;} .iw__tick{width:22px;height:22px;border-radius:7px;background:#11c15b;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;} .iw__anim{animation:iwnew 5s ease-in-out infinite;}\u003C/style><div class='iw'><div class='iw__pair'><span class='iw__logo'><img src='/formester-icon.svg' alt='Formester'/></span><span class='iw__flow'><span class='iw__dot'></span><span class='iw__dot'></span><span class='iw__dot'></span></span><span class='iw__logo'><img src='/integrations/zapier.svg' alt=''/></span></div><div class='iw__win'><div class='iw__bar'><span class='iw__cdot' style='background:#ff6058'></span><span class='iw__cdot' style='background:#ffbd2e'></span><span class='iw__cdot' style='background:#27c93f'></span><span class='iw__title'>Workflow · Zapier</span></div><div style='padding:16px 14px;'><div style='display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:12px;'><span style='width:34px;height:34px;border-radius:9px;background:#f0ebfa;display:inline-flex;align-items:center;justify-content:center;'><img src='/formester-icon.svg' alt='' style='width:19px;'/></span><svg width='26' height='10' viewBox='0 0 26 10'><path d='M0 5 H20' stroke='#9777e0' stroke-width='2' stroke-dasharray='4 4' fill='none'/><path d='M19 1 L26 5 L19 9 Z' fill='#9777e0'/></svg><span style='width:34px;height:34px;border-radius:9px;background:#fff;border:1px solid #eaecf0;display:inline-flex;align-items:center;justify-content:center;'><img src='/integrations/zapier.svg' alt='' style='width:20px;height:20px;object-fit:contain;'/></span><svg width='26' height='10' viewBox='0 0 26 10'><path d='M0 5 H20' stroke='#9777e0' stroke-width='2' stroke-dasharray='4 4' fill='none'/><path d='M19 1 L26 5 L19 9 Z' fill='#9777e0'/></svg><span style='display:inline-flex;gap:6px;'><span style='width:30px;height:30px;border-radius:8px;background:#fff;border:1px solid #eaecf0;display:inline-flex;align-items:center;justify-content:center;'><img src='/integrations/salesforce.png' alt='' style='width:17px;height:17px;object-fit:contain;'/></span><span style='width:30px;height:30px;border-radius:8px;background:#fff;border:1px solid #eaecf0;display:inline-flex;align-items:center;justify-content:center;'><img src='/integrations/notion.png' alt='' style='width:17px;height:17px;object-fit:contain;'/></span><span style='width:30px;height:30px;border-radius:8px;background:#fff;border:1px solid #eaecf0;display:inline-flex;align-items:center;justify-content:center;'><img src='/integrations/mailchimp.svg' alt='' style='width:17px;height:17px;object-fit:contain;'/></span></span></div><div class='iw__anim' style='display:flex;justify-content:space-between;align-items:center;border:1px solid #eaecf0;border-radius:8px;padding:9px 12px;font-size:11px;'><span style='color:#101828;font-weight:600;'>New submission → Zapier workflow</span><span style='display:inline-flex;font-size:9.5px;font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:3px 9px;line-height:1;'>Ran · success</span></div></div></div><div class='iw__toast'><span class='iw__tick'><svg width='13' height='13' viewBox='0 0 24 24' fill='none' stroke='#fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12l4 4L19 6'/></svg></span><span>Workflow ran<small>just now · success</small></span></div></div></div>"
-const c0_title = [
-  {
-    id: 5265,
-    text: 'Connect your forms to 8,000+ apps with ',
-    highlight: false,
-    color: '#475467',
-    bold: false,
-  },
-  {
-    id: 5264,
-    text: 'Zapier',
-    highlight: true,
-    color: '#475467',
-    bold: false,
-  },
-]
+const c0_title = [{ id: 5265, text: 'Connect your forms to 8,000+ apps with Zapier', highlight: false, color: '#475467' }]
 const c0_buttons = [
   {
     id: 1854,
@@ -452,3 +442,33 @@ useJsonld([
   },
 ])
 </script>
+
+<style scoped>
+.zf-note {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-6) 0;
+  text-align: center;
+  font-size: 16px;
+  color: var(--gray-700, #344054);
+}
+.zf-note a {
+  color: #6434d0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+</style>
+
+<style scoped>
+/* Headings stay one plain font and color on this page, without the accent words. */
+:deep(h2 .sh__hl) {
+  color: inherit;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  font-family: inherit;
+  font-style: normal;
+  font-weight: inherit;
+  font-size: inherit;
+  letter-spacing: inherit;
+}
+</style>
