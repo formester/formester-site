@@ -202,7 +202,7 @@ publishedAt: "2024-09-02T01:23:06.927Z"
 <div class="pros"><strong>Pros</strong><ul><li>Unlimited seats on every plan.</li><li>Approvals and PDFs without paying.</li></ul></div>
 <div class="cons"><strong>Cons</strong><ul><li>Unlimited responses cost $75 a month.</li><li>The pricing page doesn't list HIPAA.</li></ul></div>
 </div>
-<p><strong>Bottom line:</strong> pick Fillout if you get up to 2,000 responses a month and want the lowest price.</p>
+<p><strong>Bottom line:</strong> pick Fillout if you get up to 2,000 responses a month and want the lowest price. If you expect more than that, see Formester as a <a href="/fillout-alternative/">Fillout alternative</a>.</p>
 </div>
 
 <div class="rank" id="pandadoc">

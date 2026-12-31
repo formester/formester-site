@@ -258,7 +258,7 @@ publishedAt: "2026-08-20T05:15:28.068Z"
 
 <p><strong>Best for:</strong> teams that keep leads in HubSpot, Airtable or Notion and get fewer than 1,000 a month.</p>
 
-<p><strong>The catch:</strong> Fillout only shows unfinished submissions and drop-off rates on Business, at $89 a month.</p>
+<p><strong>The catch:</strong> Fillout only shows unfinished submissions and drop-off rates on Business, at $89 a month. If that costs too much, look at Formester as a <a href="/fillout-alternative/">Fillout alternative for lead generation forms</a>.</p>
 
 <h2>6. forms.app, unlimited responses on up to 5 free forms</h2>
 

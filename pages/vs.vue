@@ -182,7 +182,7 @@ const glanceRows = [
   {
     tool: 'Fillout',
     goodFor: 'Forms that read and write data in Airtable, Notion, and similar databases.',
-    watchFor: 'Plans cap monthly responses, and there is no offline mode for field work.',
+    watchFor: 'Plans below Business cap monthly responses, and removing Fillout branding starts at $40 a month.',
     link: '/fillout-alternative/',
     linkText: 'Formester vs Fillout',
   },

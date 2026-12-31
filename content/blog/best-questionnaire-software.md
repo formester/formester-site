@@ -384,7 +384,7 @@ publishedAt: "2026-08-20T05:14:54.996Z"
 
 <p><img src="https://formester-strapi.s3.ap-south-1.amazonaws.com/fillout_d14627e722.png" alt="Fillout homepage hero screenshot" style="width:100%;max-width:900px;height:auto;border-radius:8px;border:1px solid #e5e7eb;margin:16px 0;" loading="lazy" /></p>
 
-<p>Fillout suits questionnaires whose answers need to live in a database rather than a spreadsheet. It writes into Airtable and Notion records and updates existing rows, which turns a questionnaire into a data-entry workflow.</p>
+<p>Fillout suits questionnaires whose answers need to live in a database rather than a spreadsheet. It writes into Airtable and Notion records and updates existing rows, which turns a questionnaire into a data-entry workflow. If you need more than 1,000 free responses a month, see our <a href="/fillout-alternative/">Fillout alternative page</a>.</p>
 
 <p>Multi-step forms with progress bars are the default, which is the right shape for anything long, and the free plan covers 1,000 responses a month with unlimited seats.</p>
 

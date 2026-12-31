@@ -301,7 +301,7 @@ publishedAt: "2026-08-20T05:12:41.524Z"
 
 <p><strong>Best for:</strong> operations and product teams whose source of truth is Airtable or Notion.</p>
 
-<p><strong>The catch:</strong> take away those two databases and Fillout becomes an ordinary form builder on a list that already has several.</p>
+<p><strong>The catch:</strong> take away those two databases and Fillout becomes an ordinary form builder on a list that already has several. Our <a href="/fillout-alternative/">Formester and Fillout comparison</a> covers the other differences.</p>
 
 <p><strong>G2 rating:</strong> 4.6/5, from 30 reviews. A small base, consistent with a newer product.</p>
 

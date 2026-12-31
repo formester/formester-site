@@ -53961,7 +53961,7 @@ export const formBuilders = [
           },
           {
             "id": 15798,
-            "value": "No",
+            "value": "-",
             "feature": {
               "id": 178,
               "title": "Offline Forms",
@@ -54213,7 +54213,7 @@ export const formBuilders = [
           },
           {
             "id": 15826,
-            "value": "Yes",
+            "value": "Through Zapier",
             "feature": {
               "id": 69,
               "title": "PayPal Integration",
@@ -54222,7 +54222,7 @@ export const formBuilders = [
           },
           {
             "id": 15828,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 70,
               "title": "Stripe Integration",
@@ -54231,7 +54231,7 @@ export const formBuilders = [
           },
           {
             "id": 15829,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 71,
               "title": "Square Integration",
@@ -54294,7 +54294,7 @@ export const formBuilders = [
           },
           {
             "id": 15838,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 194,
               "title": "Pipedrive Integration",
@@ -54348,7 +54348,7 @@ export const formBuilders = [
           },
           {
             "id": 15842,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 200,
               "title": "Discord Integration",
@@ -54483,7 +54483,7 @@ export const formBuilders = [
           },
           {
             "id": 15855,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 68,
               "title": "Meta Pixel Integration",
@@ -54528,7 +54528,7 @@ export const formBuilders = [
           },
           {
             "id": 15865,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 142,
               "title": "Email Autoresponder",
@@ -54663,7 +54663,7 @@ export const formBuilders = [
           },
           {
             "id": 15890,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 144,
               "title": "2-Factor Authentication",
@@ -54931,7 +54931,7 @@ export const formBuilders = [
           },
           {
             "id": 16019,
-            "value": "No",
+            "value": "-",
             "feature": {
               "id": 178,
               "title": "Offline Forms",
@@ -55183,7 +55183,7 @@ export const formBuilders = [
           },
           {
             "id": 16045,
-            "value": "Yes",
+            "value": "Through Zapier",
             "feature": {
               "id": 69,
               "title": "PayPal Integration",
@@ -55192,7 +55192,7 @@ export const formBuilders = [
           },
           {
             "id": 16046,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 70,
               "title": "Stripe Integration",
@@ -55201,7 +55201,7 @@ export const formBuilders = [
           },
           {
             "id": 16047,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 71,
               "title": "Square Integration",
@@ -55264,7 +55264,7 @@ export const formBuilders = [
           },
           {
             "id": 16055,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 194,
               "title": "Pipedrive Integration",
@@ -55318,7 +55318,7 @@ export const formBuilders = [
           },
           {
             "id": 16056,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 200,
               "title": "Discord Integration",
@@ -55453,7 +55453,7 @@ export const formBuilders = [
           },
           {
             "id": 16075,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 68,
               "title": "Meta Pixel Integration",
@@ -55633,7 +55633,7 @@ export const formBuilders = [
           },
           {
             "id": 16098,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 144,
               "title": "2-Factor Authentication",
@@ -55901,7 +55901,7 @@ export const formBuilders = [
           },
           {
             "id": 15693,
-            "value": "No",
+            "value": "-",
             "feature": {
               "id": 178,
               "title": "Offline Forms",
@@ -56153,7 +56153,7 @@ export const formBuilders = [
           },
           {
             "id": 15730,
-            "value": "Yes",
+            "value": "Through Zapier",
             "feature": {
               "id": 69,
               "title": "PayPal Integration",
@@ -56162,7 +56162,7 @@ export const formBuilders = [
           },
           {
             "id": 15717,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 70,
               "title": "Stripe Integration",
@@ -56171,7 +56171,7 @@ export const formBuilders = [
           },
           {
             "id": 15718,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 71,
               "title": "Square Integration",
@@ -56234,7 +56234,7 @@ export const formBuilders = [
           },
           {
             "id": 15723,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 194,
               "title": "Pipedrive Integration",
@@ -56288,7 +56288,7 @@ export const formBuilders = [
           },
           {
             "id": 15757,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 200,
               "title": "Discord Integration",
@@ -56423,7 +56423,7 @@ export const formBuilders = [
           },
           {
             "id": 15747,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 68,
               "title": "Meta Pixel Integration",
@@ -56603,7 +56603,7 @@ export const formBuilders = [
           },
           {
             "id": 15778,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 144,
               "title": "2-Factor Authentication",
@@ -56871,7 +56871,7 @@ export const formBuilders = [
           },
           {
             "id": 15910,
-            "value": "No",
+            "value": "-",
             "feature": {
               "id": 178,
               "title": "Offline Forms",
@@ -57123,7 +57123,7 @@ export const formBuilders = [
           },
           {
             "id": 15936,
-            "value": "Yes",
+            "value": "Through Zapier",
             "feature": {
               "id": 69,
               "title": "PayPal Integration",
@@ -57132,7 +57132,7 @@ export const formBuilders = [
           },
           {
             "id": 15937,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 70,
               "title": "Stripe Integration",
@@ -57141,7 +57141,7 @@ export const formBuilders = [
           },
           {
             "id": 15939,
-            "value": "Yes",
+            "value": "No",
             "feature": {
               "id": 71,
               "title": "Square Integration",
@@ -57204,7 +57204,7 @@ export const formBuilders = [
           },
           {
             "id": 15946,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 194,
               "title": "Pipedrive Integration",
@@ -57258,7 +57258,7 @@ export const formBuilders = [
           },
           {
             "id": 15955,
-            "value": "No",
+            "value": "Yes",
             "feature": {
               "id": 200,
               "title": "Discord Integration",
@@ -57573,7 +57573,7 @@ export const formBuilders = [
           },
           {
             "id": 15990,
-            "value": "-",
+            "value": "Yes",
             "feature": {
               "id": 144,
               "title": "2-Factor Authentication",
@@ -57629,7 +57629,7 @@ export const formBuilders = [
       }
     ],
     "createdAt": "2024-07-17T02:42:24.617Z",
-    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "updatedAt": "2026-12-31T00:00:00.000Z",
     "publishedAt": "2024-07-17T02:42:27.411Z"
   },
   {
