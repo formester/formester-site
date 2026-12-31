@@ -173,7 +173,10 @@
       <p>
         Your use of the Service is at your sole risk. The service is provided on an "as is" and "as available" basis.
       </p>
-      <p>Technical support is only provided to paying account holders and is only available via email.</p>
+      <p>
+        General support is available to all users by chat and email. Priority support is available on some paid plans, as
+        listed on our <nuxt-link to="/pricing/">pricing page</nuxt-link>.
+      </p>
       <p>
         You understand that Formester uses third party vendors and hosting partners to provide the necessary hardware,
         software, networking, storage, and related technology required to run the Service.
