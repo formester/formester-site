@@ -215,6 +215,7 @@ export default {
     tryAnother: 'Neues Formular',
     saveNote: 'Noch kein Konto? Speichern Sie Ihr Formular und bearbeiten Sie es kostenlos weiter.',
     saveCta: 'Formular kostenlos speichern',
+    quizPreviewNote: 'Vorschau. Sende den Test ab, um hier deine Punktzahl zu sehen. Antworten und Punktzahl werden nicht gespeichert.',
     previewTitle: 'Formularvorschau',
     error: 'Ihr Formular konnte nicht erstellt werden. Bitte versuchen Sie es erneut.',
     uploadErrors: {

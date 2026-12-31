@@ -3,7 +3,7 @@
     <AiHero
       :title="heroTitle"
       :description="heroDescription"
-      type="Form"
+      type="Score Quiz"
       buttonText="Generar preguntas"
       placeholder="Pega apuntes de clase, un fragmento de una política o material de una capacitación. Generamos las preguntas a partir de lo que pegaste, no de lo que suponemos que es el tema."
       :suggestions="heroSuggestions"

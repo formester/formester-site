@@ -168,6 +168,10 @@
             </div>
           </div>
 
+          <p v-if="apiType === 'score_quiz'" class="quiz-preview-note">
+            {{ m.aiHero.quizPreviewNote }}
+          </p>
+
           <!-- Live form preview via iframe -->
           <iframe
             :src="surveyUrl"
@@ -965,6 +969,14 @@ const editUrl = computed(() => {
   .toolbar-title { order: 3; flex-basis: 100%; text-align: left; }
   .toolbar-actions { margin-left: auto; }
   .toolbar-save-note { display: none; }
+}
+
+.quiz-preview-note {
+  margin: 0;
+  padding: 8px 16px;
+  color: var(--clr-text-secondary);
+  font-size: 14px;
+  text-align: center;
 }
 
 .result-iframe {

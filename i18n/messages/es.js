@@ -215,6 +215,7 @@ export default {
     tryAnother: 'Probar otro',
     saveNote: '¿Aún no tienes cuenta? Guarda tu formulario y sigue editándolo gratis.',
     saveCta: 'Guardar este formulario gratis',
+    quizPreviewNote: 'Vista previa. Envía el test para ver tu puntuación aquí. Tus respuestas y tu puntuación no se guardarán.',
     previewTitle: 'Vista previa del formulario',
     error: 'No pudimos generar tu formulario. Inténtalo de nuevo.',
     uploadErrors: {

@@ -212,6 +212,7 @@ export default {
     tryAnother: 'Essayer autre chose',
     saveNote: 'Pas encore de compte ? Enregistrez votre formulaire et continuez à le modifier gratuitement.',
     saveCta: 'Enregistrer ce formulaire gratuitement',
+    quizPreviewNote: 'Aperçu. Envoyez vos réponses pour voir votre score ici. Vos réponses et votre score ne seront pas enregistrés.',
     previewTitle: 'Aperçu du formulaire',
     error: 'Impossible de générer votre formulaire. Veuillez réessayer.',
     uploadErrors: {
