@@ -389,7 +389,7 @@ const c0_integrations = [
     id: 100,
     name: 'Make',
     description:
-      'Crea automatizaciones visuales de varios pasos que envían los datos de tus formularios a más de 2.000 apps.',
+      'Crea automatizaciones visuales de varios pasos que envían los datos de tus formularios a más de 3.500 apps.',
     link: lp('/integrations/make/'),
     category: 'Automatización y desarrolladores',
     badge: null,

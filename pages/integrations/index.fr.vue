@@ -390,7 +390,7 @@ const c0_integrations = [
     id: 100,
     name: 'Make',
     description:
-      'Créez des automatisations visuelles en plusieurs étapes qui envoient vos données vers plus de 2 000 applis.',
+      'Créez des automatisations visuelles en plusieurs étapes qui envoient vos données vers plus de 3 500 applis.',
     link: lp('/integrations/make/'),
     category: 'Automatisation et développeurs',
     badge: null,

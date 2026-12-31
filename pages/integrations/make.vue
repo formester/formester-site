@@ -2,7 +2,7 @@
   <div>
     <HeroV2
       :description="c0_description"
-      trustText="✓ 2,000+ apps · ✓ No code required · ✓ Visual scenario builder"
+      trustText="✓ 3,500+ apps · ✓ No code · ✓ No webhook URL to copy"
       blobColorA="#f5eeff"
       blobColorB="#f1ebff"
       blobColorC="#f4efff"
@@ -25,7 +25,7 @@
 
     <CardGrid
       eyebrow="Why connect them"
-      description="One trigger — new form submission — and Make routes it anywhere with a visual scenario."
+      description="A new submission starts your Make scenario, and Make sends the answers wherever you need them."
       columns="2"
       :title="c2_title"
       :cards="c2_cards"
@@ -34,8 +34,8 @@
 
     <StickyStepsSection
       badge="How it works"
-      heading="Connect Make in 3 steps"
-      description="Set up once — every future submission triggers your workflow automatically."
+      heading="Connect Formester to Make in 4 steps"
+      description="You set everything up in Make. There's nothing to turn on in Formester."
       background="#f9fafb"
       :steps="c3_steps"
       :buttons="c3_buttons"
@@ -60,8 +60,8 @@
 
     <CtaDark
       badge="Free to start"
-      heading="Automate everything after submit"
-      description="Connect Make and your form data goes wherever your team works."
+      heading="Send your next submission to Make"
+      description="Build a form, connect it to Make, and pass each new submission to the apps you use."
       :buttons="c7_buttons"
       class="page-component-item"
     />
@@ -80,13 +80,13 @@ import TestimonialWall from '@/components/v2/TestimonialWall.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_description =
-  'Use Formester as a Make trigger and send form submissions into 2,000+ apps — CRMs, spreadsheets, email tools, project boards — with a visual, no-code scenario builder.'
+  'Find the Formester app in Make, pick a form, and every new submission starts your scenario. Send the answers to your CRM, spreadsheet, email tool or any of 3,500+ apps, with no code.'
 const c0_mockupHtml =
   "<div class='raw-html-embed'>\u003Cstyle>.iw{font-family:'Inter',ui-sans-serif,system-ui,sans-serif;position:relative;max-width:480px;margin:0 auto;padding-top:10px;} .iw *{box-sizing:border-box;} .iw__pair{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:18px;} .iw__logo{width:52px;height:52px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #eaecf0;box-shadow:0 2px 8px rgba(15,14,26,.06);flex-shrink:0;} .iw__logo img{width:30px;height:30px;object-fit:contain;} .iw__flow{display:flex;align-items:center;gap:5px;} .iw__dot{width:6px;height:6px;border-radius:50%;background:#9777e0;opacity:.35;animation:iwd 1.6s linear infinite;} .iw__dot:nth-child(2){animation-delay:.2s}.iw__dot:nth-child(3){animation-delay:.4s} @keyframes iwd{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}} .iw__win{background:#fff;border:1px solid #eaecf0;border-radius:14px;box-shadow:0 18px 50px rgba(15,14,26,.12);overflow:hidden;} .iw__bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#f9fafb;border-bottom:1px solid #eaecf0;} .iw__cdot{width:10px;height:10px;border-radius:50%;flex-shrink:0;} .iw__title{font-size:11px;color:#697586;margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;} @keyframes iwnew{0%,10%{opacity:0;transform:translateY(-6px)}18%,88%{opacity:1;transform:translateY(0)}97%,100%{opacity:0}} @media(max-width:600px){.iw__toast{right:-4px !important;bottom:-30px !important;}} .iw__toast{position:absolute;bottom:-28px;right:-36px;display:flex;align-items:center;gap:9px;background:#fff;border:1px solid #eaecf0;border-radius:12px;box-shadow:0 8px 24px rgba(15,14,26,.14);padding:9px 13px;font-size:12px;font-weight:600;color:#101828;animation:iwnew 5s ease-in-out infinite;} .iw__toast small{display:block;font-size:10px;font-weight:500;color:#697586;} .iw__tick{width:22px;height:22px;border-radius:7px;background:#11c15b;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;} .iw__anim{animation:iwnew 5s ease-in-out infinite;}\u003C/style><div class='iw'><div class='iw__pair'><span class='iw__logo'><img src='/formester-icon.svg' alt='Formester'/></span><span class='iw__flow'><span class='iw__dot'></span><span class='iw__dot'></span><span class='iw__dot'></span></span><span class='iw__logo'><img src='https://formester-strapi.s3.ap-south-1.amazonaws.com/thumbnail_make_logo_acdfd09214.png?updatedAt=2026-07-21T19%3A05%3A09.378Z' alt=''/></span></div><div class='iw__win'><div class='iw__bar'><span class='iw__cdot' style='background:#ff6058'></span><span class='iw__cdot' style='background:#ffbd2e'></span><span class='iw__cdot' style='background:#27c93f'></span><span class='iw__title'>Workflow · Make</span></div><div style='padding:16px 14px;'><div style='display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:12px;'><span style='width:34px;height:34px;border-radius:9px;background:#f0ebfa;display:inline-flex;align-items:center;justify-content:center;'><img src='/formester-icon.svg' alt='' style='width:19px;'/></span><svg width='26' height='10' viewBox='0 0 26 10'><path d='M0 5 H20' stroke='#9777e0' stroke-width='2' stroke-dasharray='4 4' fill='none'/><path d='M19 1 L26 5 L19 9 Z' fill='#9777e0'/></svg><span style='width:34px;height:34px;border-radius:9px;background:#fff;border:1px solid #eaecf0;display:inline-flex;align-items:center;justify-content:center;'><img src='https://formester-strapi.s3.ap-south-1.amazonaws.com/thumbnail_make_logo_acdfd09214.png?updatedAt=2026-07-21T19%3A05%3A09.378Z' alt='' style='width:20px;height:20px;object-fit:contain;'/></span><svg width='26' height='10' viewBox='0 0 26 10'><path d='M0 5 H20' stroke='#9777e0' stroke-width='2' stroke-dasharray='4 4' fill='none'/><path d='M19 1 L26 5 L19 9 Z' fill='#9777e0'/></svg><span style='display:inline-flex;gap:6px;'><span style='width:30px;height:30px;border-radius:8px;background:#fff;border:1px solid #eaecf0;display:inline-flex;align-items:center;justify-content:center;'><img src='/integrations/salesforce.png' alt='' style='width:17px;height:17px;object-fit:contain;'/></span><span style='width:30px;height:30px;border-radius:8px;background:#fff;border:1px solid #eaecf0;display:inline-flex;align-items:center;justify-content:center;'><img src='/integrations/notion.png' alt='' style='width:17px;height:17px;object-fit:contain;'/></span><span style='width:30px;height:30px;border-radius:8px;background:#fff;border:1px solid #eaecf0;display:inline-flex;align-items:center;justify-content:center;'><img src='/integrations/mailchimp.svg' alt='' style='width:17px;height:17px;object-fit:contain;'/></span></span></div><div class='iw__anim' style='display:flex;justify-content:space-between;align-items:center;border:1px solid #eaecf0;border-radius:8px;padding:9px 12px;font-size:11px;'><span style='color:#101828;font-weight:600;'>New submission → Make workflow</span><span style='display:inline-flex;font-size:9.5px;font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:3px 9px;line-height:1;'>Ran · success</span></div></div></div><div class='iw__toast'><span class='iw__tick'><svg width='13' height='13' viewBox='0 0 24 24' fill='none' stroke='#fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12l4 4L19 6'/></svg></span><span>Workflow ran<small>just now · success</small></span></div></div></div>"
 const c0_title = [
   {
     id: 5788,
-    text: 'Connect your forms to 2,000+ apps with ',
+    text: 'Connect your forms to 3,500+ apps with ',
     highlight: false,
     color: '#475467',
     bold: false,
@@ -102,7 +102,7 @@ const c0_title = [
 const c0_buttons = [
   {
     id: 2020,
-    link: 'https://help.formester.com/en/article/how-to-connect-formester-forms-to-makecom-1aiw521/?bust=1784702087939',
+    link: 'https://help.formester.com/en/article/how-to-connect-formester-forms-to-makecom-1aiw521/',
     text: 'Read the setup guide',
     type: 'Primary',
     showArrow: true,
@@ -145,8 +145,8 @@ const c2_cards = [
     id: 995,
     tag: 'Reach',
     tagColor: 'violet',
-    title: '2,000+ apps',
-    body: 'Salesforce, Notion, Airtable, monday.com, HubSpot — if your team uses it, a Make scenario can feed it.',
+    title: '3,500+ apps',
+    body: 'Send submissions to Salesforce, Notion, Airtable, monday.com, HubSpot and the other apps on Make.',
     mockHtml: null,
     icon: null,
   },
@@ -155,7 +155,7 @@ const c2_cards = [
     tag: 'Mapping',
     tagColor: 'blue',
     title: 'Fields where you want them',
-    body: 'Map each form field to the destination app’s fields visually as you build the scenario.',
+    body: 'Your form’s questions show up in Make once you pick the form, so you can match each one to a field in the next app.',
     mockHtml: null,
     icon: null,
   },
@@ -164,16 +164,16 @@ const c2_cards = [
     tag: 'Multi-step',
     tagColor: 'green',
     title: 'Chain modules together',
-    body: 'One submission can create a CRM lead, post to Slack, and add a spreadsheet row — in a single scenario.',
+    body: 'One submission can create a CRM lead, post to Slack and add a spreadsheet row in the same scenario.',
     mockHtml: null,
     icon: null,
   },
   {
     id: 997,
-    tag: 'No code',
+    tag: 'Easy setup',
     tagColor: 'amber',
-    title: 'Point, click, automate',
-    body: 'Build, branch, and test the whole workflow visually in Make — no developers required.',
+    title: 'No API keys or webhook URLs',
+    body: 'Sign in to Formester from Make and approve access. Make sets up the connection for you.',
     mockHtml: null,
     icon: null,
   },
@@ -181,29 +181,38 @@ const c2_cards = [
 const c3_steps = [
   {
     id: 400,
-    title: 'Pick an app and workflow',
+    title: 'Add Formester to a scenario',
     description:
-      'In your form’s Automate tab, add the Make integration, then choose the app and workflow you want to trigger.',
+      'In Make, create a scenario and click the plus button. Search for Formester, then choose Watch New Submissions.',
     rawHtml:
-      "<div class='raw-html-embed'><div style='font-family:Inter,ui-sans-serif,system-ui,sans-serif;max-width:320px;'><div style='display:flex;gap:14px;font-size:10px;color:#697586;padding:0 4px 7px;'><span>Autoresponder</span><span style='color:#6434d0;font-weight:700;border-bottom:2px solid #6434d0;padding-bottom:5px;'>Integrations</span><span>Webhooks</span></div><div style='border:1px solid #eaecf0;border-radius:10px;background:#fff;box-shadow:0 4px 14px rgba(15,14,26,.06);overflow:hidden;'><div style='display:flex;align-items:center;gap:8px;padding:11px 13px 4px;'><img src='https://formester-strapi.s3.ap-south-1.amazonaws.com/thumbnail_make_logo_acdfd09214.png?updatedAt=2026-07-21T19%3A05%3A09.378Z' alt='' style='width:20px;height:20px;object-fit:contain;'/><span style='font-size:12.5px;font-weight:700;color:#101828;'>Make</span></div><div style='padding:0 13px 10px;font-size:10.5px;color:#697586;line-height:1.45;'>Build custom automations and integrations with apps.</div><div style='display:flex;justify-content:flex-end;border-top:1px solid #f2f4f7;padding:9px 13px;font-size:10.5px;'><span style='color:#6434d0;font-weight:700;'>+ Add integration</span></div></div></div></div>",
+      "<div class='raw-html-embed'><div style='font-family:Inter,ui-sans-serif,system-ui,sans-serif;max-width:320px;'><div style='border:1px solid #eaecf0;border-radius:10px;background:#fff;box-shadow:0 4px 14px rgba(15,14,26,.06);padding:13px;'><div style='font-size:10.5px;color:#475467;border:1px solid #d0d5dd;border-radius:8px;padding:7px 10px;'>Formester</div><div style='display:flex;align-items:center;gap:8px;padding:11px 2px 7px;'><img src='/formester-icon.svg' alt='' style='width:20px;height:20px;object-fit:contain;'/><span style='font-size:12.5px;font-weight:700;color:#101828;'>Formester</span></div><div style='font-size:10.5px;font-weight:600;color:#6434d0;background:#f5f2fd;border:1px solid #d9ccf5;border-radius:8px;padding:7px 10px;margin:5px 0;'>Watch New Submissions</div><div style='font-size:10.5px;color:#475467;background:#f9fafb;border:1px solid #eaecf0;border-radius:8px;padding:7px 10px;'>List Forms</div></div></div></div>",
     image: null,
   },
   {
     id: 401,
-    title: 'Build the scenario',
+    title: 'Connect your account and pick a form',
     description:
-      'Sign in to Make, create a scenario with Formester as the trigger, select your form, then add the destination module and map your fields.',
+      'Create a connection and approve access to your Formester account. Then choose the form you want to use.',
     rawHtml:
-      "<div class='raw-html-embed'><div style='font-family:Inter,ui-sans-serif,system-ui,sans-serif;max-width:320px;'><div style='border:1px solid #eaecf0;border-radius:10px;background:#fff;box-shadow:0 4px 14px rgba(15,14,26,.06);padding:13px;'><div style='font-size:11px;font-weight:700;color:#101828;'>scenario editor</div><div style='display:flex;align-items:center;gap:8px;font-size:10.5px;padding:7px 10px;background:#f9fafb;border:1px solid #eaecf0;border-radius:8px;margin:5px 0;'><span style='font-weight:600;color:#101828;'>Trigger</span><span style='color:#9777e0;'>→</span><span style='color:#475467;'>Formester — New submission</span></div><div style='display:flex;align-items:center;gap:8px;font-size:10.5px;padding:7px 10px;background:#f9fafb;border:1px solid #eaecf0;border-radius:8px;margin:5px 0;'><span style='font-weight:600;color:#101828;'>Action</span><span style='color:#9777e0;'>→</span><span style='color:#475467;'>Salesforce — Create lead</span></div><div style='display:flex;align-items:center;gap:8px;font-size:10.5px;padding:7px 10px;background:#f9fafb;border:1px solid #eaecf0;border-radius:8px;margin:5px 0;'><span style='font-weight:600;color:#101828;'>Full name</span><span style='color:#9777e0;'>→</span><span style='color:#475467;'>Lead name</span></div><div style='margin-top:11px;'><span style='font-size:10.5px;font-weight:700;color:#fff;background:#6434d0;border-radius:7px;padding:7px 16px;line-height:1;'>Test scenario</span></div></div></div></div>",
+      "<div class='raw-html-embed'><div style='font-family:Inter,ui-sans-serif,system-ui,sans-serif;max-width:320px;'><div style='border:1px solid #eaecf0;border-radius:10px;background:#fff;box-shadow:0 4px 14px rgba(15,14,26,.06);padding:13px;'><div style='font-size:11px;font-weight:700;color:#101828;'>Watch New Submissions</div><div style='font-size:10px;font-weight:600;color:#344054;margin:9px 0 4px;'>Connection</div><div style='font-size:10.5px;color:#475467;border:1px solid #d0d5dd;border-radius:8px;padding:7px 10px;'>Formester submissions</div><div style='font-size:10px;font-weight:600;color:#344054;margin:9px 0 4px;'>Form</div><div style='font-size:10.5px;color:#475467;border:1px solid #d0d5dd;border-radius:8px;padding:7px 10px;'>Contact form</div></div></div></div>",
     image: null,
   },
   {
     id: 402,
-    title: 'Test, publish, and switch it on',
+    title: 'Add the next app and match the fields',
     description:
-      'Run the scenario once to confirm data flows, then publish in Formester and turn the scenario on in Make.',
+      'Add the app that should get the data, such as Google Sheets or Salesforce, and choose which answer goes in which field.',
     rawHtml:
-      "<div class='raw-html-embed'><div style='font-family:Inter,ui-sans-serif,system-ui,sans-serif;max-width:320px;'><div style='display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:7px 13px;'><svg width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12l4 4L19 6'/></svg>scenario on — workflow live</div></div></div>",
+      "<div class='raw-html-embed'><div style='font-family:Inter,ui-sans-serif,system-ui,sans-serif;max-width:320px;'><div style='border:1px solid #eaecf0;border-radius:10px;background:#fff;box-shadow:0 4px 14px rgba(15,14,26,.06);padding:13px;'><div style='font-size:11px;font-weight:700;color:#101828;'>Salesforce: create a lead</div><div style='display:flex;align-items:center;gap:8px;font-size:10.5px;padding:7px 10px;background:#f9fafb;border:1px solid #eaecf0;border-radius:8px;margin:5px 0;'><span style='font-weight:600;color:#101828;'>Full name</span><span style='color:#9777e0;'>→</span><span style='color:#475467;'>Lead name</span></div><div style='display:flex;align-items:center;gap:8px;font-size:10.5px;padding:7px 10px;background:#f9fafb;border:1px solid #eaecf0;border-radius:8px;margin:5px 0;'><span style='font-weight:600;color:#101828;'>Email</span><span style='color:#9777e0;'>→</span><span style='color:#475467;'>Lead email</span></div><div style='display:flex;align-items:center;gap:8px;font-size:10.5px;padding:7px 10px;background:#f9fafb;border:1px solid #eaecf0;border-radius:8px;margin:5px 0;'><span style='font-weight:600;color:#101828;'>Company</span><span style='color:#9777e0;'>→</span><span style='color:#475467;'>Lead company</span></div></div></div></div>",
+    image: null,
+  },
+  {
+    id: 403,
+    title: 'Test it, then turn it on',
+    description:
+      'Click Run once in Make and submit a test entry on your form. If the data arrives, turn the scenario on.',
+    rawHtml:
+      "<div class='raw-html-embed'><div style='font-family:Inter,ui-sans-serif,system-ui,sans-serif;max-width:320px;'><div style='display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:700;color:#027a48;background:#ecfdf3;border-radius:999px;padding:7px 13px;'><svg width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12l4 4L19 6'/></svg>Scenario is on</div></div></div>",
     image: null,
   },
 ]
@@ -270,35 +279,42 @@ const c6_faqList = [
   {
     id: 3504,
     header: 'What does the Make integration do?',
-    body: 'It uses Formester as a Make trigger, so every new form submission can start scenarios across 2,000+ connected apps — CRMs, spreadsheets, email tools, and more.',
+    body: 'It starts a Make scenario each time someone submits your form. The scenario can then send the answers to any of the 3,500+ apps on Make, such as a CRM, a spreadsheet or an email tool.',
     body_markdown: '',
     list: [],
   },
   {
     id: 3505,
-    header: 'How do I set up a scenario with Formester?',
-    body: 'From the Automate tab, choose Make, then in Make create a scenario with Formester as the trigger, select your form, map fields, test, and turn it on.',
+    header: 'How do I connect Formester to Make?',
+    body: 'In Make, create a scenario, search for Formester and choose Watch New Submissions. Approve access to your Formester account, pick a form, add the app that should get the data, then test the scenario and turn it on.',
+    body_markdown: '',
+    list: [],
+  },
+  {
+    id: 3509,
+    header: 'Do I need to set anything up in Formester?',
+    body: 'No. You need a published form, and the rest happens in Make. There is no webhook URL or API key to copy.',
     body_markdown: '',
     list: [],
   },
   {
     id: 3508,
     header: 'Can one submission trigger multiple actions?',
-    body: 'Yes — a Make scenario can run several modules from one submission, like creating a lead, sending an email, and adding a spreadsheet row.',
+    body: 'Yes. One scenario can create a lead, send an email and add a spreadsheet row from the same submission.',
     body_markdown: '',
     list: [],
   },
   {
     id: 3507,
     header: 'What if my scenario stops running?',
-    body: 'Check the scenario’s status and execution history in Make, and confirm the form’s integration is published in Formester. Submissions always stay stored in Formester.',
+    body: 'Check that the scenario is on, then look at its history in Make for errors. If the Formester connection has stopped working, delete it and create a new one. Your submissions stay saved in Formester either way.',
     body_markdown: '',
     list: [],
   },
   {
     id: 3506,
     header: 'What is Formester?',
-    body: 'Formester is an online form builder for creating forms, surveys, and quizzes with a drag-and-drop editor or AI. It connects with the tools your team already uses — Google Sheets, Slack, HubSpot, Make, and more — so your form data flows wherever you need it.',
+    body: 'Formester is an online form builder for forms, surveys and quizzes. You can build one with drag and drop or with AI, and send the answers to tools like Google Sheets, Slack, HubSpot and Make.',
     body_markdown: '',
     list: [],
   },
@@ -321,7 +337,7 @@ const c7_buttons = [
 ]
 
 useHead({
-  title: 'Make Integration — Connect Forms to 2,000+ Apps | Formester',
+  title: 'Make.com Form Integration: Connect 3,500+ Apps | Formester',
   link: [
     {
       hid: 'canonical',
@@ -332,18 +348,18 @@ useHead({
   meta: [
     {
       property: 'article:modified_time',
-      content: '2026-07-22T06:46:52.175Z',
+      content: '2026-12-31T00:00:00.000Z',
     },
     {
       hid: 'description',
       name: 'description',
       content:
-        'Use form submissions to trigger Make scenarios across 2,000+ apps. No code, visual field mapping included — connect Formester to Make in minutes.',
+        'Start a Make scenario from every form submission and send the answers to 3,500+ apps. Connect Formester in 4 steps, with no code or webhook URLs.',
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'Make Integration — Connect Forms to 2,000+ Apps | Formester',
+      content: 'Make.com Form Integration: Connect 3,500+ Apps | Formester',
     },
     {
       hid: 'og:type',
@@ -358,13 +374,13 @@ useHead({
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'Make Integration — Connect Forms to 2,000+ Apps | Formester',
+      content: 'Make.com Form Integration: Connect 3,500+ Apps | Formester',
     },
     {
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Use form submissions to trigger Make scenarios across 2,000+ apps. No code, visual field mapping included — connect Formester to Make in minutes.',
+        'Start a Make scenario from every form submission and send the answers to 3,500+ apps. Connect Formester in 4 steps, with no code or webhook URLs.',
     },
     {
       hid: 'og:image',
@@ -388,13 +404,13 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'Make Integration — Connect Forms to 2,000+ Apps | Formester',
+      content: 'Make.com Form Integration: Connect 3,500+ Apps | Formester',
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Use form submissions to trigger Make scenarios across 2,000+ apps. No code, visual field mapping included — connect Formester to Make in minutes.',
+        'Start a Make scenario from every form submission and send the answers to 3,500+ apps. Connect Formester in 4 steps, with no code or webhook URLs.',
     },
     {
       hid: 'twitter:image',
