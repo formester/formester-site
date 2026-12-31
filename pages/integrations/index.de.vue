@@ -390,7 +390,7 @@ const c0_integrations = [
     id: 100,
     name: 'Make',
     description:
-      'Erstellen Sie visuelle, mehrstufige Automatisierungen, die Ihre Formulardaten an über 2.000 Apps senden.',
+      'Erstellen Sie visuelle, mehrstufige Automatisierungen, die Ihre Formulardaten an über 3.500 Apps senden.',
     link: lp('/integrations/make/'),
     category: 'Automatisierung & Entwicklung',
     badge: null,

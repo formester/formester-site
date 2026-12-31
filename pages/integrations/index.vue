@@ -385,7 +385,7 @@ const c0_integrations = [
   {
     id: 100,
     name: 'Make',
-    description: 'Build visual, multi-step automations that send your form data to 2,000+ apps.',
+    description: 'Build visual, multi-step automations that send your form data to 3,500+ apps.',
     link: '/integrations/make/',
     category: 'Automation & Developers',
     badge: null,
