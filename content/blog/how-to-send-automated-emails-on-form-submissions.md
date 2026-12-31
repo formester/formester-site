@@ -152,7 +152,7 @@ publishedAt: "2026-06-22T05:06:22.803Z"
 <li>Formester runs the autoresponder natively inside the Automate panel, adds AI-written subject and body, PDF attachments, delayed follow-ups, and conditional triggers, with no add-on and no code.</li>
 </ul>
 
-<p>If your form lives outside a builder, you can still wire submissions to email through <a href="https://formester.com/integrations/">Formester's integrations</a> and webhooks. The native route is just faster for most teams.</p>
+<p>If you only want each submission in your own inbox, you need a notification, not an autoresponder. Our <a href="https://formester.com/features/email-notification-for-form-submission/">form to email</a> page shows how to set one up, and it also works with an <a href="https://formester.com/features/html-form-backend/">HTML form you already have</a>.</p>
 
 <h2>Stop Sending Form Emails by Hand</h2>
 
