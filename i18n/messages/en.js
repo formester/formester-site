@@ -222,6 +222,7 @@ export default {
     tryAnother: 'Try another',
     saveNote: 'No account yet? Save your form and keep editing it free.',
     saveCta: 'Save this form free',
+    quizPreviewNote: 'Preview only. Submit to see your score here. Your answers and score won’t be saved.',
     previewTitle: 'Form preview',
     error: 'Unable to generate your form. Please try again.',
     uploadErrors: {

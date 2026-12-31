@@ -2,7 +2,7 @@
   <div>
     <AiHero
       :description="c0_description"
-      type="Form"
+      type="Score Quiz"
       :hideIcons="false"
       buttonText="Generate questions"
       placeholder="Paste lecture notes, a policy excerpt, a training handout. We'll generate questions from what you pasted, not what we guess the topic is."

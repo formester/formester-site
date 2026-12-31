@@ -3,7 +3,7 @@
     <AiHero
       :title="heroTitle"
       :description="heroDescription"
-      type="Form"
+      type="Score Quiz"
       buttonText="Générer les questions"
       placeholder="Collez des notes de cours, un extrait de règlement ou un support de formation. Nous générons les questions à partir de ce que vous avez collé, pas de ce que nous devinons du sujet."
       :suggestions="heroSuggestions"
