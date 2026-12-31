@@ -536,6 +536,24 @@ const c6_title = [
 ]
 const c6_faqList = [
   {
+    id: 'no-google-account',
+    header: '¿Los clientes pueden subir archivos sin una cuenta de Google?',
+    body: 'Sí. Los clientes pueden subir archivos en un formulario público de Formester sin una cuenta de Google ni una cuenta de Formester. Google Forms exige iniciar sesión en Google para subir archivos. Con Formester, los clientes adjuntan los archivos directamente a su envío sin iniciar sesión.',
+    body_markdown: null,
+    list: [],
+    linkText: 'Comparar Formester con Google Forms',
+    linkUrl: lp('/google-forms-alternative/'),
+  },
+  {
+    id: 'free-plan-storage',
+    header: '¿El plan Free de Formester incluye la carga de archivos?',
+    body: 'Sí. El plan Free de Formester incluye la carga de archivos con 100 MB de almacenamiento. El plan Personal incluye 1 GB y el plan Business incluye 50 GB.',
+    body_markdown: null,
+    list: [],
+    linkText: 'Ver precios',
+    linkUrl: lp('/pricing/'),
+  },
+  {
     id: 2353,
     header: '¿Cómo agrego un campo de carga de archivos a un formulario?',
     body: 'En el editor de Formester, abre Agregar elementos y suelta el campo de carga de archivos. Define los tipos de archivo permitidos y el límite de tamaño, y publica: quienes respondan podrán adjuntar archivos al enviar el formulario.',
@@ -718,6 +736,22 @@ useJsonld([
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: [
+      {
+        name: '¿Los clientes pueden subir archivos sin una cuenta de Google?',
+        '@type': 'Question',
+        acceptedAnswer: {
+          text: 'Sí. Los clientes pueden subir archivos en un formulario público de Formester sin una cuenta de Google ni una cuenta de Formester. Google Forms exige iniciar sesión en Google para subir archivos. Con Formester, los clientes adjuntan los archivos directamente a su envío sin iniciar sesión.',
+          '@type': 'Answer',
+        },
+      },
+      {
+        name: '¿El plan Free de Formester incluye la carga de archivos?',
+        '@type': 'Question',
+        acceptedAnswer: {
+          text: 'Sí. El plan Free de Formester incluye la carga de archivos con 100 MB de almacenamiento. El plan Personal incluye 1 GB y el plan Business incluye 50 GB.',
+          '@type': 'Answer',
+        },
+      },
       {
         name: '¿Cómo agrego un campo de carga de archivos a un formulario?',
         '@type': 'Question',

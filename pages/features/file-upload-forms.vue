@@ -72,7 +72,7 @@ import TestimonialsV2 from '@/components/v2/testimonials/TestimonialsV2.vue'
 import TrustSeals from '@/components/v2/TrustSeals.vue'
 
 const c0_description =
-  'Add a file upload field to any form and let people attach documents, images, and more with their submission. Set the allowed types and size limit, and find every file in your dashboard.'
+  'Formester lets clients upload files through a public form without a Google account or Formester login. File uploads are included on the Free plan, with 100 MB of storage. Personal includes 1 GB, and Business includes 50 GB.'
 const c0_mockupHtml =
   "<div style='max-width:520px;margin:0 auto;background:#fff;border:1px solid #eaecf0;border-radius:16px;box-shadow:0 24px 80px rgba(15,14,26,.12),0 8px 24px rgba(15,14,26,.06);overflow:hidden;'><div style='display:flex;align-items:center;gap:6px;padding:12px 16px;background:#f9fafb;border-bottom:1px solid #eaecf0;'><span style='width:11px;height:11px;border-radius:50%;background:#ff6058;'></span><span style='width:11px;height:11px;border-radius:50%;background:#ffbd2e;'></span><span style='width:11px;height:11px;border-radius:50%;background:#27c93f;'></span><span style='margin-left:10px;font-size:12px;color:#697586;'>forms.formester.com · Upload</span></div><div style='padding:18px;text-align:left;display:flex;flex-direction:column;gap:12px;'><div style='border:1px solid #eaecf0;border-radius:10px;padding:11px 13px;'><div style='font-size:12px;color:#475467;margin-bottom:5px;'>Full name</div><div style='font-size:13px;color:#101828;'>Jordan Lee</div></div><div style='border:1px dashed #b9a6ec;background:#fbfaff;border-radius:12px;padding:20px 14px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;'><span style='width:38px;height:38px;border-radius:50%;background:#f0ebfa;color:#6434d0;display:inline-flex;align-items:center;justify-content:center;'><svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 16V4'/><path d='M6 10l6-6 6 6'/><path d='M4 20h16'/></svg></span><div style='font-size:13px;font-weight:600;color:#101828;'>Drag files here or <span style='color:#6434d0;'>browse</span></div><div style='font-size:11px;color:#98a2b3;'>PDF, PNG, JPG · up to 25MB</div></div><div style='display:flex;align-items:center;gap:10px;border:1px solid #eaecf0;border-radius:10px;padding:9px 12px;'><span style='width:26px;height:26px;border-radius:6px;background:#fef3f2;color:#b42318;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;'>PDF</span><div style='flex:1;'><div style='font-size:12px;font-weight:600;color:#101828;'>portfolio.pdf</div><div style='font-size:10px;color:#98a2b3;'>2.4 MB</div></div><span style='width:20px;height:20px;border-radius:50%;background:#ecfdf3;color:#027a48;display:inline-flex;align-items:center;justify-content:center;'><svg width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.6'><path d='M5 12l4 4L19 6'/></svg></span></div><div style='display:flex;align-items:center;gap:10px;border:1px solid #eaecf0;border-radius:10px;padding:9px 12px;'><span style='width:26px;height:26px;border-radius:6px;background:#eff8ff;color:#175cd3;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;'>JPG</span><div style='flex:1;'><div style='font-size:12px;font-weight:600;color:#101828;'>headshot.jpg</div><div style='height:5px;border-radius:999px;background:#eaecf0;margin-top:5px;overflow:hidden;'><span style='display:block;height:100%;width:68%;background:#6434d0;border-radius:999px;'></span></div></div><span style='font-size:10px;color:#697586;'>68%</span></div><div style='background:#6434d0;color:#fff;font-size:14px;font-weight:600;text-align:center;border-radius:10px;padding:12px;'>Submit</div></div></div>"
 const c0_title = [
@@ -272,9 +272,11 @@ const c4_cards = [
     tag: 'Service',
     tagColor: 'green',
     title: 'Quotes & project briefs',
-    body: 'Have clients attach specs, references, and assets when they request a quote or kick off a project.',
+    body: 'Have clients attach specs, references, and assets when they request a quote or kick off a project. Collect project requirements, brand assets and supporting documents from new clients in one place.',
     mockHtml: null,
     icon: null,
+    link: '/intake-form/',
+    linkText: 'Create a client intake form',
   },
 ]
 const c5_heading = [
@@ -533,6 +535,24 @@ const c6_title = [
 ]
 const c6_faqList = [
   {
+    id: 'no-google-account',
+    header: 'Can clients upload files without a Google account?',
+    body: 'Yes. Clients can upload files through a public Formester form without a Google account or a Formester account. Unlike Google Forms, which requires a Google sign-in for file uploads, Formester lets clients attach files directly to their submission without signing in.',
+    body_markdown: null,
+    list: [],
+    linkText: 'Compare Formester with Google Forms',
+    linkUrl: '/google-forms-alternative/',
+  },
+  {
+    id: 'free-plan-storage',
+    header: 'Are file uploads included in Formester’s free plan?',
+    body: 'Yes. Formester’s Free plan includes file uploads with 100 MB of storage. The Personal plan includes 1 GB, and the Business plan includes 50 GB.',
+    body_markdown: null,
+    list: [],
+    linkText: 'See pricing',
+    linkUrl: '/pricing/',
+  },
+  {
     id: 2353,
     header: 'How do I add a file upload field to a form?',
     body: 'In the Formester Builder, open Add Elements and drop in the File Upload field. Set the allowed file types and size limit, then publish — respondents can attach files as they submit.',
@@ -595,7 +615,7 @@ const c7_buttons = [
 useLocalizedHead()
 
 useHead({
-  title: 'File Upload Form Builder – Create Online Forms Easily | Formester',
+  title: 'File Upload Form Builder: No Google Sign-In | Formester',
   link: [
     {
       hid: 'canonical',
@@ -612,12 +632,12 @@ useHead({
       hid: 'description',
       name: 'description',
       content:
-        'Add a file upload field to any form and collect documents, images, and more with each submission. Any file type, size limits you set, multiple files, stored securely and downloadable from your dashboard.',
+        'Collect documents and images through online forms. Clients can upload files without a Google or Formester account. Start free with 100 MB of storage.',
     },
     {
       hid: 'og:site_name',
       name: 'og:site_name',
-      content: 'File Upload Form Builder – Create Online Forms Easily | Formester',
+      content: 'File Upload Form Builder: No Google Sign-In | Formester',
     },
     {
       hid: 'og:type',
@@ -632,13 +652,13 @@ useHead({
     {
       hid: 'og:title',
       property: 'og:title',
-      content: 'File Upload Form Builder – Create Online Forms Easily | Formester',
+      content: 'File Upload Form Builder: No Google Sign-In | Formester',
     },
     {
       hid: 'og:description',
       property: 'og:description',
       content:
-        'Add a file upload field to any form and collect documents, images, and more with each submission. Any file type, size limits you set, multiple files, stored securely and downloadable from your dashboard.',
+        'Collect documents and images through online forms. Clients can upload files without a Google or Formester account. Start free with 100 MB of storage.',
     },
     {
       hid: 'og:image',
@@ -649,7 +669,7 @@ useHead({
     {
       hid: 'og:image:alt',
       name: 'og:image:alt',
-      content: 'File Upload Form Builder – Create Online Forms Easily | Formester',
+      content: 'File Upload Form Builder: No Google Sign-In | Formester',
     },
     {
       hid: 'twitter:url',
@@ -663,13 +683,13 @@ useHead({
     {
       hid: 'twitter:title',
       name: 'twitter:title',
-      content: 'File Upload Form Builder – Create Online Forms Easily | Formester',
+      content: 'File Upload Form Builder: No Google Sign-In | Formester',
     },
     {
       hid: 'twitter:description',
       name: 'twitter:description',
       content:
-        'Add a file upload field to any form and collect documents, images, and more with each submission. Any file type, size limits you set, multiple files, stored securely and downloadable from your dashboard.',
+        'Collect documents and images through online forms. Clients can upload files without a Google or Formester account. Start free with 100 MB of storage.',
     },
     {
       hid: 'twitter:image',
@@ -680,7 +700,7 @@ useHead({
     {
       hid: 'twitter:image:alt',
       name: 'twitter:image:alt',
-      content: 'File Upload Form Builder – Create Online Forms Easily | Formester',
+      content: 'File Upload Form Builder: No Google Sign-In | Formester',
     },
     {
       hid: 'twitter:card',
@@ -718,6 +738,22 @@ useJsonld([
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: [
+      {
+        name: 'Can clients upload files without a Google account?',
+        '@type': 'Question',
+        acceptedAnswer: {
+          text: 'Yes. Clients can upload files through a public Formester form without a Google account or a Formester account. Unlike Google Forms, which requires a Google sign-in for file uploads, Formester lets clients attach files directly to their submission without signing in.',
+          '@type': 'Answer',
+        },
+      },
+      {
+        name: 'Are file uploads included in Formester’s free plan?',
+        '@type': 'Question',
+        acceptedAnswer: {
+          text: 'Yes. Formester’s Free plan includes file uploads with 100 MB of storage. The Personal plan includes 1 GB, and the Business plan includes 50 GB.',
+          '@type': 'Answer',
+        },
+      },
       {
         name: 'How do I add a file upload field to a form?',
         '@type': 'Question',

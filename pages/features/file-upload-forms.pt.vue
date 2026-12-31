@@ -537,6 +537,24 @@ const c6_title = [
 ]
 const c6_faqList = [
   {
+    id: 'no-google-account',
+    header: 'Os clientes podem enviar arquivos sem uma conta do Google?',
+    body: 'Sim. Os clientes podem enviar arquivos em um formulário público do Formester sem uma conta do Google e sem uma conta no Formester. O Google Forms exige login no Google para o envio de arquivos. Com o Formester, os clientes anexam os arquivos direto ao envio, sem fazer login.',
+    body_markdown: null,
+    list: [],
+    linkText: 'Comparar o Formester com o Google Forms',
+    linkUrl: lp('/google-forms-alternative/'),
+  },
+  {
+    id: 'free-plan-storage',
+    header: 'O upload de arquivos está incluído no plano Free do Formester?',
+    body: 'Sim. O plano Free do Formester inclui upload de arquivos com 100 MB de armazenamento. O plano Personal inclui 1 GB e o plano Business inclui 50 GB.',
+    body_markdown: null,
+    list: [],
+    linkText: 'Ver preços',
+    linkUrl: lp('/pricing/'),
+  },
+  {
     id: 2353,
     header: 'Como adiciono um campo de upload de arquivos a um formulário?',
     body: 'No construtor do Formester, abra Adicionar elementos e arraste o campo de upload de arquivos. Defina os tipos de arquivo permitidos e o limite de tamanho e publique: os respondentes podem anexar arquivos ao enviar o formulário.',
